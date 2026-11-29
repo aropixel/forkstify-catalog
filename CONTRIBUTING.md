@@ -76,3 +76,12 @@ After a merge — by the action or by hand — the action regenerates
 
 Cards are read by people: descriptions and notes may be in any language.
 Field names, slugs and link types are the format's and stay in English.
+
+## Licence
+
+The catalog is dedicated to the public domain under [CC0 1.0](LICENSE).
+By proposing a change, you dedicate what you contribute — cards, links,
+notes, descriptions — under the same terms, and you confirm it is yours
+to give: written by you, or taken from a source in the public domain
+such as MusicBrainz. Do not paste text from elsewhere (an encyclopedia, a
+label's biography): say it in your own words.
