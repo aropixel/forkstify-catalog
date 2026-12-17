@@ -1,0 +1,23 @@
+format = 1
+name = "Zenzile"
+mbid = "813d273f-a945-4c09-8318-49dba4fd13a4"
+spotify = "3W9EL2Dp6yptDXJUCrd68X"
+begin = "1995"
+origin = "Angers"
+
+tags = ["dub", "electro", "reggae", "rock", "fr", "90s"]
+
+tops = [
+  "Make you cry",
+  "Smell The Roses",
+  "Disobey (Zen Mix)",
+  "No Water",
+  "Disobey (Tone Mix)",
+]
+
+links = [
+  { to = "high-tone", type = "audience" },
+  { to = "zentone", type = "audience" },
+  { to = "brain-damage", type = "audience" },
+  { to = "blundetto", type = "similar" },
+]

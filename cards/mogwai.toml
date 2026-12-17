@@ -1,0 +1,23 @@
+format = 1
+name = "Mogwai"
+mbid = "d700b3f5-45af-4d02-95ed-57d301bda93e"
+spotify = "34UhPkLbtFKRq3nmfFgejG"
+begin = "1995"
+origin = "Glasgow"
+
+tags = ["post-rock", "instrumental", "electronic", "experimental", "uk", "90s"]
+
+tops = [
+  "If Not Destroyed: True",
+  "Underground",
+  "Take Me Somewhere Nice",
+  "Auto Rock",
+  "Ritchie Sacramento",
+]
+
+links = [
+  { to = "sigur-ros", type = "audience" },
+  { to = "explosions-in-the-sky", type = "audience" },
+  { to = "do-make-say-think", type = "audience" },
+  { to = "robin-foster", type = "audience" },
+]

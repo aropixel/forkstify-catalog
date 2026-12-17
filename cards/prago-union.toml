@@ -1,0 +1,23 @@
+format = 1
+name = "Prago Union"
+mbid = "47ed3841-9391-4d06-9279-4e10faeb4503"
+spotify = "7B87nnff5Kbl42pSlOjpbm"
+begin = "2002"
+origin = "Praha"
+
+tags = ["hip-hop", "cz", "2000s"]
+
+tops = [
+  "Apropó",
+  "Dezorient express",
+  "Procházka parkem",
+  "Hledá se rým (feat. Paulie Garand)",
+  "HODINY",
+]
+
+links = [
+  { to = "tata-bojs", type = "scene" },
+  { to = "mnaga-a-zdorp", type = "audience" },
+  { to = "monkey-business", type = "audience" },
+  { to = "roman-holy", type = "audience" },
+]

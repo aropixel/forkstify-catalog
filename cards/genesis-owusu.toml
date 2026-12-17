@@ -1,0 +1,23 @@
+format = 1
+name = "Genesis Owusu"
+mbid = "632258cb-4ab5-4f2d-be29-bcc641a275eb"
+spotify = "1HvH97rzvCH6lfnLlgyfke"
+begin = "1998"
+origin = "Ghana"
+
+tags = ["hip-hop", "alternative-hip-hop", "alternative-r-and-b", "funk", "au"]
+
+tops = [
+  "STAMPEDE",
+  "LIFE KEEPS GOING",
+  "HELLSTAR",
+  "THE WORLDWIDE SCOURGE",
+  "Stay Blessed",
+]
+
+links = [
+  { to = "lava-la-rue", type = "audience" },
+  { to = "sudan-archives", type = "audience" },
+  { to = "mykki-blanco", type = "audience" },
+  { to = "deki-alem", type = "audience" },
+]

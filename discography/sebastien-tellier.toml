@@ -144,6 +144,19 @@ tracks = [
 ]
 
 [[release]]
+mbid = "39e1899f-6e93-47a2-b33f-6fdfffe3f5f5"
+title = "Divine"
+type = "ep"
+date = "2008-05-21"
+tracks = [
+  { n = 1, title = "Divine Vision", mbid = "1cdc7d79-8733-4979-b7d5-f250ad418835" },
+  { n = 2, title = "Divine", mbid = "0089dd89-9eae-452f-a7be-d88655fd74a2" },
+  { n = 3, title = "Divine (Kasper Winding remix)", mbid = "46d8a45f-9be0-433c-859f-2b756dc3e224" },
+  { n = 4, title = "Divine (Midnight Juggernauts remix)", mbid = "0fb99530-bc16-4874-9efd-0e5f1e4409f4" },
+  { n = 5, title = "Divine (Danger remix)", mbid = "63919f7f-eb16-410c-a413-665ef6b706ca" },
+]
+
+[[release]]
 mbid = "dabb6024-0b98-4e99-b0d4-5db52d212a49"
 title = "Kilometer"
 type = "single"
@@ -155,6 +168,16 @@ tracks = [
   { n = 3, title = "Kilometer (Arpanet remix)", mbid = "91b8e3ca-e35d-460a-8d1a-de33b25aa178" },
   { n = 4, title = "Kilometer (Donovan's All Star remix)", mbid = "0e0f4266-894e-4d6c-a582-4683370bd895" },
   { n = 5, title = "Kilometer (A-Trak dub)", mbid = "8c6b47b4-15a8-40a6-9a2d-d6e4b69b6d48" },
+]
+
+[[release]]
+mbid = "565f1d81-3d5c-49be-97f1-3860b5641d50"
+title = "Sebastien Tellier Reworked by Strangelets"
+type = "ep"
+date = "2009-06-26"
+tracks = [
+  { n = 1, title = "Kilometer (Strangelets remix)", mbid = "0a03426f-c856-41d2-9e5a-78eaa9611762" },
+  { n = 2, title = "Sexual Sportswear (Strangelets remix)", mbid = "c4e85c8d-fe1f-4d91-bf3f-60234e509f1d" },
 ]
 
 [[release]]
@@ -177,6 +200,31 @@ date = "2009-08-07"
 tracks = [
   { n = 1, title = "Fingers of Steel", mbid = "a9cbbcbc-b5e2-4de3-a689-534b47ef4186" },
   { n = 2, title = "Fingers of Steel (Hypnolove remix)", mbid = "eb04e274-1456-4a6c-b434-2a59162aa404" },
+]
+
+[[release]]
+mbid = "fe008328-95d3-430f-8cae-79f753deea07"
+title = "Sexuality Remix"
+type = "album"
+date = "2010-04-02"
+spotify = "4RMNlM88gphfFz9XLr3YtS"
+tracks = [
+  { n = 1, title = "Sexual Sportswear (SebastiAn remix)", mbid = "f05be37b-e73f-4e05-91b1-8f2322cdf1d3" },
+  { n = 2, title = "Kilometer (Aeroplane “Italo 84” remix)", mbid = "f62e2f49-8a74-4014-b944-9768675b9456" },
+  { n = 3, title = "Roche (Kavinsky remix)", mbid = "af494757-42f1-412d-8241-a2adc31d5a77" },
+  { n = 4, title = "L’Amour et La Violence (Boys Noize Euro mix)", mbid = "a062da27-c740-4b1c-8f9a-2f745249faa4" },
+  { n = 5, title = "Kilometer (A‐Trak remix)", mbid = "3b7f44fb-7786-440a-a6a5-d3f3f7ee0125" },
+  { n = 6, title = "Fingers of Steel (Hypnolove remix)", mbid = "eb04e274-1456-4a6c-b434-2a59162aa404" },
+  { n = 7, title = "Kilometer (Moullinex remix)", mbid = "8954a0e7-5c0a-4bdc-82c9-3d38b66444d3" },
+  { n = 8, title = "Divine (Midnight Juggernauts remix)", mbid = "0fb99530-bc16-4874-9efd-0e5f1e4409f4" },
+  { n = 9, title = "Roche (Breakbot remix)", mbid = "5e4280b4-a915-4101-924c-ea3976fb7b73" },
+  { n = 10, title = "Fingers of Steel (Penguin Prison remix)", mbid = "58f5086b-6396-40f5-b980-0767147f10c8" },
+  { n = 11, title = "Kilometer (Arpanet remix)", mbid = "91b8e3ca-e35d-460a-8d1a-de33b25aa178" },
+  { n = 12, title = "Elle (Kasper Winding remix)", mbid = "80ef8235-6632-41f6-8f95-0155e60d1ff9" },
+  { n = 13, title = "L’Amour et La Violence (Floating Points remix)", mbid = "4e10df84-f933-4043-bda5-571e8dc1d03c" },
+  { n = 14, title = "Fingers of Steel (Lazy Flow remix)", mbid = "70749dfb-e46e-4bd4-94f6-10573d352d19" },
+  { n = 15, title = "Sexual Sportswear (Donovan remix)", mbid = "687a777b-674f-418a-a1f5-7927366213fd" },
+  { n = 16, title = "Divine (Danger remix)", mbid = "63919f7f-eb16-410c-a413-665ef6b706ca" },
 ]
 
 [[release]]
@@ -206,6 +254,19 @@ type = "single"
 date = "2012-03-12"
 tracks = [
   { n = 1, title = "Pépito bleu", mbid = "2bea2edb-d800-4217-8378-4d59d0e1d9cb" },
+]
+
+[[release]]
+mbid = "c8d6aae6-a2a4-43b1-98e3-1105451c474c"
+title = "Cochon ville (remixes)"
+type = "ep"
+date = "2012-04-13"
+tracks = [
+  { n = 1, title = "Cochon ville", mbid = "0e0f8aa9-e87e-4069-a70d-08265f2c87dc" },
+  { n = 2, title = "Cochon ville (Dimitri From Paris Erodiscomix)", mbid = "a40f9063-e84c-4406-8886-7b2baa22c054" },
+  { n = 3, title = "Cochon ville (The Magician remix)", mbid = "3e812a25-e216-449e-8660-df5c204ffb57" },
+  { n = 4, title = "Cochon ville (Brodinski remix)", mbid = "a3abaeeb-e194-433d-b814-eb2951a399e1" },
+  { n = 5, title = "Cochon ville (Hey Champ remix)", mbid = "d24fd887-c2d8-4a40-b6b1-0ed35cedfb3d" },
 ]
 
 [[release]]
@@ -252,6 +313,23 @@ tracks = [
   { n = 3, title = "Russian Attractions (La Belle Epoque remix)", mbid = "792234b5-2a9d-46c9-a059-59a67ca48778" },
   { n = 4, title = "Russian Attractions (Marlin remix)", mbid = "03a062ad-e049-4ad4-86f0-577873a0e95b" },
   { n = 5, title = "Russian Attractions (Axel Le Baron)", mbid = "4769afaa-da00-4a8f-afd9-c591b6cda92b" },
+]
+
+[[release]]
+mbid = "6ac4b535-6e2a-4990-bb7d-83e5603c3ba7"
+title = "Russian Attractions & Sedulous (Remixes)"
+type = "ep"
+date = "2012-12-03"
+tracks = [
+  { n = 1, title = "Russian Attractions", mbid = "ec852b4b-05e3-442f-b82f-a83e45730a72" },
+  { n = 2, title = "Russian Attractions (Scratch Massive remix)", mbid = "afb74a85-c5ec-475e-8d64-5c41eee8b1aa" },
+  { n = 3, title = "Russian Attractions (La Belle Epoque remix)", mbid = "792234b5-2a9d-46c9-a059-59a67ca48778" },
+  { n = 4, title = "Russian Attractions (Marlin remix)", mbid = "03a062ad-e049-4ad4-86f0-577873a0e95b" },
+  { n = 5, title = "Russian Attractions (Axel Le Baron remix)", mbid = "4769afaa-da00-4a8f-afd9-c591b6cda92b" },
+  { n = 6, title = "Sedulous", mbid = "ba448478-e2de-47a3-90ae-e806ee25e229" },
+  { n = 7, title = "Sedulous (Mickey remix)", mbid = "8ee4fa81-cdc3-4217-b580-f0136099c86c" },
+  { n = 8, title = "Sedulous (Drop the Lime remix)", mbid = "100b840e-177c-49f3-a94d-76ad5d477c0d" },
+  { n = 9, title = "Sedulous (Equateur remix)", mbid = "59f30389-7e80-4980-9b43-e775c76cb1c6" },
 ]
 
 [[release]]
@@ -449,6 +527,26 @@ tracks = [
 ]
 
 [[release]]
+mbid = "4c64d707-b603-44d1-922c-fb7eaab225c1"
+title = "Simple Mind"
+type = "album"
+date = "2020-11-13"
+spotify = "6mA949m1uvM330FD3L0xTd"
+tracks = [
+  { n = 1, title = "Domestic Tasks", mbid = "61cafb42-f602-44a8-8c55-4e9a542da441" },
+  { n = 2, title = "L'amour et la violence", mbid = "97582ff6-78cf-45e0-b9cd-7bd847316ba8" },
+  { n = 3, title = "Look", mbid = "4fb2fd91-a2a7-44c4-83fa-eb88334a9612" },
+  { n = 4, title = "A Ballet", mbid = "80e77196-028f-4d22-8930-973f22005257" },
+  { n = 5, title = "Divine", mbid = "b5db3089-2b51-425e-9524-169f8d6a6d30" },
+  { n = 6, title = "Intromission", mbid = "2e3cbc6f-716f-4282-9a2c-9d5fb6468869" },
+  { n = 7, title = "Fingers of Steel", mbid = "1ae65766-4e18-40bc-b80b-595c0293ec13" },
+  { n = 8, title = "Stuck in a Summer Love", mbid = "321f1279-ab9d-4aa1-b43f-60c3cb0ea4db" },
+  { n = 9, title = "Comment revoir Oursinet ?", mbid = "63897f0d-f4f5-4e82-94a5-114a08d9792d" },
+  { n = 10, title = "Ricky l'adolescent", mbid = "26fddb85-540c-4ef0-b633-82b65d0367a4" },
+  { n = 11, title = "Against the Law", mbid = "349a030d-691e-4ba7-8646-3adef8b60b14" },
+]
+
+[[release]]
 mbid = "388449e6-2f98-4688-8fa6-dbfe88b6e0cc"
 title = "SYMPHONIC (extended)"
 type = "album"
@@ -636,4 +734,26 @@ date = "2026-06-05"
 spotify = "5N7gbHEwfYuL3CxpDVOVJK"
 tracks = [
   { n = 1, title = "Attraction", mbid = "27965589-519d-4060-8800-1cd9ef7dc818" },
+]
+
+[[release]]
+mbid = "b8a05341-f49e-454f-a7c2-07ab71e89beb"
+title = "Loup (remixes)"
+type = "ep"
+date = "2026-10-21"
+spotify = "0qCQWcGEJ8bjshdj734XkF"
+tracks = [
+  { n = 1, title = "Loup (Kap Bambino remix)", mbid = "79f00017-d333-46d3-a226-62b2ba8356d7" },
+  { n = 2, title = "Loup (wolf under my skin DEEPFAITH remix)", mbid = "958a46bc-f38e-4ef5-97cf-0749c948091f" },
+  { n = 3, title = "Loup", mbid = "f25b1227-e418-4c84-ab9d-791d1da0591f" },
+]
+
+[[release]]
+mbid = "1a7ec892-1be9-4447-83d1-a61deafe020c"
+title = "Un Noël en famille"
+type = "single"
+date = "2026-11-12"
+spotify = "4cSYP6gFdRxjQZWmkYZWFN"
+tracks = [
+  { n = 1, title = "Un Noël en famille", mbid = "07c8ed5d-3cf6-4264-9b42-5ef9f6d0520c" },
 ]
