@@ -1,0 +1,23 @@
+format = 1
+name = "Véronique Jannot"
+mbid = "a8275a14-0a3b-404d-acf2-f758249caca9"
+spotify = "3AySyGIRlpIhkjan8dOSbN"
+begin = "1957"
+origin = "Annecy"
+
+tags = ["fr"]
+
+tops = [
+  "Désir, désir, Pt. 1",
+  "Aviateur",
+  "L'Atlantique",
+  "J'ai fait l'amour avec la mer (Version originale 1982)",
+  "J'ai un lutin",
+]
+
+links = [
+  { to = "marie-myriam", type = "audience" },
+  { to = "chantal-goya", type = "audience" },
+  { to = "les-petits-chanteurs-d-asnieres", type = "audience" },
+  { to = "amaury-vassili", type = "audience" },
+]

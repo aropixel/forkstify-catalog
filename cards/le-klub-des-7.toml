@@ -1,0 +1,23 @@
+format = 1
+name = "Le Klub des 7"
+mbid = "4ab740b5-6c25-4272-8ec3-96f09aa8dbe0"
+begin = "2005"
+end = "2010"
+
+tags = ["hip-hop", "fr", "2000s"]
+
+tops = [
+  "Le parapluie",
+  "Bis bis",
+  "Juju",
+  "Dispense",
+  "La réunion secrète",
+]
+
+links = [
+  { to = "klub-des-loosers", type = "collab" },
+  { to = "grems", type = "audience" },
+  { to = "roce", type = "audience" },
+  { to = "gerard-baste", type = "audience" },
+  { to = "fuzati", type = "audience" },
+]
