@@ -1,0 +1,169 @@
+format = 1
+name = "French alternative rock, the eighties"
+kind = "scene"
+by = "forkstify"
+version = 1
+description = "Le rock alternatif: squats, Bondage and Boucherie, punk, accordions and brass, from 1980 to the mid-nineties."
+
+[artists]
+berurier-noir = "82bf8189-39fb-4f5d-ac0e-80cdd7e30191"
+elmer-food-beat = "af3ec750-88ec-4943-be9d-d14a740cf54d"
+gogol-premier-et-la-horde = "efb84788-8c04-477e-85f1-e64986b8e955"
+les-garcons-bouchers = "b1f6ff6d-681d-4132-84c8-29efd9a155b7"
+les-negresses-vertes = "d9968436-64d6-4a33-85e8-7f4fcfa78d63"
+les-rita-mitsouko = "0bfe360b-4abf-4750-962c-981cc5bfc4cf"
+les-satellites = "671e22b0-29f1-41bd-bd6e-edc256b025c3"
+les-sheriff = "8c3b6f61-aa42-47b8-98a5-b70165691caf"
+les-thugs = "e7475d78-5fdb-4196-9360-59e82c9f7412"
+les-v-r-p = "3081b26f-a4fd-4192-b590-6c343f42d452"
+les-wampas = "46c6a335-6064-4118-8021-83fb37b1bc6a"
+lucrate-milk = "99598bd4-be01-4e37-8f63-b4d270a9d0ed"
+ludwig-von-88 = "27d2b5e9-9aed-4e7e-88fb-72dd060a44c3"
+mano-negra = "e024a3ca-c78e-459a-9a98-8029f49b5a5f"
+molodoi = "8f6dc5f9-e09c-49e7-8b52-ce616542ef96"
+noir-desir = "e6358374-5eea-4205-be22-382ed6df493c"
+oth = "480cd4e9-49e2-445e-a420-5deab780dc0b"
+parabellum = "2393a9df-4742-4083-b191-31b292a1c5bc"
+pigalle = "25a208bb-9da6-42a7-9c4c-ac45e7eb21fe"
+tetes-raides = "739162d3-8f9d-4710-8fe1-a73e59690506"
+washington-dead-cats = "f246422f-1ed4-4621-9955-5ae91efae895"
+
+[[links]]
+from = "lucrate-milk"
+to = "berurier-noir"
+strength = 5
+how = "family"
+why = ["LauL, Masto and Helno, before the Bérus"]
+
+[[links]]
+from = "berurier-noir"
+to = "molodoi"
+strength = 4
+how = "family"
+why = ["François Guillemot in both"]
+
+[[links]]
+from = "berurier-noir"
+to = "les-negresses-vertes"
+strength = 3
+how = "family"
+why = ["Helno sang with the Bérus before the Négresses Vertes"]
+
+[[links]]
+from = "berurier-noir"
+to = "parabellum"
+strength = 3
+how = "family"
+why = ["Loran in both"]
+
+[[links]]
+from = "berurier-noir"
+to = "washington-dead-cats"
+strength = 3
+how = "family"
+why = ["Masto in both"]
+
+[[links]]
+from = "les-garcons-bouchers"
+to = "pigalle"
+strength = 5
+how = "family"
+why = ["François Hadji-Lazaro's two bands"]
+
+[[links]]
+from = "les-wampas"
+to = "washington-dead-cats"
+strength = 3
+how = "family"
+why = ["Nicolas Schauer in both"]
+
+[[links]]
+from = "les-wampas"
+to = "les-satellites"
+strength = 3
+how = "family"
+why = ["Jean-Michel Lejoux in both"]
+
+[[links]]
+from = "les-wampas"
+to = "mano-negra"
+strength = 3
+how = "family"
+why = ["Joseph Dahan in both"]
+
+[[links]]
+from = "mano-negra"
+to = "tetes-raides"
+strength = 3
+how = "family"
+why = ["Pierre Gauthé in both"]
+
+[[links]]
+from = "berurier-noir"
+to = "ludwig-von-88"
+strength = 4
+how = "scene"
+why = ["Bondage Records"]
+
+[[links]]
+from = "ludwig-von-88"
+to = "les-satellites"
+strength = 3
+how = "scene"
+why = ["Bondage Records"]
+
+[[links]]
+from = "les-thugs"
+to = "ludwig-von-88"
+strength = 3
+how = "scene"
+why = ["Bondage Records"]
+
+[[links]]
+from = "les-garcons-bouchers"
+to = "mano-negra"
+strength = 4
+how = "scene"
+why = ["Boucherie Productions"]
+
+[[links]]
+from = "parabellum"
+to = "les-garcons-bouchers"
+strength = 3
+how = "scene"
+why = ["Boucherie Productions"]
+
+[[links]]
+from = "oth"
+to = "les-sheriff"
+strength = 4
+how = "scene"
+why = ["Montpellier punk"]
+
+[[links]]
+from = "gogol-premier-et-la-horde"
+to = "berurier-noir"
+strength = 3
+how = "scene"
+why = ["Paris punk, early eighties"]
+
+[[links]]
+from = "les-v-r-p"
+to = "les-negresses-vertes"
+strength = 3
+how = "scene"
+why = ["street songs, accordion and brass"]
+
+[[links]]
+from = "elmer-food-beat"
+to = "les-wampas"
+strength = 2
+how = "scene"
+why = ["the rock'n'roll side of the late eighties"]
+
+[[links]]
+from = "noir-desir"
+to = "les-thugs"
+strength = 2
+how = "scene"
+why = ["the loud French rock of the eighties"]

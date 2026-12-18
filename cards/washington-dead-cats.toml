@@ -1,0 +1,21 @@
+format = 1
+name = "Washington Dead Cats"
+mbid = "f246422f-1ed4-4621-9955-5ae91efae895"
+begin = "1984"
+
+tags = ["mambo", "psychobilly", "punk-rock", "rocksteady", "fr", "80s"]
+
+tops = [
+  "Pizza Attack",
+  "I'm a Dead Cat",
+  "Beetroot Girl",
+  "Voodoo Island",
+  "Who's Behind The Window",
+]
+
+links = [
+  { to = "la-souris-deglinguee", type = "audience" },
+  { to = "hot-pants", type = "audience" },
+  { to = "gogol-premier", type = "audience" },
+  { to = "nuclear-device", type = "audience" },
+]

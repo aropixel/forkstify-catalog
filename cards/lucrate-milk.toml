@@ -1,0 +1,23 @@
+format = 1
+name = "Lucrate Milk"
+mbid = "99598bd4-be01-4e37-8f63-b4d270a9d0ed"
+spotify = "5iU7Lpu5eYf2WoVegI6Thi"
+begin = "1979"
+end = "1983"
+
+tags = ["punk", "fr", "70s"]
+
+tops = [
+  "Kick Your Ass",
+  "Magic Mushrooms",
+  "No Kods",
+  "Darling Husband",
+  "James Bond",
+]
+
+links = [
+  { to = "metal-urbain", type = "audience" },
+  { to = "warum-joe", type = "audience" },
+  { to = "les-olivensteins", type = "audience" },
+  { to = "camera-silens", type = "audience" },
+]

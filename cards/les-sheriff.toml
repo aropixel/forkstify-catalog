@@ -1,0 +1,23 @@
+format = 1
+name = "Les Sheriff"
+mbid = "8c3b6f61-aa42-47b8-98a5-b70165691caf"
+begin = "1984"
+end = "1998"
+origin = "Montpellier"
+
+tags = ["punk", "rock", "fr", "80s"]
+
+tops = [
+  "Jouer avec le feu",
+  "A coup de batte de base-ball",
+  "Pendons les haut et court",
+  "À la chaleur des missiles",
+  "Loin du chaos",
+]
+
+links = [
+  { to = "parabellum", type = "similar" },
+  { to = "ludwig-von-88", type = "similar" },
+  { to = "berurier-noir", type = "similar" },
+  { to = "molodoi", type = "audience" },
+]

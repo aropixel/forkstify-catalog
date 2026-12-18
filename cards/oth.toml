@@ -1,0 +1,16 @@
+format = 1
+name = "OTH"
+mbid = "480cd4e9-49e2-445e-a420-5deab780dc0b"
+spotify = "6eE3JGboCMJ8YgyqUVb8kD"
+begin = "1977"
+end = "1991"
+origin = "Montpellier"
+
+tags = ["punk", "punk-rock", "fr", "70s"]
+
+links = [
+  { to = "o-t-h", type = "audience" },
+  { to = "parabellum", type = "similar" },
+  { to = "les-garcons-bouchers", type = "similar" },
+  { to = "berurier-noir", type = "similar" },
+]
