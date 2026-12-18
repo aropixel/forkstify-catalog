@@ -72,6 +72,16 @@ After a merge — by the action or by hand — the action regenerates
     what you play.
   - A description is welcome when it says something the tags do not.
 
+## Patches
+
+A patch (`patches/<slug>.toml`, format in
+[decision 0069](https://github.com/aropixel/forkstify/blob/main/docs/decisions/0069-the-patch-format.md))
+is proposed like a card, by a pull request. It names its artists by slug
+and MBID, and its links read both ways with a strength from 1 to 5; no
+`audience`, a patch is an opinion. It carries no cards: an artist the
+reference lacks comes as a card in the same pull request. Changing a
+patch raises its `version`.
+
 ## Language
 
 Cards are read by people: descriptions and notes may be in any language.
