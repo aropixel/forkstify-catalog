@@ -1,0 +1,23 @@
+format = 1
+name = "It It Anita"
+mbid = "2d4bf6cd-9bdb-4e3b-9ce0-da60e64e88c9"
+spotify = "2KIWKzkuz5AX8k5UTk86yH"
+begin = "2012"
+origin = "Liège"
+
+tags = ["noise-rock", "be", "2010s"]
+
+tops = [
+  "Social Dodger",
+  "Don't Bend (My Friend)",
+  "Lion Tamer",
+  "Modern Architecture",
+  "Beef Up",
+]
+
+links = [
+  { to = "viagra-boys", type = "audience" },
+  { to = "metz", type = "audience" },
+  { to = "the-bobby-lees", type = "audience" },
+  { to = "mad-foxes", type = "audience" },
+]

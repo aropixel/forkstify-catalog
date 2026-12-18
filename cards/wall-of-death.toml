@@ -1,0 +1,23 @@
+format = 1
+name = "Wall of Death"
+mbid = "c7a2da4b-28b1-4c4f-a43f-3413c039df0d"
+spotify = "0Bdf0t0XnqZ66GRRJIRoN5"
+begin = "2010"
+origin = "Paris"
+
+tags = ["psychedelic-rock", "fr", "2010s"]
+
+tops = [
+  "Away",
+  "Heaven by the Sun",
+  "Light My Fire",
+  "Main Obsession",
+  "From Hell with Love",
+]
+
+links = [
+  { to = "the-black-angels", type = "audience" },
+  { to = "the-brian-jonestown-massacre", type = "similar" },
+  { to = "fat-white-family", type = "audience" },
+  { to = "crocodiles", type = "audience" },
+]

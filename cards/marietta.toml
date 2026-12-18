@@ -1,0 +1,21 @@
+format = 1
+name = "Marietta"
+mbid = "bb787ae2-81b0-4590-be39-91be6afecccb"
+spotify = "1T63XS6oZiQBpDKa8Zs8O6"
+
+tags = ["fr"]
+
+tops = [
+  "Destination Unknown (From \"Top Gun\" Original Soundtrack)",
+  "Chewing Your Bones",
+  "Ether OK",
+  "Aluminium",
+  "Venha Ver o Sol",
+]
+
+links = [
+  { to = "l-epee", type = "audience" },
+  { to = "jarvis-cocker", type = "audience" },
+  { to = "mustang", type = "audience" },
+  { to = "the-liminanas", type = "audience" },
+]

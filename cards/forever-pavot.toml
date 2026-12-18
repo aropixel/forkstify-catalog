@@ -1,0 +1,23 @@
+format = 1
+name = "Forever Pavot"
+mbid = "b69e2915-2396-41fa-90d6-00bbd94aace5"
+spotify = "0IeJOb65ZEwVTKs77bx9vW"
+begin = "2011"
+origin = "Paris"
+
+tags = ["electronic", "krautrock", "production-music", "progressive-rock", "fr", "2010s"]
+
+tops = [
+  "Les amants",
+  "La ballade de Poulenc",
+  "Les cigognes nénuphars",
+  "Dreams Are My Reality (Générique du film \"La Boum\")",
+  "Joe & Rose",
+]
+
+links = [
+  { to = "the-liminanas", type = "audience" },
+  { to = "biche", type = "audience" },
+  { to = "francois-and-the-atlas-mountains", type = "audience" },
+  { to = "kcidy", type = "audience" },
+]

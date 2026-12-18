@@ -1,0 +1,23 @@
+format = 1
+name = "Pigalle"
+mbid = "25a208bb-9da6-42a7-9c4c-ac45e7eb21fe"
+spotify = "7xw0r7NBG7o1ns6AAQ7Qz7"
+begin = "1982"
+origin = "Paris"
+
+tags = ["alternative-rock", "chanson-francaise", "fr", "80s"]
+
+tops = [
+  "Dans la salle du bar-tabac de la rue des Martyrs",
+  "Dans La Salle Du Bar Tabac De La Rue Des Martyrs (Live)",
+  "Dans Les Prisons",
+  "Madame Louise, elle est exquise",
+  "Le dézingueur",
+]
+
+links = [
+  { to = "les-vrp", type = "audience" },
+  { to = "les-wampas", type = "audience" },
+  { to = "francois-hadji-lazaro", type = "audience" },
+  { to = "tetes-raides", type = "similar" },
+]

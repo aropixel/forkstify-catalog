@@ -1,0 +1,24 @@
+format = 1
+name = "Les Thugs"
+mbid = "e7475d78-5fdb-4196-9360-59e82c9f7412"
+spotify = "4vQYIaFxrYwC0Z8dkA4yER"
+begin = "1983"
+end = "1999"
+origin = "Angers"
+
+tags = ["alternative-rock", "punk", "punk-rock", "fr", "80s"]
+
+tops = [
+  "As Happy As",
+  "Waiting",
+  "Biking",
+  "Papapapa",
+  "I Love You So",
+]
+
+links = [
+  { to = "sloy", type = "audience" },
+  { to = "lane-love-and-noise-experiment", type = "audience" },
+  { to = "chokebore", type = "similar" },
+  { to = "frank-black", type = "audience" },
+]

@@ -1,0 +1,88 @@
+format = 1
+name = "Vicious Circle"
+kind = "label"
+by = "forkstify"
+version = 1
+description = "The Bordeaux label, since 1993: noise and slowcore, American songwriters, the French rock that plays loud."
+
+[artists]
+calc = "cddb753b-40a7-4c4b-9962-132e4862c983"
+chokebore = "e7680f97-5a8b-48d4-8c36-a0e1f01bf239"
+elysian-fields = "1350f186-0fbf-4ea7-896a-340d52a29f40"
+greedy-guts = "de9f4141-0ecf-44a4-936d-cac527785147"
+it-it-anita = "2d4bf6cd-9bdb-4e3b-9ce0-da60e64e88c9"
+julien-pras = "0b276c2d-dedc-4708-a100-5cdec521d19c"
+le-klub-des-7 = "4ab740b5-6c25-4272-8ec3-96f09aa8dbe0"
+lysistrata = "6d0aaa68-c4fe-41f4-a5b6-36827d3d9f08"
+mansfield-tya = "4b290fcf-8080-48dd-906a-1754840ad280"
+olivier-depardon = "5dbebabd-fa25-41af-9411-4540ff51755b"
+puppetmastaz = "ffe53025-23f7-4c80-ac9d-442a3275d4a6"
+shannon-wright = "d5fd4600-318d-457b-9cbb-b74633c51ed5"
+slift = "3d303095-020a-4b65-9419-b91a574c8c9b"
+the-bellrays = "c754774d-d3ea-4216-9486-368c04b1bbe7"
+the-psychotic-monks = "c9faf802-45b0-44fc-ba9e-6bb17a9f9335"
+troy-von-balthazar = "66003585-5be1-4afa-8d37-e7c43743232b"
+yann-tiersen = "12d432a3-feb0-49b1-a107-d20751880764"
+
+[[links]]
+from = "troy-von-balthazar"
+to = "chokebore"
+strength = 5
+how = "member"
+why = ["Chokebore's singer, then his own records"]
+
+[[links]]
+from = "julien-pras"
+to = "calc"
+strength = 5
+how = "member"
+why = ["Calc's singer, then his own records"]
+
+[[links]]
+from = "yann-tiersen"
+to = "shannon-wright"
+strength = 4
+how = "collab"
+why = ["one album together, 2004"]
+
+[[links]]
+from = "mansfield-tya"
+to = "shannon-wright"
+strength = 3
+how = "similar"
+why = ["spare, dark songs"]
+
+[[links]]
+from = "shannon-wright"
+to = "elysian-fields"
+strength = 3
+how = "similar"
+why = ["American voices released from Bordeaux"]
+
+[[links]]
+from = "lysistrata"
+to = "it-it-anita"
+strength = 3
+how = "scene"
+why = ["the label's noise rock, 2010s"]
+
+[[links]]
+from = "lysistrata"
+to = "the-psychotic-monks"
+strength = 3
+how = "scene"
+why = ["the label's noise rock, 2010s"]
+
+[[links]]
+from = "slift"
+to = "the-psychotic-monks"
+strength = 3
+how = "scene"
+why = ["the label's heavy psych, 2010s"]
+
+[[links]]
+from = "greedy-guts"
+to = "calc"
+strength = 3
+how = "scene"
+why = ["the label's first decade"]

@@ -1,0 +1,23 @@
+format = 1
+name = "Puppetmastaz"
+mbid = "ffe53025-23f7-4c80-ac9d-442a3275d4a6"
+spotify = "4yZwAqoNthxjwuszjQpTt2"
+begin = "1996"
+origin = "Berlin"
+
+tags = ["de", "90s"]
+
+tops = [
+  "Do the Swamp",
+  "Pet Sound",
+  "Bigger the Better",
+  "Puppetmad",
+  "Midi Mighty Moe",
+]
+
+links = [
+  { to = "maniacx", type = "audience" },
+  { to = "smokey-joe-and-the-kid", type = "audience" },
+  { to = "chinese-man", type = "audience" },
+  { to = "too-many-t-s", type = "audience" },
+]

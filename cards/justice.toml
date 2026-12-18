@@ -1,0 +1,23 @@
+format = 1
+name = "Justice"
+mbid = "860b2707-6153-4e3a-aa57-74d2b42c55b5"
+spotify = "1gR0gsQYfi6joyO1dlp76N"
+begin = "2003"
+origin = "Paris"
+
+tags = ["electro-house", "electro", "french-electro", "electronic", "fr", "2000s"]
+
+tops = [
+  "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+  "What You Want",
+  "My Only Vice [From GTAVI: Original Score]",
+  "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
+  "The Night's Coming (feat. Djo)",
+]
+
+links = [
+  { to = "digitalism", type = "audience" },
+  { to = "yuksek", type = "audience" },
+  { to = "sebastian", type = "audience" },
+  { to = "daft-punk", type = "similar" },
+]

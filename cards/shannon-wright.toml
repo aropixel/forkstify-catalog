@@ -1,0 +1,22 @@
+format = 1
+name = "Shannon Wright"
+mbid = "d5fd4600-318d-457b-9cbb-b74633c51ed5"
+spotify = "0EFjqHtrF5Igj7ndAMb6Ug"
+origin = "Jacksonville"
+
+tags = ["experimental", "folk-rock", "indie-rock", "singer-songwriter", "us"]
+
+tops = [
+  "These Present Arms",
+  "With Closed Eyes",
+  "Defy This Love",
+  "Fragments",
+  "Reservoir of Love",
+]
+
+links = [
+  { to = "pj-harvey", type = "similar" },
+  { to = "tindersticks", type = "similar" },
+  { to = "troy-von-balthazar", type = "audience" },
+  { to = "laetitia-sheriff", type = "audience" },
+]

@@ -1,0 +1,23 @@
+format = 1
+name = "DVA"
+mbid = "aa17056e-47fb-4600-991d-9b1e26d52b50"
+spotify = "5KBiPJpYVQsbjL3PGZoMSx"
+begin = "2006"
+origin = "Třebechovice pod Orebem"
+
+tags = ["freak-folk", "cz", "2000s"]
+
+tops = [
+  "Nunovo Tango",
+  "Juchu",
+  "Baltik",
+  "Elk",
+  "Stranger Cherries",
+]
+
+links = [
+  { to = "zikali", type = "audience" },
+  { to = "asadi", type = "audience" },
+  { to = "cristobal-tapia-de-veer", type = "audience" },
+  { to = "daniel-gadd", type = "audience" },
+]

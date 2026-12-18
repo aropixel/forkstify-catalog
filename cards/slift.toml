@@ -1,0 +1,23 @@
+format = 1
+name = "Slift"
+mbid = "3d303095-020a-4b65-9419-b91a574c8c9b"
+spotify = "0x9HCT7ZZlOEfLSVCDi5SO"
+begin = "2016"
+origin = "Toulouse"
+
+tags = ["space-rock", "psychedelic-rock", "heavy-psych", "progressive-rock", "fr", "2010s"]
+
+tops = [
+  "Fantasia",
+  "Corrupted Sky",
+  "The Village",
+  "The Day of Execution",
+  "Ummon",
+]
+
+links = [
+  { to = "all-them-witches", type = "audience" },
+  { to = "earth-tongue", type = "audience" },
+  { to = "pigs-pigs-pigs-pigs-pigs-pigs-pigs", type = "audience" },
+  { to = "uncle-acid-and-the-deadbeats", type = "audience" },
+]

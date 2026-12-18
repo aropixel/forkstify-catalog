@@ -1,0 +1,21 @@
+format = 1
+name = "Julien Gasc"
+mbid = "8781611b-4bbf-4ef0-8181-3663ca53b736"
+spotify = "1VQPM2XaDscQzlpyERfpPB"
+
+tags = ["fr"]
+
+tops = [
+  "Sleep Too Long",
+  "Amour velours",
+  "Dernier métro",
+  "Dreamin",
+  "Le goût de tes lèvres",
+]
+
+links = [
+  { to = "forever-pavot", type = "audience" },
+  { to = "institut", type = "audience" },
+  { to = "francois-and-the-atlas-mountains", type = "audience" },
+  { to = "halo-maud", type = "audience" },
+]

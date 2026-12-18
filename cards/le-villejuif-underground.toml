@@ -1,0 +1,23 @@
+format = 1
+name = "Le Villejuif Underground"
+mbid = "64a5de0a-e481-4524-992a-614184cb2bd4"
+spotify = "2T5UkQVK6SUKoBvDJ0LMN9"
+begin = "2016"
+origin = "Villejuif"
+
+tags = ["garage-rock", "punk", "rock", "fr", "2010s"]
+
+tops = [
+  "Cedric Picked Me Up",
+  "I'm Sorry JC",
+  "Le Villejuif Underground",
+  "John Forbes",
+  "Les huîtres à Cancale",
+]
+
+links = [
+  { to = "cannibale", type = "audience" },
+  { to = "l-epee", type = "audience" },
+  { to = "fat-white-family", type = "audience" },
+  { to = "magon", type = "audience" },
+]

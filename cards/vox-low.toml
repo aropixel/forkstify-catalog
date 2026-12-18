@@ -1,0 +1,21 @@
+format = 1
+name = "Vox Low"
+mbid = "2f4262f0-91d7-4f2a-95eb-04efa7e5537b"
+spotify = "7wdA5zANepbxnHVkUNQMg9"
+
+tags = ["dark-wave", "electronic", "krautrock", "new-wave", "fr"]
+
+tops = [
+  "Now We're Ready to Spend",
+  "Something Is Wrong",
+  "You Are a Slave",
+  "Some Words of Faith",
+  "New Place in Town",
+]
+
+links = [
+  { to = "david-shaw-and-the-beat", type = "audience" },
+  { to = "the-kvb", type = "audience" },
+  { to = "bound-by-endogamy", type = "audience" },
+  { to = "dollkraut", type = "audience" },
+]

@@ -1,0 +1,24 @@
+format = 1
+name = "Parabellum"
+mbid = "2393a9df-4742-4083-b191-31b292a1c5bc"
+spotify = "5Oh154HHjMr6RSYIuO3hMi"
+begin = "1984"
+end = "2014"
+origin = "Paris"
+
+tags = ["punk", "fr", "80s"]
+
+tops = [
+  "Cayenne",
+  "Bang Bang",
+  "Anarchie En Chiraquie",
+  "Ilot Amsterdam",
+  "Osmose 99",
+]
+
+links = [
+  { to = "les-sheriff", type = "audience" },
+  { to = "molodoi", type = "audience" },
+  { to = "berurier-noir", type = "similar" },
+  { to = "les-garcons-bouchers", type = "similar" },
+]

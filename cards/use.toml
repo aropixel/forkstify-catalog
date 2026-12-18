@@ -1,0 +1,21 @@
+format = 1
+name = "Usé"
+mbid = "6d9b3c99-5732-4215-b063-da4b2421c904"
+spotify = "5v5MbC43sP6SB4IDhnkaYi"
+
+tags = ["fr"]
+
+tops = [
+  "Danser un slow avec un flic",
+  "Respire",
+  "Amphétamine",
+  "Dans sa corde",
+  "En 3 secondes",
+]
+
+links = [
+  { to = "hyperculte", type = "audience" },
+  { to = "heimat", type = "audience" },
+  { to = "balladur", type = "audience" },
+  { to = "taulard", type = "audience" },
+]

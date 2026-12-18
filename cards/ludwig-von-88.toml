@@ -1,0 +1,22 @@
+format = 1
+name = "Ludwig Von 88"
+mbid = "27d2b5e9-9aed-4e7e-88fb-72dd060a44c3"
+spotify = "1oVjBus2DBRTQmPEb0XhWQ"
+begin = "1983"
+
+tags = ["punk", "fr", "80s"]
+
+tops = [
+  "Louison Bobet For Ever",
+  "En avant dans le mur",
+  "Oui Oui et la voiture jaune",
+  "New Orleans",
+  "Tuez les tous !",
+]
+
+links = [
+  { to = "les-sheriff", type = "audience" },
+  { to = "berurier-noir", type = "similar" },
+  { to = "parabellum", type = "audience" },
+  { to = "les-garcons-bouchers", type = "audience" },
+]

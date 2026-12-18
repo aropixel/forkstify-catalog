@@ -1,0 +1,24 @@
+format = 1
+name = "Molodoï"
+mbid = "8f6dc5f9-e09c-49e7-8b52-ce616542ef96"
+spotify = "1lqeiZCFqh6Tpd5QDP0Q0V"
+begin = "1990"
+end = "1996"
+origin = "Paris"
+
+tags = ["punk", "punk-rock", "rock", "street-punk", "fr", "90s"]
+
+tops = [
+  "Vent d'est",
+  "Irrécupérables",
+  "Jeune Irlande",
+  "Lieutenants du désordre",
+  "À poil les militants",
+]
+
+links = [
+  { to = "les-rats", type = "audience" },
+  { to = "parabellum", type = "similar" },
+  { to = "les-sheriff", type = "similar" },
+  { to = "berurier-noir", type = "similar" },
+]

@@ -1,0 +1,23 @@
+format = 1
+name = "Martina Topley‐Bird"
+mbid = "ed785ff1-8b1b-4bc0-8a24-dcc831013059"
+spotify = "6sKLLGj7SqbP2qDBdEOoZ6"
+begin = "1975"
+origin = "St Pancras"
+
+tags = ["electronic", "trip-hop", "experimental", "jazz", "uk"]
+
+tops = [
+  "Hell Is Round The Corner",
+  "Overcome",
+  "Aftermath",
+  "Makes Me Wanna Die",
+  "Baby Blue",
+]
+
+links = [
+  { to = "nearly-god", type = "audience" },
+  { to = "unkle", type = "audience" },
+  { to = "lamb", type = "audience" },
+  { to = "emiliana-torrini", type = "audience" },
+]

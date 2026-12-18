@@ -1,0 +1,23 @@
+format = 1
+name = "Cyril Cyril"
+mbid = "3a5150cb-a9f2-4146-a14e-b6072ab00bcc"
+spotify = "2JH6WXpSCRKK7nmZ72gmVn"
+begin = "2017"
+origin = "Genève"
+
+tags = ["avant-folk", "indie-folk", "ch", "2010s"]
+
+tops = [
+  "Sous la mer c'est calme",
+  "Les gens (Radio edit)",
+  "La Morsure",
+  "Nuclear Si",
+  "Microonda Sahara",
+]
+
+links = [
+  { to = "orchestre-tout-puissant-marcel-duchamp", type = "audience" },
+  { to = "gable", type = "audience" },
+  { to = "cannibale", type = "audience" },
+  { to = "hyperculte", type = "audience" },
+]

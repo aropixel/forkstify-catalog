@@ -1,0 +1,23 @@
+format = 1
+name = "Les Satellites"
+mbid = "671e22b0-29f1-41bd-bd6e-edc256b025c3"
+spotify = "5ncRwkMWAUUV6qCkSONO22"
+begin = "1985"
+end = "1994"
+
+tags = ["alternative-rock", "punk", "rock", "fr", "80s"]
+
+tops = [
+  "Fist Fuck Playa Club",
+  "Minie Moog",
+  "Les Américains",
+  "Les situations claires",
+  "Breakdub in America",
+]
+
+links = [
+  { to = "les-wampas", type = "similar" },
+  { to = "pigalle", type = "similar" },
+  { to = "la-souris-deglinguee", type = "audience" },
+  { to = "los-carayos", type = "audience" },
+]

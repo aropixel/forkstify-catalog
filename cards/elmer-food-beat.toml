@@ -1,0 +1,23 @@
+format = 1
+name = "Elmer Food Beat"
+mbid = "af3ec750-88ec-4943-be9d-d14a740cf54d"
+spotify = "1scwxd2WrAOSgUDm89YMVi"
+begin = "1986"
+origin = "Nantes"
+
+tags = ["rock", "fr", "80s"]
+
+tops = [
+  "Daniela",
+  "Le plastique c'est fantastique",
+  "La caissière de chez Leclerc",
+  "Couroucoucou roploplo",
+  "La complainte du laboureur",
+]
+
+links = [
+  { to = "matmatah", type = "audience" },
+  { to = "les-fatals-picards", type = "audience" },
+  { to = "les-wampas", type = "audience" },
+  { to = "les-binuchards", type = "audience" },
+]

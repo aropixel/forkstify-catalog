@@ -1,0 +1,24 @@
+format = 1
+name = "Bérurier Noir"
+mbid = "82bf8189-39fb-4f5d-ac0e-80cdd7e30191"
+spotify = "4boY3fDYvqcujNmLZpQdbc"
+begin = "1983"
+end = "2006"
+origin = "Paris"
+
+tags = ["punk", "punk-rock", "alternative-rock", "fr", "80s"]
+
+tops = [
+  "Salut à toi",
+  "Porcherie (Live)",
+  "Porcherie",
+  "Vivre libre ou mourir",
+  "Vive le feu",
+]
+
+links = [
+  { to = "ludwig-von-88", type = "audience" },
+  { to = "les-sheriff", type = "audience" },
+  { to = "parabellum", type = "audience" },
+  { to = "les-garcons-bouchers", type = "audience" },
+]

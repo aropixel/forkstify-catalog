@@ -1,0 +1,22 @@
+format = 1
+name = "Les Wampas"
+mbid = "46c6a335-6064-4118-8021-83fb37b1bc6a"
+spotify = "2nsGWZA0LtO7istBNsyNTE"
+begin = "1983"
+
+tags = ["alternative-rock", "power-pop", "punk", "punk-rock", "fr", "80s"]
+
+tops = [
+  "Manu Chao (Single Version)",
+  "Rimini",
+  "Les bottes rouges",
+  "Ce soir c'est Noël",
+  "Chirac En Prison",
+]
+
+links = [
+  { to = "les-garcons-bouchers", type = "similar" },
+  { to = "ludwig-von-88", type = "similar" },
+  { to = "les-sheriff", type = "audience" },
+  { to = "parabellum", type = "similar" },
+]

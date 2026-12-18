@@ -1,0 +1,22 @@
+format = 1
+name = "The Psychotic Monks"
+mbid = "c9faf802-45b0-44fc-ba9e-6bb17a9f9335"
+spotify = "7GB1a2GjXTCbTtdSv3NTPy"
+origin = "Paris"
+
+tags = ["psychedelic-rock", "rock", "fr"]
+
+tops = [
+  "It's Gone",
+  "Post-Post-",
+  "Wanna be Damned (Punk Song)",
+  "Sink",
+  "The Bad and the City Solution",
+]
+
+links = [
+  { to = "shame", type = "audience" },
+  { to = "the-murder-capital", type = "audience" },
+  { to = "idles", type = "audience" },
+  { to = "viagra-boys", type = "audience" },
+]

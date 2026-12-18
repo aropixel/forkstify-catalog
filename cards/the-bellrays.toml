@@ -1,0 +1,23 @@
+format = 1
+name = "The BellRays"
+mbid = "c754774d-d3ea-4216-9486-368c04b1bbe7"
+spotify = "1j22sbMyu5n26N00BebDBh"
+begin = "1991"
+origin = "Riverside"
+
+tags = ["garage-rock", "punk-rock", "us", "90s"]
+
+tops = [
+  "Black Lightning",
+  "Everybody Get Up",
+  "Whole Lotta Love",
+  "Anymore",
+  "On Top",
+]
+
+links = [
+  { to = "eagles-of-death-metal", type = "audience" },
+  { to = "the-lords-of-altamont", type = "audience" },
+  { to = "dewolff", type = "audience" },
+  { to = "the-jim-jones-revue", type = "audience" },
+]
