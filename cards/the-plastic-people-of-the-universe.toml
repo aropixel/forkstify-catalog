@@ -1,0 +1,25 @@
+format = 1
+name = "The Plastic People of the Universe"
+mbid = "5dd115f6-566e-48f8-a678-17942b30d050"
+spotify = "08o3tljcXO1Fj1dArg8gyi"
+begin = "1968"
+origin = "Prague"
+
+tags = ["psychedelic-rock", "experimental-rock", "cz", "60s"]
+
+tops = [
+  "Dvacet",
+  "Slavná Nemesis",
+  "Francovka",
+  "Nikdo",
+  "Spofa blues",
+]
+
+links = [
+  { to = "psi-vojaci", type = "family", note = "Tomáš Schilla played in both" },
+  { to = "zive-kvety", type = "audience" },
+  { to = "jasna-paka", type = "audience" },
+  { to = "abraxas", type = "audience" },
+  { to = "kafka-band", type = "audience" },
+  { to = "plexis", type = "audience" },
+]

@@ -2,18 +2,23 @@ format = 1
 name = "Czech Republic, around 2000"
 kind = "scene"
 by = "forkstify"
-version = 1
-description = "From Brno's Dunaj to the late 2000s: guitar bands, folk turned strange, rap from Prague."
+version = 2
+description = "From the Prague underground of the Plastic People and Psí vojáci, and Brno's Dunaj, to the late 2000s: guitar bands, art rock, folk turned strange, women songwriters, rap from Prague."
 
 [artists]
 boo = "a15ba7c3-e02e-440b-bc7e-cc60c328e34a"
 dunaj = "8d3246e5-e14a-4653-9a12-7b25b5e66074"
 dva = "aa17056e-47fb-4600-991d-9b1e26d52b50"
 prago-union = "47ed3841-9391-4d06-9279-4e10faeb4503"
+psi-vojaci = "0fa8a4f6-a6d4-4012-9d30-8ce0b5bb2a62"
+raduza = "52af3444-917d-4f40-8368-ea9120456a75"
 tara-fuki = "5b100951-f295-4ed2-8674-98b7bd8a018e"
 tata-bojs = "e49faca1-5796-4c9f-8e3a-f4109b1cf2f2"
+the-plastic-people-of-the-universe = "5dd115f6-566e-48f8-a678-17942b30d050"
 traband = "2aa9cdd4-6337-4df0-bfb5-b2e9defad219"
+uz-jsme-doma = "d98e3d40-ccc3-4c3b-a840-bff8d761f5df"
 vladimir-vaclavek = "10855f12-f619-400b-87f5-6c9b13d39481"
+zuzana-navarova = "60bba637-f300-4427-8212-cca99b3c400b"
 
 [[links]]
 from = "traband"
@@ -49,3 +54,31 @@ to = "dunaj"
 strength = 4
 how = "family"
 why = ["Josef Ostřanský and Pavel Koudelka, from Dunaj"]
+
+[[links]]
+from = "psi-vojaci"
+to = "the-plastic-people-of-the-universe"
+strength = 3
+how = "family"
+why = ["Tomáš Schilla played in both"]
+
+[[links]]
+from = "uz-jsme-doma"
+to = "the-plastic-people-of-the-universe"
+strength = 3
+how = "scene"
+why = ["the Czech underground, its next generation"]
+
+[[links]]
+from = "uz-jsme-doma"
+to = "psi-vojaci"
+strength = 3
+how = "scene"
+why = ["Czech art rock of the eighties, out of the underground"]
+
+[[links]]
+from = "raduza"
+to = "zuzana-navarova"
+strength = 3
+how = "scene"
+why = ["Czech women songwriters, between chanson and folk"]

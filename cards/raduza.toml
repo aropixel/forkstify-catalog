@@ -1,0 +1,23 @@
+format = 1
+name = "Radůza"
+mbid = "52af3444-917d-4f40-8368-ea9120456a75"
+spotify = "4iwfTVBJGGtaCAgy2K0PAd"
+begin = "1973"
+
+tags = ["cz"]
+
+tops = [
+  "De Nîmes",
+  "V Salonu Barokních Dam",
+  "Studený Nohy",
+  "Loch Lomond",
+  "Bylo Nebylo",
+]
+
+links = [
+  { to = "karel-kryl", type = "audience" },
+  { to = "zuzana-navarova", type = "audience" },
+  { to = "cechomor", type = "audience" },
+  { to = "wabi-danek", type = "audience" },
+  { to = "krystof", type = "audience" },
+]

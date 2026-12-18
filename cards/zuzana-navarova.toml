@@ -1,0 +1,25 @@
+format = 1
+name = "Zuzana Navarová"
+mbid = "60bba637-f300-4427-8212-cca99b3c400b"
+spotify = "78pqktwsz3pr1uOZYe7tkH"
+begin = "1959"
+end = "2004"
+origin = "Hradec Králové"
+
+tags = ["cz"]
+
+tops = [
+  "Andělská",
+  "Svatební",
+  "Marie",
+  "Do Nebes",
+  "Sembrando Para Ti",
+]
+
+links = [
+  { to = "nerez", type = "member", note = "member (1981–1995)" },
+  { to = "tomas-klus", type = "audience" },
+  { to = "karel-plihal", type = "audience" },
+  { to = "mnaga-a-zdorp", type = "audience" },
+  { to = "raduza", type = "audience" },
+]
