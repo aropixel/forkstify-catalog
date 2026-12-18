@@ -7,17 +7,31 @@ description = "From the Prague underground of the Plastic People and Psí vojác
 
 [artists]
 boo = "a15ba7c3-e02e-440b-bc7e-cc60c328e34a"
+chaozz = "da9c8b49-8e05-47e1-9578-7ca88d8b5a6c"
+dg-307 = "22cf037d-73ce-455b-9a6b-2bfdb41ba0c2"
 dunaj = "8d3246e5-e14a-4653-9a12-7b25b5e66074"
 dva = "aa17056e-47fb-4600-991d-9b1e26d52b50"
+garaz = "2951f1b1-06e2-4f62-984d-8706c9ad95e3"
+hudba-praha = "4b183704-0576-4ba5-bb57-39f9351c855f"
+indy-and-wich = "d4bf99a7-8a05-4980-b08b-4bd4cf2dcbaa"
+iva-bittova = "597399a4-57a5-4c51-8eb2-b2cf7b13a871"
+jaromir-nohavica = "3fd5eb03-0511-4ea1-a6cb-67e43cfe5db6"
+jasna-paka = "0bdfbaf5-410e-40fc-8920-f9e1ba8d5dfe"
+khoiba = "fee81c95-d9f0-4c3a-b616-c0b48918b29d"
+mnaga-a-zdorp = "9a29aa01-13d6-4d60-a278-4b0df62edd9a"
+nerez = "100124f5-759c-412c-b7fa-46f86ff89f81"
 prago-union = "47ed3841-9391-4d06-9279-4e10faeb4503"
+priessnitz = "c7e4d584-e449-4d4f-ac67-0cf8d0c4cf60"
 psi-vojaci = "0fa8a4f6-a6d4-4012-9d30-8ce0b5bb2a62"
 raduza = "52af3444-917d-4f40-8368-ea9120456a75"
 tara-fuki = "5b100951-f295-4ed2-8674-98b7bd8a018e"
 tata-bojs = "e49faca1-5796-4c9f-8e3a-f4109b1cf2f2"
+the-ecstasy-of-saint-theresa = "96b07e37-6c19-4241-920e-834496b1f263"
 the-plastic-people-of-the-universe = "5dd115f6-566e-48f8-a678-17942b30d050"
 traband = "2aa9cdd4-6337-4df0-bfb5-b2e9defad219"
 uz-jsme-doma = "d98e3d40-ccc3-4c3b-a840-bff8d761f5df"
 vladimir-vaclavek = "10855f12-f619-400b-87f5-6c9b13d39481"
+vypsana-fixa = "06a9eb28-1dc5-488f-9572-a0ce6c6597c8"
 zuzana-navarova = "60bba637-f300-4427-8212-cca99b3c400b"
 
 [[links]]
@@ -152,3 +166,185 @@ to = "vladimir-vaclavek"
 strength = 2
 how = "similar"
 why = ["Czech songwriting with a folk root"]
+
+[[links]]
+from = "iva-bittova"
+to = "vladimir-vaclavek"
+strength = 4
+how = "collab"
+why = ["Bílé inferno, 1997"]
+
+[[links]]
+from = "iva-bittova"
+to = "dunaj"
+strength = 4
+how = "collab"
+why = ["Iva Bittová + Dunaj, 1989; Pustit musíš, 1996"]
+
+[[links]]
+from = "nerez"
+to = "zuzana-navarova"
+strength = 5
+how = "member"
+why = ["her band, 1981 to 1995"]
+
+[[links]]
+from = "mnaga-a-zdorp"
+to = "dunaj"
+strength = 3
+how = "family"
+why = ["Pavel Koudelka played in both"]
+
+[[links]]
+from = "mnaga-a-zdorp"
+to = "boo"
+strength = 3
+how = "family"
+why = ["Pavel Koudelka played in both"]
+
+[[links]]
+from = "chaozz"
+to = "prago-union"
+strength = 4
+how = "family"
+why = ["Kato, from Chaozz to Prago Union"]
+
+[[links]]
+from = "dg-307"
+to = "the-plastic-people-of-the-universe"
+strength = 4
+how = "family"
+why = ["Milan Hlavsa and many of the Plastic People played in both"]
+
+[[links]]
+from = "dg-307"
+to = "psi-vojaci"
+strength = 3
+how = "family"
+why = ["Tomáš Schilla and Pavel Cigánek played in both"]
+
+[[links]]
+from = "garaz"
+to = "the-plastic-people-of-the-universe"
+strength = 3
+how = "family"
+why = ["Milan Hlavsa, Joe Karafiát, Jan Macháček and Michaela Němcová played in both"]
+
+[[links]]
+from = "garaz"
+to = "dg-307"
+strength = 3
+how = "family"
+why = ["Milan Hlavsa and Ivo Pospíšil played in both"]
+
+[[links]]
+from = "garaz"
+to = "psi-vojaci"
+strength = 2
+how = "family"
+why = ["Jiří Jelínek played in both"]
+
+[[links]]
+from = "jasna-paka"
+to = "hudba-praha"
+strength = 5
+how = "family"
+why = ["Michal Ambrož: Jasná páka, then Hudba Praha"]
+
+[[links]]
+from = "hudba-praha"
+to = "the-plastic-people-of-the-universe"
+strength = 2
+how = "family"
+why = ["Ludvík Kandl played in both"]
+
+[[links]]
+from = "hudba-praha"
+to = "garaz"
+strength = 2
+how = "family"
+why = ["Tomáš Volák and Vladimír Zatloukal played in both"]
+
+[[links]]
+from = "hudba-praha"
+to = "uz-jsme-doma"
+strength = 2
+how = "scene"
+why = ["Czech alternative rock of the eighties"]
+
+[[links]]
+from = "the-ecstasy-of-saint-theresa"
+to = "khoiba"
+strength = 2
+how = "similar"
+why = ["Prague's electronic side, from dream pop to trip-hop"]
+
+[[links]]
+from = "the-ecstasy-of-saint-theresa"
+to = "tata-bojs"
+strength = 2
+how = "scene"
+why = ["Prague alternative of the nineties"]
+
+[[links]]
+from = "priessnitz"
+to = "tata-bojs"
+strength = 2
+how = "scene"
+why = ["Czech alternative rock of the nineties"]
+
+[[links]]
+from = "priessnitz"
+to = "mnaga-a-zdorp"
+strength = 2
+how = "scene"
+why = ["Czech alternative rock from outside Prague"]
+
+[[links]]
+from = "vypsana-fixa"
+to = "priessnitz"
+strength = 2
+how = "scene"
+why = ["Czech alternative rock of the nineties"]
+
+[[links]]
+from = "vypsana-fixa"
+to = "mnaga-a-zdorp"
+strength = 2
+how = "scene"
+why = ["Czech guitar rock of the nineties"]
+
+[[links]]
+from = "indy-and-wich"
+to = "prago-union"
+strength = 3
+how = "scene"
+why = ["Prague rap around 2000"]
+
+[[links]]
+from = "indy-and-wich"
+to = "chaozz"
+strength = 3
+how = "scene"
+why = ["Prague rap around 2000"]
+
+[[links]]
+from = "iva-bittova"
+to = "tara-fuki"
+strength = 2
+how = "similar"
+why = ["Brno, strings and a woman's voice"]
+
+[[links]]
+from = "jaromir-nohavica"
+to = "raduza"
+strength = 2
+how = "scene"
+why = ["Czech songwriters of the early 2000s"]
+
+[[links]]
+from = "jaromir-nohavica"
+to = "zuzana-navarova"
+strength = 2
+how = "scene"
+why = ["Czech songwriters of the early 2000s"]

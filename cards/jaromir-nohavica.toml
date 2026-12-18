@@ -1,0 +1,24 @@
+format = 1
+name = "Jaromír Nohavica"
+mbid = "3fd5eb03-0511-4ea1-a6cb-67e43cfe5db6"
+spotify = "01x541cuqfktQA8WYDrdn3"
+begin = "1953"
+origin = "Ostrava"
+
+tags = ["folk", "cz"]
+
+tops = [
+  "Tři čuníci",
+  "Jiné To Nebude",
+  "Ještě mi scházíš",
+  "Máma mi na krk dala klíč",
+  "Dej nám sílu",
+]
+
+links = [
+  { to = "wabi-danek", type = "audience" },
+  { to = "karel-kryl", type = "audience" },
+  { to = "lucie", type = "audience" },
+  { to = "waldemar-matuska", type = "audience" },
+  { to = "olympic", type = "audience" },
+]
