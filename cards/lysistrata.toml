@@ -1,0 +1,23 @@
+format = 1
+name = "Lysistrata"
+mbid = "6d0aaa68-c4fe-41f4-a5b6-36827d3d9f08"
+spotify = "04bDp8VBNHzbTdujiMUuCb"
+begin = "2013"
+origin = "Saintes"
+
+tags = ["indie-rock", "instrumental", "noise", "noise-rock", "fr", "2010s"]
+
+tops = [
+  "The Boy Who Stood Above the Earth",
+  "Asylum",
+  "Sugar & Anxiety",
+  "Different Creatures",
+  "Mourn",
+]
+
+links = [
+  { to = "mad-foxes", type = "audience" },
+  { to = "idles", type = "audience" },
+  { to = "nastyjoe", type = "audience" },
+  { to = "clavicule", type = "audience" },
+]

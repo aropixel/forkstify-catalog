@@ -1,0 +1,80 @@
+format = 1
+name = "After Bristol"
+kind = "style"
+by = "forkstify"
+version = 1
+description = "Trip-hop, from the Wild Bunch's city to the London and Paris records it led to."
+
+[artists]
+archive = "bd513de0-e42f-425e-ae46-817d7bc5fb1c"
+beth-gibbons = "5adcb9d9-5ea2-428d-af46-ef626966e106"
+dj-cam = "d2e123d0-c53e-4444-a52a-efeff44953c7"
+martina-topley-bird = "ed785ff1-8b1b-4bc0-8a24-dcc831013059"
+massive-attack = "10adbe5e-a2c0-4bf3-8249-2b4cbf6e6ca8"
+morcheeba = "067102ea-9519-4622-9077-57ca4164cfbb"
+portishead = "8f6bd1e4-fbe1-4f50-aa9b-94c450ec0f11"
+the-cinematic-orchestra = "7c158ea8-c0aa-410e-bdc1-20bba9759577"
+tricky = "5bf64d94-efd9-4334-96fd-e6197b0b02b8"
+
+[[links]]
+from = "tricky"
+to = "massive-attack"
+strength = 5
+how = "member"
+why = ["Blue Lines, then his own way"]
+
+[[links]]
+from = "beth-gibbons"
+to = "portishead"
+strength = 5
+how = "member"
+why = ["Portishead's voice"]
+
+[[links]]
+from = "martina-topley-bird"
+to = "tricky"
+strength = 5
+how = "collab"
+why = ["the voice of Maxinquaye"]
+
+[[links]]
+from = "martina-topley-bird"
+to = "massive-attack"
+strength = 3
+how = "collab"
+why = ["sang on Heligoland"]
+
+[[links]]
+from = "portishead"
+to = "massive-attack"
+strength = 4
+how = "scene"
+why = ["Bristol, the early nineties"]
+
+[[links]]
+from = "tricky"
+to = "portishead"
+strength = 3
+how = "scene"
+why = ["Bristol, the early nineties"]
+
+[[links]]
+from = "dj-cam"
+to = "massive-attack"
+strength = 3
+how = "influence"
+why = ["the French answer, abstract hip-hop"]
+
+[[links]]
+from = "dj-cam"
+to = "the-cinematic-orchestra"
+strength = 3
+how = "similar"
+why = ["jazz under the beats"]
+
+[[links]]
+from = "the-cinematic-orchestra"
+to = "portishead"
+strength = 3
+how = "similar"
+why = ["slow, cinematic, sung low"]

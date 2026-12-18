@@ -1,0 +1,23 @@
+format = 1
+name = "Elysian Fields"
+mbid = "1350f186-0fbf-4ea7-896a-340d52a29f40"
+spotify = "3sGAu5R982Tf4ZuU2JfV55"
+begin = "1995"
+origin = "Brooklyn"
+
+tags = ["art-rock", "dream-pop", "rock", "us", "90s"]
+
+tops = [
+  "Stop The Sun",
+  "Tides of the Moon",
+  "Black Acres",
+  "Passing On The Stairs",
+  "Staircase To The Moon",
+]
+
+links = [
+  { to = "tindersticks", type = "similar" },
+  { to = "joan-as-police-woman", type = "audience" },
+  { to = "anna-calvi", type = "audience" },
+  { to = "stina-nordenstam", type = "audience" },
+]

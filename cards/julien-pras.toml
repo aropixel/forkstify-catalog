@@ -1,0 +1,20 @@
+format = 1
+name = "Julien Pras"
+mbid = "0b276c2d-dedc-4708-a100-5cdec521d19c"
+
+tags = ["fr"]
+
+tops = [
+  "Tell Me I'm Wrong",
+  "Minor Fall",
+  "Empty Shaft",
+  "Golden Times",
+  "Funeral Mute",
+]
+
+links = [
+  { to = "other-lives", type = "audience" },
+  { to = "elias-dris", type = "audience" },
+  { to = "loney-dear", type = "audience" },
+  { to = "h-burns", type = "audience" },
+]

@@ -1,0 +1,22 @@
+format = 1
+name = "Zombie Zombie"
+mbid = "b37e1d6f-5c7c-451f-a94a-a4e10da6986a"
+spotify = "0HVcyKnveIOLkJdAGsE1pk"
+begin = "2006"
+
+tags = ["electropop", "fr", "2000s"]
+
+tops = [
+  "Rocket Number 9 (Gesaffelstein Remix)",
+  "Boite de nuit",
+  "The Beach (New Order Cover)",
+  "Rocket #9  ",
+  "Funk Kraut",
+]
+
+links = [
+  { to = "bot-ox", type = "audience" },
+  { to = "soulwax", type = "audience" },
+  { to = "poni-hoax", type = "audience" },
+  { to = "rubin-steiner", type = "audience" },
+]

@@ -1,0 +1,22 @@
+format = 1
+name = "Chokebore"
+mbid = "e7680f97-5a8b-48d4-8c36-a0e1f01bf239"
+begin = "1992"
+origin = "Honolulu"
+
+tags = ["indie-rock", "alternative-rock", "slowcore", "us", "90s"]
+
+tops = [
+  "You Are the Sunshine of My Life",
+  "A Taste For Bitters",
+  "Popular Modern Themes",
+  "Lemonade",
+  "The Perfect Date",
+]
+
+links = [
+  { to = "sonic-youth", type = "similar" },
+  { to = "girls-against-boys", type = "audience" },
+  { to = "the-breeders", type = "audience" },
+  { to = "sebadoh", type = "similar" },
+]

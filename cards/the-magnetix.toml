@@ -1,0 +1,21 @@
+format = 1
+name = "The Magnetix"
+mbid = "4c406534-0aa1-4dfa-af28-12a229502492"
+origin = "Bordeaux"
+
+tags = ["fr"]
+
+tops = [
+  "It's Magnetic Me",
+  "Rock on the Moon",
+  "Me the Ghost",
+  "Crazy for Your Love",
+  "Caveman Beat",
+]
+
+links = [
+  { to = "frantic-flintstones", type = "audience" },
+  { to = "krewmen", type = "audience" },
+  { to = "the-quakes", type = "audience" },
+  { to = "demented-are-go", type = "audience" },
+]

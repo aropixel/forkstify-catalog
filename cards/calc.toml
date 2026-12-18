@@ -1,0 +1,23 @@
+format = 1
+name = "Calc"
+mbid = "cddb753b-40a7-4c4b-9962-132e4862c983"
+begin = "1997"
+origin = "Bordeaux"
+
+tags = ["lo-fi", "pop", "rock", "fr", "90s"]
+
+tops = [
+  "Bad Actor",
+  "The Secretive Show",
+  "Set Sail",
+  "Fields of Plaster",
+  "Cheap Monologue",
+]
+
+links = [
+  { to = "julien-pras", type = "member", note = "member (…–…)" },
+  { to = "laura-gibson", type = "audience" },
+  { to = "herman-dune", type = "audience" },
+  { to = "elvis-perkins-in-dearland", type = "audience" },
+  { to = "lou-barlow", type = "audience" },
+]

@@ -1,0 +1,125 @@
+format = 1
+name = "Post-punk, the long way round"
+kind = "style"
+by = "forkstify"
+version = 1
+description = "From Manchester and London in 1978 to Dublin, Bristol and Stockholm in the 2020s."
+
+[artists]
+billy-nomates = "a9b2d360-0ebc-47d9-9870-a7e7b225b365"
+black-country-new-road = "e9403d9c-329b-4108-a26f-564159d441d9"
+buzzcocks = "31e9c35b-2675-4632-8596-f9bd9286f6c8"
+cult-hero = "8d57652d-b0af-4a1d-b6bc-b4f68f2a14d5"
+fat-white-family = "0935da47-cf41-4aa1-a91a-850ced520454"
+fontaines-d-c = "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68"
+gang-of-four = "d8661c02-f423-4d72-8044-40ff05daf7a1"
+idles = "be465d4f-c28d-4ba1-94ab-ebaada7db8af"
+interpol = "b23e8a63-8f47-4882-b55b-df2c92ef400e"
+joy-division = "9a58fda3-f4ed-4080-a3a5-f457aac9fcdd"
+new-order = "f1106b17-dcbb-45f6-b938-199ccfab50cc"
+porridge-radio = "e5aa5d68-311e-435e-a143-68165adb05ca"
+public-image-ltd = "68950696-ee9a-49b2-a8c2-d1d6c19355cc"
+siouxsie-and-the-banshees = "78ea5ea1-3c4d-4b7e-ac5d-68900319ebe2"
+sleaford-mods = "09d8290b-6ada-422f-8ce3-19349fb1c15d"
+the-cure = "69ee3720-a7cb-4402-b48d-a02c366f2bcf"
+the-fall = "d5da1841-9bc8-4813-9f89-11098090148e"
+viagra-boys = "9df0c0ec-619e-447d-a155-23e19d9c84ce"
+wire = "7f2a8098-50e3-451c-8696-c5d9f64f4762"
+
+[[links]]
+from = "joy-division"
+to = "new-order"
+strength = 5
+how = "family"
+why = ["the same three after Ian Curtis"]
+
+[[links]]
+from = "cult-hero"
+to = "the-cure"
+strength = 5
+how = "member"
+why = ["The Cure under another name, 1979"]
+
+[[links]]
+from = "siouxsie-and-the-banshees"
+to = "the-cure"
+strength = 4
+how = "member"
+why = ["Robert Smith on guitar with the Banshees"]
+
+[[links]]
+from = "public-image-ltd"
+to = "siouxsie-and-the-banshees"
+strength = 3
+how = "family"
+why = ["John McGeoch's guitar in both"]
+
+[[links]]
+from = "public-image-ltd"
+to = "the-fall"
+strength = 2
+how = "family"
+why = ["Karl Burns drummed for both"]
+
+[[links]]
+from = "buzzcocks"
+to = "joy-division"
+strength = 3
+how = "scene"
+why = ["Manchester, 1977"]
+
+[[links]]
+from = "the-fall"
+to = "joy-division"
+strength = 3
+how = "scene"
+why = ["Manchester, 1977–80"]
+
+[[links]]
+from = "gang-of-four"
+to = "wire"
+strength = 3
+how = "scene"
+why = ["angular art-school guitars"]
+
+[[links]]
+from = "interpol"
+to = "joy-division"
+strength = 4
+how = "influence"
+why = ["the cold voice, the bass in front"]
+
+[[links]]
+from = "fontaines-d-c"
+to = "the-fall"
+strength = 3
+how = "influence"
+why = ["spoken, repeated, relentless"]
+
+[[links]]
+from = "sleaford-mods"
+to = "the-fall"
+strength = 3
+how = "influence"
+why = ["spoken, repeated, relentless"]
+
+[[links]]
+from = "idles"
+to = "fontaines-d-c"
+strength = 3
+how = "scene"
+why = ["the 2010s post-punk revival"]
+
+[[links]]
+from = "billy-nomates"
+to = "sleaford-mods"
+strength = 4
+how = "collab"
+why = ["she sings on Mork n Mindy"]
+
+[[links]]
+from = "fat-white-family"
+to = "viagra-boys"
+strength = 3
+how = "similar"
+why = ["sleaze and saxophone"]

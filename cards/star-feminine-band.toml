@@ -1,0 +1,23 @@
+format = 1
+name = "Star Feminine Band"
+mbid = "18d0f30e-417d-4fb7-b3ba-22bd94b1072b"
+spotify = "3dy8kIwzqBk3FvlJkfhVjy"
+begin = "2016"
+origin = "Natitingou"
+
+tags = ["bj", "2010s"]
+
+tops = [
+  "La musique",
+  "La musique (Radio edit)",
+  "Iseo",
+  "Femme africaine",
+  "Woman Stand Up",
+]
+
+links = [
+  { to = "vaudou-game", type = "audience" },
+  { to = "madalitso-band", type = "audience" },
+  { to = "arat-kilo", type = "audience" },
+  { to = "ajate", type = "audience" },
+]

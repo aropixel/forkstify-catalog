@@ -1,0 +1,44 @@
+format = 1
+name = "Prague and Brno, around 2000"
+kind = "scene"
+by = "forkstify"
+version = 1
+description = "Czech records from the late nineties to the late 2000s: guitar bands, folk turned strange, rap from Prague."
+
+[artists]
+boo = "a15ba7c3-e02e-440b-bc7e-cc60c328e34a"
+deep-sweden = "08e03a37-efe6-4cef-afe2-87ccff27c103"
+dva = "aa17056e-47fb-4600-991d-9b1e26d52b50"
+prago-union = "47ed3841-9391-4d06-9279-4e10faeb4503"
+tara-fuki = "5b100951-f295-4ed2-8674-98b7bd8a018e"
+tata-bojs = "e49faca1-5796-4c9f-8e3a-f4109b1cf2f2"
+traband = "2aa9cdd4-6337-4df0-bfb5-b2e9defad219"
+vladimir-vaclavek = "10855f12-f619-400b-87f5-6c9b13d39481"
+
+[[links]]
+from = "traband"
+to = "tata-bojs"
+strength = 3
+how = "scene"
+why = ["Czech guitar records around 2000"]
+
+[[links]]
+from = "boo"
+to = "deep-sweden"
+strength = 3
+how = "scene"
+why = ["Czech indie, late nineties"]
+
+[[links]]
+from = "tara-fuki"
+to = "dva"
+strength = 3
+how = "scene"
+why = ["two Czech duos, folk turned strange"]
+
+[[links]]
+from = "vladimir-vaclavek"
+to = "tara-fuki"
+strength = 3
+how = "scene"
+why = ["the Brno side"]

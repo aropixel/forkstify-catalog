@@ -1,0 +1,23 @@
+format = 1
+name = "Public Image Ltd"
+mbid = "68950696-ee9a-49b2-a8c2-d1d6c19355cc"
+spotify = "70MMkLXtue3Edj3RJhJkYp"
+begin = "1978"
+origin = "London"
+
+tags = ["post-punk", "new-wave", "art-punk", "alternative-dance", "uk", "70s"]
+
+tops = [
+  "This Is Not A Love Song",
+  "The Order Of Death",
+  "Rise",
+  "Public Image",
+  "This Is Not A Love Song (12'' Remix)",
+]
+
+links = [
+  { to = "the-fall", type = "similar" },
+  { to = "the-stranglers", type = "audience" },
+  { to = "gang-of-four", type = "audience" },
+  { to = "wire", type = "audience" },
+]

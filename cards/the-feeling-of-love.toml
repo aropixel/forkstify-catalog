@@ -1,0 +1,21 @@
+format = 1
+name = "The Feeling of Love"
+mbid = "b05cdf50-53f3-41d3-bbb1-92f86697b0e7"
+spotify = "7IOvdY3PngfVslh6ueBqaO"
+
+tags = ["rock", "fr"]
+
+tops = [
+  "Cellophane Face",
+  "Empty Trash Bag",
+  "You're My Lullaby",
+  "Castration Fields",
+  "I Want You (Just Like an Ambulance)",
+]
+
+links = [
+  { to = "cheveu", type = "audience" },
+  { to = "fat-white-family", type = "audience" },
+  { to = "le-villejuif-underground", type = "similar" },
+  { to = "ropoporose", type = "audience" },
+]

@@ -1,0 +1,23 @@
+format = 1
+name = "Frustration"
+mbid = "e57b042b-67f4-476e-98c1-f27719224316"
+spotify = "4OAmUQMp9sTuvo55MxGUq4"
+begin = "2002"
+origin = "Paris"
+
+tags = ["coldwave", "new-wave", "post-punk", "punk", "fr", "2000s"]
+
+tops = [
+  "Too Many Questions",
+  "Cause You Ran Away",
+  "Mort Clinique (Magnetix) (Born Bad Records 20th Anniversary)",
+  "No Trouble",
+  "Shake Me",
+]
+
+links = [
+  { to = "rendez-vous", type = "audience" },
+  { to = "duchess-says", type = "audience" },
+  { to = "structures", type = "audience" },
+  { to = "sleaford-mods", type = "similar" },
+]

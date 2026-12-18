@@ -1,0 +1,126 @@
+format = 1
+name = "French touch family tree"
+kind = "family-tree"
+by = "forkstify"
+version = 1
+description = "From Versailles bedrooms to the charts: shared members, producers, labels, and those who came before and after."
+
+[artists]
+air = "cb67438a-7f50-4f2b-a6f1-2bb2729fd538"
+cassius = "256160e8-37fd-4f8c-a3ef-530ebbaa4b3d"
+daft-punk = "056e4f3e-d505-4dad-8ec1-d04f521cbb56"
+etienne-de-crecy = "f174152d-da33-46bd-8cb4-c8d24b834bf7"
+justice = "860b2707-6153-4e3a-aa57-74d2b42c55b5"
+kavinsky = "eb6de5f6-98f8-4b5a-bfdc-f87fa4936baa"
+kid-loco = "8027281d-79e4-4ddc-a8a7-6e6bf9254ad3"
+laurent-garnier = "ec477866-bfaa-48e0-affd-1c151ef61b7b"
+m83 = "6d7b7cd4-254b-4c25-83f6-dd20f98ceacd"
+mr-oizo = "a4a3048f-3968-4848-9f53-94e3d4f88b53"
+phoenix = "8d455809-96b3-4bb6-8829-ea4beb580d35"
+sebastien-tellier = "ac69016f-42cc-4322-b70e-101458b769aa"
+telepopmusik = "265f242e-cf4e-4fbe-a3fe-43112387172f"
+
+[[links]]
+from = "air"
+to = "phoenix"
+strength = 4
+how = "collab"
+why = ["Thomas Mars sang Playground Love for Air"]
+
+[[links]]
+from = "air"
+to = "sebastien-tellier"
+strength = 4
+how = "scene"
+why = ["signed to Record Makers, Air's label"]
+
+[[links]]
+from = "daft-punk"
+to = "phoenix"
+strength = 4
+how = "family"
+why = ["Darlin', Bangalter and Homem-Christo with Laurent Brancowitz"]
+
+[[links]]
+from = "daft-punk"
+to = "sebastien-tellier"
+strength = 4
+how = "collab"
+why = ["Sexuality, produced by Guy-Manuel de Homem-Christo"]
+
+[[links]]
+from = "daft-punk"
+to = "kavinsky"
+strength = 4
+how = "collab"
+why = ["Nightcall, co-produced by Guy-Manuel de Homem-Christo"]
+
+[[links]]
+from = "cassius"
+to = "etienne-de-crecy"
+strength = 4
+how = "collab"
+why = ["Motorbass, Philippe Zdar and Étienne de Crécy"]
+
+[[links]]
+from = "cassius"
+to = "phoenix"
+strength = 4
+how = "collab"
+why = ["Philippe Zdar produced Wolfgang Amadeus Phoenix"]
+
+[[links]]
+from = "cassius"
+to = "daft-punk"
+strength = 3
+how = "scene"
+why = ["Paris house, late nineties"]
+
+[[links]]
+from = "etienne-de-crecy"
+to = "daft-punk"
+strength = 3
+how = "scene"
+why = ["Paris house, late nineties"]
+
+[[links]]
+from = "justice"
+to = "mr-oizo"
+strength = 4
+how = "scene"
+why = ["Ed Banger Records"]
+
+[[links]]
+from = "justice"
+to = "daft-punk"
+strength = 3
+how = "influence"
+why = ["the next generation"]
+
+[[links]]
+from = "laurent-garnier"
+to = "daft-punk"
+strength = 3
+how = "influence"
+why = ["French house before the French touch"]
+
+[[links]]
+from = "telepopmusik"
+to = "air"
+strength = 3
+how = "similar"
+why = ["soft electronics, sung low"]
+
+[[links]]
+from = "kid-loco"
+to = "air"
+strength = 3
+how = "scene"
+why = ["the downtempo side of the French touch"]
+
+[[links]]
+from = "m83"
+to = "air"
+strength = 3
+how = "influence"
+why = ["synths as landscapes"]

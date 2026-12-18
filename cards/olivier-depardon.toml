@@ -1,0 +1,21 @@
+format = 1
+name = "Olivier Depardon"
+mbid = "5dbebabd-fa25-41af-9411-4540ff51755b"
+spotify = "01NBGVkiOEbLPMM2OthL0Y"
+
+tags = ["fr"]
+
+tops = [
+  "Laisse agir",
+  "Autopsie du foie",
+  "Naître un jour",
+  "Attrape",
+  "De bonne heure",
+]
+
+links = [
+  { to = "valparaiso", type = "audience" },
+  { to = "the-fitzcarraldo-sessions", type = "audience" },
+  { to = "kat-onoma", type = "audience" },
+  { to = "nosfell", type = "audience" },
+]

@@ -1,0 +1,23 @@
+format = 1
+name = "Gang of Four"
+mbid = "d8661c02-f423-4d72-8044-40ff05daf7a1"
+spotify = "3AmWjMXXtBJOmNGpUFSOAl"
+begin = "1977"
+origin = "Leeds"
+
+tags = ["post-punk", "new-wave", "alternative-dance", "art-punk", "uk", "70s"]
+
+tops = [
+  "Damaged Goods",
+  "Natural's Not in It",
+  "I Found That Essence Rare",
+  "What We All Want",
+  "NO KINGS HERE!",
+]
+
+links = [
+  { to = "wire", type = "audience" },
+  { to = "the-fall", type = "similar" },
+  { to = "public-image-limited", type = "audience" },
+  { to = "magazine", type = "audience" },
+]

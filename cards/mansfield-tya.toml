@@ -1,0 +1,22 @@
+format = 1
+name = "Mansfield.TYA"
+mbid = "4b290fcf-8080-48dd-906a-1754840ad280"
+begin = "2002"
+origin = "Nantes"
+
+tags = ["fr", "2000s"]
+
+tops = [
+  "Une danse de mauvais goût",
+  "Cavaliers",
+  "Bleu lagon",
+  "Pour oublier je dors",
+  "Mon amoureuse",
+]
+
+links = [
+  { to = "leonie-pernet", type = "audience" },
+  { to = "rebeka-warrior", type = "audience" },
+  { to = "la-femme", type = "audience" },
+  { to = "flavien-berger", type = "audience" },
+]

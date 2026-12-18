@@ -1,0 +1,106 @@
+format = 1
+name = "Born Bad Records"
+kind = "label"
+by = "forkstify"
+version = 1
+description = "Paris, since 2006: garage, post-punk and cold wave, baroque pop and synths."
+
+[artists]
+arthur-satan = "e132cae0-ce10-46d2-b695-5101b79d28f7"
+bryan-s-magic-tears = "23c253ba-8137-4eb1-8502-23df1178120b"
+cannibale = "45454206-b7e4-4e4a-bad0-606b27cac251"
+cheveu = "3eb990b7-ff69-47f0-a44f-28c659b3fe32"
+cyril-cyril = "3a5150cb-a9f2-4146-a14e-b6072ab00bcc"
+dorian-pimpernel = "f9d65e33-2aca-49ba-8d26-10fe3b08b217"
+forever-pavot = "b69e2915-2396-41fa-90d6-00bbd94aace5"
+frustration = "e57b042b-67f4-476e-98c1-f27719224316"
+gwendoline = "66ea2957-9423-46d0-b871-ef4afe5c1566"
+j-c-satan = "148283ec-55e2-4469-ae3d-5b54b229c866"
+julien-gasc = "8781611b-4bbf-4ef0-8181-3663ca53b736"
+la-femme = "559211a5-2a51-4346-ba84-5cc74821a1cd"
+le-villejuif-underground = "64a5de0a-e481-4524-992a-614184cb2bd4"
+marietta = "bb787ae2-81b0-4590-be39-91be6afecccb"
+star-feminine-band = "18d0f30e-417d-4fb7-b3ba-22bd94b1072b"
+the-feeling-of-love = "b05cdf50-53f3-41d3-bbb1-92f86697b0e7"
+the-magnetix = "4c406534-0aa1-4dfa-af28-12a229502492"
+use = "6d9b3c99-5732-4215-b063-da4b2421c904"
+vox-low = "2f4262f0-91d7-4f2a-95eb-04efa7e5537b"
+wall-of-death = "c7a2da4b-28b1-4c4f-a43f-3413c039df0d"
+zombie-zombie = "b37e1d6f-5c7c-451f-a94a-a4e10da6986a"
+
+[[links]]
+from = "arthur-satan"
+to = "j-c-satan"
+strength = 5
+how = "member"
+why = ["the band before his own name"]
+
+[[links]]
+from = "gwendoline"
+to = "cheveu"
+strength = 4
+how = "scene"
+why = ["Born Bad's garage underground"]
+
+[[links]]
+from = "the-magnetix"
+to = "j-c-satan"
+strength = 4
+how = "scene"
+why = ["Bordeaux garage"]
+
+[[links]]
+from = "cheveu"
+to = "j-c-satan"
+strength = 3
+how = "scene"
+why = ["Born Bad's garage underground"]
+
+[[links]]
+from = "le-villejuif-underground"
+to = "cheveu"
+strength = 3
+how = "scene"
+why = ["Born Bad's garage underground"]
+
+[[links]]
+from = "frustration"
+to = "vox-low"
+strength = 3
+how = "scene"
+why = ["Born Bad's cold wave side"]
+
+[[links]]
+from = "frustration"
+to = "gwendoline"
+strength = 3
+how = "scene"
+why = ["Born Bad's cold wave side"]
+
+[[links]]
+from = "zombie-zombie"
+to = "vox-low"
+strength = 3
+how = "scene"
+why = ["synths and motorik"]
+
+[[links]]
+from = "forever-pavot"
+to = "dorian-pimpernel"
+strength = 3
+how = "scene"
+why = ["Born Bad's baroque pop"]
+
+[[links]]
+from = "julien-gasc"
+to = "forever-pavot"
+strength = 3
+how = "scene"
+why = ["Born Bad's baroque pop"]
+
+[[links]]
+from = "bryan-s-magic-tears"
+to = "wall-of-death"
+strength = 3
+how = "scene"
+why = ["Paris psych"]

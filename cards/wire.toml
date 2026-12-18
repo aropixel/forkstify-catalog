@@ -1,0 +1,23 @@
+format = 1
+name = "Wire"
+mbid = "7f2a8098-50e3-451c-8696-c5d9f64f4762"
+spotify = "2i8ynmFv4qgRksyDlBgi6d"
+begin = "1976"
+origin = "London"
+
+tags = ["post-punk", "art-punk", "punk-rock", "new-wave", "uk", "70s"]
+
+tops = [
+  "I Am the Fly",
+  "Mannequin",
+  "Pink Flag",
+  "Strange",
+  "Reuters",
+]
+
+links = [
+  { to = "the-fall", type = "similar" },
+  { to = "public-image-limited", type = "audience" },
+  { to = "magazine", type = "audience" },
+  { to = "gang-of-four", type = "audience" },
+]

@@ -1,0 +1,23 @@
+format = 1
+name = "J.C. Satàn"
+mbid = "148283ec-55e2-4469-ae3d-5b54b229c866"
+begin = "2010"
+origin = "Bordeaux"
+
+tags = ["fr", "2010s"]
+
+tops = [
+  "Complex Situation",
+  "Faraway Land",
+  "Waiting for You",
+  "I Won't Come Back",
+  "No Brain No Shame",
+]
+
+links = [
+  { to = "arthur-satan", type = "member", note = "member (…–…)" },
+  { to = "traams", type = "audience" },
+  { to = "peter-kernel", type = "audience" },
+  { to = "cheveu", type = "audience" },
+  { to = "fat-white-family", type = "audience" },
+]

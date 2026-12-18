@@ -1,0 +1,23 @@
+format = 1
+name = "Cassius"
+mbid = "256160e8-37fd-4f8c-a3ef-530ebbaa4b3d"
+spotify = "4sf3QZW8a3xZ14IGsOAzoy"
+begin = "1996"
+origin = "Paris"
+
+tags = ["electronic", "french-house", "nu-disco", "electro-house", "fr", "90s"]
+
+tops = [
+  "I <3 U SO",
+  "Toop Toop",
+  "Cassius 1999 (Radio Edit)",
+  "Foxxy (Mall Grab Remix)",
+  "Feeling for You",
+]
+
+links = [
+  { to = "etienne-de-crecy", type = "similar" },
+  { to = "yuksek", type = "audience" },
+  { to = "alex-gopher", type = "audience" },
+  { to = "myd", type = "audience" },
+]
