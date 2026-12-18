@@ -3,10 +3,11 @@ name = "Czech Republic, around 2000"
 kind = "scene"
 by = "forkstify"
 version = 1
-description = "Czech records from the late nineties to the late 2000s: guitar bands, folk turned strange, rap from Prague."
+description = "From Brno's Dunaj to the late 2000s: guitar bands, folk turned strange, rap from Prague."
 
 [artists]
 boo = "a15ba7c3-e02e-440b-bc7e-cc60c328e34a"
+dunaj = "8d3246e5-e14a-4653-9a12-7b25b5e66074"
 dva = "aa17056e-47fb-4600-991d-9b1e26d52b50"
 prago-union = "47ed3841-9391-4d06-9279-4e10faeb4503"
 tara-fuki = "5b100951-f295-4ed2-8674-98b7bd8a018e"
@@ -34,3 +35,17 @@ to = "tara-fuki"
 strength = 3
 how = "scene"
 why = ["the Brno side"]
+
+[[links]]
+from = "vladimir-vaclavek"
+to = "dunaj"
+strength = 5
+how = "member"
+why = ["Dunaj's guitar and voice, 1986 to 1998"]
+
+[[links]]
+from = "boo"
+to = "dunaj"
+strength = 4
+how = "family"
+why = ["Josef Ostřanský and Pavel Koudelka, from Dunaj"]

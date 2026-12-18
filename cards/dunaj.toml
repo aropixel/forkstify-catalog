@@ -1,0 +1,23 @@
+format = 1
+name = "Dunaj"
+mbid = "8d3246e5-e14a-4653-9a12-7b25b5e66074"
+begin = "1986"
+origin = "Brno"
+
+tags = ["cz", "80s"]
+
+tops = [
+  "Venus",
+  "Ouvertura III.",
+  "Jako had",
+  "La La Lai",
+  "Za vodou",
+]
+
+links = [
+  { to = "vladimir-vaclavek", type = "member", note = "member (1986–1991)" },
+  { to = "michal-pavlicek", type = "audience" },
+  { to = "mnaga-a-zdorp", type = "audience" },
+  { to = "j-a-r", type = "audience" },
+  { to = "hudba-praha", type = "audience" },
+]
