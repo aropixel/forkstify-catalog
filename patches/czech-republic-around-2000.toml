@@ -7,7 +7,6 @@ description = "Czech records from the late nineties to the late 2000s: guitar ba
 
 [artists]
 boo = "a15ba7c3-e02e-440b-bc7e-cc60c328e34a"
-deep-sweden = "08e03a37-efe6-4cef-afe2-87ccff27c103"
 dva = "aa17056e-47fb-4600-991d-9b1e26d52b50"
 prago-union = "47ed3841-9391-4d06-9279-4e10faeb4503"
 tara-fuki = "5b100951-f295-4ed2-8674-98b7bd8a018e"
@@ -23,13 +22,6 @@ how = "scene"
 why = ["Czech guitar records around 2000"]
 
 [[links]]
-from = "boo"
-to = "deep-sweden"
-strength = 3
-how = "scene"
-why = ["Czech indie, late nineties"]
-
-[[links]]
 from = "tara-fuki"
 to = "dva"
 strength = 3
@@ -42,10 +34,3 @@ to = "tara-fuki"
 strength = 3
 how = "scene"
 why = ["the Brno side"]
-
-[[links]]
-from = "vladimir-vaclavek"
-to = "deep-sweden"
-strength = 4
-how = "collab"
-why = ["played on Deep Sweden's records"]
