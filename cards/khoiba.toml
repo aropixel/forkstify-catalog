@@ -1,0 +1,24 @@
+format = 1
+name = "Khoiba"
+mbid = "fee81c95-d9f0-4c3a-b616-c0b48918b29d"
+spotify = "5iQLIGJ8CIJZHs2Y1rcprB"
+begin = "2002"
+origin = "Prague"
+
+tags = ["downtempo", "electronic", "cz", "2000s"]
+
+tops = [
+  "Make No Silence",
+  "Half In",
+  "Facilities",
+  "Loading of Aching Heads",
+  "Mellow Drama",
+]
+
+links = [
+  { to = "doz1jee", type = "audience" },
+  { to = "ancient-astronauts", type = "audience" },
+  { to = "cyesm", type = "audience" },
+  { to = "doctor-noodle", type = "audience" },
+  { to = "berry-weight", type = "audience" },
+]

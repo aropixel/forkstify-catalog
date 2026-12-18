@@ -1,0 +1,26 @@
+format = 1
+name = "Psí vojáci"
+mbid = "0fa8a4f6-a6d4-4012-9d30-8ce0b5bb2a62"
+spotify = "51trtVM0ZCx8RLVshKIWWb"
+begin = "1979"
+end = "2013"
+origin = "Prague"
+
+tags = ["art-rock", "cz", "70s"]
+
+tops = [
+  "Marilyn Monroe",
+  "Sbohem a řetěz",
+  "Žiletky",
+  "Heja! Heja!",
+  "Pank - Zamyšlení",
+]
+
+links = [
+  { to = "the-plastic-people-of-the-universe", type = "family", note = "Tomáš Schilla played in both" },
+  { to = "wanastowi-vjecy", type = "audience" },
+  { to = "lucie", type = "audience" },
+  { to = "aneta-langerova", type = "audience" },
+  { to = "buty", type = "audience" },
+  { to = "mnaga-a-zdorp", type = "audience" },
+]

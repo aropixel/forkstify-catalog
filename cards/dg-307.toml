@@ -1,0 +1,17 @@
+format = 1
+name = "DG 307"
+mbid = "22cf037d-73ce-455b-9a6b-2bfdb41ba0c2"
+begin = "1973"
+origin = "Prague"
+
+tags = ["experimental-rock", "alternative-rock", "cz", "70s"]
+
+tops = [
+  "16-Praha New York Paříž",
+]
+
+links = [
+  { to = "the-plastic-people-of-the-universe", type = "family", note = "Milan Hlavsa and many of the Plastic People played in both" },
+  { to = "psi-vojaci", type = "family", note = "Tomáš Schilla and Pavel Cigánek played in both" },
+  { to = "garaz", type = "family", note = "Milan Hlavsa and Ivo Pospíšil played in both" },
+]

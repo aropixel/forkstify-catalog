@@ -1,0 +1,20 @@
+format = 1
+name = "Priessnitz"
+mbid = "c7e4d584-e449-4d4f-ac67-0cf8d0c4cf60"
+
+tags = ["cz"]
+
+tops = [
+  "Werwolf",
+  "Lazarová",
+  "Žena",
+  "Delaze",
+]
+
+links = [
+  { to = "mnaga-a-zdorp", type = "audience" },
+  { to = "tata-bojs", type = "audience" },
+  { to = "kasparek-v-rohliku", type = "audience" },
+  { to = "bratri-ebenove", type = "audience" },
+  { to = "roman-holy", type = "audience" },
+]

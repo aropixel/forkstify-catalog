@@ -1,0 +1,21 @@
+format = 1
+name = "Jasná páka"
+mbid = "0bdfbaf5-410e-40fc-8920-f9e1ba8d5dfe"
+begin = "1981"
+end = "1983"
+origin = "Prague"
+
+tags = ["cz", "80s"]
+
+tops = [
+  "Ryba Badys",
+]
+
+links = [
+  { to = "hudba-praha", type = "family", note = "Michal Ambrož's band before Hudba Praha" },
+  { to = "michal-pavlicek", type = "audience" },
+  { to = "kasparek-v-rohliku", type = "audience" },
+  { to = "mnaga-a-zdorp", type = "audience" },
+  { to = "karel-plihal", type = "audience" },
+  { to = "ticha-dohoda", type = "audience" },
+]

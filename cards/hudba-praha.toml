@@ -1,0 +1,26 @@
+format = 1
+name = "Hudba Praha"
+mbid = "4b183704-0576-4ba5-bb57-39f9351c855f"
+begin = "1984"
+origin = "Prague"
+
+tags = ["cz", "80s"]
+
+tops = [
+  "Časy zlý",
+  "Spinavy zada",
+  "Pal vocud",
+  "Máma táta",
+  "Mama tata",
+]
+
+links = [
+  { to = "jasna-paka", type = "family", note = "Michal Ambrož's band after Jasná páka" },
+  { to = "the-plastic-people-of-the-universe", type = "family", note = "Ludvík Kandl played in both" },
+  { to = "garaz", type = "family", note = "Tomáš Volák and Vladimír Zatloukal played in both" },
+  { to = "rybicky-48", type = "audience" },
+  { to = "kabat", type = "audience" },
+  { to = "jaromir-nohavica", type = "audience" },
+  { to = "traktor", type = "audience" },
+  { to = "wanastowi-vjecy", type = "audience" },
+]

@@ -1,0 +1,24 @@
+format = 1
+name = "Chaozz"
+mbid = "da9c8b49-8e05-47e1-9578-7ca88d8b5a6c"
+begin = "1995"
+origin = "Prague"
+
+tags = ["hip-hop", "cz", "90s"]
+
+tops = [
+  "Gorila ve vane",
+  "Vodopady",
+  "P.O.T.",
+  "Planeta opic",
+  "Tommy",
+]
+
+links = [
+  { to = "prago-union", type = "family", note = "Kato, from Chaozz to Prago Union" },
+  { to = "vidiek", type = "audience" },
+  { to = "michal-david", type = "audience" },
+  { to = "elan", type = "audience" },
+  { to = "stanislav-hlozek", type = "audience" },
+  { to = "daniel-landa", type = "audience" },
+]

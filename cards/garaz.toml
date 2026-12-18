@@ -1,0 +1,17 @@
+format = 1
+name = "Garáž"
+mbid = "2951f1b1-06e2-4f62-984d-8706c9ad95e3"
+begin = "1979"
+
+tags = ["cz", "70s"]
+
+tops = [
+  "Muchomůrky bílé",
+]
+
+links = [
+  { to = "the-plastic-people-of-the-universe", type = "family", note = "Milan Hlavsa, Joe Karafiát, Jan Macháček and Michaela Němcová played in both" },
+  { to = "dg-307", type = "family", note = "Milan Hlavsa and Ivo Pospíšil played in both" },
+  { to = "psi-vojaci", type = "family", note = "Jiří Jelínek played in both" },
+  { to = "hudba-praha", type = "family", note = "Tomáš Volák and Vladimír Zatloukal played in both" },
+]
