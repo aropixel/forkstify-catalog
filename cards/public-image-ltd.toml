@@ -5,7 +5,7 @@ spotify = "70MMkLXtue3Edj3RJhJkYp"
 begin = "1978"
 origin = "London"
 
-tags = ["post-punk", "new-wave", "art-punk", "alternative-dance", "uk", "70s"]
+tags = ["post-punk", "experimental-rock", "dub", "new-wave", "uk", "70s"]
 
 tops = [
   "This Is Not A Love Song",
@@ -16,8 +16,9 @@ tops = [
 ]
 
 links = [
-  { to = "the-fall", type = "similar" },
-  { to = "the-stranglers", type = "audience" },
-  { to = "gang-of-four", type = "audience" },
-  { to = "wire", type = "audience" },
+  { to = "the-pop-group", type = "similar", proximity = 4, note = "Both play abrasive, dub-heavy post-punk from the late 70s." },
+  { to = "killing-joke", type = "similar", proximity = 4, note = "Both make dark, bass-driven post-punk with a tribal edge." },
+  { to = "gang-of-four", type = "scene", proximity = 3, note = "Both are pillars of the first wave of British post-punk." },
+  { to = "the-slits", type = "scene", proximity = 3, note = "Both took dub into post-punk in London around 1979." },
+  { to = "wire", type = "scene", proximity = 3, note = "Both were experimental British post-punk bands that grew out of punk." },
 ]

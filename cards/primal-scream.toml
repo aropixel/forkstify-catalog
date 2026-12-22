@@ -5,19 +5,26 @@ spotify = "3wury2nd8idV4GecUg5xze"
 begin = "1982"
 origin = "Glasgow"
 
-tags = ["alternative-rock", "alternative-dance", "electronic", "c86", "uk", "80s"]
+tags = ["alternative-rock", "alternative-dance", "neo-psychedelia", "indie-rock", "uk", "80s"]
 
 tops = [
-  "The Reckoning",
-  "Movin' on Up",
-  "Rocks",
   "Loaded",
-  "Trainspotting",
+  "Movin’ On Up",
+  "Come Together",
+  "Higher Than the Sun",
+  "Rocks",
+  "Don't Fight It, Feel It",
+  "Kowalski",
+  "Country Girl",
+  "Accelerator",
+  "Velocity Girl",
 ]
 
 links = [
-  { to = "pulp", type = "audience" },
-  { to = "blur", type = "similar" },
-  { to = "suede", type = "similar" },
-  { to = "pixies", type = "similar" },
+  { to = "happy-mondays", type = "scene", proximity = 4, note = "Both were at the heart of the early-90s scene where indie rock met acid house." },
+  { to = "the-rolling-stones", type = "influence", proximity = 4, note = "The Stones shaped Primal Scream's rock'n'roll swagger, most of all on Give Out but Don't Give Up." },
+  { to = "the-chemical-brothers", type = "similar", proximity = 3, note = "Both mix rock and big electronic beats, and the two worked together on several tracks." },
+  { to = "spiritualized", type = "similar", proximity = 3, note = "Both make British neo-psychedelia with gospel and drug-culture overtones." },
+  { to = "mc5", type = "influence", proximity = 3, note = "MC5's garage-rock fury runs through XTRMNTR and the band's live sound." },
+  { to = "kasabian", type = "influence", proximity = 3, note = "Kasabian took up Primal Scream's blend of rock and dance grooves." },
 ]

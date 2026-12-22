@@ -6,7 +6,7 @@ begin = "1979"
 end = "2013"
 origin = "Prague"
 
-tags = ["art-rock", "cz", "70s"]
+tags = ["art-punk", "post-punk", "piano-rock", "experimental-rock", "cz", "70s"]
 
 tops = [
   "Marilyn Monroe",
@@ -18,9 +18,8 @@ tops = [
 
 links = [
   { to = "the-plastic-people-of-the-universe", type = "family", note = "Tomáš Schilla played in both" },
-  { to = "wanastowi-vjecy", type = "audience" },
-  { to = "lucie", type = "audience" },
-  { to = "aneta-langerova", type = "audience" },
-  { to = "buty", type = "audience" },
-  { to = "mnaga-a-zdorp", type = "audience" },
+  { to = "dg-307", type = "scene", proximity = 4, note = "Both were part of the Prague underground scene under communism." },
+  { to = "garaz", type = "scene", proximity = 3, note = "Both were Czech underground bands of the 1980s." },
+  { to = "uz-jsme-doma", type = "scene", proximity = 3, note = "Both are avant-garde Prague bands that came out of the late-communist underground." },
+  { to = "prazsky-vyber", type = "scene", proximity = 3, note = "Both took part in the 1980s Prague new wave and art-rock scene." },
 ]

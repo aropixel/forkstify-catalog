@@ -2,7 +2,7 @@ format = 1
 name = "Priessnitz"
 mbid = "c7e4d584-e449-4d4f-ac67-0cf8d0c4cf60"
 
-tags = ["cz"]
+tags = ["alternative-rock", "post-punk", "dark-wave", "indie-rock", "cz"]
 
 tops = [
   "Werwolf",
@@ -12,9 +12,8 @@ tops = [
 ]
 
 links = [
-  { to = "mnaga-a-zdorp", type = "audience" },
-  { to = "tata-bojs", type = "audience" },
-  { to = "kasparek-v-rohliku", type = "audience" },
-  { to = "bratri-ebenove", type = "audience" },
-  { to = "roman-holy", type = "audience" },
+  { to = "joy-division", type = "influence", proximity = 3, note = "Priessnitz's dark, brooding early sound draws on Joy Division's post-punk." },
+  { to = "the-cure", type = "influence", proximity = 3, note = "The melancholy guitar textures echo The Cure." },
+  { to = "tata-bojs", type = "scene", proximity = 3, note = "Both are leading bands of the Czech alternative scene of the 1990s and 2000s." },
+  { to = "the-ecstasy-of-saint-theresa", type = "scene", proximity = 3, note = "Both belong to the same generation of Czech alternative and indie bands." },
 ]
