@@ -5,19 +5,24 @@ spotify = "4Q3f2YYH4gQxWFS3WY5G3j"
 begin = "1985"
 origin = "Bordeaux"
 
-tags = ["folk-pop", "indie-pop", "indietronica", "new-wave", "fr"]
+tags = ["indie-pop", "lo-fi", "anti-folk", "dream-pop", "fr"]
 
 tops = [
-  "We Might Be Dead By Tomorrow",
-  "Diabolo menthe",
+  "I’ll Kill Her",
+  "We Might Be Dead by Tomorrow",
   "First Love Never Die",
   "I Thought I Was An Alien",
-  "Blasphémie",
+  "People Always Look Better in the Sun",
+  "Who Wears the Pants??",
+  "Ocean of Tears",
+  "Being Sad Is Not a Crime",
+  "Take My Heart",
+  "Monster Love",
 ]
 
 links = [
-  { to = "syd-matters", type = "similar" },
-  { to = "patrick-watson", type = "audience" },
-  { to = "tamino", type = "audience" },
-  { to = "grizzly-bear", type = "audience" },
+  { to = "kimya-dawson", type = "similar", proximity = 3, note = "Fragile, confessional lo-fi songs sung in a childlike voice." },
+  { to = "cat-power", type = "similar", proximity = 3, note = "Moody, intimate singer-songwriter indie." },
+  { to = "ariel-pink", type = "scene", proximity = 3, note = "Los Angeles lo-fi circle; he sings with her on “Lovetrap”." },
+  { to = "mazzy-star", type = "influence", proximity = 3, note = "Her later dreamy, hazy pop draws on that sound." },
 ]

@@ -6,19 +6,26 @@ begin = "1981"
 end = "2011"
 origin = "New York"
 
-tags = ["alternative-rock", "noise-rock", "experimental-rock", "no-wave", "us", "80s"]
+tags = ["noise-rock", "alternative-rock", "experimental-rock", "no-wave", "us", "80s"]
 
 tops = [
-  "Tunic (Song For Karen)",
+  "Teen Age Riot",
   "Kool Thing",
+  "Silver Rocket",
+  "100%",
   "Sugar Kane",
-  "Teen Age Riot (Album Version)",
-  "Bull In The Heather (Album Version)",
+  "Death Valley ’69",
+  "Schizophrenia",
+  "Bull in the Heather",
+  "Dirty Boots",
+  "Expressway to Yr. Skull",
 ]
 
 links = [
-  { to = "pixies", type = "similar" },
-  { to = "pavement", type = "similar" },
-  { to = "dinosaur-jr", type = "similar" },
-  { to = "fugazi", type = "similar" },
+  { to = "swans", type = "scene", proximity = 4, note = "Came out of the same early-80s New York no wave noise scene." },
+  { to = "glenn-branca", type = "influence", proximity = 4, note = "Moore and Ranaldo played in his guitar ensembles, where they picked up alternate tunings and walls of sound." },
+  { to = "dinosaur-jr", type = "similar", proximity = 4, note = "Loud, feedback-heavy American indie rock from the SST era." },
+  { to = "the-velvet-underground", type = "influence", proximity = 4, note = "The New York blueprint for drone and noise inside rock songs." },
+  { to = "my-bloody-valentine", type = "similar", proximity = 3, note = "Shared taste for unusual tunings and textured guitar noise." },
+  { to = "pavement", type = "influence", proximity = 3, note = "Built their skewed indie rock on Sonic Youth's example." },
 ]
