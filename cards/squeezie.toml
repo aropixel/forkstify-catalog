@@ -5,20 +5,22 @@ spotify = "0xECfhlRzRRIIe2Co5HX6n"
 begin = "1996"
 origin = "Vitry-sur-Seine"
 
-tags = ["fr"]
+tags = ["pop-rap", "hip-hop", "electropop", "fr"]
 
 tops = [
-  "Time Time",
-  "Cyberkinetic",
   "Bye Bye",
+  "Top 1",
+  "Influenceurs",
+  "Pas tout seul",
+  "Placements de produits",
+  "Freestyle de l'autodérision",
   "Guépard",
-  "arrêtez",
+  "Elle menait la danse",
+  "Freestyle de potes",
 ]
 
 links = [
   { to = "trei-degete", type = "member" },
-  { to = "joyca", type = "audience" },
-  { to = "mcfly-and-carlito", type = "audience" },
-  { to = "mastu", type = "audience" },
-  { to = "amixem", type = "audience" },
+  { to = "mcfly-and-carlito", type = "scene", proximity = 3, note = "Fellow French YouTubers who also release humorous pop-rap singles." },
+  { to = "bigflo-and-oli", type = "similar", proximity = 3, note = "Mainstream French pop rap aimed at a young audience." },
 ]

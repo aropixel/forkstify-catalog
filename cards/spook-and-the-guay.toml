@@ -5,20 +5,22 @@ spotify = "785WwHSA7CvkBWom5EqVyg"
 begin = "1990"
 end = "2004"
 
-tags = ["fr", "90s"]
+tags = ["ska", "reggae", "latin", "dub", "fr", "90s"]
 
 tops = [
-  "Anti-Racist Soldier (Live)",
-  "Dancefloor (Live)",
-  "Sit Upon The Riddim (Live)",
-  "Money 2 (Live)",
-  "L'homme (Live)",
+  "Mi Tierra",
+  "Anti Racist Soldiers",
+  "La Maleta",
+  "Gringos",
+  "Music Is a Weapon",
+  "La vida sonora",
+  "Sit Upon the Riddim",
 ]
 
 links = [
-  { to = "babylon-circus", type = "audience" },
-  { to = "oai-star", type = "audience" },
-  { to = "percubaba", type = "audience" },
   { to = "massilia-sound-system", type = "scene", note = "Festive French reggae and ska from the 90s alternative circuit." },
-  { to = "mano-negra", type = "influence", proximity = 3, note = "Ska-driven, multilingual French festive rock with brass and punk energy." },
+  { to = "sergent-garcia", type = "similar", proximity = 4, note = "French bands mixing reggae, ska and Latin music, sung in Spanish and French." },
+  { to = "manu-chao", type = "similar", proximity = 4, note = "Multilingual, festive Latin-reggae-ska mixture." },
+  { to = "mano-negra", type = "influence", proximity = 3, note = "Mano Negra came first with this French mix of Latin, ska and punk-festive music." },
+  { to = "babylon-circus", type = "scene", proximity = 3, note = "Both played the French festive ska scene in the late 1990s and 2000s." },
 ]
