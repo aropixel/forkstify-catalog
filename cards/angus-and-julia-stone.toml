@@ -5,19 +5,25 @@ spotify = "4tvKz56Tr39bkhcQUTO0Xr"
 begin = "2006"
 origin = "Sydney"
 
-tags = ["folk", "indie-pop", "au", "2000s"]
+tags = ["indie-folk", "folk-pop", "alternative-folk", "singer-songwriter", "au", "2000s"]
 
 tops = [
-  "Big Jet Plane (Radio Edit)",
-  "The Start",
   "Big Jet Plane",
-  "Karaoke Bar",
-  "Strangely Strangely",
+  "Chateau",
+  "Grizzly Bear",
+  "A Heartbreak",
+  "Paper Aeroplane",
+  "Mango Tree",
+  "Santa Monica Dream",
+  "Yellow Brick Road",
+  "Just A Boy",
+  "Snow",
 ]
 
 links = [
-  { to = "cat-power", type = "audience" },
-  { to = "damien-rice", type = "similar" },
-  { to = "jose-gonzalez", type = "similar" },
-  { to = "iron-and-wine", type = "audience" },
+  { to = "first-aid-kit", type = "similar", proximity = 4, note = "A sibling duo singing soft folk in close harmony." },
+  { to = "the-paper-kites", type = "similar", proximity = 4, note = "Hushed Australian indie folk from the same years." },
+  { to = "boy-and-bear", type = "scene", proximity = 3, note = "A Sydney indie folk band from the same scene." },
+  { to = "damien-rice", type = "similar", proximity = 3, note = "Intimate acoustic songs with male–female vocal interplay." },
+  { to = "bon-iver", type = "similar", proximity = 3, note = "Fragile, atmospheric folk from the same era." },
 ]
