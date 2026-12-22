@@ -6,19 +6,27 @@ begin = "1939"
 end = "1984"
 origin = "Washington, D.C."
 
-tags = ["soul", "funk", "smooth-soul", "motown", "us"]
+tags = ["soul", "motown", "psychedelic-soul", "quiet-storm", "us"]
 
 tops = [
+  "What’s Going On",
+  "I Heard It Through the Grapevine",
+  "Let’s Get It On",
   "Sexual Healing",
-  "I Heard It Through The Grapevine",
-  "What's Going On",
-  "Distant Lover",
-  "Let's Get It On",
+  "Mercy Mercy Me (The Ecology)",
+  "Ain’t No Mountain High Enough",
+  "How Sweet It Is (to Be Loved by You)",
+  "Pride and Joy",
+  "Ain’t Nothing Like the Real Thing",
+  "Can I Get a Witness",
 ]
 
 links = [
-  { to = "stevie-wonder", type = "similar" },
-  { to = "the-temptations", type = "audience" },
-  { to = "al-green", type = "similar" },
-  { to = "aretha-franklin", type = "similar" },
+  { to = "stevie-wonder", type = "similar", proximity = 5, note = "Motown soul star who also took the label's music toward personal, socially aware albums in the 1970s." },
+  { to = "curtis-mayfield", type = "similar", proximity = 4, note = "Politically aware, lush 1970s soul, like What's Going On." },
+  { to = "al-green", type = "similar", proximity = 4, note = "Sensual, gospel-rooted 1970s soul singer." },
+  { to = "donny-hathaway", type = "similar", proximity = 4, note = "Socially conscious soul with a gospel feel, from the same years." },
+  { to = "smokey-robinson-and-the-miracles", type = "scene", proximity = 4, note = "Fellow pillars of 1960s Motown in Detroit." },
+  { to = "the-temptations", type = "scene", proximity = 3, note = "Motown stablemates who also moved into psychedelic soul." },
+  { to = "d-angelo", type = "influence", proximity = 4, note = "Neo soul built on Gaye's layered vocals and sensual grooves." },
 ]
