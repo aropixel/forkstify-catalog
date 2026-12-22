@@ -6,17 +6,26 @@ begin = "1976"
 end = "1996"
 origin = "London"
 
-tags = ["new-wave", "post-punk", "gothic-rock", "art-rock", "uk", "70s"]
+tags = ["post-punk", "gothic-rock", "new-wave", "punk-rock", "uk", "70s"]
 
 tops = [
-  "Cities In Dust (Single Version)",
-  "The Passenger",
+  "Hong Kong Garden",
   "Spellbound",
   "Happy House",
-  "Hong Kong Garden",
+  "Christine",
+  "Cities in Dust",
+  "Israel",
+  "Arabian Knights",
+  "Peek‐a‐boo",
+  "Kiss Them for Me",
+  "Dear Prudence",
 ]
 
 links = [
-  { to = "the-cure", type = "similar" },
-  { to = "joy-division", type = "similar" },
+  { to = "the-cure", type = "similar", proximity = 5, note = "Shared post-punk/goth evolution and a shared guitarist in Robert Smith." },
+  { to = "bauhaus", type = "similar", proximity = 4, note = "Founding British gothic rock band of the same era." },
+  { to = "joy-division", type = "scene", proximity = 4, note = "Defining late-70s British post-punk." },
+  { to = "killing-joke", type = "scene", proximity = 3, note = "Dark, tribal London post-punk of the same years." },
+  { to = "cocteau-twins", type = "influence", proximity = 3, note = "Formed under the Banshees' influence and toured with them." },
+  { to = "echo-and-the-bunnymen", type = "scene", proximity = 3, note = "Psychedelic-tinged British post-punk contemporaries." },
 ]

@@ -6,19 +6,28 @@ begin = "1928"
 end = "1991"
 origin = "Paris"
 
-tags = ["reggae", "jazz", "chanson-francaise", "rock", "fr"]
+tags = ["chanson-francaise", "baroque-pop", "ye-ye", "chanson-a-texte", "fr"]
 
 tops = [
-  "Je suis venu te dire que je m'en vais",
-  "La javanaise",
-  "Comme un boomerang",
+  "Je t’aime… moi non plus",
+  "La Javanaise",
+  "Le Poinçonneur des Lilas",
+  "Bonnie and Clyde",
+  "Ballade de Melody Nelson",
+  "Comic Strip",
   "Initials B.B.",
-  "Sea, Sex And Sun",
+  "Je suis venu te dire que je m'en vais",
+  "Aux armes et cætera",
+  "Lemon Incest",
 ]
 
 links = [
   { to = "charlotte-gainsbourg", type = "family" },
-  { to = "francoise-hardy", type = "similar" },
-  { to = "georges-brassens", type = "similar" },
-  { to = "georges-moustaki", type = "audience" },
+  { to = "jacques-dutronc", type = "scene", proximity = 4, note = "Ironic, dandyish French pop of the same 60s Paris scene." },
+  { to = "boris-vian", type = "influence", proximity = 4, note = "Vian's provocative cabaret songs pushed Gainsbourg to write his own." },
+  { to = "alain-bashung", type = "influence", proximity = 4, note = "Wordplay-heavy, rock-tinged chanson directly in Gainsbourg's lineage." },
+  { to = "francoise-hardy", type = "scene", proximity = 3, note = "Leading figure of 60s French pop; he wrote Comment te dire adieu for her." },
+  { to = "france-gall", type = "scene", proximity = 3, note = "Yé-yé star who sang his songs, including Poupée de cire, poupée de son." },
+  { to = "air", type = "influence", proximity = 3, note = "Their orchestral, bass-led French pop owes much to Melody Nelson." },
+  { to = "beck", type = "influence", proximity = 3, note = "Sea Change and Paper Tiger borrow openly from the Melody Nelson sound." },
 ]
