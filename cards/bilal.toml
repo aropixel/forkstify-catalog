@@ -5,12 +5,26 @@ spotify = "6mmfF4ERGkMvAQ1VTzvRgX"
 begin = "1979"
 origin = "Philadelphia"
 
-tags = ["neo-soul", "us"]
+tags = ["neo-soul", "alternative-r-and-b", "soul", "jazz", "us"]
 
 tops = [
   "Soul Sista",
-  "200 degrés",
-  "Fast Lane (Remix)",
-  "Ghetto Walkin'",
-  "For U",
+  "Fast Lane",
+  "Sometimes",
+  "Love It",
+  "All Matter",
+  "Levels",
+  "Back To Love",
+  "West Side Girl",
+  "Robots",
+  "Sunshine",
+]
+
+links = [
+  { to = "d-angelo", type = "similar", proximity = 5, note = "Core voices of the Soulquarians-era neo soul sound." },
+  { to = "erykah-badu", type = "similar", proximity = 4, note = "Adventurous neo soul from the same Soulquarians circle." },
+  { to = "robert-glasper", type = "similar", proximity = 4, note = "Frequent collaborator blending jazz with R&B." },
+  { to = "jill-scott", type = "scene", proximity = 4, note = "Fellow Philadelphia neo soul singer of the same era." },
+  { to = "common", type = "scene", proximity = 3, note = "Soulquarians-circle rapper Bilal often sang with." },
+  { to = "prince", type = "influence", proximity = 3, note = "Shaped Bilal's falsetto and genre-bending approach." },
 ]
