@@ -6,16 +6,27 @@ begin = "1925"
 end = "2007"
 origin = "Montréal"
 
-tags = ["jazz", "bebop", "cool-jazz", "hard-bop", "ca"]
+tags = ["jazz", "swing", "bebop", "ca"]
 
 tops = [
-  "That Old Feeling",
-  "Just One Of Those Things",
-  "Love For Sale",
-  "Jive At Five",
-  "Blue And Sentimental",
+  "Wheatland",
+  "Tenderly",
+  "Reunion Blues",
+  "Blues for Big Scotia",
+  "Nightingale",
+  "Night And Day",
+  "Autumn Leaves",
+  "Satin Doll",
+  "Sweet Georgia Brown",
+  "Caravan",
 ]
 
 links = [
   { to = "oscar-peterson-trio", type = "member" },
+  { to = "art-tatum", type = "influence", proximity = 5, note = "The virtuoso pianist Peterson revered most and modelled his technique on." },
+  { to = "nat-king-cole", type = "influence", proximity = 4, note = "Cole's swinging piano trio shaped Peterson's early style." },
+  { to = "erroll-garner", type = "similar", proximity = 4, note = "Another swinging, showy mainstream jazz pianist of the same era." },
+  { to = "oliver-jones", type = "scene", proximity = 4, note = "Montreal jazz pianist from Peterson's neighbourhood, deeply marked by his style." },
+  { to = "monty-alexander", type = "similar", proximity = 4, note = "Dazzling, blues-rooted trio pianist very close to Peterson's style." },
+  { to = "ahmad-jamal", type = "similar", proximity = 3, note = "Leading jazz piano-trio leader of the same generation." },
 ]

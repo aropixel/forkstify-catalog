@@ -5,14 +5,19 @@ spotify = "4FpJcNgOvIpSBeJgRg3OfN"
 begin = "1982-08-01"
 origin = "Alençon"
 
-tags = ["rap-francais", "hip-hop", "fr", "2000s", "2010s"]
+tags = ["hip-hop", "pop-rap", "fr", "2000s", "2010s"]
 
 tops = [
-  "La Quête",
   "Basique",
-  "Tout va bien",
+  "La Pluie",
   "Suicide social",
+  "Tout va bien",
+  "Plus Rien Ne M'Étonne",
+  "Paradis",
+  "La fête est finie",
+  "San",
   "Défaite de famille",
+  "L’Odeur de l’essence",
 ]
 
 doors = [
@@ -23,6 +28,11 @@ links = [
   { to = "casseurs-flowters", type = "member", note = "son duo avec Gringe" },
   { to = "gringe", type = "collab", note = "l'autre Casseur Flowter" },
   { to = "stupeflip", type = "scene", note = "rap français à contre-courant" },
+  { to = "nekfeu", type = "scene", proximity = 4, note = "French rapper of the same 2010s wave who mixes mainstream success with lyrics about his own life." },
+  { to = "vald", type = "similar", proximity = 4, note = "French rapper with a similar sarcastic, absurd and self-mocking streak." },
+  { to = "lomepal", type = "scene", proximity = 3, note = "French pop-rap from the same era, with confessional lyrics." },
+  { to = "stromae", type = "similar", proximity = 3, note = "French-language artist mixing pop with sharp social observation; features on \"La Pluie\"." },
+  { to = "eminem", type = "influence", proximity = 3, note = "Orelsan has often named him as a model for dark, self-deprecating storytelling." },
 ]
 
 description = """

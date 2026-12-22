@@ -6,10 +6,12 @@ begin = "1977"
 end = "1991"
 origin = "Montpellier"
 
-tags = ["punk", "punk-rock", "fr", "70s"]
+tags = ["punk-rock", "alternative-rock", "fr", "70s"]
 
 links = [
-  { to = "parabellum", type = "similar" },
-  { to = "les-garcons-bouchers", type = "similar" },
-  { to = "berurier-noir", type = "similar" },
+  { to = "berurier-noir", type = "scene", proximity = 4, note = "Key band of the 1980s French alternative rock scene." },
+  { to = "les-wampas", type = "scene", proximity = 4, note = "Energetic French punk band from the same alternative scene." },
+  { to = "ludwig-von-88", type = "scene", proximity = 3, note = "Humorous French punk band from the 1980s alternative scene." },
+  { to = "parabellum", type = "similar", proximity = 4, note = "French street punk band of the same era with a similar raw rock sound." },
+  { to = "les-sheriff", type = "scene", proximity = 3, note = "Montpellier punk band that followed OTH in the same local scene." },
 ]
