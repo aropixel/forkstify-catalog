@@ -6,18 +6,26 @@ begin = "1929"
 end = "1978"
 origin = "Schaerbeek / Schaarbeek"
 
-tags = ["chanson-francaise", "chanson-a-texte", "singer-songwriter", "be"]
+tags = ["chanson-a-texte", "chanson-francaise", "be"]
 
 tops = [
-  "Vesoul",
-  "Amsterdam (Live, Olympia / 1964)",
-  "Quand on n'a que l'amour",
-  "La chanson des vieux amants",
-  "La quête",
+  "Ne me quitte pas",
+  "Amsterdam",
+  "Le Plat Pays",
+  "Quand on n’a que l’amour",
+  "La Valse à mille temps",
+  "Ces gens-là",
+  "Mathilde",
+  "Jef",
+  "Les Vieux",
+  "Orly",
 ]
 
 links = [
-  { to = "georges-brassens", type = "similar" },
-  { to = "georges-moustaki", type = "audience" },
-  { to = "serge-gainsbourg", type = "similar" },
+  { to = "georges-brassens", type = "scene", proximity = 5, note = "The other giant of the 1950s–60s Paris chanson à texte scene." },
+  { to = "leo-ferre", type = "scene", proximity = 5, note = "A great poet-singer of the same Left Bank chanson era." },
+  { to = "barbara", type = "scene", proximity = 4, note = "Dramatic, intimate Paris chanson of the same years; a close friend." },
+  { to = "charles-aznavour", type = "similar", proximity = 4, note = "Theatrical, emotional French songs about love and aging." },
+  { to = "jean-ferrat", type = "scene", proximity = 4, note = "Committed French songwriting of the same generation." },
+  { to = "scott-walker", type = "influence", proximity = 4, note = "Walker brought Brel to English-speaking audiences with his covers." },
 ]

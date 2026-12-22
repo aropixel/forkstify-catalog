@@ -5,19 +5,23 @@ spotify = "0xOeVMOz2fVg5BJY3N6akT"
 begin = "1998"
 origin = "Malibu"
 
-tags = ["hip-hop", "us"]
+tags = ["alternative-hip-hop", "hip-hop", "pop-rap", "us"]
 
 tops = [
   "Icon",
-  "Way Up",
-  "On My Own",
-  "Summertime In Paris",
-  "I'm Ready",
+  "Batman",
+  "Watch Me",
+  "GHOST",
+  "GOKU",
+  "Falcon",
+  "Fallen",
+  "Cabin Fever",
+  "Rainbow Bap",
+  "Never Say Never",
 ]
 
 links = [
-  { to = "amine", type = "audience" },
-  { to = "jack-harlow", type = "audience" },
-  { to = "childish-gambino", type = "similar" },
-  { to = "vince-staples", type = "audience" },
+  { to = "tyler-the-creator", type = "similar", proximity = 4, note = "Genre-blending, fashion-forward LA alternative rap." },
+  { to = "kid-cudi", type = "influence", proximity = 4, note = "Melodic, introspective rap that shaped Jaden's sound." },
+  { to = "brockhampton", type = "similar", proximity = 3, note = "Alt-rap from the same generation, moving between rap and indie pop." },
 ]

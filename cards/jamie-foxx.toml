@@ -5,17 +5,25 @@ spotify = "7LnaAXbDVIL75IVPnndf7w"
 begin = "1967"
 origin = "Texas"
 
-tags = ["soul", "us"]
+tags = ["contemporary-r-and-b", "r-and-b", "us"]
 
 tops = [
-  "The City's Yours",
-  "Fly Love",
-  "Slow Jamz",
-  "Blame It (feat. T-Pain) (Club Mix)",
-  "Unpredictable (feat. Ludacris) (Main)",
+  "Unpredictable",
+  "Blame It",
+  "Gold Digger",
+  "DJ Play a Love Song",
+  "Extravaganza",
+  "Winner",
+  "She Got Her Own",
+  "Just Like Me",
+  "Fall for Your Type",
+  "Slow",
 ]
 
 links = [
-  { to = "destinys-child", type = "audience" },
-  { to = "kelly-rowland", type = "audience" },
+  { to = "usher", type = "similar", proximity = 4, note = "Smooth, sexy mainstream R&B of the 2000s." },
+  { to = "ne-yo", type = "similar", proximity = 4, note = "Polished 2000s R&B ballads and club songs." },
+  { to = "r-kelly", type = "similar", proximity = 4, note = "Bedroom R&B Foxx's albums drew heavily on." },
+  { to = "t-pain", type = "similar", proximity = 3, note = "Auto-Tuned R&B crooning, as on 'Blame It'." },
+  { to = "ray-charles", type = "influence", proximity = 3, note = "Foxx played him in 'Ray' and draws on his soul style." },
 ]
