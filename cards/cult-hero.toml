@@ -9,3 +9,7 @@ tops = [
   "I’m a Cult Hero",
   "I Dig You",
 ]
+
+links = [
+  { to = "the-cure", type = "member", proximity = 5, note = "Cult Hero was the 1979 side project of The Cure's Robert Smith, Simon Gallup and Lol Tolhurst, with a postman singing." },
+]

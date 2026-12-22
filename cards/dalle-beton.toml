@@ -14,3 +14,8 @@ tops = [
   "Manuel Valls",
   "49.3",
 ]
+
+links = [
+  { to = "elmer-food-beat", type = "similar", proximity = 3, note = "French rock played for laughs, with crude, catchy choruses." },
+  { to = "odezenne", type = "similar", proximity = 3, note = "French electronic songs with sardonic, spoken-sung words about daily life." },
+]

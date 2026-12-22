@@ -16,3 +16,8 @@ tops = [
   "Marie Antoinette",
   "Mon chat a 44 ans",
 ]
+
+links = [
+  { to = "experience", type = "similar", proximity = 3, note = "French words spoken and shouted over noisy post-punk guitars, as Expérience did." },
+  { to = "sleaford-mods", type = "similar", proximity = 3, note = "Blunt, deadpan spoken vocals about daily life over a raw, repetitive backing." },
+]

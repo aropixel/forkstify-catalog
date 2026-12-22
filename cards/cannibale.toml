@@ -14,3 +14,9 @@ tops = [
   "Acceleration",
   "Do Not Love Me Too Much",
 ]
+
+links = [
+  { to = "forever-pavot", type = "scene", proximity = 3, note = "Born Bad Records labelmates with a taste for 1960s psychedelia and exotic sounds." },
+  { to = "le-villejuif-underground", type = "scene", proximity = 3, note = "French garage-psych of the same Born Bad generation, loose and playful." },
+  { to = "frustration", type = "scene", proximity = 3, note = "Born Bad Records labelmates, the French garage and post-punk underground of the 2010s." },
+]

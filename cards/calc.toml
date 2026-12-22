@@ -17,4 +17,7 @@ tops = [
 
 links = [
   { to = "julien-pras", type = "member", note = "member (…–…)" },
+  { to = "elliott-smith", type = "similar", proximity = 3, note = "Fragile, melodic songwriting in English, sung softly over intricate guitars." },
+  { to = "grandaddy", type = "similar", proximity = 3, note = "Melancholy indie pop with home-made textures and a gentle high voice." },
+  { to = "pavement", type = "influence", proximity = 3, note = "The 1990s American indie rock the Bordeaux band grew out of." },
 ]

@@ -13,3 +13,9 @@ tops = [
   "Caballeros del Plan G (Extended)",
   "Para Mi",
 ]
+
+links = [
+  { to = "control-machete", type = "scene", proximity = 4, note = "Mexican rap of the late 1990s, the generation that put hip hop in Spanish on Mexico's map." },
+  { to = "molotov", type = "scene", proximity = 3, note = "Mexican bands of the same years mixing rap and rock in Spanish." },
+  { to = "akwid", type = "similar", proximity = 3, note = "Spanish-language rap with Mexican roots, from the same era." },
+]
