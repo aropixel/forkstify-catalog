@@ -3,19 +3,22 @@ name = "Concrete Knives"
 mbid = "75296680-d93b-43ea-b8ac-8695262e4b1d"
 spotify = "0ALQtLtJS7lWxd4NQ3pGM2"
 
-tags = ["fr"]
+tags = ["indie-pop", "indie-rock", "dance-punk", "fr"]
 
 tops = [
   "Brand New Start",
-  "Time for Disco",
   "Greyhound Racing",
-  "Wallpaper",
-  "On the Pavement",
+  "Wall Paper",
+  "Happy Mondays",
+  "Bornholmer",
+  "Africanize",
+  "Roller Boogie",
+  "The Lights",
+  "Our Hearts",
+  "Gold Digger",
 ]
 
 links = [
-  { to = "sarah-w-papsun", type = "audience" },
-  { to = "naive-new-beaters", type = "audience" },
-  { to = "django-django", type = "audience" },
-  { to = "the-rapture", type = "audience" },
+  { to = "pony-pony-run-run", type = "scene", proximity = 3, note = "French band singing danceable indie pop in English in the same years." },
+  { to = "the-d", type = "similar", proximity = 3, note = "French indie pop in English, playful, with a female lead singer." },
 ]

@@ -6,19 +6,25 @@ begin = "1963"
 end = "2022"
 origin = "Monessen"
 
-tags = ["hip-hop", "west-coast-hip-hop", "gangsta-rap", "conscious-hip-hop", "us"]
+tags = ["west-coast-hip-hop", "gangsta-rap", "g-funk", "pop-rap", "us"]
 
 tops = [
-  "Gangsta's Paradise",
-  "Gangsta's Paradise (Rap Edition)",
-  "C U When U Get There (feat. 40 thevz)",
-  "Too Hot",
+  "Gangsta’s Paradise",
   "Fantastic Voyage",
+  "Sumpin’ New",
+  "C U When U Get There",
+  "Too Hot",
+  "I Remember",
+  "Mama, I'm in Love Wit a Gangsta",
+  "Ooh La La",
+  "County Line",
+  "It Takes a Thief",
 ]
 
 links = [
-  { to = "2pac", type = "similar" },
-  { to = "snoop-dogg", type = "similar" },
-  { to = "bone-thugs-n-harmony", type = "audience" },
-  { to = "the-notorious-b-i-g", type = "audience" },
+  { to = "warren-g", type = "similar", proximity = 4, note = "Smooth, radio-friendly 90s G-funk." },
+  { to = "dj-quik", type = "scene", proximity = 4, note = "South-LA West Coast hip hop of the same era." },
+  { to = "ice-cube", type = "scene", proximity = 3, note = "A pillar of the LA gangsta rap scene in the 90s." },
+  { to = "snoop-dogg", type = "similar", proximity = 3, note = "Funk-sampling 90s West Coast hip hop that crossed over to pop." },
+  { to = "skee-lo", type = "similar", proximity = 3, note = "Mid-90s LA rap pop hits with a light, funky touch." },
 ]

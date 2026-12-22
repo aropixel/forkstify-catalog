@@ -5,7 +5,7 @@ spotify = "5BiMbLBGVfPD3SG12obiNj"
 begin = "1992"
 origin = "Honolulu"
 
-tags = ["indie-rock", "alternative-rock", "slowcore", "us", "90s"]
+tags = ["slowcore", "noise-rock", "indie-rock", "post-hardcore", "us", "90s"]
 
 tops = [
   "You Are the Sunshine of My Life",
@@ -16,8 +16,9 @@ tops = [
 ]
 
 links = [
-  { to = "sonic-youth", type = "similar" },
-  { to = "girls-against-boys", type = "audience" },
-  { to = "the-breeders", type = "audience" },
-  { to = "sebadoh", type = "similar" },
+  { to = "unwound", type = "similar", proximity = 4, note = "Tense, noisy 90s post-hardcore with the same brooding guitars." },
+  { to = "codeine", type = "similar", proximity = 4, note = "Slow, heavy, melancholic slowcore with sudden swells." },
+  { to = "slint", type = "influence", proximity = 3, note = "The quiet-loud, hushed-vocal blueprint behind Chokebore's sound." },
+  { to = "hum", type = "similar", proximity = 3, note = "90s alternative rock built on dense, melancholic guitar walls." },
+  { to = "nirvana", type = "scene", proximity = 3, note = "Chokebore toured with them in the early 90s and shared their noisy melodic rock." },
 ]

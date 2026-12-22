@@ -5,20 +5,26 @@ spotify = "628gUkswCfCS1hIOOHmIpK"
 begin = "1996"
 origin = "Nuevo León"
 
-tags = ["hip-hop", "mx", "90s"]
+tags = ["hip-hop", "avanzada", "hardcore-hip-hop", "rap-rock", "mx", "90s"]
 
 tops = [
-  "Cumbia Sobre El Rio",
-  "Comprendes, Mendes?",
-  "Si Señor",
+  "¿Comprendes Mendes?",
+  "Sí señor",
+  "Andamos armados",
+  "Danzón",
+  "Humanos mexicanos",
+  "Cheve",
+  "Así son mis días",
+  "Bien, bien",
   "Presente",
-  "Ileso",
+  "Grin-gosano",
 ]
 
 links = [
-  { to = "kinto-sol", type = "audience" },
-  { to = "caballeros-del-plan-g", type = "audience" },
-  { to = "akwid", type = "similar" },
-  { to = "dyablo", type = "audience" },
-  { to = "molotov", type = "scene" },
+  { to = "plastilina-mosh", type = "scene", proximity = 4, note = "Monterrey's late-90s Avanzada regia scene." },
+  { to = "molotov", type = "similar", proximity = 4, note = "Aggressive, bilingual Mexican rap-rock of the same era." },
+  { to = "cartel-de-santa", type = "similar", proximity = 4, note = "Hard-hitting Mexican hip hop from Monterrey that followed them." },
+  { to = "cypress-hill", type = "influence", proximity = 4, note = "Heavy, dark beats and Latino rap that shaped their sound." },
+  { to = "kinky", type = "scene", proximity = 3, note = "Another Monterrey Avanzada act mixing Mexican roots with urban music." },
+  { to = "cafe-tacvba", type = "scene", proximity = 3, note = "A mainstay of 90s rock en español with the same blend of Mexican identity." },
 ]
