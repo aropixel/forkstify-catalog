@@ -6,20 +6,29 @@ begin = "1943"
 end = "2001"
 origin = "Liverpool"
 
-tags = ["rock", "electronic", "experimental", "folk", "uk"]
+tags = ["rock", "pop-rock", "folk-rock", "raga-rock", "uk"]
 
 tops = [
   "My Sweet Lord",
-  "Got My Mind Set on You",
-  "While My Guitar Gently Weeps",
-  "Isn't It A Pity",
   "What Is Life",
+  "Give Me Love (Give Me Peace on Earth)",
+  "All Things Must Pass",
+  "Isn’t It a Pity",
+  "Got My Mind Set on You",
+  "All Those Years Ago",
+  "Beware of Darkness",
+  "Blow Away",
+  "When We Was Fab",
 ]
 
 links = [
   { to = "the-beatles", type = "member", note = "member (1960–1970)" },
-  { to = "paul-mccartney", type = "similar" },
-  { to = "john-lennon", type = "similar" },
-  { to = "fleetwood-mac", type = "audience" },
-  { to = "wings", type = "similar" },
+  { to = "jeff-lynne", type = "similar", proximity = 5, note = "Produced Cloud Nine and Brainwashed and shaped Harrison's late sound." },
+  { to = "john-lennon", type = "similar", proximity = 4, note = "Former Beatle whose solo work ran alongside Harrison's in the 1970s." },
+  { to = "tom-petty", type = "similar", proximity = 4, note = "Jangly, melodic rock close to Harrison's late-1980s records." },
+  { to = "bob-dylan", type = "influence", proximity = 4, note = "Close friend whose songwriting shaped All Things Must Pass." },
+  { to = "eric-clapton", type = "similar", proximity = 4, note = "Close friend and guitarist who played on his records; the same British rock world." },
+  { to = "ravi-shankar", type = "influence", proximity = 4, note = "Taught him the sitar and drew him to Indian classical music." },
+  { to = "badfinger", type = "scene", proximity = 3, note = "Apple Records band that played on his early-1970s albums and at the Concert for Bangladesh." },
+  { to = "billy-preston", type = "scene", proximity = 3, note = "Apple labelmate whose gospel-soul keyboards feature on his early solo records." },
 ]

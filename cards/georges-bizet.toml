@@ -6,7 +6,7 @@ begin = "1838"
 end = "1875"
 origin = "Paris"
 
-tags = ["classical", "opera", "romantic-classical", "orchestral", "fr"]
+tags = ["opera", "romantic-classical", "opera-comique", "fr"]
 
 tops = [
   "L'Arlésienne Suite No. 2 (Arr. Guiraud) : Bizet: L'Arlésienne Suite No. 2 (Arr. Guiraud): IV. Farandole",
@@ -14,4 +14,12 @@ tops = [
   "That's Love for You (After the Masquerade) [After G. Bizet \"Carmen\"]",
   "Carmen : Bizet: Carmen: Prelude. Allegro giocoso",
   "Carmen, Act II : Bizet: Carmen, Act II: Toreador's Song. Votre toast, je peux vous le rendre",
+]
+
+links = [
+  { to = "charles-gounod", type = "influence", proximity = 4, note = "Mentor whose lyrical French opera style shaped the young Bizet." },
+  { to = "jules-massenet", type = "similar", proximity = 4, note = "His near-contemporary and a fellow master of late-19th-century French opera." },
+  { to = "camille-saint-saens", type = "scene", proximity = 4, note = "Friend and fellow figure of the Paris musical scene of the 1860s and 1870s." },
+  { to = "leo-delibes", type = "similar", proximity = 3, note = "Colourful, exotic-tinged French stage music from the same era." },
+  { to = "jacques-offenbach", type = "scene", proximity = 3, note = "Leading figure of the Paris opéra-comique world, whose operetta contest Bizet won." },
 ]

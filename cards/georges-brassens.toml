@@ -6,18 +6,28 @@ begin = "1921"
 end = "1981"
 origin = "Sète"
 
-tags = ["chanson-francaise", "chanson-a-texte", "poetry", "singer-songwriter", "fr"]
+tags = ["chanson-a-texte", "chanson-francaise", "fr"]
 
 tops = [
-  "Les copains d'abord",
-  "Les passantes",
-  "L'orage",
-  "Supplique pour être enterré à la plage de Sète",
   "La Mauvaise Réputation",
+  "Les Copains d’abord",
+  "Le Gorille",
+  "Les Amoureux des bancs publics",
+  "Chanson pour l’Auvergnat",
+  "Il n’y a pas d’amour heureux",
+  "Supplique pour être enterré à la plage de Sète",
+  "La Mauvaise Herbe",
+  "Les Passantes",
+  "Le Parapluie",
 ]
 
 links = [
-  { to = "jacques-brel", type = "similar" },
-  { to = "georges-moustaki", type = "audience" },
-  { to = "serge-gainsbourg", type = "similar" },
+  { to = "jacques-brel", type = "scene", proximity = 5, note = "One of the three great poet-singers of 1950s–60s French chanson, alongside Brassens." },
+  { to = "leo-ferre", type = "scene", proximity = 5, note = "The third great poet-singer of the same era, also anarchist-leaning." },
+  { to = "georges-moustaki", type = "influence", proximity = 4, note = "Took the name Georges in his honour and followed his guitar-and-words chanson." },
+  { to = "maxime-le-forestier", type = "influence", proximity = 4, note = "A direct heir who recorded Brassens's complete songbook." },
+  { to = "boris-vian", type = "scene", proximity = 3, note = "Satirical Left Bank songwriter of the same 1950s Paris scene." },
+  { to = "renaud", type = "influence", proximity = 3, note = "Took up his irreverent, slang-filled storytelling." },
+  { to = "fabrizio-de-andre", type = "influence", proximity = 4, note = "Italian cantautore who translated Brassens and modelled his songwriting on him." },
+  { to = "charles-trenet", type = "influence", proximity = 3, note = "Brassens's youthful idol, from Sète's neighbouring Languedoc." },
 ]
