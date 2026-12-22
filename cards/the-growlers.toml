@@ -5,16 +5,25 @@ spotify = "2RhgnQNC74QoBlaUvT4MEe"
 begin = "2006"
 origin = "Dana Point"
 
-tags = ["garage-rock", "surf-rock", "psychedelic-rock", "us", "2000s"]
+tags = ["garage-rock", "psychedelic-rock", "surf-rock", "indie-rock", "us", "2000s"]
 
 tops = [
-  "Dope on a Rope",
-  "Night Ride",
   "Going Gets Tough",
-  "Orgasm of Death",
-  "Black Memories",
+  "One Million Lovers",
+  "Someday",
+  "Love Test",
+  "Night Ride",
+  "City Club",
+  "Chinese Fountain",
+  "Big Toe",
+  "Naked Kids",
+  "Monotonia",
 ]
 
 links = [
-  { to = "the-strokes", type = "audience" },
+  { to = "allah-las", type = "similar", proximity = 5, note = "Both play laid-back Southern California surf and psych garage rock." },
+  { to = "mac-demarco", type = "similar", proximity = 4, note = "Both make loose, woozy, slacker guitar pop." },
+  { to = "together-pangea", type = "scene", proximity = 3, note = "Both are part of the same 2010s Southern California garage scene." },
+  { to = "black-lips", type = "similar", proximity = 4, note = "Both play ramshackle, country-tinged garage rock." },
+  { to = "the-strokes", type = "influence", proximity = 3, note = "Julian Casablancas produced City Club and put it out on his Cult label." },
 ]
