@@ -5,12 +5,25 @@ spotify = "6xrCU6zdcSTsG2hLrojpmI"
 begin = "1978"
 origin = "Gothenburg"
 
-tags = ["folk", "singer-songwriter", "folk-rock", "indie-folk", "se"]
+tags = ["indie-folk", "singer-songwriter", "contemporary-folk", "se"]
 
 tops = [
-  "Let It Carry You (Brandt Brauer Frick Remix)",
-  "Heartbeats (Logic1000 Rework)",
-  "Broken Arrows (Portico Quartet Rework)",
-  "Futures (Carl Craig Remix)",
-  "Analog Sex",
+  "Heartbeats",
+  "Crosses",
+  "Hand on Your Heart",
+  "Teardrop",
+  "Down the Line",
+  "Killing for Love",
+  "Stay Alive (From “The Secret Life of Walter Mitty” Soundtrack)",
+  "Every Age",
+  "El invento",
+  "Leaf Off / The Cave",
+]
+
+links = [
+  { to = "nick-drake", type = "influence", proximity = 4, note = "Hushed fingerpicked guitar and intimate voice that González's style follows." },
+  { to = "iron-and-wine", type = "similar", proximity = 4, note = "Whispered vocals over delicate acoustic guitar." },
+  { to = "the-tallest-man-on-earth", type = "scene", proximity = 4, note = "Swedish acoustic singer-songwriter of the same generation." },
+  { to = "damien-rice", type = "similar", proximity = 3, note = "Intimate acoustic singer-songwriter of the same years." },
+  { to = "bon-iver", type = "similar", proximity = 3, note = "Soft, introspective indie folk." },
 ]

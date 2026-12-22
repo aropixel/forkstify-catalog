@@ -5,19 +5,16 @@ spotify = "5AqhBC5pt6b0WVpUAII1Ro"
 begin = "1995"
 origin = "Isère"
 
-tags = []
+tags = ["pop-rap", "comedy-hip-hop"]
 
 tops = [
-  "Clash Assassins",
-  "Do the Most",
+  "Pipi Dans La Baignoire",
+  "Bye Bye",
+  "Baguette",
   "Millionaire",
-  "Confinés",
-  "Wow Wow Wow",
+  "Haut de gamme",
 ]
 
 links = [
-  { to = "squeezie", type = "audience" },
-  { to = "mastu", type = "audience" },
-  { to = "bigflo-and-oli", type = "audience" },
-  { to = "amixem", type = "audience" },
+  { to = "mister-v", type = "similar", proximity = 4, note = "French YouTuber turned rapper, also making tongue-in-cheek rap songs." },
 ]
