@@ -5,17 +5,27 @@ spotify = "56Q6weEROZ1RsVrTak8Bm7"
 begin = "1989"
 origin = "Marseille"
 
-tags = ["hip-hop", "fr", "80s"]
+tags = ["hip-hop", "conscious-hip-hop", "boom-bap", "fr", "80s"]
 
 tops = [
-  "Petit frère",
-  "Je danse le Mia",
-  "L'empire du côté obscur",
+  "Je danse le mia",
+  "L’Empire du côté obscur",
+  "Petit Frère",
+  "Demain, c’est loin",
   "Nés sous la même étoile",
-  "Demain, c'est loin",
+  "L’École du micro d’argent",
+  "Planète Mars",
+  "Le Feu",
+  "La Saga",
+  "Une femme seule",
 ]
 
 links = [
   { to = "akhenaton", type = "member" },
-  { to = "joeystarr", type = "similar" },
+  { to = "supreme-ntm", type = "similar", proximity = 5, note = "The other founding giant of 1990s French rap, from Paris rather than Marseille." },
+  { to = "fonky-family", type = "scene", proximity = 5, note = "Marseille crew close to IAM, part of the same 1990s Marseille rap scene." },
+  { to = "psy-4-de-la-rime", type = "scene", proximity = 4, note = "Marseille rap group that followed in IAM's footsteps." },
+  { to = "mc-solaar", type = "similar", proximity = 4, note = "Lyrical, jazz-tinged French rap from the same golden era." },
+  { to = "assassin", type = "similar", proximity = 4, note = "Politically conscious French rap of the early 1990s." },
+  { to = "public-enemy", type = "influence", proximity = 4, note = "A major influence on IAM's conscious, sample-heavy early sound." },
 ]

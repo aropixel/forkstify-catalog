@@ -5,17 +5,26 @@ spotify = "6ASri4ePR7RlsvIQgWPJpS"
 begin = "1998"
 origin = "Arecibo"
 
-tags = ["emo-rap", "hip-hop", "pop-rap", "trap", "us"]
+tags = ["emo-rap", "pop-rap", "trap", "pop-punk", "us"]
 
 tops = [
-  "Mood (feat. iann dior)",
-  "Mood (Remix)",
-  "emotions",
-  "gone girl (feat. Trippie Redd)",
-  "shots in the dark",
+  "Mood",
+  "gone girl",
+  "Strings",
+  "Sick and Tired",
+  "Prospect",
+  "Emotions",
+  "Molly",
+  "V12",
+  "Heat Waves",
+  "Romance361",
 ]
 
 links = [
-  { to = "24kgoldn", type = "similar" },
-  { to = "juice-wrld", type = "similar" },
+  { to = "24kgoldn", type = "similar", proximity = 4, note = "Melodic pop-rap peer and partner on the hit \"Mood\"." },
+  { to = "juice-wrld", type = "similar", proximity = 4, note = "Melodic, heartbroken emo rap of the same wave." },
+  { to = "trippie-redd", type = "similar", proximity = 4, note = "Sung, emo-tinged trap from the same SoundCloud generation." },
+  { to = "the-kid-laroi", type = "similar", proximity = 4, note = "Pop-leaning emo rap with sung hooks." },
+  { to = "machine-gun-kelly", type = "similar", proximity = 3, note = "Shared the pop-punk turn and teamed up with him on \"Sick and Tired\"." },
+  { to = "lil-peep", type = "influence", proximity = 3, note = "Pioneered the emo rap style iann dior works in." },
 ]
