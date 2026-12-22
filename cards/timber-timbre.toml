@@ -5,19 +5,24 @@ spotify = "7HeVXdOdMhLslVputGTZFQ"
 begin = "2005"
 origin = "Toronto"
 
-tags = ["ca", "2000s"]
+tags = ["indie-folk", "gothic-country", "chamber-pop", "ca", "2000s"]
 
 tops = [
-  "Black Water",
   "Demon Host",
-  "Run from Me",
-  "Hot Dreams",
   "Magic Arrow",
+  "Black Water",
+  "Creep On Creepin’ On",
+  "Hot Dreams",
+  "Lay Down in the Tall Grass",
+  "Trouble Comes Knocking",
+  "Woman",
+  "Run From Me",
+  "Sincerely, Future Pollution",
 ]
 
 links = [
-  { to = "cat-power", type = "audience" },
-  { to = "tindersticks", type = "audience" },
-  { to = "devendra-banhart", type = "audience" },
-  { to = "beirut", type = "audience" },
+  { to = "nick-cave-and-the-bad-seeds", type = "similar", proximity = 4, note = "Brooding baritone songs full of noir menace and gothic Americana." },
+  { to = "angelo-badalamenti", type = "influence", proximity = 4, note = "Lynchian, reverb-soaked dread runs through Timber Timbre's sound." },
+  { to = "leonard-cohen", type = "influence", proximity = 3, note = "Low-voiced, slow, dark Canadian songwriting." },
+  { to = "tindersticks", type = "similar", proximity = 3, note = "Crooned, cinematic, nocturnal chamber songs." },
 ]

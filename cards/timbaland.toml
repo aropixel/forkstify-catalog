@@ -5,19 +5,25 @@ spotify = "5Y5TRrQiqgUO4S36tzjIRZ"
 begin = "1972"
 origin = "Norfolk"
 
-tags = ["contemporary-r-and-b", "dance-pop", "hip-hop", "electropop", "us"]
+tags = ["hip-hop", "contemporary-r-and-b", "pop-rap", "dance-pop", "us"]
 
 tops = [
   "The Way I Are",
-  "Apologize (\"Shock Value\" Version)",
-  "Give It To Me",
-  "Give It To Me 2025",
-  "If We Ever Meet Again (Featuring Katy Perry)",
+  "Give It to Me",
+  "Apologize",
+  "Ayo Technology",
+  "Morning After Dark",
+  "Scream",
+  "Carry Out",
+  "If We Ever Meet Again",
+  "Cop That Shit",
+  "Here We Come",
 ]
 
 links = [
-  { to = "missy-elliott", type = "similar" },
-  { to = "akon", type = "audience" },
-  { to = "fabolous", type = "audience" },
-  { to = "justin-timberlake", type = "similar" },
+  { to = "missy-elliott", type = "scene", proximity = 5, note = "Virginia partner whose records Timbaland produced; the two built one futuristic sound together." },
+  { to = "the-neptunes", type = "similar", proximity = 5, note = "The other Virginia production team that redrew hip hop and R&B in the late '90s and 2000s." },
+  { to = "danja", type = "similar", proximity = 4, note = "His protégé and co-producer on Shock Value and the Timberlake and Furtado hits." },
+  { to = "swizz-beatz", type = "similar", proximity = 4, note = "Fellow star producer-artist of the same era, with synth-heavy, rhythm-first beats." },
+  { to = "aaliyah", type = "influence", proximity = 3, note = "Her records were the showcase for his stuttering, syncopated production." },
 ]

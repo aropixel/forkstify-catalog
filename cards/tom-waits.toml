@@ -5,19 +5,26 @@ spotify = "7x83XhcMbOTl1UdYsPTuZM"
 begin = "1949"
 origin = "Pomona"
 
-tags = ["folk", "blues-rock", "experimental", "blues", "us"]
+tags = ["singer-songwriter", "experimental-rock", "blues", "cabaret", "us"]
 
 tops = [
-  "Boots on the Ground",
-  "Ol' 55",
-  "I Hope That I Don't Fall In Love With You",
+  "Tom Traubert's Blues (Four Sheets to the Wind in Copenhagen)",
+  "Downtown Train",
+  "Jersey Girl",
+  "Ol’ ’55",
   "Hold On",
-  "Blue Valentines",
+  "Rain Dogs",
+  "Time",
+  "Martha",
+  "Way Down in the Hole",
+  "Clap Hands",
 ]
 
 links = [
-  { to = "bob-dylan", type = "similar" },
-  { to = "leonard-cohen", type = "similar" },
-  { to = "lou-reed", type = "audience" },
-  { to = "nick-cave-and-the-bad-seeds", type = "audience" },
+  { to = "captain-beefheart", type = "influence", proximity = 4, note = "His junkyard blues and growl shaped Waits's turn on Swordfishtrombones." },
+  { to = "kurt-weill", type = "influence", proximity = 4, note = "Weimar cabaret theatre echoes through Rain Dogs, Franks Wild Years and The Black Rider." },
+  { to = "nick-cave-and-the-bad-seeds", type = "similar", proximity = 4, note = "Gravel-voiced, gothic storytelling built on blues and cabaret." },
+  { to = "howlin-wolf", type = "influence", proximity = 3, note = "A raw blues howl behind Waits's later voice." },
+  { to = "randy-newman", type = "scene", proximity = 3, note = "1970s Los Angeles piano songwriters writing character songs." },
+  { to = "leonard-cohen", type = "similar", proximity = 3, note = "Poet-songwriters with a dark, worn, theatrical presence." },
 ]
