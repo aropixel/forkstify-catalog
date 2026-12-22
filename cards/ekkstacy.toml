@@ -5,19 +5,22 @@ spotify = "0ynzbXwyCzxicMKHBoOkSH"
 begin = "2002"
 origin = "Vancouver"
 
-tags = ["indie-pop", "indie-rock", "new-wave", "ca"]
+tags = ["post-punk", "dark-wave", "bedroom-pop", "coldwave", "ca"]
 
 tops = [
   "i walk this earth all by myself",
-  "alright (feat. The Kid LAROI)",
-  "im so happy",
-  "Bloody Eyes",
+  "i want to die in your arms",
+  "I Gave You Everything",
+  "wish i was dead",
   "i just want to hide my face",
+  "seventeen",
+  "then i met her",
+  "f*ck everything! - Spotify Singles",
 ]
 
 links = [
-  { to = "eyedress", type = "similar" },
-  { to = "acid-ghost", type = "audience" },
-  { to = "yot-club", type = "audience" },
-  { to = "surf-curse", type = "audience" },
+  { to = "molchat-doma", type = "similar", proximity = 4, note = "Gloomy post-punk revival built on drum machines that found the same young online audience." },
+  { to = "drab-majesty", type = "similar", proximity = 3, note = "Modern dark wave with reverb-heavy guitars." },
+  { to = "the-cure", type = "influence", proximity = 4, note = "His melancholic guitar post-punk comes straight from their gothic sound." },
+  { to = "joy-division", type = "influence", proximity = 3, note = "A bleak, minimal post-punk template his early songs echo." },
 ]

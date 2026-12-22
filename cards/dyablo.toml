@@ -2,7 +2,7 @@ format = 1
 name = "Dyablo"
 mbid = "35844999-6006-48d0-a414-22e9940ee2ec"
 
-tags = []
+tags = ["chicano-rap", "gangsta-rap"]
 
 tops = [
   "El Imperio",
@@ -13,8 +13,5 @@ tops = [
 ]
 
 links = [
-  { to = "akwid", type = "audience" },
-  { to = "jae-p", type = "audience" },
-  { to = "kinto-sol", type = "audience" },
-  { to = "kartel-de-las-calles", type = "audience" },
+  { to = "lil-rob", type = "scene", proximity = 3, note = "Fellow San Diego Chicano rapper from the same era." },
 ]

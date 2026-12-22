@@ -5,20 +5,26 @@ spotify = "3zunDAtRDg7kflREzWAhxl"
 begin = "1995"
 origin = "Los Feliz"
 
-tags = ["alternative-rock", "indie-rock", "indie-pop", "indie-folk", "us", "90s"]
+tags = ["indie-rock", "alternative-rock", "singer-songwriter", "lo-fi", "us", "90s"]
 
 tops = [
-  "That Look You Give That Guy",
-  "Novocaine For The Soul",
-  "Congratulations To Me",
-  "The Deconstruction",
-  "Not Ready Yet",
+  "Novocaine for the Soul",
+  "Susan’s House",
+  "My Beloved Monster",
+  "Last Stop: This Town",
+  "Mr. E’s Beautiful Blues",
+  "Fresh Feeling",
+  "Hey Man (Now You’re Really Living)",
+  "Souljacker, Part I",
+  "Flyswatter",
+  "Beautiful Freak",
 ]
 
 links = [
-  { to = "beck", type = "similar" },
-  { to = "the-kills", type = "similar" },
-  { to = "deus", type = "audience" },
-  { to = "the-dandy-warhols", type = "similar" },
   { to = "cake", type = "scene", note = "Wry, deadpan mid-90s California alt-rock with quirky arrangements and dry humour." },
+  { to = "beck", type = "scene", proximity = 4, note = "Mid-1990s Los Angeles alternative rock built on samples and lo-fi production." },
+  { to = "sparklehorse", type = "similar", proximity = 4, note = "Fragile, melancholic indie rock with lo-fi textures." },
+  { to = "grandaddy", type = "similar", proximity = 4, note = "Wistful, quirky American indie rock with home-made production." },
+  { to = "elliott-smith", type = "similar", proximity = 3, note = "Dark, intimate songwriting about loss and depression." },
+  { to = "tom-waits", type = "influence", proximity = 3, note = "Ragged blues textures and outsider storytelling that E draws on." },
 ]

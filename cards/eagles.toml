@@ -5,19 +5,28 @@ spotify = "0ECwFtbIWEVNwjlrfc6xoL"
 begin = "1971"
 origin = "Los Angeles"
 
-tags = ["rock", "country-rock", "classic-rock", "folk-rock", "us", "70s"]
+tags = ["country-rock", "soft-rock", "rock", "folk-rock", "us", "70s"]
 
 tops = [
   "Hotel California",
-  "Hotel California (Live On MTV, 1994)",
-  "New Kid in Town",
   "Take It Easy",
+  "Desperado",
+  "Lyin’ Eyes",
+  "Life in the Fast Lane",
+  "Take It to the Limit",
+  "Peaceful Easy Feeling",
   "One of These Nights",
+  "Witchy Woman",
+  "New Kid in Town",
 ]
 
 links = [
-  { to = "bruce-springsteen", type = "audience" },
-  { to = "paul-mccartney", type = "similar" },
-  { to = "elton-john", type = "audience" },
-  { to = "eric-clapton", type = "similar" },
+  { to = "jackson-browne", type = "scene", proximity = 5, note = "Laurel Canyon singer-songwriter who co-wrote Take It Easy with Glenn Frey." },
+  { to = "linda-ronstadt", type = "scene", proximity = 4, note = "Frey, Henley, Meisner and Leadon first played together as her backing band." },
+  { to = "poco", type = "similar", proximity = 4, note = "Pioneering Los Angeles country rock band that shared bassists Meisner and Schmit with the Eagles." },
+  { to = "the-flying-burrito-brothers", type = "influence", proximity = 4, note = "Pioneers of the country rock sound, with Bernie Leadon in their lineup." },
+  { to = "crosby-stills-nash-and-young", type = "influence", proximity = 4, note = "Their California harmonies shaped the Eagles' vocal sound." },
+  { to = "fleetwood-mac", type = "similar", proximity = 3, note = "Polished 1970s California soft rock at the same commercial peak." },
+  { to = "the-doobie-brothers", type = "similar", proximity = 3, note = "1970s American AOR with country and soft rock leanings." },
+  { to = "america", type = "similar", proximity = 3, note = "Harmony-led 1970s folk/soft rock in the same vein." },
 ]
