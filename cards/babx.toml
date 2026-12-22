@@ -4,19 +4,25 @@ mbid = "dd1aa91a-4328-42f6-acdb-9d86dd4b2762"
 spotify = "7MCsMOkbdDHqJ4WAGuXdDZ"
 begin = "1981"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "art-pop", "singer-songwriter", "chamber-pop", "fr"]
 
 tops = [
-  "Omaya, Pt. 3",
-  "Gaston Miron",
-  "Je ne t'ai jamais aimé (feat. Camélia Jordana)",
-  "Naomi aime",
-  "Trilogie Omaya (feat. Archie Shepp)",
+  "Crack Mania",
+  "Cristal Ballroom",
+  "Suzanne aux yeux noirs",
+  "Tchador Woman",
+  "Je ne t'ai jamais aimée",
+  "Despote Paranoïa",
+  "Bons baisers d'Islamabad",
+  "Omaya Part. I & II",
+  "Helsinki",
+  "Silicone Baby",
 ]
 
 links = [
-  { to = "arthur-h", type = "audience" },
-  { to = "mathieu-boogaerts", type = "audience" },
-  { to = "bertrand-belin", type = "audience" },
-  { to = "l-raphaele-lannadere", type = "audience" },
+  { to = "alain-bashung", type = "influence", proximity = 4, note = "Dark, literary and adventurous French rock-chanson." },
+  { to = "arthur-h", type = "similar", proximity = 4, note = "Poetic, piano-led and theatrical chanson." },
+  { to = "bertrand-belin", type = "scene", proximity = 3, note = "Same generation of French art-minded singer-songwriters." },
+  { to = "albin-de-la-simone", type = "scene", proximity = 3, note = "Piano-based new chanson from the same Paris scene." },
+  { to = "claude-nougaro", type = "influence", proximity = 4, note = "Jazz-tinged poetic chanson, which Babx paid tribute to with a whole album." },
 ]
