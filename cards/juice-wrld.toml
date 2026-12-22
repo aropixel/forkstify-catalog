@@ -6,19 +6,27 @@ begin = "1998"
 end = "2019"
 origin = "Chicago"
 
-tags = ["hip-hop", "emo-rap", "alternative-hip-hop", "chicago-drill", "us"]
+tags = ["emo-rap", "cloud-rap", "trap", "pop-rap", "us"]
 
 tops = [
   "Lucid Dreams",
-  "Hate Me",
-  "Hide",
-  "All Girls Are The Same",
+  "ALL GIRLS ARE THE SAME",
+  "Robbery",
+  "Wishing Well",
+  "legends :(",
   "Come & Go",
+  "Righteous",
+  "Bandit",
+  "Lean Wit Me",
+  "Armed and Dangerous",
 ]
 
 links = [
-  { to = "future", type = "audience" },
-  { to = "iann-dior", type = "similar" },
-  { to = "xxxtentacion", type = "similar" },
-  { to = "kodak-black", type = "similar" },
+  { to = "lil-peep", type = "similar", proximity = 5, note = "A melodic emo rap blending pop-punk heartbreak with trap beats." },
+  { to = "xxxtentacion", type = "similar", proximity = 5, note = "Emotional, genre-blurring SoundCloud-era rap built around depression and heartbreak." },
+  { to = "the-kid-laroi", type = "influence", proximity = 5, note = "Juice WRLD mentored him, and his melodic emo-rap style follows directly from Juice WRLD's." },
+  { to = "trippie-redd", type = "similar", proximity = 4, note = "A rock-tinged melodic trap with sung, emotional hooks." },
+  { to = "lil-uzi-vert", type = "similar", proximity = 4, note = "A melodic, emo-leaning trap from the same late-2010s wave." },
+  { to = "iann-dior", type = "similar", proximity = 3, note = "Pop-punk-flavoured emo rap that followed in his wake." },
+  { to = "fall-out-boy", type = "influence", proximity = 3, note = "Juice WRLD often named the pop-punk and emo bands of the 2000s as formative." },
 ]

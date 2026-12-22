@@ -3,7 +3,7 @@ name = "Julien Gasc"
 mbid = "8781611b-4bbf-4ef0-8181-3663ca53b736"
 spotify = "1VQPM2XaDscQzlpyERfpPB"
 
-tags = ["fr"]
+tags = ["art-pop", "chanson-francaise", "psychedelic-pop", "baroque-pop", "fr"]
 
 tops = [
   "Sleep Too Long",
@@ -14,8 +14,8 @@ tops = [
 ]
 
 links = [
-  { to = "forever-pavot", type = "audience" },
-  { to = "institut", type = "audience" },
-  { to = "francois-and-the-atlas-mountains", type = "audience" },
-  { to = "halo-maud", type = "audience" },
+  { to = "laetitia-sadier", type = "similar", proximity = 4, note = "A cerebral, retro-futurist French art pop in the Stereolab lineage." },
+  { to = "bertrand-burgalat", type = "similar", proximity = 3, note = "A sophisticated, 1970s-tinged French pop with lush arrangements." },
+  { to = "halo-maud", type = "scene", proximity = 3, note = "Part of the same Parisian psychedelic art-pop circle of the 2010s." },
+  { to = "forever-pavot", type = "scene", proximity = 3, note = "A 2010s French psych pop with baroque, vintage arrangements." },
 ]
