@@ -5,16 +5,23 @@ begin = "1998"
 end = "2005"
 origin = "Memphis"
 
-tags = ["garage-punk", "us", "90s"]
+tags = ["garage-punk", "punk-blues", "garage-rock", "us", "90s"]
 
 tops = [
-  "Blew My Mind",
-  "Not Your Man",
-  "Down in Flames",
+  "Teenage Hate",
+  "Fashion Victim",
+  "Not Good Enough For You",
+  "Bummer Bitch",
+  "I'm So Gone",
+  "Your So Lewd",
+  "Puke On You",
   "You Ain't No Fun No Mo",
-  "Get the Fuck Outta My Home",
 ]
 
 links = [
   { to = "jay-reatard", type = "member" },
+  { to = "oblivians", type = "scene", proximity = 5, note = "Both were key bands of the lo-fi Memphis garage-punk scene around Goner Records." },
+  { to = "the-gories", type = "influence", proximity = 4, note = "Their primitive, drummer-plus-guitars garage trash was a model for the Reatards." },
+  { to = "the-rip-offs", type = "similar", proximity = 3, note = "Snotty, fast, lo-fi 1990s garage punk of the same kind." },
+  { to = "the-spits", type = "similar", proximity = 3, note = "Crude, fuzzed-out punk from the same underground garage circuit." },
 ]
