@@ -5,19 +5,26 @@ spotify = "2EeUsNnv2BcVIGhBZ5SV8z"
 begin = "1993"
 origin = "London"
 
-tags = ["drum-and-bass", "electronic", "uk", "90s"]
+tags = ["drum-and-bass", "dub", "ragga-jungle", "rap-rock", "uk", "90s"]
 
 tops = [
-  "Jericho",
-  "1000 Mirrors",
-  "PKNB",
+  "Naxalite",
+  "Free Satpal Ram",
+  "Rebel Warrior",
+  "Buzzin'",
+  "Real Great Britain",
   "Fortress Europe",
-  "Witness",
+  "Flyover",
+  "Assassin",
+  "1000 Mirrors",
+  "Taa Deem",
 ]
 
 links = [
-  { to = "le-peuple-de-l-herbe", type = "audience" },
-  { to = "chinese-man", type = "audience" },
-  { to = "dub-pistols", type = "audience" },
-  { to = "zenzile", type = "audience" },
+  { to = "fun-da-mental", type = "scene", proximity = 4, note = "Politically charged British Asian fusion of hip hop and South Asian sounds." },
+  { to = "transglobal-underground", type = "scene", proximity = 4, note = "London dub and global-beat fusion of the 1990s." },
+  { to = "talvin-singh", type = "scene", proximity = 3, note = "Asian Underground pioneer mixing tabla with drum and bass." },
+  { to = "state-of-bengal", type = "scene", proximity = 3, note = "Asian Underground blend of Bengali sounds and breakbeats." },
+  { to = "rage-against-the-machine", type = "similar", proximity = 3, note = "Militant rap-rock with heavy guitar riffs." },
+  { to = "the-clash", type = "influence", proximity = 3, note = "Punk mixed with dub and politics, a clear ancestor." },
 ]

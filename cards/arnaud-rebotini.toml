@@ -5,19 +5,26 @@ spotify = "4qnTdOhzCAvoRf8PObGr1h"
 begin = "1970"
 origin = "Nancy"
 
-tags = ["techno", "ebm", "electro", "electronic", "fr"]
+tags = ["techno", "ebm", "electro", "acid-techno", "fr"]
 
 tops = [
+  "Another Time, Another Place",
+  "Personal Dictator",
   "120 Battements Par Minute",
-  "December in G",
-  "The Red Island",
-  "Premier Club",
-  "Afterlife",
+  "Smalltown Boy (Arnaud Rebotini remix)",
+  "Pagan Dance Move",
+  "Their Synthetic Majesties Request",
+  "Eastern Boys",
+  "All You Need Is Techno",
+  "Acidmonium",
+  "Who's Gonna Play This Old Machine?",
 ]
 
 links = [
-  { to = "vitalic", type = "audience" },
-  { to = "modeselektor", type = "audience" },
-  { to = "laurent-garnier", type = "similar" },
-  { to = "molecule", type = "audience" },
+  { to = "the-hacker", type = "similar", proximity = 4, note = "French dark electro and EBM-tinged techno played on analogue machines." },
+  { to = "david-carretta", type = "similar", proximity = 4, note = "Hard analogue electro and EBM techno from the same French circle." },
+  { to = "ivan-smagghe", type = "scene", proximity = 4, note = "Rebotini's partner in Black Strobe, a pillar of the dark Paris club scene." },
+  { to = "vitalic", type = "similar", proximity = 3, note = "Raw, distorted French electro-techno from the same era." },
+  { to = "front-242", type = "influence", proximity = 3, note = "Belgian EBM, a model for his sound." },
+  { to = "deutsch-amerikanische-freundschaft", type = "influence", proximity = 3, note = "Minimal sequencer-driven EBM that shaped his analogue approach." },
 ]

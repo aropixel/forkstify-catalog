@@ -5,19 +5,26 @@ spotify = "2nYkI1rHgPRp95pTmO9GZR"
 begin = "1966"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "jazz", "cabaret", "fr"]
 
 tops = [
-  "Vivre ou ne pas vivre (Extrait du conte musical 'Les souliers rouges')",
+  "Est‐ce que tu aimes ?",
+  "Cool Jazz",
+  "Mystic Rhumba",
+  "Naïve derviche",
+  "Le paradis il est chinois",
+  "Adieu tristesse",
+  "Ô Carnaval",
   "La boxeuse amoureuse",
-  "Est-ce que tu aimes ?",
-  "La chanson de Satie",
-  "La boxeuse amoureuse (Radio Edit)",
+  "Basquiat",
+  "Bo Derek",
 ]
 
 links = [
-  { to = "dominique-a", type = "audience" },
-  { to = "camille", type = "audience" },
-  { to = "bertrand-belin", type = "audience" },
-  { to = "miossec", type = "audience" },
+  { to = "tom-waits", type = "influence", proximity = 4, note = "Deep, smoky voice and nocturnal jazz-cabaret atmospheres." },
+  { to = "m", type = "scene", proximity = 4, note = "Close friend and duet partner from the same Paris chanson generation." },
+  { to = "alain-bashung", type = "similar", proximity = 3, note = "Poetic, dreamlike modern French chanson." },
+  { to = "brigitte-fontaine", type = "similar", proximity = 3, note = "Surreal, poetic and theatrical French songwriting." },
+  { to = "thomas-fersen", type = "scene", proximity = 3, note = "Whimsical storytelling chanson from the same era." },
+  { to = "serge-gainsbourg", type = "influence", proximity = 3, note = "Low spoken-sung delivery and sensual, literary lyrics." },
 ]
