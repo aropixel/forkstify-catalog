@@ -4,17 +4,24 @@ mbid = "fddf4c3e-fecc-4fe4-83d7-eb830dcfee2b"
 spotify = "5RJtcUSgNu7Y3X9YmZDci9"
 begin = "1998"
 
-tags = ["chanson-francaise", "folk", "fr", "90s"]
+tags = ["chanson-francaise", "folk", "gypsy-punk", "fr", "90s"]
 
 tops = [
-  "Les hommes que j'aime",
-  "Ma faute à toi",
-  "Le capitaine de la barrique",
-  "Tu parles trop",
-  "La rue kétanou",
+  "Les Cigales",
+  "La Fiancée de l’eau",
+  "Almarita",
+  "Ton cabaret",
+  "Où je vais",
+  "Sao Loucas",
+  "Les Hommes que j'aime",
+  "Sur les chemins de la bohême",
+  "Les Derniers Aventuriers",
 ]
 
 links = [
-  { to = "les-ogres-de-barback", type = "similar" },
-  { to = "les-hurlements-dleo", type = "audience" },
+  { to = "les-ogres-de-barback", type = "scene", proximity = 4, note = "Acoustic, nomadic French chanson from the same alternative scene." },
+  { to = "tryo", type = "scene", proximity = 4, note = "Friends and peers in acoustic, socially engaged French festive song." },
+  { to = "debout-sur-le-zinc", type = "similar", proximity = 4, note = "French acoustic chanson with folk and gypsy colours." },
+  { to = "les-hurlements-dleo", type = "similar", proximity = 4, note = "Festive, cabaret-flavoured French chanson with a street feel." },
+  { to = "mano-solo", type = "influence", proximity = 3, note = "Raw Parisian chanson that inspired this generation of street troubadours." },
 ]
