@@ -5,18 +5,26 @@ spotify = "6smOYrOT8fGSn5lDC86Jjb"
 begin = "1991"
 origin = "Dieppe"
 
-tags = ["fr"]
+tags = ["synth-pop", "chanson-francaise", "coldwave", "new-wave", "fr"]
 
 tops = [
-  "Je voulais te dire que je t'attends",
-  "Un autre que moi",
   "Mortel",
-  "Rends-moi ma vie",
-  "Comme Jean Reno",
+  "Un autre que moi",
+  "Y crois-tu",
+  "On me dit tu",
+  "Éternité",
+  "Le Château",
+  "Tu vas vibrer",
+  "Téléportation",
+  "Masque d’or",
+  "Béton mouillé",
 ]
 
 links = [
-  { to = "juniore", type = "audience" },
-  { to = "lescop", type = "audience" },
   { to = "la-femme", type = "scene", note = "2010s French coldwave revival, eerie synths and French vocals." },
+  { to = "jeanne-added", type = "similar", proximity = 4, note = "Dark, powerful French synth pop led by a commanding female voice." },
+  { to = "lescop", type = "similar", proximity = 4, note = "French-language coldwave that looks back to the 1980s." },
+  { to = "etienne-daho", type = "influence", proximity = 3, note = "Her 80s-styled French pop owes a lot to his legacy." },
+  { to = "flavien-berger", type = "scene", proximity = 3, note = "Part of the same late-2010s French synth pop wave." },
+  { to = "clara-luciani", type = "scene", proximity = 3, note = "French singers of the same generation, both reviving retro pop." },
 ]

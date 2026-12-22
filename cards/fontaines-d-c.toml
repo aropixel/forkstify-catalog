@@ -5,19 +5,26 @@ spotify = "3SXwqSqAoBz9WCI9PDQzY6"
 begin = "2014"
 origin = "Dublin"
 
-tags = ["post-punk", "indie-rock", "rock", "gothic-rock", "ie", "2010s"]
+tags = ["post-punk", "post-punk-revival", "indie-rock", "alternative-rock", "ie", "2010s"]
 
 tops = [
-  "Marianne",
-  "I Love You",
   "Starburster",
-  "Bug",
-  "In The Modern World",
+  "Boys in the Better Land",
+  "Jackie Down the Line",
+  "Favourite",
+  "Too Real",
+  "Big",
+  "A Hero’s Death",
+  "I Love You",
+  "Televised Mind",
+  "Roman Holiday",
 ]
 
 links = [
-  { to = "idles", type = "similar" },
-  { to = "the-strokes", type = "similar" },
-  { to = "interpol", type = "similar" },
-  { to = "blur", type = "similar" },
+  { to = "the-murder-capital", type = "scene", proximity = 5, note = "Dublin post-punk band rising from the same scene at the same time." },
+  { to = "idles", type = "similar", proximity = 4, note = "Leaders of the same late-2010s post-punk revival." },
+  { to = "shame", type = "similar", proximity = 4, note = "Bristling, spoken-sung guitar post-punk of the same generation." },
+  { to = "the-fall", type = "influence", proximity = 4, note = "Mark E. Smith's deadpan, droning post-punk clearly marks Chatten's delivery." },
+  { to = "gilla-band", type = "scene", proximity = 3, note = "Dublin noise-punk band from the same city scene." },
+  { to = "the-pogues", type = "influence", proximity = 3, note = "Irish identity and poetry in rock that the band openly honours." },
 ]
