@@ -4,7 +4,7 @@ mbid = "b37e1d6f-5c7c-451f-a94a-a4e10da6986a"
 spotify = "0HVcyKnveIOLkJdAGsE1pk"
 begin = "2006"
 
-tags = ["electropop", "fr", "2000s"]
+tags = ["krautrock", "electronic", "berlin-school", "synthwave", "fr", "2000s"]
 
 tops = [
   "Rocket Number 9 (Gesaffelstein Remix)",
@@ -15,8 +15,9 @@ tops = [
 ]
 
 links = [
-  { to = "bot-ox", type = "audience" },
-  { to = "soulwax", type = "audience" },
-  { to = "poni-hoax", type = "audience" },
-  { to = "rubin-steiner", type = "audience" },
+  { to = "john-carpenter", type = "influence", proximity = 4, note = "Their EP Zombie Zombie Plays John Carpenter covers his synth film scores." },
+  { to = "neu", type = "influence", proximity = 4, note = "The motorik krautrock beat drives much of their music." },
+  { to = "turzi", type = "scene", proximity = 4, note = "French band of the same years making a similar krautrock and analogue-synth revival." },
+  { to = "goblin", type = "influence", proximity = 3, note = "Synth-and-drums horror film soundtracks." },
+  { to = "silver-apples", type = "influence", proximity = 3, note = "Early duo of drums and oscillators, the same line-up idea." },
 ]

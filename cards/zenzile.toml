@@ -5,19 +5,26 @@ spotify = "3W9EL2Dp6yptDXJUCrd68X"
 begin = "1995"
 origin = "Angers"
 
-tags = ["dub", "electro", "reggae", "rock", "fr", "90s"]
+tags = ["dub", "trip-hop", "reggae", "post-rock", "fr", "90s"]
 
 tops = [
-  "Make you cry",
-  "Smell The Roses",
-  "Disobey (Zen Mix)",
-  "No Water",
-  "Disobey (Tone Mix)",
+  "Sachem in Salem",
+  "Mille francs mille francs",
+  "Magic Number",
+  "Stay",
+  "Yuri's Porthole",
+  "Love Child",
+  "Sorenama",
+  "4000 Years",
+  "Funky Delhi",
+  "Western Addict",
 ]
 
 links = [
-  { to = "high-tone", type = "audience" },
-  { to = "zentone", type = "audience" },
-  { to = "brain-damage", type = "audience" },
-  { to = "blundetto", type = "similar" },
+  { to = "high-tone", type = "scene", proximity = 5, note = "Part of the same 1990s–2000s French live-dub wave, with an electronic, experimental bent." },
+  { to = "brain-damage", type = "scene", proximity = 4, note = "French dub band of the same era, and a remixer of Zenzile." },
+  { to = "improvisators-dub", type = "scene", proximity = 4, note = "French live-dub band from the same scene." },
+  { to = "kaly-live-dub", type = "scene", proximity = 4, note = "Lyon live-dub band that also played spacey, electronic dub." },
+  { to = "le-peuple-de-l-herbe", type = "similar", proximity = 3, note = "French band mixing dub, trip hop and electronica." },
+  { to = "lee-scratch-perry", type = "influence", proximity = 3, note = "Jamaican dub pioneer whose studio sound these French bands built on." },
 ]
