@@ -4,19 +4,20 @@ mbid = "f52633aa-7453-4407-9fe6-5263e366b0a7"
 spotify = "6ALx4lIQ20HZJ8R13q8xLa"
 begin = "2005"
 
-tags = ["ch", "2000s"]
+tags = ["art-punk", "post-punk", "noise-rock", "indie-rock", "ch", "2000s"]
 
 tops = [
-  "Heartbreak",
-  "Men of the Women",
+  "He's a Heartattack",
+  "Anthem of Hearts",
   "High Fever",
-  "Bravo",
   "There's Nothing Like You",
+  "I'll Die Rich at Your Funeral",
+  "Your Party Sucks",
+  "Majestic Faya",
 ]
 
 links = [
-  { to = "bodega", type = "audience" },
-  { to = "viagra-boys", type = "audience" },
-  { to = "fat-white-family", type = "audience" },
-  { to = "sleaford-mods", type = "audience" },
+  { to = "sonic-youth", type = "influence", proximity = 4, note = "Their noisy guitars and male/female vocal back-and-forth echo Sonic Youth." },
+  { to = "blonde-redhead", type = "similar", proximity = 3, note = "Both make angular, arty noise pop led by a male and a female voice." },
+  { to = "deerhoof", type = "similar", proximity = 3, note = "Both play playful, jerky art punk." },
 ]

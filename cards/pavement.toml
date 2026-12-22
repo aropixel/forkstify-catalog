@@ -6,19 +6,25 @@ begin = "1989"
 end = "2000"
 origin = "Stockton"
 
-tags = ["indie-rock", "alternative-rock", "rock", "lo-fi", "us", "80s"]
+tags = ["indie-rock", "lo-fi", "slacker-rock", "noise-pop", "us", "80s"]
 
 tops = [
-  "Harness Your Hopes (B-side)",
   "Cut Your Hair",
+  "Gold Soundz",
+  "Range Life",
+  "Summer Babe (Winter Version)",
   "Here",
-  "Shady Lane",
-  "In The Mouth A Desert",
+  "Stereo",
+  "Shady Lane / J vs. S",
+  "Trigger Cut / Wounded-Kite at :17",
+  "Spit on a Stranger",
 ]
 
 links = [
-  { to = "sonic-youth", type = "similar" },
-  { to = "pixies", type = "similar" },
-  { to = "sebadoh", type = "similar" },
-  { to = "pj-harvey", type = "similar" },
+  { to = "the-fall", type = "influence", proximity = 5, note = "Malkmus's skewed, talky delivery and the band's ramshackle sound come straight from The Fall." },
+  { to = "sebadoh", type = "similar", proximity = 4, note = "Both were defining lo-fi indie rock bands of the early '90s." },
+  { to = "guided-by-voices", type = "similar", proximity = 4, note = "Both mix lo-fi recording with catchy, oblique indie rock." },
+  { to = "sonic-youth", type = "influence", proximity = 4, note = "Their detuned, noisy guitars shaped Pavement's early sound." },
+  { to = "built-to-spill", type = "similar", proximity = 3, note = "Both are classic '90s US indie rock built on wandering guitars." },
+  { to = "swell-maps", type = "influence", proximity = 3, note = "Their DIY, messy post-punk was a key template for early Pavement." },
 ]
