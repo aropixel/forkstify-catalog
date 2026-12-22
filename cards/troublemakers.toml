@@ -4,17 +4,23 @@ mbid = "adae038f-f39b-4ed3-bca8-dd1044a60f7c"
 spotify = "7t9HJhKr56Fv4HgCLm18vh"
 origin = "Marseille"
 
-tags = ["easy-listening", "electronic", "fr"]
+tags = ["nu-jazz", "downtempo", "trip-hop", "acid-jazz", "fr"]
 
 tops = [
   "Get Misunderstood",
+  "Too Old to Die",
+  "Electrorloge",
   "Street Preacher",
-  "Too Old To Die",
+  "Everywhere Is My Home",
+  "Highway Blues",
+  "Noces Africaines",
+  "Black City",
 ]
 
 links = [
-  { to = "smooth", type = "audience" },
-  { to = "dj-cam", type = "audience" },
-  { to = "nightmares-on-wax", type = "audience" },
-  { to = "the-herbaliser", type = "audience" },
+  { to = "st-germain", type = "similar", proximity = 4, note = "French downtempo built on jazz and soul samples, both released on Blue Note's electronic wing." },
+  { to = "llorca", type = "scene", proximity = 4, note = "French nu jazz of the same years, same jazz-meets-house approach." },
+  { to = "quantic", type = "similar", proximity = 3, note = "Funk- and jazz-sampling downtempo; he remixed \"Get Misunderstood\"." },
+  { to = "nicola-conte", type = "similar", proximity = 3, note = "European nu jazz of the early 2000s, mixing cinematic sounds with lounge jazz." },
+  { to = "kruder-and-dorfmeister", type = "influence", proximity = 3, note = "The dub-heavy downtempo template the Marseille trio grew out of." },
 ]
