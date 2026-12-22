@@ -5,20 +5,25 @@ spotify = "7aBzpmFXB4WWpPl2F7RjBe"
 begin = "1969"
 origin = "Croix-des-Bouquets"
 
-tags = ["hip-hop", "r-and-b", "reggae", "us"]
+tags = ["hip-hop", "conscious-hip-hop", "reggae", "compas", "us"]
 
 tops = [
-  "911 (feat. Mary J. Blige)",
-  "Sweetest Girl (Dollar Bill) (feat. Akon, Lil' Wayne & Niia)",
-  "Nou Pare",
-  "We Trying to Stay Alive (feat. John Forté & Pras)",
-  "Guantanamera (feat. Ms. Lauryn Hill, Celia Cruz & Jeni Fujita)",
+  "Gone Till November",
+  "We Trying to Stay Alive",
+  "911",
+  "Perfect Gentleman",
+  "It Doesn’t Matter",
+  "Sweetest Girl (Dollar Bill)",
+  "Guantanamera",
+  "Two Wrongs",
+  "To All the Girls",
+  "Yelé",
 ]
 
 links = [
   { to = "fugees", type = "member" },
-  { to = "missy-elliott", type = "similar" },
-  { to = "snoop-dogg", type = "similar" },
-  { to = "busta-rhymes", type = "similar" },
-  { to = "outkast", type = "similar" },
+  { to = "ms-lauryn-hill", type = "similar", proximity = 4, note = "Fellow Fugee whose hip hop mixes soul and reggae in the same way." },
+  { to = "bob-marley-and-the-wailers", type = "influence", proximity = 4, note = "A constant reference point in Wyclef's reggae-inflected songs and covers." },
+  { to = "shaggy", type = "similar", proximity = 3, note = "Caribbean-rooted pop-rap and reggae crossover aimed at the charts." },
+  { to = "akon", type = "similar", proximity = 3, note = "An immigrant artist singing global pop over hip hop beats." },
 ]

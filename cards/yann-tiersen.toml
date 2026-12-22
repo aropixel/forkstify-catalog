@@ -5,18 +5,27 @@ spotify = "087m0OCx6puRxcpN7cxREn"
 begin = "1970"
 origin = "Brest"
 
-tags = ["rock", "amapiano", "avant-garde", "classical-crossover", "fr"]
+tags = ["post-classical", "modern-classical", "post-rock", "ambient", "fr"]
 
 tops = [
-  "Comptine d'un autre été, l'après-midi",
-  "La valse d'Amélie",
-  "La Valse d'Amélie (Version piano)",
+  "Comptine d’un autre été: L’après midi",
+  "La valse d’Amélie",
+  "La Dispute",
+  "Rue des cascades",
   "Porz Goret",
-  "I've Never Been There",
+  "Le Moulin",
+  "Sur le fil",
+  "Les jours tristes",
+  "La Noyée",
+  "J'y suis jamais allé",
 ]
 
 links = [
-  { to = "chilly-gonzales", type = "audience" },
-  { to = "dominique-a", type = "scene", note = "Spare, melancholic 90s French indie with minimalist arrangements." },
   { to = "miossec", type = "scene", note = "90s Breton indie chanson, raw and melancholic." },
+  { to = "pascal-comelade", type = "influence", proximity = 4, note = "His toy-piano and accordion miniatures prefigure Tiersen's early style." },
+  { to = "penguin-cafe-orchestra", type = "similar", proximity = 4, note = "Folk-tinged chamber music with playful, repeating melodies." },
+  { to = "olafur-arnalds", type = "similar", proximity = 4, note = "Piano-led post-classical music mixed with electronics." },
+  { to = "max-richter", type = "similar", proximity = 3, note = "Minimalist post-classical piano and string writing." },
+  { to = "ludovico-einaudi", type = "similar", proximity = 3, note = "Popular, melodic minimalist piano music." },
+  { to = "dominique-a", type = "scene", proximity = 3, note = "Part of the same 1990s French independent scene, and a collaborator." },
 ]

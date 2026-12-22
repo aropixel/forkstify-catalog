@@ -6,18 +6,26 @@ begin = "1998"
 end = "2018"
 origin = "Plantation"
 
-tags = ["trap", "hip-hop", "emo-rap", "trap-metal", "us"]
+tags = ["emo-rap", "trap", "cloud-rap", "hardcore-hip-hop", "us"]
 
 tops = [
-  "Moonlight",
-  "Falling Down (Bonus Track)",
-  "Hope",
   "SAD!",
-  "Fuck Love",
+  "Look at Me!",
+  "Jocelyn Flores",
+  "changes",
+  "Moonlight",
+  "Revenge",
+  "fuck love",
+  "HOPE",
+  "Falling Down",
+  "Royalty",
 ]
 
 links = [
-  { to = "juice-wrld", type = "similar" },
-  { to = "iann-dior", type = "similar" },
-  { to = "kodak-black", type = "similar" },
+  { to = "lil-peep", type = "similar", proximity = 5, note = "The other leading voice of late-2010s emo rap, and a collaborator on Falling Down." },
+  { to = "ski-mask-the-slump-god", type = "scene", proximity = 5, note = "His close collaborator in the South Florida SoundCloud rap scene and the Members Only collective." },
+  { to = "juice-wrld", type = "similar", proximity = 4, note = "Melodic emo rap built on heartbreak and depression." },
+  { to = "trippie-redd", type = "similar", proximity = 4, note = "A SoundCloud-era rapper who also moves between screamed trap and melodic emo songs." },
+  { to = "denzel-curry", type = "scene", proximity = 3, note = "Came out of the same South Florida underground rap scene." },
+  { to = "spaceghostpurrp", type = "influence", proximity = 3, note = "His dark, lo-fi Miami sound helped shape XXXTENTACION's early work." },
 ]
