@@ -3,7 +3,7 @@ name = "Guilhem Valaye"
 mbid = "76ccbb78-91df-49bf-9f18-31adae586786"
 spotify = "7uTkqqOQNvjARy45pUraKA"
 
-tags = []
+tags = ["chanson-francaise"]
 
 tops = [
   "FORT ADAMO",
@@ -11,8 +11,4 @@ tops = [
   "RIEUPEYROUX",
   "KOALA",
   "REVIENS-TOI",
-]
-
-links = [
-  { to = "bertrand-belin", type = "audience" },
 ]

@@ -6,19 +6,26 @@ begin = "1979"
 end = "1996"
 origin = "Los Angeles"
 
-tags = ["punk-blues", "post-punk", "alternative-rock", "blues-rock", "us", "70s"]
+tags = ["punk-blues", "cowpunk", "post-punk", "gothic-rock", "us", "70s"]
 
 tops = [
-  "Mother of Earth",
-  "Texas Serenade",
   "Sex Beat",
   "For the Love of Ivy",
+  "She’s Like Heroin to Me",
+  "Ghost on the Highway",
+  "Jack on Fire",
+  "Fire Spirit",
+  "Mother of Earth",
   "Preaching the Blues",
+  "The Las Vegas Story",
+  "Walking With the Beast",
 ]
 
 links = [
-  { to = "the-fall", type = "similar" },
-  { to = "sonic-youth", type = "similar" },
-  { to = "violent-femmes", type = "similar" },
-  { to = "buzzcocks", type = "similar" },
+  { to = "the-cramps", type = "similar", proximity = 5, note = "Punk run through roots music and dark Americana; they shared Kid Congo Powers." },
+  { to = "x", type = "scene", proximity = 4, note = "Early-80s Los Angeles punk with country and roots leanings." },
+  { to = "the-birthday-party", type = "similar", proximity = 4, note = "Feral, blues-haunted post-punk from the same years." },
+  { to = "nick-cave-and-the-bad-seeds", type = "similar", proximity = 4, note = "Gothic blues storytelling; Kid Congo Powers played in both bands." },
+  { to = "16-horsepower", type = "influence", proximity = 3, note = "Their dark gothic Americana owes a lot to the Gun Club." },
+  { to = "the-blasters", type = "scene", proximity = 3, note = "LA roots-punk contemporaries." },
 ]
