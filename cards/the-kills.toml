@@ -5,19 +5,25 @@ spotify = "5BYuBzqmTXwUDw2rYkwExr"
 begin = "2000"
 origin = "London"
 
-tags = ["rock", "indie-rock", "garage-punk", "garage-rock", "uk", "2000s"]
+tags = ["garage-rock-revival", "indie-rock", "blues-rock", "post-punk-revival", "uk", "2000s"]
 
 tops = [
+  "Love Is a Deserter",
+  "U.R.A Fever",
+  "Cheap and Cheerful",
+  "Tape Song",
+  "Last Day of Magic",
   "Future Starts Slow",
-  "Doing It To Death",
-  "Heart Of A Dog",
-  "New York",
-  "Pull A U",
+  "Satellite",
+  "Doing It to Death",
+  "Fried My Little Brains",
 ]
 
 links = [
-  { to = "the-dandy-warhols", type = "similar" },
-  { to = "arcade-fire", type = "similar" },
-  { to = "pj-harvey", type = "similar" },
-  { to = "beck", type = "similar" },
+  { to = "the-white-stripes", type = "similar", proximity = 4, note = "Stripped-down two-piece garage blues with a drum machine or minimal drums." },
+  { to = "yeah-yeah-yeahs", type = "similar", proximity = 4, note = "Arty, sexy 2000s garage revival fronted by a commanding female singer." },
+  { to = "black-rebel-motorcycle-club", type = "similar", proximity = 4, note = "Dark, fuzzed-out, leather-clad blues rock from the same revival." },
+  { to = "pj-harvey", type = "influence", proximity = 4, note = "Raw, sensual blues-punk that shaped Mosshart's delivery." },
+  { to = "the-velvet-underground", type = "influence", proximity = 4, note = "Minimal, droning cool and a male-female dynamic the duo draws on." },
+  { to = "suicide", type = "influence", proximity = 3, note = "Drum-machine-driven minimalism behind their early sound." },
 ]
