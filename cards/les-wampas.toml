@@ -4,7 +4,7 @@ mbid = "46c6a335-6064-4118-8021-83fb37b1bc6a"
 spotify = "2nsGWZA0LtO7istBNsyNTE"
 begin = "1983"
 
-tags = ["alternative-rock", "power-pop", "punk", "punk-rock", "fr", "80s"]
+tags = ["punk-rock", "psychobilly", "garage-punk", "fr", "80s"]
 
 tops = [
   "Manu Chao (Single Version)",
@@ -15,8 +15,9 @@ tops = [
 ]
 
 links = [
-  { to = "les-garcons-bouchers", type = "similar" },
-  { to = "ludwig-von-88", type = "similar" },
-  { to = "les-sheriff", type = "audience" },
-  { to = "parabellum", type = "similar" },
+  { to = "les-sheriff", type = "scene", proximity = 4, note = "Fellow mainstays of French punk rock since the 1980s." },
+  { to = "ramones", type = "influence", proximity = 4, note = "Simple, catchy punk songs in the Ramones tradition." },
+  { to = "ludwig-von-88", type = "scene", proximity = 3, note = "Both had the same tongue-in-cheek French alternative punk spirit." },
+  { to = "les-thugs", type = "scene", proximity = 3, note = "Both came out of the 1980s French alternative rock scene." },
+  { to = "the-cramps", type = "influence", proximity = 3, note = "Their early rockabilly-punk sound owes a lot to the Cramps." },
 ]

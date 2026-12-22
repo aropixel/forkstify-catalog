@@ -6,7 +6,7 @@ begin = "1983"
 end = "1999"
 origin = "Angers"
 
-tags = ["alternative-rock", "punk", "punk-rock", "fr", "80s"]
+tags = ["punk-rock", "noise-rock", "alternative-rock", "fr", "80s"]
 
 tops = [
   "As Happy As",
@@ -17,8 +17,8 @@ tops = [
 ]
 
 links = [
-  { to = "sloy", type = "audience" },
-  { to = "lane-love-and-noise-experiment", type = "audience" },
-  { to = "chokebore", type = "similar" },
-  { to = "frank-black", type = "audience" },
+  { to = "husker-du", type = "influence", proximity = 4, note = "Loud, melodic punk with walls of guitar in the Hüsker Dü vein." },
+  { to = "mudhoney", type = "similar", proximity = 4, note = "Labelmates on Sub Pop with a similarly raw, noisy punk sound." },
+  { to = "burning-heads", type = "scene", proximity = 3, note = "Key bands of 1990s French punk." },
+  { to = "les-wampas", type = "scene", proximity = 3, note = "Both came out of the 1980s French alternative scene." },
 ]

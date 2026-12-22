@@ -5,19 +5,25 @@ spotify = "2KlDlqEMf0YyYW8rBKUx6W"
 begin = "1978"
 origin = "Châteauroux"
 
-tags = ["fr"]
+tags = ["coldwave", "synth-pop", "new-wave", "fr"]
 
 tops = [
-  "La Forêt",
-  "Comète",
-  "Les garçons",
-  "Exotica",
-  "La Nuit Américaine",
+  "La forêt",
+  "Tokyo, la nuit",
+  "Les Garçons",
+  "Ljubljana",
+  "La Femme papillon",
+  "David Palmer",
+  "Hypnose",
+  "Rêve parti",
+  "Marlène",
 ]
 
 links = [
-  { to = "la-femme", type = "audience" },
-  { to = "juniore", type = "audience" },
-  { to = "flora-fishbach", type = "audience" },
-  { to = "palatine", type = "audience" },
+  { to = "taxi-girl", type = "influence", proximity = 5, note = "His cold, romantic French new wave is directly modelled on Taxi Girl." },
+  { to = "daniel-darc", type = "influence", proximity = 4, note = "The dark, literary French new wave singer Lescop is most often compared to." },
+  { to = "etienne-daho", type = "influence", proximity = 4, note = "French synth-pop with a detached, crooning voice." },
+  { to = "marquis-de-sade", type = "influence", proximity = 3, note = "French coldwave that shaped his sound." },
+  { to = "grand-blanc", type = "scene", proximity = 3, note = "Both part of the 2010s French coldwave revival." },
+  { to = "la-femme", type = "scene", proximity = 3, note = "Both part of the 2010s French new wave revival." },
 ]
