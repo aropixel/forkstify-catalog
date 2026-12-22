@@ -5,4 +5,26 @@ spotify = "1QrSgIS6RU4dgNPxLQMoha"
 begin = "1941"
 origin = "Ādīs Ābeba"
 
-tags = ["et"]
+tags = ["ethio-jazz", "tizita", "soul", "et"]
+
+tops = [
+  "Erè Mèla Mèla / Mètché Nèw",
+  "Tezeta",
+  "Bemin Sebeb Litlash",
+  "Asheweyna",
+  "Inku Messay",
+  "Belomy Benna",
+  "Tchila Atibey",
+  "Atawurulegn Léla",
+  "Ebakesh Tarèqign",
+  "Endénèsh Gèdawo",
+]
+
+links = [
+  { to = "alemayehu-eshete", type = "scene", proximity = 5, note = "Alemayehu Eshete was a fellow star of the golden-age Addis Ababa scene, with the same brassy Ethiopian soul." },
+  { to = "tilahun-gessesse", type = "scene", proximity = 5, note = "Tilahun Gessesse was the other great Ethiopian voice of the 60s and 70s, also an alumnus of the big state bands." },
+  { to = "mulatu-astatke", type = "scene", proximity = 4, note = "Mulatu Astatke was the architect of ethio-jazz in the same Éthiopiques-era Addis." },
+  { to = "hailu-mergia", type = "scene", proximity = 4, note = "Hailu Mergia led the Walias Band, part of the same 70s Addis nightclub circuit." },
+  { to = "getatchew-mekurya", type = "scene", proximity = 3, note = "Getatchew Mekurya was a saxophonist from the same scene, collected on the Éthiopiques series." },
+  { to = "bezawork-asfaw", type = "scene", proximity = 3, note = "Bezawork Asfaw was a contemporary Addis singer of tizita and Amharic pop." },
+]

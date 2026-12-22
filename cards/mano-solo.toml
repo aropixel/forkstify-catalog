@@ -6,19 +6,25 @@ begin = "1963"
 end = "2010"
 origin = "Châlons-du-Maine"
 
-tags = ["chanson-francaise", "fr"]
+tags = ["chanson-francaise", "chanson-a-texte", "rock", "fr"]
 
 tops = [
-  "Je suis venu vous voir",
+  "Allô Paris",
   "Au creux de ton bras",
-  "Pas du gâteau",
-  "Allo Paris",
-  "Les gitans",
+  "Il m'arrive encore",
+  "La Liberté",
+  "Je taille ma route",
+  "C'est pas du gâteau",
+  "Barrio Barbès",
+  "Les Chevaux d'Aubervilliers",
+  "Julie",
+  "Botzaris",
 ]
 
 links = [
-  { to = "tetes-raides", type = "audience" },
-  { to = "les-ogres-de-barback", type = "similar" },
-  { to = "tarmac", type = "audience" },
-  { to = "sanseverino", type = "similar" },
+  { to = "tetes-raides", type = "scene", proximity = 4, note = "Têtes Raides came out of the same 90s Paris scene of raw, poetic rock-chanson." },
+  { to = "renaud", type = "influence", proximity = 4, note = "Renaud's streetwise Paris chanson is a clear forerunner of Mano Solo's songwriting." },
+  { to = "les-hurlements-dleo", type = "similar", proximity = 3, note = "Les Hurlements d'Léo play gritty French chanson-rock with an alternative edge." },
+  { to = "bernard-lavilliers", type = "similar", proximity = 3, note = "Bernard Lavilliers also writes rough, socially charged rock-chanson." },
+  { to = "noir-desir", type = "scene", proximity = 3, note = "Noir Désir were the French rock with literary lyrics of the same era." },
 ]

@@ -5,19 +5,26 @@ spotify = "7nXyULtoL8k7wP9l6kg8Ef"
 begin = "1974"
 origin = "Athens"
 
-tags = ["jazz", "vocal-jazz", "contemporary-jazz", "folk", "us"]
+tags = ["vocal-jazz", "jazz", "jazz-blues", "singer-songwriter", "us"]
 
 tops = [
-  "Dance Me To The End Of Love",
-  "Have Yourself A Merry Little Christmas",
-  "On My Own",
-  "(Getting Some) Fun out of Life",
-  "Don't Wait Too Long",
+  "Dance Me to the End of Love",
+  "Don’t Wait Too Long",
+  "Careless Love",
+  "J’ai deux amours",
+  "La Javanaise",
+  "I’m All Right",
+  "Between the Bars",
+  "You’re Gonna Make Me Lonesome When You Go",
+  "Half the Perfect World",
+  "Walkin' After Midnight",
 ]
 
 links = [
-  { to = "lisa-ekdahl", type = "similar" },
-  { to = "melody-gardot", type = "similar" },
-  { to = "stacey-kent", type = "audience" },
-  { to = "kat-edmonson", type = "audience" },
+  { to = "melody-gardot", type = "similar", proximity = 5, note = "Melody Gardot is another hushed, retro-tinged jazz singer with a songwriter's approach." },
+  { to = "billie-holiday", type = "influence", proximity = 5, note = "Peyroux's phrasing and voice are often compared to Holiday's." },
+  { to = "norah-jones", type = "similar", proximity = 4, note = "Norah Jones made acoustic jazz-pop for adults in the same 2000s wave." },
+  { to = "stacey-kent", type = "similar", proximity = 4, note = "Stacey Kent sings intimate standards and French songs, like Peyroux." },
+  { to = "diana-krall", type = "similar", proximity = 4, note = "Diana Krall is a leading figure among modern jazz singers who mix standards and pop covers." },
+  { to = "bessie-smith", type = "influence", proximity = 3, note = "Peyroux draws on early classic blues and covers songs from Bessie Smith's repertoire." },
 ]
