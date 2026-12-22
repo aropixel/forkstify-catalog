@@ -5,19 +5,25 @@ spotify = "0b9ukmbg0MO5eMlorcgOwz"
 begin = "1974"
 origin = "Paris"
 
-tags = ["electro", "electro-house", "electronic", "fidget-house", "fr"]
+tags = ["french-electro", "electro", "french-house", "experimental-electronic", "fr"]
 
 tops = [
   "Flat Beat",
-  "RATATA",
+  "Analog Worms Attack",
+  "Last Night A DJ Killed My Dog",
   "Positif",
-  "Flat Beat (Radio Edit)",
-  "Skatesteak",
+  "Stunt",
+  "Bruce Willis Is Dead",
+  "Rubber",
+  "Ham",
+  "Nazis",
+  "Hand in the Fire",
 ]
 
 links = [
-  { to = "etienne-de-crecy", type = "similar" },
-  { to = "boys-noize", type = "audience" },
-  { to = "the-chemical-brothers", type = "similar" },
-  { to = "sebastian", type = "audience" },
+  { to = "justice", type = "scene", proximity = 5, note = "Label-mates at Ed Banger, the heart of the distorted French electro of the 2000s." },
+  { to = "sebastian", type = "scene", proximity = 4, note = "Ed Banger producer with the same rough, distorted electro sound." },
+  { to = "busy-p", type = "scene", proximity = 3, note = "Ran Ed Banger, the label Mr. Oizo is a cornerstone of." },
+  { to = "daft-punk", type = "scene", proximity = 3, note = "Parisian French house of the late 90s, the world Flat Beat came out of." },
+  { to = "boys-noize", type = "similar", proximity = 3, note = "Harsh, playful electro from the same blog-house years." },
 ]

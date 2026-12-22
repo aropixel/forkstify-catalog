@@ -5,20 +5,25 @@ spotify = "3iTsJGG39nMg9YiolUgLMQ"
 begin = "1959"
 origin = "Davyhulme"
 
-tags = ["alternative-rock", "indie-pop", "indie-rock", "art-pop", "uk"]
+tags = ["indie-pop", "alternative-rock", "jangle-pop", "indie-rock", "uk"]
 
 tops = [
-  "I Have Forgiven Jesus",
   "Everyday Is Like Sunday",
   "Suedehead",
-  "Notre-Dame",
-  "Spent the Day in Bed",
+  "The Last of the Famous International Playboys",
+  "First of the Gang to Die",
+  "Irish Blood, English Heart",
+  "The More You Ignore Me, the Closer I Get",
+  "Now My Heart Is Full",
+  "Interesting Drug",
+  "I Have Forgiven Jesus",
+  "Hairdresser on Fire",
 ]
 
 links = [
   { to = "the-smiths", type = "member", note = "membre (1982–1987)" },
-  { to = "the-cure", type = "audience" },
-  { to = "r-e-m", type = "similar" },
-  { to = "new-order", type = "audience" },
-  { to = "depeche-mode", type = "similar" },
+  { to = "suede", type = "influence", proximity = 4, note = "Brett Anderson's theatrical, ambiguous English croon grew directly out of Morrissey." },
+  { to = "new-york-dolls", type = "influence", proximity = 3, note = "Morrissey's teenage obsession: he ran their UK fan club and later brought them back together." },
+  { to = "david-bowie", type = "influence", proximity = 3, note = "A glam idol who shaped Morrissey's style and who covered one of his songs." },
+  { to = "pulp", type = "similar", proximity = 3, note = "Witty, wordy English songs about class and desire from an outsider's point of view." },
 ]

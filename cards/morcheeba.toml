@@ -5,19 +5,26 @@ spotify = "6bWxFw65IEJzBYjx3SxUXd"
 begin = "1995"
 origin = "London"
 
-tags = ["trip-hop", "downtempo", "electronic", "soul", "uk", "90s"]
+tags = ["trip-hop", "downtempo", "chillout", "electronica", "uk", "90s"]
 
 tops = [
   "The Sea",
-  "Otherwise",
-  "Rome Wasn't Built in a Day",
+  "Rome Wasn’t Built in a Day",
+  "Part of the Process",
   "Blindfold",
-  "Blood Like Lemonade",
+  "Otherwise",
+  "Trigger Hippie",
+  "Tape Loop",
+  "Let Me See",
+  "Never an Easy Way",
+  "World Looking In",
 ]
 
 links = [
-  { to = "archive", type = "similar" },
-  { to = "massive-attack", type = "similar" },
-  { to = "portishead", type = "similar" },
-  { to = "telepopmusik", type = "similar" },
+  { to = "portishead", type = "similar", proximity = 4, note = "British trip hop led by a female singer, from the same mid-90s wave." },
+  { to = "massive-attack", type = "similar", proximity = 4, note = "The founders of the British trip-hop sound Morcheeba grew out of." },
+  { to = "lamb", type = "similar", proximity = 4, note = "British duo of a female singer and a producer making downtempo trip hop in the same years." },
+  { to = "zero-7", type = "similar", proximity = 4, note = "Soft, soulful London downtempo with guest singers." },
+  { to = "hooverphonic", type = "similar", proximity = 4, note = "Belgian trip pop with a female singer and a lush, cinematic sound." },
+  { to = "thievery-corporation", type = "similar", proximity = 3, note = "Lounge-minded downtempo from the same chill-out era." },
 ]
