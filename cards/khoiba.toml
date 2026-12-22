@@ -14,3 +14,9 @@ tops = [
   "Loading of Aching Heads",
   "Mellow Drama",
 ]
+
+links = [
+  { to = "portishead", type = "influence", proximity = 3, note = "The Bristol trip hop the Prague band grew from: slow beats and a haunting female voice." },
+  { to = "morcheeba", type = "similar", proximity = 3, note = "Mellow trip hop led by a female singer." },
+  { to = "the-ecstasy-of-saint-theresa", type = "scene", proximity = 3, note = "Czech electronic music of the same years, dreamy and sung in English." },
+]

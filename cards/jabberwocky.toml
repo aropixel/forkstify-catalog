@@ -1,9 +1,11 @@
 format = 1
 name = "Jabberwocky"
-mbid = "2b82eaa2-8df1-4caa-9c3a-20554728a31e"
+mbid = "689c92ea-d6c1-4ef4-8895-6354feccd949"
 spotify = "7xfdx6PiB50V9VWI4Mq70R"
+begin = "2013"
+origin = "Poitiers"
 
-tags = ["nl"]
+tags = ["electropop", "synth-pop", "fr", "2010s"]
 
 tops = [
   "Letter to the sea",
@@ -11,4 +13,9 @@ tops = [
   "Echoes",
   "Howls",
   "Daydream",
+]
+
+links = [
+  { to = "kid-francescoli", type = "similar", proximity = 4, note = "French electro-pop of the same years, dreamy synths and a light, danceable pulse." },
+  { to = "the-shoes", type = "scene", proximity = 3, note = "French electro-pop bands from outside Paris that broke through in the 2010s." },
 ]

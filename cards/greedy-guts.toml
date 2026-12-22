@@ -2,8 +2,9 @@ format = 1
 name = "Greedy Guts"
 mbid = "de9f4141-0ecf-44a4-936d-cac527785147"
 spotify = "0bJdhX7k4YuhHG73AFwfRQ"
+origin = "Toulouse"
 
-tags = ["fr"]
+tags = ["punk-rock", "surf-punk", "skate-punk", "fr", "90s"]
 
 tops = [
   "Always On The Run",
@@ -11,4 +12,10 @@ tops = [
   "No Better Place",
   "Last Wave",
   "Mystery Girl",
+]
+
+links = [
+  { to = "burning-heads", type = "scene", proximity = 4, note = "French skate punk of the 1990s, fast, melodic and sung in English." },
+  { to = "les-thugs", type = "scene", proximity = 3, note = "The French punk underground of the same years." },
+  { to = "les-wampas", type = "scene", proximity = 3, note = "French punk rock with surf and rock'n'roll energy, played for fun." },
 ]
