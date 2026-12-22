@@ -5,17 +5,25 @@ spotify = "7ueZp29tCNwjIj4yAMTEaC"
 begin = "1969"
 origin = "Rinteln"
 
-tags = ["alternative-rock", "contemporary-folk", "experimental-rock", "indie-rock", "uk"]
+tags = ["indie-rock", "alternative-rock", "lo-fi", "britpop", "uk"]
 
 tops = [
-  "Walking All Day",
-  "Billy Says",
-  "Yoga Town",
-  "Meaner Than The Sea",
-  "Parasite",
+  "Freakin' Out",
+  "Bittersweet Bundle of Misery",
+  "Standing on My Own Again",
+  "You & I",
+  "Spectacular",
+  "What's He Got?",
+  "I Can't Look at Your Skin",
+  "Escape Song",
+  "In the Morning",
 ]
 
 links = [
   { to = "blur", type = "member" },
-  { to = "kevin-morby", type = "audience" },
+  { to = "pavement", type = "influence", proximity = 4, note = "Coxon's lo-fi solo records owe a lot to American slacker indie rock." },
+  { to = "dinosaur-jr", type = "influence", proximity = 3, note = "Noisy guitar indie rock that Coxon championed." },
+  { to = "sonic-youth", type = "influence", proximity = 3, note = "Their noisy, experimental guitar shaped his early solo albums." },
+  { to = "the-jam", type = "influence", proximity = 3, note = "Mod energy behind songs like Freakin' Out." },
+  { to = "buzzcocks", type = "similar", proximity = 3, note = "Short, punchy, melodic punk-pop guitar songs." },
 ]

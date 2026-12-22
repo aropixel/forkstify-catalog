@@ -5,19 +5,23 @@ spotify = "4oVERQ0AxzzQ4zip1nMKlt"
 begin = "1980"
 origin = "Poitiers"
 
-tags = ["hip-hop", "fr"]
+tags = ["hip-hop", "pop-rap", "fr"]
 
 tops = [
-  "Casseurs Flowters Infinity",
-  "Ils sont cools",
-  "Qui dit mieux (feat. Orelsan, Vald & Suikon Blaz AD)",
+  "Enfant lune",
+  "Scanner",
   "Pièces détachées",
-  "Scanner (feat. Léa Castel)",
+  "Paradis noir",
+  "Qui dit mieux",
+  "Déchiré",
+  "Banco",
+  "Du Plomb",
 ]
 
 links = [
   { to = "casseurs-flowters", type = "member" },
-  { to = "orelsan", type = "similar" },
-  { to = "romeo-elvis", type = "similar" },
-  { to = "skread", type = "similar" },
+  { to = "lomepal", type = "similar", proximity = 4, note = "Introspective, melancholy French rap with pop leanings." },
+  { to = "nekfeu", type = "scene", proximity = 3, note = "Leading figure of the same 2010s French rap generation." },
+  { to = "vald", type = "scene", proximity = 3, note = "Offbeat, self-deprecating French rap from the same era." },
+  { to = "disiz", type = "similar", proximity = 3, note = "Sensitive, confessional French rap open to pop." },
 ]
