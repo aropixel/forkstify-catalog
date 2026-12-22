@@ -5,19 +5,26 @@ spotify = "63MQldklfxkjYDoUE4Tppz"
 begin = "2001"
 origin = "Antibes"
 
-tags = ["dream-pop", "electronic", "shoegaze", "synth-pop", "fr", "2000s"]
+tags = ["synth-pop", "dream-pop", "shoegaze", "electronica", "fr", "2000s"]
 
 tops = [
   "Midnight City",
-  "Solitude (Felsmann + Tiley Reinterpretation)",
-  "Do It, Try It",
+  "Wait",
+  "Outro",
+  "Reunion",
+  "We Own the Sky",
+  "Kim & Jessie",
+  "Graveyard Girl",
+  "Steve McQueen",
+  "Run Into Flowers",
   "Oblivion",
-  "Un nouveau soleil",
 ]
 
 links = [
-  { to = "metronomy", type = "similar" },
-  { to = "the-xx", type = "audience" },
-  { to = "hot-chip", type = "audience" },
-  { to = "phoenix", type = "audience" },
+  { to = "ulrich-schnauss", type = "similar", proximity = 4, note = "Lush electronic music with shoegaze washes of sound, from the same era." },
+  { to = "my-bloody-valentine", type = "influence", proximity = 4, note = "The walls of blurred guitar texture on M83's early records." },
+  { to = "tears-for-fears", type = "influence", proximity = 3, note = "The grand 1980s synth-pop that 'Saturdays = Youth' and 'Hurry Up' look back to." },
+  { to = "cocteau-twins", type = "influence", proximity = 3, note = "Dreamy, ethereal production and vocals buried in the mix." },
+  { to = "air", type = "scene", proximity = 3, note = "French electronic acts with a cinematic, nostalgic synth sound." },
+  { to = "phoenix", type = "scene", proximity = 3, note = "French bands of the same generation who made 1980s-tinged pop big abroad." },
 ]

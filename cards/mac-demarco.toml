@@ -5,16 +5,26 @@ spotify = "3Sz7ZnJQBIHsXLUSo0OQtM"
 begin = "1990"
 origin = "Duncan"
 
-tags = ["indie-rock", "indie-pop", "jangle-pop", "folk-pop", "ca"]
+tags = ["slacker-rock", "jangle-pop", "indie-rock", "soft-rock", "ca"]
 
 tops = [
-  "Chamber Of Reflection",
-  "Heart To Heart",
+  "Chamber of Reflection",
+  "Freaking Out the Neighborhood",
   "My Kind of Woman",
-  "No Other Heart",
-  "Moonlight on the River",
+  "Salad Days",
+  "Ode to Viceroy",
+  "Let Her Go",
+  "Still Beating",
+  "Another One",
+  "Passing Out Pieces",
+  "On the Level",
 ]
 
 links = [
-  { to = "eyedress", type = "similar" },
+  { to = "connan-mockasin", type = "similar", proximity = 4, note = "Woozy, wobbly-guitar psych pop and a frequent collaborator." },
+  { to = "ariel-pink", type = "similar", proximity = 4, note = "Lo-fi, retro, tongue-in-cheek pop with warbly tape textures." },
+  { to = "haruomi-hosono", type = "influence", proximity = 4, note = "A hero of DeMarco's who shaped his relaxed synth and soft-rock side; DeMarco covered him." },
+  { to = "jonathan-richman", type = "influence", proximity = 3, note = "Plainspoken, goofy and tender songwriting over simple guitar." },
+  { to = "alex-calder", type = "scene", proximity = 3, note = "A Canadian peer and early collaborator with the same lo-fi jangle sound." },
+  { to = "unknown-mortal-orchestra", type = "similar", proximity = 3, note = "Lo-fi psych pop with warped, chorus-soaked guitars." },
 ]
