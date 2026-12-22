@@ -5,19 +5,25 @@ spotify = "2G7QgTep5IsJHGHm1hXygD"
 begin = "2000"
 origin = "Marseille"
 
-tags = ["fr", "2000s"]
+tags = ["synth-pop", "electropop", "indie-pop", "downtempo", "fr", "2000s"]
 
 tops = [
-  "Moon (And It Went Like)",
-  "Blow Up",
-  "Diamond Veins (Kid Francescoli Remix)",
-  "Nopalitos",
-  "The Player",
+  "Moon",
+  "Blow UP",
+  "Italia 90",
+  "Does She",
+  "Disco Queen",
+  "You Are Everywhere",
+  "Ces deux-là",
+  "Dirty Blonde",
+  "Lovedrops",
+  "1986",
 ]
 
 links = [
-  { to = "blow", type = "audience" },
-  { to = "camel-power-club", type = "audience" },
-  { to = "napkey", type = "audience" },
-  { to = "french-79", type = "audience" },
+  { to = "polo-and-pan", type = "similar", proximity = 4, note = "Sunny, cinematic French electropop with a nostalgic glow." },
+  { to = "agar-agar", type = "similar", proximity = 4, note = "Dreamy French synth-pop from the same generation." },
+  { to = "air", type = "influence", proximity = 4, note = "The vintage-synth, cinematic French pop he builds on." },
+  { to = "lewis-ofman", type = "similar", proximity = 3, note = "Breezy, retro French synth-pop." },
+  { to = "paradis", type = "scene", proximity = 3, note = "Romantic 2010s French electropop." },
 ]

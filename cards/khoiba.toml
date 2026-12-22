@@ -5,7 +5,7 @@ spotify = "5iQLIGJ8CIJZHs2Y1rcprB"
 begin = "2002"
 origin = "Prague"
 
-tags = ["downtempo", "electronic", "cz", "2000s"]
+tags = ["trip-hop", "electronic", "cz", "2000s"]
 
 tops = [
   "Make No Silence",
@@ -13,12 +13,4 @@ tops = [
   "Facilities",
   "Loading of Aching Heads",
   "Mellow Drama",
-]
-
-links = [
-  { to = "doz1jee", type = "audience" },
-  { to = "ancient-astronauts", type = "audience" },
-  { to = "cyesm", type = "audience" },
-  { to = "doctor-noodle", type = "audience" },
-  { to = "berry-weight", type = "audience" },
 ]

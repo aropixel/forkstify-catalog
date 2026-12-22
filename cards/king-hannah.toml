@@ -5,20 +5,27 @@ spotify = "7t00AYOoiQrcgNlpTkNer6"
 begin = "2017"
 origin = "Liverpool"
 
-tags = ["rock", "indie-rock", "shoegaze", "uk", "2010s"]
+tags = ["indie-rock", "slowcore", "alternative-rock", "dream-pop", "uk", "2010s"]
 
 tops = [
-  "New York, Let's Do Nothing",
-  "This Hotel Room",
-  "All Being Fine",
-  "The Moods That I Get In",
+  "A Well‐Made Woman",
+  "Crème Brûlée",
   "Big Swimmer",
+  "Somewhere Near El Paso",
+  "All Being Fine",
+  "Go‐Kart Kid (Hell No!)",
+  "New York, Let’s Do Nothing",
+  "The Moods That I Get In",
+  "Meal Deal",
+  "Like a Prayer",
 ]
 
 links = [
-  { to = "nick-cave-and-the-bad-seeds", type = "audience" },
-  { to = "pj-harvey", type = "similar" },
-  { to = "beth-gibbons", type = "audience" },
-  { to = "kevin-morby", type = "audience" },
   { to = "peter-kernel", type = "similar", note = "linked while listening, 2026-09-14" },
+  { to = "mazzy-star", type = "similar", proximity = 4, note = "Hazy, slow-burning vocals over sprawling guitar." },
+  { to = "portishead", type = "influence", proximity = 4, note = "Moody, smoky atmosphere they openly cite." },
+  { to = "pj-harvey", type = "influence", proximity = 4, note = "Dark, intense British guitar songwriting." },
+  { to = "sharon-van-etten", type = "similar", proximity = 4, note = "Brooding indie rock; she sings on Big Swimmer." },
+  { to = "low", type = "similar", proximity = 3, note = "Slow, spacious, slowcore dynamics." },
+  { to = "cat-power", type = "similar", proximity = 3, note = "Languid, confessional, Americana-tinged indie." },
 ]
