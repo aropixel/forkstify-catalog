@@ -5,19 +5,27 @@ spotify = "54QMjE4toDfiCryzYWCpXX"
 begin = "1999"
 origin = "Totnes"
 
-tags = ["synth-pop", "indietronica", "uk", "2010s"]
+tags = ["indietronica", "synth-pop", "alternative-dance", "indie-pop", "uk", "2010s"]
 
 tops = [
   "The Look",
   "The Bay",
-  "Everything Goes My Way",
-  "Salted Caramel Ice Cream",
   "Love Letters",
+  "I’m Aquarius",
+  "Everything Goes My Way",
+  "Heartbreaker",
+  "Radio Ladio",
+  "Holiday",
+  "Old Skool",
+  "Salted Caramel Ice Cream",
 ]
 
 links = [
-  { to = "hot-chip", type = "similar", note = "pop électronique anglaise dansante" },
-  { to = "phoenix", type = "scene", note = "pop précise à guitares et synthés" },
+  { to = "hot-chip", type = "similar", proximity = 5, note = "Quirky British electro-pop with deadpan vocals and danceable synths." },
+  { to = "phoenix", type = "similar", proximity = 4, note = "Sleek, melodic synth-flecked indie pop." },
+  { to = "friendly-fires", type = "scene", proximity = 4, note = "UK indie-dance contemporaries of the late 2000s." },
+  { to = "django-django", type = "similar", proximity = 3, note = "British art-pop mixing electronics with retro guitar pop." },
+  { to = "lcd-soundsystem", type = "similar", proximity = 3, note = "Dance-punk and electronic indie with a wry songwriting voice." },
 ]
 
 description = """

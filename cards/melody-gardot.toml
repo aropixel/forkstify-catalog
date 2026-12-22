@@ -5,19 +5,25 @@ spotify = "2P1puQXmG48EVLBrHbum1J"
 begin = "1985"
 origin = "New Jersey"
 
-tags = ["jazz", "vocal-jazz", "pop", "smooth-jazz", "us"]
+tags = ["vocal-jazz", "jazz-pop", "bossa-nova", "jazz-blues", "us"]
 
 tops = [
-  "Plus Fort Que Nous",
-  "Baby I'm A Fool",
-  "If You Love Me",
-  "Your Heart Is As Black As Night",
-  "Souvenirs manqués",
+  "Baby I'm a Fool",
+  "Who Will Comfort Me",
+  "Worrisome Heart",
+  "Your Heart Is as Black as Night",
+  "Our Love Is Easy",
+  "If the Stars Were Mine",
+  "Mira",
+  "Les Étoiles",
+  "Some Lessons",
+  "Same to You",
 ]
 
 links = [
-  { to = "lisa-ekdahl", type = "similar" },
-  { to = "madeleine-peyroux", type = "audience" },
-  { to = "norah-jones", type = "audience" },
-  { to = "stacey-kent", type = "audience" },
+  { to = "madeleine-peyroux", type = "similar", proximity = 5, note = "Intimate, retro, blues-tinged vocal jazz with a breathy delivery." },
+  { to = "norah-jones", type = "similar", proximity = 4, note = "Soft jazz-pop singer-songwriter in the same quiet register." },
+  { to = "stacey-kent", type = "similar", proximity = 4, note = "Delicate vocal jazz with a taste for bossa nova and French song." },
+  { to = "diana-krall", type = "similar", proximity = 4, note = "Contemporary jazz singer of lush, orchestrated ballads." },
+  { to = "gregory-porter", type = "similar", proximity = 3, note = "Modern vocal jazz from the same era and label world." },
 ]
