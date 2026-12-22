@@ -5,7 +5,7 @@ spotify = "1gR0gsQYfi6joyO1dlp76N"
 begin = "2003"
 origin = "Paris"
 
-tags = ["electro-house", "electro", "french-electro", "electronic", "fr", "2000s"]
+tags = ["french-electro", "electro-house", "french-house", "nu-disco", "fr", "2000s"]
 
 tops = [
   "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
@@ -16,8 +16,10 @@ tops = [
 ]
 
 links = [
-  { to = "digitalism", type = "audience" },
-  { to = "yuksek", type = "audience" },
-  { to = "sebastian", type = "audience" },
-  { to = "daft-punk", type = "similar" },
+  { to = "sebastian", type = "scene", proximity = 5, note = "Fellow Ed Banger producer with the same distorted, aggressive French electro sound." },
+  { to = "daft-punk", type = "influence", proximity = 5, note = "The French touch duo whose disco-house blueprint Justice made harder and dirtier." },
+  { to = "mr-oizo", type = "scene", proximity = 4, note = "Parisian Ed Banger stablemate making off-kilter, filtered electro." },
+  { to = "kavinsky", type = "scene", proximity = 4, note = "Part of the same late-2000s Paris electro wave, with shared retro-synth looks and touring." },
+  { to = "digitalism", type = "similar", proximity = 4, note = "A contemporary duo with the same rock-tinged, distorted electro house." },
+  { to = "breakbot", type = "scene", proximity = 3, note = "Ed Banger labelmate on the funkier, disco side of the same scene." },
 ]

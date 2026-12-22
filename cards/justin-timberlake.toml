@@ -5,19 +5,26 @@ spotify = "31TPClRtHm23RisEBtV3X7"
 begin = "1981"
 origin = "Memphis"
 
-tags = ["pop", "dance-pop", "r-and-b", "contemporary-r-and-b", "us"]
+tags = ["dance-pop", "contemporary-r-and-b", "pop-soul", "pop", "us"]
 
 tops = [
-  "What Goes Around.../...Comes Around (Interlude)",
-  "SexyBack (feat. Timbaland)",
   "Cry Me a River",
+  "SexyBack",
   "Rock Your Body",
-  "My Love (feat. T.I.)",
+  "Mirrors",
+  "CAN’T STOP THE FEELING! (original song from DreamWorks Animation’s “TROLLS”)",
+  "My Love",
+  "What Goes Around… Comes Around (radio edit)",
+  "Suit & Tie",
+  "Like I Love You",
+  "Señorita",
 ]
 
 links = [
-  { to = "rihanna", type = "similar" },
-  { to = "beyonce", type = "similar" },
-  { to = "destinys-child", type = "similar" },
-  { to = "timbaland", type = "similar" },
+  { to = "timbaland", type = "influence", proximity = 5, note = "Main producer of FutureSex/LoveSounds and The 20/20 Experience, who shaped JT's solo sound." },
+  { to = "michael-jackson", type = "influence", proximity = 5, note = "JT's falsetto, dancing and R&B-pop style come straight from Jackson." },
+  { to = "usher", type = "similar", proximity = 4, note = "A 2000s male R&B-pop star with the same polished, dance-driven hits." },
+  { to = "the-neptunes", type = "influence", proximity = 4, note = "Produced much of Justified, including Like I Love You and Señorita." },
+  { to = "bruno-mars", type = "similar", proximity = 4, note = "A retro-soul and funk pop showman in the same vein." },
+  { to = "chris-brown", type = "similar", proximity = 3, note = "A singer-dancer doing the same kind of R&B-pop." },
 ]

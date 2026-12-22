@@ -5,18 +5,26 @@ spotify = "5K4W6rqBFWDnAN6FQUkS6x"
 begin = "1977"
 origin = "Atlanta"
 
-tags = ["hip-hop", "pop-rap", "experimental-hip-hop", "pop", "us"]
+tags = ["hip-hop", "pop-rap", "chipmunk-soul", "experimental-hip-hop", "us"]
 
 tops = [
-  "TRUE LOVE",
-  "530",
-  "HAPPY",
-  "BURN EVERYTHING",
-  "PABLO",
+  "Gold Digger",
+  "Stronger",
+  "Jesus Walks",
+  "Runaway",
+  "Power",
+  "Heartless",
+  "Through the Wire",
+  "Flashing Lights",
+  "All of the Lights",
+  "Good Life",
 ]
 
 links = [
-  { to = "cordae", type = "similar" },
-  { to = "denzel-curry", type = "similar" },
-  { to = "travis-scott", type = "similar" },
+  { to = "jay-z", type = "similar", proximity = 5, note = "A Roc-A-Fella mentor and collaborator, who made Watch the Throne with him." },
+  { to = "kid-cudi", type = "influence", proximity = 5, note = "Key collaborator on 808s & Heartbreak's melodic, moody rap." },
+  { to = "common", type = "scene", proximity = 4, note = "A Chicago rapper Kanye produced for, with the same soulful, conscious early style." },
+  { to = "pusha-t", type = "scene", proximity = 4, note = "A G.O.O.D. Music rapper Kanye produced for, often appearing on his albums." },
+  { to = "travis-scott", type = "influence", proximity = 4, note = "His dark, experimental production grew out of Yeezus-era Kanye." },
+  { to = "lupe-fiasco", type = "scene", proximity = 3, note = "A Chicago rapper from the same mid-2000s backpack-to-mainstream wave." },
 ]
