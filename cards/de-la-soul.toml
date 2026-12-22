@@ -5,17 +5,28 @@ spotify = "1Z8ODXyhEBi3WynYw0Rya6"
 begin = "1987"
 origin = "Amityville"
 
-tags = ["hip-hop", "jazz-rap", "conscious-hip-hop", "east-coast-hip-hop", "us", "80s"]
+tags = ["alternative-hip-hop", "jazz-rap", "conscious-hip-hop", "east-coast-hip-hop", "us", "80s"]
 
 tops = [
-  "Feel Good Inc.",
-  "It Runs Through Me (feat. De La Soul)",
-  "All Good?",
-  "All Good",
   "Me Myself and I",
+  "The Magic Number",
+  "Eye Know",
+  "Buddy",
+  "Say No Go",
+  "Potholes in My Lawn",
+  "Stakes Is High",
+  "Ego Trippin’, Part Two",
+  "Breakadawn",
+  "Oooh",
 ]
 
 links = [
   { to = "kendrick-lamar", type = "scene", note = "même époque et pays, genres proches : hip-hop, jazz-rap" },
   { to = "cordae", type = "scene", note = "même époque et pays, genres proches : conscious-hip-hop, hip-hop, jazz-rap" },
+  { to = "a-tribe-called-quest", type = "similar", proximity = 5, note = "Fellow Native Tongues group with the same playful, jazzy hip hop." },
+  { to = "jungle-brothers", type = "scene", proximity = 5, note = "Native Tongues founders from the same New York scene." },
+  { to = "black-sheep", type = "scene", proximity = 4, note = "Native Tongues group with a similar humour and sampling style." },
+  { to = "the-pharcyde", type = "similar", proximity = 4, note = "West Coast group with the same quirky alternative rap." },
+  { to = "digable-planets", type = "similar", proximity = 3, note = "Jazz rap of the same era." },
+  { to = "gorillaz", type = "similar", proximity = 3, note = "Collaborators on Feel Good Inc., heirs to their playful sampling." },
 ]

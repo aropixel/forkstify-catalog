@@ -6,19 +6,26 @@ begin = "1947"
 end = "2016"
 origin = "Brixton"
 
-tags = ["art-rock", "glam-rock", "alternative-rock", "pop", "uk"]
+tags = ["art-rock", "glam-rock", "art-pop", "pop-rock", "uk"]
 
 tops = [
-  "Starman",
-  "Under Pressure",
-  "\"Heroes\"",
   "Space Oddity",
-  "Modern Love",
+  "Life on Mars?",
+  "“Heroes”",
+  "Starman",
+  "Changes",
+  "Ashes to Ashes",
+  "Let’s Dance",
+  "Rebel Rebel",
+  "Ziggy Stardust",
+  "The Man Who Sold the World",
 ]
 
 links = [
-  { to = "the-rolling-stones", type = "audience" },
-  { to = "paul-mccartney", type = "similar" },
-  { to = "queen", type = "similar" },
-  { to = "the-beatles", type = "similar" },
+  { to = "roxy-music", type = "similar", proximity = 5, note = "The other great British art-glam band of the early 1970s." },
+  { to = "iggy-pop", type = "influence", proximity = 4, note = "Close friend and collaborator; Bowie produced The Idiot and Lust for Life." },
+  { to = "brian-eno", type = "influence", proximity = 4, note = "Shaped the Berlin trilogy Low, “Heroes” and Lodger." },
+  { to = "t-rex", type = "scene", proximity = 4, note = "Marc Bolan's band, Bowie's rival at the top of glam rock." },
+  { to = "lou-reed", type = "influence", proximity = 4, note = "Bowie produced Transformer, and the Velvet Underground shaped his art rock." },
+  { to = "mott-the-hoople", type = "scene", proximity = 3, note = "Glam band Bowie revived with All the Young Dudes." },
 ]

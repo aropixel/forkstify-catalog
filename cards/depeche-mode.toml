@@ -5,17 +5,26 @@ spotify = "762310PdDnwsDxAQxzQkfX"
 begin = "1980"
 origin = "Basildon"
 
-tags = ["electronic", "synth-pop", "new-wave", "alternative-rock", "uk", "80s"]
+tags = ["synth-pop", "new-wave", "electronic-rock", "dark-wave", "uk", "80s"]
 
 tops = [
-  "Enjoy the Silence",
-  "Just Can't Get Enough",
   "Personal Jesus",
+  "Enjoy the Silence (single mix)",
+  "Just Can't Get Enough",
   "Never Let Me Down Again",
-  "Shake the Disease",
+  "Policy of Truth",
+  "People Are People",
+  "Everything Counts",
+  "Walking in My Shoes",
+  "Master and Servant",
+  "I Feel You",
 ]
 
 links = [
-  { to = "the-cure", type = "similar" },
-  { to = "new-order", type = "similar" },
+  { to = "new-order", type = "similar", proximity = 5, note = "The other giant of British electronic new wave." },
+  { to = "orchestral-manoeuvres-in-the-dark", type = "scene", proximity = 4, note = "Early-80s British synth-pop peers." },
+  { to = "pet-shop-boys", type = "similar", proximity = 4, note = "British synth-pop duo with a similar staying power." },
+  { to = "the-cure", type = "similar", proximity = 4, note = "Dark, melancholic 80s British band with a huge cult following." },
+  { to = "nine-inch-nails", type = "influence", proximity = 4, note = "Industrial rock deeply shaped by Depeche Mode's darker records." },
+  { to = "kraftwerk", type = "influence", proximity = 4, note = "The electronic pioneers who made Depeche Mode possible." },
 ]

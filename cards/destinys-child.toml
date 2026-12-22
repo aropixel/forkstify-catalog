@@ -6,18 +6,28 @@ begin = "1990"
 end = "2006"
 origin = "Houston"
 
-tags = ["pop", "contemporary-r-and-b", "dance-pop", "pop-soul", "us", "90s"]
+tags = ["contemporary-r-and-b", "dance-pop", "hip-hop-soul", "pop", "us", "90s"]
 
 tops = [
   "Say My Name",
   "Survivor",
+  "Bootylicious",
+  "Independent Women, Part I",
   "Bills, Bills, Bills",
-  "Emotion",
+  "Jumpin, Jumpin",
   "Lose My Breath",
+  "Soldier",
+  "Cater 2 U",
+  "No, No, No, Part 2",
 ]
 
 links = [
   { to = "beyonce", type = "member", note = "membre (1990–…)" },
   { to = "kelly-rowland", type = "member", note = "membre (1990–…)" },
   { to = "michelle-williams", type = "member", note = "membre (2000–…)" },
+  { to = "tlc", type = "similar", proximity = 5, note = "The other huge female R&B trio of the late 1990s." },
+  { to = "en-vogue", type = "influence", proximity = 4, note = "Female R&B vocal group that paved the way for them." },
+  { to = "swv", type = "similar", proximity = 4, note = "1990s female R&B group with tight harmonies." },
+  { to = "xscape", type = "similar", proximity = 3, note = "Female R&B group of the same era." },
+  { to = "brandy", type = "scene", proximity = 3, note = "Late-90s R&B contemporary in the same style." },
 ]
