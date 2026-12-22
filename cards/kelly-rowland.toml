@@ -5,19 +5,26 @@ spotify = "3AuMNF8rQAKOzjYppFNAoB"
 begin = "1981"
 origin = "Atlanta"
 
-tags = ["contemporary-r-and-b", "pop", "dance-pop", "electro-house", "us"]
+tags = ["contemporary-r-and-b", "dance-pop", "pop", "us"]
 
 tops = [
-  "Commander",
-  "Work (Freemasons Radio Edit)",
+  "Dilemma",
   "Motivation",
-  "Hitman",
-  "Like This (feat. Eve) (Album Version)",
+  "Stole",
+  "When Love Takes Over",
+  "Commander",
+  "Like This",
+  "Work",
+  "Kisses Down Low",
+  "Down for Whatever",
+  "Train on a Track",
 ]
 
 links = [
   { to = "destinys-child", type = "member", note = "membre (1990–…)" },
-  { to = "beyonce", type = "similar" },
-  { to = "justin-timberlake", type = "similar" },
-  { to = "jamie-foxx", type = "audience" },
+  { to = "ciara", type = "similar", proximity = 4, note = "2000s–2010s R&B singer working between club pop and slow jams." },
+  { to = "keri-hilson", type = "similar", proximity = 4, note = "Atlanta-linked R&B pop from the same years." },
+  { to = "brandy", type = "similar", proximity = 4, note = "Mainstream R&B vocalist from the same era." },
+  { to = "monica", type = "scene", proximity = 3, note = "Atlanta R&B singer of the same generation." },
+  { to = "ashanti", type = "similar", proximity = 3, note = "Early-2000s R&B singer with pop crossover hits." },
 ]
