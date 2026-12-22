@@ -5,7 +5,7 @@ spotify = "3YdIpKk40myJ3aC29izFRW"
 begin = "2010"
 origin = "Bordeaux"
 
-tags = ["fr", "2010s"]
+tags = ["garage-rock", "psychedelic-rock", "garage-punk", "fr", "2010s"]
 
 tops = [
   "Complex Situation",
@@ -17,8 +17,8 @@ tops = [
 
 links = [
   { to = "arthur-satan", type = "member", note = "member (…–…)" },
-  { to = "traams", type = "audience" },
-  { to = "peter-kernel", type = "audience" },
-  { to = "cheveu", type = "audience" },
-  { to = "fat-white-family", type = "audience" },
+  { to = "thee-oh-sees", type = "similar", proximity = 4, note = "The same frantic, fuzzy psych-garage." },
+  { to = "ty-segall", type = "similar", proximity = 4, note = "Loud, psychedelic garage rock from the same 2010s revival." },
+  { to = "magnetix", type = "scene", proximity = 4, note = "Another garage band from the Bordeaux underground." },
+  { to = "cheveu", type = "scene", proximity = 3, note = "Part of the same French garage-punk underground." },
 ]

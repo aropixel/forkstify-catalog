@@ -5,7 +5,7 @@ spotify = "6nqfL5IiBY4ouClK4rjTn6"
 begin = "1958"
 origin = "Bruntál"
 
-tags = ["cz"]
+tags = ["avant-folk", "experimental", "free-improvisation", "contemporary-folk", "cz"]
 
 tops = [
   "Zeleny Vinecek",
@@ -18,9 +18,7 @@ tops = [
 links = [
   { to = "vladimir-vaclavek", type = "collab", note = "Bílé inferno, 1997" },
   { to = "dunaj", type = "collab", note = "Iva Bittová + Dunaj, 1989; Pustit musíš, 1996" },
-  { to = "vincent-beer-demander", type = "audience" },
-  { to = "jun-miyake", type = "audience" },
-  { to = "trio-zephyr", type = "audience" },
-  { to = "dead-combo", type = "audience" },
-  { to = "rodrigo-leao", type = "audience" },
+  { to = "meredith-monk", type = "similar", proximity = 4, note = "Both use extended vocal technique and wordless, ritual-like song." },
+  { to = "uz-jsme-doma", type = "scene", proximity = 3, note = "Both come out of the same Czech alternative and avant-rock underground." },
+  { to = "dagmar-andrtova-vonkova", type = "similar", proximity = 3, note = "Another Czech singer-instrumentalist working in experimental, folk-rooted song." },
 ]
