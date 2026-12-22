@@ -5,7 +5,7 @@ spotify = "6WV6gvsN4AsrOJ7kWSUKgL"
 begin = "1986"
 origin = "Brno"
 
-tags = ["cz", "80s"]
+tags = ["alternative-rock", "art-rock", "experimental-rock", "cz", "80s"]
 
 tops = [
   "Venus",
@@ -17,8 +17,7 @@ tops = [
 
 links = [
   { to = "vladimir-vaclavek", type = "member", note = "member (1986–1991)" },
-  { to = "michal-pavlicek", type = "audience" },
-  { to = "mnaga-a-zdorp", type = "audience" },
-  { to = "j-a-r", type = "audience" },
-  { to = "hudba-praha", type = "audience" },
+  { to = "uz-jsme-doma", type = "scene", proximity = 4, note = "Czech underground art-rock from the late-1980s scene." },
+  { to = "psi-vojaci", type = "scene", proximity = 3, note = "Leading Czech alternative band of the same era." },
+  { to = "iva-bittova", type = "scene", proximity = 3, note = "Brno experimental singer and violinist whose work often crossed paths with the band." },
 ]
