@@ -5,19 +5,25 @@ spotify = "0LZac5VicY19QLaIUvIB0G"
 begin = "1983"
 origin = "Penboyr"
 
-tags = ["uk"]
+tags = ["art-pop", "art-rock", "indie-rock", "psychedelic-pop", "uk"]
 
 tops = [
-  "Heaven Is No Feeling",
-  "Are You with Me Now?",
+  "Are You With Me Now?",
+  "Wild",
+  "Crab Day",
   "Home to You",
-  "Always The Same (feat. St. Vincent)",
-  "Mothers of Riches",
+  "Daylight Matters",
+  "Moderation",
+  "Mirror Me",
+  "I Can’t Help You",
+  "Puts Me to Work",
+  "Love Is Not Love",
 ]
 
 links = [
-  { to = "lael-neale", type = "audience" },
-  { to = "destroyer", type = "audience" },
-  { to = "stereolab", type = "audience" },
-  { to = "panda-bear", type = "audience" },
+  { to = "aldous-harding", type = "similar", proximity = 4, note = "Odd, angular art-folk; Le Bon produced her albums." },
+  { to = "white-fence", type = "similar", proximity = 4, note = "Tim Presley's skewed psych-pop, a close collaborator." },
+  { to = "gruff-rhys", type = "scene", proximity = 4, note = "Welsh psychedelic pop singing in Welsh and English." },
+  { to = "deerhunter", type = "similar", proximity = 3, note = "Art-rock kin; Bradford Cox collaborated with her and she produced their album." },
+  { to = "stereolab", type = "influence", proximity = 3, note = "Cool, motorik art pop that echoes in her sound." },
 ]

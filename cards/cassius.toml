@@ -5,7 +5,7 @@ spotify = "4sf3QZW8a3xZ14IGsOAzoy"
 begin = "1996"
 origin = "Paris"
 
-tags = ["electronic", "french-house", "nu-disco", "electro-house", "fr", "90s"]
+tags = ["french-house", "house", "electronic", "fr", "90s"]
 
 tops = [
   "I <3 U SO",
@@ -16,8 +16,9 @@ tops = [
 ]
 
 links = [
-  { to = "etienne-de-crecy", type = "similar" },
-  { to = "yuksek", type = "audience" },
-  { to = "alex-gopher", type = "audience" },
-  { to = "myd", type = "audience" },
+  { to = "daft-punk", type = "scene", proximity = 5, note = "Founders of the late-1990s Paris French touch." },
+  { to = "etienne-de-crecy", type = "scene", proximity = 4, note = "French touch producer, Zdar's partner in Motorbass." },
+  { to = "bob-sinclar", type = "scene", proximity = 4, note = "Filter-house hits from the same Paris scene." },
+  { to = "alan-braxe", type = "similar", proximity = 4, note = "Filtered, disco-sampling French house." },
+  { to = "air", type = "scene", proximity = 3, note = "Another side of the late-1990s French touch." },
 ]

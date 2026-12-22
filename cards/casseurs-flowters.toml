@@ -4,19 +4,27 @@ mbid = "0e2fe8d5-08d6-4b6c-9e59-a0858cdcdf77"
 spotify = "5sXx89ZqVFOUKTl5g2uiST"
 begin = "2000"
 
-tags = ["comedy-hip-hop", "hip-hop", "fr", "2000s"]
+tags = ["hip-hop", "comedy-hip-hop", "pop-rap", "fr", "2000s"]
 
 tops = [
-  "Si facile",
-  "Inachevés",
   "À l’heure où je me couche",
   "15h02 - Regarde comme il fait beau (dehors)",
-  "06h16 - Des histoires à raconter",
+  "16h00 - Tu m'dois d'l'oseille",
+  "01h47 - Change de pote",
+  "19h26 - La Mort du disque",
+  "Inachevés",
+  "Si facile",
+  "14 grammes de bordel",
+  "18h30 - Bloqué",
+  "Quand ton père t’engueule",
 ]
 
 links = [
   { to = "gringe", type = "member" },
   { to = "orelsan", type = "member" },
-  { to = "skread", type = "similar" },
-  { to = "romeo-elvis", type = "similar" },
+  { to = "klub-des-loosers", type = "similar", proximity = 4, note = "Caen-area French rap built on self-mockery and loser humour." },
+  { to = "svinkels", type = "similar", proximity = 4, note = "Rowdy, comic French rap about drinking and slacking." },
+  { to = "vald", type = "similar", proximity = 4, note = "Absurd, self-deprecating French rap of the same generation." },
+  { to = "1995", type = "scene", proximity = 3, note = "Part of the same early-2010s revival of French rap." },
+  { to = "lomepal", type = "similar", proximity = 3, note = "French rap about slacker life, with a pop touch." },
 ]

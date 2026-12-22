@@ -5,20 +5,30 @@ spotify = "6G7OerKc3eBO9sVkRNopFC"
 begin = "1972-01-21"
 origin = "Atlanta"
 
-tags = ["indie-folk", "soul", "us", "2000s"]
+tags = ["indie-rock", "singer-songwriter", "indie-folk", "slowcore", "us", "2000s"]
 
 tops = [
+  "The Greatest",
+  "Cross Bones Style",
   "Sea of Love",
+  "Nude as the News",
+  "He War",
+  "Maybe Not",
   "Lived in Bars",
-  "Metal Heart",
+  "Good Woman",
+  "Ruin",
   "Manhattan",
-  "In This Hole",
-  "Nude As the News",
 ]
 
 links = [
   { to = "dirty-three", type = "collab", note = "Moon Pix enregistré avec eux" },
   { to = "fiona-apple", type = "scene", note = "songwriting américain à vif" },
+  { to = "smog", type = "similar", proximity = 4, note = "Spare, low-key 1990s indie songwriting on the same circuit." },
+  { to = "pj-harvey", type = "similar", proximity = 4, note = "Raw, intense female-led alternative songwriting of the 1990s." },
+  { to = "sharon-van-etten", type = "influence", proximity = 4, note = "A later indie songwriter in Cat Power's shadow." },
+  { to = "angel-olsen", type = "influence", proximity = 4, note = "Heir to her smoky, haunted vocal folk-rock." },
+  { to = "mazzy-star", type = "similar", proximity = 4, note = "Hushed, dreamy, blues-tinged indie rock." },
+  { to = "liz-phair", type = "scene", proximity = 3, note = "1990s Matador-era female indie songwriter." },
 ]
 
 description = """
