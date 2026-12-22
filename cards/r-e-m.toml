@@ -6,19 +6,26 @@ begin = "1980"
 end = "2011"
 origin = "Athens"
 
-tags = ["alternative-rock", "jangle-pop", "pop-rock", "rock", "us", "80s"]
+tags = ["alternative-rock", "jangle-pop", "indie-rock", "folk-rock", "us", "80s"]
 
 tops = [
   "Losing My Religion",
-  "Shiny Happy People",
+  "Everybody Hurts",
+  "It’s the End of the World as We Know It (and I Feel Fine)",
+  "Man on the Moon",
   "The One I Love",
+  "Nightswimming",
+  "Radio Free Europe",
+  "Orange Crush",
   "Drive",
-  "Man On The Moon",
+  "Shiny Happy People",
 ]
 
 links = [
-  { to = "u2", type = "similar" },
-  { to = "the-cranberries", type = "similar" },
-  { to = "david-bowie", type = "similar" },
-  { to = "iggy-pop", type = "audience" },
+  { to = "the-byrds", type = "influence", proximity = 4, note = "Their jangly 12-string guitar sound is at the root of Peter Buck's playing." },
+  { to = "the-b-52s", type = "scene", proximity = 4, note = "Fellow pioneers of the Athens, Georgia scene." },
+  { to = "pylon", type = "scene", proximity = 4, note = "Athens post-punk band that R.E.M. looked up to." },
+  { to = "the-replacements", type = "similar", proximity = 3, note = "Leading American college rock band of the 1980s." },
+  { to = "the-smiths", type = "similar", proximity = 3, note = "British counterpart in 1980s jangling guitar pop." },
+  { to = "let-s-active", type = "scene", proximity = 3, note = "Mitch Easter's band; he co-produced R.E.M.'s first records." },
 ]
