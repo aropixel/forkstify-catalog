@@ -8,9 +8,21 @@ origin = "Allahabad"
 tags = ["hindustani-classical", "indian-classical", "in"]
 
 tops = [
-  "Folktune",
-  "Raga Madhuvanti",
-  "Abhogi",
-  "Raga Durga",
-  "Breath Of Life",
+  "Call Of The Valley",
+  "Raga Bhoopali",
+  "Rāg Ahir Bhairav",
+  "Raga Jhinjhoti",
+  "Rāg Lalit",
+  "Rāg Kaunsī Kānhṛā",
+  "Raga Darbari Kanada: Alap and Jor",
+  "Raga Malkauns",
+  "Raga Hansadhwani",
+]
+
+links = [
+  { to = "pannalal-ghosh", type = "influence", proximity = 4, note = "He made the bansuri a concert instrument, opening the way for Chaurasia." },
+  { to = "ronu-majumdar", type = "similar", proximity = 4, note = "A leading Hindustani bansuri player of the next generation." },
+  { to = "brij-bhushan-kabra", type = "scene", proximity = 4, note = "Played slide guitar alongside him on Call of the Valley." },
+  { to = "ravi-shankar", type = "scene", proximity = 3, note = "A Hindustani instrumental master who brought ragas to audiences worldwide." },
+  { to = "zakir-hussain", type = "scene", proximity = 3, note = "Tabla maestro and frequent concert partner." },
 ]
