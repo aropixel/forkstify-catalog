@@ -5,18 +5,26 @@ spotify = "7jy3rLJdDQY21OgRLCZ9sD"
 begin = "1994"
 origin = "Seattle"
 
-tags = ["rock", "alternative-rock", "post-grunge", "hard-rock", "us", "90s"]
+tags = ["alternative-rock", "post-grunge", "hard-rock", "us", "90s"]
 
 tops = [
   "Everlong",
   "The Pretender",
   "Learn to Fly",
-  "Walk",
+  "Best of You",
+  "My Hero",
+  "Times Like These",
+  "Monkey Wrench",
   "All My Life",
+  "Big Me",
+  "Walk",
 ]
 
 links = [
-  { to = "red-hot-chili-peppers", type = "similar" },
-  { to = "nirvana", type = "audience" },
-  { to = "weezer", type = "similar" },
+  { to = "queens-of-the-stone-age", type = "similar", proximity = 4, note = "Heavy, riff-driven American rock from the same era. Dave Grohl drummed on their 2002 album Songs for the Deaf." },
+  { to = "pearl-jam", type = "scene", proximity = 4, note = "Seattle stadium rock that came out of grunge and lasted for decades." },
+  { to = "soundgarden", type = "scene", proximity = 3, note = "Seattle grunge peers with the same loud, melodic hard-rock side." },
+  { to = "husker-du", type = "influence", proximity = 4, note = "Grohl often names their melodic, noisy punk as a model for the band's sound." },
+  { to = "pixies", type = "influence", proximity = 3, note = "Their quiet-verse, loud-chorus dynamics shaped the band's early songs." },
+  { to = "weezer", type = "similar", proximity = 3, note = "1990s American alt-rock built on catchy power-pop hooks." },
 ]

@@ -5,19 +5,26 @@ spotify = "0OdUWJ0sBjDrqHygGUXeCF"
 begin = "2004"
 origin = "Seattle"
 
-tags = ["indie-rock", "indie-folk", "americana", "folk-pop", "us", "2000s"]
+tags = ["indie-rock", "indie-folk", "alternative-country", "us", "2000s"]
 
 tops = [
   "The Funeral",
-  "No One's Gonna Love You",
-  "The Funeral (Live Acoustic)",
-  "The Funeral (2025 Edit)",
-  "Casual Party",
+  "No One’s Gonna Love You",
+  "Is There a Ghost",
+  "Laredo",
+  "Monsters",
+  "Ode to LRC",
+  "Factory",
+  "Compliments",
+  "Marry Song",
+  "The Great Salt Lake",
 ]
 
 links = [
-  { to = "the-national", type = "similar" },
-  { to = "jake-bugg", type = "audience" },
-  { to = "bombay-bicycle-club", type = "similar" },
-  { to = "the-shins", type = "audience" },
+  { to = "my-morning-jacket", type = "similar", proximity = 5, note = "Reverb-drenched Southern-tinged indie rock with soaring vocals." },
+  { to = "fleet-foxes", type = "scene", proximity = 4, note = "Seattle/Sub Pop indie folk of the same era." },
+  { to = "the-shins", type = "scene", proximity = 3, note = "Sub Pop labelmates in mid-2000s melodic indie." },
+  { to = "midlake", type = "similar", proximity = 3, note = "Folk-rock-leaning indie with Americana roots." },
+  { to = "iron-and-wine", type = "scene", proximity = 3, note = "Sub Pop's 2000s indie folk and Americana." },
+  { to = "neil-young", type = "influence", proximity = 4, note = "Plaintive high voice and country-rock guitar textures." },
 ]

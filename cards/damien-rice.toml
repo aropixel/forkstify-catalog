@@ -5,19 +5,29 @@ spotify = "14r9dR01KeBLFfylVSKCZQ"
 begin = "1973-12-07"
 origin = "Celbridge"
 
-tags = ["folk", "singer-songwriter", "irlande", "2000s"]
+tags = ["singer-songwriter", "indie-folk", "contemporary-folk", "2000s"]
 
 tops = [
   "The Blower's Daughter",
-  "9 Crimes",
   "Cannonball",
-  "Volcano",
   "Delicate",
+  "9 Crimes",
+  "Volcano",
+  "Cold Water",
+  "Older Chests",
+  "I Remember",
+  "Amie",
+  "Elephant",
 ]
 
 links = [
   { to = "lisa-hannigan", type = "collab", note = "voix des premiers albums, partie en solo" },
-  { to = "glen-hansard", type = "scene", note = "folk irlandais de la même génération" },
+  { to = "glen-hansard", type = "similar", proximity = 4, note = "Irish singer-songwriter with the same raw, emotional acoustic intensity." },
+  { to = "ray-lamontagne", type = "similar", proximity = 4, note = "Hushed, soulful acoustic songwriting of the same 2000s wave." },
+  { to = "jose-gonzalez", type = "similar", proximity = 4, note = "Intimate nylon-string folk with a similar quiet melancholy." },
+  { to = "ben-howard", type = "similar", proximity = 3, note = "Brooding acoustic folk-pop that follows in his footsteps." },
+  { to = "iron-and-wine", type = "similar", proximity = 3, note = "Whispered, intimate indie folk." },
+  { to = "jeff-buckley", type = "influence", proximity = 3, note = "His emotional vocal reach is a clear touchstone." },
 ]
 
 description = """

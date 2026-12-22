@@ -5,19 +5,21 @@ spotify = "6SOfR3vMDf9otrCMyzrdDn"
 begin = "2009"
 origin = "Nantes"
 
-tags = ["rap-francais", "electronique", "chanson", "fr", "2010s"]
+tags = ["alternative-hip-hop", "chanson-francaise", "electronic", "fr", "2010s"]
 
 tops = [
-  "Cent fois",
+  "Digère et recrache",
+  "Mélanco",
+  "Poudrière",
+  "Les pigeons de Skinner I",
   "Bouche",
-  "Oui",
-  "Polaroïd",
-  "Un deux trois",
 ]
 
 links = [
-  { to = "odezenne", type = "similar", note = "rap-chanson électronique, même génération" },
   { to = "stupeflip", type = "similar", note = "goût du collage et du hors-format" },
+  { to = "odezenne", type = "similar", proximity = 4, note = "French spoken-rap over moody electronic and live production, with literary lyrics." },
+  { to = "fauve", type = "similar", proximity = 4, note = "Intense, spoken French poetry delivered over band and electronic backing." },
+  { to = "hocus-pocus", type = "scene", proximity = 3, note = "Nantes hip hop scene, live-band approach to French rap." },
 ]
 
 description = """

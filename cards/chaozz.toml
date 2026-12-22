@@ -16,9 +16,6 @@ tops = [
 
 links = [
   { to = "prago-union", type = "family", note = "Kato, from Chaozz to Prago Union" },
-  { to = "vidiek", type = "audience" },
-  { to = "michal-david", type = "audience" },
-  { to = "elan", type = "audience" },
-  { to = "stanislav-hlozek", type = "audience" },
-  { to = "daniel-landa", type = "audience" },
+  { to = "peneri-strycka-homeboye", type = "scene", proximity = 4, note = "Founding crew of 1990s Czech hip hop." },
+  { to = "indy-and-wich", type = "scene", proximity = 3, note = "Late-1990s Czech hip hop duo of the same scene." },
 ]

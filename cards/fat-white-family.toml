@@ -5,19 +5,26 @@ spotify = "5ztBFCBEL7OtjdAt98RnD4"
 begin = "2011"
 origin = "Peckham"
 
-tags = ["garage-rock-revival", "lo-fi", "neo-psychedelia", "post-punk", "uk", "2010s"]
+tags = ["post-punk", "garage-punk", "psychedelic-rock", "art-punk", "uk", "2010s"]
 
 tops = [
+  "Touch the Leather",
+  "I Am Mark E Smith",
   "Whitest Boy on the Beach",
   "Feet",
-  "Tastes Good With The Money",
-  "When I Leave",
-  "Religion for One",
+  "Tinfoil Deathstar",
+  "Bomb Disneyland",
+  "Is It Raining in Your Mouth?",
+  "Auto Neutron",
+  "Cream of the Young",
+  "Borderline",
 ]
 
 links = [
-  { to = "peter-kernel", type = "audience" },
-  { to = "fontaines-d-c", type = "similar" },
-  { to = "idles", type = "similar" },
-  { to = "sleaford-mods", type = "similar" },
+  { to = "country-teasers", type = "similar", proximity = 4, note = "Same sleazy, provocative, lo-fi take on post-punk and country." },
+  { to = "the-fall", type = "influence", proximity = 4, note = "A big influence, which they nod to in 'I Am Mark E Smith'." },
+  { to = "shame", type = "scene", proximity = 4, note = "Came out of the same South London scene around the Queen's Head and the Windmill." },
+  { to = "goat-girl", type = "scene", proximity = 4, note = "Same South London scene, same murky post-punk." },
+  { to = "the-birthday-party", type = "influence", proximity = 3, note = "Chaotic, menacing post-punk they clearly draw on." },
+  { to = "black-midi", type = "scene", proximity = 3, note = "A later band from the same Windmill scene in Brixton." },
 ]

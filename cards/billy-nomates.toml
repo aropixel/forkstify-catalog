@@ -3,17 +3,23 @@ name = "Billy Nomates"
 mbid = "a9b2d360-0ebc-47d9-9870-a7e7b225b365"
 spotify = "0QJaBD8Piha8IEwKtNpBOB"
 
-tags = ["indie-rock", "post-punk", "uk"]
+tags = ["post-punk", "synth-pop", "art-punk", "uk"]
 
 tops = [
-  "The Test",
-  "Nothin Worth Winnin",
-  "Life's Unfair",
-  "Override",
+  "No",
+  "FNP",
+  "Hippy Elite",
+  "Supermarket Sweep",
+  "Mudslinger",
+  "Emergency Telephone",
+  "balance is gone",
+  "blue bones (deathwish)",
+  "spite",
   "Metalhorse",
 ]
 
 links = [
-  { to = "sleaford-mods", type = "similar" },
-  { to = "idles", type = "similar" },
+  { to = "sleaford-mods", type = "similar", proximity = 4, note = "Spartan, angry British post-punk; collaborators on Mork n Mindy." },
+  { to = "dry-cleaning", type = "similar", proximity = 3, note = "Wry, deadpan British post-punk of the same era." },
+  { to = "self-esteem", type = "similar", proximity = 3, note = "Blunt British solo pop with a punk-feminist edge." },
 ]

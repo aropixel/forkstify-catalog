@@ -5,7 +5,7 @@ spotify = "3bNtT538fbcXr07iHIxVRw"
 begin = "2016"
 origin = "L'Aigle"
 
-tags = ["garage-rock", "punk", "rock", "fr", "2010s"]
+tags = ["garage-rock", "psychedelic-rock", "fr", "2010s"]
 
 tops = [
   "Es el Amor",
@@ -16,8 +16,7 @@ tops = [
 ]
 
 links = [
-  { to = "le-villejuif-underground", type = "audience" },
-  { to = "the-liminanas", type = "similar" },
-  { to = "baxter-dury", type = "audience" },
-  { to = "cheveu", type = "audience" },
+  { to = "forever-pavot", type = "scene", proximity = 3, note = "Born Bad Records labelmates with a taste for 1960s psychedelia and exotic sounds." },
+  { to = "le-villejuif-underground", type = "scene", proximity = 3, note = "French garage-psych of the same Born Bad generation, loose and playful." },
+  { to = "frustration", type = "scene", proximity = 3, note = "Born Bad Records labelmates, the French garage and post-punk underground of the 2010s." },
 ]

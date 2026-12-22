@@ -5,19 +5,26 @@ spotify = "267VY6GX5LyU5c9M85ECZQ"
 begin = "1984"
 origin = "Amherst"
 
-tags = ["alternative-rock", "indie-rock", "noise-rock", "new-wave", "us", "80s"]
+tags = ["alternative-rock", "noise-rock", "indie-rock", "noise-pop", "us", "80s"]
 
 tops = [
-  "Everything At Once",
-  "Several Got Away",
-  "No Friends",
-  "Take Me With You",
-  "Blowin' Up",
+  "Freak Scene",
+  "Little Fury Things",
+  "Feel the Pain",
+  "The Wagon",
+  "Start Choppin",
+  "Just Like Heaven",
+  "Out There",
+  "Get Me",
+  "Repulsion",
+  "Been There All the Time",
 ]
 
 links = [
-  { to = "sonic-youth", type = "similar" },
-  { to = "pavement", type = "similar" },
-  { to = "pixies", type = "similar" },
-  { to = "sebadoh", type = "similar" },
+  { to = "sonic-youth", type = "similar", proximity = 4, note = "Loud, noisy American guitar rock from the same 1980s indie network." },
+  { to = "husker-du", type = "influence", proximity = 4, note = "Melodic hardcore buried under a wall of guitar, a direct model." },
+  { to = "neil-young", type = "influence", proximity = 4, note = "J Mascis's drawl and long fuzzed-out solos owe a lot to Neil Young with Crazy Horse." },
+  { to = "my-bloody-valentine", type = "influence", proximity = 3, note = "Kevin Shields named Dinosaur Jr.'s guitar sound as a spur for shoegaze." },
+  { to = "mudhoney", type = "similar", proximity = 3, note = "Sludgy, fuzzed-out American rock from the years just before grunge." },
+  { to = "swervedriver", type = "similar", proximity = 3, note = "Melodic songs played through a heavy wall of guitar fuzz." },
 ]

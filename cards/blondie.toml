@@ -5,19 +5,27 @@ spotify = "4tpUmLEVLCGFr93o8hFFIB"
 begin = "1974"
 origin = "New York"
 
-tags = ["new-wave", "rock", "disco", "pop", "us", "70s"]
+tags = ["new-wave", "power-pop", "punk-rock", "pop-rock", "us", "70s"]
 
 tops = [
+  "Heart of Glass",
   "Call Me",
-  "Heart Of Glass",
-  "One Way Or Another",
+  "One Way or Another",
   "Atomic",
+  "The Tide Is High",
+  "Rapture",
+  "Dreaming",
+  "Hanging on the Telephone",
+  "Sunday Girl",
   "Maria",
 ]
 
 links = [
-  { to = "david-bowie", type = "similar" },
-  { to = "pretenders", type = "similar" },
-  { to = "talking-heads", type = "similar" },
-  { to = "eurythmics", type = "audience" },
+  { to = "talking-heads", type = "scene", proximity = 4, note = "CBGB band that also moved from punk to danceable new wave." },
+  { to = "ramones", type = "scene", proximity = 4, note = "Part of the same mid-70s New York CBGB punk scene." },
+  { to = "television", type = "scene", proximity = 3, note = "Another band from the early CBGB scene." },
+  { to = "pretenders", type = "similar", proximity = 4, note = "New wave rock led by a charismatic female singer." },
+  { to = "the-go-go-s", type = "similar", proximity = 4, note = "Punk-rooted new wave pop with female vocals." },
+  { to = "the-b-52s", type = "similar", proximity = 3, note = "Danceable, playful new wave from the same era." },
+  { to = "garbage", type = "influence", proximity = 3, note = "90s alt-pop that drew on Blondie's mix of glamour and edge." },
 ]

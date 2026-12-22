@@ -5,19 +5,23 @@ spotify = "5rgdw8NVhnxWL8Poo6HsiX"
 begin = "1988"
 origin = "Tours"
 
-tags = ["reggae", "dancehall", "ragga", "electronic", "fr"]
+tags = ["reggae", "dancehall", "ragga", "dub", "fr"]
 
 tops = [
-  "Petite Marie (Fanzine Remix)",
-  "Elle & Moi",
-  "My Face",
-  "Montagne",
-  "7 days",
+  "Gyalist ina Paris",
+  "Brigante Life",
+  "Bad Boy Comedy",
+  "Liquid Sunshine",
+  "Nightbird",
+  "Good Morning Midnight",
+  "Petit Boze",
+  "Hot Water",
+  "Moonshine",
 ]
 
 links = [
-  { to = "soom-t", type = "audience" },
-  { to = "big-red", type = "audience" },
-  { to = "atili", type = "audience" },
-  { to = "skarra-mucci", type = "audience" },
+  { to = "naaman", type = "scene", proximity = 4, note = "The same generation of French reggae singers, sharing stages and festivals." },
+  { to = "tairo", type = "scene", proximity = 3, note = "A French reggae and dancehall singer from the same scene." },
+  { to = "dub-inc", type = "scene", proximity = 3, note = "A leading band of the French reggae scene he belongs to." },
+  { to = "joseph-cotton", type = "similar", proximity = 3, note = "A Jamaican toaster whose old-school deejay style Biga Ranx works in, and a collaborator of his." },
 ]

@@ -5,13 +5,23 @@ spotify = "7rFugkk9ZvVB1zXHg8h0rj"
 begin = "1993"
 origin = "Créteil"
 
-tags = ["pop-rap", "fr"]
+tags = ["chanson-francaise", "pop-rap", "electropop", "fr"]
 
 tops = [
-  "Larme fatale",
-  "Rock'n'dollars",
+  "Kid",
+  "Fête de trop",
+  "Random",
+  "Normal",
+  "Beaulieue",
+  "Jimmy",
+  "Rue de Moscou",
+  "Bateaux‐Mouches",
+  "Désolé Caroline",
+  "Freaks",
 ]
 
 links = [
-  { to = "therapie-taxi", type = "audience" },
+  { to = "stromae", type = "similar", proximity = 4, note = "Chanson delivered over electronic and rap production, with confessional lyrics." },
+  { to = "lomepal", type = "scene", proximity = 3, note = "French artist of the late 2010s working between rap and chanson pop." },
+  { to = "christine-and-the-queens", type = "similar", proximity = 3, note = "French electro-chanson that deals with gender and identity." },
 ]

@@ -5,19 +5,25 @@ spotify = "4e7qJTThm5uI3CplqZObfT"
 begin = "2001"
 origin = "Paris"
 
-tags = ["electronic", "electro", "electronica", "turntablism", "fr", "2000s"]
+tags = ["turntablism", "electro", "abstract-hip-hop", "french-electro", "fr", "2000s"]
 
 tops = [
-  "Abesses (Beat Torrent Remix)",
   "Trans Boulogne Express",
+  "Jazzitathome",
+  "Abbesses",
   "The Parachute Ending",
-  "Jaded Future",
-  "Defiant order",
+  "Defiant Order",
+  "Goin'In",
+  "Written in the Sand",
+  "Kind of Laid Back",
+  "Worried",
+  "Wild for the Night",
 ]
 
 links = [
-  { to = "boys-noize", type = "audience" },
-  { to = "mr-oizo", type = "similar" },
-  { to = "the-toxic-avenger", type = "audience" },
-  { to = "nasser", type = "audience" },
+  { to = "c2c", type = "similar", proximity = 5, note = "French four-DJ turntablist crew that went from DMC titles to the charts." },
+  { to = "justice", type = "scene", proximity = 4, note = "Distorted 2000s Paris electro from the same time and scene." },
+  { to = "mr-oizo", type = "scene", proximity = 3, note = "Same Paris electro scene." },
+  { to = "dj-shadow", type = "influence", proximity = 3, note = "Shaped their sample- and turntable-built instrumental hip hop." },
+  { to = "kid-koala", type = "similar", proximity = 3, note = "Playful, musical turntablism." },
 ]

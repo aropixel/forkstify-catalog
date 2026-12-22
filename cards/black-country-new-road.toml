@@ -8,16 +8,22 @@ origin = "Cambridge"
 tags = ["post-rock", "art-rock", "experimental-rock", "chamber-pop", "uk", "2010s"]
 
 tops = [
-  "The Place Where He Inserted the Blade",
-  "Basketball Shoes",
+  "Sunglasses",
+  "Athens, France",
+  "Science Fair",
+  "Track X",
   "Concorde",
+  "Bread Song",
   "Chaos Space Marine",
-  "Nancy Tries to Take the Night",
+  "Basketball Shoes",
+  "Snow Globes",
+  "Besties",
 ]
 
 links = [
-  { to = "racing-mount-pleasant", type = "audience" },
-  { to = "cameron-winter", type = "audience" },
-  { to = "geese", type = "audience" },
-  { to = "black-midi", type = "audience" },
+  { to = "black-midi", type = "scene", proximity = 5, note = "Came up alongside them at the Windmill in Brixton, and both bands are experimental." },
+  { to = "squid", type = "scene", proximity = 4, note = "Part of the same new wave of British post-punk and art rock." },
+  { to = "caroline", type = "similar", proximity = 4, note = "Large London group playing slow-building chamber post-rock." },
+  { to = "slint", type = "influence", proximity = 4, note = "Post-rock built on spoken vocals and dynamics that the first album draws on." },
+  { to = "arcade-fire", type = "influence", proximity = 3, note = "Big, earnest orchestral indie rock, which Ants From Up There echoes." },
 ]

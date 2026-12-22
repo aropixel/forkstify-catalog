@@ -5,14 +5,17 @@ spotify = "6IoS9ojtxKCL1tW5VL1buI"
 begin = "1968-10-06"
 origin = "Provins"
 
-tags = ["chanson-francaise", "indie-pop", "fr", "90s"]
+tags = ["chanson-francaise", "indie-rock", "singer-songwriter", "art-pop", "fr", "90s"]
 
 tops = [
   "Le Courage des oiseaux",
   "Le Twenty-Two Bar",
-  "La Mémoire neuve",
   "Immortels",
   "Rendez-nous la lumière",
+  "Le Commerce de l'eau",
+  "Pour la peau",
+  "Tout sera comme avant",
+  "Antonia",
 ]
 
 doors = [
@@ -20,9 +23,14 @@ doors = [
 ]
 
 links = [
-  { to = "bertrand-belin", type = "similar", note = "chanson française d'écriture, même exigence" },
   { to = "michel-cloup", type = "scene", note = "scène indépendante française des années 90" },
   { to = "francoiz-breut", type = "collab", note = "il a écrit une grande partie de ses débuts" },
+  { to = "miossec", type = "scene", proximity = 5, note = "Brittany-based leading voices of 90s French indie chanson." },
+  { to = "bertrand-belin", type = "similar", proximity = 4, note = "Spare, poetic and modern French songwriting." },
+  { to = "alain-bashung", type = "influence", proximity = 4, note = "Bashung's dark, literary rock chanson is a key reference." },
+  { to = "philippe-katerine", type = "scene", proximity = 3, note = "Same 90s wave of French lo-fi indie chanson." },
+  { to = "jean-louis-murat", type = "similar", proximity = 3, note = "Introspective French singer-songwriter with an indie rock edge." },
+  { to = "diabologum", type = "scene", proximity = 3, note = "90s French indie bands reinventing chanson." },
 ]
 
 description = """

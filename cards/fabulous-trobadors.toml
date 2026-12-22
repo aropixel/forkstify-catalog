@@ -5,20 +5,23 @@ spotify = "3qcBqLV9Ckuc91nge5D6Xo"
 begin = "1986"
 origin = "Toulouse"
 
-tags = ["fr", "80s"]
+tags = ["ragga", "embolada", "hip-hop", "folk", "fr", "80s"]
 
 tops = [
-  "Y'A Des Garçons",
-  "Demain, Demain",
-  "Toulousain",
-  "Bonne Nuit",
-  "Pas de fumée sans feu",
+  "Pas de çi",
+  "Toulouse est Sarrazine",
+  "Ma ville est le plus beau park (live)",
+  "Come on every Baudis",
+  "Bomb the Canta",
+  "Calandreta",
+  "On the Line",
+  "Quel sera notre futur ? (leu n'ai un bon Balladur)",
+  "L'accent",
 ]
 
 links = [
-  { to = "les-ogres-de-barback", type = "audience" },
-  { to = "zebda", type = "audience" },
-  { to = "tetes-raides", type = "audience" },
-  { to = "la-rue-ketanou", type = "audience" },
-  { to = "massilia-sound-system", type = "scene", proximity = 5, note = "Occitan ragga and tchatche from the same southern French movement." },
+  { to = "massilia-sound-system", type = "scene", proximity = 5, note = "Their Marseille counterparts in Occitan ragga and tchatche, from the same era and the same movement." },
+  { to = "moussu-t-e-lei-jovents", type = "similar", proximity = 4, note = "Occitan songs with a Brazilian accent from the Massilia circle, close in spirit." },
+  { to = "zebda", type = "scene", proximity = 4, note = "Toulouse band of the same years mixing rap, chanson and local politics." },
+  { to = "lo-cor-de-la-plana", type = "similar", proximity = 3, note = "Occitan voices and percussion from Marseille, part of the same revival." },
 ]

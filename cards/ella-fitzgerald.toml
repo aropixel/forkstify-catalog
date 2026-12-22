@@ -6,17 +6,27 @@ begin = "1917"
 end = "1996"
 origin = "Newport News"
 
-tags = ["jazz", "vocal-jazz", "swing", "big-band", "us"]
+tags = ["vocal-jazz", "swing", "traditional-pop", "bebop", "us"]
 
 tops = [
-  "Cheek To Cheek",
-  "Isn't This A Lovely Day?",
-  "Can Anyone Explain?",
-  "Ooo Baby Baby",
-  "I've Got You Under My Skin",
+  "A‐Tisket A‐Tasket",
+  "How high the Moon",
+  "Dream a Little Dream of Me",
+  "Cheek to Cheek",
+  "They Can’t Take That Away From Me",
+  "Mack the Knife",
+  "Lullaby of Birdland",
+  "Oh, Lady Be Good!",
+  "Ev’ry Time We Say Goodbye",
+  "Someone to Watch Over Me",
 ]
 
 links = [
-  { to = "nat-king-cole", type = "similar" },
-  { to = "nina-simone", type = "similar" },
+  { to = "sarah-vaughan", type = "similar", proximity = 5, note = "The other great jazz voice of the era, also with bebop scat." },
+  { to = "louis-armstrong", type = "similar", proximity = 4, note = "Her duet partner on Ella and Louis, and a big influence on her scat singing." },
+  { to = "billie-holiday", type = "similar", proximity = 4, note = "A fellow swing-era jazz singer who sang the same standards." },
+  { to = "carmen-mcrae", type = "similar", proximity = 4, note = "Jazz singer from the same tradition, known for interpreting standards." },
+  { to = "anita-o-day", type = "similar", proximity = 4, note = "A swinging jazz vocalist who also scatted." },
+  { to = "dinah-washington", type = "similar", proximity = 3, note = "A contemporary jazz and pop singer." },
+  { to = "frank-sinatra", type = "similar", proximity = 3, note = "Another great interpreter of the American songbook." },
 ]

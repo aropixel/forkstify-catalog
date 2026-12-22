@@ -5,19 +5,26 @@ spotify = "3TVXtAsR1Inumwj472S9r4"
 begin = "1986"
 origin = "Toronto"
 
-tags = ["hip-hop", "r-and-b", "contemporary-r-and-b", "pop-rap", "ca"]
+tags = ["hip-hop", "pop-rap", "contemporary-r-and-b", "trap", "ca"]
 
 tops = [
-  "One Dance",
-  "Janice STFU",
-  "God's Plan",
   "Hotline Bling",
-  "Yebba’s Heartbreak",
+  "God’s Plan",
+  "One Dance",
+  "Started from the Bottom",
+  "Hold On, We’re Going Home",
+  "In My Feelings",
+  "Nice for What",
+  "Take Care",
+  "Best I Ever Had",
+  "Marvins Room",
 ]
 
 links = [
-  { to = "future", type = "audience" },
-  { to = "21-savage", type = "audience" },
-  { to = "travis-scott", type = "similar" },
-  { to = "young-thug", type = "audience" },
+  { to = "partynextdoor", type = "similar", proximity = 5, note = "OVO labelmate whose moody Toronto R&B is close kin to Drake's sung side." },
+  { to = "the-weeknd", type = "scene", proximity = 4, note = "Toronto contemporary who shaped the same dark, atmospheric R&B sound." },
+  { to = "future", type = "similar", proximity = 4, note = "Frequent collaborator in melodic trap-rap." },
+  { to = "kanye-west", type = "influence", proximity = 4, note = "808s & Heartbreak paved the way for Drake's emotional, half-sung rap." },
+  { to = "travis-scott", type = "similar", proximity = 3, note = "Fellow chart-topping melodic trap star, collaborator on SICKO MODE." },
+  { to = "kid-cudi", type = "influence", proximity = 3, note = "Introspective, melodic rap that came just before Drake's breakthrough." },
 ]

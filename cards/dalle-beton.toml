@@ -3,12 +3,19 @@ name = "Dalle Béton"
 mbid = "7ab6768e-bda0-4789-9cfb-bdaf062ff4a6"
 spotify = "5U0wT5tqaSZK8cmOGdevd5"
 
-tags = ["fr"]
+tags = ["comedy", "electropunk", "fr"]
 
 tops = [
-  "49.3",
-  "Mange Ton Compost",
-  "Doudoune Sans Manche",
+  "Dalle béton",
   "Les aléas du vin nat",
-  "Machine à Laver",
+  "Mange ton Compost",
+  "Doudoune Sans Manche",
+  "CPF, du Cash pour les Fumiers",
+  "Manuel Valls",
+  "49.3",
+]
+
+links = [
+  { to = "elmer-food-beat", type = "similar", proximity = 3, note = "French rock played for laughs, with crude, catchy choruses." },
+  { to = "odezenne", type = "similar", proximity = 3, note = "French electronic songs with sardonic, spoken-sung words about daily life." },
 ]

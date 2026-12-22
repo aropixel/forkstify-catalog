@@ -5,16 +5,25 @@ spotify = "6USv9qhCn6zfxlBQIYJ9qs"
 begin = "1995"
 origin = "Naples"
 
-tags = ["alternative-pop", "us"]
+tags = ["alternative-pop", "indie-pop", "pop-rap", "pop-rock", "us"]
 
 tops = [
-  "Babydoll",
-  "White Keys",
   "3 Nights",
-  "Mama's Boy",
-  "Photo ID",
+  "Phone Numbers",
+  "Chicken Tenders",
+  "Mama’s Boy",
+  "Babydoll",
+  "Why",
+  "Politics & Violence",
+  "Ant Pile",
+  "Dancing in the Courthouse",
+  "Mona Lisa",
 ]
 
 links = [
-  { to = "tame-impala", type = "audience" },
+  { to = "omar-apollo", type = "similar", proximity = 4, note = "Genre-fluid young singers mixing indie pop, R&B and guitar." },
+  { to = "steve-lacy", type = "similar", proximity = 4, note = "Lo-fi guitar-driven pop with R&B and rap inflections." },
+  { to = "kevin-abstract", type = "scene", proximity = 3, note = "Frequent collaborator from the same alternative pop-rap circle." },
+  { to = "rex-orange-county", type = "similar", proximity = 3, note = "Bedroom-born, hooky alternative pop of the same generation." },
+  { to = "still-woozy", type = "similar", proximity = 3, note = "Laid-back, guitar-based alternative pop with hip hop rhythms." },
 ]

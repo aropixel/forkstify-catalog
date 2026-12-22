@@ -5,20 +5,28 @@ spotify = "5PyU5aVBI66v0pkCIvEJfu"
 begin = "1986-07-02"
 origin = "Paris"
 
-tags = ["electronique", "art-pop", "chanson", "fr", "2010s"]
+tags = ["electropop", "experimental-electronic", "art-pop", "chanson-francaise", "fr", "2010s"]
 
 tops = [
   "La Fête noire",
-  "Maddy la nuit",
-  "Contretemps",
-  "999.999.999",
+  "Rue de la Victoire",
+  "Léviathan",
   "Brutalisme",
+  "Maddy la Nuit",
+  "Castelmaure",
+  "Pamplemousse",
+  "Arco Iris",
+  "Dans cent ans",
+  "Feux follets",
 ]
 
 links = [
-  { to = "sebastien-tellier", type = "similar", note = "chanson électronique française fantasque" },
   { to = "etienne-daho", type = "collab", note = "écriture et production, duos scéniques" },
   { to = "la-femme", type = "scene", note = "génération psyché-électronique française" },
+  { to = "sebastien-tellier", type = "similar", proximity = 4, note = "Dreamy, playful French synth pop with a crooning, offbeat voice." },
+  { to = "koudlam", type = "scene", proximity = 3, note = "Another Paris electronic artist on the Pan European Recording label." },
+  { to = "flora-fishbach", type = "scene", proximity = 3, note = "Part of the same new wave of French synth pop in the late 2010s." },
+  { to = "voyou", type = "scene", proximity = 3, note = "Whimsical French-language pop from the same Paris generation." },
 ]
 
 description = """

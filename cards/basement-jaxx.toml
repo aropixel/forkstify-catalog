@@ -5,18 +5,27 @@ spotify = "4YrKBkKSVeqDamzBPWVnSJ"
 begin = "1994"
 origin = "Brixton"
 
-tags = ["dance", "electronic", "house", "big-beat", "uk", "90s"]
+tags = ["house", "dance", "electronic", "uk", "90s"]
 
 tops = [
-  "where's my head at _",
-  "Where's Your Head At (Radio Edit)",
-  "Red Alert (Jaxx Radio Mix)",
-  "Romeo (Radio Edit)",
-  "Where's Your Head At",
+  "Where’s Your Head At",
+  "Romeo",
+  "Red Alert",
+  "Rendez-Vu",
+  "Jump n' Shout",
+  "Good Luck",
+  "Bingo Bango",
+  "Take Me Back to Your House",
+  "Jus 1 Kiss",
+  "Hush Boy",
 ]
 
 links = [
-  { to = "fatboy-slim", type = "similar" },
-  { to = "the-chemical-brothers", type = "scene", note = "même époque et pays, genres proches : big-beat, electronic" },
   { to = "the-prodigy", type = "scene", note = "même époque et pays, genres proches : big-beat, electronic" },
+  { to = "groove-armada", type = "scene", proximity = 4, note = "British dance duo of the same era, mixing house with pop, funk and guest vocalists." },
+  { to = "daft-punk", type = "similar", proximity = 4, note = "Late-90s duo who took filtered, funky house into the charts." },
+  { to = "fatboy-slim", type = "scene", proximity = 3, note = "Playful, sample-heavy British dance music that crossed over into the pop charts at the same time." },
+  { to = "the-chemical-brothers", type = "scene", proximity = 3, note = "British dance act making albums with guest vocalists, from the same period." },
+  { to = "armand-van-helden", type = "similar", proximity = 3, note = "Rough, playful US house that both remixed and inspired the Jaxx." },
+  { to = "masters-at-work", type = "influence", proximity = 3, note = "Latin-tinged New York house that shaped their early Brixton sound." },
 ]

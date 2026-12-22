@@ -4,7 +4,7 @@ mbid = "71fcb9c3-92a2-4cae-a7b4-7edb1e671367"
 spotify = "568lw0anJJJnjTXII3gHaf"
 begin = "1998"
 
-tags = ["mx", "90s"]
+tags = ["hip-hop", "mx", "90s"]
 
 tops = [
   "Tú",
@@ -15,8 +15,7 @@ tops = [
 ]
 
 links = [
-  { to = "control-machete", type = "audience" },
-  { to = "akwid", type = "audience" },
-  { to = "kinto-sol", type = "audience" },
-  { to = "tankeone", type = "audience" },
+  { to = "control-machete", type = "scene", proximity = 4, note = "Mexican rap of the late 1990s, the generation that put hip hop in Spanish on Mexico's map." },
+  { to = "molotov", type = "scene", proximity = 3, note = "Mexican bands of the same years mixing rap and rock in Spanish." },
+  { to = "akwid", type = "similar", proximity = 3, note = "Spanish-language rap with Mexican roots, from the same era." },
 ]

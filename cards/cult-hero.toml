@@ -3,18 +3,13 @@ name = "Cult Hero"
 mbid = "8d57652d-b0af-4a1d-b6bc-b4f68f2a14d5"
 spotify = "2j79xceNizMi1wtnPSAPqz"
 
-tags = ["punk", "uk"]
+tags = ["post-punk", "new-wave", "uk"]
 
 tops = [
-  "I'm A Cult Hero",
+  "I’m a Cult Hero",
   "I Dig You",
-  "Troubadour Blues",
-  "Born into the Family",
 ]
 
 links = [
-  { to = "the-cure", type = "audience" },
-  { to = "the-fall", type = "audience" },
-  { to = "joy-division", type = "audience" },
-  { to = "siouxsie-and-the-banshees", type = "audience" },
+  { to = "the-cure", type = "member", proximity = 5, note = "Cult Hero was the 1979 side project of The Cure's Robert Smith, Simon Gallup and Lol Tolhurst, with a postman singing." },
 ]

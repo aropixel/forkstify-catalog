@@ -6,19 +6,25 @@ begin = "1949"
 end = "2022"
 origin = "Oostende"
 
-tags = ["rock", "be"]
+tags = ["blues-rock", "chanson-francaise", "rock", "new-wave", "be"]
 
 tops = [
-  "Les yeux de ma mère (en concert)",
-  "Les paradis perdus",
-  "Les filles du bord de mer",
-  "Pauvres Diables - Vous les femmes",
-  "Ils ont changé ma chanson",
+  "Les Yeux de ma mère",
+  "Putain putain",
+  "Jean Baltazaarrr",
+  "Les Filles du bord de mer",
+  "Dans mon lit",
+  "Oh La La La",
+  "Vive ma liberté",
+  "Quelqu’un a touché ma femme",
+  "Elle adore le noir",
+  "Je veux nager",
 ]
 
 links = [
-  { to = "arthur-h", type = "audience" },
-  { to = "alain-bashung", type = "similar" },
-  { to = "brigitte-fontaine", type = "audience" },
-  { to = "miossec", type = "audience" },
+  { to = "alain-bashung", type = "similar", proximity = 4, note = "Rock-rooted, wry French-language chanson with a ragged voice." },
+  { to = "tom-waits", type = "similar", proximity = 4, note = "Gravel-voiced bluesy troubadour of drunkards and outsiders." },
+  { to = "jacques-brel", type = "influence", proximity = 3, note = "The Belgian chanson tradition Arno drew on and paid tribute to." },
+  { to = "deus", type = "scene", proximity = 3, note = "Leading figures of Belgian alternative rock." },
+  { to = "adamo", type = "scene", proximity = 3, note = "Fellow Belgian singer whose song he made his own." },
 ]

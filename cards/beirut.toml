@@ -5,19 +5,26 @@ spotify = "6pmxr66tMAePxzOLfjGNcX"
 begin = "2006"
 origin = "Santa Fe"
 
-tags = ["indie-folk", "chamber-pop", "contemporary-folk", "indie-pop", "us", "2000s"]
+tags = ["indie-folk", "chamber-pop", "baroque-pop", "us", "2000s"]
 
 tops = [
+  "Elephant Gun",
+  "Postcards From Italy",
   "Nantes",
   "A Sunday Smile",
-  "Gallipoli",
-  "No No No",
+  "East Harlem",
   "Santa Fe",
+  "The Gulag Orkestar",
+  "No No No",
+  "Gallipoli",
+  "Scenic World",
 ]
 
 links = [
-  { to = "cat-power", type = "similar" },
-  { to = "girls-in-hawaii", type = "similar" },
-  { to = "devendra-banhart", type = "audience" },
-  { to = "syd-matters", type = "similar" },
+  { to = "neutral-milk-hotel", type = "influence", proximity = 4, note = "Brass-and-ukulele indie folk that Zach Condon's sound grew out of." },
+  { to = "a-hawk-and-a-hacksaw", type = "similar", proximity = 4, note = "Balkan-inspired brass and folk from Albuquerque; its members played on Gulag Orkestar." },
+  { to = "fanfare-ciocarlia", type = "influence", proximity = 4, note = "The Balkan brass bands behind Beirut's early sound." },
+  { to = "jacques-brel", type = "influence", proximity = 3, note = "Inspired the French chanson leaning of The Flying Club Cup." },
+  { to = "calexico", type = "similar", proximity = 3, note = "Horn-laden indie folk from the American Southwest, drawing on music from abroad." },
+  { to = "sufjan-stevens", type = "scene", proximity = 3, note = "Orchestral indie folk of the mid-2000s." },
 ]

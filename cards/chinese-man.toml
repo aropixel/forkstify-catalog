@@ -5,19 +5,26 @@ spotify = "6vgw0jwJkUnW2NR1rzsQU3"
 begin = "2004"
 origin = "Aix-en-Provence"
 
-tags = ["hip-hop", "abstract-hip-hop", "ragga-hip-hop", "fr", "2000s"]
+tags = ["trip-hop", "abstract-hip-hop", "instrumental-hip-hop", "fr", "2000s"]
 
 tops = [
-  "I've got that tune",
-  "Washington Square",
+  "I’ve Got That Tune",
+  "Miss Chang",
+  "Racing With the Sun",
+  "Once Upon a Time",
   "Get Up",
   "Ordinary Man",
-  "Miss Chang",
+  "Skank in the Air",
+  "Washington Square",
+  "Sho-Bro",
+  "Liar",
 ]
 
 links = [
-  { to = "al-tarba", type = "audience" },
-  { to = "degiheugi", type = "audience" },
-  { to = "le-peuple-de-l-herbe", type = "audience" },
-  { to = "wax-tailor", type = "audience" },
+  { to = "wax-tailor", type = "similar", proximity = 5, note = "French sample-based trip hop built on cinematic vintage loops." },
+  { to = "deluxe", type = "scene", proximity = 4, note = "An Aix-en-Provence band that came up on the Chinese Man Records label." },
+  { to = "al-tarba", type = "scene", proximity = 4, note = "French abstract hip hop producer who has remixed them." },
+  { to = "the-herbaliser", type = "similar", proximity = 4, note = "Both make funky, jazzy, sample-heavy instrumental hip hop." },
+  { to = "dj-shadow", type = "influence", proximity = 3, note = "The pioneer of the sample-collage instrumental hip hop they draw on." },
+  { to = "hocus-pocus", type = "scene", proximity = 3, note = "Both are part of 2000s French jazzy hip hop." },
 ]

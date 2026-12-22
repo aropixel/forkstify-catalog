@@ -3,16 +3,22 @@ name = "Blundetto"
 mbid = "18bca353-d128-4503-960e-05ee82b3b909"
 spotify = "3bWxjvKUe8YV0VkI5d3I1Y"
 
-tags = ["dub", "electronic", "reggae", "soul", "fr"]
+tags = ["dub", "reggae", "downtempo", "world-fusion", "fr"]
 
 tops = [
-  "Groenland",
-  "Calypso Blues (feat. Blundetto & Biga Ranx)",
-  "País Azucar",
-  "Lampadaires",
-  "To Be A Man",
+  "Warm My Soul",
+  "Have a Little Faith",
+  "Bad Bad Things",
+  "World of",
+  "Slow Dance",
+  "Ken Park",
+  "Tancarville",
+  "Heavy Soul",
+  "Mustang",
 ]
 
 links = [
-  { to = "biga-ranx", type = "audience" },
+  { to = "quantic", type = "similar", proximity = 4, note = "Producer-led blend of reggae, cumbia, soul and funk with warm analogue sound." },
+  { to = "thievery-corporation", type = "similar", proximity = 3, note = "Downtempo dub mixed with world and Latin flavours." },
+  { to = "kid-loco", type = "scene", proximity = 3, note = "French producer of laid-back, cinematic downtempo." },
 ]

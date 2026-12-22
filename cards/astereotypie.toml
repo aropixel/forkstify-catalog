@@ -4,19 +4,20 @@ mbid = "67fb8bbc-e154-4000-a200-a701918c41ca"
 spotify = "1bPIphq90zexFcnUA7qILm"
 begin = "2010"
 
-tags = ["post-rock", "rock", "spoken-word", "fr", "2010s"]
+tags = ["post-punk", "noise-rock", "spoken-word", "experimental-rock", "fr", "2010s"]
 
 tops = [
   "Aucun mec ne ressemble à Brad Pitt dans la Drôme",
-  "Cheese bad girl",
-  "Que la biche soit en nous",
-  "Colère",
-  "Je ris pour autre chose",
+  "L’Énergie poisitive des Dieux",
+  "Les orques adorent le foie de requin",
+  "Je crois que je l’aimerais",
+  "Mes mots",
+  "Le Pacha",
+  "Marie Antoinette",
+  "Mon chat a 44 ans",
 ]
 
 links = [
-  { to = "gwendoline", type = "audience" },
-  { to = "dalle-beton", type = "audience" },
-  { to = "the-liminanas", type = "similar" },
-  { to = "la-femme", type = "audience" },
+  { to = "experience", type = "similar", proximity = 3, note = "French words spoken and shouted over noisy post-punk guitars, as Expérience did." },
+  { to = "sleaford-mods", type = "similar", proximity = 3, note = "Blunt, deadpan spoken vocals about daily life over a raw, repetitive backing." },
 ]

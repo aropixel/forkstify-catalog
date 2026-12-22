@@ -5,20 +5,26 @@ spotify = "0gOsZcHl7H3ewXVIEnWFZX"
 begin = "1978"
 origin = "Paris"
 
-tags = ["chanson-francaise", "folk", "fr"]
+tags = ["chanson-francaise", "art-pop", "alternative-pop", "experimental", "fr"]
 
 tops = [
-  "Si tu souris aux anges - Adolescence",
   "Ta douleur",
-  "Suis-moi",
-  "Que je t'aime",
-  "Homme (feat. Barbara Pravi, Camille, Clou, Emily Loizeau, La Chica, Laura Cahen, Nach, Poppy Fusée & L (Raphaële Lannadère))",
+  "Au port",
+  "Pâle Septembre",
+  "Home Is Where It Hurts",
+  "Money Note",
+  "Fontaine de lait",
+  "Mars Is No Fun",
+  "L’Étourderie",
+  "Que je t’aime",
+  "El mal",
 ]
 
 links = [
   { to = "nouvelle-vague", type = "member" },
-  { to = "arthur-h", type = "audience" },
-  { to = "keren-ann", type = "similar" },
-  { to = "dominique-a", type = "similar" },
-  { to = "arno", type = "audience" },
+  { to = "bjork", type = "similar", proximity = 4, note = "Body-and-voice art pop that pushes the voice into new territory." },
+  { to = "bobby-mcferrin", type = "influence", proximity = 3, note = "His a cappella, body-percussion vocal work prefigures Le Fil." },
+  { to = "meredith-monk", type = "influence", proximity = 3, note = "Extended vocal technique and voice as a full instrument." },
+  { to = "brigitte-fontaine", type = "similar", proximity = 3, note = "Playful, experimental French chanson." },
+  { to = "emilie-simon", type = "scene", proximity = 3, note = "Inventive French art-pop singers of the 2000s." },
 ]

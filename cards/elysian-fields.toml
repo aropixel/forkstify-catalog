@@ -5,7 +5,7 @@ spotify = "3sGAu5R982Tf4ZuU2JfV55"
 begin = "1995"
 origin = "Brooklyn"
 
-tags = ["art-rock", "dream-pop", "rock", "us", "90s"]
+tags = ["dream-pop", "art-pop", "trip-hop", "us", "90s"]
 
 tops = [
   "Stop The Sun",
@@ -16,8 +16,8 @@ tops = [
 ]
 
 links = [
-  { to = "tindersticks", type = "similar" },
-  { to = "joan-as-police-woman", type = "audience" },
-  { to = "anna-calvi", type = "audience" },
-  { to = "stina-nordenstam", type = "audience" },
+  { to = "mazzy-star", type = "similar", proximity = 4, note = "Slow, sultry, hazy pop with a breathy female voice." },
+  { to = "portishead", type = "similar", proximity = 3, note = "Noir, cinematic atmosphere around a smoky female voice." },
+  { to = "julee-cruise", type = "similar", proximity = 3, note = "Dreamy, Lynchian noir pop." },
+  { to = "cowboy-junkies", type = "similar", proximity = 3, note = "Hushed, slow songs led by an intimate female voice." },
 ]

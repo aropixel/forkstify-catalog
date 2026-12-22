@@ -5,19 +5,26 @@ spotify = "6FQqZYVfTNQ1pCqfkwVFEa"
 begin = "2005"
 origin = "Oxford"
 
-tags = ["indie-rock", "math-rock", "alternative-rock", "art-rock", "uk", "2000s"]
+tags = ["indie-rock", "math-rock", "dance-punk", "post-punk-revival", "uk", "2000s"]
 
 tops = [
-  "My Number",
-  "Birch Tree",
-  "Late Night (Solomun Remix)",
   "Spanish Sahara",
+  "My Number",
+  "Inhaler",
+  "Cassius",
   "Mountain at My Gates",
+  "Late Night",
+  "Olympic Airways",
+  "Balloons",
+  "In Degrees",
+  "What Went Down",
 ]
 
 links = [
-  { to = "vampire-weekend", type = "similar" },
-  { to = "arcade-fire", type = "similar" },
-  { to = "phoenix", type = "similar" },
-  { to = "beck", type = "similar" },
+  { to = "bloc-party", type = "similar", proximity = 4, note = "Twitchy, danceable British indie rock built on angular guitars." },
+  { to = "everything-everything", type = "similar", proximity = 4, note = "Intricate, rhythmic British art-indie of the same generation." },
+  { to = "friendly-fires", type = "scene", proximity = 4, note = "Late-2000s UK indie bands mixing guitars with dance grooves." },
+  { to = "two-door-cinema-club", type = "similar", proximity = 4, note = "Bright, interlocking guitar lines over danceable beats." },
+  { to = "battles", type = "influence", proximity = 4, note = "Their looping math-rock patterns shaped Foals' early sound." },
+  { to = "talking-heads", type = "influence", proximity = 3, note = "Polyrhythmic, funk-inflected art rock that Foals draw on." },
 ]

@@ -5,7 +5,7 @@ spotify = "0IeJOb65ZEwVTKs77bx9vW"
 begin = "2011"
 origin = "Paris"
 
-tags = ["electronic", "krautrock", "production-music", "progressive-rock", "fr", "2010s"]
+tags = ["psychedelic-pop", "neo-psychedelia", "baroque-pop", "fr", "2010s"]
 
 tops = [
   "Les amants",
@@ -16,8 +16,9 @@ tops = [
 ]
 
 links = [
-  { to = "the-liminanas", type = "audience" },
-  { to = "biche", type = "audience" },
-  { to = "francois-and-the-atlas-mountains", type = "audience" },
-  { to = "kcidy", type = "audience" },
+  { to = "jacco-gardner", type = "similar", proximity = 4, note = "Present-day baroque psych-pop with a vintage, harpsichord-and-organ sound." },
+  { to = "francois-de-roubaix", type = "influence", proximity = 4, note = "French film and library music of the late 1960s and 1970s is the project's main reference." },
+  { to = "jean-claude-vannier", type = "influence", proximity = 4, note = "His lush, strange French orchestral pop arrangements shape the project's sound." },
+  { to = "melody-s-echo-chamber", type = "scene", proximity = 3, note = "French psychedelic pop revival of the same years." },
+  { to = "broadcast", type = "similar", proximity = 3, note = "Retro-futurist psych-pop drawing on library and soundtrack music." },
 ]

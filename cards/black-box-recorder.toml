@@ -6,17 +6,22 @@ begin = "1998"
 end = "2010"
 origin = "London"
 
-tags = ["indie-pop", "indietronica", "uk", "90s"]
+tags = ["indie-pop", "art-pop", "trip-hop", "uk", "90s"]
 
 tops = [
   "Child Psychology",
-  "Seasons In The Sun",
-  "The Art Of Driving",
-  "Kidnapping an Heiress",
+  "The Facts of Life",
   "England Made Me",
+  "The Art of Driving",
+  "Girl Singing in the Wreckage",
+  "These Are the Things",
+  "The School Song",
+  "Seasons in the Sun",
 ]
 
 links = [
-  { to = "fiona-apple", type = "audience" },
-  { to = "mazzy-star", type = "audience" },
+  { to = "saint-etienne", type = "similar", proximity = 4, note = "Very English electronic pop with cool, half-spoken female vocals." },
+  { to = "pulp", type = "scene", proximity = 3, note = "Wry, dark British pop about English life from the same era." },
+  { to = "ladytron", type = "similar", proximity = 3, note = "Detached female vocals over sleek electronic pop." },
+  { to = "broadcast", type = "similar", proximity = 3, note = "Unsettling, retro British pop with a cool female voice." },
 ]

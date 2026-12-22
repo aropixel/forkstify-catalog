@@ -5,19 +5,23 @@ spotify = "5Ar6PhhipWm9a8v8PYppgQ"
 begin = "2001"
 origin = "London"
 
-tags = ["art-rock", "chamber-pop", "neo-psychedelia", "progressive-pop", "uk", "2000s"]
+tags = ["psychedelic-pop", "chamber-pop", "indie-pop", "dream-pop", "uk", "2000s"]
 
 tops = [
-  "Driving Under the Influence of Loneliness",
-  "Donald pleasance",
-  "Losing california for drusky",
-  "Popstar researching oblivion",
+  "Popstar Researching Oblivion",
+  "Even Fantastica",
+  "Losing Carolina; For Drusky",
+  "Fire Engine on Fire",
   "Happy 13",
+  "Due To Adverse Weather Conditions All Of My Heroes Have Surrendered",
+  "King Of Foxgloves",
+  "I Quite Like It When He Sings",
+  "Donald Pleasance",
 ]
 
 links = [
-  { to = "timber-timbre", type = "audience" },
-  { to = "cat-power", type = "audience" },
-  { to = "king-hannah", type = "audience" },
-  { to = "syd-matters", type = "audience" },
+  { to = "mercury-rev", type = "similar", proximity = 5, note = "Lush, dreamlike orchestral psychedelia with a fragile voice." },
+  { to = "the-flaming-lips", type = "similar", proximity = 4, note = "Whimsical, widescreen psychedelic pop of the same era." },
+  { to = "grandaddy", type = "similar", proximity = 4, note = "Melancholy, homespun space pop full of odd keyboards." },
+  { to = "the-earlies", type = "scene", proximity = 3, note = "Another early-2000s British band making sprawling psychedelic chamber pop." },
 ]

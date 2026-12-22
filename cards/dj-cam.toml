@@ -5,19 +5,26 @@ spotify = "1hwAhXzyuEUjug2pyNVSvg"
 begin = "1973"
 origin = "Paris"
 
-tags = ["hip-hop", "instrumental", "instrumental-hip-hop", "downtempo", "fr"]
+tags = ["trip-hop", "abstract-hip-hop", "instrumental-hip-hop", "jazz-rap", "fr"]
 
 tops = [
+  "Mad Blunted Jazz",
+  "Underground Vibes",
   "Summer in Paris",
-  "Swim",
-  "Swim (Blackjoy Version)",
-  "Bounce",
-  "Birds Also Sing for Anamaria",
+  "Love Junkee",
+  "Raise Up",
+  "Dieu reconnaîtra les siens",
+  "Return of the Jedi",
+  "Innervisions",
+  "Success",
+  "Broadcasting Live",
 ]
 
 links = [
-  { to = "nightmares-on-wax", type = "audience" },
-  { to = "the-herbaliser", type = "audience" },
-  { to = "mr-scruff", type = "audience" },
-  { to = "dj-krush", type = "audience" },
+  { to = "dj-shadow", type = "similar", proximity = 4, note = "Pioneers of sample-built instrumental abstract hip hop in the mid-90s." },
+  { to = "dj-krush", type = "similar", proximity = 5, note = "Dark, jazzy, blunted instrumental beats from the same mid-90s moment." },
+  { to = "la-funk-mob", type = "scene", proximity = 4, note = "Parisian trip hop and abstract beats on Mo' Wax in the same era." },
+  { to = "wax-tailor", type = "similar", proximity = 4, note = "French producer of cinematic, sample-based trip hop who followed in his footsteps." },
+  { to = "nujabes", type = "similar", proximity = 4, note = "Jazz-soaked instrumental hip hop with the same mellow mood." },
+  { to = "st-germain", type = "scene", proximity = 3, note = "Parisian jazz-meets-electronic producer of the same generation." },
 ]

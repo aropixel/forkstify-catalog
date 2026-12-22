@@ -5,18 +5,25 @@ spotify = "7HTof8FGoKM8jJei841NDg"
 begin = "1997"
 origin = "Raleigh"
 
-tags = ["hip-hop", "conscious-hip-hop", "jazz-rap", "neo-soul", "us"]
+tags = ["hip-hop", "conscious-hip-hop", "jazz-rap", "us"]
 
 tops = [
-  "RNP (feat. Anderson .Paak)",
-  "CAREFUL",
-  "Bad Idea (feat. Chance the Rapper)",
-  "Chronicles (feat. H.E.R. & Lil Durk)",
-  "Two Tens (feat. Anderson .Paak)",
+  "Have Mercy",
+  "RNP",
+  "Kung Fu",
+  "Bad Idea",
+  "Super",
+  "Gifted",
+  "Old Niggas",
+  "Broke as Fuck",
+  "Two Tens",
+  "Saturday Mornings",
 ]
 
 links = [
-  { to = "amine", type = "audience" },
-  { to = "denzel-curry", type = "similar" },
-  { to = "jack-harlow", type = "audience" },
+  { to = "j-cole", type = "similar", proximity = 5, note = "Introspective, lyric-first rap with soulful production; Cole also features on \"Under the Sun\"-era Cordae and is a mentor figure." },
+  { to = "jid", type = "similar", proximity = 4, note = "Same generation of technical, wordy Southern rappers." },
+  { to = "joey-bada", type = "similar", proximity = 4, note = "Young rapper reviving boom-bap lyricism and conscious themes." },
+  { to = "saba", type = "similar", proximity = 4, note = "Reflective, jazz-tinged storytelling rap of the same era." },
+  { to = "kendrick-lamar", type = "influence", proximity = 4, note = "The model for the dense, conscious lyricism Cordae aims at." },
 ]

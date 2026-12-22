@@ -5,19 +5,25 @@ spotify = "78YRbJhMi5kXKruiQGCJo7"
 begin = "1969"
 origin = "Lyon"
 
-tags = ["french-house", "electronic", "house", "bassline", "fr"]
+tags = ["french-house", "house", "electro-house", "electro", "fr"]
 
 tops = [
-  "You",
   "Am I Wrong",
-  "Smile",
-  "Someone Like You (Radio Edit)",
-  "Prix Choc (Radio Edit - High Mix)",
+  "Le patron est devenu fou !",
+  "Fast Track",
+  "Someone Like You",
+  "Tempovision",
+  "Prix choc",
+  "Hanukkah",
+  "Night (Cut the Crap)",
+  "Scratched",
+  "Super disco",
 ]
 
 links = [
-  { to = "cassius", type = "audience" },
-  { to = "para-one", type = "audience" },
-  { to = "alex-gopher", type = "audience" },
-  { to = "mr-oizo", type = "similar" },
+  { to = "alex-gopher", type = "scene", proximity = 5, note = "Worked with him on Super Discount and part of the same Solid / French touch circle." },
+  { to = "cassius", type = "scene", proximity = 4, note = "French touch house of the late 1990s from the same Parisian circle." },
+  { to = "daft-punk", type = "similar", proximity = 4, note = "Filtered French house from the same wave." },
+  { to = "mr-oizo", type = "similar", proximity = 3, note = "French electro house with the same playful, minimal touch." },
+  { to = "dj-falcon", type = "similar", proximity = 3, note = "Filtered French touch house of the same era." },
 ]

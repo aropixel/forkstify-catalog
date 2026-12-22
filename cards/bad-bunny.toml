@@ -5,20 +5,29 @@ spotify = "4q3ewBCX7sLwd24euuV69X"
 begin = "1994"
 origin = "San Juan"
 
-tags = ["reggaeton", "trap-latino", "latin", "hip-hop", "pr"]
+tags = ["reggaeton", "trap-latino", "latin-pop", "pr"]
 
 tops = [
-  "NUEVAYoL",
-  "DtMF",
-  "BAILE INoLVIDABLE",
-  "Tití Me Preguntó",
   "DÁKITI",
+  "Tití me preguntó",
+  "Me porto bonito",
+  "Safaera",
+  "Yo perreo sola",
+  "Callaita",
+  "MIA",
+  "Yonaguni",
+  "Ojitos lindos",
+  "Moscow Mule",
 ]
 
 links = [
-  { to = "myke-towers", type = "audience" },
-  { to = "rauw-alejandro", type = "audience" },
-  { to = "jhayco", type = "audience" },
-  { to = "anuel-aa", type = "audience" },
   { to = "rosalia", type = "scene", note = "Leading figures of the global reggaeton and Latin urban pop wave." },
+  { to = "rauw-alejandro", type = "similar", proximity = 4, note = "Puerto Rican reggaeton and pop hitmaker of the same wave." },
+  { to = "anuel-aa", type = "scene", proximity = 4, note = "Rose with him in Puerto Rico's Latin trap boom." },
+  { to = "j-balvin", type = "similar", proximity = 4, note = "Global reggaeton star and frequent collaborator (Oasis)." },
+  { to = "myke-towers", type = "scene", proximity = 4, note = "Same generation of Puerto Rican trap and reggaeton." },
+  { to = "jhayco", type = "similar", proximity = 4, note = "Puerto Rican reggaeton artist and collaborator on DÁKITI." },
+  { to = "arcangel", type = "scene", proximity = 3, note = "Veteran Puerto Rican reggaeton and trap figure he often works with." },
+  { to = "daddy-yankee", type = "influence", proximity = 3, note = "Reggaeton pioneer whose style he grew up on." },
+  { to = "feid", type = "similar", proximity = 3, note = "Contemporary reggaeton with a moody pop edge." },
 ]

@@ -5,17 +5,25 @@ spotify = "7rz6ZZErn5YFDteXKhyf3g"
 begin = "1978"
 origin = "Amiens"
 
-tags = ["hip-hop", "fr"]
+tags = ["hip-hop", "conscious-hip-hop", "pop-rap", "fr"]
 
 tops = [
-  "melodrama",
-  "RENCONTRE",
-  "mAnIAc",
-  "try try try (feat. Kid Cudi)",
-  "amsterdam",
+  "J’pète les plombs",
+  "Le Poisson rouge",
+  "Ghetto Sitcom",
+  "Jeune de banlieue",
+  "Inspecteur Disiz",
+  "Bête de bombe (C'que les gens veulent entendre)",
+  "Lettre Ouverte",
+  "Toussa Toussa",
+  "Les 10 Commandements du MC",
+  "Kamikaze",
 ]
 
 links = [
-  { to = "romeo-elvis", type = "similar" },
-  { to = "sopico", type = "similar" },
+  { to = "oxmo-puccino", type = "similar", proximity = 4, note = "Literary, introspective French rap of the same generation." },
+  { to = "youssoupha", type = "similar", proximity = 4, note = "Thoughtful, socially aware French rap on the same path." },
+  { to = "kery-james", type = "scene", proximity = 3, note = "Conscious banlieue rap from the same years." },
+  { to = "diam-s", type = "scene", proximity = 3, note = "French rap of the 2000s mixing chart hits with social themes." },
+  { to = "booba", type = "scene", proximity = 3, note = "Shared the Île-de-France rap scene in the 2000s." },
 ]

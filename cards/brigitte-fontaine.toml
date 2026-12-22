@@ -5,19 +5,25 @@ spotify = "2P03Aan9wfgwkxTwGch2g1"
 begin = "1939"
 origin = "Morlaix"
 
-tags = ["chanson-francaise", "jazz", "pop", "fr"]
+tags = ["chanson-francaise", "avant-garde", "experimental", "art-pop", "fr"]
 
 tops = [
-  "Y'a des zazous",
+  "Comme à la radio",
+  "Le Nougat",
   "Ah que la vie est belle",
-  "Le nougat",
-  "Prohibition",
-  "Pipeau",
+  "Y'a Des Zazous",
+  "Hollywood",
+  "Les Palaces",
+  "Genre humain",
+  "Brigitte",
+  "Barbe à papa",
+  "Je suis inadaptée",
 ]
 
 links = [
-  { to = "arno", type = "audience" },
-  { to = "arthur-h", type = "audience" },
-  { to = "philippe-katerine", type = "similar" },
-  { to = "alain-bashung", type = "similar" },
+  { to = "catherine-ribeiro-alpes", type = "similar", proximity = 4, note = "Radical, experimental French chanson from the same post-1968 underground." },
+  { to = "colette-magny", type = "scene", proximity = 3, note = "Another free, politically charged voice of French chanson around 1968–1975." },
+  { to = "jacques-higelin", type = "scene", proximity = 4, note = "Her early stage partner in the Paris Left Bank cabaret scene of the 1960s." },
+  { to = "stereolab", type = "influence", proximity = 3, note = "Stereolab cited her late-60s/70s records as an influence on their French-tinged avant-pop." },
+  { to = "leo-ferre", type = "similar", proximity = 3, note = "Poetic, anarchist chanson that broke the genre's rules." },
 ]

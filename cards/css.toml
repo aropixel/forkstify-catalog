@@ -5,18 +5,26 @@ spotify = "2K13AVg3bFpHSxDM1vJ0qA"
 begin = "2003"
 origin = "São Paulo"
 
-tags = ["indie-rock", "br", "2000s"]
+tags = ["electroclash", "dance-punk", "new-rave", "indie-pop", "br", "2000s"]
 
 tops = [
-  "Buffalo Stance - InVersions 80s",
-  "Let's Make Love And Listen To Death From Above (Spank Rock Remix)",
-  "Hits Me Like A Rock",
+  "Let’s Make Love and Listen to Death From Above",
+  "Music Is My Hot Hot Sex",
   "Alala",
-  "Rat Is Dead (Rage)",
+  "Off the Hook",
+  "Alcohol",
+  "Left Behind",
+  "Move",
+  "Art Bitch",
+  "Meeting Paris Hilton",
+  "Hits Me Like a Rock",
 ]
 
 links = [
-  { to = "lcd-soundsystem", type = "audience" },
-  { to = "the-rapture", type = "audience" },
-  { to = "stuck-in-the-sound", type = "audience" },
+  { to = "le-tigre", type = "similar", proximity = 4, note = "Playful, feminist electro-punk dance music." },
+  { to = "peaches", type = "similar", proximity = 4, note = "Brash, sexy electroclash with punk attitude." },
+  { to = "bonde-do-role", type = "scene", proximity = 4, note = "Fellow 2000s Brazilian party band exported through the same indie-dance blog scene." },
+  { to = "yeah-yeah-yeahs", type = "similar", proximity = 3, note = "Danceable art-punk with a charismatic frontwoman." },
+  { to = "klaxons", type = "scene", proximity = 3, note = "Part of the same mid-2000s new rave wave." },
+  { to = "the-gossip", type = "similar", proximity = 3, note = "Dance-punk with a flamboyant female singer, same era." },
 ]

@@ -5,19 +5,26 @@ spotify = "1YfEcTuGvBQ8xSD1f53UnK"
 begin = "1972"
 origin = "Brooklyn"
 
-tags = ["hip-hop", "hardcore-hip-hop", "east-coast-hip-hop", "hip-hop-soul", "us"]
+tags = ["east-coast-hip-hop", "hardcore-hip-hop", "hip-hop", "pop-rap", "us"]
 
 tops = [
-  "I Know What You Want (feat. Flipmode Squad)",
-  "Don't Cha",
+  "Woo Hah!! (Got You All in Check)",
+  "Put Your Hands Where My Eyes Could See",
+  "Dangerous",
+  "Gimme Some More",
+  "What’s It Gonna Be?!",
   "Break Ya Neck",
-  "Holla",
-  "Arab Money (Dirty)",
+  "Pass the Courvoisier, Part II",
+  "Touch It",
+  "I Know What You Want",
+  "Turn It Up",
 ]
 
 links = [
-  { to = "jay-z", type = "similar" },
-  { to = "snoop-dogg", type = "similar" },
-  { to = "outkast", type = "similar" },
-  { to = "2pac", type = "similar" },
+  { to = "missy-elliott", type = "similar", proximity = 4, note = "Frequent collaborator with the same wild, video-driven, futuristic rap style." },
+  { to = "redman", type = "similar", proximity = 4, note = "East Coast rapper who matches his energetic, comic flow." },
+  { to = "a-tribe-called-quest", type = "scene", proximity = 4, note = "Native Tongues circle; his breakout verse came on 'Scenario'." },
+  { to = "method-man", type = "similar", proximity = 3, note = "Charismatic 90s New York rapper with a big voice." },
+  { to = "ol-dirty-bastard", type = "similar", proximity = 3, note = "Unhinged, theatrical delivery in 90s New York rap." },
+  { to = "twista", type = "similar", proximity = 3, note = "Fellow master of rapid-fire flow." },
 ]

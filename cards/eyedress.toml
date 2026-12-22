@@ -5,17 +5,23 @@ spotify = "3XxNRirzbjfLdDli06zMaB"
 begin = "1990"
 origin = "Manila"
 
-tags = ["indie-rock", "post-punk-revival", "shoegaze", "ph"]
+tags = ["bedroom-pop", "indie-pop", "lo-fi", "dream-pop", "ph"]
 
 tops = [
-  "Something About You",
   "Jealous",
-  "Cocaine Sunday",
-  "The Dark Prince (feat. Mac DeMarco)",
-  "My Simple Jeep (feat. Mac DeMarco)",
+  "Something About You",
+  "Romantic Lover",
+  "Let's Skip to the Wedding",
+  "Spit on Your Grave",
+  "Trauma",
+  "I Don't Wanna Be Your Friend",
+  "Mulholland Drive",
 ]
 
 links = [
-  { to = "mac-demarco", type = "similar" },
-  { to = "ekkstacy", type = "similar" },
+  { to = "mac-demarco", type = "similar", proximity = 4, note = "Hazy, woozy guitar bedroom pop." },
+  { to = "current-joys", type = "similar", proximity = 4, note = "Lo-fi indie rock with the same melancholy and the same internet-era audience." },
+  { to = "cuco", type = "similar", proximity = 3, note = "Dreamy bedroom pop that rose in the same streaming wave." },
+  { to = "king-krule", type = "similar", proximity = 3, note = "Dark, hazy indie with a post-punk edge; he remixed 'Jealous'." },
+  { to = "surf-curse", type = "similar", proximity = 3, note = "Indie rock that went viral online in the same years." },
 ]

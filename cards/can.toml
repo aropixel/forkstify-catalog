@@ -6,19 +6,27 @@ begin = "1968"
 end = "1991"
 origin = "Köln"
 
-tags = ["krautrock", "experimental-rock", "psychedelic-rock", "avant-garde", "de", "60s"]
+tags = ["krautrock", "experimental-rock", "psychedelic-rock", "art-rock", "de", "60s"]
 
 tops = [
-  "She Brings the Rain",
   "Vitamin C",
-  "Mother Sky",
-  "Moonshake",
+  "Halleluwah",
   "Spoon",
+  "Yoo Doo Right",
+  "Mushroom",
+  "Oh Yeah",
+  "Future Days",
+  "Moonshake",
+  "I Want More",
+  "Paperhouse",
 ]
 
 links = [
-  { to = "lou-reed", type = "audience" },
-  { to = "t-rex", type = "audience" },
-  { to = "the-velvet-underground", type = "similar" },
-  { to = "bob-dylan", type = "audience" },
+  { to = "neu", type = "scene", proximity = 5, note = "The other pillar of motorik krautrock, from the same Rhineland scene." },
+  { to = "faust", type = "scene", proximity = 4, note = "Krautrock contemporaries who share the collage-and-groove experiments." },
+  { to = "the-velvet-underground", type = "influence", proximity = 4, note = "Drone and repetition fed straight into Can's early sound." },
+  { to = "public-image-ltd", type = "influence", proximity = 4, note = "Jah Wobble and Lydon built post-punk on Can's hypnotic bass and drum grooves." },
+  { to = "the-fall", type = "influence", proximity = 4, note = "Mark E. Smith's repetitive grooves openly honour Can ('I Am Damo Suzuki')." },
+  { to = "amon-duul-ii", type = "scene", proximity = 3, note = "Psychedelic krautrock from the same era." },
+  { to = "stereolab", type = "influence", proximity = 3, note = "Their motorik pulse descends from Can and Neu!." },
 ]

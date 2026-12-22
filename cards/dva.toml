@@ -5,7 +5,7 @@ spotify = "5KBiPJpYVQsbjL3PGZoMSx"
 begin = "2006"
 origin = "Třebechovice pod Orebem"
 
-tags = ["freak-folk", "cz", "2000s"]
+tags = ["experimental", "avant-folk", "folktronica", "indie-folk", "cz", "2000s"]
 
 tops = [
   "Nunovo Tango",
@@ -16,8 +16,6 @@ tops = [
 ]
 
 links = [
-  { to = "zikali", type = "audience" },
-  { to = "asadi", type = "audience" },
-  { to = "cristobal-tapia-de-veer", type = "audience" },
-  { to = "daniel-gadd", type = "audience" },
+  { to = "mum", type = "similar", proximity = 3, note = "Playful, toy-like electronic folk." },
+  { to = "cocorosie", type = "similar", proximity = 3, note = "Whimsical lo-fi freak folk built from odd sounds and voices." },
 ]

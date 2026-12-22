@@ -6,7 +6,7 @@ begin = "1983"
 end = "2006"
 origin = "Paris"
 
-tags = ["punk", "punk-rock", "alternative-rock", "fr", "80s"]
+tags = ["anarcho-punk", "punk-rock", "alternative-rock", "fr", "80s"]
 
 tops = [
   "Salut à toi",
@@ -17,8 +17,10 @@ tops = [
 ]
 
 links = [
-  { to = "ludwig-von-88", type = "audience" },
-  { to = "les-sheriff", type = "audience" },
-  { to = "parabellum", type = "audience" },
-  { to = "les-garcons-bouchers", type = "audience" },
+  { to = "ludwig-von-88", type = "scene", proximity = 5, note = "The other pillar of the 1980s French rock alternatif scene, with the same DIY and anarchist spirit." },
+  { to = "les-garcons-bouchers", type = "scene", proximity = 4, note = "Same Paris alternative punk scene and the same independent labels in the 1980s." },
+  { to = "parabellum", type = "scene", proximity = 4, note = "French alternative punk of the same years, with the same politics." },
+  { to = "les-wampas", type = "scene", proximity = 3, note = "A long-lived band from the same Paris alternative rock wave." },
+  { to = "mano-negra", type = "scene", proximity = 3, note = "Came out of the same French rock alternatif movement with a festive, militant energy." },
+  { to = "les-thugs", type = "scene", proximity = 3, note = "A key French independent punk band of the same decade." },
 ]

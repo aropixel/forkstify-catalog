@@ -4,19 +4,18 @@ mbid = "532fd797-07be-4d8a-8f46-13e9406061ad"
 begin = "1983"
 origin = "Canada"
 
-tags = ["ca"]
+tags = ["chanson-quebecoise", "singer-songwriter", "ca"]
 
 tops = [
+  "Aimer les monstres",
+  "Votre cochon se couche",
+  "Les mains d'Auguste",
+  "Madame Alice",
   "Race de monde",
-  "Le Grillon et la Luciole",
-  "Temps perdu",
-  "Le pas si léger",
-  "L'enfant scaphandre",
 ]
 
 links = [
-  { to = "tire-le-coyote", type = "audience" },
-  { to = "mes-aieux", type = "audience" },
-  { to = "ingrid-st-pierre", type = "audience" },
-  { to = "daniel-belanger", type = "audience" },
+  { to = "pierre-lapointe", type = "scene", proximity = 3, note = "Theatrical, piano-led Quebec chanson from the same period." },
+  { to = "fred-pellerin", type = "scene", proximity = 3, note = "A Quebec storyteller-singer working in the same narrative chanson style." },
+  { to = "patrice-michaud", type = "scene", proximity = 3, note = "A Quebec auteur-compositeur from the same generation." },
 ]

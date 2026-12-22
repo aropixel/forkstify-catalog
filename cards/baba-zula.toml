@@ -5,19 +5,24 @@ spotify = "39zIRxvWFOGGH4hxGqRkLy"
 begin = "1996"
 origin = "Istanbul"
 
-tags = ["psychedelic", "avant-garde", "dub", "electronica", "tr", "90s"]
+tags = ["psychedelic-rock", "anatolian-rock", "dub", "turkish-folk", "tr", "90s"]
 
 tops = [
-  "Gerekli Şeyler",
-  "Haller Yollar",
-  "Carino (feat. La Yegros)",
-  "Bir Sana Bir De Bana",
-  "Aşıkların Sözü Kalır (feat. Brenna Mac Crimmon)",
+  "Kervan Yolda (Caravan on the Road)",
+  "Beni Taksim’e Götür",
+  "Kızıl gözlüm (My Scarlet Eyed)",
+  "Abdülcanbaz",
+  "Hayde Hayde",
+  "Tavus Havası",
+  "İstanbul Çocukları",
+  "Do Not Obey",
+  "Bir Sana Bir de Bana",
 ]
 
 links = [
-  { to = "gaye-su-akyol", type = "audience" },
-  { to = "derya-y-ld-r-m-and-grup-im-ek", type = "audience" },
-  { to = "alt-n-gun", type = "audience" },
-  { to = "lalalar", type = "audience" },
+  { to = "altin-gun", type = "similar", proximity = 4, note = "Modern psychedelic take on Anatolian folk and rock." },
+  { to = "gaye-su-akyol", type = "scene", proximity = 4, note = "Istanbul's psychedelic Anatolian scene, the same retro-futurist approach." },
+  { to = "erkin-koray", type = "influence", proximity = 4, note = "Pioneer of Anatolian psych, a direct ancestor of their electric bağlama sound." },
+  { to = "selda-bagcan", type = "influence", proximity = 3, note = "Anatolian folk-rock heritage that Baba Zula draws on." },
+  { to = "mercan-dede", type = "similar", proximity = 3, note = "Turkish traditional music fused with electronic and dub textures." },
 ]

@@ -5,19 +5,26 @@ spotify = "6DPYiyq5kWVQS4RGwxzPC7"
 begin = "1965"
 origin = "Compton"
 
-tags = ["hip-hop", "west-coast-hip-hop", "g-funk", "gangsta-rap", "us"]
+tags = ["g-funk", "west-coast-hip-hop", "gangsta-rap", "us"]
 
 tops = [
+  "Nuthin' but a \"G\" Thang",
   "Still D.R.E.",
   "The Next Episode",
-  "What's The Difference",
   "Forgot About Dre",
-  "Nuthin' But A \"G\" Thang",
+  "Let Me Ride",
+  "Fuck Wit Dre Day (And Everybody's Celebratin')",
+  "Keep Their Heads Ringin’ (LP version)",
+  "Deep Cover (u-n-c-e-n-s-o-r-e-d)",
+  "I Need a Doctor",
+  "Xxplosive",
 ]
 
 links = [
-  { to = "snoop-dogg", type = "similar" },
-  { to = "2pac", type = "similar" },
-  { to = "jay-z", type = "similar" },
-  { to = "busta-rhymes", type = "similar" },
+  { to = "snoop-dogg", type = "scene", proximity = 5, note = "Dre's protégé and the second voice of the G-funk sound on The Chronic." },
+  { to = "warren-g", type = "similar", proximity = 4, note = "Long Beach G-funk producer, Dre's stepbrother, working in the same sound." },
+  { to = "dj-quik", type = "similar", proximity = 4, note = "Compton producer-rapper with an equally polished, funk-based West Coast sound." },
+  { to = "tha-dogg-pound", type = "scene", proximity = 4, note = "Death Row G-funk duo who grew out of The Chronic sessions." },
+  { to = "ice-cube", type = "scene", proximity = 4, note = "Former N.W.A bandmate, a pillar of West Coast gangsta rap." },
+  { to = "george-clinton", type = "influence", proximity = 4, note = "His P-Funk grooves are the main source of G-funk." },
 ]

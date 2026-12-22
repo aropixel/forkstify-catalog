@@ -5,20 +5,27 @@ spotify = "1QAJqy2dA3ihHBFIHRphZj"
 begin = "2008"
 origin = "El Paso"
 
-tags = ["dream-pop", "indie-pop", "ambient", "shoegaze", "us", "2000s"]
+tags = ["dream-pop", "slowcore", "ambient-pop", "us", "2000s"]
 
 tops = [
   "Apocalypse",
-  "Cry",
   "K.",
-  "Sunsetz",
+  "Nothing’s Gonna Hurt You Baby",
   "Sweet",
+  "Each Time You Fall in Love",
+  "Sunsetz",
+  "Cry",
+  "Heavenly",
+  "Tejano Blue",
+  "Affection",
 ]
 
 links = [
-  { to = "sufjan-stevens", type = "audience" },
-  { to = "lana-del-rey", type = "audience" },
-  { to = "beach-house", type = "audience" },
-  { to = "the-walters", type = "audience" },
   { to = "the-xx", type = "similar", note = "Minimal nocturnal arrangements, intimate murmured vocals, every note bathed in space." },
+  { to = "mazzy-star", type = "similar", proximity = 5, note = "Hazy, slow, reverb-soaked romantic dream pop." },
+  { to = "beach-house", type = "similar", proximity = 4, note = "Lush, slow dream pop full of nocturnal longing." },
+  { to = "low", type = "influence", proximity = 4, note = "Minimal, hushed slowcore at a crawling tempo." },
+  { to = "red-house-painters", type = "influence", proximity = 4, note = "Intimate, melancholic slowcore balladry." },
+  { to = "slowdive", type = "influence", proximity = 3, note = "Ethereal, reverb-drenched guitar textures." },
+  { to = "chromatics", type = "similar", proximity = 3, note = "Cinematic, nocturnal, minimal pop." },
 ]

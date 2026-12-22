@@ -5,19 +5,26 @@ spotify = "5aDKJuLDczfmHfRSOmHCJk"
 begin = "1956"
 origin = "Oran"
 
-tags = ["pop", "pop-rock", "synth-pop", "fr"]
+tags = ["synth-pop", "new-wave", "chanson-francaise", "pop-rock", "fr"]
 
 tops = [
-  "Le Premier jour (Du reste de ta vie)",
   "Week-end à Rome",
-  "Comme un boomerang",
-  "Mon manège à moi",
   "Tombé pour la France",
+  "Le Grand Sommeil",
+  "Épaule tattoo",
+  "Des heures hindoues",
+  "Bleu comme toi",
+  "Duel au soleil",
+  "Saudade",
+  "Comme un igloo",
+  "Sortir Ce Soir",
 ]
 
 links = [
-  { to = "alain-bashung", type = "similar" },
-  { to = "francoise-hardy", type = "similar" },
-  { to = "les-innocents", type = "similar" },
-  { to = "laurent-voulzy", type = "audience" },
+  { to = "elli-et-jacno", type = "scene", proximity = 4, note = "Minimal French synth-pop from the early 1980s, and close to Daho from the start." },
+  { to = "taxi-girl", type = "scene", proximity = 4, note = "Parisian new wave of the same years, with the same romantic synth-pop." },
+  { to = "indochine", type = "scene", proximity = 3, note = "Another founding band of 1980s French-language new wave pop." },
+  { to = "francoise-hardy", type = "influence", proximity = 4, note = "A major yé-yé influence on Daho, who has worked with her." },
+  { to = "benjamin-biolay", type = "similar", proximity = 3, note = "Later sophisticated French pop that follows Daho's line." },
+  { to = "marquis-de-sade", type = "scene", proximity = 3, note = "Part of the Rennes rock scene Daho came out of around 1980." },
 ]

@@ -3,7 +3,7 @@ name = "Arthur Satàn"
 mbid = "e132cae0-ce10-46d2-b695-5101b79d28f7"
 spotify = "5FqdsNPeUr5UlUpMJqjiVP"
 
-tags = ["fr"]
+tags = ["psychedelic-pop", "garage-rock", "baroque-pop", "fr"]
 
 tops = [
   "Too Many Questions (Frustration) (Born Bad Records 20th Anniversary)",
@@ -14,9 +14,6 @@ tops = [
 ]
 
 links = [
-  { to = "porridge-radio", type = "audience" },
-  { to = "king-hannah", type = "audience" },
-  { to = "cate-le-bon", type = "audience" },
-  { to = "ghostwoman", type = "audience" },
   { to = "cheveu", type = "scene", note = "Both belong to the French Born Bad garage underground." },
+  { to = "jacco-gardner", type = "similar", proximity = 3, note = "Sixties-styled baroque psychedelic pop." },
 ]

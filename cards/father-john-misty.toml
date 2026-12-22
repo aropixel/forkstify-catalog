@@ -5,19 +5,26 @@ spotify = "2kGBy2WHvF0VdZyqiVCkDT"
 begin = "1981"
 origin = "Rockville"
 
-tags = ["folk-rock", "indie-rock", "psychedelic-rock", "experimental-rock", "us"]
+tags = ["singer-songwriter", "indie-folk", "chamber-pop", "folk-rock", "us"]
 
 tops = [
+  "Hollywood Forever Cemetery Sings",
+  "Bored in the USA",
+  "Chateau Lobby #4 (in C for Two Virgins)",
+  "Nancy From Now On",
+  "I Love You, Honeybear",
   "Real Love Baby",
-  "Buddy's Rendezvous",
+  "Pure Comedy",
   "Funtimes in Babylon",
-  "When You're Smiling And Astride Me",
+  "Mr. Tillman",
   "Total Entertainment Forever",
 ]
 
 links = [
-  { to = "sharon-van-etten", type = "audience" },
-  { to = "kevin-morby", type = "similar" },
-  { to = "the-national", type = "similar" },
-  { to = "courtney-barnett", type = "audience" },
+  { to = "harry-nilsson", type = "influence", proximity = 4, note = "Lush, ironic 1970s singer-songwriter pop that he openly echoes." },
+  { to = "randy-newman", type = "influence", proximity = 4, note = "A satirical songwriter behind lush orchestral arrangements." },
+  { to = "weyes-blood", type = "similar", proximity = 4, note = "Grand, 1970s-style California soft rock from the same circle." },
+  { to = "jonathan-wilson", type = "scene", proximity = 4, note = "Laurel Canyon revivalist who produces and plays on his records." },
+  { to = "leonard-cohen", type = "influence", proximity = 3, note = "Wry, literate songs about love and faith." },
+  { to = "destroyer", type = "similar", proximity = 3, note = "Arch, literary indie singer-songwriter with lush arrangements." },
 ]

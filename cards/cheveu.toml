@@ -5,19 +5,24 @@ spotify = "3No127Hkg9LRf1Q63Uyq35"
 begin = "2003"
 origin = "Paris"
 
-tags = ["fr", "2000s"]
+tags = ["garage-punk", "electropunk", "art-punk", "noise-rock", "fr", "2000s"]
 
 tops = [
-  "Happiness",
-  "Bord de mer",
-  "Quattro stagioni",
+  "Dog",
+  "Like a Deer in the Headlights",
+  "Make My Day",
+  "Superhero",
+  "Quattro Stagioni",
+  "Charlie Sheen",
   "Madame Pompidou",
-  "Moto 2 places",
+  "Polonia",
+  "Clara Vénus",
+  "Lola Langusta",
 ]
 
 links = [
-  { to = "sleaford-mods", type = "audience" },
-  { to = "lcd-soundsystem", type = "audience" },
-  { to = "the-rapture", type = "audience" },
-  { to = "arcade-fire", type = "audience" },
+  { to = "crash-normal", type = "scene", proximity = 4, note = "A French lo-fi garage band that shared a split single with Cheveu." },
+  { to = "metal-urbain", type = "influence", proximity = 4, note = "Paris punk with drum machines and synths, the obvious ancestor of Cheveu's sound." },
+  { to = "suicide", type = "influence", proximity = 3, note = "Their rough synth-and-voice minimalism lies behind Cheveu's synth punk." },
+  { to = "frustration", type = "scene", proximity = 3, note = "Both are part of the 2000s Paris underground punk scene." },
 ]

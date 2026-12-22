@@ -5,7 +5,7 @@ spotify = "2JH6WXpSCRKK7nmZ72gmVn"
 begin = "2017"
 origin = "Genève"
 
-tags = ["avant-folk", "indie-folk", "ch", "2010s"]
+tags = ["experimental-rock", "world-fusion", "ch", "2010s"]
 
 tops = [
   "Sous la mer c'est calme",
@@ -16,8 +16,5 @@ tops = [
 ]
 
 links = [
-  { to = "orchestre-tout-puissant-marcel-duchamp", type = "audience" },
-  { to = "gable", type = "audience" },
-  { to = "cannibale", type = "audience" },
-  { to = "hyperculte", type = "audience" },
+  { to = "orchestre-tout-puissant-marcel-duchamp", type = "scene", proximity = 3, note = "Geneva band from the same adventurous underground scene, mixing rock with music from elsewhere." },
 ]

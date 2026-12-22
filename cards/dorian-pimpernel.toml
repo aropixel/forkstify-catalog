@@ -3,7 +3,7 @@ name = "Dorian Pimpernel"
 mbid = "f9d65e33-2aca-49ba-8d26-10fe3b08b217"
 spotify = "10O70GGd52wz33cbe9Dh4M"
 
-tags = []
+tags = ["psychedelic-pop", "baroque-pop", "neo-psychedelia"]
 
 tops = [
   "Twisted Charm Honey",
@@ -14,8 +14,8 @@ tops = [
 ]
 
 links = [
-  { to = "michelle-blades", type = "audience" },
-  { to = "get-well-soon", type = "audience" },
-  { to = "the-notwist", type = "audience" },
-  { to = "girls-in-hawaii", type = "audience" },
+  { to = "forever-pavot", type = "scene", proximity = 4, note = "Fellow French psychedelic pop act of the 2010s, also on Born Bad Records." },
+  { to = "aquaserge", type = "scene", proximity = 3, note = "French psychedelic pop and jazz crossover from the same years." },
+  { to = "stereolab", type = "similar", proximity = 3, note = "Retro-futurist, organ-heavy pop of the kind Dorian Pimpernel draws on." },
+  { to = "broadcast", type = "similar", proximity = 3, note = "Baroque, sixties-tinged psychedelic pop." },
 ]
