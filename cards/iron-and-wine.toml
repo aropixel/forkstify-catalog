@@ -5,16 +5,26 @@ spotify = "4M5nCE77Qaxayuhp3fVn4V"
 begin = "1974"
 origin = "Chapin"
 
-tags = ["indie-folk", "folk-rock", "indie-rock", "lo-fi", "us"]
+tags = ["indie-folk", "singer-songwriter", "contemporary-folk", "chamber-folk", "us"]
 
 tops = [
+  "Naked as We Came",
   "Flightless Bird, American Mouth",
-  "California Sober",
-  "Call It Dreaming",
-  "Flightless Bird, American Mouth (Wedding Version)",
-  "In Your Ocean (Acoustic)",
+  "Such Great Heights",
+  "Boy with a Coin",
+  "The Trapeze Swinger",
+  "Upward Over the Mountain",
+  "Passing Afternoon",
+  "Jesus the Mexican Boy",
+  "Love and Some Verses",
+  "Sodom, South Georgia",
 ]
 
 links = [
-  { to = "jose-gonzalez", type = "similar" },
+  { to = "bon-iver", type = "similar", proximity = 5, note = "Hushed, intimate indie folk from a lone bearded songwriter." },
+  { to = "sufjan-stevens", type = "similar", proximity = 4, note = "Soft-voiced, literate American indie folk of the same era." },
+  { to = "nick-drake", type = "influence", proximity = 4, note = "Whispered vocals and fingerpicked acoustic guitar." },
+  { to = "fleet-foxes", type = "similar", proximity = 4, note = "Pastoral, harmony-rich American folk revival." },
+  { to = "jose-gonzalez", type = "similar", proximity = 4, note = "Quiet fingerpicked songs and gentle covers of pop songs." },
+  { to = "elliott-smith", type = "similar", proximity = 3, note = "Breathy, close-miked acoustic songwriting." },
 ]

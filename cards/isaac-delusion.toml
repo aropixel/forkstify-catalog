@@ -5,18 +5,22 @@ spotify = "2HGAZDmVV3GAH4XFAZdvSG"
 begin = "2010"
 origin = "Paris"
 
-tags = ["indietronica", "fr", "2010s"]
+tags = ["indie-pop", "dream-pop", "electropop", "fr", "2010s"]
 
 tops = [
-  "couleur menthe à l'eau",
-  "Out of the blue",
-  "Sonate Pacifique",
+  "Midnight Sun",
+  "Children of the Night",
+  "How Much You Want Her",
+  "Pandora's Box",
+  "Early Morning",
+  "Dragons",
   "She Pretends",
-  "L'amour illogique",
+  "Couleur menthe à l’eau",
+  "Isabella",
 ]
 
 links = [
-  { to = "metronomy", type = "similar" },
-  { to = "sebastien-tellier", type = "audience" },
-  { to = "her", type = "similar" },
+  { to = "fakear", type = "scene", proximity = 4, note = "Dreamy French electronic pop of the same Paris generation; he remixed them." },
+  { to = "l-imperatrice", type = "scene", proximity = 4, note = "Paris band of the same era mixing pop with soft electronics; they remixed them." },
+  { to = "polo-and-pan", type = "scene", proximity = 3, note = "Airy, sunny French electronic pop of the 2010s." },
 ]

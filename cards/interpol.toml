@@ -5,19 +5,26 @@ spotify = "3WaJSfKnzc65VDgmj2zU8B"
 begin = "1997"
 origin = "New York"
 
-tags = ["indie-rock", "post-punk", "post-punk-revival", "us", "90s"]
+tags = ["post-punk-revival", "indie-rock", "alternative-rock", "us", "90s"]
 
 tops = [
-  "Wings On Fire",
-  "This Mirror Weighs a Ton",
-  "See Out Loud",
-  "Iron City",
-  "Wounded Soldier",
+  "Obstacle 1",
+  "PDA",
+  "Evil",
+  "Slow Hands",
+  "NYC",
+  "C’mere",
+  "Untitled",
+  "The Heinrich Maneuver",
+  "Say Hello to the Angels",
+  "All the Rage Back Home",
 ]
 
 links = [
-  { to = "arcade-fire", type = "similar" },
-  { to = "the-strokes", type = "similar" },
-  { to = "blur", type = "similar" },
-  { to = "fontaines-d-c", type = "similar" },
+  { to = "editors", type = "similar", proximity = 5, note = "Baritone-led, dark, Joy Division-inspired guitar rock from the same wave." },
+  { to = "the-strokes", type = "scene", proximity = 4, note = "Both led the early-2000s New York rock revival." },
+  { to = "joy-division", type = "influence", proximity = 4, note = "Interpol's brooding vocals and driving bass lines come straight from Joy Division." },
+  { to = "bloc-party", type = "similar", proximity = 4, note = "Angular, tense post-punk revival guitars of the same era." },
+  { to = "the-chameleons", type = "influence", proximity = 4, note = "Layered, echoing guitars and a melancholic mood that Interpol drew on." },
+  { to = "yeah-yeah-yeahs", type = "scene", proximity = 3, note = "Came up at the same time in the same New York scene." },
 ]
