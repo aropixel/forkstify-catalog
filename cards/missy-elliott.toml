@@ -5,20 +5,26 @@ spotify = "2wIVse2owClT7go1WT98tk"
 begin = "1971"
 origin = "Portsmouth"
 
-tags = ["hip-hop", "pop-rap", "southern-hip-hop", "contemporary-r-and-b", "us"]
+tags = ["hip-hop", "contemporary-r-and-b", "pop-rap", "us"]
 
 tops = [
   "Get Ur Freak On",
-  "All N My Grill (feat. Big Boi of Outkast & Nicole)",
-  "One Minute Man (feat. Ludacris)",
   "Work It",
-  "RATATA",
+  "Lose Control",
+  "The Rain (Supa Dupa Fly)",
+  "One Minute Man",
+  "Sock It 2 Me",
+  "Hot Boyz",
+  "Gossip Folks",
+  "4 My People",
 ]
 
 links = [
-  { to = "lil-kim", type = "audience" },
-  { to = "eve", type = "audience" },
-  { to = "ll-cool-j", type = "audience" },
-  { to = "mase", type = "audience" },
   { to = "outkast", type = "scene", proximity = 4, note = "Playful, futuristic Southern hip-hop that ruled late-90s pop rap." },
+  { to = "aaliyah", type = "scene", proximity = 4, note = "Came up with her in the Timbaland/Missy circle that defined futuristic late-'90s R&B." },
+  { to = "ginuwine", type = "scene", proximity = 4, note = "Part of the same Timbaland/Da Bassment crew and its stuttering, off-kilter sound." },
+  { to = "busta-rhymes", type = "similar", proximity = 3, note = "Playful, high-energy rapping with bold, cartoonish music videos; they worked together often." },
+  { to = "eve", type = "similar", proximity = 3, note = "Female rapper from the same era who crossed between hip hop and R&B." },
+  { to = "lil-kim", type = "similar", proximity = 3, note = "Leading female rapper of late-'90s/2000s hip hop; together on \"Ladies Night\" and \"Hot Boyz\"." },
+  { to = "ciara", type = "influence", proximity = 3, note = "Dance-led R&B shaped by Missy, who featured on \"1, 2 Step\"." },
 ]

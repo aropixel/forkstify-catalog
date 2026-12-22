@@ -5,19 +5,25 @@ spotify = "0wf6vuNqTvdRGrmpsPu2kW"
 begin = "1964"
 origin = "Brest"
 
-tags = ["indie-rock", "fr"]
+tags = ["chanson-francaise", "rock", "chanson-a-texte", "fr"]
 
 tops = [
+  "Non non non non (je ne suis plus saoul)",
+  "Regarde un peu la France",
+  "La Facture d'électricité",
   "Brest",
-  "Brest (Version 04-26)",
-  "Non non non non (Je ne suis plus saoul)",
-  "La Facture D’électricité",
   "Je m'en vais",
+  "Évoluer en 3ème division",
+  "Le Cul par terre",
+  "Crachons veux-tu bien",
+  "La Grande Marée",
+  "À Montparnasse",
 ]
 
 links = [
-  { to = "arno", type = "audience" },
-  { to = "dominique-a", type = "audience" },
-  { to = "arthur-h", type = "audience" },
-  { to = "alain-bashung", type = "audience" },
+  { to = "dominique-a", type = "similar", proximity = 4, note = "Leading figure of the same 1990s nouvelle chanson: spare, literary French songwriting." },
+  { to = "alain-bashung", type = "similar", proximity = 4, note = "Rock-leaning chanson with dark, poetic lyrics; Miossec's sung-spoken style sits close to his." },
+  { to = "jean-louis-murat", type = "similar", proximity = 3, note = "Moody, independent-minded French songwriter of the same generation." },
+  { to = "daniel-darc", type = "similar", proximity = 3, note = "Hoarse, confessional rock chanson about drink, love and falling apart." },
+  { to = "noir-desir", type = "scene", proximity = 3, note = "Big names of 1990s French rock, both writing raw, literate French lyrics." },
 ]

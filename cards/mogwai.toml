@@ -5,19 +5,26 @@ spotify = "34UhPkLbtFKRq3nmfFgejG"
 begin = "1995"
 origin = "Glasgow"
 
-tags = ["post-rock", "instrumental", "electronic", "experimental", "uk", "90s"]
+tags = ["post-rock", "instrumental-rock", "experimental-rock", "uk", "90s"]
 
 tops = [
-  "If Not Destroyed: True",
-  "Underground",
-  "Take Me Somewhere Nice",
+  "Mogwai Fear Satan",
+  "Like Herod",
   "Auto Rock",
+  "Take Me Somewhere Nice",
+  "Friend of the Night",
+  "Hunted by a Freak",
+  "Glasgow Mega-Snake",
+  "Rano Pano",
+  "Remurdered",
   "Ritchie Sacramento",
 ]
 
 links = [
-  { to = "sigur-ros", type = "audience" },
-  { to = "explosions-in-the-sky", type = "audience" },
-  { to = "do-make-say-think", type = "audience" },
-  { to = "robin-foster", type = "audience" },
+  { to = "explosions-in-the-sky", type = "similar", proximity = 5, note = "Instrumental post-rock built on slow builds into loud guitar crescendos." },
+  { to = "godspeed-you-black-emperor", type = "similar", proximity = 4, note = "Leading post-rock band of the same era, epic and dynamic." },
+  { to = "mono", type = "similar", proximity = 4, note = "Instrumental post-rock that swings between quiet and loud, in a similar way." },
+  { to = "slint", type = "influence", proximity = 4, note = "Their quiet-loud post-rock blueprint shaped Mogwai's early records." },
+  { to = "arab-strap", type = "scene", proximity = 4, note = "Fellow 1990s Glasgow/Chemikal Underground band and close friends." },
+  { to = "my-bloody-valentine", type = "influence", proximity = 3, note = "Their walls of guitar noise are a key part of Mogwai's sound; they remixed \"Mogwai Fear Satan\"." },
 ]

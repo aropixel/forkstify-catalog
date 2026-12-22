@@ -4,7 +4,7 @@ mbid = "9a29aa01-13d6-4d60-a278-4b0df62edd9a"
 begin = "1987"
 origin = "Valašské Meziříčí"
 
-tags = ["cz", "80s"]
+tags = ["rock", "alternative-rock", "cz", "80s"]
 
 tops = [
   "Nejlíp jim bylo",
@@ -17,9 +17,6 @@ tops = [
 links = [
   { to = "dunaj", type = "family", note = "Pavel Koudelka played in both" },
   { to = "boo", type = "family", note = "Pavel Koudelka played in both" },
-  { to = "buty", type = "audience" },
-  { to = "lucie", type = "audience" },
-  { to = "richard-muller", type = "audience" },
-  { to = "aneta-langerova", type = "audience" },
-  { to = "wanastowi-vjecy", type = "audience" },
+  { to = "buty", type = "scene", proximity = 3, note = "Popular Czech guitar band from the same post-1989 scene." },
+  { to = "priessnitz", type = "scene", proximity = 3, note = "Moravian alternative rock band from the same era and region." },
 ]
