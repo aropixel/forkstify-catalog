@@ -4,21 +4,24 @@ mbid = "835c8fb2-29e2-475c-8180-b8e79b76ef6b"
 spotify = "0rRULIeh8sNPdevC0UXbDF"
 origin = "Toulouse"
 
-tags = ["rock", "fr"]
+tags = ["spoken-word", "post-rock", "indie-rock", "noise-rock", "fr"]
 
 tops = [
-  "L’internationale 2022",
-  "Une autre année",
-  "Ces images",
-  "On continue",
-  "Sedétacher 2017",
+  "Minuit dans tes bras",
+  "J’ai peur de nous",
+  "Nous vieillirons ensemble",
+  "Le Cercle parfait",
+  "Notre silence",
+  "La classe ouvrière s'est enfuie",
+  "Ici et là-bas",
+  "Vieux frère",
 ]
 
 links = [
   { to = "experience", type = "member" },
   { to = "binary-audio-misfits", type = "member" },
-  { to = "francoiz-breut", type = "audience" },
-  { to = "dominique-a", type = "audience" },
-  { to = "miossec", type = "audience" },
-  { to = "camille", type = "audience" },
+  { to = "programme", type = "similar", proximity = 4, note = "Arnaud Michniak's band, also out of Diabologum: harsh spoken French over noisy, minimal rock." },
+  { to = "mendelson", type = "similar", proximity = 4, note = "Dark, spoken-sung French indie rock about everyday life." },
+  { to = "dominique-a", type = "scene", proximity = 3, note = "Leading voice of the same French indie chanson-rock world." },
+  { to = "fauve", type = "influence", proximity = 3, note = "Their raw spoken-word French rock follows the line Cloup's bands started." },
 ]

@@ -5,19 +5,26 @@ spotify = "0SwO7SWeDHJijQ3XNS7xEE"
 begin = "2002"
 origin = "Middletown"
 
-tags = ["indie-rock", "psychedelic-pop", "neo-psychedelia", "indie-pop", "us", "2000s"]
+tags = ["neo-psychedelia", "psychedelic-pop", "synth-pop", "indie-pop", "us", "2000s"]
 
 tops = [
   "Kids",
-  "Little Dark Age",
   "Time to Pretend",
   "Electric Feel",
+  "Little Dark Age",
+  "Congratulations",
+  "Me and Michael",
+  "Weekend Wars",
+  "Flash Delirium",
   "When You Die",
+  "It's Working",
 ]
 
 links = [
-  { to = "gorillaz", type = "audience" },
-  { to = "the-drums", type = "similar" },
-  { to = "foster-the-people", type = "audience" },
-  { to = "the-growlers", type = "audience" },
+  { to = "empire-of-the-sun", type = "similar", proximity = 4, note = "Same late-2000s mix of big psychedelic synth-pop hooks and costumed spectacle." },
+  { to = "the-flaming-lips", type = "influence", proximity = 4, note = "Their lush, playful psychedelia shaped MGMT, who toured and recorded with them." },
+  { to = "tame-impala", type = "similar", proximity = 4, note = "Modern neo-psychedelia that moves between guitar haze and synth-pop." },
+  { to = "passion-pit", type = "scene", proximity = 3, note = "Same 2008-era US indie-electro wave of falsetto synth-pop anthems." },
+  { to = "of-montreal", type = "similar", proximity = 3, note = "Flamboyant, kaleidoscopic psych-pop from the same indie circuit." },
+  { to = "ariel-pink", type = "similar", proximity = 3, note = "Woozy, retro-'80s synth-pop close to the Little Dark Age sound, and he co-wrote on that album." },
 ]
