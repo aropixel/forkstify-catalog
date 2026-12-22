@@ -6,7 +6,7 @@ begin = "1959"
 end = "2004"
 origin = "Hradec Králové"
 
-tags = ["cz"]
+tags = ["folk", "singer-songwriter", "world-fusion", "contemporary-folk", "cz"]
 
 tops = [
   "Andělská",
@@ -18,8 +18,9 @@ tops = [
 
 links = [
   { to = "nerez", type = "member", note = "member (1981–1995)" },
-  { to = "tomas-klus", type = "audience" },
-  { to = "karel-plihal", type = "audience" },
-  { to = "mnaga-a-zdorp", type = "audience" },
-  { to = "raduza", type = "audience" },
+  { to = "raduza", type = "similar", proximity = 4, note = "Czech singer-songwriter writing poetic folk songs with world-music colour, often compared to Navarová." },
+  { to = "iva-bittova", type = "similar", proximity = 3, note = "Czech singer who also mixes folk with world influences and a strong personal voice." },
+  { to = "vlasta-redl", type = "scene", proximity = 3, note = "Leading figure of the same Czech folk-rock scene of the 1980s and 1990s." },
+  { to = "lenka-dusilova", type = "scene", proximity = 3, note = "Czech singer-songwriter of the following generation, coming out of the same alternative folk circles." },
+  { to = "jaromir-nohavica", type = "scene", proximity = 3, note = "Leading Czech folk singer-songwriter of the same era and scene." },
 ]
