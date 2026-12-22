@@ -5,20 +5,27 @@ spotify = "6liAMWkVf5LH7YR9yfFy1Y"
 begin = "1991"
 origin = "Bristol"
 
-tags = ["trip-hop", "electronic", "downtempo", "experimental-rock", "uk", "90s"]
+tags = ["trip-hop", "downtempo", "experimental", "electronic", "uk", "90s"]
 
 tops = [
   "Glory Box",
+  "Sour Times",
   "Roads",
   "Numb",
-  "Sour Times",
-  "Glory Box (Live)",
+  "Wandering Star",
+  "All Mine",
+  "Only You",
+  "Machine Gun",
+  "Mysterons",
+  "The Rip",
 ]
 
 links = [
   { to = "beth-gibbons", type = "member", note = "membre (1991–…)" },
-  { to = "massive-attack", type = "similar" },
-  { to = "archive", type = "similar" },
-  { to = "morcheeba", type = "similar" },
-  { to = "bjork", type = "similar" },
+  { to = "massive-attack", type = "scene", proximity = 5, note = "Fellow pioneers of the 1990s Bristol trip hop sound." },
+  { to = "tricky", type = "scene", proximity = 4, note = "A Bristol trip hop contemporary with a dark, smoky sound." },
+  { to = "lamb", type = "similar", proximity = 4, note = "Melancholy female vocals over slow beats and electronics." },
+  { to = "morcheeba", type = "similar", proximity = 3, note = "Trip hop from the same era with a female singer, though gentler." },
+  { to = "goldfrapp", type = "similar", proximity = 3, note = "Cinematic, eerie electronic pop with a haunting female voice." },
+  { to = "sneaker-pimps", type = "similar", proximity = 3, note = "Moody 1990s British trip hop with female vocals." },
 ]
