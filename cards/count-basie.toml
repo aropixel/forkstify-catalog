@@ -6,16 +6,26 @@ begin = "1904"
 end = "1984"
 origin = "Red Bank"
 
-tags = ["jazz", "big-band", "swing", "piano-blues", "us"]
+tags = ["swing", "big-band", "jazz", "boogie-woogie", "us"]
 
 tops = [
-  "Dream A Little Dream Of Me",
-  "Flight of the Foo Birds",
-  "Li'l Darlin'",
-  "Tea For Two",
-  "More (Theme From Mondo Cane)",
+  "One O'Clock Jump",
+  "Jumpin’ at the Woodside",
+  "April in Paris",
+  "Lester Leaps In",
+  "Li’l Darlin’",
+  "Shiny Stockings",
+  "Every Day I Have the Blues",
+  "Corner Pocket",
+  "Swingin’ the Blues",
+  "Every Tub",
 ]
 
 links = [
-  { to = "oscar-peterson", type = "similar" },
+  { to = "duke-ellington", type = "similar", proximity = 5, note = "The other towering big-band leader of the swing era; they even recorded together." },
+  { to = "bennie-moten", type = "influence", proximity = 4, note = "Basie came up in Moten's Kansas City band and took over its core after Moten's death." },
+  { to = "jay-mcshann", type = "scene", proximity = 4, note = "Kansas City riff-based blues and swing big band of the same era." },
+  { to = "benny-goodman", type = "similar", proximity = 4, note = "Leading swing big band of the 1930s–40s." },
+  { to = "woody-herman", type = "similar", proximity = 3, note = "Long-running swing-to-modern big band of the same tradition." },
+  { to = "fats-waller", type = "influence", proximity = 4, note = "Stride piano and organ teacher whose style shaped Basie's playing." },
 ]
