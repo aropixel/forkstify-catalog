@@ -5,19 +5,25 @@ spotify = "339qxEdD8z8okRAiTp1HKf"
 begin = "1985"
 origin = "Tucson"
 
-tags = ["alternative-country", "alternative-rock", "country", "desert-rock", "us", "80s"]
+tags = ["alternative-country", "desert-rock", "indie-rock", "americana", "us", "80s"]
 
 tops = [
-  "Stranded Pearl",
-  "Monk's Mountain",
-  "Cracklin Water",
-  "The Beat Goes On",
-  "Forever and a Day",
+  "Valley of Rain",
+  "Thin Line Man",
+  "Shiver",
+  "Punishing Sun",
+  "Wearing the Robes of Bible Black",
+  "Center of the Universe",
+  "Satellite",
+  "Dirty From the Rain",
+  "Seldom Matters",
 ]
 
 links = [
-  { to = "smog", type = "audience" },
-  { to = "calexico", type = "audience" },
-  { to = "gillian-welch", type = "similar" },
-  { to = "isobel-campbell", type = "audience" },
+  { to = "green-on-red", type = "scene", proximity = 4, note = "Tucson band from the same early-80s scene, with a similarly loose take on roots rock." },
+  { to = "vic-chesnutt", type = "similar", proximity = 4, note = "Askew, literate Americana with a ragged, intimate feel." },
+  { to = "lambchop", type = "similar", proximity = 4, note = "Alt-country that sidesteps convention through unusual arrangements and moods." },
+  { to = "thin-white-rope", type = "similar", proximity = 4, note = "Guitar-heavy desert psych and roots rock from the same era." },
+  { to = "sparklehorse", type = "similar", proximity = 3, note = "Hazy, broken-down Americana and indie rock." },
+  { to = "the-dream-syndicate", type = "scene", proximity = 3, note = "Paisley Underground peers mixing roots music with noisy guitars." },
 ]

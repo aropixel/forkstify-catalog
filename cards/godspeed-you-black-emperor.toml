@@ -5,4 +5,26 @@ spotify = "4svpOyfmQKuWpHLjgy4cdK"
 begin = "1994"
 origin = "Montréal"
 
-tags = ["post-rock", "instrumental", "ambient", "experimental-rock", "ca", "90s"]
+tags = ["post-rock", "drone", "experimental-rock", "ca", "90s"]
+
+tops = [
+  "Storm",
+  "Sleep",
+  "Static",
+  "BBF3",
+  "Moya",
+  "Antennas to Heaven",
+  "Mladic",
+  "Bosses Hang",
+  "Their Helicopters’ Sing",
+  "We Drift Like Worried Fire",
+]
+
+links = [
+  { to = "mogwai", type = "similar", proximity = 4, note = "Defining post-rock band built on long crescendos." },
+  { to = "do-make-say-think", type = "scene", proximity = 4, note = "Canadian post-rock contemporaries on Constellation." },
+  { to = "explosions-in-the-sky", type = "similar", proximity = 4, note = "Long instrumental crescendo post-rock." },
+  { to = "mono", type = "similar", proximity = 4, note = "Orchestral, cinematic instrumental post-rock." },
+  { to = "sigur-ros", type = "similar", proximity = 3, note = "Slow-building, expansive post-rock from the same era." },
+  { to = "swans", type = "influence", proximity = 3, note = "Drone-heavy, apocalyptic sound that shaped their dynamics." },
+]

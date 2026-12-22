@@ -5,16 +5,27 @@ spotify = "2H5elA2mJKrHmqkN9GSfkz"
 begin = "1967"
 origin = "New York"
 
-tags = ["alternative-country", "americana", "contemporary-folk", "folk", "us"]
+tags = ["americana", "old-time", "bluegrass", "alternative-country", "us"]
 
 tops = [
-  "The Way It Goes",
-  "Didn't Leave Nobody But The Baby",
+  "Orphan Girl",
   "Look at Miss Ohio",
-  "Annabelle",
-  "I'm Not Afraid to Die",
+  "Revelator",
+  "Elvis Presley Blues",
+  "I Dream a Highway",
+  "Everything Is Free",
+  "Caleb Meyer",
+  "Tear My Stillhouse Down",
+  "One More Dollar",
+  "Red Clay Halo",
 ]
 
 links = [
   { to = "smog", type = "scene", note = "même époque et pays, genres proches : americana, folk" },
+  { to = "emmylou-harris", type = "influence", proximity = 4, note = "A roots-country singer who covered Orphan Girl and championed Welch." },
+  { to = "iris-dement", type = "similar", proximity = 4, note = "Plainspoken, old-time-rooted songwriting with a country-gospel voice." },
+  { to = "the-carter-family", type = "influence", proximity = 4, note = "Appalachian close harmony and repertoire that shaped her style." },
+  { to = "the-stanley-brothers", type = "influence", proximity = 4, note = "Mountain bluegrass at the heart of her sound." },
+  { to = "alison-krauss", type = "similar", proximity = 3, note = "Contemporary bluegrass revival; both appeared on the O Brother soundtrack." },
+  { to = "old-crow-medicine-show", type = "scene", proximity = 3, note = "Part of the Nashville old-time revival of the late 1990s and 2000s." },
 ]

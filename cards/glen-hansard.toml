@@ -6,16 +6,26 @@ begin = "1970"
 end = "2026"
 origin = "Ballymun"
 
-tags = ["rock", "folk", "folk-rock", "singer-songwriter", "ie"]
+tags = ["singer-songwriter", "contemporary-folk", "folk-rock", "indie-folk", "ie"]
 
 tops = [
   "Falling Slowly",
-  "If You Want Me (Album Version)",
-  "When Your Mind's Made Up (Album Version)",
-  "Song of Good Hope",
-  "The Weight (Live)",
+  "When Your Minds Made Up",
+  "Say It to Me Now",
+  "Leave",
+  "Lies",
+  "Love Don't Leave Me Waiting",
+  "High Hope",
+  "Her Mercy",
+  "Winning Streak",
+  "This Gift",
 ]
 
 links = [
-  { to = "damien-rice", type = "similar" },
+  { to = "damien-rice", type = "similar", proximity = 5, note = "Intense, emotional Irish acoustic songwriting from the same Dublin scene." },
+  { to = "van-morrison", type = "influence", proximity = 4, note = "Soul-inflected Celtic songwriting that Hansard openly draws on." },
+  { to = "bruce-springsteen", type = "influence", proximity = 4, note = "Big-hearted storytelling rock he often covers live." },
+  { to = "eddie-vedder", type = "similar", proximity = 3, note = "Raw, earnest acoustic songwriting; the two are frequent stage partners." },
+  { to = "bob-dylan", type = "influence", proximity = 3, note = "A formative influence on his songwriting and busking repertoire." },
+  { to = "josh-ritter", type = "similar", proximity = 3, note = "Literate, passionate folk-rock songwriting." },
 ]
