@@ -5,19 +5,26 @@ spotify = "2ARO60gI5do88ho6azmzab"
 begin = "2009"
 origin = "London"
 
-tags = ["art-rock", "indie-rock", "electronic-rock", "indie-pop", "uk", "2000s"]
+tags = ["art-rock", "neo-psychedelia", "indietronica", "psychedelic-pop", "uk", "2000s"]
 
 tops = [
   "Default",
-  "Year Of The Snake",
-  "First Light",
-  "Firewater",
+  "Storm",
+  "Life's a Beach",
+  "WOR",
   "Waveforms",
+  "First Light",
+  "Hail Bop",
+  "Skies Over Cairo",
+  "Reflections",
+  "Tic Tac Toe",
 ]
 
 links = [
-  { to = "metronomy", type = "audience" },
-  { to = "baxter-dury", type = "similar" },
-  { to = "hot-chip", type = "audience" },
-  { to = "fujiya-and-miyagi", type = "audience" },
+  { to = "the-beta-band", type = "influence", proximity = 5, note = "Scottish psychedelic collage pop that clearly shaped their sound." },
+  { to = "hot-chip", type = "similar", proximity = 4, note = "London bands blending indie songwriting with electronic dance grooves." },
+  { to = "metronomy", type = "similar", proximity = 4, note = "Quirky electronic-tinged British art pop from the same era." },
+  { to = "alt-j", type = "scene", proximity = 3, note = "British art-school indie with harmonised vocals and odd rhythms, early 2010s." },
+  { to = "tame-impala", type = "similar", proximity = 3, note = "Modern psychedelic rock with electronic production." },
+  { to = "temples", type = "scene", proximity = 3, note = "British neo-psychedelic revival of the 2010s." },
 ]
