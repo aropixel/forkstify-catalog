@@ -5,19 +5,26 @@ spotify = "2QoU3awHVdcHS8LrZEKvSM"
 begin = "1994"
 origin = "Chicago"
 
-tags = ["alternative-rock", "folk-rock", "indie-rock", "rock", "us", "90s"]
+tags = ["alternative-country", "alternative-rock", "indie-rock", "americana", "us", "90s"]
 
 tops = [
-  "How to Fight Loneliness",
-  "Via Chicago",
-  "If I Ever Was a Child",
-  "You and I",
   "Jesus, Etc.",
+  "Heavy Metal Drummer",
+  "I Am Trying to Break Your Heart",
+  "Impossible Germany",
+  "California Stars",
+  "A Shot in the Arm",
+  "Via Chicago",
+  "Box Full of Letters",
+  "Handshake Drugs",
+  "Hummingbird",
 ]
 
 links = [
-  { to = "yo-la-tengo", type = "similar" },
-  { to = "elliott-smith", type = "similar" },
-  { to = "beck", type = "similar" },
-  { to = "nick-cave-and-the-bad-seeds", type = "similar" },
+  { to = "son-volt", type = "similar", proximity = 4, note = "The other band that grew out of Uncle Tupelo, also making alt-country." },
+  { to = "the-jayhawks", type = "similar", proximity = 4, note = "Defining 90s alt-country and Americana." },
+  { to = "my-morning-jacket", type = "similar", proximity = 4, note = "Americana-rooted rock that heads into experimental territory." },
+  { to = "neil-young", type = "influence", proximity = 4, note = "Mixes rustic songwriting with noisy guitar, as they do." },
+  { to = "whiskeytown", type = "similar", proximity = 3, note = "A 90s alt-country contemporary." },
+  { to = "big-star", type = "influence", proximity = 3, note = "Melancholy pop craft that runs through their songs." },
 ]

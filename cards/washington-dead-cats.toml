@@ -4,7 +4,7 @@ mbid = "f246422f-1ed4-4621-9955-5ae91efae895"
 spotify = "6DuUSQ52olinoCGVUGCOJR"
 begin = "1984"
 
-tags = ["mambo", "psychobilly", "punk-rock", "rocksteady", "fr", "80s"]
+tags = ["psychobilly", "punk-rock", "rockabilly", "fr", "80s"]
 
 tops = [
   "Pizza Attack",
@@ -15,8 +15,8 @@ tops = [
 ]
 
 links = [
-  { to = "la-souris-deglinguee", type = "audience" },
-  { to = "hot-pants", type = "audience" },
-  { to = "gogol-premier", type = "audience" },
-  { to = "nuclear-device", type = "audience" },
+  { to = "the-meteors", type = "influence", proximity = 4, note = "The founding psychobilly band that shaped their sound." },
+  { to = "the-cramps", type = "influence", proximity = 4, note = "Trashy, horror-themed rockabilly-punk that came before them." },
+  { to = "batmobile", type = "similar", proximity = 4, note = "Continental European psychobilly from the same 80s wave." },
+  { to = "les-wampas", type = "scene", proximity = 3, note = "From the same 80s French alternative rock scene, with rockabilly roots." },
 ]
