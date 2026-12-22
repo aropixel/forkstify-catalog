@@ -5,16 +5,26 @@ spotify = "4LLrhUqUv2Mi1NhHz0pjXd"
 begin = "1991"
 origin = "Braine-l'Alleud"
 
-tags = ["beatmaking", "electronique", "bo", "belgique", "2010s"]
+tags = ["hip-hop", "electronic", "world-fusion", "downtempo", "bo", "2010s"]
 
-tops = [] # à remplir à la relecture — tops non connus avec certitude
-
-links = [
-  { to = "romeo-elvis", type = "collab", note = "son beatmaker historique" },
-  { to = "flavien-berger", type = "similar", note = "électronique de texture et de récit" },
+tops = [
+  "Bébé aime la drogue",
+  "Drôle de question",
+  "Diable",
+  "Les hommes ne pleurent pas",
+  "Thalys",
+  "Copain",
+  "J'ai vu",
+  "Morale",
 ]
 
 description = """
 Fabien Leclercq, Braine-l'Alleud, 1991 : producteur bruxellois, beatmaker de
 Roméo Elvis, puis compositeur de musiques de film aux textures documentaires.
 """
+
+links = [
+  { to = "romeo-elvis", type = "collab", note = "son beatmaker historique" },
+  { to = "flavien-berger", type = "similar", note = "électronique de texture et de récit" },
+  { to = "caballero-jeanjass", type = "scene", proximity = 4, note = "Part of the same Brussels rap wave as Roméo Elvis in the mid-2010s." },
+]
