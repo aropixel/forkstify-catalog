@@ -3,7 +3,7 @@ name = "Vox Low"
 mbid = "2f4262f0-91d7-4f2a-95eb-04efa7e5537b"
 spotify = "7wdA5zANepbxnHVkUNQMg9"
 
-tags = ["dark-wave", "electronic", "krautrock", "new-wave", "fr"]
+tags = ["post-punk", "dark-wave", "krautrock", "electronic", "fr"]
 
 tops = [
   "Now We're Ready to Spend",
@@ -14,8 +14,6 @@ tops = [
 ]
 
 links = [
-  { to = "david-shaw-and-the-beat", type = "audience" },
-  { to = "the-kvb", type = "audience" },
-  { to = "bound-by-endogamy", type = "audience" },
-  { to = "dollkraut", type = "audience" },
+  { to = "the-soft-moon", type = "similar", proximity = 3, note = "Dark, motorik post-punk built on electronics and reverb." },
+  { to = "suicide", type = "influence", proximity = 3, note = "Minimal, hypnotic synth-and-voice drones are at the root of their sound." },
 ]

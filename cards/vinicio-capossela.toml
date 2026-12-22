@@ -5,12 +5,25 @@ spotify = "6FlxhoUGATC40TALMesaFM"
 begin = "1965"
 origin = "Hannover"
 
-tags = ["singer-songwriter", "folk", "it"]
+tags = ["canzone-d-autore", "folk", "cabaret", "rebetiko", "it"]
 
 tops = [
-  "Che cossè l'amor",
-  "Si è spento il sole",
-  "Non è l'amore che va via",
+  "Che coss'è l'amor",
+  "Il ballo di San Vito",
+  "Ultimo amore",
+  "Marajà",
+  "Scivola vai via",
   "Con una rosa",
+  "Signora Luna",
   "Ovunque proteggi",
+  "Il paradiso dei calzini",
+  "Al veglione",
+]
+
+links = [
+  { to = "tom-waits", type = "influence", proximity = 4, note = "His raspy, junkyard-cabaret balladry is the main model for Capossela's sound." },
+  { to = "paolo-conte", type = "similar", proximity = 4, note = "A fellow Italian songwriter of smoky, jazzy, ironic cabaret songs." },
+  { to = "fred-buscaglione", type = "influence", proximity = 3, note = "The swing and noir humour of Italian postwar song that Capossela often brings back." },
+  { to = "fabrizio-de-andre", type = "influence", proximity = 3, note = "Literary Italian songwriting that draws on folk and Mediterranean traditions." },
+  { to = "gianmaria-testa", type = "scene", proximity = 3, note = "A contemporary Italian cantautore with a jazzy, poetic style." },
 ]
