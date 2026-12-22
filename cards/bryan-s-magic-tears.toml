@@ -3,7 +3,7 @@ name = "Bryan’s Magic Tears"
 mbid = "23c253ba-8137-4eb1-8502-23df1178120b"
 spotify = "4HgpwARKKErmILpXm5YcST"
 
-tags = ["dream-pop", "garage-rock", "noise", "shoegaze", "fr"]
+tags = ["neo-psychedelia", "shoegaze", "indie-rock", "fr"]
 
 tops = [
   "Fancy Cars",
@@ -14,8 +14,7 @@ tops = [
 ]
 
 links = [
-  { to = "fat-white-family", type = "audience" },
-  { to = "goat-girl", type = "audience" },
-  { to = "crack-cloud", type = "audience" },
-  { to = "the-murder-capital", type = "audience" },
+  { to = "spacemen-3", type = "influence", proximity = 3, note = "Their drone-heavy psych rock is a clear model." },
+  { to = "primal-scream", type = "influence", proximity = 3, note = "Shares the Madchester-style blend of baggy psychedelia and rock." },
+  { to = "the-brian-jonestown-massacre", type = "similar", proximity = 3, note = "Hazy, druggy guitar psychedelia." },
 ]

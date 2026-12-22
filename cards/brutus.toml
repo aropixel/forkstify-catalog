@@ -8,9 +8,22 @@ origin = "Leuven"
 tags = ["post-hardcore", "post-metal", "post-rock", "be", "2010s"]
 
 tops = [
-  "Paradise",
-  "War (Live in Brussels)",
-  "Liar (Live in Brussels)",
-  "Sugar Dragon (Live in Brussels)",
-  "What Have We Done (Live at Pukkelpop)",
+  "War",
+  "Horde II",
+  "Justice De Julia II",
+  "Cemetery",
+  "Victoria",
+  "Dust",
+  "What Have We Done",
+  "Miles Away",
+  "Sugar Dragon",
+  "Brave",
+]
+
+links = [
+  { to = "oathbreaker", type = "scene", proximity = 4, note = "Belgian heavy scene with intense, emotional female vocals." },
+  { to = "amenra", type = "scene", proximity = 3, note = "Same Belgian post-metal circle (Church of Ra)." },
+  { to = "deafheaven", type = "similar", proximity = 4, note = "Crescendos that blend blackgaze and post-rock with raw screaming." },
+  { to = "russian-circles", type = "similar", proximity = 3, note = "Big, cathartic instrumental post-metal builds." },
+  { to = "envy", type = "similar", proximity = 3, note = "Post-hardcore that swings between quiet and furious, with post-rock beauty." },
 ]

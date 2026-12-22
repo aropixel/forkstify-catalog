@@ -5,16 +5,26 @@ spotify = "2DxlS3lTLFIq70S7ap5H3y"
 begin = "1976"
 origin = "Bolton"
 
-tags = ["power-pop", "punk-rock", "pop-punk", "post-punk", "uk", "70s"]
+tags = ["punk-rock", "pop-punk", "power-pop", "new-wave", "uk", "70s"]
 
 tops = [
-  "Ever Fallen in Love (With Someone You Shouldn't've)?",
+  "Ever Fallen in Love (With Someone You Shouldn’t’ve?)",
   "What Do I Get?",
-  "Fast Cars",
-  "Why Can't I Touch It?",
+  "Orgasm Addict",
   "Boredom",
+  "Harmony in My Head",
+  "Promises",
+  "Everybody’s Happy Nowadays",
+  "I Don’t Mind",
+  "Love You More",
+  "Why Can’t I Touch It?",
 ]
 
 links = [
-  { to = "the-clash", type = "similar" },
+  { to = "the-undertones", type = "similar", proximity = 5, note = "Late-70s punk singles full of melody and teenage heartbreak." },
+  { to = "sex-pistols", type = "influence", proximity = 4, note = "Buzzcocks formed after seeing them and booked their famous 1976 Manchester shows." },
+  { to = "the-jam", type = "scene", proximity = 3, note = "British punk/new wave of the same years with tight, catchy songwriting." },
+  { to = "ramones", type = "similar", proximity = 4, note = "Fast, short, hook-driven punk pop." },
+  { to = "wire", type = "scene", proximity = 3, note = "Smart, minimalist British punk from 1977." },
+  { to = "green-day", type = "influence", proximity = 3, note = "Pop punk revival band clearly shaped by Buzzcocks' melodic punk." },
 ]
