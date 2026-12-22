@@ -6,18 +6,27 @@ begin = "1971"
 end = "1996"
 origin = "East Harlem"
 
-tags = ["gangsta-rap", "west-coast-hip-hop", "hip-hop", "political-hip-hop", "us"]
+tags = ["gangsta-rap", "west-coast-hip-hop", "conscious-hip-hop", "g-funk", "us"]
 
 tops = [
-  "California Love (Original Version)",
-  "Changes",
-  "Hit 'Em Up (Single Version)",
-  "Do For Love",
-  "Ambitionz Az A Ridah",
+  "Dear Mama",
+  "California Love (rmx)",
+  "Changes (radio edit)",
+  "Keep Ya Head Up",
+  "Ambitionz az a Ridah",
+  "I Ain’t Mad at Cha",
+  "Brenda’s Got a Baby",
+  "All Eyez on Me",
+  "How Do U Want It",
+  "Ghetto Gospel",
 ]
 
 links = [
-  { to = "snoop-dogg", type = "similar" },
-  { to = "jay-z", type = "similar" },
-  { to = "busta-rhymes", type = "similar" },
+  { to = "the-notorious-b-i-g", type = "scene", proximity = 5, note = "His friend turned rival in the 1990s East–West era." },
+  { to = "snoop-dogg", type = "scene", proximity = 5, note = "Death Row labelmate and West Coast collaborator." },
+  { to = "dr-dre", type = "scene", proximity = 4, note = "Produced 'California Love' and defined G-funk at Death Row." },
+  { to = "ice-cube", type = "similar", proximity = 4, note = "Political, confrontational West Coast gangsta rap." },
+  { to = "nas", type = "similar", proximity = 4, note = "Fellow 1990s street storyteller with a conscious side." },
+  { to = "dmx", type = "similar", proximity = 3, note = "Raw, emotional street rap that followed his lead." },
+  { to = "bone-thugs-n-harmony", type = "scene", proximity = 3, note = "Mid-90s collaborators on 'Thug Love'." },
 ]

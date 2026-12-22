@@ -5,20 +5,26 @@ spotify = "4ueh4hmRvt62k4BgP8dIS0"
 begin = "2001"
 origin = "Angers"
 
-tags = ["alternative-pop", "indie-pop", "pop", "fr"]
+tags = ["chanson-francaise", "electropop", "indie-pop", "fr"]
 
 tops = [
-  "Été avec toi",
-  "C'est tout moi",
-  "En boucle",
-  "Amour plastique",
-  "Roi",
+  "Impala",
+  "Rêve",
+  "Alabama",
+  "Ce soir",
+  "Frissons",
+  "C’est drôle",
+  "Nous",
+  "Crève-cœur",
+  "21 grammes",
+  "Je me demande",
 ]
 
 links = [
   { to = "videoclub", type = "member", note = "member (…–…)" },
-  { to = "zelie", type = "audience" },
-  { to = "anais-mva", type = "audience" },
-  { to = "maxence", type = "audience" },
-  { to = "eve", type = "audience" },
+  { to = "angele", type = "similar", proximity = 4, note = "Light French-language electropop with sharp lyrics." },
+  { to = "pomme", type = "scene", proximity = 3, note = "A young French singer-songwriter from the same generation." },
+  { to = "clara-luciani", type = "similar", proximity = 3, note = "Modern French pop with a retro touch." },
+  { to = "zaho-de-sagazan", type = "scene", proximity = 3, note = "Part of the same new wave of French chanson with synths." },
+  { to = "juliette-armanet", type = "similar", proximity = 3, note = "Romantic, catchy French pop." },
 ]

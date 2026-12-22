@@ -3,16 +3,22 @@ name = "47ter"
 mbid = "d3812f13-0962-42a8-bbcd-0e64c873b2eb"
 spotify = "0aXaZj4wB5jLF2E2d8WEVi"
 
-tags = ["hip-hop", "pop-rap", "fr"]
+tags = ["pop-rap", "hip-hop", "fr"]
 
 tops = [
   "Côte Ouest",
-  "Superstar",
+  "Petit prince",
+  "L’Adresse",
+  "Légende",
+  "Plus tard",
   "On avait dit",
-  "Soleil noir",
-  "L'adresse",
+  "Jamais su",
+  "Au bon endroit",
+  "OVGTC (Star Wars remix)",
 ]
 
 links = [
-  { to = "bigflo-and-oli", type = "similar" },
+  { to = "bigflo-and-oli", type = "similar", proximity = 5, note = "Same upbeat, melodic French pop rap made by friends." },
+  { to = "columbine", type = "similar", proximity = 4, note = "Young French rap crew mixing rap with pop melodies." },
+  { to = "lomepal", type = "scene", proximity = 3, note = "Part of the same melodic French rap wave of the late 2010s." },
 ]
