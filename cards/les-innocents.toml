@@ -5,18 +5,28 @@ spotify = "4yBNT94b6M3yRNVLIy8RhP"
 begin = "1982"
 origin = "Paris"
 
-tags = ["pop-francaise", "pop", "fr", "90s"]
+tags = ["pop-rock", "chanson-francaise", "jangle-pop", "fr", "90s"]
 
 tops = [
   "L'Autre Finistère",
-  "Colore",
-  "Un monde parfait",
+  "Un homme extraordinaire",
   "Jodie",
+  "Un monde parfait",
+  "Colore",
+  "Fous à lier",
+  "Saint Sylvestre",
+  "Cent mètres au paradis",
+  "Mon dernier soldat (Toi mon roi)",
+  "Le Cygne",
 ]
 
 links = [
   { to = "jp-nataf", type = "member", note = "carrière solo du chanteur" },
-  { to = "etienne-daho", type = "scene", note = "pop française élégante des années 80-90" },
+  { to = "etienne-daho", type = "scene", proximity = 4, note = "Same era of melodic, literate French pop." },
+  { to = "indochine", type = "scene", proximity = 3, note = "Parisian pop-rock bands that rose in the 1980s French charts." },
+  { to = "louise-attaque", type = "similar", proximity = 3, note = "Guitar pop with a French-language songwriting focus in the 1990s." },
+  { to = "the-beatles", type = "influence", proximity = 3, note = "Their vocal harmonies and melodic pop shaped the band's sound." },
+  { to = "dominique-a", type = "scene", proximity = 3, note = "Both part of the 1990s renewal of French songwriting." },
 ]
 
 description = """

@@ -5,19 +5,25 @@ spotify = "3avSMklPuyXhcT5Smt1h7G"
 begin = "1994"
 origin = "Île-de-France"
 
-tags = ["chanson-francaise", "fr", "90s"]
+tags = ["chanson-francaise", "folk", "gypsy-punk", "children-s-music", "fr", "90s"]
 
 tops = [
-  "Au café du canal",
-  "Mam'selle bulle",
-  "Rue de panam (Chant)",
-  "Les cigales (Live 2017)",
-  "Gbaou Gbaou (Live tout en commun)",
+  "Rue du temps",
+  "Les Voyageurs",
+  "Rue de Panam",
+  "Accordéon pour les cons",
+  "Irfan le héros",
+  "Tchayuskov",
+  "Grand-mère",
+  "Salut à toi",
+  "Femme du guerrier",
+  "Pitt Ocha",
 ]
 
 links = [
-  { to = "les-hurlements-dleo", type = "audience" },
-  { to = "la-rue-ketanou", type = "similar" },
-  { to = "tetes-raides", type = "audience" },
-  { to = "mano-solo", type = "similar" },
+  { to = "les-hurlements-dleo", type = "scene", proximity = 5, note = "Close partners in festive acoustic chanson, with shared albums and tours." },
+  { to = "la-rue-ketanou", type = "similar", proximity = 4, note = "Street-style acoustic chanson with accordion and a social conscience." },
+  { to = "tetes-raides", type = "similar", proximity = 4, note = "Brass and accordion chanson from the alternative scene." },
+  { to = "debout-sur-le-zinc", type = "similar", proximity = 4, note = "Multi-instrumental, folk-tinged new French chanson." },
+  { to = "berurier-noir", type = "influence", proximity = 3, note = "Rock alternatif roots; the Ogres cover their 'Salut à toi'." },
 ]
