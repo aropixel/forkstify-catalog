@@ -5,7 +5,7 @@ spotify = "1scwxd2WrAOSgUDm89YMVi"
 begin = "1986"
 origin = "Nantes"
 
-tags = ["rock", "fr", "80s"]
+tags = ["comedy-rock", "pop-rock", "rock", "fr", "80s"]
 
 tops = [
   "Daniela",
@@ -16,8 +16,6 @@ tops = [
 ]
 
 links = [
-  { to = "matmatah", type = "audience" },
-  { to = "les-fatals-picards", type = "audience" },
-  { to = "les-wampas", type = "audience" },
-  { to = "les-binuchards", type = "audience" },
+  { to = "les-wampas", type = "scene", proximity = 3, note = "French rock bands of the late 80s with a cheeky, festive streak." },
+  { to = "ludwig-von-88", type = "similar", proximity = 3, note = "French alternative rock built on humour and provocation." },
 ]

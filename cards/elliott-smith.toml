@@ -6,19 +6,27 @@ begin = "1969"
 end = "2003"
 origin = "Omaha"
 
-tags = ["indie-folk", "indie-rock", "indie-pop", "acoustic-rock", "us"]
+tags = ["singer-songwriter", "indie-folk", "indie-rock", "lo-fi", "us"]
 
 tops = [
-  "Between The Bars",
-  "Angeles",
+  "Between the Bars",
   "Say Yes",
-  "Miss Misery",
+  "Needle in the Hay",
   "Waltz #2 (XO)",
+  "Angeles",
+  "Ballad of Big Nothing",
+  "Son of Sam",
+  "Twilight",
+  "Pitseleh",
+  "Speed Trials",
 ]
 
 links = [
-  { to = "yo-la-tengo", type = "similar" },
-  { to = "radiohead", type = "audience" },
-  { to = "mazzy-star", type = "audience" },
-  { to = "wilco", type = "similar" },
+  { to = "nick-drake", type = "influence", proximity = 4, note = "Hushed, fingerpicked melancholy that shaped his sound." },
+  { to = "sufjan-stevens", type = "similar", proximity = 4, note = "Whispered vocals and intimate, double-tracked folk." },
+  { to = "iron-and-wine", type = "similar", proximity = 4, note = "Soft, close-miked indie folk." },
+  { to = "big-star", type = "influence", proximity = 4, note = "Melancholy power pop that his later records echo." },
+  { to = "the-beatles", type = "influence", proximity = 3, note = "His acknowledged model for melody and arrangements on XO and Figure 8." },
+  { to = "bright-eyes", type = "similar", proximity = 3, note = "Confessional indie songwriter who also came from Omaha." },
+  { to = "sun-kil-moon", type = "similar", proximity = 3, note = "Sad, quiet indie folk songwriting." },
 ]
