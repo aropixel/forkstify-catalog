@@ -5,16 +5,25 @@ spotify = "0qudezVgvl4Chd9BgNFB83"
 begin = "1972"
 origin = "Toronto"
 
-tags = ["alternative-dance", "electronic", "jazz", "modern-classical", "de"]
+tags = ["post-classical", "alternative-hip-hop", "electroclash", "chamber-pop", "de"]
 
 tops = [
-  "Ils me rient tous au nez (live version)",
-  "Peur de la mort (Veridis Project Remix)",
-  "ZUSHILEAKS",
-  "Message Personnel",
-  "Gogol (Live)",
+  "Never Stop",
+  "Gogol",
+  "Knight Moves",
+  "You Can Dance",
+  "Overnight",
+  "Take Me to Broadway",
+  "Supervillain Music",
+  "Othello",
+  "Armellodie",
+  "Shut Up and Play the Piano",
 ]
 
 links = [
-  { to = "yann-tiersen", type = "audience" },
+  { to = "peaches", type = "scene", proximity = 5, note = "A fellow Canadian expat and close collaborator in the 2000s Berlin electroclash scene." },
+  { to = "feist", type = "scene", proximity = 4, note = "They are longtime collaborators from the same Toronto-to-Berlin/Paris circle." },
+  { to = "mocky", type = "scene", proximity = 4, note = "A Canadian producer from the same expat crew who often worked with him." },
+  { to = "nils-frahm", type = "similar", proximity = 4, note = "Both are leading figures of intimate, modern solo piano." },
+  { to = "erik-satie", type = "influence", proximity = 4, note = "Satie's spare miniatures are the clearest model for the Solo Piano albums." },
 ]

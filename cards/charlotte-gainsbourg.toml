@@ -5,20 +5,26 @@ spotify = "2rBcvLKWCZs9w1qIWv560v"
 begin = "1971"
 origin = "London"
 
-tags = ["indie-pop", "rock", "fr"]
+tags = ["art-pop", "indie-pop", "chanson-francaise", "electropop", "fr"]
 
 tops = [
-  "Deadly Valentine",
-  "If",
-  "Heaven Can Wait",
-  "Ring-A-Ring O' Roses",
+  "Lemon Incest",
+  "5:55",
   "The Songs That We Sing",
+  "Heaven Can Wait",
+  "IRM",
+  "Deadly Valentine",
+  "Rest",
+  "Sylvia Says",
+  "Charlotte for Ever",
+  "Time of the Assassins",
 ]
 
 links = [
   { to = "serge-gainsbourg", type = "family" },
-  { to = "keren-ann", type = "similar" },
-  { to = "camille", type = "audience" },
-  { to = "yael-naim", type = "audience" },
-  { to = "the-d", type = "similar" },
+  { to = "air", type = "influence", proximity = 4, note = "Air wrote and produced 5:55, and shaped its soft, airy sound." },
+  { to = "beck", type = "influence", proximity = 4, note = "Beck wrote and produced IRM and the songs around it." },
+  { to = "sebastian", type = "scene", proximity = 4, note = "He produced Rest, giving it its dark French electronic pop sound." },
+  { to = "francoise-hardy", type = "influence", proximity = 3, note = "Both sing hushed, intimate French pop in a breathy voice." },
+  { to = "keren-ann", type = "similar", proximity = 3, note = "Both make understated, bilingual Franco-indie pop." },
 ]

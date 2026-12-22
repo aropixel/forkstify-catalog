@@ -5,18 +5,28 @@ spotify = "73sIBHcqh3Z3NyqHKZ7FOL"
 begin = "1983"
 origin = "Edwards Air Force Base"
 
-tags = ["hip-hop", "contemporary-r-and-b", "neo-soul", "r-and-b", "us"]
+tags = ["hip-hop", "psychedelic-soul", "funk", "alternative-r-and-b", "us"]
 
 tops = [
-  "Les",
+  "This Is America",
   "Redbone",
+  "3005",
+  "Feels Like Summer",
   "Heartbeat",
+  "Bonfire",
+  "IV. Sweatpants",
   "Me and Your Mama",
-  "Letter Home",
+  "Summertime Magic",
+  "Freaks and Geeks",
 ]
 
 links = [
-  { to = "jaden", type = "similar" },
   { to = "sza", type = "scene", note = "même époque et pays, genres proches : contemporary-r-and-b, r-and-b" },
   { to = "justin-timberlake", type = "scene", note = "même époque et pays, genres proches : contemporary-r-and-b, r-and-b" },
+  { to = "frank-ocean", type = "similar", proximity = 4, note = "Both mix art-minded R&B and hip hop with an emotional, experimental edge." },
+  { to = "tyler-the-creator", type = "similar", proximity = 4, note = "Both are genre-bending rappers who moved toward lush soul and funk." },
+  { to = "chance-the-rapper", type = "similar", proximity = 4, note = "They were frequent collaborators in the same melodic, alternative rap world." },
+  { to = "anderson-paak", type = "similar", proximity = 4, note = "Both make retro funk and soul through a hip hop lens." },
+  { to = "funkadelic", type = "influence", proximity = 4, note = "Funkadelic's psychedelic funk is the template for “Awaken, My Love!”." },
+  { to = "kid-cudi", type = "influence", proximity = 3, note = "Kid Cudi's introspective, melodic rap shaped Because the Internet." },
 ]
