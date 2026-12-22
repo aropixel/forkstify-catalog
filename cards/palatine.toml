@@ -3,7 +3,7 @@ name = "Palatine"
 mbid = "431bada9-5b28-4ac0-89e3-bb1df86318aa"
 spotify = "4eJdfmQbRaPDjYJ1JNgXTp"
 
-tags = ["folk", "indie-rock", "pop-rock", "fr"]
+tags = ["indie-rock", "fr"]
 
 tops = [
   "Baton rouge",
@@ -11,11 +11,4 @@ tops = [
   "Comme ce rouge me plaît",
   "Grand paon de nuit",
   "Jane Jane",
-]
-
-links = [
-  { to = "keren-ann", type = "similar" },
-  { to = "juniore", type = "audience" },
-  { to = "laurent-bardainne", type = "audience" },
-  { to = "jeanne-added", type = "audience" },
 ]

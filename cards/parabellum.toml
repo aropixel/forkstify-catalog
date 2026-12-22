@@ -6,7 +6,7 @@ begin = "1984"
 end = "2014"
 origin = "Paris"
 
-tags = ["punk", "fr", "80s"]
+tags = ["punk-rock", "alternative-rock", "fr", "80s"]
 
 tops = [
   "Cayenne",
@@ -17,8 +17,8 @@ tops = [
 ]
 
 links = [
-  { to = "les-sheriff", type = "audience" },
-  { to = "molodoi", type = "audience" },
-  { to = "berurier-noir", type = "similar" },
-  { to = "les-garcons-bouchers", type = "similar" },
+  { to = "berurier-noir", type = "scene", proximity = 4, note = "Central band of the same 1980s French alternative rock scene." },
+  { to = "ludwig-von-88", type = "scene", proximity = 4, note = "Parisian punk band of the same alternative wave." },
+  { to = "les-wampas", type = "scene", proximity = 3, note = "Long-running Parisian punk-rock band of the same generation." },
+  { to = "les-garcons-bouchers", type = "scene", proximity = 3, note = "Same French alternative rock scene of the late 1980s." },
 ]
