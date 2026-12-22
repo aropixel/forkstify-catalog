@@ -5,19 +5,26 @@ spotify = "5e6HjLNS1AnsfACv1g6yVb"
 begin = "1984"
 origin = "Paris"
 
-tags = ["alternative-rock", "folk-rock", "fr", "80s"]
+tags = ["chanson-francaise", "folk-rock", "alternative-rock", "cabaret", "fr", "80s"]
 
 tops = [
-  "L'identité",
-  "Je chante",
-  "Saint-Vincent",
-  "Ginette (Corps de mots)",
+  "Ginette",
+  "Les Gens",
+  "Fleur de yeux",
   "Gino",
+  "L’Iditenté",
+  "Le Bout du toit",
+  "Expulsez-moi",
+  "Je voudrais pas crever",
+  "Le Condamné à mort",
+  "Qu’est-ce qu’on s’fait chier !",
 ]
 
 links = [
-  { to = "mano-solo", type = "audience" },
-  { to = "les-ogres-de-barback", type = "audience" },
-  { to = "les-hurlements-dleo", type = "audience" },
-  { to = "la-rue-ketanou", type = "audience" },
+  { to = "les-ogres-de-barback", type = "similar", proximity = 4, note = "Acoustic, accordion-led French alternative chanson." },
+  { to = "la-rue-ketanou", type = "similar", proximity = 4, note = "Street-style chanson with a punk spirit." },
+  { to = "les-negresses-vertes", type = "scene", proximity = 4, note = "They came out of the same late-80s Parisian alternative scene." },
+  { to = "mano-negra", type = "scene", proximity = 3, note = "Part of the same French alternative rock wave." },
+  { to = "berurier-noir", type = "scene", proximity = 3, note = "Leading band of the same 80s French alternative punk scene." },
+  { to = "debout-sur-le-zinc", type = "similar", proximity = 3, note = "Festive French chanson-rock built on folk instruments." },
 ]

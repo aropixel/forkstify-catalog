@@ -6,18 +6,25 @@ begin = "1978"
 end = "1986"
 origin = "Paris"
 
-tags = ["new-wave", "fr", "70s"]
+tags = ["new-wave", "synth-pop", "post-punk", "coldwave", "fr", "70s"]
 
 tops = [
   "Cherchez le garçon",
-  "Aussi Belle Qu'une Balle",
-  "Paris",
   "Mannequin",
-  "Cherchez le garçon (Version 45T)",
+  "Paris",
+  "Aussi belle qu’une balle",
+  "Quelqu'un comme toi",
+  "Les Armées de la nuit",
+  "Viviane Vog",
+  "Jardin chinois (nouvelle version)",
+  "Avenue du crime",
 ]
 
 links = [
-  { to = "etienne-daho", type = "audience" },
-  { to = "les-rita-mitsouko", type = "audience" },
-  { to = "jacno", type = "audience" },
+  { to = "marquis-de-sade", type = "scene", proximity = 4, note = "Leading French cold wave band of the same years." },
+  { to = "indochine", type = "scene", proximity = 4, note = "Early-80s French new wave with synths and romantic French lyrics." },
+  { to = "kas-product", type = "scene", proximity = 3, note = "Dark French synth wave of the same period." },
+  { to = "elli-et-jacno", type = "scene", proximity = 3, note = "Parisian synth-pop of the same generation." },
+  { to = "etienne-daho", type = "scene", proximity = 3, note = "French pop of the same era, and a friend of Daniel Darc." },
+  { to = "suicide", type = "influence", proximity = 3, note = "Minimal synth-punk that shaped their sound." },
 ]

@@ -4,19 +4,19 @@ mbid = "4dac8118-ad36-471c-bc16-c69698631afe"
 spotify = "7jj1zcBEwp0Joqfb9Bdk7J"
 begin = "2001"
 
-tags = ["country", "folk", "rock", "fr", "2000s"]
+tags = ["chanson-francaise", "folk-rock", "acoustic-rock", "fr", "2000s"]
 
 tops = [
-  "Ce Sourire Est Pour Moi (Album Version)",
+  "L’Atelier",
+  "Notre époque",
+  "Tordu tour du monde",
+  "Dis‐moi c’est quand…",
+  "Charleston",
+  "Je cherche",
   "La ballade des gens qui sont nés quelque part",
-  "Dis-moi c'est quand",
-  "Notre Epoque (Album Version)",
-  "Je Cherche (Album Version)",
 ]
 
 links = [
-  { to = "mano-solo", type = "audience" },
-  { to = "tetes-raides", type = "audience" },
-  { to = "dionysos", type = "audience" },
-  { to = "miossec", type = "audience" },
+  { to = "tetes-raides", type = "scene", proximity = 3, note = "Acoustic, string-driven French alternative chanson from the same years." },
+  { to = "debout-sur-le-zinc", type = "similar", proximity = 3, note = "Folky French chanson-rock with acoustic guitars and fiddle." },
 ]
