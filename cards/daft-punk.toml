@@ -6,18 +6,27 @@ begin = "1993"
 end = "2021"
 origin = "Paris"
 
-tags = ["electronic", "house", "french-house", "dance", "fr", "90s"]
+tags = ["french-house", "house", "electronic", "disco", "fr", "90s"]
 
 tops = [
-  "Instant Crush (feat. Julian Casablancas)",
-  "Veridis Quo",
-  "Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers)",
   "One More Time",
-  "Get Lucky (feat. Pharrell Williams and Nile Rodgers)",
+  "Around the World",
+  "Harder, Better, Faster, Stronger",
+  "Get Lucky",
+  "Da Funk",
+  "Digital Love",
+  "Instant Crush",
+  "Something About Us",
+  "Technologic",
+  "Robot Rock",
 ]
 
 links = [
-  { to = "the-chemical-brothers", type = "similar" },
-  { to = "fatboy-slim", type = "similar" },
-  { to = "kavinsky", type = "similar" },
+  { to = "justice", type = "similar", proximity = 5, note = "Parisian filter-heavy electro house, heirs to Daft Punk's sound on Ed Banger." },
+  { to = "cassius", type = "scene", proximity = 4, note = "Fellow pillars of the late-90s French Touch." },
+  { to = "alan-braxe", type = "scene", proximity = 4, note = "Filtered disco house from the same French Touch circle." },
+  { to = "modjo", type = "similar", proximity = 4, note = "French Touch disco-house hits of the same era." },
+  { to = "air", type = "scene", proximity = 3, note = "Versailles duo of the same French electronic wave." },
+  { to = "giorgio-moroder", type = "influence", proximity = 4, note = "His synth disco shaped them and he appears on Random Access Memories." },
+  { to = "chic", type = "influence", proximity = 3, note = "Nile Rodgers' disco guitar shaped them and he plays on Get Lucky." },
 ]

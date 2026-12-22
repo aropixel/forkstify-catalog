@@ -5,19 +5,24 @@ spotify = "3k0HFz1mMtmsaWYsX75MiW"
 begin = "1961"
 origin = "Montréal"
 
-tags = ["dance", "electronica", "pop", "ca"]
+tags = ["chanson-quebecoise", "pop-rock", "art-pop", "ca"]
 
 tops = [
-  "Fous n'importe où",
+  "Opium",
   "Sèche tes pleurs",
-  "Les deux printemps",
+  "Ensorcelée",
+  "Les Deux Printemps",
+  "La Folie en quatre",
+  "Sortez-moi de moi",
   "Rêver mieux",
-  "Étreintes",
+  "Intouchable et immortel",
+  "Dis tout sans rien dire",
+  "Fous n’importe où",
 ]
 
 links = [
-  { to = "jean-leloup", type = "audience" },
-  { to = "richard-desjardins", type = "audience" },
-  { to = "harmonium", type = "audience" },
-  { to = "jim-corcoran", type = "audience" },
+  { to = "jean-leloup", type = "scene", proximity = 4, note = "Montréal singer-songwriter who rose in the same early-90s wave." },
+  { to = "louis-jean-cormier", type = "similar", proximity = 4, note = "Refined, melodic Québec pop-rock songwriting." },
+  { to = "pierre-lapointe", type = "similar", proximity = 3, note = "Inventive, poetic modern chanson québécoise." },
+  { to = "ariane-moffatt", type = "scene", proximity = 3, note = "Québec pop songwriter who mixes chanson with studio craft." },
 ]
