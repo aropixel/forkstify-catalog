@@ -5,19 +5,26 @@ spotify = "0L8ExT028jH3ddEcZwqJJ5"
 begin = "1983"
 origin = "Los Angeles"
 
-tags = ["funk-rock", "alternative-rock", "rock", "rap-rock", "us", "80s"]
+tags = ["funk-rock", "alternative-rock", "funk-metal", "rap-rock", "us", "80s"]
 
 tops = [
-  "Californication",
-  "Can't Stop",
   "Under the Bridge",
-  "Snow (Hey Oh)",
+  "Californication",
+  "Give It Away",
   "Scar Tissue",
+  "Otherside",
+  "Can't Stop",
+  "By the Way",
+  "Dani California",
+  "Snow ((Hey Oh))",
+  "Suck My Kiss",
 ]
 
 links = [
-  { to = "foo-fighters", type = "similar" },
-  { to = "nirvana", type = "audience" },
-  { to = "the-white-stripes", type = "similar" },
-  { to = "kings-of-leon", type = "similar" },
+  { to = "fishbone", type = "scene", proximity = 5, note = "LA's 80s punk-funk scene alongside the Chili Peppers." },
+  { to = "faith-no-more", type = "similar", proximity = 4, note = "Funk-metal crossover from the same Californian era." },
+  { to = "jane-s-addiction", type = "scene", proximity = 4, note = "LA alternative rock peers who shared Dave Navarro." },
+  { to = "funkadelic", type = "influence", proximity = 4, note = "P-funk was the root of their sound." },
+  { to = "primus", type = "similar", proximity = 3, note = "Bass-led funk-rock from California." },
+  { to = "jimi-hendrix", type = "influence", proximity = 3, note = "A major model for Slovak's and Frusciante's guitar playing." },
 ]

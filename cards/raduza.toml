@@ -4,7 +4,7 @@ mbid = "52af3444-917d-4f40-8368-ea9120456a75"
 spotify = "4iwfTVBJGGtaCAgy2K0PAd"
 begin = "1973"
 
-tags = ["cz"]
+tags = ["singer-songwriter", "contemporary-folk", "folk", "cz"]
 
 tops = [
   "De Nîmes",
@@ -15,9 +15,8 @@ tops = [
 ]
 
 links = [
-  { to = "karel-kryl", type = "audience" },
-  { to = "zuzana-navarova", type = "audience" },
-  { to = "cechomor", type = "audience" },
-  { to = "wabi-danek", type = "audience" },
-  { to = "krystof", type = "audience" },
+  { to = "zuzana-navarova", type = "similar", proximity = 4, note = "Czech female songwriter blending folk, chanson and world music." },
+  { to = "lenka-dusilova", type = "scene", proximity = 3, note = "Leading Czech female singer-songwriter of the same generation." },
+  { to = "jaromir-nohavica", type = "similar", proximity = 3, note = "Czech accordion-and-guitar songwriter tradition with poetic lyrics." },
+  { to = "iva-bittova", type = "scene", proximity = 3, note = "Czech singer drawing on folk roots in an individual songwriting style." },
 ]

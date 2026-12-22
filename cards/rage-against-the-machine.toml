@@ -6,19 +6,25 @@ begin = "1991"
 end = "2024"
 origin = "Los Angeles"
 
-tags = ["alternative-metal", "rap-metal", "funk-metal", "rap-rock", "us", "90s"]
+tags = ["rap-metal", "alternative-metal", "funk-metal", "rapcore", "us", "90s"]
 
 tops = [
-  "Killing In The Name",
-  "Wake Up",
-  "Bulls On Parade",
-  "Bombtrack",
+  "Killing in the Name",
+  "Bulls on Parade",
   "Guerrilla Radio",
+  "Sleep Now in the Fire",
+  "Testify",
+  "Bombtrack",
+  "Know Your Enemy",
+  "Wake Up",
+  "Bullet in the Head",
+  "Freedom",
 ]
 
 links = [
-  { to = "nirvana", type = "audience" },
-  { to = "foo-fighters", type = "audience" },
-  { to = "faith-no-more", type = "audience" },
-  { to = "incubus", type = "audience" },
+  { to = "body-count", type = "similar", proximity = 4, note = "Political rap-meets-metal from Los Angeles in the early 90s." },
+  { to = "downset", type = "similar", proximity = 4, note = "LA rapcore with confrontational political lyrics." },
+  { to = "public-enemy", type = "influence", proximity = 4, note = "Their militant hip hop shaped Zack de la Rocha's delivery and message." },
+  { to = "system-of-a-down", type = "similar", proximity = 4, note = "Politically charged LA alternative metal from the next wave." },
+  { to = "faith-no-more", type = "influence", proximity = 3, note = "Pioneered the rap and funk inflected alternative metal RATM refined." },
 ]

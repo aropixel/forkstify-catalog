@@ -6,19 +6,26 @@ begin = "1930"
 end = "2004"
 origin = "Albany"
 
-tags = ["jazz", "soul", "blues", "r-and-b", "us"]
+tags = ["soul", "r-and-b", "jazz", "country-soul", "us"]
 
 tops = [
-  "I've Got a Woman",
-  "Your Cheatin' Heart / You Don't Know Me / I'm Sorry / My Prayer / Sixteen Candles / Don't Blame Me / Can't Help Falling in Love /",
-  "Don't Let the Sun Catch You Crying",
-  "Hit the Road Jack (8D)",
-  "Hallelujah, I Love Her So",
+  "What’d I Say",
+  "Georgia on My Mind",
+  "Hit The Road Jack",
+  "I Got a Woman",
+  "I Can’t Stop Loving You",
+  "Unchain My Heart",
+  "Hallelujah I Love Her So",
+  "You Don’t Know Me",
+  "Drown in My Own Tears",
+  "(Night Time Is) The Right Time",
 ]
 
 links = [
-  { to = "nina-simone", type = "similar" },
-  { to = "ella-fitzgerald", type = "similar" },
-  { to = "nat-king-cole", type = "similar" },
-  { to = "otis-redding", type = "similar" },
+  { to = "sam-cooke", type = "similar", proximity = 4, note = "Fellow architect of soul, fusing gospel with secular pop." },
+  { to = "nat-king-cole", type = "influence", proximity = 4, note = "Ray's early piano-trio crooning was modelled on Cole." },
+  { to = "charles-brown", type = "influence", proximity = 4, note = "His smooth West Coast blues shaped Ray's first records." },
+  { to = "aretha-franklin", type = "influence", proximity = 4, note = "Carried on his gospel-driven soul at Atlantic." },
+  { to = "solomon-burke", type = "similar", proximity = 3, note = "Atlantic soul singer mixing gospel, R&B and country." },
+  { to = "stevie-wonder", type = "influence", proximity = 3, note = "A blind piano-playing soul genius who openly idolised Ray." },
 ]
