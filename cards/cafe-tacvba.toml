@@ -5,19 +5,26 @@ spotify = "09xj0S68Y1OU1vHMCZAIvz"
 begin = "1989"
 origin = "Ciudad Satélite"
 
-tags = ["latin", "alternative-rock", "rock", "mx", "80s"]
+tags = ["latin-rock", "alternative-rock", "art-rock", "mx", "80s"]
 
 tops = [
   "Eres",
-  "Como te extraño mi amor",
   "La ingrata",
-  "Volver A Comenzar",
   "Las flores",
+  "Chilanga banda",
+  "Ojalá que llueva café",
+  "El baile y el salón",
+  "María",
+  "Déjate caer",
+  "Cómo te extraño mi amor",
+  "Rarotonga",
 ]
 
 links = [
-  { to = "bunbury", type = "audience" },
-  { to = "jaguares", type = "audience" },
-  { to = "fobia", type = "audience" },
-  { to = "los-enanitos-verdes", type = "audience" },
+  { to = "caifanes", type = "scene", proximity = 4, note = "Defining Mexican rock en español bands of the same era." },
+  { to = "maldita-vecindad-y-los-hijos-del-quinto-patio", type = "scene", proximity = 4, note = "Mexico City rock blending punk, ska and Mexican folk traditions." },
+  { to = "molotov", type = "scene", proximity = 3, note = "Mexican rock en español boom of the 1990s." },
+  { to = "los-fabulosos-cadillacs", type = "similar", proximity = 3, note = "Latin rock mixing rock with Latin American folk and popular styles." },
+  { to = "julieta-venegas", type = "scene", proximity = 3, note = "Mexican alternative scene, frequent collaborator." },
+  { to = "natalia-lafourcade", type = "influence", proximity = 3, note = "Later Mexican artist reworking folk traditions in the band's wake." },
 ]

@@ -4,7 +4,7 @@ mbid = "71fcb9c3-92a2-4cae-a7b4-7edb1e671367"
 spotify = "568lw0anJJJnjTXII3gHaf"
 begin = "1998"
 
-tags = ["mx", "90s"]
+tags = ["hip-hop", "mx", "90s"]
 
 tops = [
   "Tú",
@@ -12,11 +12,4 @@ tops = [
   "Eme Ces Infalsificables",
   "Caballeros del Plan G (Extended)",
   "Para Mi",
-]
-
-links = [
-  { to = "control-machete", type = "audience" },
-  { to = "akwid", type = "audience" },
-  { to = "kinto-sol", type = "audience" },
-  { to = "tankeone", type = "audience" },
 ]

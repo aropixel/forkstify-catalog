@@ -5,19 +5,24 @@ spotify = "6A43Djmhbe9100UwnI7epV"
 begin = "1992"
 origin = "Sacramento"
 
-tags = ["alternative-rock", "indie-rock", "pop-rock", "funk-rock", "us", "90s"]
+tags = ["alternative-rock", "indie-rock", "funk-rock", "us", "90s"]
 
 tops = [
-  "I Will Survive",
   "The Distance",
-  "Perhaps, Perhaps, Perhaps",
+  "Short Skirt/Long Jacket",
+  "Never There",
+  "I Will Survive",
   "Frank Sinatra",
-  "Long Jacket",
+  "Sheep Go to Heaven",
+  "Love You Madly",
+  "Rock 'n' Roll Lifestyle",
+  "Sick Of You",
+  "No Phone",
 ]
 
 links = [
-  { to = "beck", type = "similar" },
-  { to = "pixies", type = "similar" },
-  { to = "nada-surf", type = "similar" },
-  { to = "blur", type = "similar" },
+  { to = "soul-coughing", type = "similar", proximity = 3, note = "Deadpan, groove-based 90s alternative rock." },
+  { to = "ween", type = "similar", proximity = 3, note = "Wry, genre-hopping alternative rock with ironic humor." },
+  { to = "beck", type = "similar", proximity = 3, note = "90s alternative mixing funk, country and deadpan delivery." },
+  { to = "morphine", type = "similar", proximity = 3, note = "Stripped, low-end-heavy alternative rock with horn color." },
 ]
