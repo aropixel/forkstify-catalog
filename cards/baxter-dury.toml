@@ -5,19 +5,24 @@ spotify = "0EgHhNmWcjusA7F2heSD0O"
 begin = "1971"
 origin = "Wingrave"
 
-tags = ["indie-rock", "art-pop", "indie-pop", "synth-pop", "uk"]
+tags = ["indie-pop", "art-pop", "singer-songwriter", "electropop", "uk"]
 
 tops = [
-  "Cocaine Man",
   "Miami",
-  "Baxter (these are my friends)",
-  "Allbarone",
-  "Leak at the Disco",
+  "Prince of Tears",
+  "Claire",
+  "Isabel",
+  "Palm Trees",
+  "Pleasure",
+  "Slumlord",
+  "I’m Not Your Dog",
+  "Cocaine Man",
+  "Leon",
 ]
 
 links = [
-  { to = "metronomy", type = "similar" },
-  { to = "the-d", type = "similar" },
-  { to = "the-liminanas", type = "audience" },
-  { to = "girls-in-hawaii", type = "similar" },
+  { to = "serge-gainsbourg", type = "influence", proximity = 4, note = "Half-spoken, seedy, seductive storytelling over lush backings." },
+  { to = "jarvis-cocker", type = "similar", proximity = 4, note = "Wry English spoken-sung vignettes of desire and social embarrassment." },
+  { to = "sleaford-mods", type = "scene", proximity = 3, note = "Contemporary English spoken delivery sneering at British class life." },
+  { to = "lou-reed", type = "influence", proximity = 3, note = "Deadpan talk-singing about louche urban characters." },
 ]

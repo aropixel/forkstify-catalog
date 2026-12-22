@@ -5,19 +5,26 @@ spotify = "3vbKDsSS70ZX9D2OcvbZmS"
 begin = "1970"
 origin = "Los Angeles"
 
-tags = ["alternative-rock", "folk-rock", "indie-rock", "anti-folk", "us"]
+tags = ["alternative-rock", "lo-fi", "alternative-hip-hop", "singer-songwriter", "us"]
 
 tops = [
-  "Old Man",
   "Loser",
-  "Ride Lonesome",
-  "Everybody's Gotta Learn Sometime",
-  "Morning",
+  "Where It's At",
+  "Devil's Haircut",
+  "The New Pollution",
+  "Sexx Laws",
+  "E-Pro",
+  "Girl",
+  "Lost Cause",
+  "Blue Moon",
+  "Dreams",
 ]
 
 links = [
-  { to = "the-dandy-warhols", type = "similar" },
-  { to = "blur", type = "similar" },
-  { to = "pj-harvey", type = "similar" },
-  { to = "the-kills", type = "similar" },
+  { to = "pavement", type = "scene", proximity = 3, note = "90s American indie/lo-fi rock with the same slacker irony." },
+  { to = "the-flaming-lips", type = "similar", proximity = 3, note = "Genre-hopping American psychedelic alt-rock (they toured together during Sea Change)." },
+  { to = "gorillaz", type = "similar", proximity = 3, note = "Collage-like mix of hip hop, rock and pop." },
+  { to = "ween", type = "similar", proximity = 3, note = "Absurdist, stylistically restless 90s American rock." },
+  { to = "elliott-smith", type = "similar", proximity = 3, note = "Hushed, sad songwriting close to Sea Change and Morning Phase." },
+  { to = "prince", type = "influence", proximity = 3, note = "Midnite Vultures is a tribute to his falsetto funk." },
 ]

@@ -5,18 +5,26 @@ spotify = "5yFrjxlSd8zPqzCCNrOI5h"
 begin = "1970-12-07"
 origin = "Quiberon"
 
-tags = ["chanson-francaise", "rock-minimal", "fr", "2010s"]
+tags = ["chanson-francaise", "singer-songwriter", "indie-pop", "fr", "2010s"]
 
 tops = [
   "Hypernuit",
-  "Un déluge",
+  "Folle Folle Folle",
+  "Peggy",
+  "Le Mot juste",
   "Choses nouvelles",
-  "Grand duc",
+  "Que dalle tout",
+  "Altesse",
+  "Sous les lilas",
 ]
 
 links = [
-  { to = "dominique-a", type = "similar", note = "chanson française d'écriture" },
   { to = "arlt", type = "similar", note = "chanson minimale et oblique" },
+  { to = "alain-bashung", type = "influence", proximity = 4, note = "Spare, elliptical French rock-chanson sung in a low voice." },
+  { to = "dominique-a", type = "similar", proximity = 4, note = "Minimalist, poetic new French chanson." },
+  { to = "bill-callahan", type = "similar", proximity = 3, note = "Deadpan baritone and sparse, elliptical songs." },
+  { to = "albin-de-la-simone", type = "scene", proximity = 3, note = "Contemporary French songwriter of the same refined, understated chanson scene." },
+  { to = "florent-marchet", type = "scene", proximity = 3, note = "Literary French chanson of the same generation." },
 ]
 
 description = """
