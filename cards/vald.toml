@@ -5,19 +5,26 @@ spotify = "3CnCGFxXbOA8bAK54jR8js"
 begin = "1992"
 origin = "Aulnay-sous-Bois"
 
-tags = ["hip-hop", "fr"]
+tags = ["hip-hop", "trap", "comedy-hip-hop", "alternative-hip-hop", "fr"]
 
 tops = [
-  "PROZACZOPIXAN RELOADED",
-  "REGULATION RELOADED",
   "Désaccordé",
-  "Abysses",
-  "Bitch (feat. Vald)",
+  "Bonjour",
+  "Eurotrap",
+  "Journal perso II",
+  "Megadose",
+  "Selfie",
+  "Élévation",
+  "Si j'arrêtais",
+  "Anunnaki",
+  "Footballeur",
 ]
 
 links = [
-  { to = "nekfeu", type = "similar" },
-  { to = "caballero-jeanjass", type = "similar" },
-  { to = "disiz", type = "similar" },
-  { to = "romeo-elvis", type = "similar" },
+  { to = "suikon-blaz-ad", type = "similar", proximity = 4, note = "Close collaborator with the same absurd, offbeat rap style." },
+  { to = "lorenzo", type = "similar", proximity = 3, note = "French rap built on outrageous, parodic humour." },
+  { to = "orelsan", type = "similar", proximity = 3, note = "Self-mocking, introspective French rap that crosses over to a wide audience." },
+  { to = "alkpote", type = "similar", proximity = 3, note = "Over-the-top, provocative wordplay in French rap." },
+  { to = "damso", type = "similar", proximity = 3, note = "Dark, introspective French-language trap from the same generation." },
+  { to = "sofiane", type = "scene", proximity = 3, note = "Seine-Saint-Denis rap; Vald took part in his 93 Empire project." },
 ]

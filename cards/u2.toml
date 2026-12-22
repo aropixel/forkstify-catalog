@@ -5,19 +5,28 @@ spotify = "51Blml2LZPmy7TTiAg47vQ"
 begin = "1976"
 origin = "Dublin"
 
-tags = ["alternative-rock", "rock", "post-punk", "pop-rock", "ie", "70s"]
+tags = ["rock", "post-punk", "alternative-rock", "pop-rock", "ie", "70s"]
 
 tops = [
-  "With Or Without You",
-  "I Still Haven't Found What I'm Looking For",
+  "With or Without You",
   "One",
+  "Where the Streets Have No Name",
+  "I Still Haven’t Found What I’m Looking For",
+  "Sunday Bloody Sunday",
+  "Pride (In the Name of Love)",
   "Beautiful Day",
-  "Pride (In The Name Of Love)",
+  "New Year’s Day",
+  "Mysterious Ways",
+  "Vertigo",
 ]
 
 links = [
-  { to = "r-e-m", type = "similar" },
-  { to = "the-cranberries", type = "similar" },
-  { to = "lenny-kravitz", type = "audience" },
-  { to = "david-bowie", type = "similar" },
+  { to = "simple-minds", type = "similar", proximity = 4, note = "Big, anthemic post-punk turned arena rock from the same era." },
+  { to = "the-alarm", type = "similar", proximity = 4, note = "Earnest, chiming-guitar anthems very close to early U2." },
+  { to = "big-country", type = "similar", proximity = 3, note = "Celtic-tinged, soaring guitar rock of the early '80s." },
+  { to = "echo-and-the-bunnymen", type = "similar", proximity = 3, note = "Post-punk peers that moved toward grand, atmospheric rock." },
+  { to = "joy-division", type = "influence", proximity = 3, note = "Shaped the bleak post-punk sound of U2's early records." },
+  { to = "coldplay", type = "influence", proximity = 4, note = "Stadium-sized, uplifting rock directly descended from U2." },
+  { to = "the-killers", type = "influence", proximity = 3, note = "Openly take after U2's arena anthems." },
+  { to = "arcade-fire", type = "influence", proximity = 3, note = "Big, communal indie anthems in the line of The Joshua Tree." },
 ]
