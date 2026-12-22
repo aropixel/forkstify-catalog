@@ -6,18 +6,28 @@ begin = "1980-05-01"
 end = "2010-01-13"
 origin = "Lilbourn"
 
-tags = ["garage-punk", "punk", "lo-fi", "us", "2000s"]
+tags = ["garage-punk", "garage-rock-revival", "punk-rock", "power-pop", "us", "2000s"]
 
 tops = [
   "My Shadow",
-  "It Ain't Gonna Save Me",
+  "It's So Easy",
   "Blood Visions",
+  "See/Saw",
+  "Painted Shut",
   "Always Wanting More",
+  "Oh It's Such a Shame",
+  "It Ain’t Gonna Save Me",
+  "Before I Was Caught",
+  "Fluorescent Grey",
 ]
 
 links = [
   { to = "the-reatards", type = "member", note = "son premier groupe adolescent" },
-  { to = "black-lips", type = "scene", note = "garage américain des années 2000" },
+  { to = "oblivians", type = "scene", proximity = 4, note = "Memphis garage punk that came out of the same Goner Records scene." },
+  { to = "ty-segall", type = "similar", proximity = 4, note = "Fast, catchy, lo-fi garage punk from the next generation." },
+  { to = "thee-oh-sees", type = "similar", proximity = 4, note = "Garage punk contemporaries who released a split with him." },
+  { to = "black-lips", type = "similar", proximity = 3, note = "Rowdy garage punk revivalists from the same era." },
+  { to = "king-louie", type = "scene", proximity = 3, note = "Southern garage punk scene peer and collaborator." },
 ]
 
 description = """
