@@ -5,20 +5,27 @@ spotify = "6Lt6KFXX3P0v6vfrynQAMo"
 begin = "1965"
 origin = "Exeter"
 
-tags = ["folk", "uk"]
+tags = ["chamber-folk", "art-pop", "singer-songwriter", "trip-hop", "uk"]
 
 tops = [
   "Mysteries",
-  "Tom The Model",
-  "Floating On A Moment",
-  "Sand River",
+  "Tom the Model",
+  "Floating on a Moment",
+  "Reaching Out",
+  "Lost Changes",
+  "Romance",
+  "Tell Me Who You Are Today",
+  "Burden of Life",
   "Show",
+  "Rewind",
 ]
 
 links = [
   { to = "portishead", type = "member", note = "membre (1991–…)" },
-  { to = "archive", type = "audience" },
-  { to = "tindersticks", type = "audience" },
-  { to = "nick-cave-and-the-bad-seeds", type = "audience" },
-  { to = "girls-in-hawaii", type = "audience" },
+  { to = "mark-hollis", type = "similar", proximity = 4, note = "Hushed, sparse, deeply personal chamber songs like Lives Outgrown." },
+  { to = "talk-talk", type = "influence", proximity = 4, note = "Their late, quiet records shaped her solo sound, and Lee Harris plays drums on Lives Outgrown." },
+  { to = "pj-harvey", type = "similar", proximity = 3, note = "An English singer-songwriter with the same intense, fragile voice and folk-tinged art rock." },
+  { to = "nick-drake", type = "influence", proximity = 3, note = "English acoustic melancholy that Out of Season echoes." },
+  { to = "scott-walker", type = "similar", proximity = 3, note = "Dark, orchestral, introspective songwriting." },
+  { to = "nico", type = "similar", proximity = 3, note = "Austere, haunted vocal folk." },
 ]

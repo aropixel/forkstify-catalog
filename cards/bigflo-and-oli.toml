@@ -5,19 +5,25 @@ spotify = "5mmEMfYChd6MImBagU7zCs"
 begin = "2005"
 origin = "Toulouse"
 
-tags = ["hip-hop", "fr", "2000s"]
+tags = ["pop-rap", "hip-hop", "conscious-hip-hop", "fr", "2000s"]
 
 tops = [
-  "Picasso",
-  "Karma",
-  "Coup de vieux",
   "Dommage",
-  "Demain t'es ou (Remix)",
+  "Je suis",
+  "Plus tard",
+  "La vraie vie",
+  "Demain",
+  "Comme d'hab",
+  "Personne",
+  "Rendez-vous là-haut",
+  "Bienvenue chez moi",
+  "Ça va trop vite",
 ]
 
 links = [
-  { to = "orelsan", type = "similar" },
-  { to = "disiz", type = "similar" },
-  { to = "47ter", type = "similar" },
-  { to = "vald", type = "similar" },
+  { to = "orelsan", type = "similar", proximity = 5, note = "Witty, story-driven French rap with mainstream pop reach." },
+  { to = "soprano", type = "similar", proximity = 4, note = "Family-friendly French pop rap that tops the charts." },
+  { to = "lomepal", type = "scene", proximity = 3, note = "A melodic French rapper of the same 2010s generation." },
+  { to = "nekfeu", type = "scene", proximity = 3, note = "A French rapper of the same generation, also known for wordplay-heavy writing." },
+  { to = "grand-corps-malade", type = "similar", proximity = 3, note = "Text-first French songs with an everyday, heartfelt storytelling." },
 ]

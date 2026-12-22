@@ -5,14 +5,19 @@ spotify = "6vWDO969PvNqNYHIOW5v0m"
 begin = "1981-09-04"
 origin = "Houston"
 
-tags = ["pop", "rnb", "soul", "us", "2000s", "2010s"]
+tags = ["contemporary-r-and-b", "dance-pop", "pop", "hip-hop-soul", "us", "2000s", "2010s"]
 
 tops = [
   "Crazy in Love",
-  "Halo",
   "Single Ladies (Put a Ring on It)",
+  "Halo",
+  "Irreplaceable",
+  "Drunk in Love",
   "Formation",
-  "Texas Hold 'Em",
+  "Run the World (Girls)",
+  "Love on Top",
+  "Baby Boy",
+  "CUFF IT",
 ]
 
 doors = [
@@ -23,6 +28,12 @@ links = [
   { to = "destinys-child", type = "member", note = "le groupe d'origine" },
   { to = "jay-z", type = "collab", note = "duos récurrents" },
   { to = "kendrick-lamar", type = "collab", note = "Freedom (Lemonade, 2016)" },
+  { to = "rihanna", type = "similar", proximity = 4, note = "The other dominant pop-R&B star of the same era." },
+  { to = "janet-jackson", type = "influence", proximity = 4, note = "The choreographed, dance-led R&B pop that Beyoncé built on." },
+  { to = "ciara", type = "similar", proximity = 3, note = "Dance-focused 2000s R&B pop from the same scene." },
+  { to = "alicia-keys", type = "similar", proximity = 3, note = "A contemporary R&B star of the same generation." },
+  { to = "whitney-houston", type = "influence", proximity = 3, note = "A model for her powerhouse vocal ballads like Halo and Listen." },
+  { to = "tina-turner", type = "influence", proximity = 3, note = "A stage presence and energy she often names as an inspiration." },
 ]
 
 description = """
