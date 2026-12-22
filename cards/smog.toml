@@ -5,19 +5,25 @@ spotify = "2ajVJyxI4sHmTMtTA3ENko"
 begin = "1966"
 origin = "Silver Spring"
 
-tags = ["americana", "folk", "indie-folk", "us"]
+tags = ["lo-fi", "indie-folk", "indie-rock", "slowcore", "us"]
 
 tops = [
-  "Our Anniversary",
+  "Dress Sexy at My Funeral",
   "Cold Blooded Old Times",
-  "Rock Bottom Riser",
-  "Dress Sexy At My Funeral",
   "Held",
+  "Teenage Spaceship",
+  "I Feel Like the Mother of the World",
+  "Rock Bottom Riser",
+  "Bathysphere",
+  "I Break Horses",
+  "Let's Move to the Country",
+  "Say Valley Maker",
 ]
 
 links = [
-  { to = "wilco", type = "audience" },
-  { to = "nick-cave-and-the-bad-seeds", type = "audience" },
-  { to = "mercury-rev", type = "audience" },
-  { to = "pj-harvey", type = "audience" },
+  { to = "bonnie-prince-billy", type = "similar", proximity = 5, note = "Fellow Drag City songwriter writing bleak, spare folk." },
+  { to = "silver-jews", type = "scene", proximity = 4, note = "Drag City label-mates with dry, literate lo-fi songs." },
+  { to = "songs-ohia", type = "similar", proximity = 4, note = "Sparse, melancholy indie folk." },
+  { to = "red-house-painters", type = "similar", proximity = 4, note = "Slow, sad 90s songwriting." },
+  { to = "cat-power", type = "scene", proximity = 3, note = "90s Drag City/lo-fi peer who covered \"Bathysphere\"." },
 ]

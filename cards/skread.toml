@@ -8,7 +8,20 @@ origin = "Hérouville-Saint-Clair"
 tags = ["hip-hop", "instrumental-hip-hop", "fr"]
 
 tops = [
-  "J'Y PENSE",
-  "GRA GRA BOOM (feat. Skread)",
-  "A.V.S.D",
+  "Raelsan",
+  "Suicide social",
+  "Jimmy Punchline",
+  "Le Chant des sirènes",
+  "La Morale",
+  "Plus rien ne m'étonne",
+  "Double vie",
+  "Si seul",
+  "Tallac",
+]
+
+links = [
+  { to = "casseurs-flowters", type = "scene", proximity = 4, note = "Caen rap duo whose records he produced, same Normandy scene." },
+  { to = "gringe", type = "scene", proximity = 3, note = "Part of the same Caen circle around Orelsan." },
+  { to = "booba", type = "scene", proximity = 3, note = "French rap star he made beats for in the 2000s." },
+  { to = "rohff", type = "scene", proximity = 3, note = "French rapper from the 94 he produced for in the same years." },
 ]
