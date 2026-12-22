@@ -5,7 +5,7 @@ spotify = "2T5UkQVK6SUKoBvDJ0LMN9"
 begin = "2016"
 origin = "Villejuif"
 
-tags = ["garage-rock", "punk", "rock", "fr", "2010s"]
+tags = ["indie-rock", "garage-rock", "lo-fi", "slacker-rock", "fr", "2010s"]
 
 tops = [
   "Cedric Picked Me Up",
@@ -16,8 +16,7 @@ tops = [
 ]
 
 links = [
-  { to = "cannibale", type = "audience" },
-  { to = "l-epee", type = "audience" },
-  { to = "fat-white-family", type = "audience" },
-  { to = "magon", type = "audience" },
+  { to = "the-velvet-underground", type = "influence", proximity = 3, note = "The band's name and its droning, offhand rock nod to them." },
+  { to = "mac-demarco", type = "similar", proximity = 3, note = "Same loose, lo-fi slacker indie with a wobbly charm." },
+  { to = "la-femme", type = "scene", proximity = 3, note = "Both are quirky, retro-leaning bands from the 2010s Paris-area indie scene." },
 ]

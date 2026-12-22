@@ -6,19 +6,26 @@ begin = "1934"
 end = "2016"
 origin = "Westmount"
 
-tags = ["folk", "contemporary-folk", "blues-rock", "singer-songwriter", "ca"]
+tags = ["singer-songwriter", "folk", "contemporary-folk", "folk-rock", "ca"]
 
 tops = [
-  "You Want It Darker",
-  "I'm Your Man",
+  "Hallelujah",
   "Suzanne",
-  "Everybody Knows",
+  "So Long, Marianne",
+  "Bird on the Wire",
+  "Famous Blue Raincoat",
+  "Chelsea Hotel No. 2",
   "Dance Me to the End of Love",
+  "Everybody Knows",
+  "I’m Your Man",
+  "You Want It Darker",
 ]
 
 links = [
-  { to = "tom-waits", type = "similar" },
-  { to = "bob-dylan", type = "similar" },
-  { to = "yusuf-cat-stevens", type = "similar" },
-  { to = "lou-reed", type = "audience" },
+  { to = "bob-dylan", type = "similar", proximity = 4, note = "The other giant of literary, poetic songwriting." },
+  { to = "nick-cave-and-the-bad-seeds", type = "influence", proximity = 4, note = "Cave's dark, scriptural balladry comes straight from Cohen." },
+  { to = "joni-mitchell", type = "similar", proximity = 4, note = "A fellow Canadian poet-songwriter from the same late-60s folk era." },
+  { to = "tom-waits", type = "similar", proximity = 3, note = "Deep-voiced, literary songs about the night and its outcasts." },
+  { to = "judy-collins", type = "influence", proximity = 3, note = "Her recording of Suzanne launched Cohen's songwriting career." },
+  { to = "jeff-buckley", type = "influence", proximity = 3, note = "His Hallelujah is the best-known cover of Cohen's work." },
 ]

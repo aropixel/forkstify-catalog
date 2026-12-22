@@ -5,16 +5,22 @@ spotify = "7kKKMBmEtyQcPb9idicNr7"
 begin = "2013"
 origin = "Seine-Saint-Denis"
 
-tags = ["fr", "2010s"]
+tags = ["pop", "chanson-francaise", "fr", "2010s"]
 
 tops = [
-  "L'hymne de nos campagnes 2019",
-  "Regarde-moi (feat. L.E.J)",
   "Summer 2015",
-  "La dalle",
+  "La nuit",
+  "Seine-Saint-Denis Style",
+  "Pas l'time",
   "Summer 2016 (Medley / Extended)",
+  "Poupées russes",
+  "Tous les deux",
+  "Liberté, égalité",
+  "Emmène-moi",
 ]
 
 links = [
-  { to = "eddy-de-pretto", type = "audience" },
+  { to = "pomplamoose", type = "similar", proximity = 3, note = "Also known for stripped-down cover mashups that spread on YouTube." },
+  { to = "pentatonix", type = "similar", proximity = 3, note = "Vocal-led medleys of current hits." },
+  { to = "louane", type = "scene", proximity = 3, note = "Part of the same mid-2010s wave of young French pop." },
 ]
