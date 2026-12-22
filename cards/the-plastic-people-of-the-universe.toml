@@ -5,7 +5,7 @@ spotify = "08o3tljcXO1Fj1dArg8gyi"
 begin = "1968"
 origin = "Prague"
 
-tags = ["psychedelic-rock", "experimental-rock", "cz", "60s"]
+tags = ["psychedelic-rock", "experimental-rock", "art-rock", "cz", "60s"]
 
 tops = [
   "Dvacet",
@@ -17,9 +17,8 @@ tops = [
 
 links = [
   { to = "psi-vojaci", type = "family", note = "Tomáš Schilla played in both" },
-  { to = "zive-kvety", type = "audience" },
-  { to = "jasna-paka", type = "audience" },
-  { to = "abraxas", type = "audience" },
-  { to = "kafka-band", type = "audience" },
-  { to = "plexis", type = "audience" },
+  { to = "the-velvet-underground", type = "influence", proximity = 5, note = "Their main model; they covered the Velvets in their early years." },
+  { to = "the-mothers-of-invention", type = "influence", proximity = 4, note = "The band took its name from Zappa's song \"Plastic People\"." },
+  { to = "captain-beefheart-and-his-magic-band", type = "influence", proximity = 3, note = "Shaped their skewed, dissonant avant-rock." },
+  { to = "dg-307", type = "scene", proximity = 4, note = "A core band of the same 1970s Prague underground scene." },
 ]
