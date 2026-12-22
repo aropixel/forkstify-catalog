@@ -6,7 +6,7 @@ begin = "1999"
 end = "2009"
 origin = "Toulouse"
 
-tags = ["fr", "90s"]
+tags = ["noise-rock", "post-rock", "indie-rock", "spoken-word", "fr", "90s"]
 
 tops = [
   "Aujourd'hui maintenant",
@@ -18,8 +18,7 @@ tops = [
 
 links = [
   { to = "michel-cloup", type = "member" },
-  { to = "mano-negra", type = "audience" },
-  { to = "zebda", type = "audience" },
-  { to = "loic-lantoine", type = "audience" },
-  { to = "les-ogres-de-barback", type = "audience" },
+  { to = "programme", type = "scene", proximity = 4, note = "Arnaud Michniak's band after Diabologum: the same angry spoken French over noisy rock." },
+  { to = "mendelson", type = "similar", proximity = 3, note = "French-language indie rock with the same dark, talk-heavy approach." },
+  { to = "sonic-youth", type = "influence", proximity = 3, note = "Noise rock guitars that shaped the band's sound." },
 ]

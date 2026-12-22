@@ -5,19 +5,26 @@ spotify = "6PAt558ZEZl0DmdXlnjMgD"
 begin = "1945"
 origin = "Ripley"
 
-tags = ["blues", "blues-rock", "rock", "soft-rock", "uk"]
+tags = ["blues-rock", "electric-blues", "classic-rock", "soft-rock", "uk"]
 
 tops = [
-  "It's Probably Me",
-  "Cocaine",
-  "Tears in Heaven (Acoustic Live)",
   "Layla",
+  "Wonderful Tonight",
   "Tears in Heaven",
+  "Cocaine",
+  "I Shot the Sheriff",
+  "Lay Down Sally",
+  "Change the World",
+  "Forever Man",
+  "Knockin' on Heavens Door",
+  "After Midnight",
 ]
 
 links = [
-  { to = "fleetwood-mac", type = "audience" },
-  { to = "the-rolling-stones", type = "similar" },
-  { to = "santana", type = "audience" },
-  { to = "gary-moore", type = "audience" },
+  { to = "j-j-cale", type = "influence", proximity = 5, note = "Clapton took 'After Midnight' and 'Cocaine' from Cale, picked up his laid-back Tulsa groove, and later made a tribute album to him." },
+  { to = "stevie-ray-vaughan", type = "similar", proximity = 4, note = "Guitar-led electric blues rock from the same era of blues revival." },
+  { to = "b-b-king", type = "influence", proximity = 4, note = "A blues guitar hero to Clapton, and his partner on 'Riding With the King'." },
+  { to = "robert-johnson", type = "influence", proximity = 4, note = "Clapton's founding influence, covered in full on 'Me and Mr Johnson'." },
+  { to = "jeff-beck", type = "scene", proximity = 4, note = "Fellow guitarist of the 1960s British blues boom who also passed through the Yardbirds." },
+  { to = "george-harrison", type = "scene", proximity = 3, note = "Close friend and frequent collaborator in 1970s British rock." },
 ]
