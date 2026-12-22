@@ -6,18 +6,25 @@ begin = "1944"
 end = "2024"
 origin = "Paris"
 
-tags = ["ye-ye", "baroque-pop", "pop", "chanson-francaise", "fr"]
+tags = ["ye-ye", "chanson-francaise", "baroque-pop", "folk-pop", "fr"]
 
 tops = [
+  "Tous les garçons et les filles",
+  "Le Temps de l’amour",
   "Comment te dire adieu",
-  "Message personnel",
-  "Le temps de l'amour",
   "Mon amie la rose",
-  "L'amitié (Stereo Mix)",
+  "La Maison où j’ai grandi",
+  "Ma jeunesse fout le camp",
+  "Le Premier Bonheur du jour",
+  "Étonnez-moi, Benoît…!",
+  "L’Anamour",
+  "Des ronds dans l’eau",
 ]
 
 links = [
-  { to = "france-gall", type = "similar" },
-  { to = "serge-gainsbourg", type = "similar" },
-  { to = "georges-moustaki", type = "audience" },
+  { to = "france-gall", type = "scene", proximity = 4, note = "Paris yé-yé star of the same years." },
+  { to = "sylvie-vartan", type = "scene", proximity = 4, note = "Yé-yé idol of the same generation." },
+  { to = "jane-birkin", type = "similar", proximity = 4, note = "Breathy, understated French pop shaped by Gainsbourg." },
+  { to = "marianne-faithfull", type = "similar", proximity = 3, note = "1960s pop chanteuse with the same melancholy, folk-tinged style." },
+  { to = "nico", type = "similar", proximity = 3, note = "1960s icon with a cool, melancholy delivery." },
 ]

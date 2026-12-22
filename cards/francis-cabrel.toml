@@ -5,18 +5,25 @@ spotify = "5uo5NwSONVNfvSHHMQrHAv"
 begin = "1953"
 origin = "Agen"
 
-tags = ["chanson-francaise", "singer-songwriter", "fr"]
+tags = ["chanson-francaise", "singer-songwriter", "folk-rock", "fr"]
 
 tops = [
-  "Je t'aimais, je t'aime, je t'aimerai",
-  "La corrida",
-  "Encore et encore",
-  "Je l'aime à mourir",
+  "Je l’aime à mourir",
+  "La Corrida",
   "Petite Marie",
+  "L'Encre de tes yeux",
+  "Samedi soir sur la Terre",
+  "Sarbacane",
+  "C'est écrit",
+  "La Dame de Haute-Savoie",
+  "Octobre",
+  "Encore et encore",
 ]
 
 links = [
-  { to = "laurent-voulzy", type = "similar" },
-  { to = "france-gall", type = "similar" },
-  { to = "michel-berger", type = "similar" },
+  { to = "jean-jacques-goldman", type = "scene", proximity = 4, note = "Major French singer-songwriter of the same generation, also with a folk-rock side." },
+  { to = "alain-souchon", type = "similar", proximity = 4, note = "Gentle, poetic French chanson with a pop-folk feel." },
+  { to = "maxime-le-forestier", type = "similar", proximity = 4, note = "Acoustic guitar-led French folk chanson." },
+  { to = "laurent-voulzy", type = "similar", proximity = 3, note = "Melodic, soft French pop-chanson." },
+  { to = "bob-dylan", type = "influence", proximity = 4, note = "His main influence. He recorded a whole album of Dylan songs adapted into French." },
 ]

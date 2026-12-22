@@ -6,20 +6,26 @@ begin = "1947"
 end = "2018"
 origin = "Paris"
 
-tags = ["pop", "ye-ye", "chanson-francaise", "disco", "fr"]
+tags = ["ye-ye", "chanson-francaise", "pop", "fr"]
 
 tops = [
-  "Ella, elle l'a",
-  "Il jouait du piano debout",
+  "Poupée de cire, poupée de son",
+  "Laisse tomber les filles",
+  "Ella Elle L'a",
   "Résiste",
-  "La déclaration d'amour",
-  "Si maman si",
+  "Il jouait du piano debout",
+  "Évidemment",
+  "Les Sucettes",
+  "Débranche",
+  "Babacar",
+  "Ça balance pas mal à Paris",
 ]
 
 links = [
   { to = "michel-berger", type = "family" },
-  { to = "laurent-voulzy", type = "similar" },
-  { to = "francis-cabrel", type = "similar" },
-  { to = "michel-fugain", type = "similar" },
-  { to = "francoise-hardy", type = "similar" },
+  { to = "francoise-hardy", type = "scene", proximity = 4, note = "Leading 1960s Paris yé-yé singer of the same generation." },
+  { to = "sylvie-vartan", type = "scene", proximity = 4, note = "Yé-yé idol of the same era and the same scene." },
+  { to = "sheila", type = "scene", proximity = 3, note = "French teen pop of the 1960s that later moved into disco and 1980s pop." },
+  { to = "veronique-sanson", type = "similar", proximity = 3, note = "Piano-led French pop of the 1970s and 1980s, close to Michel Berger's songwriting." },
+  { to = "daniel-balavoine", type = "scene", proximity = 3, note = "1980s French pop from the same circle. Both sang in Berger's rock opera Starmania." },
 ]
