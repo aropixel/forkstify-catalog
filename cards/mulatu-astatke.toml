@@ -5,16 +5,26 @@ spotify = "7HGFXtBhRq3g1Ma3nH4Rgv"
 begin = "1943"
 origin = "Jimma"
 
-tags = ["ethio-jazz", "jazz", "afro-jazz", "et"]
+tags = ["ethio-jazz", "latin-jazz", "afro-jazz", "jazz", "et"]
 
 tops = [
-  "Tezeta (Nostalgia)",
-  "Yègellé Tezeta (My Own Memory)",
-  "Ené Alantchie Alnorem",
-  "Yèkèrmo Sèw (A Man of Experience and Wisdom)",
-  "Kasalèfkut Hulu (From All the Time I Have Passed)",
+  "Yegele Tezeta",
+  "Yèkèrmo sèw",
+  "Tezetayé antchi lidj",
+  "Nètsanèt",
+  "Mulatu",
+  "Dèwèl",
+  "Yèkatit",
+  "Kasalefkut‐Hulu",
+  "Gubèlyé",
+  "Asmarina",
 ]
 
 links = [
-  { to = "mahmoud-ahmed", type = "audience" },
+  { to = "getatchew-mekurya", type = "scene", proximity = 4, note = "Fellow figure of the Swinging Addis era, saxophone-led Ethiopian jazz." },
+  { to = "hailu-mergia-and-walias-band", type = "similar", proximity = 4, note = "Instrumental Ethiopian funk-jazz of the 1970s in the same modal vein." },
+  { to = "mahmoud-ahmed", type = "scene", proximity = 4, note = "A star singer of the Éthiopiques golden age, sharing the Addis Ababa studios and sound." },
+  { to = "alemayehu-eshete", type = "scene", proximity = 3, note = "Addis soul singer of the same 1970s scene." },
+  { to = "the-heliocentrics", type = "similar", proximity = 4, note = "London psych-jazz band that recorded a whole album with him (Inspiration Information Vol. 3)." },
+  { to = "either-orchestra", type = "influence", proximity = 3, note = "Boston big band that played and recorded Ethiopian jazz alongside him." },
 ]

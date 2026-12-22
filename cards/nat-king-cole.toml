@@ -6,17 +6,26 @@ begin = "1919"
 end = "1965"
 origin = "Montgomery"
 
-tags = ["jazz", "vocal-jazz", "swing", "easy-listening", "us"]
+tags = ["traditional-pop", "vocal-jazz", "swing", "jazz", "us"]
 
 tops = [
-  "L-O-V-E",
-  "Smile",
-  "Quizas, Quizas, Quizas (Perhaps, Perhaps, Perhaps)",
   "Unforgettable",
-  "Autumn Leaves",
+  "Mona Lisa",
+  "Nature Boy",
+  "The Christmas Song",
+  "Smile",
+  "When I Fall in Love",
+  "L-O-V-E",
+  "Too Young",
+  "(Get Your Kicks On) Route 66",
+  "Straighten Up and Fly Right",
 ]
 
 links = [
-  { to = "ella-fitzgerald", type = "similar" },
-  { to = "ray-charles", type = "similar" },
+  { to = "frank-sinatra", type = "similar", proximity = 5, note = "The other great Capitol crooner of 1950s traditional pop." },
+  { to = "johnny-mathis", type = "similar", proximity = 4, note = "Smooth romantic balladeer in the same style." },
+  { to = "dean-martin", type = "similar", proximity = 4, note = "Relaxed 1950s crooner and standards singer." },
+  { to = "tony-bennett", type = "similar", proximity = 4, note = "Jazz-rooted interpreter of the Great American Songbook." },
+  { to = "earl-hines", type = "influence", proximity = 4, note = "His main piano model." },
+  { to = "oscar-peterson", type = "influence", proximity = 4, note = "Pianist strongly shaped by Cole's trio playing, who later recorded a tribute to him." },
 ]
