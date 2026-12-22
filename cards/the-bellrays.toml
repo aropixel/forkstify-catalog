@@ -5,7 +5,7 @@ spotify = "1j22sbMyu5n26N00BebDBh"
 begin = "1991"
 origin = "Riverside"
 
-tags = ["garage-rock", "punk-rock", "us", "90s"]
+tags = ["garage-punk", "punk-blues", "soul", "us", "90s"]
 
 tops = [
   "Black Lightning",
@@ -16,8 +16,7 @@ tops = [
 ]
 
 links = [
-  { to = "eagles-of-death-metal", type = "audience" },
-  { to = "the-lords-of-altamont", type = "audience" },
-  { to = "dewolff", type = "audience" },
-  { to = "the-jim-jones-revue", type = "audience" },
+  { to = "mc5", type = "influence", proximity = 4, note = "High-energy Detroit rock is the core of their sound." },
+  { to = "the-detroit-cobras", type = "similar", proximity = 4, note = "Garage rock fronted by a soul singer, playing raw R&B." },
+  { to = "the-dirtbombs", type = "similar", proximity = 3, note = "Garage punk mixed with soul." },
 ]
