@@ -5,19 +5,25 @@ spotify = "12VaqyEhgwDRuFfEqbnrpz"
 begin = "1969"
 origin = "Bridport"
 
-tags = ["alternative-rock", "indie-rock", "art-rock", "folk-rock", "uk"]
+tags = ["alternative-rock", "art-rock", "blues-rock", "singer-songwriter", "uk"]
 
 tops = [
-  "Down By The Water",
-  "This Mess We're In",
+  "Down by the Water",
+  "Sheela‐Na‐Gig",
+  "Rid of Me",
+  "50ft Queenie",
+  "Dress",
   "This Is Love",
   "Good Fortune",
-  "Voyager",
+  "A Perfect Day Elise",
+  "The Words That Maketh Murder",
+  "The Wind",
 ]
 
 links = [
-  { to = "nick-cave-and-the-bad-seeds", type = "similar" },
-  { to = "the-kills", type = "similar" },
-  { to = "the-divine-comedy", type = "similar" },
-  { to = "girls-in-hawaii", type = "similar" },
+  { to = "nick-cave-and-the-bad-seeds", type = "similar", proximity = 4, note = "Dark, literate, blues-rooted rock; the two artists collaborated in the 1990s." },
+  { to = "patti-smith", type = "influence", proximity = 4, note = "Raw, poetic female rock that Harvey's work grows out of." },
+  { to = "captain-beefheart", type = "influence", proximity = 3, note = "Twisted, primal blues that Harvey has often cited." },
+  { to = "cat-power", type = "similar", proximity = 3, note = "Intense, stripped-down 1990s female alternative singer-songwriting." },
+  { to = "siouxsie-and-the-banshees", type = "influence", proximity = 3, note = "Dramatic, commanding British female-fronted art rock." },
 ]

@@ -5,19 +5,26 @@ spotify = "1xU878Z1QtBldR7ru9owdU"
 begin = "1999"
 origin = "Versailles"
 
-tags = ["indie-pop", "pop-rock", "alternative-rock", "indie-rock", "fr", "90s"]
+tags = ["indie-pop", "synth-pop", "indie-rock", "soft-rock", "fr", "90s"]
 
 tops = [
-  "Nightcall",
+  "1901",
   "Lisztomania",
   "If I Ever Feel Better",
-  "1901",
-  "Tonight (feat. Ezra Koenig)",
+  "Too Young",
+  "Everything Is Everything",
+  "Long Distance Call",
+  "Entertainment",
+  "Trying to Be Cool",
+  "Consolation Prizes",
+  "Fences",
 ]
 
 links = [
-  { to = "metronomy", type = "audience" },
-  { to = "foals", type = "similar" },
-  { to = "arcade-fire", type = "similar" },
-  { to = "beck", type = "similar" },
+  { to = "air", type = "scene", proximity = 4, note = "A fellow Versailles band from the late-1990s French Touch wave, with Phoenix members playing on early Air records." },
+  { to = "daft-punk", type = "scene", proximity = 3, note = "Versailles and French Touch peers with shared early history." },
+  { to = "sebastien-tellier", type = "scene", proximity = 3, note = "A French pop peer and remixer in the same circle." },
+  { to = "the-strokes", type = "similar", proximity = 3, note = "Crisp, hooky 2000s guitar pop with clipped rhythms." },
+  { to = "two-door-cinema-club", type = "similar", proximity = 4, note = "Bright, danceable indie pop closely modelled on Phoenix's sound." },
+  { to = "m83", type = "scene", proximity = 3, note = "French synth-driven indie that broke through internationally in the same era." },
 ]

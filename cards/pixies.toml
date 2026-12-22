@@ -5,19 +5,26 @@ spotify = "6zvul52xwTWzilBZl6BUbT"
 begin = "1986"
 origin = "Boston"
 
-tags = ["alternative-rock", "indie-rock", "noise-pop", "punk-rock", "us", "80s"]
+tags = ["alternative-rock", "indie-rock", "noise-pop", "surf-rock", "us", "80s"]
 
 tops = [
   "Where Is My Mind?",
+  "Debaser",
   "Here Comes Your Man",
+  "Monkey Gone to Heaven",
+  "Gigantic",
   "Hey",
-  "All I Think About Now",
-  "Que Sera Sera",
+  "Wave of Mutilation",
+  "Velouria",
+  "Bone Machine",
+  "Gouge Away",
 ]
 
 links = [
-  { to = "sonic-youth", type = "similar" },
-  { to = "blur", type = "similar" },
-  { to = "pavement", type = "similar" },
-  { to = "the-white-stripes", type = "similar" },
+  { to = "throwing-muses", type = "scene", proximity = 4, note = "A Boston-area 4AD label mate from the same late-1980s college rock scene." },
+  { to = "nirvana", type = "influence", proximity = 4, note = "Kurt Cobain modelled the quiet-loud dynamic on the Pixies." },
+  { to = "sonic-youth", type = "similar", proximity = 3, note = "Noisy, angular American alternative rock from the same era." },
+  { to = "dinosaur-jr", type = "scene", proximity = 3, note = "Massachusetts peers who blended noise and melody in late-1980s indie rock." },
+  { to = "husker-du", type = "influence", proximity = 3, note = "Melodic hardcore that shaped the Pixies' abrasive pop." },
+  { to = "weezer", type = "influence", proximity = 3, note = "Openly built their crunchy, hooky alternative rock on the Pixies." },
 ]
