@@ -5,19 +5,20 @@ spotify = "3AySyGIRlpIhkjan8dOSbN"
 begin = "1957"
 origin = "Annecy"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "children-s-music", "fr"]
 
 tops = [
-  "Désir, désir, Pt. 1",
+  "J'ai fait l'amour avec la mer",
+  "Désir désir",
   "Aviateur",
-  "L'Atlantique",
-  "J'ai fait l'amour avec la mer (Version originale 1982)",
-  "J'ai un lutin",
+  "Si t'as pas compris",
+  "C'est trop facile de dire je t'aime",
+  "Tous les enfants ont besoin de rêver",
+  "Mon héros préféré",
+  "Ma repentance",
 ]
 
 links = [
-  { to = "marie-myriam", type = "audience" },
-  { to = "chantal-goya", type = "audience" },
-  { to = "les-petits-chanteurs-d-asnieres", type = "audience" },
-  { to = "amaury-vassili", type = "audience" },
+  { to = "jeanne-mas", type = "scene", proximity = 3, note = "Another French pop singer charting in the mid-1980s." },
+  { to = "elsa", type = "scene", proximity = 3, note = "Another French actress-singer popular in the 1980s." },
 ]

@@ -5,19 +5,26 @@ spotify = "1FmxE030Xe2H8Bn9bdv6Pd"
 begin = "1972"
 origin = "Saint-Maur-des-Fossés"
 
-tags = ["pop", "pop-rock", "chanson-francaise", "pop-soul", "fr"]
+tags = ["chanson-francaise", "pop", "pop-rock", "europop", "fr"]
 
 tops = [
-  "Dès que j'te vois",
-  "Divine idylle",
-  "Les épines du coeur",
-  "Mi Amor",
   "Joe le taxi",
+  "Marilyn & John",
+  "Tandem",
+  "Be My Baby",
+  "Divine idylle",
+  "Dis lui toi que je t'aime",
+  "Variations sur le même t'aime",
+  "Il y a",
+  "Natural High",
+  "La Seine",
 ]
 
 links = [
-  { to = "etienne-daho", type = "similar" },
-  { to = "m", type = "similar" },
-  { to = "louis-chedid", type = "audience" },
-  { to = "les-innocents", type = "similar" },
+  { to = "jane-birkin", type = "similar", proximity = 4, note = "A breathy, delicate voice, Gainsbourg songs and French pop chic." },
+  { to = "france-gall", type = "similar", proximity = 4, note = "Another French pop singer who started as a teenager and sang Gainsbourg." },
+  { to = "charlotte-gainsbourg", type = "similar", proximity = 4, note = "Actress-singer with a whispered vocal style, from the same Gainsbourg family of French pop." },
+  { to = "serge-gainsbourg", type = "influence", proximity = 4, note = "Wrote the 1990 album Variations sur le même t'aime." },
+  { to = "m", type = "scene", proximity = 3, note = "Produced Divinidylle and sang the duet La Seine with her." },
+  { to = "benjamin-biolay", type = "scene", proximity = 3, note = "Produced Love Songs, part of the same chanson revival." },
 ]

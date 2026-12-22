@@ -6,19 +6,21 @@ begin = "2018"
 end = "2021"
 origin = "Nantes"
 
-tags = ["fr", "2010s"]
+tags = ["synth-pop", "electropop", "bedroom-pop", "indie-pop", "fr", "2010s"]
 
 tops = [
   "Amour plastique",
   "Roi",
+  "En nuit",
+  "Enfance 80",
   "Mai",
-  "VHS",
-  "Sometimes",
+  "Euphories",
+  "SMS",
+  "Polaroïds",
 ]
 
 links = [
-  { to = "adele-castillon", type = "audience" },
-  { to = "mattyeux", type = "audience" },
-  { to = "maxence", type = "audience" },
-  { to = "vendredi-sur-mer", type = "audience" },
+  { to = "pepite", type = "similar", proximity = 4, note = "Dreamy French synth-pop in the same nostalgic vein." },
+  { to = "l-imperatrice", type = "similar", proximity = 3, note = "Retro French electropop sung in French." },
+  { to = "polo-and-pan", type = "similar", proximity = 3, note = "Airy, nostalgic French electronic pop." },
 ]
