@@ -5,19 +5,26 @@ spotify = "4UXJsSlnKd7ltsrHebV79Q"
 begin = "1983"
 origin = "Melbourne"
 
-tags = ["alternative-rock", "post-punk", "punk-blues", "art-rock", "au", "80s"]
+tags = ["alternative-rock", "post-punk", "gothic-rock", "art-rock", "au", "80s"]
 
 tops = [
-  "Where the Wild Roses Grow",
+  "Red Right Hand",
   "Into My Arms",
-  "O Children (Live God)",
+  "The Mercy Seat",
+  "Where the Wild Roses Grow",
+  "The Ship Song",
   "Jubilee Street",
+  "Tupelo",
+  "The Weeping Song",
+  "Higgs Boson Blues",
   "Henry Lee",
 ]
 
 links = [
-  { to = "pj-harvey", type = "similar" },
-  { to = "tindersticks", type = "similar" },
-  { to = "tom-waits", type = "audience" },
-  { to = "cat-power", type = "audience" },
+  { to = "leonard-cohen", type = "influence", proximity = 4, note = "Deep-voiced, literary songs of love, God and death that Cave openly reveres." },
+  { to = "tom-waits", type = "similar", proximity = 4, note = "Gothic Americana sung by a theatrical storyteller." },
+  { to = "pj-harvey", type = "similar", proximity = 4, note = "Dark, intense songwriting; she also duets on Henry Lee." },
+  { to = "mark-lanegan", type = "similar", proximity = 4, note = "Baritone murder ballads and blues-soaked gloom." },
+  { to = "scott-walker", type = "influence", proximity = 3, note = "Brooding crooner drama that Cave cites as a model." },
+  { to = "gun-club", type = "similar", proximity = 3, note = "Post-punk gothic blues from the same early-1980s underground." },
 ]
