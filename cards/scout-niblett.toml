@@ -5,19 +5,25 @@ spotify = "3gSfOAPCvsDDVDBeSLl9v6"
 begin = "1973"
 origin = "Stone"
 
-tags = ["indie-rock", "uk"]
+tags = ["indie-rock", "lo-fi", "singer-songwriter", "alternative-rock", "uk"]
 
 tops = [
+  "Kidnapped by Neptune",
+  "Drummer Boy",
+  "Dinosaur Egg",
+  "Just Do It",
+  "Lullaby for Scout in 10 Years",
   "Kiss",
-  "Gun",
-  "Wet Road",
-  "I Wanna Love",
-  "So Much Love To Do",
+  "Valvoline",
+  "No Scrubs",
+  "Uptown Top Ranking",
+  "It’s Time",
 ]
 
 links = [
-  { to = "cat-power", type = "audience" },
-  { to = "girls-in-hawaii", type = "similar" },
-  { to = "tindersticks", type = "similar" },
-  { to = "h-burns", type = "similar" },
+  { to = "cat-power", type = "similar", proximity = 4, note = "Bare, intense female singer-songwriter indie rock." },
+  { to = "pj-harvey", type = "influence", proximity = 4, note = "Raw, primal guitar-and-voice blues-rock that shaped her sound." },
+  { to = "shannon-wright", type = "similar", proximity = 4, note = "A stark, cathartic songwriter who alternates the same quiet and loud dynamics." },
+  { to = "bonnie-prince-billy", type = "similar", proximity = 3, note = "Sings duets with her on This Fool Can Die Now, in a similarly raw, sparse style." },
+  { to = "nina-nastasia", type = "similar", proximity = 3, note = "Another dark, minimal songwriter recorded by Steve Albini." },
 ]

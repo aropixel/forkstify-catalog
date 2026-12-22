@@ -5,19 +5,25 @@ spotify = "2wrhBKGC3DTNNNDRJPaxW6"
 begin = "1986"
 origin = "Westfield"
 
-tags = ["indie-rock", "slacker-rock", "us", "80s"]
+tags = ["indie-rock", "lo-fi", "noise-pop", "alternative-rock", "us", "80s"]
 
 tops = [
-  "On Fire",
+  "Soul and Fire",
+  "Rebound",
+  "Skull",
+  "Brand New Love",
+  "Gimme Indie Rock",
+  "Ocean",
+  "Beauty of the Ride",
+  "Careful",
+  "Magnet’s Coil",
   "License to Confuse",
-  "Defend yr Self",
-  "Once",
-  "Oxygen",
 ]
 
 links = [
-  { to = "pavement", type = "similar" },
-  { to = "sonic-youth", type = "audience" },
-  { to = "fugazi", type = "audience" },
-  { to = "neds-atomic-dustbin", type = "audience" },
+  { to = "pavement", type = "similar", proximity = 5, note = "Leading lo-fi indie rock bands of the early 90s US underground." },
+  { to = "guided-by-voices", type = "similar", proximity = 4, note = "Home-recorded, prolific lo-fi indie rock from the same era." },
+  { to = "daniel-johnston", type = "influence", proximity = 4, note = "His raw home-tape songwriting shaped Lou Barlow's lo-fi approach." },
+  { to = "silver-jews", type = "similar", proximity = 3, note = "Shambling, confessional lo-fi indie rock from the 90s." },
+  { to = "superchunk", type = "scene", proximity = 3, note = "A fellow 90s US indie rock band; they covered \"Brand New Love\"." },
 ]

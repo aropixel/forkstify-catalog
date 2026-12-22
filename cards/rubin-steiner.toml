@@ -5,22 +5,24 @@ spotify = "4QMangq7dcB1zMVXOzaeWT"
 begin = "1974"
 origin = "Tours"
 
-tags = ["fr"]
+tags = ["nu-jazz", "electronic", "indietronica", "experimental-electronic", "fr"]
 
 tops = [
-  "Que Bonita Es la Vida",
-  "Minellos, Pt. 2",
-  "Computer Heartbeat",
-  "Numbers are Words",
-  "Girls",
+  "Your Life Is Like a Tony Conrad Concert",
+  "Fucking Right Now",
+  "Lo-Fi Nu Jazz # 6",
+  "Weird Electro Hop",
+  "Discipline in Anarchy",
+  "Fête",
+  "Warm Leatherette",
+  "Get Your Hands Off My Records",
 ]
 
 links = [
-  { to = "nasser", type = "audience" },
-  { to = "soulwax", type = "audience" },
-  { to = "fujiya-and-miyagi", type = "audience" },
-  { to = "dombrance", type = "audience" },
-  { to = "kid-loco", type = "scene", note = "French electronica built on jazz and crate-digging samples." },
   { to = "general-elektriks", type = "similar", proximity = 3, note = "Funky, jazz-tinged French electronic music with retro keys." },
   { to = "sporto-kantes", type = "scene", proximity = 4, note = "Eclectic, sample-heavy French electronica from the late nineties." },
+  { to = "bikini-machine", type = "similar", proximity = 3, note = "French retro-electro band whose album he reworked in full as remixes." },
+  { to = "ez3kiel", type = "scene", proximity = 3, note = "Came up in the same Tours electronic scene in the 2000s." },
+  { to = "kid-loco", type = "similar", proximity = 3, note = "French electronica that cuts up jazz and lounge samples in a similar lo-fi way." },
+  { to = "herbert", type = "similar", proximity = 3, note = "Electronic producer who also blends jazz, sampling and playful experiments." },
 ]
