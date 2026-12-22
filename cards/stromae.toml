@@ -5,19 +5,26 @@ spotify = "5j4HeCoUlzhfWtjAfM1acR"
 begin = "1985"
 origin = "Etterbeek"
 
-tags = ["dance-pop", "electropop", "electro-house", "art-pop", "be"]
+tags = ["electropop", "hip-house", "chanson-francaise", "dance-pop", "be"]
 
 tops = [
-  "des fleurs x stromae",
-  "Ma Meilleure Ennemie (from the series Arcane League of Legends)",
-  "Alors on danse (Radio Edit)",
-  "QUE CE SOIT CLAIR",
+  "Alors on danse",
+  "Papaoutai",
   "Formidable",
+  "Tous les mêmes",
+  "Ta fête",
+  "Santé",
+  "L’enfer",
+  "Te quiero",
+  "Carmen",
+  "Quand c’est ?",
 ]
 
 links = [
-  { to = "eddy-de-pretto", type = "audience" },
-  { to = "lej", type = "audience" },
-  { to = "therapie-taxi", type = "similar" },
-  { to = "angele", type = "audience" },
+  { to = "angele", type = "scene", proximity = 4, note = "Brussels pop star mixing French chanson wit with electronic pop, the next generation after him." },
+  { to = "jacques-brel", type = "influence", proximity = 4, note = "Belgian chanson master whose theatrical delivery Stromae openly draws on." },
+  { to = "christine-and-the-queens", type = "similar", proximity = 4, note = "French-language art-pop with electronic production and choreographed performance." },
+  { to = "orelsan", type = "similar", proximity = 3, note = "French rap with introspective, socially observant lyrics and pop crossover." },
+  { to = "romeo-elvis", type = "scene", proximity = 3, note = "Brussels francophone rap scene that followed in his wake." },
+  { to = "kanye-west", type = "influence", proximity = 3, note = "Hip hop producer-rapper Stromae cites as a model for his production approach." },
 ]
