@@ -5,19 +5,24 @@ spotify = "1gl0S9pS0Zw0qfa14rDD3D"
 begin = "2012"
 origin = "Reno"
 
-tags = ["us", "2010s"]
+tags = ["indie-rock", "surf-punk", "garage-rock", "indie-pop", "us", "2010s"]
 
 tops = [
   "Freaks",
   "Disco",
-  "Freaks (feat. Travis Barker)",
-  "Lost Honor",
+  "Christine F",
+  "Doom Generation",
+  "Heathers",
   "Sugar",
+  "Self Portrait",
+  "Lost Honor",
+  "Midnight Cowboy",
+  "Goth Babe",
 ]
 
 links = [
-  { to = "the-rare-occasions", type = "audience" },
-  { to = "the-drums", type = "audience" },
-  { to = "vundabar", type = "audience" },
-  { to = "current-joys", type = "audience" },
+  { to = "wavves", type = "similar", proximity = 4, note = "Fuzzy, youthful surf-punk with the same slacker energy." },
+  { to = "the-drums", type = "similar", proximity = 4, note = "Jangly, melancholic surf-tinged indie pop." },
+  { to = "beach-fossils", type = "similar", proximity = 3, note = "Reverb-drenched lo-fi indie rock of the same family." },
+  { to = "diiv", type = "similar", proximity = 3, note = "Dreamy guitar-driven indie rock beloved by the same audience." },
 ]
