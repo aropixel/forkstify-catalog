@@ -5,19 +5,25 @@ spotify = "1ILwJ5zliBLMsRARQJjOMp"
 begin = "1970"
 origin = "Barrow-in-Furness"
 
-tags = ["electronic", "hip-hop", "trip-hop", "uk"]
+tags = ["trip-hop", "instrumental-hip-hop", "downtempo", "abstract-hip-hop", "uk"]
 
 tops = [
-  "Ain't Got Time to Waste",
   "Cold Water Music",
-  "Narco Coco",
-  "The Force",
   "Sail",
+  "True to Hip Hop",
+  "The Force",
+  "Ain’t Got Time to Waste",
+  "Good Disease",
+  "Northwest",
+  "Downstate",
+  "Demonique",
 ]
 
 links = [
-  { to = "the-herbaliser", type = "audience" },
-  { to = "dj-cam", type = "similar" },
-  { to = "mr-scruff", type = "audience" },
-  { to = "jon-kennedy", type = "audience" },
+  { to = "rae-and-christian", type = "scene", proximity = 5, note = "Fellow Grand Central Records act from Manchester, making the same soulful downtempo hip hop." },
+  { to = "mr-scruff", type = "scene", proximity = 4, note = "Part of the same northern English scene of jazzy, sample-based downtempo." },
+  { to = "dj-shadow", type = "similar", proximity = 4, note = "Cinematic instrumental hip hop built from samples." },
+  { to = "nightmares-on-wax", type = "similar", proximity = 4, note = "Laid-back, sample-based downtempo from northern England." },
+  { to = "rjd2", type = "similar", proximity = 3, note = "Instrumental hip hop with a soul and funk feel." },
+  { to = "dj-krush", type = "similar", proximity = 3, note = "Moody, atmospheric abstract hip hop." },
 ]

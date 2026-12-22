@@ -5,19 +5,23 @@ spotify = "3mYFuz6iY7D9X78rOXg5CG"
 begin = "2000"
 origin = "Los Angeles"
 
-tags = ["hip-hop", "latin", "pop", "us", "2000s"]
+tags = ["regional-mexicano", "chicano-rap", "banda-sinaloense", "hip-hop", "us", "2000s"]
 
 tops = [
   "No Hay Manera",
   "Jamás Imaginé",
-  "Taquito De Ojo",
-  "Anda Y Ve",
-  "Es Mi Gusto",
+  "Es mi gusto",
+  "Siempre ausente",
+  "Anda y ve",
+  "Pobre Compa",
+  "Se habla español",
+  "La novela (Dos monedas)",
+  "Ombligo a ombligo",
 ]
 
 links = [
-  { to = "kinto-sol", type = "audience" },
-  { to = "cartel-de-santa", type = "audience" },
-  { to = "dyablo", type = "audience" },
-  { to = "jae-p", type = "audience" },
+  { to = "jae-p", type = "similar", proximity = 5, note = "Los Angeles pioneer of the same blend of hip hop and Mexican regional music." },
+  { to = "kinto-sol", type = "similar", proximity = 4, note = "Spanish-language rap by Mexican-American brothers, drawing on Mexican roots." },
+  { to = "lil-rob", type = "scene", proximity = 3, note = "Leading figure of 2000s Chicano rap in California." },
+  { to = "los-tucanes-de-tijuana", type = "similar", proximity = 3, note = "Norteño stars who worked with Akwid, from the regional Mexican side of their sound." },
 ]
