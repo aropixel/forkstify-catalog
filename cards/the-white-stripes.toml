@@ -6,19 +6,26 @@ begin = "1997"
 end = "2011"
 origin = "Detroit"
 
-tags = ["alternative-rock", "indie-rock", "blues-rock", "garage-rock-revival", "us", "90s"]
+tags = ["garage-rock-revival", "blues-rock", "garage-rock", "punk-blues", "us", "90s"]
 
 tops = [
   "Seven Nation Army",
+  "Fell in Love With a Girl",
+  "Icky Thump",
   "The Hardest Button to Button",
   "Blue Orchid",
-  "Fell In Love With a Girl",
-  "Icky Thump",
+  "We’re Going to Be Friends",
+  "Dead Leaves and the Dirty Ground",
+  "Hotel Yorba",
+  "Ball and Biscuit",
+  "I Just Don’t Know What to Do With Myself",
 ]
 
 links = [
-  { to = "the-black-keys", type = "similar" },
-  { to = "kings-of-leon", type = "similar" },
-  { to = "the-kills", type = "similar" },
-  { to = "cake", type = "similar" },
+  { to = "the-black-keys", type = "similar", proximity = 5, note = "A stripped-down guitar-and-drums blues-rock duo from the same years." },
+  { to = "the-kills", type = "similar", proximity = 4, note = "A minimalist duo playing bluesy garage rock." },
+  { to = "the-gories", type = "influence", proximity = 4, note = "Detroit garage-blues forerunners who played without a bass player." },
+  { to = "the-von-bondies", type = "scene", proximity = 3, note = "Part of the same late-90s Detroit garage scene." },
+  { to = "the-strokes", type = "scene", proximity = 3, note = "Leaders, with the Stripes, of the early-2000s garage rock revival." },
+  { to = "son-house", type = "influence", proximity = 4, note = "A Delta blues source Jack White often cited, covered in Death Letter." },
 ]

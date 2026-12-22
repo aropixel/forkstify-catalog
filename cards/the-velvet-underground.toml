@@ -6,21 +6,28 @@ begin = "1964"
 end = "1996"
 origin = "New York"
 
-tags = ["experimental-rock", "art-rock", "proto-punk", "noise-rock", "us", "60s"]
+tags = ["art-rock", "proto-punk", "experimental-rock", "noise-rock", "us", "60s"]
 
 tops = [
-  "Sunday Morning",
-  "Pale Blue Eyes",
-  "Femme Fatale",
-  "Venus In Furs",
+  "I’m Waiting for the Man",
   "Heroin",
+  "Venus in Furs",
+  "Sweet Jane",
+  "Pale Blue Eyes",
+  "Sunday Morning",
+  "Femme Fatale",
+  "All Tomorrow’s Parties",
+  "White Light/White Heat",
+  "Rock & Roll",
 ]
 
 links = [
   { to = "lou-reed", type = "member", note = "membre (1965–1970)" },
   { to = "nico", type = "member", note = "membre (1967–1967)" },
-  { to = "the-beatles", type = "audience" },
-  { to = "john-lennon", type = "audience" },
-  { to = "the-kinks", type = "audience" },
-  { to = "bob-dylan", type = "audience" },
+  { to = "the-modern-lovers", type = "influence", proximity = 4, note = "Jonathan Richman's band was openly built on the Velvets' sound." },
+  { to = "the-stooges", type = "similar", proximity = 4, note = "Raw, noisy late-60s rock that, alongside the Velvets, laid the ground for punk." },
+  { to = "television", type = "influence", proximity = 3, note = "1970s New York art-punk that followed directly in their footsteps." },
+  { to = "sonic-youth", type = "influence", proximity = 4, note = "New York noise rock that came straight from the Velvets' drone and feedback." },
+  { to = "the-jesus-and-mary-chain", type = "influence", proximity = 4, note = "Feedback-drenched pop modelled on the Velvets." },
+  { to = "galaxie-500", type = "influence", proximity = 3, note = "Slow, droning indie rock in the vein of the Velvets' third album." },
 ]

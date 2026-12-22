@@ -5,19 +5,26 @@ spotify = "4og9jrin5xH5JiFPbeGUPb"
 begin = "1964"
 origin = "Kingston"
 
-tags = ["ska", "jm", "60s"]
+tags = ["jamaican-ska", "ska", "instrumental", "jm", "60s"]
 
 tops = [
-  "Swing Easy",
-  "Rock Fort Rock",
-  "Freedom Sound",
-  "James Bond Theme",
-  "Funkey Funkey Reggay",
+  "Guns of Navarone",
+  "Eastern Standard Time",
+  "Confucius",
+  "Freedom Sounds",
+  "Man in the Street",
+  "Phoenix City",
+  "Ball of Fire",
+  "Latin Goes Ska",
+  "Lucky Seven",
+  "Occupation",
 ]
 
 links = [
-  { to = "desmond-dekker", type = "audience" },
-  { to = "toots-and-the-maytals", type = "audience" },
-  { to = "alton-ellis", type = "audience" },
-  { to = "the-ethiopians", type = "audience" },
+  { to = "prince-buster", type = "scene", proximity = 4, note = "A key figure of the same early-1960s Kingston ska scene." },
+  { to = "the-specials", type = "influence", proximity = 4, note = "2 Tone ska built directly on the Skatalites' sound and covered their tunes." },
+  { to = "toots-and-the-maytals", type = "scene", proximity = 3, note = "Their Jamaican ska and early reggae came out of the same studios and era." },
+  { to = "laurel-aitken", type = "similar", proximity = 3, note = "Another pioneer of horn-driven Jamaican ska." },
+  { to = "bob-marley-and-the-wailers", type = "scene", proximity = 3, note = "The Skatalites played behind the early Wailers at Studio One." },
+  { to = "byron-lee-and-the-dragonaires", type = "scene", proximity = 3, note = "A Jamaican ska big band from the same years." },
 ]
