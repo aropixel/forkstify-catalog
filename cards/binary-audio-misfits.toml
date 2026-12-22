@@ -6,7 +6,7 @@ begin = "2008"
 end = "2011"
 origin = "Toulouse"
 
-tags = ["fr", "2000s"]
+tags = ["electronic-rock", "hip-hop", "fr", "2000s"]
 
 tops = [
   "Get Loud or Get Dyin'",
@@ -18,4 +18,5 @@ tops = [
 
 links = [
   { to = "michel-cloup", type = "member" },
+  { to = "experience", type = "similar", proximity = 4, note = "Michel Cloup's band before it, from the same Toulouse rock scene; Binary Audio Misfits takes its anger towards beats and electronics." },
 ]

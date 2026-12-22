@@ -4,7 +4,7 @@ mbid = "a15ba7c3-e02e-440b-bc7e-cc60c328e34a"
 spotify = "75aF8TBGAxDZlcFPDEhIIK"
 begin = "1998"
 
-tags = ["cz", "90s"]
+tags = ["alternative-rock", "cz", "90s"]
 
 tops = [
   "The Sea",
@@ -12,4 +12,8 @@ tops = [
   "Stones",
   "Listen",
   "The Answer",
+]
+
+links = [
+  { to = "the-ecstasy-of-saint-theresa", type = "scene", proximity = 3, note = "Czech alternative bands of the same late-90s scene, both singing in English." },
 ]
