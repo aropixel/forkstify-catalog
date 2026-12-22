@@ -5,18 +5,25 @@ spotify = "46SHBwWsqBkxI7EeeBEQG7"
 begin = "1997"
 origin = "Pompano Beach"
 
-tags = ["hip-hop", "southern-hip-hop", "trap", "us"]
+tags = ["trap", "southern-hip-hop", "hip-hop", "us"]
 
 tops = [
-  "ZEZE (feat. Travis Scott & Offset)",
-  "Wake Up in the Sky",
-  "Skrilla",
   "Tunnel Vision",
-  "HVN ON EARTH",
+  "Super Gremlin",
+  "ZEZE",
+  "No Flockin’",
+  "Skrt",
+  "There He Go",
+  "Drowning",
+  "Patty Cake",
+  "Calling My Spirit",
+  "First Day Out",
 ]
 
 links = [
-  { to = "young-thug", type = "audience" },
-  { to = "future", type = "audience" },
-  { to = "offset", type = "audience" },
+  { to = "nba-youngboy", type = "similar", proximity = 4, note = "Gritty, melodic street rap of the same generation." },
+  { to = "boosie-badazz", type = "influence", proximity = 4, note = "Kodak's raw Southern street storytelling owes a lot to Boosie." },
+  { to = "gucci-mane", type = "similar", proximity = 3, note = "Southern trap with a close collaborative history." },
+  { to = "ynw-melly", type = "scene", proximity = 3, note = "South Florida melodic street rap of the same years." },
+  { to = "rod-wave", type = "scene", proximity = 3, note = "Soulful, pained Florida street rap." },
 ]
