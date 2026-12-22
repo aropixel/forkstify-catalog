@@ -5,7 +5,7 @@ spotify = "3bNtT538fbcXr07iHIxVRw"
 begin = "2016"
 origin = "L'Aigle"
 
-tags = ["garage-rock", "punk", "rock", "fr", "2010s"]
+tags = ["garage-rock", "psychedelic-rock", "fr", "2010s"]
 
 tops = [
   "Es el Amor",
@@ -13,11 +13,4 @@ tops = [
   "Diabolic Prank",
   "Acceleration",
   "Do Not Love Me Too Much",
-]
-
-links = [
-  { to = "le-villejuif-underground", type = "audience" },
-  { to = "the-liminanas", type = "similar" },
-  { to = "baxter-dury", type = "audience" },
-  { to = "cheveu", type = "audience" },
 ]

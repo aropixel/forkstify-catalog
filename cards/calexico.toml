@@ -5,20 +5,30 @@ spotify = "1OmdWpAh1pucAuZPzJaxIJ"
 begin = "1996"
 origin = "Tucson"
 
-tags = ["americana", "indie-rock", "folk-rock", "desert", "us", "90s"]
+tags = ["americana", "alternative-country", "indie-rock", "tex-mex", "us", "90s"]
 
 tops = [
   "Crystal Frontier",
-  "The Ballad of Cable Hogue",
-  "Falling from the Sky",
+  "Ballad of Cable Hogue",
+  "Not Even Stevie Nicks…",
+  "Black Heart",
+  "Quattro (World Drifts In)",
+  "Across the Wire",
+  "Güero Canelo",
   "Alone Again Or",
-  "Para",
+  "Two Silver Trees",
+  "Cumbia de Donde",
 ]
 
 links = [
   { to = "giant-sand", type = "member", note = "Burns et Convertino en étaient la section rythmique" },
   { to = "iron-and-wine", type = "collab", note = "l'album commun In the Reins (2005)" },
   { to = "wilco", type = "scene", note = "americana indé des années 90-2000" },
+  { to = "devotchka", type = "similar", proximity = 4, note = "Cinematic, brass-laden indie rock with mariachi and Eastern European touches." },
+  { to = "ennio-morricone", type = "influence", proximity = 4, note = "His spaghetti-western scores shape Calexico's trumpets and desert atmosphere." },
+  { to = "lambchop", type = "similar", proximity = 3, note = "Fellow alt-country outfit with a broad, orchestral palette from the same era." },
+  { to = "neko-case", type = "similar", proximity = 3, note = "Noir-tinged alt-country singer and frequent Calexico collaborator." },
+  { to = "willard-grant-conspiracy", type = "similar", proximity = 3, note = "Dusky Americana collective from the same circuit and labels." },
 ]
 
 description = """

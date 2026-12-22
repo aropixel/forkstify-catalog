@@ -5,7 +5,7 @@ spotify = "5t4UBB5q5z6mG6cMUPqW4m"
 begin = "1997"
 origin = "Bordeaux"
 
-tags = ["lo-fi", "pop", "rock", "fr", "90s"]
+tags = ["indie-rock", "indie-pop", "fr", "90s"]
 
 tops = [
   "Bad Actor",
@@ -17,8 +17,4 @@ tops = [
 
 links = [
   { to = "julien-pras", type = "member", note = "member (…–…)" },
-  { to = "laura-gibson", type = "audience" },
-  { to = "herman-dune", type = "audience" },
-  { to = "elvis-perkins-in-dearland", type = "audience" },
-  { to = "lou-barlow", type = "audience" },
 ]
