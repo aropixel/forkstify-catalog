@@ -5,19 +5,26 @@ spotify = "7w29UYBi0qsHi5RTcv3lmA"
 begin = "1965"
 origin = "Reykjavík"
 
-tags = ["experimental", "electronic", "art-pop", "trip-hop", "is"]
+tags = ["art-pop", "electronic", "experimental", "trip-hop", "is"]
 
 tops = [
-  "Berghain",
-  "It's Oh So Quiet",
-  "Bachelorette",
+  "Army of Me",
+  "Hyper‐Ballad",
   "Jóga",
-  "Venus As A Boy",
+  "Human Behaviour",
+  "Venus as a Boy",
+  "Bachelorette",
+  "All Is Full of Love",
+  "Pagan Poetry",
+  "It’s Oh So Quiet",
+  "Big Time Sensuality",
 ]
 
 links = [
-  { to = "archive", type = "similar" },
-  { to = "portishead", type = "similar" },
-  { to = "air", type = "audience" },
-  { to = "massive-attack", type = "similar" },
+  { to = "kate-bush", type = "influence", proximity = 4, note = "An earlier art-pop singer with the same theatrical, unusual voice and studio ambition." },
+  { to = "arca", type = "similar", proximity = 4, note = "Experimental electronic producer who co-produced Vulnicura and Utopia." },
+  { to = "fka-twigs", type = "influence", proximity = 4, note = "Avant-garde electronic pop that clearly owes a lot to Björk." },
+  { to = "fever-ray", type = "similar", proximity = 4, note = "Nordic electronic art pop that sounds strange and full of emotion." },
+  { to = "tricky", type = "scene", proximity = 3, note = "Was part of the same mid-90s British trip-hop circle as Post, and worked with her." },
+  { to = "sigur-ros", type = "scene", proximity = 3, note = "Reykjavík's other big export: atmospheric, avant-garde Icelandic music." },
 ]

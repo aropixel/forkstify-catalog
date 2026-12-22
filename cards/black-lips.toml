@@ -5,19 +5,26 @@ spotify = "35C0NSLogAwImm8HAMqEmG"
 begin = "1999"
 origin = "Atlanta"
 
-tags = ["garage-punk", "garage-rock", "us", "90s"]
+tags = ["garage-punk", "garage-rock-revival", "garage-rock", "psychedelic-rock", "us", "90s"]
 
 tops = [
-  "Gunnin'",
-  "The One",
-  "Modern Art",
   "Bad Kids",
+  "O Katrina!",
+  "Cold Hands",
+  "Veni Vidi Vici",
   "Family Tree",
+  "Dirty Hands",
+  "Drugs",
+  "Modern Art",
+  "Boys in the Wood",
+  "Raw Meat",
 ]
 
 links = [
-  { to = "the-brian-jonestown-massacre", type = "audience" },
-  { to = "the-dandy-warhols", type = "audience" },
-  { to = "idles", type = "audience" },
-  { to = "the-kills", type = "similar" },
+  { to = "the-king-khan-and-bbq-show", type = "similar", proximity = 4, note = "Rough garage punk with doo-wop influence and wild live shows, from the same circuit." },
+  { to = "jay-reatard", type = "scene", proximity = 4, note = "A leading figure of the same 2000s Southern garage-punk underground." },
+  { to = "ty-segall", type = "similar", proximity = 4, note = "Lo-fi garage and psych rock from the same revival." },
+  { to = "thee-oh-sees", type = "similar", proximity = 4, note = "High-energy garage psych from the same era." },
+  { to = "deerhunter", type = "scene", proximity = 3, note = "Fellow Atlanta band from the same 2000s scene." },
+  { to = "the-gories", type = "influence", proximity = 4, note = "Raw, primitive garage blues that shaped the Lips' sound." },
 ]
