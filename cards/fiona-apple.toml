@@ -5,19 +5,26 @@ spotify = "3g2kUQ6tHLLbmkV7T4GPtL"
 begin = "1977"
 origin = "Manhattan"
 
-tags = ["rock", "alternative-pop", "art-pop", "piano-rock", "us"]
+tags = ["singer-songwriter", "art-pop", "piano-rock", "baroque-pop", "us"]
 
 tops = [
   "Criminal",
-  "Paper Bag",
-  "I Want You To Love Me",
   "Shadowboxer",
-  "I Know",
+  "Fast as You Can",
+  "Paper Bag",
+  "Sleep to Dream",
+  "Never Is a Promise",
+  "Every Single Night",
+  "Extraordinary Machine",
+  "I Want You to Love Me",
+  "Shameika",
 ]
 
 links = [
-  { to = "mazzy-star", type = "audience" },
-  { to = "elliott-smith", type = "audience" },
-  { to = "radiohead", type = "audience" },
-  { to = "black-box-recorder", type = "audience" },
+  { to = "tori-amos", type = "similar", proximity = 5, note = "Intense, confessional singer-songwriting at the piano from the same era." },
+  { to = "kate-bush", type = "influence", proximity = 4, note = "Daring, theatrical art pop led by a singular female voice." },
+  { to = "pj-harvey", type = "similar", proximity = 4, note = "Raw, uncompromising female singer-songwriter of the 1990s onward." },
+  { to = "regina-spektor", type = "similar", proximity = 4, note = "Quirky, piano-led art pop songwriting." },
+  { to = "nina-simone", type = "influence", proximity = 3, note = "Jazz-inflected piano and a deep, smoky voice." },
+  { to = "aimee-mann", type = "scene", proximity = 3, note = "Part of the same Los Angeles Largo circle around Jon Brion." },
 ]

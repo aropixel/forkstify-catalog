@@ -5,19 +5,26 @@ spotify = "4Y7tXHSEejGu1vQ9bwDdXW"
 begin = "1963"
 origin = "Bromley"
 
-tags = ["big-beat", "electronic", "uk"]
+tags = ["big-beat", "breakbeat", "house", "electronic", "uk"]
 
 tops = [
-  "Right Here, Right Now (LP Version)",
-  "Praise You (Radio Edit)",
-  "Right Here, Right Now",
-  "Satisfaction Skank",
   "The Rockafeller Skank",
+  "Praise You",
+  "Right Here, Right Now",
+  "Weapon of Choice",
+  "Gangster Trippin",
+  "Going Out of My Head",
+  "Star 69",
+  "Sunset (Bird of Prey)",
+  "Wonderful Night",
+  "Everybody Needs a 303",
 ]
 
 links = [
-  { to = "the-chemical-brothers", type = "similar" },
-  { to = "the-prodigy", type = "similar" },
-  { to = "basement-jaxx", type = "similar" },
-  { to = "daft-punk", type = "similar" },
+  { to = "the-chemical-brothers", type = "similar", proximity = 5, note = "The other leading names of British big beat in the late 1990s." },
+  { to = "the-prodigy", type = "scene", proximity = 4, note = "British breakbeat-driven dance music that topped the charts in the same years." },
+  { to = "propellerheads", type = "similar", proximity = 4, note = "Big beat built on breakbeats and samples, from the same era." },
+  { to = "lo-fidelity-allstars", type = "scene", proximity = 4, note = "Big beat from Brighton's Skint Records scene." },
+  { to = "the-crystal-method", type = "similar", proximity = 4, note = "The American side of big beat." },
+  { to = "basement-jaxx", type = "similar", proximity = 3, note = "Playful, sample-heavy British dance music with a party feel." },
 ]
