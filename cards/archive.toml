@@ -5,19 +5,26 @@ spotify = "1Q776wzj2mrtXrNu3iH6nk"
 begin = "1994"
 origin = "London"
 
-tags = ["alternative-rock", "electronic", "trip-hop", "post-rock", "uk", "90s"]
+tags = ["trip-hop", "progressive-rock", "alternative-rock", "electronic", "uk", "90s"]
 
 tops = [
-  "Nothing Else",
-  "Look At Us",
-  "City Walls",
-  "So Far From Losing You",
-  "Headspace",
+  "Again",
+  "Fuck U",
+  "Bullets",
+  "Numb",
+  "You Make Me Feel",
+  "Londinium",
+  "Controlling Crowds",
+  "Lights",
+  "Pills",
+  "Kings of Speed",
 ]
 
 links = [
-  { to = "massive-attack", type = "similar" },
-  { to = "portishead", type = "similar" },
-  { to = "air", type = "audience" },
-  { to = "bjork", type = "similar" },
+  { to = "massive-attack", type = "similar", proximity = 4, note = "British trip hop, which Archive started out in with Londinium." },
+  { to = "portishead", type = "similar", proximity = 4, note = "Dark, cinematic British trip hop from the same mid-90s period." },
+  { to = "radiohead", type = "similar", proximity = 4, note = "Gloomy alternative rock that blends electronics with art rock." },
+  { to = "pink-floyd", type = "influence", proximity = 4, note = "Long, slowly building tracks shaped Archive's prog side." },
+  { to = "porcupine-tree", type = "similar", proximity = 3, note = "Modern British prog with a dark, atmospheric mood." },
+  { to = "anathema", type = "similar", proximity = 3, note = "Melancholy British atmospheric rock in the same vein as Archive." },
 ]

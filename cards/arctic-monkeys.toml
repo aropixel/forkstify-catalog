@@ -5,19 +5,26 @@ spotify = "7Ln80lUS6He07XvHI8qqHH"
 begin = "2002"
 origin = "High Green"
 
-tags = ["indie-rock", "alternative-rock", "garage-rock-revival", "post-punk-revival", "uk", "2000s"]
+tags = ["indie-rock", "garage-rock-revival", "post-punk-revival", "alternative-rock", "uk", "2000s"]
 
 tops = [
-  "505",
   "Do I Wanna Know?",
-  "No. 1 Party Anthem",
-  "Why'd You Only Call Me When You're High?",
+  "I Bet You Look Good on the Dancefloor",
   "R U Mine?",
+  "505",
+  "Why’d You Only Call Me When You’re High?",
+  "Fluorescent Adolescent",
+  "Mardy Bum",
+  "When the Sun Goes Down",
+  "Arabella",
+  "I Wanna Be Yours",
 ]
 
 links = [
-  { to = "the-strokes", type = "similar" },
-  { to = "interpol", type = "similar" },
-  { to = "kings-of-leon", type = "similar" },
-  { to = "the-black-keys", type = "audience" },
+  { to = "the-strokes", type = "influence", proximity = 4, note = "The garage rock revival band Arctic Monkeys grew up on." },
+  { to = "the-libertines", type = "influence", proximity = 4, note = "Ragged British guitar rock with sharp lyrics that came just before them." },
+  { to = "queens-of-the-stone-age", type = "influence", proximity = 4, note = "Josh Homme produced Humbug, and AM carries their heavy, desert-rock sound." },
+  { to = "franz-ferdinand", type = "scene", proximity = 3, note = "Part of the same 2000s UK indie rock boom." },
+  { to = "the-kooks", type = "scene", proximity = 3, note = "Mid-2000s British indie rock from the same wave." },
+  { to = "royal-blood", type = "similar", proximity = 3, note = "Heavy, riff-driven British rock close to the sound of AM." },
 ]
