@@ -5,19 +5,26 @@ spotify = "5INjqkS1o8h1imAzPqGZBb"
 begin = "1986"
 origin = "Sydney"
 
-tags = ["psychedelic-rock", "neo-psychedelia", "psychedelic-pop", "alternative-rock", "au"]
+tags = ["neo-psychedelia", "psychedelic-pop", "psychedelic-rock", "synth-pop", "au"]
 
 tops = [
-  "Dracula (with JENNIE)",
-  "Loser",
-  "Dracula",
+  "The Less I Know the Better",
   "Let It Happen",
-  "The Less I Know The Better",
+  "Feels Like We Only Go Backwards",
+  "Elephant",
+  "New Person, Same Old Mistakes",
+  "Eventually",
+  "Borderline",
+  "Solitude Is Bliss",
+  "Lost in Yesterday",
+  "Dracula",
 ]
 
 links = [
-  { to = "gorillaz", type = "similar" },
-  { to = "mac-demarco", type = "audience" },
-  { to = "dominic-fike", type = "audience" },
-  { to = "the-growlers", type = "similar" },
+  { to = "pond", type = "scene", proximity = 5, note = "A Perth psych band that shares members with Tame Impala and has a sister sound." },
+  { to = "mgmt", type = "similar", proximity = 4, note = "Synth-laced 2010s psychedelic pop." },
+  { to = "unknown-mortal-orchestra", type = "similar", proximity = 4, note = "Hazy, lo-fi modern psychedelia." },
+  { to = "the-flaming-lips", type = "influence", proximity = 4, note = "Their lush psychedelic pop was a model, and Dave Fridmann mixed Tame Impala's early records." },
+  { to = "melody-s-echo-chamber", type = "similar", proximity = 3, note = "Dreamy psych pop co-produced by Kevin Parker." },
+  { to = "the-beatles", type = "influence", proximity = 3, note = "Parker's vocals and melodies draw heavily on late-60s Lennon." },
 ]

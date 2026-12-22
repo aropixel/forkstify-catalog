@@ -6,19 +6,26 @@ begin = "1967"
 end = "1977"
 origin = "London"
 
-tags = ["glam-rock", "rock", "folk-rock", "psychedelic-pop", "uk", "60s"]
+tags = ["glam-rock", "psychedelic-folk", "boogie-rock", "rock-and-roll", "uk", "60s"]
 
 tops = [
   "Get It On",
-  "Cosmic Dancer",
-  "Bang A Gong (Get It On) (Electric Version)",
   "20th Century Boy",
-  "Hot Love (A Side)",
+  "Children of the Revolution",
+  "Ride a White Swan",
+  "Hot Love",
+  "Telegram Sam",
+  "Metal Guru",
+  "Jeepster",
+  "Cosmic Dancer",
+  "I Love to Boogie",
 ]
 
 links = [
-  { to = "the-rolling-stones", type = "similar" },
-  { to = "the-beatles", type = "similar" },
-  { to = "the-who", type = "similar" },
-  { to = "the-kinks", type = "similar" },
+  { to = "david-bowie", type = "scene", proximity = 5, note = "The other figurehead of early-70s British glam, and a friend and rival of Bolan." },
+  { to = "slade", type = "scene", proximity = 4, note = "Stomping British glam hitmakers from the same chart years." },
+  { to = "sweet", type = "scene", proximity = 4, note = "Glam rock singles band riding the same boom." },
+  { to = "roxy-music", type = "scene", proximity = 3, note = "Art-glam peers in early-70s London." },
+  { to = "mott-the-hoople", type = "scene", proximity = 3, note = "British glam rock of the same era." },
+  { to = "chuck-berry", type = "influence", proximity = 3, note = "Bolan's boogie riffs come straight from 50s rock and roll." },
 ]

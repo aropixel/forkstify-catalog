@@ -5,19 +5,24 @@ spotify = "3IWdvItNhmdo282Wwp0CwH"
 begin = "1996"
 origin = "Antwerp"
 
-tags = ["alternative-pop", "indie-rock", "pop", "singer-songwriter", "be"]
+tags = ["singer-songwriter", "art-rock", "indie-folk", "be"]
 
 tops = [
   "Habibi",
   "Indigo Night",
-  "Sunflower",
+  "Persephone",
+  "Tummy",
   "Cigar",
-  "Indigo Night (Live at Ancienne Belgique)",
+  "The First Disciple",
+  "Fascination",
+  "You Don’t Own Me",
+  "Babylon",
+  "Sun May Shine",
 ]
 
 links = [
-  { to = "patrick-watson", type = "similar" },
-  { to = "soko", type = "audience" },
-  { to = "sufjan-stevens", type = "audience" },
-  { to = "black-sea-dahu", type = "audience" },
+  { to = "jeff-buckley", type = "similar", proximity = 4, note = "A soaring falsetto over brooding, spare guitar." },
+  { to = "radiohead", type = "influence", proximity = 3, note = "Their melancholy art rock is a clear model, and Colin Greenwood played on Amir." },
+  { to = "hozier", type = "similar", proximity = 3, note = "Dark, soulful songwriting by a singer-songwriter of the same generation." },
+  { to = "leonard-cohen", type = "influence", proximity = 3, note = "Solemn, poetic songcraft Tamino draws on." },
 ]
