@@ -5,19 +5,26 @@ spotify = "3XHO7cRUPCLOr6jwp8vsx5"
 begin = "2007"
 origin = "Leeds"
 
-tags = ["indie-rock", "indie-pop", "alternative-rock", "art-pop", "uk", "2000s"]
+tags = ["indie-rock", "art-rock", "indietronica", "alternative-rock", "uk", "2000s"]
 
 tops = [
   "Breezeblocks",
-  "Left Hand Free (Extended Version)",
-  "Taro",
+  "Tessellate",
   "Matilda",
+  "Fitzpleasure",
+  "Left Hand Free",
+  "Every Other Freckle",
+  "Hunger of the Pine",
   "Something Good",
+  "In Cold Blood",
+  "3WW",
 ]
 
 links = [
-  { to = "foals", type = "similar" },
-  { to = "the-xx", type = "similar" },
-  { to = "beirut", type = "similar" },
-  { to = "grizzly-bear", type = "similar" },
+  { to = "glass-animals", type = "similar", proximity = 4, note = "Quirky, beat-driven British art pop from the same early-2010s wave." },
+  { to = "django-django", type = "similar", proximity = 4, note = "Art-school British indie with folk harmonies and electronic textures." },
+  { to = "wild-beasts", type = "similar", proximity = 3, note = "Mannered northern English art rock with unusual vocals." },
+  { to = "radiohead", type = "influence", proximity = 3, note = "A template for indie rock layered with electronics." },
+  { to = "bombay-bicycle-club", type = "scene", proximity = 3, note = "Inventive British indie from the same era and festivals." },
+  { to = "foals", type = "scene", proximity = 3, note = "Intricate British indie rock of the same generation." },
 ]

@@ -5,14 +5,19 @@ spotify = "1P6U1dCeHxPui5pIrGmndZ"
 begin = "1995"
 origin = "Versailles"
 
-tags = ["electronique", "downtempo", "french-touch", "fr", "90s"]
+tags = ["downtempo", "ambient-pop", "space-age-pop", "electronica", "fr", "90s"]
 
 tops = [
   "Sexy Boy",
-  "La Femme d'argent",
-  "Cherry Blossom Girl",
+  "La Femme d’argent",
+  "Kelly, Watch the Stars!",
   "Playground Love",
   "All I Need",
+  "Cherry Blossom Girl",
+  "Surfing on a Rocket",
+  "Remember",
+  "Le soleil est près de moi",
+  "How Does It Make You Feel?",
 ]
 
 doors = [
@@ -20,9 +25,13 @@ doors = [
 ]
 
 links = [
-  { to = "daft-punk", type = "scene", note = "l'autre pôle de la french touch" },
-  { to = "phoenix", type = "scene", note = "la connexion versaillaise" },
-  { to = "sebastien-tellier", type = "similar", note = "signé sur leur label Record Makers" },
+  { to = "daft-punk", type = "scene", proximity = 4, note = "Leading acts of the late-1990s French Touch wave from Versailles and Paris." },
+  { to = "sebastien-tellier", type = "similar", proximity = 4, note = "Retro synthesizers and dreamy French pop, released on Air's label Record Makers." },
+  { to = "phoenix", type = "scene", proximity = 4, note = "Versailles friends and collaborators from the same scene." },
+  { to = "zero-7", type = "similar", proximity = 4, note = "Lush, retro-tinged downtempo pop." },
+  { to = "royksopp", type = "similar", proximity = 3, note = "Melodic, warm electronic pop with a vintage synth sound." },
+  { to = "jean-jacques-perrey", type = "influence", proximity = 3, note = "Moog-era space age pop that shaped Air's sound." },
+  { to = "serge-gainsbourg", type = "influence", proximity = 3, note = "His 1960s–70s orchestral pop is a clear touchstone for Air." },
 ]
 
 description = """

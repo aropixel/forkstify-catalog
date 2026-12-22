@@ -5,16 +5,26 @@ spotify = "4ddg7PH5OuSossiSBWgueu"
 begin = "1968"
 origin = "Marseille"
 
-tags = ["hip-hop", "fr"]
+tags = ["hip-hop", "conscious-hip-hop", "boom-bap", "fr"]
 
 tops = [
-  "Je suis Marseille",
-  "Marche",
-  "L'Univers Ne Nous Voit Pas Danser",
   "Bad Boys de Marseille",
-  "Le retour du shit squad (feat. Le 3ème Oeil, Faf Larage, K-Rhyme Le Roi, Freeman & Akhenaton)",
+  "J’ai pas de face",
+  "L’Americano",
+  "Une journée chez le diable",
+  "Mon texte, le savon",
+  "La Face B",
+  "Au fin fond d’une contrée…",
+  "Mes soleils et mes lunes",
+  "Une autre dimension",
+  "Street Football",
 ]
 
 links = [
   { to = "iam", type = "member" },
+  { to = "shurik-n", type = "scene", proximity = 5, note = "His fellow IAM MC from Marseille, with a parallel solo career." },
+  { to = "fonky-family", type = "scene", proximity = 4, note = "Marseille rap crew from the same era, mentored by IAM." },
+  { to = "supreme-ntm", type = "scene", proximity = 4, note = "Paris counterpart in the founding generation of 1990s French rap." },
+  { to = "oxmo-puccino", type = "similar", proximity = 3, note = "Literary, storytelling French rap from the same period." },
+  { to = "kery-james", type = "similar", proximity = 3, note = "Socially conscious French rap with a serious tone." },
 ]

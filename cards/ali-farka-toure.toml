@@ -6,17 +6,27 @@ begin = "1939"
 end = "2006"
 origin = "Tombouctou"
 
-tags = ["african-blues", "blues", "desert-blues", "ml"]
+tags = ["desert-blues", "african-blues", "ml"]
 
 tops = [
-  "Ruby",
   "Diaraby",
+  "Ai Du",
   "Savane",
-  "Sabu Yerkoy",
-  "Ai Ga Bani",
+  "Soukora",
+  "Lasidan",
+  "Gomni",
+  "Amandrai",
+  "Bonde",
+  "Cousins",
+  "Hawa Dolo",
 ]
 
 links = [
-  { to = "toumani-diabate", type = "audience" },
-  { to = "tinariwen", type = "similar" },
+  { to = "boubacar-traore", type = "similar", proximity = 5, note = "A Malian guitarist-singer playing the same spare, bluesy acoustic music." },
+  { to = "toumani-diabate", type = "similar", proximity = 4, note = "Malian kora master and his partner on In the Heart of the Moon and Ali and Toumani." },
+  { to = "afel-bocoum", type = "scene", proximity = 4, note = "His Niafunké protégé, who plays the same Songhai river blues." },
+  { to = "tinariwen", type = "similar", proximity = 4, note = "Tuareg guitar bands from northern Mali carrying the desert blues further." },
+  { to = "ry-cooder", type = "similar", proximity = 4, note = "His partner on Talking Timbuktu, joining American blues to Malian guitar." },
+  { to = "john-lee-hooker", type = "influence", proximity = 3, note = "Ali Farka heard Hooker's droning blues as kin to the music of Mali." },
+  { to = "bassekou-kouyate", type = "scene", proximity = 3, note = "Malian ngoni player who played on Savane." },
 ]

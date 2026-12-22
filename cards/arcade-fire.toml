@@ -5,19 +5,27 @@ spotify = "3kjuyTCjPG1WMFCiyc5IuB"
 begin = "2001"
 origin = "Montréal"
 
-tags = ["indie-rock", "chamber-pop", "indie-pop", "alternative-rock", "ca", "2000s"]
+tags = ["indie-rock", "baroque-pop", "art-rock", "chamber-pop", "ca", "2000s"]
 
 tops = [
-  "The Suburbs",
-  "Rebellion (Lies)",
   "Wake Up",
-  "My Body Is a Cage",
+  "Rebellion (Lies)",
+  "Neighborhood #1 (Tunnels)",
+  "No Cars Go",
+  "The Suburbs",
   "Ready to Start",
+  "Sprawl II (Mountains Beyond Mountains)",
+  "Reflektor",
+  "Neighborhood #3 (Power Out)",
+  "Everything Now",
 ]
 
 links = [
-  { to = "foals", type = "similar" },
-  { to = "vampire-weekend", type = "similar" },
-  { to = "the-kills", type = "similar" },
-  { to = "the-dandy-warhols", type = "similar" },
+  { to = "the-national", type = "similar", proximity = 4, note = "Grand, emotional 2000s indie rock that grew into arena-sized records." },
+  { to = "broken-social-scene", type = "scene", proximity = 4, note = "A large Canadian indie collective from the same 2000s wave." },
+  { to = "wolf-parade", type = "scene", proximity = 4, note = "Part of the same Montréal indie boom in the mid-2000s." },
+  { to = "neutral-milk-hotel", type = "influence", proximity = 4, note = "Ragged, brass-heavy indie folk that shaped Funeral's sound." },
+  { to = "talking-heads", type = "influence", proximity = 4, note = "Art-rock dance grooves that echo through Reflektor and Everything Now." },
+  { to = "bruce-springsteen", type = "influence", proximity = 3, note = "Big, anthemic rock that inspired Neon Bible." },
+  { to = "beirut", type = "similar", proximity = 3, note = "Brass-and-strings indie with a folk feel from the same era." },
 ]

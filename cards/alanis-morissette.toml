@@ -5,19 +5,26 @@ spotify = "6ogn9necmbUdCppmNnGOdi"
 begin = "1974"
 origin = "Ottawa"
 
-tags = ["alternative-rock", "post-grunge", "pop-rock", "singer-songwriter", "ca"]
+tags = ["alternative-rock", "pop-rock", "singer-songwriter", "alternative-pop", "ca"]
 
 tops = [
+  "You Oughta Know",
   "Ironic",
   "Hand in My Pocket",
-  "Thank You",
-  "You Oughta Know",
-  "Reasons I Drink",
+  "Head Over Feet",
+  "You Learn",
+  "All I Really Want",
+  "Thank U",
+  "Uninvited",
+  "Hands Clean",
+  "Everything",
 ]
 
 links = [
-  { to = "the-cranberries", type = "similar" },
-  { to = "u2", type = "similar" },
-  { to = "sheryl-crow", type = "similar" },
-  { to = "keane", type = "audience" },
+  { to = "fiona-apple", type = "similar", proximity = 4, note = "Raw, confessional 1990s female singer-songwriter with an alternative edge." },
+  { to = "sheryl-crow", type = "similar", proximity = 4, note = "Mid-90s rock songwriter heard on the same radio stations." },
+  { to = "meredith-brooks", type = "similar", proximity = 4, note = "Angsty late-90s female alt-pop-rock in the vein of Jagged Little Pill." },
+  { to = "liz-phair", type = "similar", proximity = 3, note = "Blunt, confessional female alternative rock from the 1990s." },
+  { to = "jewel", type = "scene", proximity = 3, note = "Part of the mid-90s wave of women singer-songwriters." },
+  { to = "avril-lavigne", type = "influence", proximity = 3, note = "Canadian pop rock singer shaped by Alanis's breakthrough." },
 ]

@@ -5,20 +5,26 @@ spotify = "3QVolfxko2UyCOtexhVTli"
 begin = "1995"
 origin = "Linkebeek"
 
-tags = ["pop", "r-and-b", "soul", "be"]
+tags = ["electropop", "pop", "chanson-francaise", "dance-pop", "be"]
 
 tops = [
-  "Une seule vie",
-  "What You Want",
-  "Nightcall",
-  "Dis-le",
+  "Balance ton quoi",
+  "Tout oublier",
+  "La Thune",
+  "Je veux tes yeux",
+  "Bruxelles je t’aime",
+  "Fever",
+  "Ta reine",
   "Flemme",
+  "La Loi de Murphy",
+  "Démons",
 ]
 
 links = [
   { to = "romeo-elvis", type = "family" },
-  { to = "eddy-de-pretto", type = "audience" },
-  { to = "stromae", type = "audience" },
-  { to = "therapie-taxi", type = "similar" },
-  { to = "bigflo-and-oli", type = "audience" },
+  { to = "stromae", type = "similar", proximity = 4, note = "A Belgian French-language pop star mixing danceable beats with sharp, ironic lyrics." },
+  { to = "clara-luciani", type = "scene", proximity = 4, note = "A leading voice of the same late-2010s French pop wave." },
+  { to = "christine-and-the-queens", type = "similar", proximity = 4, note = "French-language synth-pop with personal and gender-themed lyrics." },
+  { to = "juliette-armanet", type = "scene", proximity = 3, note = "A piano-driven French pop singer from the same years." },
+  { to = "lomepal", type = "scene", proximity = 3, note = "A French-language star of the same generation, between rap and pop." },
 ]

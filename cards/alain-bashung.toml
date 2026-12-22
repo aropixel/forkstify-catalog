@@ -6,19 +6,27 @@ begin = "1947"
 end = "2009"
 origin = "Paris"
 
-tags = ["pop", "pop-rock", "rock", "alternative-rock", "fr"]
+tags = ["chanson-francaise", "rock", "art-rock", "new-wave", "fr"]
 
 tops = [
-  "La nuit je mens",
-  "Vertige de l'amour",
+  "Gaby Oh ! Gaby",
+  "Vertige de l’amour",
   "Osez Joséphine",
-  "Immortels",
+  "Madame rêve",
+  "Ma petite entreprise",
+  "La nuit je mens",
   "Résidents de la République",
+  "Comme un légo",
+  "Volutes",
+  "Aucun express",
 ]
 
 links = [
-  { to = "etienne-daho", type = "similar" },
-  { to = "arno", type = "similar" },
-  { to = "serge-gainsbourg", type = "similar" },
-  { to = "les-rita-mitsouko", type = "similar" },
+  { to = "serge-gainsbourg", type = "influence", proximity = 5, note = "Bashung's main model for spoken, wordplay-heavy French rock; he later recorded Gainsbourg's L'Homme à tête de chou." },
+  { to = "christophe", type = "similar", proximity = 4, note = "A fellow 1960s pop idol who turned into a hushed, experimental French songwriter." },
+  { to = "jacques-higelin", type = "scene", proximity = 4, note = "Belongs with Bashung among the poetic French rock singers of the 1970s and 80s." },
+  { to = "noir-desir", type = "similar", proximity = 4, note = "Dark, literary French rock; Bertrand Cantat looked up to Bashung." },
+  { to = "hubert-felix-thiefaine", type = "similar", proximity = 4, note = "Surreal French lyrics over rock, coming out of the same generation." },
+  { to = "jean-louis-murat", type = "similar", proximity = 3, note = "Moody, refined French rock songwriting in the same vein as late Bashung." },
+  { to = "dominique-a", type = "influence", proximity = 3, note = "His spare nouvelle chanson draws on Bashung's later albums." },
 ]

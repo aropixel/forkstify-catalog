@@ -5,19 +5,24 @@ spotify = "1fd3fmwlhrDl2U5wbbPQYN"
 begin = "1992"
 origin = "Bruxelles-Ville / Stad Brussel"
 
-tags = ["dubstep", "electro", "electro-house", "house", "ca"]
+tags = ["dubstep", "trap-edm", "midtempo-bass", "electronic", "ca"]
 
 tops = [
   "Majesty",
-  "Rome Is Burning",
-  "RIP",
   "Lacrimosa",
-  "LABORATORES",
+  "Distance",
+  "Uebok (Gotta Run)",
+  "I'm a Dragon",
+  "No Twerk",
+  "Time Warp",
+  "Dies Irae",
+  "Never Change",
+  "Insane",
 ]
 
 links = [
-  { to = "rl-grime", type = "audience" },
-  { to = "flux-pavilion", type = "audience" },
-  { to = "black-tiger-sex-machine", type = "audience" },
-  { to = "wasiu", type = "audience" },
+  { to = "black-tiger-sex-machine", type = "scene", proximity = 4, note = "Montreal bass music act from the same Kannibalen Records crew." },
+  { to = "dabin", type = "scene", proximity = 3, note = "A Canadian bass producer from the same Kannibalen circle." },
+  { to = "excision", type = "similar", proximity = 3, note = "Heavy, cinematic dubstep in the same register." },
+  { to = "two-steps-from-hell", type = "similar", proximity = 3, note = "Epic orchestral music like the symphonic side of his bass tracks." },
 ]

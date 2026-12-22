@@ -5,16 +5,24 @@ spotify = "2InNZR52CaeutuA8BjbfSh"
 begin = "1986"
 origin = "Torino"
 
-tags = ["experimental", "it"]
+tags = ["canzone-d-autore", "psychedelic-pop", "chamber-pop", "art-pop", "it"]
 
 tops = [
-  "Immensità",
-  "Quando",
-  "Ricordo tattile",
+  "Immensità (Suite) [Il sogno, la realtà, lo spazio, il tempo]",
+  "Vieni a salvarmi",
+  "Uomo donna",
+  "Sogno l’amore",
+  "La guerra dei baci",
+  "Fiore mio",
+  "Dal Giorno In Cui Sei Nato Tu",
   "Vivo",
-  "La Notte",
+  "I Nostri Giorni",
+  "Una lunghissima ombra",
 ]
 
 links = [
-  { to = "vinicio-capossela", type = "audience" },
+  { to = "lucio-battisti", type = "influence", proximity = 4, note = "His orchestral, melancholy pop comes straight from the Battisti–Mogol tradition." },
+  { to = "franco-battiato", type = "influence", proximity = 3, note = "A visionary Italian songwriter mixing pop and orchestral psychedelia." },
+  { to = "calcutta", type = "scene", proximity = 3, note = "A fellow figure of the 2010s Italian indie songwriting revival." },
+  { to = "iosonouncane", type = "scene", proximity = 3, note = "Another ambitious Italian indie songwriter with lush, psychedelic arrangements." },
 ]

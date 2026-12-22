@@ -5,17 +5,24 @@ spotify = "6fWVd57NKTalqvmjRd2t8Z"
 begin = "2000"
 origin = "San Francisco"
 
-tags = ["hip-hop", "pop-rap", "cloud-rap", "lo-fi-hip-hop", "us"]
+tags = ["pop-rap", "emo-rap", "pop-rock", "us"]
 
 tops = [
-  "Mood (feat. iann dior)",
+  "Mood",
   "VALENTINO",
   "CITY OF ANGELS",
-  "Mood (Remix)",
-  "My City",
+  "Coco",
+  "3, 2, 1",
+  "A LOT TO LOSE",
+  "Prada",
+  "Unbelievable",
+  "Good Intentions",
 ]
 
 links = [
-  { to = "iann-dior", type = "similar" },
-  { to = "nle-choppa", type = "similar" },
+  { to = "iann-dior", type = "similar", proximity = 5, note = "His partner on 'Mood', making the same guitar-led pop rap." },
+  { to = "jack-harlow", type = "similar", proximity = 4, note = "Same generation of melodic, radio-friendly rappers." },
+  { to = "lil-mosey", type = "similar", proximity = 4, note = "Light, catchy melodic rap from the same years." },
+  { to = "machine-gun-kelly", type = "similar", proximity = 3, note = "Shares the turn to pop punk and guitar-driven rap." },
+  { to = "juice-wrld", type = "influence", proximity = 3, note = "Emo rap melodies that shaped his sound." },
 ]

@@ -5,19 +5,27 @@ spotify = "3dkbV4qihUeMsqN4vBGg93"
 begin = "1946"
 origin = "Forrest City"
 
-tags = ["soul", "smooth-soul", "gospel", "southern-soul", "us"]
+tags = ["southern-soul", "soul", "r-and-b", "gospel", "us"]
 
 tops = [
-  "Let's Stay Together",
-  "Love and Happiness",
+  "Let’s Stay Together",
   "Tired of Being Alone",
-  "How Can You Mend a Broken Heart",
-  "Lets Stay Together",
+  "Love and Happiness",
+  "I’m Still in Love With You",
+  "Take Me to the River",
+  "Call Me (Come Back Home)",
+  "Here I Am (Come and Take Me)",
+  "Simply Beautiful",
+  "Sha-la-la (Make Me Happy)",
+  "How Can You Mend a Broken Heart?",
 ]
 
 links = [
-  { to = "marvin-gaye", type = "similar" },
-  { to = "donny-hathaway", type = "audience" },
-  { to = "aretha-franklin", type = "similar" },
-  { to = "bobby-womack", type = "audience" },
+  { to = "ann-peebles", type = "scene", proximity = 5, note = "Hi Records labelmate in Memphis, recorded with the same Willie Mitchell house band." },
+  { to = "syl-johnson", type = "scene", proximity = 4, note = "Another 1970s Hi Records soul singer." },
+  { to = "o-v-wright", type = "scene", proximity = 4, note = "Memphis soul singer produced by Willie Mitchell at Hi." },
+  { to = "otis-clay", type = "scene", proximity = 4, note = "Gospel-rooted Hi Records soul singer." },
+  { to = "sam-cooke", type = "influence", proximity = 4, note = "The gospel-to-soul crooner who shaped Green's vocal style." },
+  { to = "otis-redding", type = "similar", proximity = 3, note = "Leading voice of southern soul." },
+  { to = "bobby-womack", type = "similar", proximity = 3, note = "Gritty, gospel-inflected 1970s soul." },
 ]

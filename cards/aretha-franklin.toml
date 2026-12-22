@@ -6,19 +6,27 @@ begin = "1942"
 end = "2018"
 origin = "Memphis"
 
-tags = ["soul", "gospel", "deep-soul", "southern-soul", "us"]
+tags = ["soul", "gospel", "r-and-b", "deep-soul", "us"]
 
 tops = [
   "Respect",
-  "I Say a Little Prayer",
-  "Think",
   "(You Make Me Feel Like) A Natural Woman",
-  "(You Make Me Feel Like) a Natural Woman [with the Royal Philharmonic Orchestra]",
+  "Think",
+  "Chain of Fools",
+  "I Say a Little Prayer",
+  "I Never Loved a Man the Way I Love You",
+  "Ain’t No Way",
+  "Do Right Woman – Do Right Man",
+  "Rock Steady",
+  "Spirit in the Dark",
 ]
 
 links = [
-  { to = "james-brown", type = "audience" },
-  { to = "etta-james", type = "audience" },
-  { to = "marvin-gaye", type = "similar" },
-  { to = "otis-redding", type = "similar" },
+  { to = "otis-redding", type = "scene", proximity = 4, note = "A leading Southern soul singer of the late 1960s who wrote \"Respect\"." },
+  { to = "ray-charles", type = "influence", proximity = 4, note = "Mixed gospel and R&B into soul, which Aretha carried on." },
+  { to = "etta-james", type = "similar", proximity = 4, note = "A powerful soul and R&B voice from the same era." },
+  { to = "sam-cooke", type = "influence", proximity = 4, note = "A gospel singer turned soul star who was an early hero of Aretha's." },
+  { to = "gladys-knight", type = "similar", proximity = 3, note = "Classic 1960s–70s soul sung with gospel power." },
+  { to = "mavis-staples", type = "similar", proximity = 3, note = "A gospel-rooted soul voice from the same generation." },
+  { to = "whitney-houston", type = "influence", proximity = 3, note = "A soul and pop diva shaped by Aretha, who was her godmother." },
 ]
