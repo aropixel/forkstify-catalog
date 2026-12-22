@@ -6,20 +6,26 @@ begin = "1938"
 end = "1988"
 origin = "Köln"
 
-tags = ["avant-folk", "avant-garde", "chamber-folk", "rock", "de"]
+tags = ["art-rock", "chamber-folk", "avant-folk", "dark-wave", "de"]
 
 tops = [
-  "Sunday Morning",
   "Femme Fatale",
-  "Venus In Furs",
-  "Heroin",
+  "I’ll Be Your Mirror",
+  "All Tomorrow’s Parties",
   "These Days",
+  "Chelsea Girls",
+  "Janitor of Lunacy",
+  "Frozen Warnings",
+  "My Heart Is Empty",
+  "The End",
+  "I'll Keep It With Mine",
 ]
 
 links = [
   { to = "the-velvet-underground", type = "member", note = "member (1967–1967)" },
-  { to = "tim-buckley", type = "audience" },
-  { to = "nick-drake", type = "audience" },
-  { to = "patti-smith", type = "similar" },
-  { to = "john-cale", type = "audience" },
+  { to = "john-cale", type = "similar", proximity = 5, note = "He arranged and produced her stark harmonium albums and shares their drone-heavy avant-garde sound." },
+  { to = "lou-reed", type = "scene", proximity = 4, note = "He wrote her best-known songs and came out of the same Factory circle." },
+  { to = "siouxsie-and-the-banshees", type = "influence", proximity = 4, note = "Her somber, icy voice and The Marble Index fed straight into goth and post-punk." },
+  { to = "diamanda-galas", type = "similar", proximity = 3, note = "Dark, austere, ritualistic vocal music on the edges of rock." },
+  { to = "dead-can-dance", type = "influence", proximity = 3, note = "Their solemn, droning, quasi-medieval gothic sound echoes her harmonium records." },
 ]

@@ -6,14 +6,19 @@ begin = "1980"
 end = "2010-11-30"
 origin = "Bordeaux"
 
-tags = ["rock-francais", "rock-alternatif", "fr", "90s"]
+tags = ["alternative-rock", "post-punk", "rock", "fr", "90s"]
 
 tops = [
-  "Le Vent nous portera",
-  "Un jour en France",
-  "L'Homme pressé",
-  "Tostaky",
+  "Le vent nous portera",
   "Aux sombres héros de l'amer",
+  "Tostaky",
+  "L'homme pressé",
+  "Un jour en France",
+  "Lost",
+  "Les Écorchés",
+  "Comme elle vient",
+  "À l’envers à l’endroit",
+  "Marlène",
 ]
 
 doors = [
@@ -23,7 +28,12 @@ doors = [
 links = [
   { to = "tetes-raides", type = "scene", note = "scène rock alternative française" },
   { to = "mano-negra", type = "scene", note = "l'autre incendie du rock français" },
-  { to = "gun-club", type = "influence", note = "le rock américain hanté des débuts" },
+  { to = "gun-club", type = "influence", proximity = 4, note = "Jeffrey Lee Pierce's dark, punk-blues rock shaped them, as \"Song For JLP\" makes clear." },
+  { to = "eiffel", type = "similar", proximity = 4, note = "French-language alternative rock that grew directly out of Noir Désir's sound." },
+  { to = "louise-attaque", type = "scene", proximity = 3, note = "A major French rock band of the 1990s, from the same scene." },
+  { to = "saez", type = "similar", proximity = 3, note = "Intense, politically charged French rock with a raw singer." },
+  { to = "telephone", type = "influence", proximity = 3, note = "The French rock band that set the template before them." },
+  { to = "detroit", type = "similar", proximity = 4, note = "Bertrand Cantat's later duo, carrying on Noir Désir's dark rock." },
 ]
 
 description = """
