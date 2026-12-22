@@ -6,7 +6,7 @@ begin = "1990"
 end = "1996"
 origin = "Paris"
 
-tags = ["punk", "punk-rock", "rock", "street-punk", "fr", "90s"]
+tags = ["punk-rock", "street-punk", "ska-punk", "fr", "90s"]
 
 tops = [
   "Vent d'est",
@@ -17,8 +17,7 @@ tops = [
 ]
 
 links = [
-  { to = "les-rats", type = "audience" },
-  { to = "parabellum", type = "similar" },
-  { to = "les-sheriff", type = "similar" },
-  { to = "berurier-noir", type = "similar" },
+  { to = "berurier-noir", type = "similar", proximity = 5, note = "François Guillemot sang in both: Molodoï is the band that followed the Bérurier Noir split." },
+  { to = "parabellum", type = "scene", proximity = 3, note = "The French alternative punk scene of the 1980s and early 1990s." },
+  { to = "les-sheriff", type = "scene", proximity = 3, note = "French punk of the same years, fast and sung in French." },
 ]
