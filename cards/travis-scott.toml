@@ -5,19 +5,27 @@ spotify = "0Y5tJX1MQlPlqiwlOH1tJY"
 begin = "1991"
 origin = "Houston"
 
-tags = ["hip-hop", "trap", "southern-hip-hop", "experimental-hip-hop", "us"]
+tags = ["trap", "southern-hip-hop", "hip-hop", "cloud-rap", "us"]
 
 tops = [
-  "goosebumps",
-  "FE!N (feat. Playboi Carti)",
   "SICKO MODE",
+  "goosebumps",
+  "Antidote",
+  "BUTTERFLY EFFECT",
   "HIGHEST IN THE ROOM",
-  "MY EYES",
+  "STARGAZING",
+  "FE!N",
+  "90210",
+  "Pick Up the Phone",
+  "3500",
 ]
 
 links = [
-  { to = "drake", type = "similar" },
-  { to = "future", type = "audience" },
-  { to = "young-thug", type = "audience" },
-  { to = "offset", type = "audience" },
+  { to = "kid-cudi", type = "influence", proximity = 5, note = "His self-declared main influence: moody, psychedelic hip hop with melodic hooks." },
+  { to = "kanye-west", type = "influence", proximity = 4, note = "Early mentor and producer whose maximalist sound shaped Rodeo." },
+  { to = "don-toliver", type = "similar", proximity = 5, note = "Houston protégé on Cactus Jack with the same Auto-Tuned psychedelic trap." },
+  { to = "playboi-carti", type = "similar", proximity = 4, note = "A fellow star of atmospheric, rage-leaning trap who often features with him." },
+  { to = "future", type = "similar", proximity = 4, note = "Dark, Auto-Tuned trap of the same kind." },
+  { to = "young-thug", type = "similar", proximity = 4, note = "A melodic, experimental trap peer who often collaborates with him." },
+  { to = "quavo", type = "similar", proximity = 3, note = "Trap peer who shared the Huncho Jack album with him." },
 ]

@@ -5,7 +5,7 @@ spotify = "6hhA8TKRNryM8FNzqCqdDO"
 begin = "1968"
 origin = "Bristol"
 
-tags = ["trip-hop", "hip-hop", "electronic", "uk"]
+tags = ["trip-hop", "alternative-hip-hop", "experimental-hip-hop", "uk"]
 
 tops = [
   "Hell Is Round The Corner",
@@ -17,8 +17,8 @@ tops = [
 
 links = [
   { to = "massive-attack", type = "member", note = "member (1988–1995)" },
-  { to = "martina-topley-bird", type = "audience" },
-  { to = "archive", type = "similar" },
-  { to = "nearly-god", type = "audience" },
-  { to = "lonely-guest", type = "audience" },
+  { to = "portishead", type = "scene", proximity = 5, note = "Bristol trip hop of the same mid-90s moment." },
+  { to = "smith-and-mighty", type = "scene", proximity = 4, note = "Bristol sound-system pioneers behind the city's trip hop scene." },
+  { to = "dj-shadow", type = "similar", proximity = 3, note = "Dark, sample-based downtempo hip hop of the same era." },
+  { to = "martina-topley-bird", type = "similar", proximity = 3, note = "Her solo work carries on the hushed, smoky trip hop she sang on Maxinquaye." },
 ]
