@@ -5,19 +5,26 @@ spotify = "0p5axeJsbtTCXBrRVoKjwu"
 begin = "2008"
 origin = "Brooklyn"
 
-tags = ["indie-pop", "indie-rock", "surf-rock", "alternative-rock", "us", "2000s"]
+tags = ["indie-pop", "jangle-pop", "post-punk-revival", "synth-pop", "us", "2000s"]
 
 tops = [
+  "Let’s Go Surfing",
   "Money",
-  "Lets Go Surfing",
-  "Isolation",
-  "I Don't Know How To Love",
+  "Forever and Ever Amen",
+  "Best Friend",
+  "Down by the Water",
+  "Me and the Moon",
   "Days",
+  "Book of Stories",
+  "Magic Mountain",
+  "Body Chemistry",
 ]
 
 links = [
-  { to = "surf-curse", type = "audience" },
-  { to = "mgmt", type = "similar" },
-  { to = "the-growlers", type = "similar" },
-  { to = "cage-the-elephant", type = "audience" },
+  { to = "beach-fossils", type = "scene", proximity = 4, note = "Brooklyn jangly indie pop from the same late-2000s wave." },
+  { to = "wild-nothing", type = "similar", proximity = 4, note = "Dreamy, 80s-inspired American indie pop." },
+  { to = "craft-spells", type = "similar", proximity = 4, note = "Reverb-heavy jangle with a nod to 80s British indie." },
+  { to = "the-smiths", type = "influence", proximity = 3, note = "Jangly guitars and wistful vocals that the band openly draws on." },
+  { to = "orange-juice", type = "influence", proximity = 3, note = "Their bright, twangy indie pop is a model for the Drums' sound." },
+  { to = "surfer-blood", type = "scene", proximity = 3, note = "Surf-tinged US indie that broke out alongside them around 2010." },
 ]

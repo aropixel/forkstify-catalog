@@ -6,19 +6,24 @@ begin = "2005"
 end = "2021"
 origin = "Paris"
 
-tags = ["folk-rock", "indie-pop", "indie-rock", "fr", "2000s"]
+tags = ["indie-pop", "indie-folk", "art-pop", "electropop", "fr", "2000s"]
 
 tops = [
-  "Despair, Hangover & Ecstasy",
   "On My Shoulders",
+  "At Last!",
+  "Too Insistent",
+  "Slippery Slope",
+  "Despair, Hangover & Ecstasy",
   "Keep Your Lips Sealed",
   "Trustful Hands",
-  "Sparks",
+  "Stay (Just a Little Bit More)",
+  "Dust It Off",
+  "Miracles (Back in Time)",
 ]
 
 links = [
-  { to = "baxter-dury", type = "similar" },
-  { to = "girls-in-hawaii", type = "similar" },
-  { to = "jeanne-added", type = "audience" },
-  { to = "beirut", type = "similar" },
+  { to = "lykke-li", type = "similar", proximity = 3, note = "Quirky Nordic-tinged indie pop with a distinctive female voice." },
+  { to = "cocorosie", type = "similar", proximity = 3, note = "Playful, offbeat folk-pop that mixes childlike and dark tones." },
+  { to = "moriarty", type = "scene", proximity = 3, note = "Paris bands singing in English that broke through in the late 2000s." },
+  { to = "fever-ray", type = "similar", proximity = 3, note = "Dark, ritualistic electropop, close to the sound of Shake Shook Shaken." },
 ]
