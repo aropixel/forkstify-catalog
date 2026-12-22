@@ -5,19 +5,26 @@ spotify = "74ASZWbe4lXaubB36ztrGX"
 begin = "1941"
 origin = "Duluth"
 
-tags = ["folk-rock", "folk", "rock", "blues-rock", "us"]
+tags = ["folk-rock", "singer-songwriter", "folk", "americana", "us"]
 
 tops = [
-  "Knockin' On Heaven's Door",
+  "Like A Rolling Stone",
+  "Blowin' In The Wind",
+  "The Times They Are A‐Changin’",
+  "Mr. Tambourine Man",
+  "Knockin' on Heaven's Door",
+  "Subterranean Homesick Blues",
+  "A Hard Rain's A-Gonna Fall",
+  "Don't Think Twice, It's All Right",
   "Hurricane",
-  "Like a Rolling Stone",
-  "Blowin' in the Wind",
-  "I Want You",
+  "All Along the Watchtower",
 ]
 
 links = [
-  { to = "the-rolling-stones", type = "similar" },
-  { to = "the-beatles", type = "similar" },
-  { to = "john-lennon", type = "similar" },
-  { to = "the-kinks", type = "similar" },
+  { to = "woody-guthrie", type = "influence", proximity = 5, note = "Dylan's early idol and model as a folk songwriter." },
+  { to = "joan-baez", type = "scene", proximity = 4, note = "Greenwich Village folk revival partner and interpreter of his songs." },
+  { to = "leonard-cohen", type = "similar", proximity = 4, note = "Literary singer-songwriter of the same generation." },
+  { to = "neil-young", type = "similar", proximity = 4, note = "Folk and rock songwriter with a ragged, harmonica-led style." },
+  { to = "phil-ochs", type = "scene", proximity = 4, note = "Fellow topical protest singer of the 60s Village scene." },
+  { to = "bruce-springsteen", type = "influence", proximity = 3, note = "Heavily shaped by Dylan's wordy rock songwriting." },
 ]

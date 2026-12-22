@@ -5,19 +5,25 @@ spotify = "3pTE9iaJTkWns3mxpNQlJV"
 begin = "2005"
 origin = "Crouch End"
 
-tags = ["indie-rock", "alternative-rock", "indie-pop", "rock", "uk", "2000s"]
+tags = ["indie-rock", "indie-pop", "alternative-rock", "indie-folk", "uk", "2000s"]
 
 tops = [
   "Always Like This",
-  "Dust On The Ground",
-  "Eat, Sleep, Wake (Nothing But You)",
   "Shuffle",
+  "Lights Out, Words Gone",
+  "Evening/Morning",
+  "Carry Me",
   "Luna",
+  "Ivy & Gold",
+  "How Can You Swallow So Much Sleep",
+  "Eat, Sleep, Wake (Nothing but You)",
+  "Feel",
 ]
 
 links = [
-  { to = "foals", type = "similar" },
-  { to = "portugal-the-man", type = "similar" },
-  { to = "vampire-weekend", type = "similar" },
-  { to = "the-national", type = "similar" },
+  { to = "two-door-cinema-club", type = "similar", proximity = 4, note = "Bright, danceable UK indie from the same era." },
+  { to = "the-maccabees", type = "scene", proximity = 4, note = "London indie peers of the late 2000s." },
+  { to = "foals", type = "similar", proximity = 4, note = "Rhythmic, guitar-driven British indie rock." },
+  { to = "mystery-jets", type = "scene", proximity = 3, note = "London indie pop band of the same period." },
+  { to = "vampire-weekend", type = "similar", proximity = 3, note = "Jittery, world-tinged indie pop guitars." },
 ]

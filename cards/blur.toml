@@ -5,20 +5,27 @@ spotify = "7MhMgCo0Bl0Kukl93PZbYS"
 begin = "1990"
 origin = "London"
 
-tags = ["alternative-rock", "britpop", "indie-rock", "art-rock", "uk", "90s"]
+tags = ["britpop", "alternative-rock", "indie-rock", "art-rock", "uk", "90s"]
 
 tops = [
   "Song 2",
-  "Girls & Boys",
   "Parklife",
-  "Charmless Man",
+  "Girls & Boys",
+  "Coffee & TV",
+  "Beetlebum",
+  "The Universal",
+  "Tender",
   "Country House",
+  "There’s No Other Way",
+  "Charmless Man",
 ]
 
 links = [
   { to = "graham-coxon", type = "member" },
-  { to = "pulp", type = "similar" },
-  { to = "pixies", type = "similar" },
-  { to = "interpol", type = "similar" },
-  { to = "beck", type = "similar" },
+  { to = "oasis", type = "scene", proximity = 5, note = "Britpop rivals from the same mid-90s moment." },
+  { to = "pulp", type = "scene", proximity = 5, note = "Witty, very English Britpop social observation." },
+  { to = "suede", type = "scene", proximity = 4, note = "Leading early Britpop band from London." },
+  { to = "elastica", type = "scene", proximity = 4, note = "London Britpop peers, closely tied to the band." },
+  { to = "supergrass", type = "similar", proximity = 4, note = "Energetic, playful Britpop guitar songs." },
+  { to = "the-kinks", type = "influence", proximity = 4, note = "Ray Davies' English character songs shaped Parklife-era Blur." },
 ]
