@@ -5,7 +5,7 @@ spotify = "4OAmUQMp9sTuvo55MxGUq4"
 begin = "2002"
 origin = "Paris"
 
-tags = ["coldwave", "new-wave", "post-punk", "punk", "fr", "2000s"]
+tags = ["post-punk", "coldwave", "dark-wave", "fr", "2000s"]
 
 tops = [
   "Too Many Questions",
@@ -16,8 +16,8 @@ tops = [
 ]
 
 links = [
-  { to = "rendez-vous", type = "audience" },
-  { to = "duchess-says", type = "audience" },
-  { to = "structures", type = "audience" },
-  { to = "sleaford-mods", type = "similar" },
+  { to = "joy-division", type = "influence", proximity = 4, note = "Their stark, driving post-punk is Frustration's main model." },
+  { to = "marquis-de-sade", type = "influence", proximity = 3, note = "French cold post-punk forebears whose tense sound they revive." },
+  { to = "killing-joke", type = "influence", proximity = 3, note = "Shares the hard, tribal post-punk drive." },
+  { to = "cheveu", type = "scene", proximity = 3, note = "Fellow Born Bad Records band in the Paris underground of the 2000s and 2010s." },
 ]

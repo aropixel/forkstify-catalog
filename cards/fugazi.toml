@@ -6,19 +6,26 @@ begin = "1986"
 end = "2003"
 origin = "Washington, D.C."
 
-tags = ["post-hardcore", "alternative-rock", "punk", "rock", "us", "80s"]
+tags = ["post-hardcore", "hardcore-punk", "alternative-rock", "us", "80s"]
 
 tops = [
   "Waiting Room",
-  "Arpeggiator",
+  "Merchandise",
+  "Repeater",
+  "Suggestion",
+  "Turnover",
+  "Smallpox Champion",
   "Bad Mouth",
-  "Break",
   "Blueprint",
+  "Long Division",
+  "Rend It",
 ]
 
 links = [
-  { to = "sonic-youth", type = "similar" },
-  { to = "dinosaur-jr", type = "similar" },
-  { to = "sebadoh", type = "audience" },
-  { to = "pavement", type = "similar" },
+  { to = "jawbox", type = "scene", proximity = 4, note = "Washington D.C. post-hardcore band from the same Dischord circle." },
+  { to = "hoover", type = "similar", proximity = 4, note = "D.C. post-hardcore built on the same tense, angular dynamics." },
+  { to = "drive-like-jehu", type = "similar", proximity = 4, note = "Jagged, intense early-1990s post-hardcore cut from the same cloth." },
+  { to = "at-the-drive-in", type = "influence", proximity = 4, note = "Their volatile post-hardcore comes straight out of Fugazi." },
+  { to = "nation-of-ulysses", type = "scene", proximity = 3, note = "Fellow D.C. Dischord band of the same era." },
+  { to = "wire", type = "influence", proximity = 3, note = "Their angular, minimal post-punk shaped Fugazi's style." },
 ]
