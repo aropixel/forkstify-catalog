@@ -5,19 +5,25 @@ spotify = "32ogthv0BdaSMPml02X9YB"
 begin = "1997"
 origin = "London"
 
-tags = ["jazz", "nu-jazz", "chillout", "downtempo", "uk", "90s"]
+tags = ["nu-jazz", "trip-hop", "downtempo", "jazz", "uk", "90s"]
 
 tops = [
-  "That Home",
-  "To Build A Home (Radio Version)",
-  "A Caged Bird/Imitations of Life",
-  "All Things To All Men",
+  "To Build a Home",
+  "Arrival of the Birds",
+  "All That You Give",
   "Breathe",
+  "Familiar Ground",
+  "Channel 1 Suite",
+  "Man With the Movie Camera",
+  "Flite",
+  "Evolution",
+  "Ode to the Big Sea",
 ]
 
 links = [
-  { to = "morcheeba", type = "similar" },
-  { to = "thievery-corporation", type = "audience" },
-  { to = "zero-7", type = "audience" },
-  { to = "nitin-sawhney", type = "audience" },
+  { to = "bonobo", type = "similar", proximity = 4, note = "Ninja Tune labelmate making lush, jazzy downtempo music." },
+  { to = "jaga-jazzist", type = "similar", proximity = 4, note = "Ensemble blending jazz with electronic and cinematic arrangements, also on Ninja Tune." },
+  { to = "amon-tobin", type = "scene", proximity = 3, note = "Jazz-sampling Ninja Tune artist of the same late-90s London scene." },
+  { to = "nightmares-on-wax", type = "similar", proximity = 3, note = "Mellow British downtempo with jazz and soul roots." },
+  { to = "portishead", type = "similar", proximity = 3, note = "Cinematic, moody trip hop." },
 ]

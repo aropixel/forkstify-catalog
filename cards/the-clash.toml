@@ -6,19 +6,27 @@ begin = "1976"
 end = "1986"
 origin = "London"
 
-tags = ["punk-rock", "dance-punk", "new-wave", "post-punk", "uk", "70s"]
+tags = ["punk-rock", "punk", "new-wave", "post-punk", "uk", "70s"]
 
 tops = [
-  "Should I Stay or Should I Go",
   "London Calling",
+  "Should I Stay or Should I Go",
   "Rock the Casbah",
-  "The Magnificent Seven",
+  "Train in Vain",
+  "The Guns of Brixton",
+  "White Riot",
+  "Clampdown",
   "I Fought the Law",
+  "Spanish Bombs",
+  "Lost in the Supermarket",
 ]
 
 links = [
-  { to = "david-bowie", type = "audience" },
-  { to = "the-police", type = "similar" },
-  { to = "talking-heads", type = "similar" },
-  { to = "the-cure", type = "similar" },
+  { to = "sex-pistols", type = "scene", proximity = 5, note = "The other key band of London's 1976–77 punk explosion." },
+  { to = "the-jam", type = "scene", proximity = 4, note = "British first-wave punk and new wave band with political songs." },
+  { to = "the-damned", type = "scene", proximity = 4, note = "Founding band of the London punk scene." },
+  { to = "buzzcocks", type = "scene", proximity = 4, note = "First-wave British punk from the same years." },
+  { to = "stiff-little-fingers", type = "similar", proximity = 4, note = "Political punk directly modelled on the Clash." },
+  { to = "ramones", type = "influence", proximity = 4, note = "Their 1976 London shows helped spark British punk." },
+  { to = "rancid", type = "influence", proximity = 4, note = "Punk band that took the Clash's mix of punk and ska." },
 ]
