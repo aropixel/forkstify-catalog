@@ -5,18 +5,24 @@ spotify = "75nb7WjICnFHCXFdVX0PkO"
 begin = "1993"
 origin = "Valence"
 
-tags = ["indie-rock", "art-rock", "indie-pop", "noise-pop", "fr", "90s"]
+tags = ["alternative-rock", "indie-rock", "pop-rock", "fr", "90s"]
 
 tops = [
-  "Song For Jedi",
-  "Flamme à lunettes",
-  "Le jour le plus froid du monde",
-  "Tais-toi mon coeur",
-  "Coccinelle (Album Version)",
+  "Song for Jedi",
+  "Coccinelle",
+  "Wet",
+  "Miss Acacia",
+  "Tais toi mon cœur",
+  "Neige",
+  "Le Jour le plus froid du monde",
+  "Mc Enroe's Poetry",
+  "Don Diego 2000",
+  "Giant Jack",
 ]
 
 links = [
-  { to = "noir-desir", type = "audience" },
-  { to = "m", type = "audience" },
-  { to = "miossec", type = "similar" },
+  { to = "louise-attaque", type = "scene", proximity = 3, note = "French alternative rock from the same late-1990s wave." },
+  { to = "mickey-3d", type = "scene", proximity = 3, note = "Whimsical French rock from the Rhône-Alpes region, same era." },
+  { to = "noir-desir", type = "scene", proximity = 3, note = "The reference point of 1990s French alternative rock." },
+  { to = "eiffel", type = "scene", proximity = 3, note = "French indie rock of the 2000s, with the same Pixies-influenced energy." },
 ]

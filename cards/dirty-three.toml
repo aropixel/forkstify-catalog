@@ -5,16 +5,24 @@ spotify = "1QUsHFoDqNsC0W9AlNyHWF"
 begin = "1992"
 origin = "Melbourne"
 
-tags = ["instrumental", "post-rock", "au", "90s"]
+tags = ["post-rock", "instrumental-rock", "chamber-folk", "au", "90s"]
 
 tops = [
-  "Everything's Fucked",
-  "Sea Above, Sky Below",
+  "Indian Love Song",
+  "Sue's Last Ride",
+  "Everything’s Fucked",
+  "Hope",
+  "Better Go Home Now",
+  "Sirena",
+  "The Restless Waves",
   "Some Summers They Drop Like Flys",
-  "Rain Song",
-  "Some Things I Just Don't Want To Know",
+  "Authentic Celestial Music",
+  "Great Waves",
 ]
 
 links = [
-  { to = "scout-niblett", type = "audience" },
+  { to = "godspeed-you-black-emperor", type = "similar", proximity = 3, note = "Slow-building, cinematic instrumental post-rock." },
+  { to = "rachel-s", type = "similar", proximity = 3, note = "Strings-led instrumental music between chamber music and post-rock." },
+  { to = "tortoise", type = "similar", proximity = 3, note = "Leading 1990s instrumental post-rock." },
+  { to = "mogwai", type = "similar", proximity = 3, note = "Instrumental rock built on quiet-to-loud dynamics." },
 ]
