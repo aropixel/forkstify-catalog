@@ -4,19 +4,24 @@ mbid = "9fa5cbb1-e5a7-447f-b4ed-01c213e110e4"
 spotify = "1zJwk8m4TL8v36ac3PHqU6"
 origin = "Lille"
 
-tags = ["fr"]
+tags = ["chanson-a-texte", "spoken-word", "chanson-francaise", "fr"]
 
 tops = [
-  "Au café du canal",
-  "Côté Punk",
-  "La Maison Ronchonchon",
-  "Pierrot",
-  "Le bourg de la Grognardière",
+  "Badaboum",
+  "Tout est calme",
+  "Je cours",
+  "Mauvais Ouvrier",
+  "Bréhal",
+  "À l’attaque",
+  "Je ferme",
+  "Cosmonaute",
+  "La Nouvelle",
 ]
 
 links = [
-  { to = "mano-solo", type = "audience" },
-  { to = "tetes-raides", type = "audience" },
-  { to = "lojo", type = "audience" },
-  { to = "brigitte-fontaine", type = "audience" },
+  { to = "allain-leprest", type = "similar", proximity = 4, note = "Raw, poetic French chanson from the north, often half-spoken." },
+  { to = "tetes-raides", type = "scene", proximity = 4, note = "Kindred alternative French chanson scene; they shared stages and recordings." },
+  { to = "mano-solo", type = "similar", proximity = 3, note = "Gritty, heartfelt French chanson with a punk edge." },
+  { to = "jacques-brel", type = "influence", proximity = 3, note = "The tradition of declaimed, emotional French chanson he belongs to." },
+  { to = "les-hurlements-dleo", type = "scene", proximity = 3, note = "The same 2000s French alternative-chanson festival scene." },
 ]
