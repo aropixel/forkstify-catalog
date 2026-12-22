@@ -5,7 +5,7 @@ spotify = "6sKLLGj7SqbP2qDBdEOoZ6"
 begin = "1975"
 origin = "St Pancras"
 
-tags = ["electronic", "trip-hop", "experimental", "jazz", "uk"]
+tags = ["trip-hop", "alternative-r-and-b", "downtempo", "uk"]
 
 tops = [
   "Hell Is Round The Corner",
@@ -16,8 +16,9 @@ tops = [
 ]
 
 links = [
-  { to = "nearly-god", type = "audience" },
-  { to = "unkle", type = "audience" },
-  { to = "lamb", type = "audience" },
-  { to = "emiliana-torrini", type = "audience" },
+  { to = "portishead", type = "similar", proximity = 4, note = "Smoky, haunted female-voiced Bristol trip hop." },
+  { to = "massive-attack", type = "scene", proximity = 4, note = "Pioneers of the Bristol trip hop scene; she sang on Heligoland." },
+  { to = "beth-gibbons", type = "similar", proximity = 4, note = "Fragile, intimate female vocals over dark downtempo backing." },
+  { to = "lamb", type = "similar", proximity = 3, note = "British trip hop led by a female singer, with the same moody electronic soul." },
+  { to = "morcheeba", type = "similar", proximity = 3, note = "Downtempo British trip hop with a woman singing soulful vocals." },
 ]

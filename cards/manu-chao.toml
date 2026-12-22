@@ -5,18 +5,27 @@ spotify = "6wH6iStAh4KIaWfuhf0NYM"
 begin = "1961"
 origin = "Paris"
 
-tags = ["folk", "latin", "reggae", "ska", "fr"]
+tags = ["latin", "worldbeat", "reggae", "latin-rock", "fr"]
 
 tops = [
-  "Me Gustas Tu",
   "Clandestino",
   "Bongo Bong",
+  "Me gustas tu",
+  "Desaparecido",
   "Je ne t'aime plus",
-  "Tu Te Vas",
+  "Mr Bobby",
+  "Welcome to Tijuana",
+  "Me llaman calle",
+  "Rainin in Paradize",
+  "La vida tómbola",
 ]
 
 links = [
   { to = "mano-negra", type = "member" },
-  { to = "massilia-sound-system", type = "similar" },
-  { to = "blundetto", type = "similar" },
+  { to = "ojos-de-brujo", type = "similar", proximity = 4, note = "Barcelona mestizo mix of rumba, flamenco, reggae and hip hop." },
+  { to = "macaco", type = "similar", proximity = 4, note = "Barcelona mestizo sound that comes straight out of Manu Chao's patchwork style." },
+  { to = "the-clash", type = "influence", proximity = 4, note = "Their punk with reggae and world music in it shaped Mano Negra and Manu Chao." },
+  { to = "los-fabulosos-cadillacs", type = "similar", proximity = 3, note = "Latin rock mixed with ska and reggae, with lyrics about politics." },
+  { to = "tryo", type = "scene", proximity = 3, note = "French acoustic reggae and chanson with a world-music, activist bent." },
+  { to = "bob-marley-and-the-wailers", type = "influence", proximity = 3, note = "Roots reggae is all over Manu Chao's grooves and protest songs." },
 ]
