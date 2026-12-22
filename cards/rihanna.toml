@@ -5,19 +5,24 @@ spotify = "5pKCCKE2ajJHZ9KAiaK11H"
 begin = "1988"
 origin = "Saint Michael"
 
-tags = ["pop", "r-and-b", "contemporary-r-and-b", "dance-pop", "us"]
+tags = ["pop", "contemporary-r-and-b", "dance-pop", "dancehall", "us"]
 
 tops = [
-  "Don't Stop The Music",
-  "We Found Love (Album Version)",
-  "Stay",
   "Umbrella",
-  "S&M",
+  "We Found Love",
+  "Diamonds",
+  "Don't Stop the Music",
+  "Work",
+  "SOS",
+  "Only Girl (in the World)",
+  "Rude Boy",
+  "Pon de Replay",
+  "Love on the Brain",
 ]
 
 links = [
-  { to = "beyonce", type = "similar" },
-  { to = "nelly-furtado", type = "audience" },
-  { to = "justin-timberlake", type = "similar" },
-  { to = "bruno-mars", type = "audience" },
+  { to = "beyonce", type = "similar", proximity = 4, note = "A leading R&B-pop star of the same era, with the same mix of club hits and ballads." },
+  { to = "ciara", type = "similar", proximity = 3, note = "Dance-led 2000s R&B pop." },
+  { to = "nicki-minaj", type = "similar", proximity = 3, note = "A Caribbean-born pop and hip hop star of the same years who often worked with Rihanna." },
+  { to = "katy-perry", type = "similar", proximity = 3, note = "A rival in the late-2000s and early-2010s run of big dance-pop singles." },
 ]

@@ -5,18 +5,26 @@ spotify = "715REx5FRkDSvCd2Manbxi"
 begin = "1988"
 origin = "Oxford"
 
-tags = ["shoegaze", "dream-pop", "britpop", "jangle-pop", "uk", "80s"]
+tags = ["shoegaze", "dream-pop", "alternative-rock", "neo-psychedelia", "uk", "80s"]
 
 tops = [
   "Vapour Trail",
   "Leave Them All Behind",
-  "In a Different Place",
-  "I Came to See the Wreck",
-  "Lannoy Point",
+  "Twisterella",
+  "Drive Blind",
+  "Taste",
+  "Chelsea Girl",
+  "Like a Daydream",
+  "Seagull",
+  "OX4",
+  "Birdman",
 ]
 
 links = [
-  { to = "galaxie-500", type = "similar" },
-  { to = "primal-scream", type = "audience" },
-  { to = "sonic-youth", type = "audience" },
+  { to = "slowdive", type = "similar", proximity = 5, note = "A fellow Thames Valley shoegaze band of the same years, with the same blurred, layered guitars." },
+  { to = "my-bloody-valentine", type = "influence", proximity = 4, note = "The defining shoegaze band, and a model for Ride's wall of guitar noise." },
+  { to = "swervedriver", type = "scene", proximity = 4, note = "An Oxford band on Creation at the same time, playing a heavier, driving take on shoegaze." },
+  { to = "lush", type = "scene", proximity = 4, note = "Part of the same early-90s UK shoegaze scene, with ethereal guitars." },
+  { to = "chapterhouse", type = "scene", proximity = 3, note = "Thames Valley contemporaries in the same 'scene that celebrates itself'." },
+  { to = "the-byrds", type = "influence", proximity = 3, note = "Ride's jangling twelve-string melodies and harmonies, most of all on Going Blank Again and after, draw on The Byrds." },
 ]

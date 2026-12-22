@@ -5,19 +5,29 @@ spotify = "2pHk4wAmL7ofTAuvCIUWtv"
 begin = "1992-12-13"
 origin = "Uccle / Ukkel"
 
-tags = ["rap-belge", "hip-hop", "belgique", "2010s"]
+tags = ["hip-hop", "alternative-hip-hop", "pop-rap", "2010s"]
 
 tops = [
-  "Bruxelles arrive",
-  "Soleil",
-  "Chaud",
   "Malade",
+  "Tout oublier",
+  "Bruxelles arrive",
+  "Drôle de question",
+  "Hit Sale",
+  "Normal",
+  "Soleil",
+  "Les hommes ne pleurent pas",
+  "Morale",
+  "1000°C",
 ]
 
 links = [
   { to = "le-motel", type = "collab", note = "son beatmaker historique" },
   { to = "angele", type = "family", note = "sa sœur" },
-  { to = "caballero-jeanjass", type = "scene", note = "la scène rap belge des années 2010" },
+  { to = "caballero-jeanjass", type = "scene", proximity = 4, note = "Leading figures of the same 2010s Brussels rap wave, and frequent collaborators." },
+  { to = "lomepal", type = "similar", proximity = 4, note = "A melodic, introspective French rapper who mixes rap with indie pop." },
+  { to = "damso", type = "scene", proximity = 3, note = "A star of the same Brussels rap boom." },
+  { to = "hamza", type = "scene", proximity = 3, note = "Another Brussels rapper from the same generation." },
+  { to = "nekfeu", type = "similar", proximity = 3, note = "Francophone rap rich in wordplay that also reached pop audiences." },
 ]
 
 description = """

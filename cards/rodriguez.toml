@@ -6,19 +6,23 @@ begin = "1942"
 end = "2023"
 origin = "Detroit"
 
-tags = ["folk-rock", "psychedelic-folk", "psychedelic-rock", "us"]
+tags = ["singer-songwriter", "psychedelic-folk", "folk-rock", "us"]
 
 tops = [
   "Sugar Man",
-  "Crucify Your Mind",
   "I Wonder",
-  "Rich Folks Hoax",
-  "Hate Street Dialogue",
+  "Crucify Your Mind",
+  "Cause",
+  "Inner City Blues",
+  "I Think of You",
+  "Climb Up on My Music",
+  "Halfway Up the Stairs",
+  "Street Boy",
 ]
 
 links = [
-  { to = "bob-dylan", type = "similar" },
-  { to = "neil-young", type = "similar" },
-  { to = "tim-buckley", type = "audience" },
-  { to = "lou-reed", type = "audience" },
+  { to = "bob-dylan", type = "influence", proximity = 4, note = "Rodriguez was often compared to Dylan for his poetic, socially pointed folk-rock songs." },
+  { to = "donovan", type = "similar", proximity = 3, note = "Late-60s psychedelic folk built on soft orchestral arrangements." },
+  { to = "tim-buckley", type = "similar", proximity = 3, note = "A cult American folk-psych singer-songwriter of the same era." },
+  { to = "nick-drake", type = "similar", proximity = 3, note = "Overlooked in his own time and rediscovered later, singing introspective songs set to strings." },
 ]
