@@ -6,19 +6,25 @@ begin = "1965"
 end = "2005"
 origin = "Los Angeles"
 
-tags = ["garage-rock", "psychedelic-pop", "psychedelic-rock", "folk-rock", "us", "60s"]
+tags = ["psychedelic-rock", "folk-rock", "baroque-pop", "garage-rock", "us", "60s"]
 
 tops = [
-  "Everybody's Gotta Live",
   "Alone Again Or",
-  "Always See Your Face",
-  "Maybe the People Would Be the Times or Between Clark and Hilldale",
+  "7 and 7 Is",
+  "My Little Red Book",
+  "A House Is Not a Motel",
   "Andmoreagain",
+  "The Red Telephone",
+  "She Comes in Colors",
+  "Orange Skies",
+  "Signed D.C.",
+  "You Set the Scene",
 ]
 
 links = [
-  { to = "donovan", type = "similar" },
-  { to = "the-kinks", type = "audience" },
-  { to = "jefferson-airplane", type = "similar" },
-  { to = "the-zombies", type = "similar" },
+  { to = "the-byrds", type = "similar", proximity = 5, note = "The model for Love's early LA folk rock, with jangly guitars and harmonies." },
+  { to = "the-doors", type = "scene", proximity = 4, note = "Sunset Strip labelmates on Elektra; Love helped get the Doors signed." },
+  { to = "the-seeds", type = "scene", proximity = 4, note = "Another mid-60s LA garage-psych band from the same clubs." },
+  { to = "buffalo-springfield", type = "scene", proximity = 3, note = "Folk rock from the same 1966–67 Los Angeles scene." },
+  { to = "echo-and-the-bunnymen", type = "influence", proximity = 3, note = "Their orchestral post-punk owes a lot to Forever Changes, and they covered Love." },
 ]

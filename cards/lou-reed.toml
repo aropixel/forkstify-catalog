@@ -6,20 +6,27 @@ begin = "1942"
 end = "2013"
 origin = "Brooklyn"
 
-tags = ["art-rock", "rock", "glam-rock", "hard-rock", "us"]
+tags = ["art-rock", "glam-rock", "rock", "singer-songwriter", "us"]
 
 tops = [
+  "Walk on the Wild Side",
   "Perfect Day",
   "Satellite of Love",
   "Vicious",
   "Coney Island Baby",
+  "Street Hassle",
   "Dirty Blvd.",
+  "Caroline Says II",
+  "Romeo Had Juliette",
+  "Berlin",
 ]
 
 links = [
   { to = "the-velvet-underground", type = "member", note = "membre (1965–1970)" },
-  { to = "the-rolling-stones", type = "similar" },
-  { to = "david-bowie", type = "similar" },
-  { to = "t-rex", type = "similar" },
-  { to = "bob-dylan", type = "similar" },
+  { to = "david-bowie", type = "influence", proximity = 5, note = "Bowie revered Reed and co-produced Transformer, which gave Reed his glam-era sound." },
+  { to = "iggy-pop", type = "similar", proximity = 4, note = "Fellow proto-punk survivor with Bowie-era records and the same streetwise, deadpan rock." },
+  { to = "patti-smith", type = "scene", proximity = 4, note = "New York poet-rocker who came straight out of the downtown scene Reed shaped." },
+  { to = "jonathan-richman", type = "influence", proximity = 4, note = "The Modern Lovers were built on Reed's Velvet Underground style of minimal, talky rock." },
+  { to = "television", type = "influence", proximity = 3, note = "CBGB band whose literate, guitar-led New York rock owes a lot to Reed." },
+  { to = "leonard-cohen", type = "similar", proximity = 3, note = "Another literary songwriter who talked his way through dark, adult songs." },
 ]
