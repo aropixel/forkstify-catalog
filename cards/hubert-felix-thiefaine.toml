@@ -5,4 +5,25 @@ spotify = "5uD9sDsgIlcyH0e6Hkxbat"
 begin = "1948"
 origin = "Dole"
 
-tags = ["fr"]
+tags = ["chanson-a-texte", "rock", "chanson-francaise", "blues-rock", "fr"]
+
+tops = [
+  "La Fille du coupeur de joints",
+  "Loreleï Sebasto Cha",
+  "Les Dingues et les Paumés",
+  "Alligators 427",
+  "Soleil cherche futur",
+  "Mathématiques souterraines",
+  "Exil sur planète-fantôme",
+  "Femme de Loth",
+  "Petit matin 4.10 heure d’été",
+  "La Ruelle des morts",
+]
+
+links = [
+  { to = "alain-bashung", type = "similar", proximity = 4, note = "Surreal, wordplay-heavy French rock songs with a dark tone." },
+  { to = "jacques-higelin", type = "scene", proximity = 4, note = "Fellow French rock poet of the 1970s–80s, with absurdist, theatrical lyrics." },
+  { to = "leo-ferre", type = "influence", proximity = 4, note = "Anarchic, literary chanson that shaped Thiéfaine's lyric writing." },
+  { to = "bernard-lavilliers", type = "scene", proximity = 3, note = "Rock-leaning French singer-songwriter of the same generation." },
+  { to = "noir-desir", type = "similar", proximity = 3, note = "Poetic, dark French-language rock." },
+]

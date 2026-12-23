@@ -5,4 +5,25 @@ spotify = "6TOGbRYHQizlf3adIyugol"
 begin = "1929"
 origin = "Neuilly-sur-Seine"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "folk", "folk-rock", "skiffle", "fr"]
+
+tops = [
+  "Céline",
+  "Santiano",
+  "Stewball",
+  "Le Petit Âne gris",
+  "Hasta luego",
+  "Dès que le printemps revient",
+  "Adieu monsieur le professeur",
+  "Les Crayons de couleur",
+  "N’y pense plus, tout est bien",
+  "Le Poinçonneur des Lilas",
+]
+
+links = [
+  { to = "graeme-allwright", type = "similar", proximity = 5, note = "Another French folk singer who adapted American folk songs and Leonard Cohen into French." },
+  { to = "bob-dylan", type = "influence", proximity = 4, note = "Aufray was Dylan's main French translator and performer." },
+  { to = "maxime-le-forestier", type = "similar", proximity = 4, note = "French acoustic-guitar folk singer with a gentle, humanist feel." },
+  { to = "antoine", type = "scene", proximity = 3, note = "Folk-pop singer from the same Dylan-influenced 1960s French scene." },
+  { to = "felix-leclerc", type = "influence", proximity = 3, note = "Québécois chansonnier whom Aufray honoured with a whole tribute album." },
+]
