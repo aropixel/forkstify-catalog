@@ -5,4 +5,26 @@ spotify = "3HJIB8sYPyxrFGuwvKXSLR"
 begin = "2001"
 origin = "Brooklyn"
 
-tags = ["us", "2000s"]
+tags = ["art-rock", "indie-rock", "experimental-rock", "post-punk-revival", "us", "2000s"]
+
+tops = [
+  "Wolf Like Me",
+  "Staring at the Sun",
+  "Golden Age",
+  "Province",
+  "Dancing Choose",
+  "Young Liars",
+  "Crying",
+  "Will Do",
+  "Happy Idiot",
+  "DLZ",
+]
+
+links = [
+  { to = "yeah-yeah-yeahs", type = "scene", proximity = 4, note = "Brooklyn art-rock scene of the 2000s, with close ties between the bands." },
+  { to = "liars", type = "similar", proximity = 3, note = "Experimental New York art-punk from the same era." },
+  { to = "bloc-party", type = "similar", proximity = 3, note = "Danceable, angular art rock with political and emotional intensity." },
+  { to = "grizzly-bear", type = "scene", proximity = 3, note = "Leading Brooklyn indie band of the same period." },
+  { to = "yeasayer", type = "scene", proximity = 3, note = "Brooklyn experimental pop with layered vocals and world rhythms." },
+  { to = "david-bowie", type = "influence", proximity = 4, note = "A big influence and an admirer, who sang on Province." },
+]

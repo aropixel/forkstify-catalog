@@ -5,4 +5,27 @@ spotify = "536BYVgOnRky0xjsPT96zl"
 begin = "2007"
 origin = "Bangor"
 
-tags = ["2000s"]
+tags = ["indie-pop", "indie-rock", "alternative-dance", "dance-punk-revival", "2000s"]
+
+tops = [
+  "What You Know",
+  "Undercover Martyn",
+  "Something Good Can Work",
+  "I Can Talk",
+  "Sleep Alone",
+  "Sun",
+  "Next Year",
+  "Bad Decisions",
+  "Are We Ready? (Wreck)",
+  "Talk",
+]
+
+links = [
+  { to = "bombay-bicycle-club", type = "similar", proximity = 4, note = "Upbeat British/Irish indie of the late 2000s with a similar guitar-pop sound." },
+  { to = "phoenix", type = "similar", proximity = 4, note = "Crisp, danceable indie pop that's a clear relative." },
+  { to = "foals", type = "similar", proximity = 4, note = "Math-tinged, danceable indie rock from the same wave." },
+  { to = "the-wombats", type = "similar", proximity = 3, note = "Catchy UK indie pop from the same era." },
+  { to = "friendly-fires", type = "similar", proximity = 3, note = "Indie dance-rock from the same Kitsuné-era scene." },
+  { to = "bloc-party", type = "influence", proximity = 3, note = "Angular, danceable guitar rock that shaped their early sound." },
+  { to = "passion-pit", type = "similar", proximity = 3, note = "Synth-heavy indie pop of the same period, who also remixed Undercover Martyn." },
+]
