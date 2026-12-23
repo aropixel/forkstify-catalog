@@ -6,8 +6,26 @@ begin = "1964"
 end = "1975"
 origin = "Los Angeles"
 
-tags = ["us", "60s"]
+tags = ["experimental-rock", "progressive-rock", "jazz-rock", "psychedelic-rock", "us", "60s"]
 
 links = [
   { to = "frank-zappa", type = "member", note = "member (1964–1975)" },
+  { to = "captain-beefheart-and-his-magic-band", type = "similar", proximity = 5, note = "Zappa's friend and collaborator, playing equally warped, avant-garde blues-rock." },
+  { to = "the-fugs", type = "scene", proximity = 4, note = "Satirical, provocative 60s freak-scene rock from the American counterculture." },
+  { to = "henry-cow", type = "influence", proximity = 4, note = "Avant-prog band shaped by the Mothers' mix of rock, jazz and modern composition." },
+  { to = "soft-machine", type = "similar", proximity = 3, note = "Late-60s experimental rock that moved toward jazz fusion." },
+  { to = "the-residents", type = "influence", proximity = 3, note = "Absurdist, satirical avant-rock clearly indebted to Zappa and the Mothers." },
+]
+
+tops = [
+  "Hungry Freaks, Daddy",
+  "Who Are the Brain Police?",
+  "Trouble Every Day",
+  "Plastic People",
+  "Brown Shoes Don’t Make It",
+  "Call Any Vegetable",
+  "Inca Roads",
+  "Montana",
+  "Dinah‐Moe Humm",
+  "Camarillo Brillo",
 ]

@@ -6,4 +6,25 @@ begin = "1964"
 end = "2018"
 origin = "Birmingham"
 
-tags = ["uk", "60s"]
+tags = ["progressive-rock", "symphonic-rock", "psychedelic-rock", "art-rock", "uk", "60s"]
+
+tops = [
+  "Nights in White Satin",
+  "Tuesday Afternoon",
+  "Go Now!",
+  "Question",
+  "Ride My See‐Saw",
+  "The Story in Your Eyes",
+  "I’m Just a Singer (in a Rock and Roll Band)",
+  "Your Wildest Dreams",
+  "Legend of a Mind",
+  "Gemini Dream",
+]
+
+links = [
+  { to = "procol-harum", type = "similar", proximity = 5, note = "British pioneers of orchestral, keyboard-heavy late-60s rock." },
+  { to = "barclay-james-harvest", type = "similar", proximity = 5, note = "Melodic symphonic rock with Mellotron and orchestra, very much in the Moodies' mould." },
+  { to = "pink-floyd", type = "similar", proximity = 3, note = "Fellow British pioneers of the concept album and psychedelic-to-prog sound." },
+  { to = "king-crimson", type = "similar", proximity = 3, note = "Early Mellotron-driven British prog." },
+  { to = "electric-light-orchestra", type = "scene", proximity = 3, note = "Birmingham band that also fused rock with orchestral arrangements." },
+]
