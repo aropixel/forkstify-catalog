@@ -5,4 +5,23 @@ spotify = "1rHOtdmGNr5vcYNw5v7QGC"
 begin = "1991"
 origin = "Greenwich"
 
-tags = ["us"]
+tags = ["hip-hop", "trap", "alternative-hip-hop", "us"]
+
+tops = [
+  "Take_it_Back_v2",
+  "So.Incredible.pkg",
+  "DIET_",
+  "Lay_Up.m4a",
+  "Family Tree",
+  "Still",
+  "Hooper",
+  "Last Words",
+  "Phone Numbers",
+]
+
+links = [
+  { to = "the-alchemist", type = "similar", proximity = 4, note = "A producer known for whole-album collaborations with rappers, and he remixed a track on UNLOCKED." },
+  { to = "rico-nasty", type = "similar", proximity = 4, note = "A frequent collaborator on loud, punk-leaning rap; Kenny co-produced her Anger Management." },
+  { to = "vince-staples", type = "scene", proximity = 3, note = "Kenny produced a large share of Vince's FM! and later work." },
+  { to = "jpegmafia", type = "similar", proximity = 3, note = "Shares the abrasive, sample-chopping alternative rap of Kenny's circle." },
+]
