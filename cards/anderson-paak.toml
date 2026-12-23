@@ -5,4 +5,25 @@ spotify = "3jK9MiCrA42lLAdMGUZpwa"
 begin = "1986"
 origin = "Oxnard"
 
-tags = ["us"]
+tags = ["contemporary-r-and-b", "neo-soul", "hip-hop", "funk", "us"]
+
+tops = [
+  "Come Down",
+  "Am I Wrong",
+  "The Season / Carry Me",
+  "Tints",
+  "Bubblin",
+  "Lockdown",
+  "Heart Don’t Stand a Chance",
+  "Room in Here",
+  "Make It Better",
+  "King James",
+]
+
+links = [
+  { to = "thundercat", type = "similar", proximity = 4, note = "Funky, jazz-soaked LA soul and hip hop from the same scene." },
+  { to = "d-angelo", type = "influence", proximity = 4, note = "His loose, drum-led neo-soul sound is a clear model for .Paak's." },
+  { to = "dr-dre", type = "influence", proximity = 4, note = "Mentor who featured him on Compton and signed him to Aftermath." },
+  { to = "kaytranada", type = "similar", proximity = 3, note = "Groove-heavy, soulful R&B and hip hop; the two have collaborated." },
+  { to = "mac-miller", type = "similar", proximity = 3, note = "A close collaborator from the same funky, soulful corner of hip hop." },
+]

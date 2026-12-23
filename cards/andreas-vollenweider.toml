@@ -5,4 +5,25 @@ spotify = "7MynOMOTsGz8NFcPUImWAp"
 begin = "1953"
 origin = "Zurich"
 
-tags = ["ch"]
+tags = ["new-age", "world-fusion", "instrumental", "ch"]
+
+tops = [
+  "Behind the Gardens – Behind the Wall – Under the Tree (Including: Red – Dark Blue – Yellow)",
+  "Pace verde",
+  "Caverna magica",
+  "Down to the Moon",
+  "Moon Dance",
+  "Night Fire Dance",
+  "Book of Roses",
+  "Dancing With the Lion",
+  "The White Winds / The White Boat (First View)",
+  "Hall of the Stairs / Hall of the Mosaics (Meeting You)",
+]
+
+links = [
+  { to = "kitaro", type = "similar", proximity = 4, note = "A leading figure of 80s instrumental new age with a world-music colour." },
+  { to = "vangelis", type = "similar", proximity = 3, note = "Lush, dreamy instrumental music from the same era." },
+  { to = "paul-winter", type = "similar", proximity = 3, note = "Acoustic new age that blends world music and jazz." },
+  { to = "mike-oldfield", type = "similar", proximity = 3, note = "Long-form pieces that blend folk-like and world-music instrumentation." },
+  { to = "enya", type = "similar", proximity = 3, note = "Ethereal, atmospheric new age with a big crossover audience." },
+]
