@@ -5,4 +5,26 @@ spotify = "2FXC3k01G6Gw61bmprjgqS"
 begin = "1990"
 origin = "Bray"
 
-tags = ["ie"]
+tags = ["indie-folk", "soul", "blues-rock", "alternative-rock", "ie"]
+
+tops = [
+  "Take Me to Church",
+  "Too Sweet",
+  "Cherry Wine (live)",
+  "Work Song",
+  "Someone New",
+  "From Eden",
+  "Movement",
+  "Almost (Sweet Music)",
+  "Like Real People Do",
+  "Francesca",
+]
+
+links = [
+  { to = "glen-hansard", type = "scene", proximity = 3, note = "Soulful Irish singer-songwriter." },
+  { to = "damien-rice", type = "similar", proximity = 3, note = "Intense, emotional Irish folk songs." },
+  { to = "noah-kahan", type = "similar", proximity = 3, note = "Folk-pop with big, emotional songwriting." },
+  { to = "bon-iver", type = "similar", proximity = 3, note = "Soulful, choral indie folk." },
+  { to = "jeff-buckley", type = "influence", proximity = 3, note = "Soaring voice mixing soul and rock." },
+  { to = "vance-joy", type = "similar", proximity = 3, note = "Mid-2010s folk-pop breakout." },
+]

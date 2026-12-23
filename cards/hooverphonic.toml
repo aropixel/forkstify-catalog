@@ -5,4 +5,26 @@ spotify = "5EP020iZcwBqHRnJftibXX"
 begin = "1995"
 origin = "Sint-Niklaas"
 
-tags = ["be", "90s"]
+tags = ["trip-hop", "dream-pop", "alternative-pop", "downtempo", "be", "90s"]
+
+tops = [
+  "Mad About You",
+  "2Wicky",
+  "Eden",
+  "Vinegar & Salt",
+  "Jackie Cane",
+  "Inhaler",
+  "This Strange Effect",
+  "Anger Never Dies",
+  "The Night Before",
+  "Sometimes",
+]
+
+links = [
+  { to = "portishead", type = "similar", proximity = 4, note = "Cinematic trip hop with a haunting female voice." },
+  { to = "morcheeba", type = "similar", proximity = 4, note = "Lush, melodic trip hop led by a female singer." },
+  { to = "lamb", type = "similar", proximity = 4, note = "Orchestral, moody electronic pop of the late 90s." },
+  { to = "sneaker-pimps", type = "similar", proximity = 3, note = "Trip hop with pop songcraft from the same period." },
+  { to = "moloko", type = "similar", proximity = 3, note = "Stylish 90s electronic pop with a strong female voice." },
+  { to = "deus", type = "scene", proximity = 3, note = "Leading names of the 90s Flemish alternative scene." },
+]
