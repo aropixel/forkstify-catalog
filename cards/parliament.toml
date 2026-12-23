@@ -6,9 +6,28 @@ begin = "1968"
 end = "1980"
 origin = "Plainfield"
 
-tags = ["us", "60s"]
+tags = ["p-funk", "funk", "psychedelic-soul", "us", "60s"]
 
 links = [
   { to = "george-clinton", type = "member", note = "member (…–…)" },
   { to = "fred-wesley", type = "member", note = "member (1975–…)" },
+  { to = "bootsy-s-rubber-band", type = "similar", proximity = 5, note = "A P-Funk offshoot with the same cartoonish, bass-heavy space funk." },
+  { to = "sly-and-the-family-stone", type = "influence", proximity = 4, note = "Their psychedelic, band-collective funk shaped Clinton's sound." },
+  { to = "james-brown", type = "influence", proximity = 4, note = "The groove built on the downbeat ('the One') comes from him, and his ex-players joined P-Funk." },
+  { to = "zapp", type = "similar", proximity = 4, note = "Ohio funk band that took the P-Funk groove into the electro era." },
+  { to = "ohio-players", type = "similar", proximity = 3, note = "Big, horn-driven 1970s funk from the same years." },
+  { to = "cameo", type = "similar", proximity = 3, note = "Late-70s funk band with a sound heavily modelled on Parliament." },
+]
+
+tops = [
+  "Give Up the Funk (Tear the Roof Off the Sucker)",
+  "Flash Light",
+  "P. Funk (Wants to Get Funked Up)",
+  "Mothership Connection (Star Child)",
+  "Aqua Boogie (A Psychoalphadiscobetabioaquadoloop)",
+  "Up for the Down Stroke",
+  "Chocolate City",
+  "Bop Gun (Endangered Species)",
+  "Dr. Funkenstein",
+  "Testify",
 ]
