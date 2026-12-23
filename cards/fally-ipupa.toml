@@ -5,4 +5,26 @@ spotify = "6IflU2YrY5Cyw7YoBICosV"
 begin = "1977"
 origin = "Kinshasa"
 
-tags = ["cd"]
+tags = ["congolese-rumba", "soukous", "afrobeats", "contemporary-r-and-b", "cd"]
+
+tops = [
+  "Eloko Oyo",
+  "Bad Boy",
+  "Kiname",
+  "Délibération",
+  "Sexy Dance",
+  "Chaise électrique",
+  "Kitoko",
+  "École",
+  "Canne à sucre",
+  "Likolo",
+]
+
+links = [
+  { to = "koffi-olomide", type = "influence", proximity = 5, note = "Fally's mentor, whose Quartier Latin band launched him." },
+  { to = "ferre-gola", type = "similar", proximity = 5, note = "Modern Congolese rumba star of the same generation." },
+  { to = "werrason", type = "scene", proximity = 4, note = "A leading figure of Kinshasa ndombolo and rumba." },
+  { to = "jb-mpiana", type = "scene", proximity = 4, note = "Kinshasa rumba and soukous star of the Wenge lineage." },
+  { to = "innoss-b", type = "scene", proximity = 3, note = "Younger Congolese star mixing rumba with Afrobeats." },
+  { to = "heritier-watanabe", type = "similar", proximity = 3, note = "Romantic modern Congolese rumba." },
+]

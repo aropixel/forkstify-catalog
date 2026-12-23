@@ -5,4 +5,26 @@ spotify = "4uJNQGa3L2frXDxwgouTIw"
 begin = "1994"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["contemporary-r-and-b", "afrobeats", "afroswing", "pop-rap", "fr"]
+
+tops = [
+  "Bonnie & Clyde",
+  "Mauvais Garçon",
+  "Trucs de choses",
+  "Que pasa",
+  "Bébé Na Bébé",
+  "Wifey",
+  "Slide",
+  "Shatta",
+  "Bolingo",
+  "Bisous",
+]
+
+links = [
+  { to = "tayc", type = "similar", proximity = 5, note = "French afro-R&B love songs sung over Afro beats." },
+  { to = "dadju", type = "similar", proximity = 4, note = "Parisian R&B-pop with Congolese roots and Afro rhythms." },
+  { to = "keblack", type = "scene", proximity = 4, note = "Same French-Congolese Afro-pop scene; they made a joint album." },
+  { to = "naza", type = "scene", proximity = 4, note = "Festive French Afro-trap from the same Congolese-French circle." },
+  { to = "abou-debeing", type = "similar", proximity = 3, note = "French Afro-pop and R&B made for the dancefloor." },
+  { to = "niska", type = "scene", proximity = 3, note = "Paris-region Afro-trap of the same period." },
+]
