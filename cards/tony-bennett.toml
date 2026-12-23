@@ -6,4 +6,27 @@ begin = "1926"
 end = "2023"
 origin = "Long Island City"
 
-tags = ["us"]
+tags = ["traditional-pop", "vocal-jazz", "swing", "easy-listening", "us"]
+
+tops = [
+  "I Left My Heart in San Francisco",
+  "Because of You",
+  "Rags to Riches",
+  "Stranger in Paradise",
+  "Cold, Cold Heart",
+  "Blue Velvet",
+  "I Wanna Be Around",
+  "The Good Life",
+  "Who Can I Turn To (When Nobody Needs Me)",
+  "The Shadow of Your Smile",
+]
+
+links = [
+  { to = "frank-sinatra", type = "similar", proximity = 5, note = "The other great Italian-American interpreter of the American songbook, and Bennett's most famous admirer." },
+  { to = "dean-martin", type = "similar", proximity = 4, note = "A fellow Italian-American crooner of 1950s–60s traditional pop." },
+  { to = "vic-damone", type = "scene", proximity = 4, note = "A New York Italian-American baritone who had hits in the same early-1950s pop era." },
+  { to = "perry-como", type = "scene", proximity = 4, note = "A fellow star of the early-1950s pop charts." },
+  { to = "mel-torme", type = "similar", proximity = 4, note = "A jazz-leaning singer of the standards, often working with big bands." },
+  { to = "andy-williams", type = "similar", proximity = 3, note = "A smooth 1960s pop-standards singer working the same easy-listening territory." },
+  { to = "bing-crosby", type = "influence", proximity = 3, note = "Crosby's crooning style helped shape the generation of singers Bennett belonged to." },
+]
