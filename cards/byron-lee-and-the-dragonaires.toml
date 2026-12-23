@@ -5,4 +5,25 @@ spotify = "1akUOJhf77cbKJveLHgxpy"
 begin = "1950"
 origin = "Kingston"
 
-tags = ["jm", "50s"]
+tags = ["ska", "soca", "calypso", "reggae", "jm", "50s"]
+
+tops = [
+  "Jamaica Ska",
+  "Sammy Dead",
+  "Elizabethan Reggae",
+  "Dumplins",
+  "Tiny Winey",
+  "Dance Hall Soca",
+  "Ping Pong Shuffle",
+  "Watermelon Man",
+  "Frankenstein",
+  "Musical Scorcher",
+]
+
+links = [
+  { to = "the-skatalites", type = "scene", proximity = 4, note = "Core band of the 1960s Jamaican ska era." },
+  { to = "mighty-sparrow", type = "similar", proximity = 4, note = "Calypso king they made the album Sparrow Meets the Dragon with." },
+  { to = "carlos-malcolm-and-his-afro-jamaican-rhythms", type = "scene", proximity = 3, note = "Another polished early-60s Jamaican dance band." },
+  { to = "arrow", type = "similar", proximity = 3, note = "Upbeat, crossover party soca of the 80s–90s." },
+  { to = "prince-buster", type = "scene", proximity = 3, note = "Leading figure of the same Kingston ska boom." },
+]

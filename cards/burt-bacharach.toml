@@ -6,4 +6,26 @@ begin = "1928"
 end = "2023"
 origin = "Kansas City"
 
-tags = ["us"]
+tags = ["easy-listening", "traditional-pop", "lounge", "baroque-pop", "us"]
+
+tops = [
+  "Walk On By",
+  "The Look of Love",
+  "Raindrops Keep Fallin’ on My Head",
+  "(They Long to Be) Close to You",
+  "What the World Needs Now Is Love",
+  "I Say a Little Prayer",
+  "Do You Know the Way to San Jose",
+  "Alfie",
+  "I’ll Never Fall in Love Again",
+  "Anyone Who Had a Heart",
+]
+
+links = [
+  { to = "jimmy-webb", type = "similar", proximity = 4, note = "Fellow great American pop songwriter with sophisticated, orchestral writing." },
+  { to = "henry-mancini", type = "similar", proximity = 4, note = "Elegant 60s film scores and lounge-pop themes." },
+  { to = "michel-legrand", type = "similar", proximity = 4, note = "Composer of the same era who blended jazz harmony, film music and pop song." },
+  { to = "dusty-springfield", type = "scene", proximity = 3, note = "Leading 60s interpreter of his songs." },
+  { to = "pizzicato-five", type = "influence", proximity = 3, note = "Shibuya-kei band steeped in Bacharach's lounge-pop style." },
+  { to = "the-divine-comedy", type = "influence", proximity = 3, note = "Orchestral chamber pop that owes a lot to Bacharach." },
+]

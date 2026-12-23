@@ -5,4 +5,26 @@ spotify = "3coXUO5EiwR37nzX4xWjIV"
 begin = "1975"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["french-house", "electro", "electro-house", "fr"]
+
+tops = [
+  "Rainbow Man",
+  "To Protect and Entertain",
+  "Pedrophilia",
+  "Still Busy",
+  "This Song",
+  "Procrastinator",
+  "Genie",
+  "Track of Time",
+  "Chop Suey",
+  "Colette c'est chouette",
+]
+
+links = [
+  { to = "justice", type = "scene", proximity = 5, note = "Flagship act of his Ed Banger label, the core of the French electro wave." },
+  { to = "breakbot", type = "scene", proximity = 4, note = "Ed Banger labelmate with a filtered, disco-tinged electro sound." },
+  { to = "mr-oizo", type = "scene", proximity = 4, note = "Ed Banger's off-kilter electro producer and a remixer of his tracks." },
+  { to = "sebastian", type = "scene", proximity = 4, note = "Harder-edged electro from the same Ed Banger roster." },
+  { to = "dj-mehdi", type = "scene", proximity = 4, note = "Close Ed Banger ally who bridged hip hop and French electro." },
+  { to = "cassius", type = "similar", proximity = 3, note = "Parisian French house from the same circles." },
+]
