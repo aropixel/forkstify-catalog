@@ -6,4 +6,27 @@ begin = "1940"
 end = "1999"
 origin = "Genova"
 
-tags = ["it"]
+tags = ["canzone-d-autore", "folk", "singer-songwriter", "world-fusion", "it"]
+
+tops = [
+  "La canzone di Marinella",
+  "Bocca di rosa",
+  "Il pescatore",
+  "La guerra di Piero",
+  "Via del Campo",
+  "Crêuza de mä",
+  "Don Raffae’",
+  "Amico fragile",
+  "Il suonatore Jones",
+  "Andrea",
+]
+
+links = [
+  { to = "georges-brassens", type = "influence", proximity = 5, note = "His main model; De André translated and adapted several Brassens songs." },
+  { to = "francesco-guccini", type = "similar", proximity = 5, note = "Fellow giant of Italian canzone d'autore with literary, socially engaged songs." },
+  { to = "luigi-tenco", type = "scene", proximity = 5, note = "Belonged to the same Genoese school of singer-songwriters in the 1960s." },
+  { to = "francesco-de-gregori", type = "similar", proximity = 4, note = "Poetic Italian songwriter who co-wrote the album Vol. 8 with him." },
+  { to = "ivano-fossati", type = "scene", proximity = 4, note = "Genoese songwriter who co-wrote Anime salve." },
+  { to = "leonard-cohen", type = "influence", proximity = 4, note = "De André translated and sang Cohen's songs, including Suzanne." },
+  { to = "gino-paoli", type = "scene", proximity = 4, note = "Leading figure of the Genoese singer-songwriter school." },
+]

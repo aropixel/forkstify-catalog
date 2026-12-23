@@ -6,4 +6,26 @@ begin = "1969"
 end = "1975"
 origin = "London"
 
-tags = ["uk", "60s"]
+tags = ["rock", "blues-rock", "hard-rock", "rock-and-roll", "uk", "60s"]
+
+tops = [
+  "Stay With Me",
+  "Ooh La La",
+  "Cindy Incidentally",
+  "Pool Hall Richard",
+  "Debris",
+  "Had Me a Real Good Time",
+  "Miss Judy’s Farm",
+  "Three Button Hand Me Down",
+  "Borstal Boys",
+  "You Can Make Me Dance, Sing or Anything (Even Take the Dog for a Walk, Mend a Fuse, Fold Away the Ironing Board, or Any Other Domestic Short Comings)",
+]
+
+links = [
+  { to = "the-rolling-stones", type = "similar", proximity = 5, note = "Loose, boozy British blues-rock and rock and roll; Ronnie Wood later joined them." },
+  { to = "humble-pie", type = "scene", proximity = 4, note = "Steve Marriott's band after the Small Faces split, playing raw British rock in the same era." },
+  { to = "mott-the-hoople", type = "scene", proximity = 4, note = "Early-1970s British rock band with the same ragged rock-and-roll swagger." },
+  { to = "the-black-crowes", type = "influence", proximity = 4, note = "Built their sound openly on Faces' loose, soulful rock." },
+  { to = "the-replacements", type = "influence", proximity = 3, note = "Took Faces' sloppy, good-time rock spirit into 1980s alternative rock." },
+  { to = "free", type = "scene", proximity = 3, note = "British blues-rock band from the same period." },
+]
