@@ -5,4 +5,26 @@ spotify = "6xnvNmSzmeOE1bLKnYXKW3"
 begin = "1977"
 origin = "Coventry"
 
-tags = ["uk", "70s"]
+tags = ["2-tone", "ska", "reggae", "new-wave", "uk", "70s"]
+
+tops = [
+  "Ghost Town",
+  "A Message to You Rudy",
+  "Gangsters",
+  "Too Much Too Young",
+  "Rat Race",
+  "Nite Klub",
+  "Do Nothing",
+  "Concrete Jungle",
+  "Stereotype",
+  "Nelson Mandela",
+]
+
+links = [
+  { to = "the-selecter", type = "scene", proximity = 5, note = "Coventry 2 Tone bandmates on the same label." },
+  { to = "the-beat", type = "scene", proximity = 5, note = "Birmingham 2 Tone band from the same 1979–80 wave." },
+  { to = "madness", type = "scene", proximity = 4, note = "London ska revival band whose first single came out on 2 Tone." },
+  { to = "bad-manners", type = "scene", proximity = 4, note = "Part of the same British ska revival." },
+  { to = "prince-buster", type = "influence", proximity = 4, note = "Jamaican ska they covered and took as a model." },
+  { to = "toots-and-the-maytals", type = "influence", proximity = 3, note = "Jamaican ska and rocksteady roots they covered (Monkey Man, Pressure Drop)." },
+]
