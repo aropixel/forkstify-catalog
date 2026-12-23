@@ -5,8 +5,26 @@ spotify = "6g0mn3tzAds6aVeUYRsryU"
 begin = "2005"
 origin = "Philadelphia"
 
-tags = ["us", "2000s"]
+tags = ["indie-rock", "heartland-rock", "neo-psychedelia", "americana", "us", "2000s"]
 
 links = [
   { to = "kurt-vile", type = "member", note = "member (2005–2009)" },
+  { to = "bruce-springsteen", type = "influence", proximity = 4, note = "Their widescreen heartland rock draws heavily on 1980s Springsteen." },
+  { to = "dire-straits", type = "influence", proximity = 4, note = "Granduciel's shimmering, long guitar lines and murmured vocals echo Mark Knopfler." },
+  { to = "bob-dylan", type = "influence", proximity = 3, note = "Dylan's phrasing and songwriting shape Granduciel's vocal style." },
+  { to = "strand-of-oaks", type = "scene", proximity = 3, note = "Philadelphia indie rock peers with the same expansive, classic-rock-tinged sound." },
+  { to = "tom-petty-and-the-heartbreakers", type = "influence", proximity = 3, note = "Driving, synth-touched American rock that the band's sound builds on." },
+]
+
+tops = [
+  "Red Eyes",
+  "Under the Pressure",
+  "Lost in the Dream",
+  "Thinking of a Place",
+  "Holding On",
+  "Pain",
+  "Strangest Thing",
+  "Come to the City",
+  "I Don't Live Here Anymore",
+  "Living Proof",
 ]

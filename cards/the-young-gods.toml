@@ -5,4 +5,25 @@ spotify = "1xF9B1eiCKUejBnEE9k3sY"
 begin = "1985"
 origin = "Fribourg"
 
-tags = ["ch", "80s"]
+tags = ["industrial-rock", "industrial", "experimental-rock", "electronic", "ch", "80s"]
+
+tops = [
+  "Skinflowers",
+  "L’Amourir",
+  "Gasoline Man",
+  "Kissing the Sun",
+  "Envoyé",
+  "Longue route",
+  "Jimmy",
+  "Lucidogen",
+  "Did You Miss Me",
+  "Charlotte",
+]
+
+links = [
+  { to = "nine-inch-nails", type = "influence", proximity = 4, note = "Trent Reznor has named them as a key influence on his sampler-driven industrial rock." },
+  { to = "einsturzende-neubauten", type = "similar", proximity = 3, note = "European industrial pioneers with the same experimental, noisy approach." },
+  { to = "swans", type = "similar", proximity = 3, note = "Heavy, hypnotic, abrasive music; ex-Swans member Roli Mosimann produced them." },
+  { to = "ministry", type = "similar", proximity = 3, note = "Late-80s industrial rock built on samples and heavy riffs." },
+  { to = "godflesh", type = "similar", proximity = 3, note = "Crushing, machine-driven industrial music from the same era." },
+]
