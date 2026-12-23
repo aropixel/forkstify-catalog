@@ -6,8 +6,27 @@ begin = "1947"
 end = "1975"
 origin = "Washington, D.C."
 
-tags = ["us"]
+tags = ["psychedelic-folk", "folk-rock", "singer-songwriter", "avant-folk", "us"]
 
 links = [
   { to = "jeff-buckley", type = "family" },
+  { to = "nick-drake", type = "similar", proximity = 4, note = "Late-60s folk singer-songwriter with jazz touches and the same doomed, cult status." },
+  { to = "fred-neil", type = "influence", proximity = 4, note = "Folk singer whose deep, jazzy vocal style shaped Buckley's early work." },
+  { to = "tim-hardin", type = "similar", proximity = 4, note = "Folk-jazz singer-songwriter from the same time and the same Greenwich Village orbit." },
+  { to = "van-morrison", type = "similar", proximity = 4, note = "Astral Weeks has the same free-flowing folk-jazz improvisation as Happy Sad." },
+  { to = "scott-walker", type = "similar", proximity = 3, note = "Adventurous baritone who also moved from songs to the avant-garde." },
+  { to = "this-mortal-coil", type = "influence", proximity = 3, note = "Their famous cover of Song to the Siren revived Buckley's music." },
+]
+
+tops = [
+  "Song to the Siren",
+  "Once I Was",
+  "Morning Glory",
+  "Buzzin’ Fly",
+  "Goodbye and Hello",
+  "Pleasant Street",
+  "Sweet Surrender",
+  "Dream Letter",
+  "Starsailor",
+  "I Must Have Been Blind",
 ]

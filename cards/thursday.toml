@@ -5,4 +5,27 @@ spotify = "61awhbNK16ku1uQyXRsQj5"
 begin = "1997"
 origin = "New Brunswick"
 
-tags = ["us", "90s"]
+tags = ["post-hardcore", "emo", "screamo", "us", "90s"]
+
+tops = [
+  "Understanding in a Car Crash",
+  "Cross Out the Eyes",
+  "Signals Over the Air",
+  "War All the Time",
+  "For the Workforce, Drowning",
+  "Paris in Flames",
+  "Jet Black New Year",
+  "Counting 5-4-3-2-1",
+  "Standing on the Edge of Summer",
+  "Autobiography of a Nation",
+]
+
+links = [
+  { to = "glassjaw", type = "similar", proximity = 4, note = "Leading East Coast post-hardcore band of the same years, with the same mix of melody and screams." },
+  { to = "thrice", type = "similar", proximity = 4, note = "Post-hardcore peers that moved from screamo toward more ambitious, atmospheric records." },
+  { to = "brand-new", type = "similar", proximity = 4, note = "Big East Coast emo/post-hardcore band of the 2000s with the same dark, literary feel." },
+  { to = "taking-back-sunday", type = "scene", proximity = 3, note = "Part of the same early-2000s Northeast emo boom." },
+  { to = "midtown", type = "scene", proximity = 3, note = "New Jersey band from the same New Brunswick-area scene." },
+  { to = "envy", type = "similar", proximity = 3, note = "Emotional screamo/post-rock band that put out a split EP with Thursday." },
+  { to = "touche-amore", type = "influence", proximity = 3, note = "Later post-hardcore band that openly cites Thursday as an influence." },
+]
