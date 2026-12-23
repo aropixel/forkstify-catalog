@@ -1,0 +1,14 @@
+format = 1
+name = "Miles Davis Quintet"
+mbid = "fe7245e7-d734-4ca1-8e26-691883f58201"
+spotify = "71Ur25Abq58vksqJINpGdx"
+begin = "1955"
+end = "1970"
+
+tags = ["us", "50s"]
+
+links = [
+  { to = "herbie-hancock", type = "member", note = "member (1963–1972)" },
+  { to = "miles-davis", type = "member", note = "member (…–…)" },
+  { to = "john-coltrane", type = "member", note = "member (1955–1961)" },
+]

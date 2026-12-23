@@ -1,0 +1,13 @@
+format = 1
+name = "Thomas Dutronc"
+mbid = "83ec24f9-6608-46a9-bc43-d2f3aa7cc518"
+spotify = "6ADpAfFsO5dJadJoBKv3nz"
+begin = "1973"
+origin = "Paris"
+
+tags = ["fr"]
+
+links = [
+  { to = "francoise-hardy", type = "family" },
+  { to = "jacques-dutronc", type = "family" },
+]

@@ -1,0 +1,13 @@
+format = 1
+name = "The Mothers of Invention"
+mbid = "fe98e268-4ddd-441b-95a0-b219375f9ae4"
+spotify = "3P2gYnypDVi90ZavnaAhfL"
+begin = "1964"
+end = "1975"
+origin = "Los Angeles"
+
+tags = ["us", "60s"]
+
+links = [
+  { to = "frank-zappa", type = "member", note = "member (1964–1975)" },
+]

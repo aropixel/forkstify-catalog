@@ -1,0 +1,14 @@
+format = 1
+name = "John Coltrane"
+mbid = "b625448e-bf4a-41c3-a421-72ad46cdb831"
+spotify = "2hGh5VOeeqimQFxqXvfCUf"
+begin = "1926"
+end = "1967"
+origin = "Hamlet"
+
+tags = ["us"]
+
+links = [
+  { to = "john-coltrane-quartet", type = "member", note = "member (1959–1965)" },
+  { to = "miles-davis-quintet", type = "member", note = "member (1955–1961)" },
+]

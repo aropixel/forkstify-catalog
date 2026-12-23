@@ -1,0 +1,13 @@
+format = 1
+name = "Wu‐Tang Clan"
+mbid = "0febdcf7-4e1f-4661-9493-b40427de2c13"
+spotify = "34EP7KEpOjXcM2TCat1ISk"
+begin = "1992"
+origin = "Staten Island"
+
+tags = ["us", "90s"]
+
+links = [
+  { to = "ol-dirty-bastard", type = "member", note = "member (1992–2004)" },
+  { to = "method-man", type = "member", note = "member (1992–…)" },
+]

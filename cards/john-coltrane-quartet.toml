@@ -1,0 +1,13 @@
+format = 1
+name = "John Coltrane Quartet"
+mbid = "a43270af-bc4a-4552-847e-617b11f38d7b"
+spotify = "67PZTxaHKMZBFRUh8wIzCy"
+begin = "1959"
+end = "1965"
+origin = "New York"
+
+tags = ["us", "50s"]
+
+links = [
+  { to = "john-coltrane", type = "member", note = "member (1959–1965)" },
+]

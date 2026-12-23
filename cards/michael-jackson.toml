@@ -1,0 +1,13 @@
+format = 1
+name = "Michael Jackson"
+mbid = "f27ec8db-af05-4f36-916e-3d57f91ecf5e"
+spotify = "3fMbdgg4jU18AjLCKBhRSm"
+begin = "1958"
+end = "2009"
+origin = "Gary"
+
+tags = ["us"]
+
+links = [
+  { to = "janet-jackson", type = "family" },
+]

@@ -1,0 +1,14 @@
+format = 1
+name = "Genesis"
+mbid = "8e3fcd7d-bda1-4ca0-b987-b8528d2ee74e"
+spotify = "3CkvROUTQ6nRi9yQOcsB50"
+begin = "1967"
+end = "2022"
+origin = "Godalming"
+
+tags = ["uk", "60s"]
+
+links = [
+  { to = "peter-gabriel", type = "member", note = "member (1967–1975)" },
+  { to = "phil-collins", type = "member", note = "member (2006–2022)" },
+]

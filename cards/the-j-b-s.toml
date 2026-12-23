@@ -1,0 +1,14 @@
+format = 1
+name = "The J.B.’s"
+mbid = "cb6a2948-7b9b-4a15-8c71-2b79cc76408e"
+spotify = "4lJHGi5dlJmWwFH0JKF6di"
+begin = "1970"
+
+tags = ["us", "70s"]
+
+links = [
+  { to = "bobby-byrd", type = "member", note = "member (…–1973)" },
+  { to = "fred-wesley", type = "member", note = "member (…–…)" },
+  { to = "james-brown", type = "member", note = "member (…–…)" },
+  { to = "lyn-collins", type = "member", note = "member (…–…)" },
+]

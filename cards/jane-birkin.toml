@@ -1,0 +1,13 @@
+format = 1
+name = "Jane Birkin"
+mbid = "e4f92153-dd32-4c81-98bd-e0ad9a1b9672"
+spotify = "4XYH5Be5pn1qkxhfaID3J5"
+begin = "1946"
+end = "2023"
+origin = "Marylebone"
+
+tags = ["fr"]
+
+links = [
+  { to = "charlotte-gainsbourg", type = "family" },
+]
