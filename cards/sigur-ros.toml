@@ -5,4 +5,26 @@ spotify = "6UUrUCIZtQeOf8tC0WuzRy"
 begin = "1994"
 origin = "Reykjavík"
 
-tags = ["is", "90s"]
+tags = ["post-rock", "dream-pop", "ambient", "art-rock", "is", "90s"]
+
+tops = [
+  "Hoppípolla",
+  "Svefn‐g‐englar",
+  "Glósóli",
+  "Starálfur",
+  "Viðrar vel til loftárása",
+  "Ný batterí",
+  "Sæglópur",
+  "Gobbledigook",
+  "[Popplagið]",
+  "[Vaka]",
+]
+
+links = [
+  { to = "mum", type = "scene", proximity = 4, note = "Icelandic contemporaries in the same dreamy, glacial Reykjavík sound." },
+  { to = "explosions-in-the-sky", type = "similar", proximity = 4, note = "Cinematic, crescendo-driven post-rock." },
+  { to = "mogwai", type = "similar", proximity = 4, note = "Leading post-rock band from the same era, playing slow-building, loud-soft epics." },
+  { to = "hammock", type = "similar", proximity = 4, note = "Ambient post-rock built on bowed guitar textures in a similar vein." },
+  { to = "amiina", type = "scene", proximity = 4, note = "Icelandic string quartet that toured and recorded with the band." },
+  { to = "olafur-arnalds", type = "scene", proximity = 3, note = "Icelandic neoclassical composer with a similar wistful atmosphere." },
+]

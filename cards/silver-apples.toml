@@ -6,4 +6,25 @@ begin = "1967"
 end = "2020"
 origin = "New York"
 
-tags = ["us", "60s"]
+tags = ["experimental-rock", "psychedelic-rock", "electronic", "proto-punk", "us", "60s"]
+
+tops = [
+  "Oscillations",
+  "Lovefingers",
+  "Program",
+  "You and I",
+  "Seagreen Serenades",
+  "Velvet Cave",
+  "I Have Known Love",
+  "A Pox on You",
+  "Ruby",
+]
+
+links = [
+  { to = "suicide", type = "influence", proximity = 5, note = "New York synth-and-voice duo that followed directly in Silver Apples' oscillator-driven footsteps." },
+  { to = "the-united-states-of-america", type = "scene", proximity = 4, note = "Late-1960s US band that also mixed electronics with psychedelia." },
+  { to = "fifty-foot-hose", type = "scene", proximity = 3, note = "Psychedelic band of the same period that also experimented with electronics." },
+  { to = "neu", type = "similar", proximity = 4, note = "Hypnotic, repetitive drumming under drones, close to krautrock's motorik beat." },
+  { to = "stereolab", type = "influence", proximity = 3, note = "Drone-pop band shaped by Silver Apples' primitive electronics." },
+  { to = "spacemen-3", type = "influence", proximity = 3, note = "Drone-based psych band that drew on Silver Apples' minimalism." },
+]
