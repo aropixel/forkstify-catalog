@@ -5,4 +5,26 @@ spotify = "7IfculRW2WXyzNQ8djX8WX"
 begin = "1971"
 origin = "Dallas"
 
-tags = ["us"]
+tags = ["neo-soul", "r-and-b", "hip-hop-soul", "alternative-r-and-b", "us"]
+
+tops = [
+  "On & On",
+  "Next Lifetime",
+  "Bag Lady",
+  "Didn’t Cha Know",
+  "Tyrone (live)",
+  "Appletree",
+  "Love of My Life (An Ode to Hip Hop)",
+  "Window Seat",
+  "Honey",
+  "Green Eyes",
+]
+
+links = [
+  { to = "d-angelo", type = "similar", proximity = 5, note = "A fellow founder of 90s neo soul, also part of the Soulquarians." },
+  { to = "jill-scott", type = "similar", proximity = 4, note = "Neo-soul singer with a similar jazz- and poetry-tinged style." },
+  { to = "ms-lauryn-hill", type = "similar", proximity = 4, note = "Late-90s soul mixed with hip hop and a conscious edge." },
+  { to = "bilal", type = "similar", proximity = 4, note = "Experimental neo soul from the Soulquarians circle." },
+  { to = "j-dilla", type = "influence", proximity = 4, note = "His off-kilter beats shaped Badu's Mama's Gun and New Amerykah records." },
+  { to = "billie-holiday", type = "influence", proximity = 3, note = "Badu's phrasing is often compared to Holiday's jazz singing." },
+]

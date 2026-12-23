@@ -5,4 +5,25 @@ spotify = "6U3cvMmHIab0CAGtC5tRY3"
 begin = "1960"
 origin = "Chêne-Bougeries"
 
-tags = ["fr"]
+tags = ["nu-jazz", "jazz-fusion", "contemporary-jazz", "trip-hop", "fr"]
+
+tops = [
+  "Betty",
+  "Bending New Corners",
+  "Siegfried",
+  "The Dawn",
+  "Arroyo",
+  "Sweet Mercy",
+  "Magrouni",
+  "Saloua",
+  "Yuri's Choice",
+  "Arkhangelsk",
+]
+
+links = [
+  { to = "nils-petter-molvar", type = "similar", proximity = 5, note = "Another trumpeter who mixes electric jazz with electronic textures and beats." },
+  { to = "bugge-wesseltoft", type = "similar", proximity = 4, note = "Leading figure of electronic nu jazz, who also remixed Truffaz." },
+  { to = "ibrahim-maalouf", type = "similar", proximity = 4, note = "French-speaking trumpeter who blends jazz with world, rock and electronic music." },
+  { to = "st-germain", type = "scene", proximity = 3, note = "Part of the same French Blue Note-era scene where jazz met house and trip hop." },
+  { to = "miles-davis", type = "influence", proximity = 4, note = "Truffaz's muted trumpet and electric grooves come straight from electric-era Miles." },
+]

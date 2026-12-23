@@ -6,4 +6,26 @@ begin = "1941"
 end = "2023"
 origin = "Kadıköy"
 
-tags = ["tr"]
+tags = ["anatolian-rock", "psychedelic-rock", "turkish-folk", "tr"]
+
+tops = [
+  "Cemalim",
+  "Estarabim",
+  "Krallar",
+  "Arap Saçı",
+  "Sevince",
+  "Şaşkın",
+  "Fesuphanallah",
+  "Gönül Salıncağı",
+  "Öyle Bir Geçer",
+  "Yalnızlar Rıhtımı",
+]
+
+links = [
+  { to = "baris-manco", type = "scene", proximity = 5, note = "Fellow pioneer of Anatolian rock in the 1960s and 70s." },
+  { to = "cem-karaca", type = "scene", proximity = 5, note = "Another key Anatolian rock voice of the same era." },
+  { to = "mogollar", type = "scene", proximity = 4, note = "A band from the same scene that also fused Turkish folk with rock." },
+  { to = "selda-bagcan", type = "scene", proximity = 4, note = "Psychedelic Turkish folk-rock from the same 1970s scene." },
+  { to = "3-hur-el", type = "similar", proximity = 4, note = "Fuzz-heavy Anatolian psych rock of the 1970s." },
+  { to = "jimi-hendrix", type = "influence", proximity = 3, note = "Koray's fuzz-guitar psychedelia drew on Hendrix-era rock." },
+]

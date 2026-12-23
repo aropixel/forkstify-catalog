@@ -6,4 +6,25 @@ begin = "1921"
 end = "1977"
 origin = "Pittsburgh"
 
-tags = ["us"]
+tags = ["jazz", "swing", "stride", "us"]
+
+tops = [
+  "Misty",
+  "Laura",
+  "Autumn Leaves",
+  "Penthouse Serenade",
+  "Play Piano Play",
+  "Erroll's Concerto",
+  "Moon Glow",
+  "Body and Soul",
+  "Lover Man",
+  "Caravan",
+]
+
+links = [
+  { to = "art-tatum", type = "similar", proximity = 4, note = "Another virtuoso solo jazz pianist who reworked standards." },
+  { to = "oscar-peterson", type = "similar", proximity = 4, note = "Swinging, crowd-pleasing piano trio jazz from the same era." },
+  { to = "ahmad-jamal", type = "scene", proximity = 4, note = "A fellow Pittsburgh pianist known for melodic, rhythmic trio jazz." },
+  { to = "earl-hines", type = "influence", proximity = 4, note = "A Pittsburgh piano pioneer whose orchestral style shaped Garner's." },
+  { to = "fats-waller", type = "influence", proximity = 3, note = "His stride piano is at the root of Garner's strong left hand." },
+]
