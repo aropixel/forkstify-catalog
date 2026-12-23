@@ -4,4 +4,23 @@ mbid = "b4133de3-875f-4629-b823-f05fdb12b0be"
 spotify = "3oDsNnVKW3T4MflgJlLysJ"
 begin = "2013"
 
-tags = ["fr", "2010s"]
+tags = ["electropop", "synth-pop", "dance-pop", "fr", "2010s"]
+
+tops = [
+  "Mourir au club",
+  "Claque-le",
+  "Le Gouffre",
+  "Ris pas",
+  "Béton armé",
+  "Diamant",
+  "Honolulu",
+  "Ma louve",
+  "KABYLIFORNIE",
+  "Écoutez-moi",
+]
+
+links = [
+  { to = "yelle", type = "similar", proximity = 4, note = "French electro-pop with a club feel and playful French lyrics." },
+  { to = "grand-blanc", type = "scene", proximity = 3, note = "Synth-driven French-language band from the same mid-2010s scene." },
+  { to = "yan-wagner", type = "scene", proximity = 3, note = "French electronic pop artist who remixed Le Gouffre." },
+]

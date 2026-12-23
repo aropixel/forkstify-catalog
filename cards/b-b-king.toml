@@ -6,4 +6,27 @@ begin = "1925"
 end = "2015"
 origin = "Berclair"
 
-tags = ["us"]
+tags = ["electric-blues", "blues", "soul-blues", "us"]
+
+tops = [
+  "The Thrill is Gone",
+  "Everyday I Have the Blues",
+  "3 O'Clock Blues",
+  "Sweet Sixteen",
+  "Rock Me Baby",
+  "Sweet Little Angel",
+  "How Blue Can You Get",
+  "Paying the Cost to Be the Boss",
+  "You Upset Me Baby",
+  "When Love Comes to Town",
+]
+
+links = [
+  { to = "albert-king", type = "similar", proximity = 5, note = "One of the other two 'Kings' of electric blues guitar, with the same single-note bending style." },
+  { to = "freddie-king", type = "similar", proximity = 4, note = "Another blues guitar King whose stinging electric leads rock players copied." },
+  { to = "bobby-blue-bland", type = "scene", proximity = 5, note = "Came up with him on the Memphis Beale Street scene and toured with him for years." },
+  { to = "t-bone-walker", type = "influence", proximity = 5, note = "Walker's electric guitar playing was B.B. King's main model." },
+  { to = "buddy-guy", type = "similar", proximity = 4, note = "Electric blues guitarist and singer from the same postwar tradition." },
+  { to = "eric-clapton", type = "influence", proximity = 4, note = "A disciple of King's playing who recorded Riding With the King with him." },
+  { to = "otis-rush", type = "similar", proximity = 3, note = "Gospel-tinged electric blues with expressive bent notes." },
+]

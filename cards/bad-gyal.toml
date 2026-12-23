@@ -5,4 +5,25 @@ spotify = "4F4pp8NUW08JuXwnoxglpN"
 begin = "1997"
 origin = "Vilassar de Mar"
 
-tags = []
+tags = ["dancehall", "reggaeton", "trap-latino", "latin-pop"]
+
+tops = [
+  "Fiebre",
+  "Candela",
+  "Jacaranda",
+  "Nicest Cocky",
+  "Alocao",
+  "Zorra",
+  "Hookah",
+  "Flow 2000",
+  "Chulo Pt.2",
+  "Mercadona",
+]
+
+links = [
+  { to = "rosalia", type = "scene", proximity = 3, note = "Fellow Catalan artist who took Spanish urban pop to the world in the same years." },
+  { to = "la-zowi", type = "scene", proximity = 4, note = "Barcelona-based figure of the Spanish trap and dancehall underground." },
+  { to = "yung-beef", type = "scene", proximity = 4, note = "Leading name of the Spanish trap scene that Bad Gyal came out of." },
+  { to = "tokischa", type = "similar", proximity = 4, note = "Explicit Caribbean urban music, and she features on Chulo Pt.2." },
+  { to = "young-miko", type = "similar", proximity = 3, note = "Reggaeton and Latin trap artist who also features on Chulo Pt.2." },
+]

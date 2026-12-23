@@ -5,4 +5,24 @@ spotify = "4pJCawaKSZ40EnxN0YEYw3"
 begin = "1969"
 origin = "Swansea"
 
-tags = ["uk", "60s"]
+tags = ["power-pop", "pop-rock", "rock", "uk", "60s"]
+
+tops = [
+  "No Matter What",
+  "Day After Day",
+  "Baby Blue",
+  "Come and Get It",
+  "Without You",
+  "Name of the Game",
+  "Carry On Till Tomorrow",
+  "Midnight Caller",
+  "Suitcase",
+  "Apple of My Eye",
+]
+
+links = [
+  { to = "the-beatles", type = "influence", proximity = 5, note = "The Beatles' Apple label signed Badfinger, which modelled its melodic pop rock on them." },
+  { to = "raspberries", type = "similar", proximity = 4, note = "Early-1970s power pop with the same Beatles-style harmonies and hooks." },
+  { to = "big-star", type = "similar", proximity = 4, note = "Power pop pioneers of the same years." },
+  { to = "cheap-trick", type = "similar", proximity = 3, note = "Later power pop band in the same Beatles-derived tradition." },
+]
