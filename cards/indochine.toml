@@ -5,4 +5,25 @@ spotify = "7knmbOGe07k85GmK50vACB"
 begin = "1981"
 origin = "France"
 
-tags = ["fr", "80s"]
+tags = ["new-wave", "synth-pop", "pop-rock", "alternative-rock", "fr", "80s"]
+
+tops = [
+  "L’Aventurier",
+  "J'ai demandé à la lune",
+  "3e Sexe",
+  "Canary Bay",
+  "Tes yeux noirs",
+  "Trois nuits par semaine",
+  "Kao-Bang",
+  "Le Lac",
+  "Juste toi et moi",
+  "Alice & June",
+]
+
+links = [
+  { to = "taxi-girl", type = "scene", proximity = 4, note = "Part of the same early-1980s French new wave scene." },
+  { to = "les-rita-mitsouko", type = "scene", proximity = 3, note = "Leading French pop-rock acts of the 1980s alongside them." },
+  { to = "telephone", type = "scene", proximity = 3, note = "The major French rock band of the period just before them." },
+  { to = "the-cure", type = "influence", proximity = 4, note = "A key influence on their dark, melodic new wave sound." },
+  { to = "depeche-mode", type = "influence", proximity = 3, note = "Shaped their synth-pop side." },
+]

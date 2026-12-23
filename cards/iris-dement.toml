@@ -5,4 +5,26 @@ spotify = "3NPZs8XgXtaWslUcnIw6rY"
 begin = "1961"
 origin = "Paragould"
 
-tags = ["us"]
+tags = ["contemporary-folk", "americana", "country-folk", "alternative-country", "us"]
+
+tops = [
+  "Let the Mystery Be",
+  "Our Town",
+  "Sweet Forgiveness",
+  "Infamous Angel",
+  "My Life",
+  "No Time to Cry",
+  "Easy’s Gettin’ Harder Every Day",
+  "Wasteland of the Free",
+  "The Way I Should",
+  "Workin’ on a World",
+]
+
+links = [
+  { to = "john-prine", type = "similar", proximity = 5, note = "A plainspoken folk-country songwriter who was her frequent duet partner." },
+  { to = "nanci-griffith", type = "similar", proximity = 4, note = "Writes intimate folk-country songs in the same vein." },
+  { to = "gillian-welch", type = "similar", proximity = 4, note = "Roots singing with old-time and gospel at its core." },
+  { to = "emmylou-harris", type = "similar", proximity = 3, note = "A pillar of the same traditional americana world." },
+  { to = "lucinda-williams", type = "scene", proximity = 3, note = "Southern-born americana songwriter of the same era." },
+  { to = "merle-haggard", type = "influence", proximity = 3, note = "A classic country influence and an admirer who recorded with her." },
+]
