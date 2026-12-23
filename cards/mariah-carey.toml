@@ -5,4 +5,26 @@ spotify = "4iHNK0tOyZPYnBU7nGAgpQ"
 begin = "1969"
 origin = "Huntington"
 
-tags = ["us"]
+tags = ["contemporary-r-and-b", "pop", "hip-hop-soul", "dance-pop", "us"]
+
+tops = [
+  "All I Want For Christmas Is You",
+  "Vision of Love",
+  "Hero",
+  "Fantasy",
+  "One Sweet Day",
+  "Always Be My Baby",
+  "Dreamlover",
+  "Without You",
+  "My All",
+  "Honey",
+]
+
+links = [
+  { to = "whitney-houston", type = "similar", proximity = 5, note = "The other great pop-R&B diva voice of the early 90s, with the same big power ballads." },
+  { to = "celine-dion", type = "similar", proximity = 4, note = "A big-voiced balladeer who ruled the same 90s adult-pop charts." },
+  { to = "christina-aguilera", type = "influence", proximity = 4, note = "Her melismatic, wide-range singing comes straight out of Mariah's style." },
+  { to = "ariana-grande", type = "influence", proximity = 4, note = "Pop-R&B with whistle notes, openly modeled on Mariah." },
+  { to = "minnie-riperton", type = "influence", proximity = 3, note = "The soul singer whose whistle register Mariah made famous again." },
+  { to = "janet-jackson", type = "similar", proximity = 3, note = "A fellow pop-R&B hitmaker who also mixed in hip hop production." },
+]

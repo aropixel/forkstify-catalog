@@ -6,4 +6,26 @@ begin = "1946"
 end = "2025"
 origin = "Hampstead"
 
-tags = ["uk"]
+tags = ["folk-pop", "new-wave", "art-rock", "cabaret", "uk"]
+
+tops = [
+  "As Tears Go By",
+  "Broken English",
+  "The Ballad of Lucy Jordan",
+  "Why D’Ya Do It?",
+  "Come and Stay With Me",
+  "This Little Bird",
+  "Sister Morphine",
+  "Summer Nights",
+  "Working Class Hero",
+  "Guilt",
+]
+
+links = [
+  { to = "nico", type = "similar", proximity = 4, note = "A 60s icon who became a dark, deep-voiced art-rock singer, the same path Marianne took." },
+  { to = "nick-cave-and-the-bad-seeds", type = "similar", proximity = 4, note = "Gothic, literary songwriting; Nick Cave and Warren Ellis worked on her later albums." },
+  { to = "the-rolling-stones", type = "scene", proximity = 4, note = "The Swinging London scene; Jagger and Richards wrote her first hit." },
+  { to = "pj-harvey", type = "similar", proximity = 3, note = "Raw, dark British art rock sung by a woman; Harvey wrote songs for her." },
+  { to = "leonard-cohen", type = "influence", proximity = 3, note = "Grave, poetic songwriting she covered and was close to in spirit." },
+  { to = "patti-smith", type = "similar", proximity = 3, note = "A poet-rocker with a hard-lived voice and a punk edge." },
+]
