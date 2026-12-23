@@ -5,4 +5,21 @@ spotify = "1XOKresOiQtBmduOEskf4s"
 begin = "2005"
 origin = "Toulouse"
 
-tags = ["fr", "2000s"]
+tags = ["psychedelic-rock", "jazz-rock", "avant-prog", "art-rock", "fr", "2000s"]
+
+tops = [
+  "Tout arrive",
+  "Les plus beaux jours",
+  "Si loin si proche",
+  "C'est pas tout mais",
+  "La Ligue anti jazz-rock",
+  "Virage sud",
+]
+
+links = [
+  { to = "stereolab", type = "similar", proximity = 4, note = "Same mix of krautrock pulse, jazzy chords and French lyrics; members have played with them." },
+  { to = "melody-s-echo-chamber", type = "scene", proximity = 3, note = "French psych-pop from the same circle of musicians." },
+  { to = "soft-machine", type = "influence", proximity = 4, note = "Canterbury jazz-rock is a key root of Aquaserge's sound." },
+  { to = "gong", type = "influence", proximity = 3, note = "Franco-British psychedelic jazz-rock ancestors." },
+  { to = "robert-wyatt", type = "influence", proximity = 3, note = "Wyatt's warm, wandering Canterbury songs are a clear model." },
+]

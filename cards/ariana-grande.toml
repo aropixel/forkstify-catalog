@@ -5,4 +5,25 @@ spotify = "66CXWjxzNUsdJxJ2JdwvnR"
 begin = "1993"
 origin = "Boca Raton"
 
-tags = ["us"]
+tags = ["pop", "contemporary-r-and-b", "dance-pop", "us"]
+
+tops = [
+  "7 rings",
+  "Thank U, Next",
+  "no tears left to cry",
+  "positions",
+  "Problem",
+  "Side to Side",
+  "Into You",
+  "God is a woman",
+  "Bang Bang",
+  "we can’t be friends (wait for your love)",
+]
+
+links = [
+  { to = "mariah-carey", type = "influence", proximity = 4, note = "Grande's whistle-register R&B-pop vocals are modelled on Carey's." },
+  { to = "sabrina-carpenter", type = "similar", proximity = 4, note = "A fellow former child star who moved into polished, flirtatious pop." },
+  { to = "selena-gomez", type = "similar", proximity = 3, note = "Another TV actress turned mainstream pop star." },
+  { to = "doja-cat", type = "similar", proximity = 3, note = "Pop and R&B with a trap influence." },
+  { to = "dua-lipa", type = "similar", proximity = 3, note = "Contemporary chart pop with dance-pop leanings." },
+]

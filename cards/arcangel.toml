@@ -5,4 +5,26 @@ spotify = "4SsVbpTthjScTS7U2hmr1X"
 begin = "1985"
 origin = "New York"
 
-tags = ["pr"]
+tags = ["reggaeton", "trap-latino", "pr"]
+
+tops = [
+  "La jumpa",
+  "Por amar a ciegas",
+  "Pa' que la pases bien",
+  "Hace mucho tiempo",
+  "Me prefieres a mí",
+  "Tú no vive así",
+  "Me acostumbré",
+  "Sigues con él",
+  "Ven y hazlo tú",
+  "Tremenda sata",
+]
+
+links = [
+  { to = "nengo-flow", type = "similar", proximity = 4, note = "Street reggaeton and Latin trap veteran from the same generation." },
+  { to = "bad-bunny", type = "similar", proximity = 4, note = "Frequent collaborator in Latin trap, on songs like 'La jumpa' and 'Tú no vive así'." },
+  { to = "cosculluela", type = "scene", proximity = 4, note = "Puerto Rican reggaeton of the same late-2000s wave." },
+  { to = "daddy-yankee", type = "influence", proximity = 3, note = "Reggaeton figurehead whose style the younger generation followed." },
+  { to = "farruko", type = "similar", proximity = 3, note = "Same mix of romantic reggaeton and trap." },
+  { to = "wisin-and-yandel", type = "scene", proximity = 3, note = "Puerto Rican reggaeton stars of the same era." },
+]
