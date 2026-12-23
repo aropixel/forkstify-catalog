@@ -5,4 +5,26 @@ spotify = "4iMO20EPodreIaEl8qW66y"
 begin = "1992"
 origin = "Oakland"
 
-tags = ["us"]
+tags = ["bedroom-pop", "indie-pop", "psychedelic-pop", "alternative-r-and-b", "us"]
+
+tops = [
+  "Goodie Bag",
+  "Habit",
+  "Lucy",
+  "Cooks",
+  "Wolfcat",
+  "Lava",
+  "Window",
+  "Kenny",
+  "Ipanema",
+  "Foolsong",
+]
+
+links = [
+  { to = "remi-wolf", type = "similar", proximity = 5, note = "Funky, colorful, quirky bedroom-born indie pop." },
+  { to = "steve-lacy", type = "similar", proximity = 4, note = "Lo-fi, guitar-led home-recorded funk-R&B." },
+  { to = "rex-orange-county", type = "similar", proximity = 4, note = "Bedroom pop with a soulful, playful touch." },
+  { to = "dayglow", type = "similar", proximity = 4, note = "Sunny, DIY indie pop from the same wave." },
+  { to = "omar-apollo", type = "similar", proximity = 3, note = "Mix of bedroom pop and R&B from the same era." },
+  { to = "cuco", type = "similar", proximity = 3, note = "Dreamy, self-produced bedroom pop." },
+]
