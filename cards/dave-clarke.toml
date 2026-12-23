@@ -5,4 +5,26 @@ spotify = "6Fr9aJBxyMOkTFF0b9JZrQ"
 begin = "1968"
 origin = "Brighton"
 
-tags = ["uk"]
+tags = ["techno", "electro", "acid-techno", "uk"]
+
+tops = [
+  "Wisdom to the Wise",
+  "Protective Custody",
+  "Thunder",
+  "Southside",
+  "No-One's Driving",
+  "The Storm",
+  "What Was Her Name?",
+  "Way of Life",
+  "Just Ride",
+  "Dirtbox",
+]
+
+links = [
+  { to = "jeff-mills", type = "influence", proximity = 4, note = "Detroit's hard, fast techno shaped the Red series." },
+  { to = "surgeon", type = "scene", proximity = 4, note = "Pounding 1990s UK techno; remixed The Storm." },
+  { to = "luke-slater", type = "scene", proximity = 4, note = "Leading 1990s British techno producer of the same wave." },
+  { to = "robert-hood", type = "similar", proximity = 4, note = "Stripped, driving techno; remixed Wisdom to the Wise." },
+  { to = "dj-hell", type = "similar", proximity = 3, note = "Electro-techno and electroclash crossover peer." },
+  { to = "joey-beltram", type = "similar", proximity = 3, note = "Hard, relentless 1990s techno." },
+]

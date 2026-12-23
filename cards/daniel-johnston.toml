@@ -6,4 +6,26 @@ begin = "1961"
 end = "2019"
 origin = "Sacramento"
 
-tags = ["us"]
+tags = ["lo-fi", "singer-songwriter", "anti-folk", "indie-rock", "us"]
+
+tops = [
+  "True Love Will Find You in the End",
+  "Walking the Cow",
+  "Speeding Motorcycle",
+  "Casper the Friendly Ghost",
+  "Devil Town",
+  "The Story of an Artist",
+  "I Had Lost My Mind",
+  "Don't Play Cards With Satan",
+  "Funeral Home",
+  "Laurie",
+]
+
+links = [
+  { to = "jandek", type = "similar", proximity = 4, note = "Another reclusive home-recording outsider songwriter from Texas." },
+  { to = "r-stevie-moore", type = "similar", proximity = 4, note = "A prolific cassette-era home-recording pop eccentric." },
+  { to = "half-japanese", type = "similar", proximity = 4, note = "Naive, raw outsider rock built around childlike sincerity." },
+  { to = "roky-erickson", type = "influence", proximity = 3, note = "Fellow troubled Austin cult figure whom Johnston admired and sang about." },
+  { to = "jeffrey-lewis", type = "influence", proximity = 4, note = "Anti-folk songwriter openly shaped by Johnston's confessional lo-fi tapes." },
+  { to = "the-shaggs", type = "similar", proximity = 3, note = "A canonical outsider act with the same untutored innocence." },
+]
