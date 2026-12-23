@@ -4,11 +4,29 @@ mbid = "cb6a2948-7b9b-4a15-8c71-2b79cc76408e"
 spotify = "4lJHGi5dlJmWwFH0JKF6di"
 begin = "1970"
 
-tags = ["us", "70s"]
+tags = ["funk", "soul", "jazz-funk", "us", "70s"]
 
 links = [
   { to = "bobby-byrd", type = "member", note = "member (…–1973)" },
   { to = "fred-wesley", type = "member", note = "member (…–…)" },
   { to = "james-brown", type = "member", note = "member (…–…)" },
   { to = "lyn-collins", type = "member", note = "member (…–…)" },
+  { to = "the-meters", type = "similar", proximity = 4, note = "Tight, horn-and-groove instrumental funk from the same early-70s era." },
+  { to = "maceo-and-the-macks", type = "similar", proximity = 5, note = "Spin-off of the James Brown band, playing the same horn-led funk." },
+  { to = "kool-and-the-gang", type = "similar", proximity = 4, note = "Early instrumental, jazz-tinged funk bands with heavy horns." },
+  { to = "parliament", type = "scene", proximity = 3, note = "Took on several J.B.'s alumni and carried their funk forward." },
+  { to = "dyke-and-the-blazers", type = "similar", proximity = 3, note = "Raw, riff-driven funk from the late 60s and early 70s." },
+]
+
+tops = [
+  "Pass the Peas",
+  "Gimme Some More",
+  "Doing It to Death",
+  "The Grunt",
+  "Hot Pants Road",
+  "These Are the J.B.'s",
+  "Givin' Up Food for Funk, Part 1",
+  "Blow Your Head",
+  "Same Beat (Part 1)",
+  "(It’s Not the Express) It’s the J.B.’s Monaurail",
 ]
