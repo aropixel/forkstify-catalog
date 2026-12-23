@@ -5,4 +5,26 @@ spotify = "3qwxSif06Qwzykdln8ZGfG"
 begin = "1975"
 origin = "Vernon"
 
-tags = ["fr"]
+tags = ["trip-hop", "downtempo", "instrumental-hip-hop", "abstract-hip-hop", "fr"]
+
+tops = [
+  "Que será",
+  "Positively Inclined",
+  "Our Dance",
+  "Seize the Day",
+  "Say-Yes",
+  "This Train",
+  "Ungodly Fruit",
+  "Where My Heart's At",
+  "Heart Stop",
+  "Time to Go",
+]
+
+links = [
+  { to = "rjd2", type = "similar", proximity = 4, note = "Cinematic, sample-heavy instrumental hip hop." },
+  { to = "dj-shadow", type = "influence", proximity = 4, note = "Defined the crate-digging sample collage he works in." },
+  { to = "chinese-man", type = "scene", proximity = 4, note = "French sample-based downtempo/hip hop of the same era." },
+  { to = "bonobo", type = "similar", proximity = 3, note = "Melodic downtempo with jazzy samples." },
+  { to = "dj-cam", type = "scene", proximity = 3, note = "French abstract hip hop and trip hop pioneer." },
+  { to = "blockhead", type = "similar", proximity = 3, note = "Moody, cinematic instrumental hip hop." },
+]

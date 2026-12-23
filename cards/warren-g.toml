@@ -5,8 +5,26 @@ spotify = "2B4ZHz4QDWJTXPFPgO5peE"
 begin = "1970"
 origin = "Long Beach"
 
-tags = ["us"]
+tags = ["g-funk", "west-coast-hip-hop", "gangsta-rap", "us"]
 
 links = [
   { to = "dr-dre", type = "family" },
+  { to = "tha-dogg-pound", type = "scene", proximity = 4, note = "Long Beach/Death Row g-funk of the same era." },
+  { to = "dj-quik", type = "similar", proximity = 4, note = "Smooth, funk-sampled West Coast production and rapping." },
+  { to = "domino", type = "scene", proximity = 3, note = "Melodic Long Beach g-funk of 1993–94." },
+  { to = "above-the-law", type = "influence", proximity = 3, note = "Early architects of the g-funk sound." },
+  { to = "kurupt", type = "scene", proximity = 3, note = "Fellow Death Row-circle West Coast rapper." },
+]
+
+tops = [
+  "Regulate",
+  "This D.J.",
+  "What’s Love Got to Do With It",
+  "I Shot the Sheriff",
+  "Do You See",
+  "Smokin’ Me Out",
+  "I Want It All",
+  "Annie Mae",
+  "Lookin’ at You",
+  "So Many Ways",
 ]
