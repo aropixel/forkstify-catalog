@@ -5,8 +5,27 @@ spotify = "6jU2Tt13MmXYk0ZBv1KmfO"
 begin = "1940"
 origin = "Urtijëi"
 
-tags = ["it"]
+tags = ["euro-disco", "disco", "synth-pop", "electronic", "it"]
 
 links = [
   { to = "sparks", type = "collab" },
+  { to = "cerrone", type = "similar", proximity = 4, note = "A fellow pioneer of long, sequencer-driven European disco." },
+  { to = "kraftwerk", type = "influence", proximity = 4, note = "German synth pioneers whose machine sound fed into Moroder's electronic disco." },
+  { to = "daft-punk", type = "influence", proximity = 4, note = "French house duo who openly worshipped him and recorded \"Giorgio by Moroder\" as a tribute." },
+  { to = "patrick-cowley", type = "similar", proximity = 4, note = "Took the Moroder synth-disco sound into hi-NRG." },
+  { to = "harold-faltermeyer", type = "similar", proximity = 4, note = "German producer who made synth-heavy 80s film scores in the same style." },
+  { to = "jean-michel-jarre", type = "similar", proximity = 3, note = "Another European synthesizer pioneer of the late-70s electronic boom." },
+]
+
+tops = [
+  "Chase",
+  "From Here to Eternity",
+  "Together in Electric Dreams",
+  "Never Ending Story",
+  "Call Me (Theme From American Gigolo)",
+  "(Theme from) Midnight Express",
+  "Son of My Father",
+  "Cat People (Putting Out Fire)",
+  "Looky, Looky",
+  "Reach Out",
 ]
