@@ -5,19 +5,26 @@ spotify = "0LlWS1VC17Bpd2RUd6enaQ"
 begin = "1970"
 origin = "Fontenay-sous-Bois"
 
-tags = ["pop", "singer-songwriter", "fr"]
+tags = ["chanson-francaise", "indie-pop", "singer-songwriter", "fr"]
 
 tops = [
-  "Bancal",
-  "Dans une case",
-  "Polka (feat. Mathieu Boogaerts)",
-  "Avant que je m'ennuie",
   "Ondulé",
+  "Super",
+  "Comment tu t'appelles ?",
+  "Bon bon",
+  "Ça m'étonne",
+  "J'en ai marre d'être bleu",
+  "Las Vegas",
+  "Quel été 2000",
+  "Avant que je m'ennuie",
+  "Siliguri",
 ]
 
 links = [
-  { to = "babx", type = "audience" },
-  { to = "arthur-h", type = "audience" },
-  { to = "bertrand-belin", type = "audience" },
-  { to = "albin-de-la-simone", type = "audience" },
+  { to = "albin-de-la-simone", type = "similar", proximity = 4, note = "Spare, offbeat new French chanson from the same circle." },
+  { to = "bertrand-belin", type = "similar", proximity = 4, note = "Minimalist French chanson that plays with rhythm and wording." },
+  { to = "jp-nataf", type = "similar", proximity = 4, note = "Light, playful French pop songwriting." },
+  { to = "philippe-katerine", type = "scene", proximity = 3, note = "Quirky, playful new French chanson from the same years." },
+  { to = "m", type = "scene", proximity = 3, note = "Peer in the 1990s new French chanson wave." },
+  { to = "vincent-delerm", type = "similar", proximity = 3, note = "Understated, wry French chanson." },
 ]

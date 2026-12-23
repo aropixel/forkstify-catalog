@@ -5,7 +5,7 @@ spotify = "4Rnbihd9aa3KWygk38BAZL"
 begin = "2002"
 origin = "Nantes"
 
-tags = ["fr", "2000s"]
+tags = ["chamber-pop", "chanson-francaise", "indie-pop", "fr", "2000s"]
 
 tops = [
   "Une danse de mauvais goût",
@@ -16,8 +16,6 @@ tops = [
 ]
 
 links = [
-  { to = "leonie-pernet", type = "audience" },
-  { to = "rebeka-warrior", type = "audience" },
-  { to = "la-femme", type = "audience" },
-  { to = "flavien-berger", type = "audience" },
+  { to = "flora-fishbach", type = "similar", proximity = 3, note = "Dark, theatrical French-language pop sung by a woman with a strong presence." },
+  { to = "klo-pelgag", type = "similar", proximity = 3, note = "Strange, string-led French-language chamber pop." },
 ]

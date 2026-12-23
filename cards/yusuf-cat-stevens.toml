@@ -5,19 +5,26 @@ spotify = "5OC5mCMdUlT4F8H9knv2AD"
 begin = "1948"
 origin = "Marylebone"
 
-tags = ["folk-rock", "rock", "singer-songwriter", "folk", "uk"]
+tags = ["singer-songwriter", "folk-rock", "nasheed", "folk-pop", "uk"]
 
 tops = [
-  "Lady D'Arbanville",
-  "Sad Lisa",
-  "Morning Has Broken",
-  "Moonshadow",
-  "Where Do The Children Play?",
+  "Father and Son",
+  "Roadsinger",
+  "Heaven / Where True Love Goes",
+  "Maybe There’s a World",
+  "Indian Ocean",
+  "Midday (Avoid City After Dark)",
+  "A Is for Allah",
+  "King of a Land",
+  "The Wind",
+  "Don’t Let Me Be Misunderstood",
 ]
 
 links = [
-  { to = "bob-dylan", type = "similar" },
-  { to = "the-beatles", type = "similar" },
-  { to = "paul-mccartney", type = "similar" },
-  { to = "john-lennon", type = "similar" },
+  { to = "sami-yusuf", type = "similar", proximity = 3, note = "British singer of modern Islamic devotional songs." },
+  { to = "zain-bikha", type = "similar", proximity = 3, note = "Nasheed singer who appears on his Islamic children's records." },
+  { to = "james-taylor", type = "similar", proximity = 4, note = "Soft-spoken acoustic singer-songwriter from the same early-1970s era." },
+  { to = "nick-drake", type = "similar", proximity = 3, note = "Gentle, introspective British acoustic folk of the same period." },
+  { to = "donovan", type = "scene", proximity = 3, note = "London folk-pop singer-songwriter from the same 1960s scene." },
+  { to = "paul-simon", type = "similar", proximity = 3, note = "Melodic acoustic songwriting with a spiritual, reflective side." },
 ]

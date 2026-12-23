@@ -5,19 +5,27 @@ spotify = "2Mu5NfyYm8n5iTomuKAEHl"
 begin = "1975"
 origin = "East Orange"
 
-tags = ["hip-hop", "neo-soul", "alternative-hip-hop", "contemporary-r-and-b", "us"]
+tags = ["neo-soul", "hip-hop-soul", "conscious-hip-hop", "r-and-b", "us"]
 
 tops = [
   "Doo Wop (That Thing)",
   "Ex-Factor",
-  "Can't Take My Eyes Off of You (I Love You Baby)",
-  "To Zion (feat. Carlos Santana)",
-  "The Miseducation of Lauryn Hill",
+  "Everything Is Everything",
+  "Lost Ones",
+  "To Zion",
+  "Can’t Take My Eyes Off of You",
+  "Nothing Even Matters",
+  "Final Hour",
+  "Turn Your Lights Down Low",
+  "The Sweetest Thing (album version)",
 ]
 
 links = [
   { to = "fugees", type = "member" },
-  { to = "wyclef-jean", type = "similar" },
-  { to = "kelis", type = "similar" },
-  { to = "bilal", type = "similar" },
+  { to = "erykah-badu", type = "similar", proximity = 5, note = "A central neo-soul voice of the late 90s, blending soul, hip hop and spirituality." },
+  { to = "d-angelo", type = "similar", proximity = 4, note = "A defining neo-soul artist of the same era; he sings on \"Nothing Even Matters\"." },
+  { to = "jill-scott", type = "similar", proximity = 4, note = "Neo-soul singer-poet who followed in the wake of Miseducation." },
+  { to = "india-arie", type = "similar", proximity = 3, note = "Thoughtful, positive neo-soul songs by a female singer." },
+  { to = "nina-simone", type = "influence", proximity = 4, note = "A deep influence on her; Hill sang several songs on the Nina Revisited tribute." },
+  { to = "bob-marley-and-the-wailers", type = "influence", proximity = 3, note = "Reggae and Rastafari run through her music, as in her \"Turn Your Lights Down Low\" cover." },
 ]

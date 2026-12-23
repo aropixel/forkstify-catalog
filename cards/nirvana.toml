@@ -6,14 +6,19 @@ begin = "1987"
 end = "1994-04-05"
 origin = "Aberdeen"
 
-tags = ["grunge", "rock-alternatif", "noise", "us", "90s"]
+tags = ["grunge", "alternative-rock", "punk-rock", "noise-rock", "us", "90s"]
 
 tops = [
   "Smells Like Teen Spirit",
   "Come as You Are",
   "Lithium",
-  "Heart-Shaped Box",
+  "In Bloom",
+  "Heart‐Shaped Box",
+  "All Apologies",
   "About a Girl",
+  "Polly",
+  "Pennyroyal Tea",
+  "Dumb",
 ]
 
 doors = [
@@ -22,9 +27,14 @@ doors = [
 ]
 
 links = [
-  { to = "pixies", type = "influence", note = "la dynamique doux-fort revendiquée par Cobain" },
   { to = "foo-fighters", type = "member", note = "fondé par Dave Grohl après 1994" },
-  { to = "sonic-youth", type = "scene", note = "parrains de la scène indépendante américaine" },
+  { to = "mudhoney", type = "scene", proximity = 5, note = "Fellow Sub Pop grunge band from the late-80s Seattle scene." },
+  { to = "melvins", type = "influence", proximity = 5, note = "Aberdeen sludge pioneers who mentored Cobain and shaped Bleach." },
+  { to = "soundgarden", type = "scene", proximity = 4, note = "A leading band in the early-90s Seattle grunge explosion." },
+  { to = "pixies", type = "influence", proximity = 4, note = "Cobain modeled the quiet-loud dynamics of Teen Spirit on them." },
+  { to = "alice-in-chains", type = "scene", proximity = 4, note = "Grunge band from the same Seattle wave." },
+  { to = "hole", type = "scene", proximity = 3, note = "Courtney Love's band, part of the same grunge and alternative milieu." },
+  { to = "sonic-youth", type = "influence", proximity = 3, note = "Noise-rock mentors who brought them to DGC and took them on tour." },
 ]
 
 description = """

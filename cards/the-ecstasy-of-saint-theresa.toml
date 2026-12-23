@@ -3,7 +3,7 @@ name = "The Ecstasy of Saint Theresa"
 mbid = "96b07e37-6c19-4241-920e-834496b1f263"
 begin = "1991"
 
-tags = ["cz", "90s"]
+tags = ["shoegaze", "dream-pop", "electronic", "cz", "90s"]
 
 tops = [
   "Dumb It",
@@ -11,4 +11,10 @@ tops = [
   "Noises of Silence",
   "1+1=11",
   "Ikarie XB1",
+]
+
+links = [
+  { to = "my-bloody-valentine", type = "influence", proximity = 4, note = "Their early guitar-noise shoegaze clearly follows My Bloody Valentine." },
+  { to = "slowdive", type = "similar", proximity = 4, note = "They share the same hazy, ethereal shoegaze sound of the early 1990s." },
+  { to = "cocteau-twins", type = "influence", proximity = 3, note = "Their dreamy female vocals and textures come from the Cocteau Twins." },
 ]

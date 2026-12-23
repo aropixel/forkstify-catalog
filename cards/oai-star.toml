@@ -3,20 +3,24 @@ name = "Oai Star"
 mbid = "50fe153a-ce53-4c36-bba3-7c00b58b78ae"
 begin = "2001"
 
-tags = ["fr", "2000s"]
+tags = ["ska-punk", "ragga", "punk-rock", "reggae", "fr", "2000s"]
 
 tops = [
-  "Mets Les Watts Cousin ! (Mets Les Watts Cousin !)",
-  "The Ballad Of Lux B. & Gari (The Ballad Of Lux B. & Gari)",
-  "Comme Un Fumigène (Comme Un Fumigène)",
-  "Chèri(e) (Chèri e)",
-  "Match De Gala (Match De Gala)",
+  "Va à Lourdes",
+  "Le Beat, la Guitare et les Voix",
+  "Faut que je chante",
+  "Tête brûlée",
+  "Baleti atòmico",
+  "Oxxitan Attitude",
+  "Les Fracas de la plaine",
+  "Babilona Burning",
+  "Armagideon Time",
 ]
 
 links = [
-  { to = "la-ruda-salska", type = "audience" },
-  { to = "spook-and-the-guay", type = "audience" },
-  { to = "marcel-et-son-orchestre", type = "audience" },
-  { to = "les-cameleons", type = "audience" },
-  { to = "massilia-sound-system", type = "scene", proximity = 5, note = "Marseille ragga-rock with festive, Occitan-flavoured energy." },
+  { to = "massilia-sound-system", type = "scene", proximity = 5, note = "The Marseille raggamuffin band its founders came from, with the same Occitan, festive spirit." },
+  { to = "moussu-t-e-lei-jovents", type = "scene", proximity = 4, note = "Another offshoot of Massilia Sound System, from the same Marseille Occitan scene." },
+  { to = "the-clash", type = "influence", proximity = 4, note = "A punk-reggae model; the band covers Armagideon Time." },
+  { to = "mano-negra", type = "similar", proximity = 3, note = "Rowdy French mix of punk, ska and street songs." },
+  { to = "the-ruts", type = "influence", proximity = 3, note = "Punk-reggae band; Babilona Burning is a version of their Babylon's Burning." },
 ]

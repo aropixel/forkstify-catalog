@@ -5,19 +5,26 @@ spotify = "0epOFNiUfyON9EYx7Tpr6V"
 begin = "1998"
 origin = "New York"
 
-tags = ["indie-rock", "garage-rock-revival", "post-punk-revival", "new-wave", "us", "90s"]
+tags = ["garage-rock-revival", "indie-rock", "post-punk-revival", "us", "90s"]
 
 tops = [
+  "Last Nite",
+  "Someday",
+  "Reptilia",
+  "Hard to Explain",
+  "You Only Live Once",
+  "12:51",
+  "Is This It",
   "The Adults Are Talking",
-  "Lonely in the Future",
-  "Dine N'Dash",
-  "Selfless",
-  "Psycho Shit",
+  "Heart in a Cage",
+  "Under Cover of Darkness",
 ]
 
 links = [
-  { to = "arctic-monkeys", type = "similar" },
-  { to = "interpol", type = "similar" },
-  { to = "blur", type = "similar" },
-  { to = "fontaines-d-c", type = "similar" },
+  { to = "the-libertines", type = "similar", proximity = 5, note = "The British side of the same early-2000s ragged guitar-rock revival." },
+  { to = "yeah-yeah-yeahs", type = "scene", proximity = 4, note = "Came up in the same early-2000s New York rock scene." },
+  { to = "interpol", type = "scene", proximity = 4, note = "New York post-punk revival from the same years." },
+  { to = "television", type = "influence", proximity = 4, note = "Their interlocking guitars, rooted in 1970s New York, shaped the Strokes' sound." },
+  { to = "the-velvet-underground", type = "influence", proximity = 4, note = "A key forerunner of their cool, deadpan New York rock." },
+  { to = "arctic-monkeys", type = "influence", proximity = 3, note = "Their early sound openly took a lot from the Strokes." },
 ]

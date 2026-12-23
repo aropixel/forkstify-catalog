@@ -5,19 +5,22 @@ spotify = "7B87nnff5Kbl42pSlOjpbm"
 begin = "2002"
 origin = "Praha"
 
-tags = ["hip-hop", "cz", "2000s"]
+tags = ["hip-hop", "boom-bap", "conscious-hip-hop", "cz", "2000s"]
 
 tops = [
-  "Apropó",
+  "Rolák",
   "Dezorient express",
-  "Procházka parkem",
-  "Hledá se rým (feat. Paulie Garand)",
-  "HODINY",
+  "Hip Hop",
+  "Rapviem",
+  "Kata-Strofy",
+  "Smrt žije",
+  "Klobouk Dolu",
+  "Hodinky s vodotryskem 2.0",
 ]
 
 links = [
-  { to = "tata-bojs", type = "scene" },
-  { to = "mnaga-a-zdorp", type = "audience" },
-  { to = "monkey-business", type = "audience" },
-  { to = "roman-holy", type = "audience" },
+  { to = "indy-and-wich", type = "scene", proximity = 4, note = "Prague boom-bap from the same 2000s Czech rap scene." },
+  { to = "la4", type = "scene", proximity = 3, note = "A Czech rapper from the same era who has guested with them." },
+  { to = "hugo-toxxx", type = "scene", proximity = 3, note = "A big name in Prague rap from the same period who has guested with them." },
+  { to = "supercrooo", type = "scene", proximity = 3, note = "A key Czech hip hop act of the 2000s." },
 ]

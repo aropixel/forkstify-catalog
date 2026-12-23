@@ -5,19 +5,25 @@ spotify = "3aKCo8gLJfuPYtr88aWKjF"
 begin = "1998"
 origin = "Paris"
 
-tags = ["downtempo", "electronic", "fr", "90s"]
+tags = ["downtempo", "trip-hop", "electronica", "chillout", "fr", "90s"]
 
 tops = [
   "Breathe",
-  "Breathe (Kid Francescoli Remix)",
-  "Breathe (Kartell Slow Remix)",
-  "Don't Look Back",
+  "Love Can Damage Your Health",
+  "Genetic World",
   "Smile",
+  "Into Everything",
+  "Don’t Look Back",
+  "Anyway",
+  "Ghost Girl",
+  "Close",
 ]
 
 links = [
-  { to = "air", type = "similar" },
-  { to = "kid-loco", type = "similar" },
-  { to = "massive-attack", type = "similar" },
-  { to = "the-cinematic-orchestra", type = "similar" },
+  { to = "air", type = "scene", proximity = 4, note = "Parisian downtempo electronica of the same wave." },
+  { to = "zero-7", type = "similar", proximity = 4, note = "Lush downtempo with guest female vocalists." },
+  { to = "morcheeba", type = "similar", proximity = 4, note = "Smooth trip hop driven by a female voice." },
+  { to = "hooverphonic", type = "similar", proximity = 3, note = "Cinematic trip-hop pop." },
+  { to = "royksopp", type = "similar", proximity = 3, note = "Melodic chillout electronica from the early 2000s." },
+  { to = "lamb", type = "similar", proximity = 3, note = "Electronic trip hop with a strong female lead." },
 ]

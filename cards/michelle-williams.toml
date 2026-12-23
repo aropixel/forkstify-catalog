@@ -5,17 +5,27 @@ spotify = "6t7nbFAc2dUa7oNu7kBOui"
 begin = "1980"
 origin = "Rockford"
 
-tags = ["contemporary-gospel", "contemporary-r-and-b", "gospel", "dance-pop", "us"]
+tags = ["urban-contemporary-gospel", "contemporary-gospel", "r-and-b", "dance-pop", "us"]
 
 tops = [
-  "Say Yes (ft. Beyoncé & Kelly Rowland)",
-  "Gospel Medley",
   "We Break the Dawn",
-  "If We Had Your Eyes (ft. Fantasia)",
-  "Need Your Help (ft. Eric Dawkins)",
+  "Say Yes",
+  "Hello Heartbreak",
+  "Heard a Word",
+  "Do You Know",
+  "The Greatest",
+  "Till the End of the World",
+  "Have You Ever",
+  "Fearless",
+  "Unexpected",
 ]
 
 links = [
   { to = "destinys-child", type = "member", note = "membre (2000–…)" },
   { to = "kelly-rowland", type = "scene", note = "même époque et pays, genres proches : contemporary-r-and-b, dance-pop" },
+  { to = "mary-mary", type = "similar", proximity = 4, note = "R&B-flavored modern gospel aimed at the same audience." },
+  { to = "kirk-franklin", type = "similar", proximity = 4, note = "Leading figure of urban gospel, the style of most of her solo work." },
+  { to = "yolanda-adams", type = "similar", proximity = 4, note = "Gospel singer who crossed over to R&B, like Williams." },
+  { to = "tamela-mann", type = "similar", proximity = 3, note = "Soulful contemporary gospel vocalist." },
+  { to = "cece-winans", type = "similar", proximity = 3, note = "Polished, R&B-tinged contemporary gospel." },
 ]

@@ -5,7 +5,7 @@ spotify = "4Pizl05TR32XfJD1btfu2T"
 begin = "1985"
 origin = "Teplice"
 
-tags = ["cz", "80s"]
+tags = ["avant-prog", "art-punk", "experimental-rock", "cz", "80s"]
 
 tops = [
   "Vločky",
@@ -13,4 +13,11 @@ tops = [
   "Pád",
   "Cesta",
   "Hollywood",
+]
+
+links = [
+  { to = "the-plastic-people-of-the-universe", type = "scene", proximity = 4, note = "Pillars of the Czech underground that Už jsme doma came out of." },
+  { to = "psi-vojaci", type = "scene", proximity = 3, note = "Fellow bands of the Czech alternative underground from the '80s." },
+  { to = "etron-fou-leloublan", type = "similar", proximity = 3, note = "Quirky, punky Rock in Opposition-style avant-rock." },
+  { to = "the-residents", type = "influence", proximity = 3, note = "Absurdist, theatrical avant-rock that the band draws on." },
 ]

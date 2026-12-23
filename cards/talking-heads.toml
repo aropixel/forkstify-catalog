@@ -6,20 +6,27 @@ begin = "1974"
 end = "1991"
 origin = "New York"
 
-tags = ["new-wave", "post-punk", "art-punk", "art-pop", "us", "70s"]
+tags = ["new-wave", "post-punk", "art-punk", "funk-rock", "us", "70s"]
 
 tops = [
-  "Psycho Killer",
-  "This Must Be the Place (Naive Melody)",
   "Once in a Lifetime",
+  "Psycho Killer",
   "Burning Down the House",
-  "This Must Be the Place (Naive Melody) (Live)",
+  "This Must Be the Place (Naive Melody)",
+  "Road to Nowhere",
+  "Life During Wartime",
+  "And She Was",
+  "Take Me to the River",
+  "Wild Wild Life",
+  "Born Under Punches (The Heat Goes On)",
 ]
 
 links = [
   { to = "tina-weymouth", type = "member", note = "membre (1975–1991)" },
-  { to = "david-bowie", type = "audience" },
-  { to = "the-b-52s", type = "similar" },
-  { to = "the-clash", type = "similar" },
-  { to = "the-cure", type = "similar" },
+  { to = "brian-eno", type = "influence", proximity = 4, note = "Produced three of their albums and helped shape the afro-funk sound of Remain in Light." },
+  { to = "television", type = "scene", proximity = 4, note = "Came up with them at CBGB in the mid-70s New York scene." },
+  { to = "devo", type = "similar", proximity = 4, note = "Nervy, cerebral American new wave." },
+  { to = "the-b-52s", type = "similar", proximity = 4, note = "Quirky, danceable American new wave." },
+  { to = "blondie", type = "scene", proximity = 3, note = "Another CBGB band that crossed over into new wave." },
+  { to = "fela-kuti", type = "influence", proximity = 3, note = "His Afrobeat polyrhythms were a direct model for Remain in Light." },
 ]

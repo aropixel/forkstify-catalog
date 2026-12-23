@@ -4,7 +4,7 @@ mbid = "06a9eb28-1dc5-488f-9572-a0ce6c6597c8"
 spotify = "1sojChx5H9UtPIVnRgHDGz"
 begin = "1994"
 
-tags = ["punk-rock", "punk", "rock", "cz", "90s"]
+tags = ["punk-rock", "alternative-rock", "pop-punk", "cz", "90s"]
 
 tops = [
   "Smoke and Fire",
@@ -15,9 +15,6 @@ tops = [
 ]
 
 links = [
-  { to = "horkyze-slize", type = "audience" },
-  { to = "chinaski", type = "audience" },
-  { to = "wanastowi-vjecy", type = "audience" },
-  { to = "divokej-bill", type = "audience" },
-  { to = "aneta-langerova", type = "audience" },
+  { to = "visaci-zamek", type = "scene", proximity = 3, note = "A fixture of Czech punk rock that shares the same audience." },
+  { to = "wanastowi-vjecy", type = "scene", proximity = 3, note = "Czech guitar rock with a punk energy from the same era." },
 ]

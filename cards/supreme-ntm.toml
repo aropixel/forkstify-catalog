@@ -6,20 +6,26 @@ begin = "1989"
 end = "2019"
 origin = "Paris"
 
-tags = ["hip-hop", "fr", "80s"]
+tags = ["hardcore-hip-hop", "hip-hop", "boom-bap", "conscious-hip-hop", "fr", "80s"]
 
 tops = [
+  "Seine-Saint-Denis Style",
+  "Ma Benz",
   "Laisse pas traîner ton fils",
-  "Ma Benz (feat. Lord Kossity)",
+  "Qu’est‐ce qu’on attend",
+  "La Fièvre",
+  "Paris sous les bombes",
+  "Pass pass le oinj",
+  "J'appuie sur la gâchette",
   "That's My People",
-  "Seine Saint-Denis Style",
-  "Sur le drapeau",
+  "Le Monde de demain",
 ]
 
 links = [
   { to = "joeystarr", type = "member", note = "member (…–…)" },
-  { to = "iam", type = "similar" },
-  { to = "assassin", type = "audience" },
-  { to = "akhenaton", type = "similar" },
-  { to = "saian-supa-crew", type = "audience" },
+  { to = "iam", type = "scene", proximity = 5, note = "Marseille's counterpart and rival in the founding generation of French rap." },
+  { to = "assassin", type = "scene", proximity = 4, note = "Paris rap group of the same era, militant and hardcore." },
+  { to = "ministere-a-m-e-r", type = "scene", proximity = 4, note = "Hard-edged Paris-suburb rap of the early-1990s generation." },
+  { to = "lunatic", type = "similar", proximity = 3, note = "Raw Hauts-de-Seine rap from the following wave." },
+  { to = "public-enemy", type = "influence", proximity = 3, note = "Their confrontational, political hip hop shaped NTM's sound and stance." },
 ]

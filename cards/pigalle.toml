@@ -5,7 +5,7 @@ spotify = "7xw0r7NBG7o1ns6AAQ7Qz7"
 begin = "1982"
 origin = "Paris"
 
-tags = ["alternative-rock", "chanson-francaise", "fr", "80s"]
+tags = ["alternative-rock", "chanson-francaise", "punk-rock", "fr", "80s"]
 
 tops = [
   "Dans la salle du bar-tabac de la rue des Martyrs",
@@ -16,8 +16,8 @@ tops = [
 ]
 
 links = [
-  { to = "les-v-r-p", type = "audience" },
-  { to = "les-wampas", type = "audience" },
-  { to = "francois-hadji-lazaro", type = "audience" },
-  { to = "tetes-raides", type = "similar" },
+  { to = "les-negresses-vertes", type = "scene", proximity = 4, note = "Part of the same 1980s Paris rock alternatif scene, mixing chanson, accordion and punk energy." },
+  { to = "mano-negra", type = "scene", proximity = 3, note = "Shared the 1980s French alternative rock scene and its street-chanson spirit." },
+  { to = "berurier-noir", type = "scene", proximity = 3, note = "A leading band of the same independent French rock alternatif movement." },
+  { to = "les-wampas", type = "scene", proximity = 3, note = "Paris alternative rock peers from the same era." },
 ]

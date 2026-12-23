@@ -5,12 +5,23 @@ spotify = "4a118edzJsiImCyPCZk6mY"
 begin = "2012"
 origin = "Paris"
 
-tags = ["fr", "2010s"]
+tags = ["post-punk", "coldwave", "dark-wave", "minimal-synth", "fr", "2010s"]
 
 tops = [
-  "Sentimental Animal",
+  "Distance",
   "The Others",
-  "Plasticity",
-  "Downcast",
+  "Double Zero",
+  "Superior State",
+  "Paralyzed",
+  "Last Stop",
+  "Sentimental Animal",
   "Euroshima",
+  "Downcast",
+]
+
+links = [
+  { to = "the-soft-moon", type = "similar", proximity = 4, note = "Driving, synth-heavy dark post-punk of the same 2010s revival." },
+  { to = "frustration", type = "scene", proximity = 4, note = "Parisian cold post-punk from the same Born Bad era scene." },
+  { to = "drab-majesty", type = "similar", proximity = 3, note = "Contemporary darkwave with a similar gothic synth palette." },
+  { to = "boy-harsher", type = "similar", proximity = 3, note = "2010s darkwave revival with a club pulse." },
 ]

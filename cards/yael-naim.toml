@@ -5,18 +5,25 @@ spotify = "32aFdXARUiqP81SXqIPD4w"
 begin = "1978"
 origin = "Paris"
 
-tags = ["singer-songwriter", "folk", "indie-folk", "pop", "fr"]
+tags = ["folk-pop", "singer-songwriter", "indie-pop", "chanson-francaise", "fr"]
 
 tops = [
   "New Soul",
-  "Toxic",
+  "Too Long",
   "Go to the River",
-  "Blame",
-  "Dream in My Head",
+  "Coward",
+  "Toxic",
+  "Paris",
+  "Far Far",
+  "Come Home",
+  "Older",
+  "Shelcha",
 ]
 
 links = [
-  { to = "keren-ann", type = "similar" },
-  { to = "camille", type = "similar" },
-  { to = "moriarty", type = "audience" },
+  { to = "feist", type = "similar", proximity = 4, note = "Gentle, intimate folk-pop by a female singer-songwriter." },
+  { to = "keren-ann", type = "similar", proximity = 4, note = "A Paris-based songwriter with Israeli roots, writing hushed songs in several languages." },
+  { to = "regina-spektor", type = "similar", proximity = 3, note = "Quirky, piano-led singer-songwriter pop." },
+  { to = "ay", type = "scene", proximity = 3, note = "An acoustic soul-folk singer who broke through in France in the same years." },
+  { to = "norah-jones", type = "similar", proximity = 3, note = "Soft, warm acoustic songs sung in an intimate voice." },
 ]

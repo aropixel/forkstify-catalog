@@ -6,18 +6,27 @@ begin = "1976"
 end = "2018"
 origin = "Prestwich"
 
-tags = ["post-punk", "alternative-dance", "art-punk", "indie-rock", "uk", "70s"]
+tags = ["post-punk", "art-punk", "garage-rock", "experimental-rock", "uk", "70s"]
 
 tops = [
   "Totally Wired",
-  "Blindness",
-  "Rowche Rumble (Bonus Track)",
-  "New Big Prinz",
-  "L.A.",
+  "Hit the North",
+  "Hip Priest",
+  "Cruiser's Creek",
+  "How I Wrote ‘Elastic Man’",
+  "The Classical",
+  "Repetition",
+  "Mr. Pharmacist",
+  "There’s a Ghost in My House",
+  "Free Range",
 ]
 
 links = [
-  { to = "the-cure", type = "similar" },
-  { to = "siouxsie-and-the-banshees", type = "similar" },
-  { to = "gun-club", type = "similar" },
+  { to = "can", type = "influence", proximity = 5, note = "Mark E. Smith was devoted to Can's repetitive krautrock grooves, and The Fall even wrote \"I Am Damo Suzuki\"." },
+  { to = "captain-beefheart", type = "influence", proximity = 4, note = "Beefheart's abrasive, surreal rock shaped The Fall's sound." },
+  { to = "pavement", type = "influence", proximity = 4, note = "Pavement openly took their slack, wordy indie rock from The Fall." },
+  { to = "wire", type = "similar", proximity = 4, note = "Both are angular, uncompromising British post-punk bands of the same era." },
+  { to = "joy-division", type = "scene", proximity = 3, note = "Both came out of the late-1970s Manchester post-punk scene." },
+  { to = "buzzcocks", type = "scene", proximity = 3, note = "Both belonged to the first wave of Manchester punk." },
+  { to = "lcd-soundsystem", type = "influence", proximity = 3, note = "James Murphy's talky, repetitive dance-punk owes a lot to The Fall." },
 ]

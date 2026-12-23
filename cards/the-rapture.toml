@@ -5,19 +5,26 @@ spotify = "166Dz1GX3xonSQ3Z6CQW26"
 begin = "1998"
 origin = "New York"
 
-tags = ["acid-house", "alternative-dance", "dance-punk", "house", "us", "90s"]
+tags = ["dance-punk", "post-punk-revival", "indie-rock", "us", "90s"]
 
 tops = [
-  "How Deep Is Your Love?",
-  "In the Grace of Your Love",
+  "House of Jealous Lovers",
   "Echoes",
-  "Sail Away",
-  "It Takes Time to Be a Man",
+  "Sister Saviour",
+  "Love Is All",
+  "Get Myself Into It",
+  "Whoo! Alright – Yeah… Uh Huh.",
+  "How Deep Is Your Love?",
+  "Pieces of the People We Love",
+  "Killing",
+  "The Sound",
 ]
 
 links = [
-  { to = "lcd-soundsystem", type = "similar" },
-  { to = "css", type = "audience" },
-  { to = "phoenix", type = "audience" },
-  { to = "naive-new-beaters", type = "audience" },
+  { to = "lcd-soundsystem", type = "scene", proximity = 5, note = "Both were at the heart of New York's DFA dance-punk scene in the early 2000s." },
+  { to = "radio-4", type = "scene", proximity = 4, note = "Another New York band mixing post-punk with dance grooves at the same time." },
+  { to = "gang-of-four", type = "influence", proximity = 4, note = "Their jagged funk-punk guitars are a direct model for the Rapture." },
+  { to = "public-image-ltd", type = "influence", proximity = 4, note = "PiL's disco-dub post-punk shaped the band's sound." },
+  { to = "liars", type = "scene", proximity = 3, note = "They came out of the same Brooklyn post-punk scene at the start of the 2000s." },
+  { to = "yeah-yeah-yeahs", type = "scene", proximity = 3, note = "Part of the same early-2000s New York rock revival." },
 ]

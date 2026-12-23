@@ -5,7 +5,7 @@ spotify = "1APMveRvLxWAB5AI0j11DD"
 begin = "2021"
 origin = "France"
 
-tags = ["fr", "2020s"]
+tags = ["electropop", "french-house", "fr", "2020s"]
 
 tops = [
   "Time Time",
@@ -16,8 +16,4 @@ links = [
   { to = "kronomuzik", type = "member" },
   { to = "myd", type = "member" },
   { to = "squeezie", type = "member" },
-  { to = "mcfly-and-carlito", type = "audience" },
-  { to = "norman", type = "audience" },
-  { to = "joyca", type = "audience" },
-  { to = "amixem", type = "audience" },
 ]

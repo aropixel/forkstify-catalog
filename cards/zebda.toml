@@ -5,19 +5,26 @@ spotify = "0eOdRJIL6L8AInJLre2uIP"
 begin = "1985"
 origin = "Toulouse"
 
-tags = ["boom-bap", "conscious-hip-hop", "hip-hop", "political-hip-hop", "fr", "80s"]
+tags = ["ska", "rai", "reggae", "rock", "fr", "80s"]
 
 tops = [
   "Tomber la chemise",
+  "Le Bruit et l'Odeur",
+  "Toulouse",
+  "Y’a pas d’arrangement",
   "Oualalaradime",
-  "Y' a pas d'arrangement",
-  "Tombés des nues",
-  "Le bruit et l'odeur",
+  "Ma rue",
+  "L’erreur est humaine",
+  "Le Talent",
+  "Je crois que ça va pas être possible",
+  "Arabadub",
 ]
 
 links = [
-  { to = "les-ogres-de-barback", type = "audience" },
-  { to = "fabulous-trobadors", type = "audience" },
-  { to = "tetes-raides", type = "audience" },
-  { to = "la-rue-ketanou", type = "audience" },
+  { to = "massilia-sound-system", type = "scene", proximity = 4, note = "Bands from southern France mixing reggae with local identity and political lyrics." },
+  { to = "mano-negra", type = "similar", proximity = 4, note = "Multilingual French mix of rock, ska and world music with a festive, political edge." },
+  { to = "gnawa-diffusion", type = "similar", proximity = 4, note = "French-Algerian band mixing reggae, raï and chaabi with political lyrics." },
+  { to = "carte-de-sejour", type = "influence", proximity = 3, note = "Pioneering French-Maghrebi rock band that opened the way for Zebda." },
+  { to = "rachid-taha", type = "similar", proximity = 3, note = "Blends rock and raï, singing about Maghrebi life in France." },
+  { to = "manu-chao", type = "similar", proximity = 3, note = "Upbeat, multicultural songs full of activism." },
 ]

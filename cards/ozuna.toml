@@ -5,17 +5,25 @@ spotify = "1i8SpTcr7yvPOmcqrbnVXY"
 begin = "1992"
 origin = "San Juan"
 
-tags = ["reggaeton", "latin", "trap-latino", "pr"]
+tags = ["reggaeton", "trap-latino", "latin-pop", "pr"]
 
 tops = [
-  "Baila Baila Baila",
-  "Del Mar",
-  "MAMACITA",
-  "Yo x Ti, Tu x Mi",
-  "Criminal",
+  "Taki Taki",
+  "Dile que tú me quieres",
+  "Se preparó",
+  "La modelo",
+  "Si no te quiere",
+  "Baila baila baila",
+  "Vaina loca",
+  "Única",
+  "El farsante",
+  "China",
 ]
 
 links = [
-  { to = "j-balvin", type = "similar" },
-  { to = "farruko", type = "audience" },
+  { to = "anuel-aa", type = "similar", proximity = 5, note = "Frequent collaborator at the heart of the same urbano wave." },
+  { to = "bad-bunny", type = "scene", proximity = 4, note = "Puerto Rican reggaeton/trap star of the same generation." },
+  { to = "j-balvin", type = "similar", proximity = 4, note = "Melodic, pop-leaning reggaeton of the same years." },
+  { to = "nicky-jam", type = "similar", proximity = 4, note = "Romantic reggaeton, frequent collaborator." },
+  { to = "daddy-yankee", type = "influence", proximity = 4, note = "Reggaeton pioneer whose path Ozuna follows." },
 ]

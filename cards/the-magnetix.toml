@@ -4,7 +4,7 @@ mbid = "4c406534-0aa1-4dfa-af28-12a229502492"
 spotify = "6xe7SafJ2VCNtjxhmHDhKh"
 origin = "Bordeaux"
 
-tags = ["fr"]
+tags = ["garage-rock", "garage-punk", "garage-psych", "fr"]
 
 tops = [
   "It's Magnetic Me",
@@ -15,8 +15,6 @@ tops = [
 ]
 
 links = [
-  { to = "frantic-flintstones", type = "audience" },
-  { to = "krewmen", type = "audience" },
-  { to = "the-quakes", type = "audience" },
-  { to = "demented-are-go", type = "audience" },
+  { to = "the-cramps", type = "influence", proximity = 4, note = "Their primitive, reverb-soaked trash garage owes a lot to The Cramps." },
+  { to = "the-oblivians", type = "similar", proximity = 3, note = "The same raw, lo-fi stripped-down garage punk." },
 ]

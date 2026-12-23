@@ -3,9 +3,20 @@ name = "Maceo & the Macks"
 mbid = "6bd34fc8-84de-4c32-a2d5-1f43d148a177"
 spotify = "0rDIqnqwAmDPL1gyzoFH9y"
 
-tags = ["us", "funk", "jazz"]
+tags = ["funk", "soul", "deep-funk", "us"]
 
 tops = [
-  "Cross The Tracks (We Better Go Back)",
-  "Parrty (Pt. 1)",
+  "Cross the Track (We Better Go Back)",
+  "Soul Power 74",
+  "Parrty, Part 1",
+  "The Soul of a Black Man",
+]
+
+links = [
+  { to = "the-j-b-s", type = "similar", proximity = 5, note = "The same James Brown studio band and horns playing hard, tight People Records funk." },
+  { to = "james-brown", type = "influence", proximity = 5, note = "Brown produced and shaped the group's sound. Their records came out on his People label." },
+  { to = "fred-wesley", type = "similar", proximity = 4, note = "Wesley was Maceo's horn partner in the J.B.'s and also led instrumental funk records of his own." },
+  { to = "lyn-collins", type = "scene", proximity = 4, note = "Lyn Collins was a labelmate in the mid-70s James Brown People Records stable." },
+  { to = "bobby-byrd", type = "scene", proximity = 4, note = "Bobby Byrd was another singer in the James Brown camp, cutting raw funk sides in the same years." },
+  { to = "the-meters", type = "similar", proximity = 3, note = "The Meters were a fellow 70s instrumental funk band with a sparse, breakbeat-heavy groove." },
 ]

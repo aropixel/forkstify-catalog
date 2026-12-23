@@ -6,19 +6,26 @@ begin = "1964"
 end = "1996"
 origin = "London"
 
-tags = ["rock", "mod", "beat-music", "rock-and-roll", "uk", "60s"]
+tags = ["rock", "beat-music", "british-rhythm-and-blues", "baroque-pop", "uk", "60s"]
 
 tops = [
-  "Sunny Afternoon",
-  "Supersonic Rocket Ship",
-  "Nothin' in the World Can Stop Me Worryin' 'Bout That Girl",
-  "Living on a Thin Line",
+  "You Really Got Me",
   "Waterloo Sunset",
+  "Lola",
+  "All Day and All of the Night",
+  "Sunny Afternoon",
+  "Tired of Waiting for You",
+  "Dedicated Follower of Fashion",
+  "A Well Respected Man",
+  "Days",
+  "Come Dancing",
 ]
 
 links = [
-  { to = "the-beatles", type = "similar" },
-  { to = "the-zombies", type = "similar" },
-  { to = "donovan", type = "audience" },
-  { to = "bob-dylan", type = "similar" },
+  { to = "the-who", type = "scene", proximity = 4, note = "London mod-era peers who went from power chords to rock operas." },
+  { to = "the-rolling-stones", type = "scene", proximity = 4, note = "Same British Invasion R&B wave out of 1960s London." },
+  { to = "small-faces", type = "similar", proximity = 4, note = "Very English, music-hall-tinged mod pop and rock." },
+  { to = "the-beatles", type = "scene", proximity = 3, note = "British Invasion peers who moved into studio pop at the same time." },
+  { to = "the-jam", type = "influence", proximity = 4, note = "Paul Weller took up the Kinks' sharp English social sketches; they covered David Watts." },
+  { to = "blur", type = "influence", proximity = 4, note = "Britpop's character songs about English life trace back to Ray Davies." },
 ]

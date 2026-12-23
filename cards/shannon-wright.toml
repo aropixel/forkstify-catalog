@@ -4,7 +4,7 @@ mbid = "d5fd4600-318d-457b-9cbb-b74633c51ed5"
 spotify = "0EFjqHtrF5Igj7ndAMb6Ug"
 origin = "Jacksonville"
 
-tags = ["experimental", "folk-rock", "indie-rock", "singer-songwriter", "us"]
+tags = ["indie-rock", "singer-songwriter", "slowcore", "us"]
 
 tops = [
   "These Present Arms",
@@ -15,8 +15,7 @@ tops = [
 ]
 
 links = [
-  { to = "pj-harvey", type = "similar" },
-  { to = "tindersticks", type = "similar" },
-  { to = "troy-von-balthazar", type = "audience" },
-  { to = "laetitia-sheriff", type = "audience" },
+  { to = "pj-harvey", type = "similar", proximity = 4, note = "Raw, intense, guitar- and piano-driven songwriting by a fierce female voice." },
+  { to = "cat-power", type = "similar", proximity = 4, note = "Brooding, stripped-down 90s/2000s indie singer-songwriter." },
+  { to = "scout-niblett", type = "similar", proximity = 3, note = "Stark, emotionally raw indie rock on a similar underground circuit." },
 ]

@@ -5,19 +5,26 @@ spotify = "61NKNrhSMTYg2q0f3vS46e"
 begin = "1968"
 origin = "Thouars"
 
-tags = ["pop", "singer-songwriter", "fr"]
+tags = ["chanson-francaise", "art-pop", "indie-pop", "electropop", "fr"]
 
 tops = [
-  "Je te donnerais",
   "Louxor j'adore",
-  "La banane",
-  "Qu'est-ce que t'es beau",
-  "Ne partons pas fâchés",
+  "Je vous emmerde",
+  "Mon cœur balance",
+  "100% V.I.P.",
+  "Le 20-04-2005",
+  "Parlez-vous Anglais Mr Katerine ?",
+  "Excuse-moi",
+  "Moment parfait",
+  "Sous mon bob",
+  "Le Jardin anglais",
 ]
 
 links = [
-  { to = "arthur-h", type = "audience" },
-  { to = "m", type = "audience" },
-  { to = "brigitte-fontaine", type = "similar" },
-  { to = "miossec", type = "audience" },
+  { to = "bertrand-burgalat", type = "similar", proximity = 4, note = "A fellow French dandy who mixes kitsch, wit and pop arranged in the 1960s manner." },
+  { to = "sebastien-tellier", type = "similar", proximity = 4, note = "Eccentric, deadpan French pop that swings between electronic and crooner modes." },
+  { to = "dominique-a", type = "scene", proximity = 3, note = "A peer in the 1990s French indie chanson scene around Nantes, both early Lithium-era voices." },
+  { to = "mathieu-boogaerts", type = "similar", proximity = 3, note = "Offbeat, minimalist and playful new French chanson." },
+  { to = "pizzicato-five", type = "similar", proximity = 3, note = "The same easy-listening, bossa-tinged kitsch pop found on Katerine's 1990s records." },
+  { to = "serge-gainsbourg", type = "influence", proximity = 3, note = "Provocative, ironic French pop that Katerine's absurdist chanson descends from." },
 ]

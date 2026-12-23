@@ -5,19 +5,26 @@ spotify = "77oD8X9qLXZhpbCjv53l5n"
 begin = "1989"
 origin = "Buffalo"
 
-tags = ["dream-pop", "indie-rock", "chamber-pop", "experimental-rock", "us", "80s"]
+tags = ["neo-psychedelia", "dream-pop", "psychedelic-rock", "noise-pop", "us", "80s"]
 
 tops = [
   "Goddess on a Hiway",
-  "Big Boss Man",
+  "Holes",
+  "Opus 40",
   "The Dark Is Rising",
+  "Delta Sun Bottleneck Stomp",
+  "Car Wash Hair",
+  "Chasing a Bee",
+  "Nite and Fog",
+  "Endlessly",
   "Tonite It Shows",
-  "Tides Of The Moon",
 ]
 
 links = [
-  { to = "pj-harvey", type = "similar" },
-  { to = "tindersticks", type = "similar" },
-  { to = "nick-cave-and-the-bad-seeds", type = "audience" },
-  { to = "beck", type = "similar" },
+  { to = "the-flaming-lips", type = "similar", proximity = 5, note = "Sister band of orchestral neo-psychedelia, sharing members and producer Dave Fridmann." },
+  { to = "grandaddy", type = "similar", proximity = 4, note = "Wistful, lo-fi orchestral indie from the same late-90s moment." },
+  { to = "sparklehorse", type = "similar", proximity = 4, note = "Fragile, dreamy American psychedelia with ghostly vocals." },
+  { to = "spiritualized", type = "similar", proximity = 4, note = "Grand, spacey psychedelic rock that moved from noise to symphonic swell." },
+  { to = "midlake", type = "similar", proximity = 3, note = "Pastoral, orchestral Americana-tinged psych-pop." },
+  { to = "super-furry-animals", type = "similar", proximity = 3, note = "Psychedelic pop contemporaries with lush, eccentric arrangements." },
 ]

@@ -5,19 +5,25 @@ spotify = "7siPLyFwRFYQkKgWKJ5Sod"
 begin = "1994"
 origin = "Portland"
 
-tags = ["alternative-rock", "indie-pop", "indie-rock", "neo-psychedelia", "us", "90s"]
+tags = ["neo-psychedelia", "alternative-rock", "indie-rock", "psychedelic-rock", "us", "90s"]
 
 tops = [
   "Bohemian Like You",
+  "Not If You Were the Last Junkie on Earth",
+  "Every Day Should Be a Holiday",
   "We Used To Be Friends",
-  "Sleep",
   "Get Off",
-  "Mohammed",
+  "Godless",
+  "Boys Better",
+  "You Were the Last High",
+  "Plan A",
+  "Ride",
 ]
 
 links = [
-  { to = "the-kills", type = "similar" },
-  { to = "beck", type = "similar" },
-  { to = "blur", type = "similar" },
-  { to = "arcade-fire", type = "similar" },
+  { to = "the-brian-jonestown-massacre", type = "scene", proximity = 5, note = "Friends and rivals in 90s US neo-psychedelia, as shown in the film Dig!." },
+  { to = "the-velvet-underground", type = "influence", proximity = 4, note = "Their drone and cool attitude are the band's main model." },
+  { to = "black-rebel-motorcycle-club", type = "similar", proximity = 3, note = "Fuzzy, Velvets-influenced American rock from the same era." },
+  { to = "spacemen-3", type = "influence", proximity = 3, note = "Drugged-out drone rock that shaped their early albums." },
+  { to = "the-black-angels", type = "similar", proximity = 3, note = "Later US neo-psychedelia from the same family." },
 ]

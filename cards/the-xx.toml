@@ -5,19 +5,25 @@ spotify = "3iOvXCl6edW5Um0fXEBRXy"
 begin = "2005"
 origin = "Wandsworth"
 
-tags = ["indie-pop", "alternative-dance", "indietronica", "alternative-pop", "uk", "2000s"]
+tags = ["indie-pop", "dream-pop", "indietronica", "uk", "2000s"]
 
 tops = [
   "Intro",
   "Crystalised",
+  "Islands",
   "VCR",
   "Angels",
-  "Islands",
+  "Basic Space",
+  "On Hold",
+  "Shelter",
+  "Chained",
+  "Say Something Loving",
 ]
 
 links = [
-  { to = "alt-j", type = "similar" },
-  { to = "m83", type = "audience" },
-  { to = "archive", type = "audience" },
-  { to = "isaac-delusion", type = "similar" },
+  { to = "daughter", type = "similar", proximity = 4, note = "Hushed, reverb-heavy London indie with intimate vocals." },
+  { to = "beach-house", type = "similar", proximity = 4, note = "Sparse, dreamy indie pop built on atmosphere." },
+  { to = "james-blake", type = "scene", proximity = 4, note = "London artist of the same years mixing minimal electronics with soul-tinged melancholy." },
+  { to = "warpaint", type = "similar", proximity = 3, note = "Moody, minimal guitar indie of the same era." },
+  { to = "mount-kimbie", type = "scene", proximity = 3, note = "London post-dubstep act close to Jamie xx's electronic side." },
 ]

@@ -8,16 +8,24 @@ origin = "Brooklyn"
 tags = ["indie-rock", "alternative-rock", "chamber-pop", "post-punk-revival", "us", "90s"]
 
 tops = [
-  "I Need My Girl",
-  "About Today",
   "Fake Empire",
-  "Light Years",
-  "The Alcott (feat. Taylor Swift)",
+  "Bloodbuzz Ohio",
+  "Mr. November",
+  "About Today",
+  "Terrible Love",
+  "I Need My Girl",
+  "Slow Show",
+  "Sorrow",
+  "Mistaken for Strangers",
+  "Graceless",
 ]
 
 links = [
-  { to = "half-moon-run", type = "similar" },
-  { to = "sharon-van-etten", type = "audience" },
-  { to = "band-of-horses", type = "similar" },
-  { to = "the-shins", type = "audience" },
+  { to = "interpol", type = "scene", proximity = 4, note = "New York indie rock of the 2000s with dark baritone vocals and post-punk roots." },
+  { to = "editors", type = "similar", proximity = 4, note = "Brooding baritone-led indie rock with a post-punk edge." },
+  { to = "frightened-rabbit", type = "similar", proximity = 3, note = "Melancholic, literate indie rock that builds to big emotional climaxes." },
+  { to = "bon-iver", type = "scene", proximity = 3, note = "Close collaborators in the same indie world (Big Red Machine, Aaron Dessner productions)." },
+  { to = "the-war-on-drugs", type = "similar", proximity = 3, note = "Slow-building, introspective American indie rock." },
+  { to = "joy-division", type = "influence", proximity = 3, note = "Their baritone gloom and driving rhythms echo Joy Division." },
+  { to = "leonard-cohen", type = "influence", proximity = 3, note = "Berninger's deep voice and wry, desolate lyrics come from Cohen's line of songwriting." },
 ]

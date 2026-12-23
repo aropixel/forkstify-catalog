@@ -5,7 +5,7 @@ spotify = "0x9HCT7ZZlOEfLSVCDi5SO"
 begin = "2016"
 origin = "Toulouse"
 
-tags = ["space-rock", "psychedelic-rock", "heavy-psych", "progressive-rock", "fr", "2010s"]
+tags = ["space-rock", "heavy-psych", "psychedelic-rock", "stoner-rock", "fr", "2010s"]
 
 tops = [
   "Fantasia",
@@ -16,8 +16,9 @@ tops = [
 ]
 
 links = [
-  { to = "all-them-witches", type = "audience" },
-  { to = "earth-tongue", type = "audience" },
-  { to = "pigs-pigs-pigs-pigs-pigs-pigs-pigs", type = "audience" },
-  { to = "uncle-acid-and-the-deadbeats", type = "audience" },
+  { to = "king-gizzard-and-the-lizard-wizard", type = "similar", proximity = 4, note = "Hard-driving, sci-fi psychedelic rock." },
+  { to = "oh-sees", type = "similar", proximity = 4, note = "Loud, propulsive garage-psych jams." },
+  { to = "hawkwind", type = "influence", proximity = 4, note = "The original sci-fi space rock they build on." },
+  { to = "elder", type = "similar", proximity = 3, note = "Long, heavy psych-rock pieces." },
+  { to = "mars-red-sky", type = "scene", proximity = 3, note = "Another French heavy psych band of the same years." },
 ]

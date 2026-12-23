@@ -5,21 +5,28 @@ spotify = "7wcH6naXfssACcXRregV1H"
 begin = "1942"
 origin = "Walton"
 
-tags = ["pop", "pop-rock", "rock", "rock-and-roll", "uk"]
+tags = ["pop-rock", "rock", "soft-rock", "classic-rock", "uk"]
 
 tops = [
-  "FourFiveSeconds",
+  "Maybe I'm Amazed",
+  "Uncle Albert / Admiral Halsey",
+  "Wonderful Christmastime",
+  "Coming Up",
+  "Ebony and Ivory",
   "Say Say Say",
-  "Live And Let Die",
-  "Let Me Roll It",
-  "Let 'Em In",
+  "Another Day",
+  "No More Lonely Nights",
+  "Temporary Secretary",
+  "Junk",
 ]
 
 links = [
   { to = "the-beatles", type = "member", note = "membre (1960–1970)" },
   { to = "wings", type = "member", note = "membre (1971–1981)" },
-  { to = "john-lennon", type = "similar" },
-  { to = "david-bowie", type = "similar" },
-  { to = "eagles", type = "similar" },
-  { to = "eric-clapton", type = "similar" },
+  { to = "john-lennon", type = "similar", proximity = 5, note = "His Beatles songwriting partner, who also had a solo career running alongside his." },
+  { to = "george-harrison", type = "similar", proximity = 4, note = "A fellow Beatle with a melodic solo pop-rock career." },
+  { to = "elton-john", type = "similar", proximity = 4, note = "Both are piano-driven British pop-rock hitmakers of the '70s." },
+  { to = "the-beach-boys", type = "influence", proximity = 3, note = "Brian Wilson's melodic, layered pop was a rival and an influence on McCartney." },
+  { to = "elvis-costello", type = "similar", proximity = 3, note = "He co-wrote with McCartney in the late '80s and shares his craft-pop sensibility." },
+  { to = "ringo-starr", type = "similar", proximity = 3, note = "A fellow Beatle making warm, easygoing solo pop rock." },
 ]

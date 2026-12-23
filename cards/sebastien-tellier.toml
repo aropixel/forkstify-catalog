@@ -5,19 +5,26 @@ spotify = "23ymPLjbtAMzTJS2qRtQ8Z"
 begin = "1975"
 origin = "Le Plessis-Bouchard"
 
-tags = ["ambient-pop", "downtempo", "electronic", "french-house", "fr"]
+tags = ["electropop", "synth-pop", "french-house", "chamber-pop", "fr"]
 
 tops = [
-  "Attraction",
-  "La ritournelle",
+  "La Ritournelle",
+  "Divine",
+  "Sexual Sportswear",
+  "Kilometer",
+  "L’amour et la violence",
   "Roche",
-  "L'amour et la violence",
+  "Cochon ville",
+  "Fingers of Steel",
   "Look",
+  "Pépito bleu",
 ]
 
 links = [
-  { to = "metronomy", type = "audience" },
-  { to = "baxter-dury", type = "audience" },
-  { to = "isaac-delusion", type = "audience" },
-  { to = "flavien-berger", type = "audience" },
+  { to = "air", type = "similar", proximity = 5, note = "Retro-futurist French pop with lush synths and soft vocals; Tellier started out on their Record Makers circle." },
+  { to = "daft-punk", type = "scene", proximity = 4, note = "Guy-Manuel de Homem-Christo produced Sexuality; both belong to the French Touch." },
+  { to = "phoenix", type = "scene", proximity = 4, note = "Versailles-era French pop with the same taste for polished 80s sounds." },
+  { to = "kavinsky", type = "scene", proximity = 3, note = "Ed Banger-adjacent French synth retro-futurism; remixed Roche." },
+  { to = "sebastian", type = "scene", proximity = 3, note = "Ed Banger electro producer who remixed and worked with him." },
+  { to = "christophe", type = "influence", proximity = 3, note = "Romantic, eccentric French crooner whose spirit Tellier often channels." },
 ]

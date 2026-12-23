@@ -5,19 +5,26 @@ spotify = "3gdbcIdNypBsYNu3iiCjtN"
 begin = "1976"
 origin = "Athens"
 
-tags = ["pop-rock", "dance-pop", "new-wave", "pop", "us", "70s"]
+tags = ["new-wave", "dance-rock", "post-punk", "surf-rock", "us", "70s"]
 
 tops = [
   "Rock Lobster",
+  "Love Shack",
+  "Roam",
   "Planet Claire",
-  "Love Shack (Edit)",
-  "Rock Lobster (Live)",
+  "Private Idaho",
+  "Deadbeat Club",
   "Dance This Mess Around",
+  "Give Me Back My Man",
+  "Party Out of Bounds",
+  "Good Stuff",
 ]
 
 links = [
-  { to = "talking-heads", type = "similar" },
-  { to = "the-cure", type = "similar" },
-  { to = "new-order", type = "similar" },
-  { to = "depeche-mode", type = "similar" },
+  { to = "pylon", type = "scene", proximity = 5, note = "Fellow pioneers of the late-70s Athens, Georgia dance-rock scene." },
+  { to = "r-e-m", type = "scene", proximity = 4, note = "Came out of the same Athens scene right after them." },
+  { to = "talking-heads", type = "similar", proximity = 4, note = "Quirky, danceable American new wave from the same years." },
+  { to = "devo", type = "similar", proximity = 4, note = "Kitsch-loving, robotic new wave with a sense of humour." },
+  { to = "tom-tom-club", type = "similar", proximity = 3, note = "Playful, party-minded new wave dance music." },
+  { to = "blondie", type = "similar", proximity = 3, note = "New wave mixing retro pop and girl-group style with dance music." },
 ]

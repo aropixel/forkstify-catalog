@@ -8,17 +8,25 @@ origin = "Santa Monica"
 tags = ["dream-pop", "slowcore", "psychedelic-folk", "alternative-rock", "us", "80s"]
 
 tops = [
-  "Fade Into You (The Avener Rework)",
+  "Fade Into You",
+  "Halah",
   "Into Dust",
-  "Look On Down From The Bridge",
-  "Blue Light",
-  "Roseblood",
+  "Flowers in December",
+  "She's My Baby",
+  "Blue Flower",
+  "So Tonight That I Might See",
+  "Five String Serenade",
+  "Look on Down From the Bridge",
+  "California",
 ]
 
 links = [
   { to = "hope-sandoval", type = "member", note = "membre (1988–…)" },
-  { to = "elliott-smith", type = "audience" },
-  { to = "fiona-apple", type = "audience" },
-  { to = "radiohead", type = "audience" },
-  { to = "yo-la-tengo", type = "similar" },
+  { to = "hope-sandoval-and-the-warm-inventions", type = "similar", proximity = 5, note = "Hope Sandoval's own band carries on the same hushed, slow-burning sound." },
+  { to = "opal", type = "influence", proximity = 4, note = "David Roback's earlier Paisley Underground band, the direct forerunner of Mazzy Star." },
+  { to = "cowboy-junkies", type = "similar", proximity = 4, note = "Slow, smoky, country-tinged songs led by a languid female voice." },
+  { to = "galaxie-500", type = "similar", proximity = 4, note = "Hazy, reverb-soaked slowcore with the same dreamy drift." },
+  { to = "the-velvet-underground", type = "influence", proximity = 4, note = "Their drone and quiet ballads shaped Mazzy Star's sound." },
+  { to = "beach-house", type = "influence", proximity = 4, note = "Later dream-pop duo widely heard as heirs to Mazzy Star's mood." },
+  { to = "low", type = "similar", proximity = 3, note = "Slowcore peers with spare, unhurried, hypnotic songs." },
 ]

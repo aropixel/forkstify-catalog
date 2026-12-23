@@ -5,7 +5,7 @@ spotify = "3dy8kIwzqBk3FvlJkfhVjy"
 begin = "2016"
 origin = "Natitingou"
 
-tags = ["bj", "2010s"]
+tags = ["highlife", "afro-funk", "afrobeat", "bj", "2010s"]
 
 tops = [
   "La musique",
@@ -16,8 +16,7 @@ tops = [
 ]
 
 links = [
-  { to = "vaudou-game", type = "audience" },
-  { to = "madalitso-band", type = "audience" },
-  { to = "arat-kilo", type = "audience" },
-  { to = "ajate", type = "audience" },
+  { to = "orchestre-poly-rythmo-de-cotonou", type = "scene", proximity = 3, note = "Both are landmarks of Beninese dance-band music." },
+  { to = "les-amazones-d-afrique", type = "similar", proximity = 3, note = "West African women's groups that sing about girls' and women's rights." },
+  { to = "angelique-kidjo", type = "influence", proximity = 3, note = "Benin's best-known female voice, a model for the band." },
 ]

@@ -5,19 +5,27 @@ spotify = "7guDJrEfX3qb6FEbdPA5qi"
 begin = "1950"
 origin = "Saginaw"
 
-tags = ["soul", "contemporary-r-and-b", "funk", "pop", "us"]
+tags = ["soul", "funk", "r-and-b", "pop-soul", "us"]
 
 tops = [
-  "Part-Time Lover",
   "Superstition",
-  "I Just Called To Say I Love You",
-  "Isn't She Lovely",
-  "Master Blaster (Jammin')",
+  "Sir Duke",
+  "I Wish",
+  "Signed, Sealed, Delivered I’m Yours",
+  "You Are the Sunshine of My Life",
+  "Living for the City",
+  "My Cherie Amour",
+  "I Just Called to Say I Love You",
+  "For Once in My Life",
+  "Master Blaster (Jammin’)",
 ]
 
 links = [
-  { to = "marvin-gaye", type = "similar" },
-  { to = "the-temptations", type = "audience" },
-  { to = "aretha-franklin", type = "similar" },
-  { to = "james-brown", type = "audience" },
+  { to = "marvin-gaye", type = "scene", proximity = 5, note = "Motown soul giant whose 1970s artistic freedom ran in parallel with Stevie's." },
+  { to = "donny-hathaway", type = "similar", proximity = 4, note = "Keyboard-led, gospel-rooted progressive soul of the early 1970s." },
+  { to = "prince", type = "influence", proximity = 4, note = "Like Stevie, he played every instrument, and he drew heavily on Stevie's funk and pop." },
+  { to = "ray-charles", type = "influence", proximity = 4, note = "A blind soul pioneer whom young Stevie paid tribute to on an album." },
+  { to = "curtis-mayfield", type = "similar", proximity = 3, note = "Socially conscious 1970s soul and funk." },
+  { to = "michael-jackson", type = "scene", proximity = 3, note = "Motown child star who became a pop-soul superstar." },
+  { to = "earth-wind-and-fire", type = "similar", proximity = 3, note = "Joyful, horn-driven 1970s funk and soul." },
 ]

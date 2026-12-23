@@ -5,19 +5,26 @@ spotify = "0vYkHhJ48Bs3jWcvZXvOrP"
 begin = "1946"
 origin = "Chicago"
 
-tags = ["art-rock", "proto-punk", "garage-rock", "rock", "us"]
+tags = ["punk-rock", "proto-punk", "art-punk", "art-rock", "us"]
 
 tops = [
   "Because the Night",
-  "Smells Like Teen Spirit",
+  "Gloria",
   "People Have the Power",
-  "Frederick",
   "Dancing Barefoot",
+  "Free Money",
+  "Redondo Beach",
+  "Land",
+  "Frederick",
+  "Pissing in a River",
+  "Birdland",
 ]
 
 links = [
-  { to = "david-bowie", type = "similar" },
-  { to = "lou-reed", type = "similar" },
-  { to = "iggy-pop", type = "audience" },
-  { to = "marianne-faithfull", type = "audience" },
+  { to = "television", type = "scene", proximity = 5, note = "They came up beside her at CBGB in mid-70s New York, both playing poetic, guitar-driven punk." },
+  { to = "lou-reed", type = "influence", proximity = 4, note = "His streetwise, literary New York rock shaped her own." },
+  { to = "the-velvet-underground", type = "influence", proximity = 4, note = "Her raw art-rock comes straight out of the Velvets; John Cale produced Horses." },
+  { to = "ramones", type = "scene", proximity = 3, note = "They were part of the same CBGB punk scene in 1970s New York." },
+  { to = "pj-harvey", type = "influence", proximity = 4, note = "Her fierce, poetic female rock voice comes out of Smith's example." },
+  { to = "bob-dylan", type = "influence", proximity = 3, note = "His poetic songwriting was one of her key models." },
 ]

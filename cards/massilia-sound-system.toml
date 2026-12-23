@@ -5,16 +5,26 @@ spotify = "6OQvEmzlyemB8CjQGgIKqr"
 begin = "1984"
 origin = "Marseille"
 
-tags = ["ragga-hip-hop", "reggae", "fr", "80s"]
+tags = ["ragga", "reggae", "dub", "fr", "80s"]
 
 tops = [
-  "Dimanche Aux Goudes",
-  "Au Marché Du Soleil",
-  "Au café du canal",
-  "Toujours (Et Toujours)",
-  "Qu'elle Est Bleue",
+  "Commando Fada",
+  "Parla patois",
+  "Chourmo !",
+  "Degun ni personne",
+  "Massilia n°1",
+  "Reggae fadòli",
+  "Aïollywood",
+  "Occitanista",
+  "Lo Trobar reven",
+  "Ma ville est malade",
 ]
 
 links = [
-  { to = "spook-and-the-guay", type = "audience" },
+  { to = "moussu-t-e-lei-jovents", type = "similar", proximity = 4, note = "Marseille band singing in French and Occitan, a spin-off of the group." },
+  { to = "fabulous-trobadors", type = "similar", proximity = 4, note = "Toulouse duo from the same Occitan, folk-rooted movement." },
+  { to = "oai-star", type = "similar", proximity = 4, note = "Marseille spin-off mixing punk and ragga, sung in Occitan." },
+  { to = "nux-vomica", type = "scene", proximity = 3, note = "Ragga band from Nice singing in the local Occitan dialect, in the same southern French scene." },
+  { to = "iam", type = "scene", proximity = 3, note = "Marseille hip hop group from the same era with the same strong local pride." },
+  { to = "zebda", type = "similar", proximity = 3, note = "Politically engaged southern French mix of reggae and ragga." },
 ]

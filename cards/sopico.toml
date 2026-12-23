@@ -5,12 +5,24 @@ spotify = "01fkQiYuBZt16vQ8iRIc7g"
 begin = "1991"
 origin = "17e arrondissement de Paris"
 
-tags = ["hip-hop", "fr"]
+tags = ["hip-hop", "alternative-hip-hop", "cloud-rap", "fr"]
 
 tops = [
-  "Comme ça (feat. Sopico)",
-  "Unplugged #4: La nuit",
+  "Le Hasard Ou La Chance (Colors version)",
+  "Mojo",
   "Slide",
-  "Une clope après l'amour",
-  "Sandman (Remix)",
+  "Nevermind",
+  "Ciel Bleu",
+  "Paradis",
+  "J.Snow",
+  "Dans les yeux",
+  "Tout va bien",
+  "Février",
+]
+
+links = [
+  { to = "nepal", type = "scene", proximity = 4, note = "Same young Paris rap scene of the late 2010s, with moody, melodic production." },
+  { to = "lomepal", type = "similar", proximity = 4, note = "Parisian rap that crosses into guitar-led indie pop." },
+  { to = "laylow", type = "similar", proximity = 3, note = "Atmospheric, genre-blurring French rap of the same generation." },
+  { to = "josman", type = "scene", proximity = 3, note = "Same wave of melodic French rap from the Paris area." },
 ]

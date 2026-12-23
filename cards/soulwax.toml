@@ -5,18 +5,25 @@ spotify = "43mWhBXSflupNLuNjM5vff"
 begin = "1993"
 origin = "Ghent"
 
-tags = ["indie-rock", "alternative-rock", "electronic", "dance-punk", "be", "90s"]
+tags = ["dance-punk", "electronic-rock", "alternative-rock", "electroclash", "be", "90s"]
 
 tops = [
-  "Krack",
+  "NY Excuse",
   "E Talking",
-  "NY Lipps (Kawazaki Dub)",
-  "Run Free",
-  "NY Excuse (Justice Remi)",
+  "Any Minute Now",
+  "Much Against Everyone's Advice",
+  "Too Many DJ's",
+  "Conversation Intercom",
+  "Krack",
+  "Missing Wires",
+  "Close to Paradise",
+  "Is It Always Binary",
 ]
 
 links = [
-  { to = "the-chemical-brothers", type = "similar" },
-  { to = "lcd-soundsystem", type = "similar" },
-  { to = "rubin-steiner", type = "audience" },
+  { to = "lcd-soundsystem", type = "similar", proximity = 4, note = "Guitar-band attitude fused with disco and electro grooves; DFA remixed “NY Excuse”." },
+  { to = "deus", type = "scene", proximity = 4, note = "Leading Belgian alternative rock bands of the 1990s." },
+  { to = "justice", type = "similar", proximity = 3, note = "Distorted, rock-minded electro from the same 2000s club scene." },
+  { to = "tiga", type = "similar", proximity = 3, note = "Electroclash-era DJ and producer; the two remixed each other." },
+  { to = "erol-alkan", type = "similar", proximity = 3, note = "Rock-meets-electro DJ culture of the mid-2000s." },
 ]

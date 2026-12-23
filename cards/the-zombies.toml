@@ -8,16 +8,22 @@ origin = "City of St Albans"
 tags = ["baroque-pop", "psychedelic-pop", "beat-music", "british-rhythm-and-blues", "uk", "60s"]
 
 tops = [
+  "She’s Not There",
   "Time of the Season",
-  "She's Not There",
-  "The Way I Feel Inside",
-  "She's Not There (Live)",
-  "Time Of The Season (Live)",
+  "Tell Her No",
+  "Care of Cell 44",
+  "This Will Be Our Year",
+  "A Rose for Emily",
+  "Beechwood Park",
+  "Leave Me Be",
+  "Hung Up on a Dream",
+  "I Want Her She Wants Me",
 ]
 
 links = [
-  { to = "the-kinks", type = "similar" },
-  { to = "donovan", type = "similar" },
-  { to = "love", type = "similar" },
-  { to = "the-beach-boys", type = "audience" },
+  { to = "the-left-banke", type = "similar", proximity = 4, note = "Baroque pop with keyboards and harmonies, 1966–68." },
+  { to = "the-hollies", type = "scene", proximity = 4, note = "British beat band famous for vocal harmonies, same era." },
+  { to = "the-kinks", type = "scene", proximity = 3, note = "British beat band that moved to wistful, crafted pop in 1967–68." },
+  { to = "the-beach-boys", type = "influence", proximity = 3, note = "Pet Sounds-era harmonies and arrangements shaped Odessey and Oracle." },
+  { to = "the-beatles", type = "scene", proximity = 3, note = "Odessey and Oracle was cut at Abbey Road right after Sgt. Pepper, in the same studio-pop spirit." },
 ]

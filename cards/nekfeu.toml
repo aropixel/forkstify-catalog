@@ -5,19 +5,25 @@ spotify = "4LXBc13z5EWsc5N32bLxfH"
 begin = "1990"
 origin = "La Trinité"
 
-tags = ["hip-hop", "fr"]
+tags = ["hip-hop", "conscious-hip-hop", "boom-bap", "fr"]
 
 tops = [
   "On verra",
-  "Elle pleut",
-  "Galatée",
+  "Égérie",
+  "Humanoïde",
+  "Tempête",
   "Princesse",
-  "Dans l'univers",
+  "Ma dope",
+  "Elle pleut",
+  "Natsukashii",
+  "Risibles Amours",
+  "Time B.O.M.B.",
 ]
 
 links = [
-  { to = "s-crew", type = "audience" },
-  { to = "vald", type = "similar" },
-  { to = "deen-burbigo", type = "audience" },
-  { to = "dinos", type = "audience" },
+  { to = "alpha-wann", type = "similar", proximity = 5, note = "Rapped beside him in 1995 and L'Entourage, with the same technical Parisian rap." },
+  { to = "lomepal", type = "similar", proximity = 4, note = "A Parisian rapper of the same generation who mixes introspective lyrics with pop melodies." },
+  { to = "orelsan", type = "similar", proximity = 4, note = "French rap with a heavy focus on lyrics, aimed at the same wide audience." },
+  { to = "georgio", type = "similar", proximity = 4, note = "Poetic, introspective Parisian rap from the same years." },
+  { to = "vald", type = "scene", proximity = 3, note = "A leading figure of the same French rap wave of the 2010s." },
 ]

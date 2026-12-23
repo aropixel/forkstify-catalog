@@ -5,12 +5,25 @@ spotify = "7tYKF4w9nC0nq9CsPZTHyP"
 begin = "1989"
 origin = "St. Louis"
 
-tags = ["contemporary-r-and-b", "electronic", "r-and-b", "alternative-r-and-b", "us"]
+tags = ["alternative-r-and-b", "contemporary-r-and-b", "neo-soul", "pop", "us"]
 
 tops = [
-  "All The Stars (From \"Black Panther: The Album\")",
   "Kill Bill",
-  "Kiss Me More (feat. SZA)",
-  "TELEKINESIS (feat. SZA & Future)",
+  "Good Days",
+  "The Weekend",
   "Snooze",
+  "Love Galore",
+  "Saturn",
+  "Broken Clocks",
+  "Drew Barrymore",
+  "All the Stars",
+  "Kiss Me More",
+]
+
+links = [
+  { to = "summer-walker", type = "similar", proximity = 4, note = "Confessional, moody contemporary R&B for the same audience." },
+  { to = "jhene-aiko", type = "similar", proximity = 4, note = "Soft, introspective alternative R&B." },
+  { to = "frank-ocean", type = "influence", proximity = 4, note = "Defined the loose, diaristic alternative R&B SZA built on." },
+  { to = "kehlani", type = "similar", proximity = 3, note = "Candid, melodic R&B of the same generation." },
+  { to = "kendrick-lamar", type = "scene", proximity = 3, note = "Top Dawg Entertainment labelmate and frequent collaborator." },
 ]

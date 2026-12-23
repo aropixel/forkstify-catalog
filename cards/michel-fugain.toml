@@ -5,19 +5,24 @@ spotify = "3Uitc0uNSbhVrqJON4NCMY"
 begin = "1942"
 origin = "Grenoble"
 
-tags = ["ballad", "chanson-francaise", "pop", "fr"]
+tags = ["chanson-francaise", "pop", "musical", "fr"]
 
 tops = [
-  "Une belle histoire (Album Version)",
-  "Fais comme l'oiseau",
-  "Je n'aurai pas le temps",
-  "Une belle histoire (Love Michel Fugain)",
-  "Sinfunia nustrale",
+  "Une belle histoire",
+  "Fais comme l’oiseau",
+  "Les Sud-américaines",
+  "Chante... comme si tu devais mourir demain",
+  "La Fête",
+  "Je n’aurai pas le temps",
+  "Viva la vida",
+  "Soleil",
+  "Le Printemps",
+  "Attention mesdames et messieurs",
 ]
 
 links = [
-  { to = "julien-clerc", type = "audience" },
-  { to = "michel-delpech", type = "audience" },
-  { to = "charles-aznavour", type = "audience" },
-  { to = "michel-polnareff", type = "audience" },
+  { to = "michel-delpech", type = "scene", proximity = 4, note = "Popular French songs of the same '70s era." },
+  { to = "gerard-lenorman", type = "scene", proximity = 3, note = "Warm, melodic French pop of the '70s." },
+  { to = "joe-dassin", type = "scene", proximity = 3, note = "A big '70s French hitmaker on the same radio and TV shows." },
+  { to = "claude-francois", type = "scene", proximity = 3, note = "Upbeat, dance-friendly French pop of the same years." },
 ]

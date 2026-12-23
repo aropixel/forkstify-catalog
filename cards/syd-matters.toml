@@ -5,19 +5,24 @@ spotify = "4kDmwaDsfY9hcvz7K0otLJ"
 begin = "2002"
 origin = "Paris"
 
-tags = ["indie-pop", "indie-rock", "fr", "2000s"]
+tags = ["indie-folk", "indie-rock", "folktronica", "chamber-pop", "fr", "2000s"]
 
 tops = [
-  "Armageddon Time",
-  "Choking on Anger",
-  "In the Darkness",
-  "Many Years in the Making",
-  "Easy",
+  "Obstacles",
+  "To All of You",
+  "Everything Else",
+  "Hi Life",
+  "Me and My Horses",
+  "Black & White Eyes",
+  "Ghost Days",
+  "Louise",
+  "Battle of Olympus",
+  "Big Moon",
 ]
 
 links = [
-  { to = "cat-power", type = "audience" },
-  { to = "patrick-watson", type = "similar" },
-  { to = "soko", type = "similar" },
-  { to = "beirut", type = "similar" },
+  { to = "sufjan-stevens", type = "similar", proximity = 4, note = "Delicate, layered indie folk with gentle electronic touches." },
+  { to = "midlake", type = "similar", proximity = 4, note = "Soft-rock-tinged, pastoral indie folk of the same mid-2000s vein." },
+  { to = "grandaddy", type = "similar", proximity = 3, note = "Melancholy lo-fi indie rock blending acoustic and synth textures." },
+  { to = "elliott-smith", type = "influence", proximity = 3, note = "Hushed, intimate songwriting that echoes through Morali's early records." },
 ]

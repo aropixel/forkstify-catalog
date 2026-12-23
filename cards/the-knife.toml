@@ -6,19 +6,26 @@ begin = "1999"
 end = "2014"
 origin = "Stockholm"
 
-tags = ["electronic", "electropop", "experimental", "art-pop", "se", "90s"]
+tags = ["synth-pop", "experimental-electronic", "electronic", "dark-wave", "se", "90s"]
 
 tops = [
-  "Pass This On",
   "Heartbeats",
-  "Marble House",
   "Silent Shout",
-  "Got 2 Let U",
+  "We Share Our Mothers’ Health",
+  "Pass This On",
+  "Like a Pen",
+  "Marble House",
+  "Full of Fire",
+  "A Tooth for an Eye",
+  "You Take My Breath Away",
+  "Raging Lung",
 ]
 
 links = [
-  { to = "lcd-soundsystem", type = "similar" },
-  { to = "death-in-vegas", type = "audience" },
-  { to = "hot-chip", type = "similar" },
-  { to = "metronomy", type = "audience" },
+  { to = "austra", type = "similar", proximity = 4, note = "Dark, operatic synth-pop following directly in the Knife's wake." },
+  { to = "zola-jesus", type = "similar", proximity = 3, note = "Gothic electronic pop with a powerful, eerie voice." },
+  { to = "crystal-castles", type = "similar", proximity = 3, note = "Abrasive, icy electronic pop from the same era." },
+  { to = "bjork", type = "influence", proximity = 4, note = "Experimental Nordic electronic pop that paved their way." },
+  { to = "grimes", type = "influence", proximity = 3, note = "Took the Knife's pitched vocals and strange synth-pop into the 2010s." },
+  { to = "robyn", type = "scene", proximity = 3, note = "Stockholm electro-pop of the same years." },
 ]

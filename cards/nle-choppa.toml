@@ -5,17 +5,26 @@ spotify = "7F2p2hCim4bS28GkIpUDxn"
 begin = "2002"
 origin = "Memphis"
 
-tags = ["gangsta-rap", "hip-hop", "southern-hip-hop", "hardcore-hip-hop", "us"]
+tags = ["trap", "drill", "southern-hip-hop", "gangsta-rap", "us"]
 
 tops = [
-  "Bonjour",
-  "Shotta Flow (feat. Blueface) (Remix)",
-  "Self Esteem (featuring NLE Choppa)",
-  "Or What",
-  "Dare U",
+  "Shotta Flow",
+  "Camelot",
+  "Walk Em Down",
+  "Side",
+  "Shotta Flow 5",
+  "Narrow Road",
+  "SLUT ME OUT",
+  "Capo",
+  "Shotta Flow 3",
+  "Or What?",
 ]
 
 links = [
-  { to = "kodak-black", type = "similar" },
   { to = "denzel-curry", type = "scene", note = "même époque et pays, genres proches : hardcore-hip-hop, hip-hop" },
+  { to = "youngboy-never-broke-again", type = "similar", proximity = 5, note = "The aggressive, emotional Southern street rap NLE grew up on and was compared to (see \"Free YoungBoy\")." },
+  { to = "moneybagg-yo", type = "scene", proximity = 4, note = "Memphis street rap star of the same era." },
+  { to = "key-glock", type = "scene", proximity = 4, note = "Memphis trap rapper of the same generation." },
+  { to = "pooh-shiesty", type = "scene", proximity = 4, note = "Memphis rapper who broke out in the same wave of hard-edged street rap." },
+  { to = "blac-youngsta", type = "scene", proximity = 3, note = "Memphis gangsta rapper from the same city's scene." },
 ]

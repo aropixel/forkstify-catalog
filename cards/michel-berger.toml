@@ -6,19 +6,26 @@ begin = "1947"
 end = "1992"
 origin = "Neuilly-sur-Seine"
 
-tags = ["ballad", "chanson-francaise", "piano-rock", "pop", "fr"]
+tags = ["chanson-francaise", "pop-rock", "rock-opera", "soft-rock", "fr"]
 
 tops = [
-  "La groupie du pianiste",
-  "Vivre",
-  "Le paradis blanc",
+  "Le Paradis blanc",
+  "La Groupie du pianiste",
   "Quelques mots d'amour",
   "Chanter pour ceux qui sont loin de chez eux",
+  "Seras‐tu là ?",
+  "Celui qui chante",
+  "Ça balance pas mal à Paris",
+  "Les Princes des villes",
+  "Ça ne tient pas debout",
+  "Le Blues du businessman",
 ]
 
 links = [
   { to = "france-gall", type = "family" },
-  { to = "francis-cabrel", type = "similar" },
-  { to = "laurent-voulzy", type = "similar" },
-  { to = "michel-fugain", type = "similar" },
+  { to = "daniel-balavoine", type = "scene", proximity = 4, note = "Piano-driven French pop-rock of the same era, and the original Johnny Rockfort in Starmania." },
+  { to = "jean-jacques-goldman", type = "scene", proximity = 4, note = "Leading French pop songwriter of the '80s with the same melodic pop-rock sound." },
+  { to = "william-sheller", type = "similar", proximity = 3, note = "French singer-pianist who also mixed pop with symphonic writing." },
+  { to = "laurent-voulzy", type = "scene", proximity = 3, note = "Polished, Anglo-influenced French pop from the same years." },
+  { to = "elton-john", type = "influence", proximity = 3, note = "The piano-led pop-rock model behind Berger's own songs." },
 ]

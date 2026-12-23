@@ -6,19 +6,25 @@ begin = "1999"
 end = "2009"
 origin = "Paris"
 
-tags = ["fr", "90s"]
+tags = ["alternative-hip-hop", "electro-hop", "experimental-hip-hop", "fr", "90s"]
 
 tops = [
+  "Dans le club",
+  "(Je n’arrive pas à) Danser",
   "Girlfriend",
-  "Association De Gens Normals",
-  "Dans Le Club",
-  "Batard Sensibles",
+  "(Pas la peine d’appeler je ne réponds pas au) Téléphone",
   "Travailler",
+  "De pauvres riches",
+  "Game Over 99",
+  "Paris, Paris",
+  "Codeine",
+  "Ambition",
 ]
 
 links = [
-  { to = "klub-des-loosers", type = "similar" },
-  { to = "svinkels", type = "audience" },
-  { to = "iam", type = "audience" },
-  { to = "joeystarr", type = "audience" },
+  { to = "svinkels", type = "scene", proximity = 4, note = "Parisian alternative rap of the same era, irreverent and outside the mainstream." },
+  { to = "para-one", type = "scene", proximity = 4, note = "Produced much of TTC's electro-rap sound; both were part of the Institubes circle." },
+  { to = "klub-des-loosers", type = "scene", proximity = 3, note = "Paris underground rap of the 2000s, ironic and against the mainstream." },
+  { to = "spank-rock", type = "similar", proximity = 3, note = "Electro and club-driven rap of the mid-2000s, with the same raunchy humour." },
+  { to = "ddamage", type = "scene", proximity = 3, note = "French electro-hip-hop duo from the same scene; they remixed TTC." },
 ]

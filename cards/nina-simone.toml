@@ -6,19 +6,26 @@ begin = "1933"
 end = "2003"
 origin = "Tryon"
 
-tags = ["jazz", "soul", "blues", "r-and-b", "us"]
+tags = ["vocal-jazz", "soul", "blues", "gospel", "us"]
 
 tops = [
   "Feeling Good",
-  "I Put A Spell On You",
-  "Don't Let Me Be Misunderstood",
-  "Mr. Bojangles",
-  "To Love Somebody",
+  "Sinnerman",
+  "My Baby Just Cares for Me",
+  "I Put a Spell on You",
+  "Don’t Let Me Be Misunderstood",
+  "Ain’t Got No; I Got Life",
+  "I Wish I Knew How It Would Feel to Be Free",
+  "Four Women",
+  "To Be Young, Gifted, and Black",
+  "Strange Fruit",
 ]
 
 links = [
-  { to = "ella-fitzgerald", type = "similar" },
-  { to = "ray-charles", type = "similar" },
-  { to = "nat-king-cole", type = "similar" },
-  { to = "amy-winehouse", type = "similar" },
+  { to = "billie-holiday", type = "influence", proximity = 4, note = "A jazz singer who turned standards and protest songs like Strange Fruit into something personal and dark." },
+  { to = "abbey-lincoln", type = "similar", proximity = 4, note = "Jazz singer whose politically committed civil-rights-era work sits right next to Simone's." },
+  { to = "odetta", type = "similar", proximity = 4, note = "Folk-blues and spirituals from the same civil-rights era, with a deep contralto voice." },
+  { to = "miriam-makeba", type = "similar", proximity = 3, note = "Politically outspoken singer who mixed jazz, folk and protest, and was a close friend." },
+  { to = "aretha-franklin", type = "similar", proximity = 3, note = "Soul and gospel singer-pianist of the 1960s with a commanding voice." },
+  { to = "ms-lauryn-hill", type = "influence", proximity = 3, note = "Openly shaped by Simone, whose songs she covered and sampled." },
 ]

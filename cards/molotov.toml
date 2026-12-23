@@ -5,19 +5,26 @@ spotify = "27Owkm4TGlMqb0BqaEt3PW"
 begin = "1995"
 origin = "Ciudad de México"
 
-tags = ["alternative-rock", "comedy-rock", "funk-rock", "hip-hop", "mx", "90s"]
+tags = ["rap-rock", "latin-rock", "funk-rock", "rap-metal", "mx", "90s"]
 
 tops = [
-  "Gimme Tha Power",
-  "Puto",
-  "Apocalypshit",
+  "Gimme tha Power",
   "Frijolero",
-  "Voto Latino",
+  "Puto",
+  "Voto latino",
+  "Chinga tu madre",
+  "Rastaman-dita",
+  "El mundo",
+  "Parásito",
+  "Here We Kum",
+  "Amateur",
 ]
 
 links = [
-  { to = "cafe-tacvba", type = "similar" },
-  { to = "bunbury", type = "audience" },
-  { to = "genitallica", type = "audience" },
-  { to = "heroes-del-silencio", type = "audience" },
+  { to = "control-machete", type = "scene", proximity = 4, note = "Mexico's late-90s rap boom, with the same rough, political Spanish-language rhymes." },
+  { to = "plastilina-mosh", type = "scene", proximity = 3, note = "Same late-90s Mexican alternative scene, mixing rock, hip hop and funk." },
+  { to = "cafe-tacvba", type = "scene", proximity = 3, note = "Leaders of Mexican rock in the same era, also on the label Surco." },
+  { to = "rage-against-the-machine", type = "influence", proximity = 4, note = "Their angry political rap-metal is the clearest model for Molotov's sound." },
+  { to = "beastie-boys", type = "influence", proximity = 4, note = "Rap traded between several voices over rock instruments, plus a love of jokes." },
+  { to = "resorte", type = "similar", proximity = 3, note = "Mexican rap-rock from the same years." },
 ]

@@ -5,19 +5,25 @@ spotify = "7hJcb9fa4alzcOq3EaNPoG"
 begin = "1971"
 origin = "Long Beach"
 
-tags = ["hip-hop", "gangsta-rap", "g-funk", "west-coast-hip-hop", "us"]
+tags = ["g-funk", "gangsta-rap", "west-coast-hip-hop", "hip-hop", "us"]
 
 tops = [
-  "Young, Wild & Free (feat. Bruno Mars)",
-  "Nuthin' But A \"G\" Thang",
+  "Gin and Juice",
   "Who Am I (What’s My Name)?",
-  "Beautiful",
+  "The Next Episode",
+  "Young, Wild & Free",
+  "Ain’t No Fun (If the Homies Can’t Have None)",
+  "Doggy Dogg World",
+  "Murder Was the Case (DeathAfterVisualizingEternity)",
+  "Signs",
   "Lodi Dodi",
 ]
 
 links = [
-  { to = "2pac", type = "similar" },
-  { to = "dr-dre", type = "similar" },
-  { to = "jay-z", type = "similar" },
-  { to = "busta-rhymes", type = "similar" },
+  { to = "dr-dre", type = "influence", proximity = 5, note = "Discovered him and produced Doggystyle, the defining G-funk sound." },
+  { to = "tha-dogg-pound", type = "scene", proximity = 5, note = "Death Row label-mates on the same Long Beach G-funk records." },
+  { to = "warren-g", type = "scene", proximity = 5, note = "Long Beach G-funk childhood friend." },
+  { to = "nate-dogg", type = "scene", proximity = 4, note = "Long Beach singer on many of his hooks." },
+  { to = "2pac", type = "scene", proximity = 4, note = "Death Row West Coast rap of the mid-90s." },
+  { to = "ice-cube", type = "similar", proximity = 3, note = "West Coast gangsta rap star from the same era." },
 ]

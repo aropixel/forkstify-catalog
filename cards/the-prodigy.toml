@@ -5,18 +5,26 @@ spotify = "4k1ELeJKT1ISyDv8JivPpB"
 begin = "1990"
 origin = "Braintree"
 
-tags = ["big-beat", "electronic", "breakbeat", "breakbeat-hardcore", "uk", "90s"]
+tags = ["big-beat", "breakbeat-hardcore", "electronic-rock", "rave", "uk", "90s"]
 
 tops = [
   "Firestarter",
-  "Smack My Bitch Up",
   "Breathe",
-  "Voodoo People (Pendulum Mix)",
+  "Smack My Bitch Up",
+  "Out of Space",
+  "Voodoo People",
+  "Omen",
+  "Charly (original mix)",
   "No Good (Start the Dance)",
+  "Poison",
+  "Invaders Must Die",
 ]
 
 links = [
-  { to = "the-chemical-brothers", type = "similar" },
-  { to = "fatboy-slim", type = "similar" },
-  { to = "basement-jaxx", type = "similar" },
+  { to = "the-chemical-brothers", type = "similar", proximity = 5, note = "The other leading big beat act of the 90s." },
+  { to = "fatboy-slim", type = "scene", proximity = 4, note = "A big beat contemporary from the UK late-90s crossover." },
+  { to = "pendulum", type = "similar", proximity = 4, note = "Aggressive electronic rock built on rave and drum and bass." },
+  { to = "the-crystal-method", type = "similar", proximity = 4, note = "The American counterpart to their breakbeat-rock sound." },
+  { to = "leftfield", type = "scene", proximity = 3, note = "Part of the same 90s UK rave-to-album electronic wave." },
+  { to = "atari-teenage-riot", type = "similar", proximity = 3, note = "Punk-fuelled, abrasive breakbeat electronics." },
 ]

@@ -5,17 +5,25 @@ spotify = "7ltDVBr6mKbRvohxheJ9h1"
 begin = "1992"
 origin = "Sant Cugat del Vallès"
 
-tags = ["flamenco", "reggaeton", "flamenco-pop", "latin", "es"]
+tags = ["flamenco-pop", "art-pop", "nuevo-flamenco", "reggaeton", "es"]
 
 tops = [
-  "LA FAMA",
+  "MALAMENTE",
   "DESPECHÁ",
-  "BESO",
-  "La Perla",
+  "Con altura",
+  "SAOKO",
+  "PIENSO EN TU MIRÁ",
+  "BIZCOCHITO",
+  "LA FAMA",
   "Berghain",
+  "DI MI NOMBRE",
+  "TUYA",
 ]
 
 links = [
-  { to = "j-balvin", type = "similar" },
-  { to = "ozuna", type = "similar" },
+  { to = "camaron-de-la-isla", type = "influence", proximity = 4, note = "The flamenco legend whose cante shaped how she sings." },
+  { to = "c-tangana", type = "scene", proximity = 4, note = "A Spanish artist of the same years who also blends flamenco with urban pop, and worked with her on El mal querer." },
+  { to = "arca", type = "similar", proximity = 3, note = "Experimental, deconstructed production in the same vein, and a collaborator." },
+  { to = "bad-gyal", type = "scene", proximity = 3, note = "A Catalan dancehall and reggaeton singer from the same Barcelona scene." },
+  { to = "bjork", type = "influence", proximity = 3, note = "Avant-garde art pop that she cites as an influence and that LUX draws on." },
 ]

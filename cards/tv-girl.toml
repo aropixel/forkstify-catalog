@@ -5,19 +5,24 @@ spotify = "0Y6dVaC9DZtPNH4591M42W"
 begin = "2010"
 origin = "San Diego"
 
-tags = ["electronic", "hip-hop", "indie-pop", "lo-fi", "us", "2010s"]
+tags = ["indie-pop", "sampledelia", "dream-pop", "bedroom-pop", "us", "2010s"]
 
 tops = [
+  "Not Allowed",
   "Lovers Rock",
-  "Louise",
-  "Cigarettes out the Window",
+  "Cigarettes Out the Window",
   "Blue Hair",
-  "The Blonde",
+  "Birds Don't Sing",
+  "(Do the) Act Like You Never Met Me",
+  "Pantyhose",
+  "Taking What’s Not Yours",
+  "Louise",
+  "Daughter of a Cop",
 ]
 
 links = [
-  { to = "jordana", type = "audience" },
-  { to = "alex-g", type = "audience" },
-  { to = "eyedress", type = "audience" },
-  { to = "roar", type = "audience" },
+  { to = "jordana", type = "similar", proximity = 4, note = "Close collaborator; they made the album \"Summer's Over\" together in the same retro bedroom-pop vein." },
+  { to = "cults", type = "similar", proximity = 4, note = "Sample-flavoured indie pop with a 60s girl-group sound." },
+  { to = "the-drums", type = "similar", proximity = 3, note = "Wistful indie pop in the same vein, about lost love." },
+  { to = "beach-fossils", type = "similar", proximity = 3, note = "Hazy, jangly American indie pop of the 2010s." },
 ]

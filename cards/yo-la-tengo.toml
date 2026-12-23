@@ -5,19 +5,28 @@ spotify = "5hAhrnb0Ch4ODwWu4tsbpi"
 begin = "1984"
 origin = "Hoboken"
 
-tags = ["indie-rock", "dream-pop", "noise-pop", "us", "90s"]
+tags = ["indie-rock", "noise-pop", "dream-pop", "indie-pop", "us", "90s"]
 
 tops = [
   "Autumn Sweater",
   "Sugarcube",
   "Tom Courtenay",
+  "Big Day Coming",
+  "Stockholm Syndrome",
   "Our Way to Fall",
+  "From a Motel 6",
+  "Deeper Into Movies",
   "You Can Have It All",
+  "Little Honda",
 ]
 
 links = [
-  { to = "sonic-youth", type = "scene", note = "noise new-yorkaise, générations croisées" },
-  { to = "galaxie-500", type = "similar", note = "lenteur et réverbération" },
+  { to = "galaxie-500", type = "similar", proximity = 4, note = "Hushed, droning indie rock that builds into long guitar swells." },
+  { to = "the-velvet-underground", type = "influence", proximity = 5, note = "Their drone, feedback and quiet songs shaped Yo La Tengo, who cover them often." },
+  { to = "the-feelies", type = "scene", proximity = 4, note = "New Jersey neighbours with a similar nervous, jangly, VU-inspired guitar sound." },
+  { to = "luna", type = "similar", proximity = 4, note = "Gentle, guitar-led indie rock with the same calm, low-key mood." },
+  { to = "sonic-youth", type = "similar", proximity = 3, note = "East Coast noise-rock peers who also loved feedback and improvising." },
+  { to = "low", type = "similar", proximity = 3, note = "Married couple at the heart of the band, and the same slow, quiet songs." },
 ]
 
 description = """

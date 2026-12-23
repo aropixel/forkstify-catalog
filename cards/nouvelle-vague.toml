@@ -5,13 +5,19 @@ spotify = "4h7NLIlg1oYdEtfQJfyto0"
 begin = "2003"
 origin = "Paris"
 
-tags = ["bossa-nova", "reprises", "new-wave", "lounge", "fr", "2000s"]
+tags = ["bossa-nova", "lounge", "indie-pop", "easy-listening", "fr", "2000s"]
 
 tops = [
-  "Just Can't Get Enough",
-  "Dance with Me",
+  "Love Will Tear Us Apart",
   "In a Manner of Speaking",
+  "Just Can't Get Enough",
+  "Guns of Brixton",
+  "Dancing With Myself",
+  "The Killing Moon",
   "Ever Fallen in Love",
+  "Teenage Kicks",
+  "Fade to Grey",
+  "Making Plans For Nigel (KCRW session)",
 ]
 
 doors = [
@@ -20,8 +26,12 @@ doors = [
 
 links = [
   { to = "the-cure", type = "influence", note = "répertoire repris — A Forest en bossa" },
-  { to = "depeche-mode", type = "influence", note = "répertoire repris" },
   { to = "camille", type = "member", note = "révélée par leurs premiers albums" },
+  { to = "senor-coconut", type = "similar", proximity = 4, note = "Also turns electronic and new wave classics into lounge and Latin covers." },
+  { to = "bebel-gilberto", type = "similar", proximity = 3, note = "Soft, modern bossa nova with a lounge feel." },
+  { to = "thievery-corporation", type = "similar", proximity = 3, note = "2000s lounge built on bossa and downtempo." },
+  { to = "joy-division", type = "influence", proximity = 3, note = "Post-punk band whose songs are the core of the covers repertoire." },
+  { to = "depeche-mode", type = "influence", proximity = 3, note = "The band devotes a whole album, A Date with Depeche Mode, to their songs." },
 ]
 
 description = """

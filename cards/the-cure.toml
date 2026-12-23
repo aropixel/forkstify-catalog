@@ -5,14 +5,19 @@ spotify = "7bu3H8JO7d0UbMoVzbo70s"
 begin = "1977"
 origin = "Crawley"
 
-tags = ["post-punk", "new-wave", "gothique", "uk", "80s"]
+tags = ["post-punk", "gothic-rock", "new-wave", "alternative-rock", "uk", "80s"]
 
 tops = [
-  "Boys Don't Cry",
   "Just Like Heaven",
+  "Boys Don’t Cry",
   "A Forest",
-  "Lullaby",
+  "Friday I’m in Love",
+  "Lovesong",
+  "Close to Me",
   "In Between Days",
+  "Pictures of You",
+  "Lullaby",
+  "Charlotte Sometimes",
 ]
 
 doors = [
@@ -22,8 +27,12 @@ doors = [
 
 links = [
   { to = "siouxsie-and-the-banshees", type = "member", note = "Robert Smith y a joué de la guitare en 1983" },
-  { to = "joy-division", type = "scene", note = "l'autre versant du post-punk anglais" },
-  { to = "depeche-mode", type = "scene", note = "new wave anglaise, versant synthétique", proximity = 2 },
+  { to = "joy-division", type = "similar", proximity = 4, note = "The same bleak, bass-led post-punk as Seventeen Seconds and Faith." },
+  { to = "bauhaus", type = "scene", proximity = 4, note = "Early-80s British goth rock alongside Pornography-era Cure." },
+  { to = "echo-and-the-bunnymen", type = "scene", proximity = 4, note = "Moody British post-punk turned new wave in the same years." },
+  { to = "the-smiths", type = "scene", proximity = 3, note = "1980s British alternative guitar music with a melancholy pop streak." },
+  { to = "depeche-mode", type = "similar", proximity = 3, note = "Dark British new wave acts that grew into stadium-sized cult bands." },
+  { to = "interpol", type = "influence", proximity = 3, note = "Their brooding post-punk revival takes a lot from the Cure." },
 ]
 
 description = """

@@ -5,7 +5,7 @@ spotify = "4yZwAqoNthxjwuszjQpTt2"
 begin = "1996"
 origin = "Berlin"
 
-tags = ["de", "90s"]
+tags = ["alternative-hip-hop", "comedy-hip-hop", "electro", "de", "90s"]
 
 tops = [
   "Do the Swamp",
@@ -16,8 +16,7 @@ tops = [
 ]
 
 links = [
-  { to = "maniacx", type = "audience" },
-  { to = "smokey-joe-and-the-kid", type = "audience" },
-  { to = "chinese-man", type = "audience" },
-  { to = "too-many-t-s", type = "audience" },
+  { to = "peaches", type = "scene", proximity = 3, note = "Also part of the Berlin electro and hip hop crowd around the Kitty-Yo label in the 2000s." },
+  { to = "chilly-gonzales", type = "scene", proximity = 3, note = "Another Canadian in Berlin's Kitty-Yo scene, playful and rap-minded like them." },
+  { to = "gorillaz", type = "similar", proximity = 3, note = "Both are hip hop acts fronted by made-up characters instead of the real musicians." },
 ]

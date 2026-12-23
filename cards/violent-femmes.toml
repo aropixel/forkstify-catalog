@@ -5,19 +5,25 @@ spotify = "0rpMdBzQXf7aYRnu5fDBJy"
 begin = "1980"
 origin = "Milwaukee"
 
-tags = ["alternative-rock", "folk-punk", "acoustic-rock", "post-punk", "us", "80s"]
+tags = ["folk-punk", "alternative-rock", "punk-rock", "cowpunk", "us", "80s"]
 
 tops = [
-  "Blister In The Sun",
+  "Blister in the Sun",
+  "Kiss Off",
   "Add It Up",
   "Gone Daddy Gone",
-  "Kiss Off",
-  "Do You Really Want To Hurt Me",
+  "Ugly",
+  "Please Do Not Go",
+  "American Music",
+  "Prove My Love",
+  "Country Death Song",
+  "Confessions",
 ]
 
 links = [
-  { to = "pixies", type = "similar" },
-  { to = "sonic-youth", type = "similar" },
-  { to = "dinosaur-jr", type = "similar" },
-  { to = "morrissey", type = "similar" },
+  { to = "jonathan-richman", type = "influence", proximity = 4, note = "His stripped-down, nervy, confessional rock is a direct ancestor of the Femmes' acoustic punk." },
+  { to = "the-velvet-underground", type = "influence", proximity = 3, note = "Their raw minimalism and frank lyrics shaped Gordon Gano's songwriting." },
+  { to = "camper-van-beethoven", type = "similar", proximity = 3, note = "1980s American college rock that mixed folk instruments with punk irony." },
+  { to = "gun-club", type = "similar", proximity = 3, note = "They also brought American roots music and gothic country into punk." },
+  { to = "meat-puppets", type = "similar", proximity = 3, note = "An 80s US underground band that turned punk toward country and folk." },
 ]

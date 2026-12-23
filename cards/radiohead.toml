@@ -5,13 +5,18 @@ spotify = "4Z8W4fKeB5YxbusRsdQVPb"
 begin = "1991"
 origin = "Abingdon-on-Thames"
 
-tags = ["rock-alternatif", "art-rock", "electronique", "uk", "90s", "2000s"]
+tags = ["alternative-rock", "art-rock", "experimental-rock", "electronic", "uk", "90s", "2000s"]
 
 tops = [
-  "Paranoid Android",
+  "Creep",
   "Karma Police",
+  "Paranoid Android",
   "No Surprises",
+  "Fake Plastic Trees",
   "Everything in Its Right Place",
+  "Street Spirit (Fade Out)",
+  "High and Dry",
+  "Exit Music (for a Film)",
   "Reckoner",
 ]
 
@@ -22,8 +27,13 @@ doors = [
 
 links = [
   { to = "thom-yorke", type = "member", note = "projets solo du chanteur" },
-  { to = "portishead", type = "scene", note = "l'autre grande inquiétude anglaise des années 90" },
   { to = "pulp", type = "scene", note = "génération britannique 90s, versant britpop" },
+  { to = "r-e-m", type = "influence", proximity = 4, note = "A model for Radiohead's early alternative rock, and Thom Yorke's acknowledged hero." },
+  { to = "pixies", type = "influence", proximity = 3, note = "Shaped the quiet-loud guitar dynamics of their early records." },
+  { to = "aphex-twin", type = "influence", proximity = 4, note = "Warp-style IDM was behind the electronic turn of Kid A." },
+  { to = "can", type = "influence", proximity = 3, note = "Krautrock grooves that fed into the Kid A and Amnesiac era." },
+  { to = "portishead", type = "scene", proximity = 3, note = "1990s British band that was also dark, atmospheric and willing to experiment." },
+  { to = "sigur-ros", type = "similar", proximity = 3, note = "Slow, atmospheric art rock that often shares an audience with Radiohead." },
 ]
 
 description = """

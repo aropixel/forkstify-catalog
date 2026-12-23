@@ -6,16 +6,26 @@ begin = "1965"
 end = "2024"
 origin = "Bamako"
 
-tags = ["world-fusion", "ml"]
+tags = ["griot", "world-fusion", "african-blues", "ml"]
 
 tops = [
-  "Totem",
-  "Toi l'enfant",
-  "Manitoumani",
-  "Solidarité",
-  "Bal de Bamako",
+  "Kaira",
+  "Jarabi",
+  "Elyne Road",
+  "Kulanjan",
+  "Ruby",
+  "Debe",
+  "Simbo",
+  "Boulevard de l'indépendance",
+  "Cantelowes",
+  "Ai Ga Bani",
 ]
 
 links = [
-  { to = "ali-farka-toure", type = "audience" },
+  { to = "ballake-sissoko", type = "similar", proximity = 5, note = "A fellow Malian kora master from a griot family who recorded the duet album New Ancient Strings with him." },
+  { to = "ali-farka-toure", type = "scene", proximity = 5, note = "Malian giant he made the duet albums In the Heart of the Moon and Ali and Toumani with." },
+  { to = "bassekou-kouyate", type = "scene", proximity = 4, note = "Malian ngoni virtuoso from the same Bamako griot scene who played in the Symmetric Orchestra." },
+  { to = "kandia-kouyate", type = "scene", proximity = 3, note = "Great Malian griot singer of the same Mande tradition." },
+  { to = "salif-keita", type = "scene", proximity = 3, note = "Malian Mande star of the same Bamako generation." },
+  { to = "taj-mahal", type = "similar", proximity = 3, note = "Made the album Kulanjan with him, linking the blues to Mande music." },
 ]

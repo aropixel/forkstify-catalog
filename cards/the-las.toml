@@ -6,19 +6,23 @@ begin = "1983"
 end = "1992"
 origin = "Liverpool"
 
-tags = ["britpop", "indie-rock", "jangle-pop", "indie-pop", "uk", "80s"]
+tags = ["jangle-pop", "indie-pop", "rock", "uk", "80s"]
 
 tops = [
   "There She Goes",
   "Timeless Melody",
-  "Son Of A Gun",
-  "There She Goes (John Leckie Version)",
+  "Feelin’",
+  "Son of a Gun",
+  "Doledrum",
+  "I Can’t Sleep",
+  "Way Out",
   "Looking Glass",
 ]
 
 links = [
-  { to = "pulp", type = "similar" },
-  { to = "morrissey", type = "similar" },
-  { to = "suede", type = "similar" },
-  { to = "primal-scream", type = "audience" },
+  { to = "the-stone-roses", type = "scene", proximity = 4, note = "Late-80s North-West guitar bands reviving 60s melody." },
+  { to = "the-byrds", type = "influence", proximity = 4, note = "Ringing jangle guitar that runs through their sound." },
+  { to = "the-beatles", type = "influence", proximity = 4, note = "Liverpool songcraft from the 60s, which Lee Mavers revered." },
+  { to = "oasis", type = "influence", proximity = 4, note = "Noel Gallagher named the La's a key influence on Britpop." },
+  { to = "the-lightning-seeds", type = "scene", proximity = 3, note = "Liverpool pop of the same era, built on bright melodies." },
 ]

@@ -5,19 +5,26 @@ spotify = "1SyCQtKtDtMfJBBKGm0A8B"
 begin = "1974"
 origin = "Zion"
 
-tags = ["rock", "power-pop", "us", "70s"]
+tags = ["power-pop", "jangle-pop", "us", "70s"]
 
 tops = [
-  "I Don't Wanna Hear It",
-  "Tomorrow Night",
-  "Your Very Eyes",
   "Too Late",
-  "Now and Then",
+  "Tomorrow Night",
+  "Cruel You",
+  "Your Imagination",
+  "Boys Don't Lie",
+  "Hangin’ Around With You",
+  "In My Arms Again",
+  "Burned Out Love",
+  "Okay",
+  "She'll Disappear",
 ]
 
 links = [
-  { to = "paul-collins", type = "audience" },
-  { to = "the-clash", type = "audience" },
-  { to = "the-jam", type = "audience" },
-  { to = "the-undertones", type = "audience" },
+  { to = "big-star", type = "influence", proximity = 4, note = "The model for American cult power pop with layered harmonies." },
+  { to = "raspberries", type = "similar", proximity = 4, note = "Midwestern power pop built on Beatles-style melodies and harmonies." },
+  { to = "20-20", type = "similar", proximity = 4, note = "Late-1970s American power pop with the same bright, hooky guitars." },
+  { to = "the-db-s", type = "similar", proximity = 3, note = "Smart, melodic American power pop of the same era." },
+  { to = "cheap-trick", type = "scene", proximity = 3, note = "An Illinois band of the same era that also played hook-heavy power pop." },
+  { to = "badfinger", type = "influence", proximity = 3, note = "Melodic Beatles-derived pop that set the template for power pop." },
 ]

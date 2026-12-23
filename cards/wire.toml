@@ -5,7 +5,7 @@ spotify = "2i8ynmFv4qgRksyDlBgi6d"
 begin = "1976"
 origin = "London"
 
-tags = ["post-punk", "art-punk", "punk-rock", "new-wave", "uk", "70s"]
+tags = ["post-punk", "art-punk", "punk-rock", "experimental-rock", "uk", "70s"]
 
 tops = [
   "I Am the Fly",
@@ -16,8 +16,10 @@ tops = [
 ]
 
 links = [
-  { to = "the-fall", type = "similar" },
-  { to = "public-image-ltd", type = "audience" },
-  { to = "magazine", type = "audience" },
-  { to = "gang-of-four", type = "audience" },
+  { to = "gang-of-four", type = "scene", proximity = 4, note = "Another angular, cerebral British post-punk band of the late 1970s." },
+  { to = "magazine", type = "scene", proximity = 4, note = "A fellow art-minded band that came out of punk and moved past it at the same time." },
+  { to = "the-fall", type = "scene", proximity = 3, note = "Also part of the first wave of abrasive, unconventional British post-punk." },
+  { to = "pere-ubu", type = "similar", proximity = 3, note = "An American counterpart making experimental art punk in the same years." },
+  { to = "mission-of-burma", type = "influence", proximity = 4, note = "Took Wire's terse, clever punk as a blueprint and covered their songs." },
+  { to = "elastica", type = "influence", proximity = 4, note = "Built their Britpop sound on Wire's riffs, closely enough to end up in a dispute over it." },
 ]

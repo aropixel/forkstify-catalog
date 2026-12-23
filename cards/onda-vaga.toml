@@ -4,19 +4,25 @@ mbid = "fa7c5fe9-26ed-483c-881c-12d5e9392caa"
 spotify = "3cBb4A9AZeZhcq781P3wCZ"
 begin = "2007"
 
-tags = ["folk-rock", "ar", "2000s"]
+tags = ["cumbia", "folk-pop", "latin", "world-fusion", "ar", "2000s"]
 
 tops = [
-  "Quedate Luna",
-  "Tataralí",
-  "Parque",
-  "Mariposita Del Amor",
-  "Como Que No?",
+  "Mambeado",
+  "Ir al baile",
+  "Así",
+  "Va al oeste",
+  "Me pega fuerte",
+  "Vaguiseñal",
+  "Cartagena",
+  "Havana Affair",
+  "Jovens",
+  "Sequía de amor",
 ]
 
 links = [
-  { to = "churupaca", type = "audience" },
-  { to = "susana-baca", type = "audience" },
-  { to = "colectivo-panamera", type = "audience" },
-  { to = "amparo-sanchez", type = "audience" },
+  { to = "perota-chingo", type = "similar", proximity = 4, note = "Buenos Aires acoustic band mixing Latin American folk rhythms with a festive, communal sound." },
+  { to = "kevin-johansen", type = "similar", proximity = 3, note = "Argentine songwriter blending cumbia, folk and pop with humour." },
+  { to = "la-delio-valdez", type = "scene", proximity = 3, note = "Buenos Aires independent cumbia band from the same 2010s scene." },
+  { to = "los-autenticos-decadentes", type = "similar", proximity = 3, note = "Festive Argentine band mixing cumbia, ska and Latin rhythms." },
+  { to = "manu-chao", type = "influence", proximity = 3, note = "Acoustic, multilingual Latin fusion played for parties, a clear model for the band." },
 ]

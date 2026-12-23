@@ -5,7 +5,7 @@ spotify = "0RjVDwTIGbOVx0DsbEM40d"
 begin = "2000"
 origin = "Brno"
 
-tags = ["cz", "2000s"]
+tags = ["chamber-folk", "contemporary-folk", "cz", "2000s"]
 
 tops = [
   "I am Waiting",
@@ -13,4 +13,8 @@ tops = [
   "Bad Nights",
   "Anna",
   "Tango",
+]
+
+links = [
+  { to = "iva-bittova", type = "scene", proximity = 3, note = "An adventurous Moravian singer and string player whose voice-and-strings folk shares a spirit with theirs." },
 ]

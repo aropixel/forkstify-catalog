@@ -5,13 +5,19 @@ spotify = "0ldU0QJm31y0d6f57R1G2A"
 begin = "1946"
 origin = "US"
 
-tags = ["jazz", "swing", "piano", "canada", "50s", "60s"]
+tags = ["jazz", "swing", "bebop", "50s", "60s"]
 
 tops = [
-  "C Jam Blues",
-  "Night Train",
   "Hymn to Freedom",
+  "Night Train",
+  "C Jam Blues",
   "You Look Good to Me",
+  "Wheatland",
+  "Corcovado (Quiet Nights of Quiet Stars)",
+  "Georgia on My Mind",
+  "Bags’ Groove",
+  "Days of Wine and Roses",
+  "Tricrotism",
 ]
 
 doors = [
@@ -21,6 +27,11 @@ doors = [
 links = [
   { to = "ella-fitzgerald", type = "collab", note = "accompagnateur régulier chez Verve" },
   { to = "count-basie", type = "similar", note = "le swing comme langue maternelle" },
+  { to = "nat-king-cole-trio", type = "influence", proximity = 4, note = "The piano–guitar–bass trio that first inspired the group's line-up." },
+  { to = "ahmad-jamal", type = "similar", proximity = 4, note = "Another defining jazz piano trio of the 1950s and 60s." },
+  { to = "monty-alexander", type = "similar", proximity = 4, note = "Swinging, bluesy piano-trio jazz in the Peterson mould." },
+  { to = "bill-evans-trio", type = "similar", proximity = 3, note = "Another classic piano trio of the same era, more introspective." },
+  { to = "the-three-sounds", type = "similar", proximity = 3, note = "Soulful, bluesy piano trio led by Gene Harris." },
 ]
 
 description = """

@@ -6,17 +6,26 @@ begin = "2016-06"
 end = "2020-12-02"
 origin = "Paris"
 
-tags = ["pop", "electropop", "fr", "2010s"]
+tags = ["electropop", "pop-rock", "chanson-francaise", "fr", "2010s"]
 
 tops = [
   "Hit Sale",
-  "Salope",
-  "PVP",
-  "Été 90",
+  "Avec ta zouz",
+  "Salop(e)",
+  "Pigalle",
+  "Candide Crush",
+  "Egotrip",
+  "Coma Idyllique",
+  "J'en ai Marre",
+  "Mirage (L'amour sur la plage)",
 ]
 
 links = [
   { to = "eddy-de-pretto", type = "scene", note = "nouvelle pop française parlée-chantée des années 2017+" },
+  { to = "romeo-elvis", type = "scene", proximity = 4, note = "Francophone rap-pop of the same years; featured on Hit Sale." },
+  { to = "angele", type = "scene", proximity = 3, note = "French-language pop of the late 2010s with the same mix of irony and catchy hooks." },
+  { to = "hyphen-hyphen", type = "scene", proximity = 3, note = "French electropop band of the same years." },
+  { to = "la-femme", type = "scene", proximity = 3, note = "French synth-tinged pop rock with cheeky lyrics." },
 ]
 
 description = """

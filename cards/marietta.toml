@@ -3,19 +3,16 @@ name = "Marietta"
 mbid = "bb787ae2-81b0-4590-be39-91be6afecccb"
 spotify = "1T63XS6oZiQBpDKa8Zs8O6"
 
-tags = ["fr"]
+tags = ["psychedelic-rock", "garage-rock", "lo-fi", "fr", "2010s"]
 
 tops = [
-  "Destination Unknown (From \"Top Gun\" Original Soundtrack)",
   "Chewing Your Bones",
   "Ether OK",
   "Aluminium",
-  "Venha Ver o Sol",
+  "Basement Dreams",
+  "Prazepam Street",
 ]
 
 links = [
-  { to = "l-epee", type = "audience" },
-  { to = "jarvis-cocker", type = "audience" },
-  { to = "mustang", type = "audience" },
-  { to = "the-liminanas", type = "audience" },
+  { to = "the-feeling-of-love", type = "similar", proximity = 4, note = "Guillaume Marietta's band: the same lo-fi, fuzzy psychedelic garage." },
 ]

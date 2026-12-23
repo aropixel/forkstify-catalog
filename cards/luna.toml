@@ -6,19 +6,25 @@ begin = "1991"
 end = "2005"
 origin = "New York"
 
-tags = ["indie-pop", "dream-pop", "indie-rock", "us", "90s"]
+tags = ["dream-pop", "indie-rock", "jangle-pop", "us", "90s"]
 
 tops = [
-  "Speedbumps",
-  "Broken Chair",
-  "Malibu Love Nest",
-  "Tps (Tou Pare Sali'w)",
-  "Teenage Lightning",
+  "Chinatown",
+  "Tiger Lily",
+  "Slide",
+  "23 Minutes In Brussels",
+  "California (All the Way)",
+  "Bewitched",
+  "Hedgehog",
+  "Lost in Space",
+  "Tracy I Love You",
+  "Sweet Child o' Mine",
 ]
 
 links = [
-  { to = "landscape", type = "audience" },
-  { to = "dan-san", type = "audience" },
-  { to = "overhead", type = "audience" },
-  { to = "yo-la-tengo", type = "similar" },
+  { to = "the-velvet-underground", type = "influence", proximity = 5, note = "Luna's slow, chiming guitars and deadpan vocals come straight from the Velvets' third album." },
+  { to = "yo-la-tengo", type = "similar", proximity = 4, note = "Gentle, guitar-led New York indie rock from the same years." },
+  { to = "television", type = "influence", proximity = 4, note = "The interlocking New York guitars Luna admired, down to covering 'Marquee Moon'." },
+  { to = "the-feelies", type = "similar", proximity = 3, note = "Jangly, Velvets-inspired guitar pop from the same East Coast tradition." },
+  { to = "mazzy-star", type = "similar", proximity = 3, note = "Hazy, unhurried American dream pop." },
 ]

@@ -5,19 +5,26 @@ spotify = "1GhPHrq36VKCY3ucVaZCfo"
 begin = "1989"
 origin = "Manchester"
 
-tags = ["electronic", "big-beat", "breakbeat", "neo-psychedelia", "uk", "80s"]
+tags = ["big-beat", "electronic", "breakbeat", "house", "uk", "80s"]
 
 tops = [
-  "Go",
+  "Block Rockin' Beats",
   "Hey Boy Hey Girl",
   "Galvanize",
-  "Asleep From Day",
-  "Go (Extended Mix)",
+  "Setting Sun",
+  "Star Guitar",
+  "Let Forever Be",
+  "Go",
+  "Do It Again",
+  "Chemical Beats",
+  "Swoon",
 ]
 
 links = [
-  { to = "the-prodigy", type = "similar" },
-  { to = "fatboy-slim", type = "similar" },
-  { to = "soulwax", type = "similar" },
-  { to = "daft-punk", type = "similar" },
+  { to = "fatboy-slim", type = "similar", proximity = 5, note = "The other leading name of 90s British big beat." },
+  { to = "the-prodigy", type = "similar", proximity = 5, note = "Breakbeat-driven British rave acts that broke into rock audiences at the same time." },
+  { to = "underworld", type = "scene", proximity = 4, note = "British dance acts of the 90s that filled festival main stages." },
+  { to = "leftfield", type = "scene", proximity = 4, note = "Fellow pioneers of 90s British club-crossover electronic music." },
+  { to = "orbital", type = "scene", proximity = 4, note = "British electronic duo of the same era with a big live presence." },
+  { to = "the-crystal-method", type = "similar", proximity = 4, note = "The American answer to big beat." },
 ]

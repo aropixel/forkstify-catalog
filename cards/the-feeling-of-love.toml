@@ -3,7 +3,7 @@ name = "The Feeling of Love"
 mbid = "b05cdf50-53f3-41d3-bbb1-92f86697b0e7"
 spotify = "7IOvdY3PngfVslh6ueBqaO"
 
-tags = ["rock", "fr"]
+tags = ["garage-rock", "psychedelic-rock", "noise-rock", "fr"]
 
 tops = [
   "Cellophane Face",
@@ -14,8 +14,6 @@ tops = [
 ]
 
 links = [
-  { to = "cheveu", type = "audience" },
-  { to = "fat-white-family", type = "audience" },
-  { to = "le-villejuif-underground", type = "similar" },
-  { to = "ropoporose", type = "audience" },
+  { to = "thee-oh-sees", type = "similar", proximity = 3, note = "They play the same kind of fuzzy, repetitive psychedelic garage rock." },
+  { to = "suicide", type = "influence", proximity = 3, note = "Their droning, minimal garage sound draws on Suicide." },
 ]

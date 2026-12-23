@@ -5,20 +5,25 @@ spotify = "3sFhA6G1N0gG1pszb6kk1m"
 begin = "1971"
 end = "1981"
 
-tags = ["rock", "soft-rock", "classic-rock", "pop-rock", "uk", "70s"]
+tags = ["soft-rock", "pop-rock", "rock", "uk", "70s"]
 
 tops = [
-  "Live And Let Die",
+  "Band on the Run",
+  "Jet",
+  "Live and Let Die",
   "Silly Love Songs",
-  "Let 'Em In",
-  "Let Me Roll It",
-  "Band On The Run",
+  "My Love",
+  "Listen to What the Man Said",
+  "Let ’Em In",
+  "Mull of Kintyre",
+  "Junior’s Farm",
+  "With a Little Luck",
 ]
 
 links = [
   { to = "paul-mccartney", type = "member", note = "member (1971–1981)" },
-  { to = "john-lennon", type = "similar" },
-  { to = "george-harrison", type = "similar" },
-  { to = "the-beatles", type = "similar" },
-  { to = "fleetwood-mac", type = "audience" },
+  { to = "electric-light-orchestra", type = "similar", proximity = 4, note = "Polished 70s British pop rock steeped in the Beatles." },
+  { to = "badfinger", type = "similar", proximity = 3, note = "Melodic British pop rock from the Beatles' circle." },
+  { to = "10cc", type = "similar", proximity = 3, note = "Clever, studio-crafted 70s British pop rock." },
+  { to = "elton-john", type = "scene", proximity = 3, note = "A leading British hitmaker of the same 70s soft-rock era." },
 ]

@@ -5,20 +5,26 @@ spotify = "2joJCoCL4EmiVqic3vZn7n"
 begin = "2009"
 origin = "Perpignan"
 
-tags = ["garage-rock", "pop", "psychedelic", "rock", "fr", "2000s"]
+tags = ["garage-rock", "psychedelic-rock", "neo-psychedelia", "ye-ye", "fr", "2000s"]
 
 tops = [
-  "Black out",
-  "Au début c'était le début (feat. Bertrand Belin)",
-  "J'adore le monde",
+  "Istanbul Is Sleepy",
+  "Shadow People",
   "Je ne suis pas très drogue",
-  "Saul",
+  "Down Underground",
+  "Garden of Love (feat. Peter Hook)",
+  "Dimanche",
+  "The Gift",
+  "Prisoner of Beauty",
+  "Votre coté yéyé m’emmerde",
+  "Malamore",
 ]
 
 links = [
   { to = "lionel-liminana", type = "member" },
-  { to = "baxter-dury", type = "audience" },
-  { to = "the-divine-comedy", type = "audience" },
-  { to = "lescop", type = "audience" },
-  { to = "sleaford-mods", type = "audience" },
+  { to = "the-brian-jonestown-massacre", type = "similar", proximity = 4, note = "Droning 60s-style psych; Anton Newcombe produced and played on Shadow People." },
+  { to = "serge-gainsbourg", type = "influence", proximity = 4, note = "Spoken French vocals over cinematic, sleazy grooves." },
+  { to = "jacques-dutronc", type = "influence", proximity = 3, note = "French 60s garage and yé-yé they keep returning to." },
+  { to = "the-velvet-underground", type = "influence", proximity = 3, note = "Hypnotic, repetitive fuzz and a deadpan cool." },
+  { to = "the-black-angels", type = "similar", proximity = 3, note = "Modern revival of droning, fuzzy garage psych." },
 ]

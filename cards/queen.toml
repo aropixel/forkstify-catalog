@@ -5,19 +5,27 @@ spotify = "1dfeR4HaWDbWqFHLkxsg1d"
 begin = "1970"
 origin = "London"
 
-tags = ["rock", "glam-rock", "hard-rock", "art-rock", "uk", "70s"]
+tags = ["hard-rock", "glam-rock", "arena-rock", "art-rock", "uk", "70s"]
 
 tops = [
   "Bohemian Rhapsody",
-  "Don't Stop Me Now",
-  "Another One Bites The Dust",
-  "Under Pressure (feat. David Bowie)",
+  "We Will Rock You",
+  "We Are the Champions",
+  "Don’t Stop Me Now",
+  "Another One Bites the Dust",
+  "Under Pressure",
+  "Somebody to Love",
+  "Killer Queen",
+  "Radio Ga Ga",
   "The Show Must Go On",
 ]
 
 links = [
-  { to = "the-rolling-stones", type = "similar" },
-  { to = "david-bowie", type = "similar" },
-  { to = "paul-mccartney", type = "similar" },
-  { to = "eagles", type = "similar" },
+  { to = "david-bowie", type = "similar", proximity = 4, note = "Recorded \"Under Pressure\" with Queen and shared their theatrical glam roots." },
+  { to = "elton-john", type = "scene", proximity = 3, note = "Flamboyant 1970s British piano-led rock star, and close to the band." },
+  { to = "mott-the-hoople", type = "scene", proximity = 3, note = "Glam rock band that Queen supported on tour early on." },
+  { to = "electric-light-orchestra", type = "similar", proximity = 3, note = "Rock from the same era with big arrangements and lots of layered studio vocals." },
+  { to = "led-zeppelin", type = "influence", proximity = 3, note = "Their heavy blues rock shaped Queen's early hard rock sound." },
+  { to = "the-darkness", type = "influence", proximity = 4, note = "Openly bring back Queen's falsetto vocals and harmonised guitars." },
+  { to = "muse", type = "influence", proximity = 3, note = "Their operatic, over-the-top stadium rock comes straight from Queen." },
 ]

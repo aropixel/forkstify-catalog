@@ -4,20 +4,21 @@ mbid = "b98c9e55-6964-4c62-9804-bd325bd15d70"
 spotify = "0xW1QQBD5O09HptO2fEaI4"
 begin = "2004"
 
-tags = ["pop-rap", "fr", "2000s"]
+tags = ["indietronica", "dance-rock", "indie-pop", "fr", "2000s"]
 
 tops = [
-  "Heal Tomorrow",
-  "Dancing",
-  "Love Scares",
-  "Montecristo",
   "Live Good",
+  "Bang Bang",
+  "Heal Tomorrow",
+  "Get Love",
+  "L.A.",
+  "Words Hurt",
+  "Montecristo",
 ]
 
 links = [
-  { to = "metronomy", type = "audience" },
-  { to = "phoenix", type = "audience" },
-  { to = "hot-chip", type = "audience" },
-  { to = "the-rapture", type = "audience" },
   { to = "ttc", type = "scene", note = "Playful 2000s French rap over electro beats." },
+  { to = "yuksek", type = "scene", proximity = 3, note = "French electro-pop of the late 2000s, who remixed 'Bang Bang'." },
+  { to = "the-shoes", type = "scene", proximity = 3, note = "French electro-indie duo of the same scene, who remixed 'Get Love'." },
+  { to = "housse-de-racket", type = "scene", proximity = 3, note = "French indie-electro pop of the same era." },
 ]

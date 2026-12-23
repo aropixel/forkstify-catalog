@@ -6,18 +6,25 @@ begin = "1977"
 end = "2008"
 origin = "London"
 
-tags = ["new-wave", "rock", "pop-rock", "post-punk", "uk", "70s"]
+tags = ["new-wave", "reggae-rock", "pop-rock", "rock", "uk", "70s"]
 
 tops = [
   "Every Breath You Take",
-  "Message In A Bottle",
   "Roxanne",
+  "Message in a Bottle",
+  "Walking on the Moon",
+  "Don’t Stand So Close to Me",
+  "Every Little Thing She Does Is Magic",
+  "King of Pain",
+  "Can’t Stand Losing You",
+  "Wrapped Around Your Finger",
   "So Lonely",
-  "Walking On The Moon",
 ]
 
 links = [
-  { to = "david-bowie", type = "audience" },
-  { to = "queen", type = "similar" },
-  { to = "talking-heads", type = "similar" },
+  { to = "men-at-work", type = "similar", proximity = 4, note = "Reggae-tinged new wave pop rock, often compared to The Police." },
+  { to = "bob-marley-and-the-wailers", type = "influence", proximity = 4, note = "Reggae rhythms are at the heart of the Police sound." },
+  { to = "the-clash", type = "scene", proximity = 3, note = "London punk/new wave of the late 70s that also blended in reggae." },
+  { to = "elvis-costello-and-the-attractions", type = "scene", proximity = 3, note = "British new wave from the same era." },
+  { to = "the-fixx", type = "similar", proximity = 3, note = "Atmospheric early-80s British new wave close to the Police's later sound." },
 ]

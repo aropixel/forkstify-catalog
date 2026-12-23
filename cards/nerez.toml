@@ -4,7 +4,7 @@ mbid = "100124f5-759c-412c-b7fa-46f86ff89f81"
 begin = "1981"
 end = "1995"
 
-tags = ["cz", "80s"]
+tags = ["folk", "contemporary-folk", "cz", "80s"]
 
 tops = [
   "Samba v dešti",
@@ -16,8 +16,6 @@ tops = [
 
 links = [
   { to = "zuzana-navarova", type = "member", note = "member (1981–1995)" },
-  { to = "tomas-klus", type = "audience" },
-  { to = "wabi-danek", type = "audience" },
-  { to = "karel-plihal", type = "audience" },
-  { to = "pavel-bobek", type = "audience" },
+  { to = "spiritual-kvintet", type = "scene", proximity = 3, note = "A pillar of the same Czech folk scene of the 1980s." },
+  { to = "vlasta-redl", type = "scene", proximity = 3, note = "A Czech folk musician of the same era who also worked with Moravian folk material." },
 ]

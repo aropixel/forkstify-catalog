@@ -6,19 +6,25 @@ begin = "1989"
 end = "2019"
 origin = "Limerick"
 
-tags = ["alternative-rock", "rock", "pop-rock", "dream-pop", "ie", "80s"]
+tags = ["alternative-rock", "pop-rock", "dream-pop", "jangle-pop", "ie", "80s"]
 
 tops = [
   "Zombie",
-  "Ode To My Family",
   "Linger",
   "Dreams",
+  "Ode to My Family",
+  "Salvation",
   "Just My Imagination",
+  "Animal Instinct",
+  "When You’re Gone",
+  "Ridiculous Thoughts",
+  "Free to Decide",
 ]
 
 links = [
-  { to = "u2", type = "similar" },
-  { to = "r-e-m", type = "similar" },
-  { to = "alanis-morissette", type = "similar" },
-  { to = "oasis", type = "similar" },
+  { to = "the-sundays", type = "similar", proximity = 4, note = "Jangly, dreamy 90s guitar pop with a distinctive female voice." },
+  { to = "sinead-o-connor", type = "scene", proximity = 4, note = "Irish female voice of the same era breaking through worldwide." },
+  { to = "the-smiths", type = "influence", proximity = 4, note = "Jangle-guitar band the Cranberries looked up to; they shared producer Stephen Street." },
+  { to = "cocteau-twins", type = "influence", proximity = 3, note = "Their ethereal vocals and dream pop echo in Dolores O'Riordan's singing." },
+  { to = "the-corrs", type = "scene", proximity = 3, note = "Irish pop-rock band of the 90s with Celtic touches." },
 ]

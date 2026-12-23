@@ -5,19 +5,25 @@ spotify = "4kI8Ie27vjvonwaB2ePh8T"
 begin = "2004"
 origin = "Wasilla"
 
-tags = ["indie-rock", "neo-psychedelia", "experimental", "indie-pop", "us", "2000s"]
+tags = ["indie-rock", "psychedelic-rock", "alternative-rock", "indie-pop", "us", "2000s"]
 
 tops = [
   "Feel It Still",
-  "Glide",
-  "So Young",
-  "Feel It Still (Live/Stripped Session)",
   "Live in the Moment",
+  "So American",
+  "Modern Jesus",
+  "Purple Yellow Red and Blue",
+  "Got It All (This Can’t Be Living Now)",
+  "Evil Friends",
+  "People Say",
+  "Tidal Wave",
+  "Holy Roller (Hallelujah)",
 ]
 
 links = [
-  { to = "foals", type = "similar" },
-  { to = "two-door-cinema-club", type = "audience" },
-  { to = "the-kooks", type = "audience" },
-  { to = "broken-bells", type = "audience" },
+  { to = "foster-the-people", type = "similar", proximity = 4, note = "Catchy, falsetto-led indie pop rock with radio crossover hits." },
+  { to = "mgmt", type = "similar", proximity = 4, note = "Psychedelic indie rock and pop from the same generation." },
+  { to = "cage-the-elephant", type = "similar", proximity = 3, note = "Retro-tinged American alternative rock that also reached the mainstream." },
+  { to = "grouplove", type = "similar", proximity = 3, note = "Upbeat, sing-along American indie rock." },
+  { to = "glass-animals", type = "similar", proximity = 3, note = "Psychedelic indie pop that turned into major chart hits." },
 ]

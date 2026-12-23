@@ -5,7 +5,7 @@ spotify = "04bDp8VBNHzbTdujiMUuCb"
 begin = "2013"
 origin = "Saintes"
 
-tags = ["indie-rock", "instrumental", "noise", "noise-rock", "fr", "2010s"]
+tags = ["math-rock", "post-hardcore", "noise-rock", "fr", "2010s"]
 
 tops = [
   "The Boy Who Stood Above the Earth",
@@ -16,8 +16,8 @@ tops = [
 ]
 
 links = [
-  { to = "mad-foxes", type = "audience" },
-  { to = "idles", type = "audience" },
-  { to = "nastyjoe", type = "audience" },
-  { to = "clavicule", type = "audience" },
+  { to = "at-the-drive-in", type = "similar", proximity = 4, note = "Explosive, jerky post-hardcore with screamed vocals and tangled guitars." },
+  { to = "fugazi", type = "influence", proximity = 3, note = "The tense, angular post-hardcore template that the trio builds on." },
+  { to = "birds-in-row", type = "scene", proximity = 3, note = "Part of the same intense French post-hardcore scene of the 2010s." },
+  { to = "totorro", type = "scene", proximity = 3, note = "Fellow French math rock band from the same years." },
 ]

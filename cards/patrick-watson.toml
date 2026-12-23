@@ -5,19 +5,25 @@ spotify = "7bPs6jf983f0bjRAt1yxDM"
 begin = "1979"
 origin = "Lancaster"
 
-tags = ["chamber-pop", "indie-rock", "rock", "ca"]
+tags = ["chamber-pop", "indie-pop", "art-pop", "baroque-pop", "ca"]
 
 tops = [
-  "Je te laisserai des mots",
-  "The Great Escape",
-  "Gordon in the Willows",
-  "we fly for the ones we love",
   "Lighthouse",
+  "The Great Escape",
+  "Je te laisserai des mots",
+  "Man Under the Sea",
+  "Into Giants",
+  "Big Bird in a Small Cage",
+  "Adventures in Your Own Backyard",
+  "Wooden Arms",
+  "Drifters",
+  "Melody Noir",
 ]
 
 links = [
-  { to = "tamino", type = "similar" },
-  { to = "syd-matters", type = "similar" },
-  { to = "this-is-the-kit", type = "audience" },
-  { to = "sufjan-stevens", type = "similar" },
+  { to = "jeff-buckley", type = "influence", proximity = 4, note = "His high, fragile falsetto and dreamy balladry owe a lot to Buckley." },
+  { to = "andrew-bird", type = "similar", proximity = 4, note = "Both make lush, whimsical chamber pop with odd textures and a cinematic feel." },
+  { to = "rufus-wainwright", type = "similar", proximity = 3, note = "Both are piano-led, orchestral pop singers from the Montreal scene." },
+  { to = "sigur-ros", type = "similar", proximity = 3, note = "Both write slow-building, ethereal songs that sound like film scores." },
+  { to = "sufjan-stevens", type = "similar", proximity = 3, note = "Both write intimate, orchestrated indie folk and chamber pop." },
 ]

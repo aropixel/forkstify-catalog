@@ -5,19 +5,26 @@ spotify = "3oDbviiivRWhXwIE8hxkVV"
 begin = "1961"
 origin = "Hawthorne"
 
-tags = ["surf-rock", "pop", "sunshine-pop", "pop-rock", "us", "60s"]
+tags = ["sunshine-pop", "surf", "baroque-pop", "psychedelic-pop", "us", "60s"]
 
 tops = [
   "Good Vibrations",
-  "Surfin' U.S.A.",
-  "I Get Around",
+  "God Only Knows",
   "Wouldn't It Be Nice",
-  "Kokomo",
+  "Surfin’ U.S.A.",
+  "California Girls",
+  "I Get Around",
+  "Help Me, Rhonda",
+  "Sloop John B",
+  "Don't Worry Baby",
+  "Fun, Fun, Fun",
 ]
 
 links = [
-  { to = "the-beatles", type = "similar" },
-  { to = "the-kinks", type = "audience" },
-  { to = "donovan", type = "audience" },
-  { to = "the-zombies", type = "audience" },
+  { to = "jan-and-dean", type = "scene", proximity = 5, note = "Southern California surf and car songs with close harmonies, often co-written with Brian Wilson." },
+  { to = "the-beatles", type = "influence", proximity = 4, note = "Pushed each other on, from Rubber Soul to Pet Sounds to Sgt. Pepper." },
+  { to = "phil-spector", type = "influence", proximity = 4, note = "Brian Wilson modelled his production on Spector's Wall of Sound." },
+  { to = "the-four-freshmen", type = "influence", proximity = 4, note = "Their jazz vocal harmonies shaped the Beach Boys' sound." },
+  { to = "chuck-berry", type = "influence", proximity = 3, note = "Surfin' U.S.A. is built on his Sweet Little Sixteen." },
+  { to = "the-mamas-and-the-papas", type = "similar", proximity = 3, note = "California pop built on lush harmonies in the mid-60s." },
 ]

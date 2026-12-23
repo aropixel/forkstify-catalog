@@ -5,20 +5,29 @@ spotify = "6soPpJHlCtN6SY8pWlfbC6"
 begin = "1971-12-21"
 origin = "Boulogne-Billancourt"
 
-tags = ["pop-rock", "chanson-francaise", "fr", "2000s"]
+tags = ["chanson-francaise", "pop-rock", "funk-rock", "fr", "2000s"]
 
 tops = [
   "Je dis aime",
-  "Machistador",
+  "La bonne étoile",
   "Qui de nous deux",
+  "Machistador",
+  "Mojo",
   "Onde sensuelle",
-  "Est-ce que c'est ça ?",
+  "Le Complexe du corn flakes",
+  "Ma mélodie",
+  "La Seine",
+  "Bonoboo",
 ]
 
 links = [
   { to = "louis-chedid", type = "family", note = "son père" },
   { to = "vanessa-paradis", type = "collab", note = "réalisation et duos" },
   { to = "toumani-diabate", type = "collab", note = "le projet malien Lamomali" },
+  { to = "prince", type = "influence", proximity = 4, note = "A flamboyant guitar hero writing funky pop, which is the model for -M-'s stage persona." },
+  { to = "jimi-hendrix", type = "influence", proximity = 4, note = "The fuzzy, showy guitar playing at the centre of -M-'s music." },
+  { to = "sanseverino", type = "similar", proximity = 3, note = "Playful, guitar-driven French chanson with lots of wordplay." },
+  { to = "arthur-h", type = "scene", proximity = 3, note = "From the same generation of French chanson singers who are children of famous singers and lean toward rock." },
 ]
 
 description = """

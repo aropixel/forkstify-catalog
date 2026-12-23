@@ -5,19 +5,25 @@ spotify = "1G9G7WwrXka3Z1r7aIDjI7"
 begin = "1991"
 origin = "East Point"
 
-tags = ["hip-hop", "southern-hip-hop", "pop-rap", "pop", "us", "90s"]
+tags = ["southern-hip-hop", "alternative-hip-hop", "dirty-south", "experimental-hip-hop", "us", "90s"]
 
 tops = [
   "Hey Ya!",
   "Ms. Jackson",
-  "So Fresh, So Clean",
+  "B.O.B.",
   "Roses",
-  "ATLiens",
+  "So Fresh, So Clean",
+  "The Way You Move",
+  "Rosa Parks",
+  "Spottieottiedopaliscious",
+  "Elevators (Me & You)",
+  "Player’s Ball (original)",
 ]
 
 links = [
-  { to = "jay-z", type = "similar" },
-  { to = "busta-rhymes", type = "similar" },
-  { to = "de-la-soul", type = "similar" },
-  { to = "snoop-dogg", type = "similar" },
+  { to = "goodie-mob", type = "scene", proximity = 5, note = "Atlanta Dungeon Family brothers-in-arms, same producers and era." },
+  { to = "ugk", type = "similar", proximity = 4, note = "Southern rap pioneers they recorded Int'l Players Anthem with." },
+  { to = "8ball-and-mjg", type = "similar", proximity = 3, note = "1990s southern player rap with soulful live-funk production." },
+  { to = "parliament", type = "influence", proximity = 4, note = "P-Funk's cosmic funk is all over their sound and image." },
+  { to = "killer-mike", type = "scene", proximity = 3, note = "Atlanta rapper launched on Stankonia and Big Boi's projects." },
 ]

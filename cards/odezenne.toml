@@ -4,13 +4,18 @@ mbid = "e61590ce-9528-4844-9a9e-b0f40bbe71c4"
 spotify = "1FiWBzw15KbR9amOb1Xnxp"
 origin = "FR"
 
-tags = ["rap-francais", "abstract-hip-hop", "electronique", "chanson", "fr", "2010s"]
+tags = ["alternative-hip-hop", "chanson-francaise", "electropop", "fr", "2010s"]
 
 tops = [
   "Bouche à lèvres",
   "Je veux te baiser",
-  "Souffle le vent",
   "Vilaine",
+  "Souffle le vent",
+  "Bleu fuchsia",
+  "Hardcore",
+  "Nucléaire",
+  "Caprice",
+  "Une danse de mauvais goût",
   "Novembre",
 ]
 
@@ -18,6 +23,9 @@ links = [
   { to = "stupeflip", type = "similar", note = "rap français hors format" },
   { to = "cabadzi", type = "similar", note = "rap-chanson électronique, même génération" },
   { to = "flavien-berger", type = "scene", note = "électronique française qui chante" },
+  { to = "fauve", type = "similar", proximity = 4, note = "Raw, spoken-sung French lyrics over electronic rock, from the same years." },
+  { to = "feu-chatterton", type = "scene", proximity = 3, note = "Literary French songwriting from the same 2010s generation." },
+  { to = "lomepal", type = "similar", proximity = 3, note = "French rap that leans melancholy and close to chanson." },
 ]
 
 description = """

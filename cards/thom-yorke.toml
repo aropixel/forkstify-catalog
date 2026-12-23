@@ -5,20 +5,27 @@ spotify = "4CvTDPKA6W06DRfBnZKrau"
 begin = "1968"
 origin = "Wellingborough"
 
-tags = ["electronic", "alternative-rock", "ambient", "ambient-pop", "uk"]
+tags = ["electronic", "idm", "experimental-electronic", "art-pop", "uk"]
 
 tops = [
-  "Hearing Damage",
-  "Suspirium",
+  "Harrowdown Hill",
+  "The Eraser",
   "Black Swan",
   "Analyse",
-  "Unmade",
+  "Atoms for Peace",
+  "Suspirium",
+  "Dawn Chorus",
+  "Traffic",
+  "Hearing Damage",
+  "Not the News",
 ]
 
 links = [
   { to = "radiohead", type = "member" },
-  { to = "archive", type = "similar" },
-  { to = "pj-harvey", type = "similar" },
-  { to = "bjork", type = "similar" },
-  { to = "king-hannah", type = "audience" },
+  { to = "four-tet", type = "similar", proximity = 4, note = "British electronic producer with the same organic, glitchy textures; frequent remixer." },
+  { to = "burial", type = "similar", proximity = 4, note = "Ghostly UK electronic music; he collaborated with Yorke and Four Tet." },
+  { to = "flying-lotus", type = "similar", proximity = 4, note = "Experimental beatmaker; Yorke sings on his records." },
+  { to = "aphex-twin", type = "influence", proximity = 4, note = "Warp-style IDM is the root of Yorke's solo electronica." },
+  { to = "james-blake", type = "similar", proximity = 3, note = "Fragile falsetto over sparse electronics." },
+  { to = "mark-pritchard", type = "similar", proximity = 4, note = "British electronic producer who made the album Tall Tales with Yorke." },
 ]

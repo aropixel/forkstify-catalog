@@ -5,19 +5,26 @@ spotify = "6FXMGgJwohJLUSr5nVlf9X"
 begin = "1987"
 origin = "Bristol"
 
-tags = ["trip-hop", "electronic", "downtempo", "ambient", "uk", "80s"]
+tags = ["trip-hop", "downtempo", "electronic", "uk", "80s"]
 
 tops = [
-  "Angel",
   "Teardrop",
-  "Paradise Circus",
   "Unfinished Sympathy",
+  "Angel",
+  "Safe From Harm",
   "Karmacoma",
+  "Protection",
+  "Inertia Creeps",
+  "Risingson",
+  "Paradise Circus",
+  "Dissolved Girl",
 ]
 
 links = [
-  { to = "archive", type = "similar" },
-  { to = "portishead", type = "similar" },
-  { to = "morcheeba", type = "similar" },
-  { to = "air", type = "similar" },
+  { to = "portishead", type = "similar", proximity = 5, note = "Fellow pioneers of Bristol trip hop." },
+  { to = "tricky", type = "similar", proximity = 5, note = "Former collaborator whose dark Bristol trip hop is close to theirs." },
+  { to = "smith-and-mighty", type = "scene", proximity = 4, note = "Bristol sound-system producers from the same scene that gave birth to trip hop." },
+  { to = "unkle", type = "similar", proximity = 3, note = "Moody, cinematic beats from the same British downtempo circle." },
+  { to = "morcheeba", type = "similar", proximity = 3, note = "British trip hop with soul vocals." },
+  { to = "mad-professor", type = "influence", proximity = 3, note = "Dub producer who remade the whole of Protection as No Protection." },
 ]

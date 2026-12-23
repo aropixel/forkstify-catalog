@@ -5,19 +5,25 @@ spotify = "11zHPjHnZN0ACA50rSnTcy"
 begin = "1992"
 origin = "New York"
 
-tags = ["alternative-rock", "indie-rock", "rock", "us", "90s"]
+tags = ["indie-rock", "power-pop", "alternative-rock", "us", "90s"]
 
 tops = [
   "Popular",
-  "Always Love",
   "Inside of Love",
-  "Where Is My Mind",
-  "Blonde on Blonde",
+  "Always Love",
+  "Blankest Year",
+  "See These Bones",
+  "Hi-Speed Soul",
+  "Whose Authority",
+  "Blizzard of '77",
+  "The Way You Wear Your Head",
+  "Weightless",
 ]
 
 links = [
-  { to = "cake", type = "similar" },
-  { to = "kings-of-leon", type = "similar" },
-  { to = "pixies", type = "similar" },
-  { to = "blur", type = "similar" },
+  { to = "fountains-of-wayne", type = "similar", proximity = 4, note = "Melodic New York-area power pop of the same generation." },
+  { to = "death-cab-for-cutie", type = "similar", proximity = 4, note = "Wistful, guitar-based 2000s indie rock." },
+  { to = "weezer", type = "similar", proximity = 4, note = "Hooky 90s alt-rock and power pop; 'Popular' rode the same wave." },
+  { to = "teenage-fanclub", type = "similar", proximity = 3, note = "Jangly harmony-driven guitar pop." },
+  { to = "the-shins", type = "similar", proximity = 3, note = "Melodic 2000s indie pop-rock." },
 ]

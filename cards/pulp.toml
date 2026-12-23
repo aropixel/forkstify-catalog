@@ -5,14 +5,19 @@ spotify = "36E7oYfz3LLRto6l2WmDcD"
 begin = "1978"
 origin = "Sheffield"
 
-tags = ["britpop", "art-rock", "uk", "90s"]
+tags = ["britpop", "art-pop", "indie-pop", "alternative-rock", "uk", "90s"]
 
 tops = [
   "Common People",
   "Disco 2000",
   "Babies",
-  "This Is Hardcore",
   "Do You Remember the First Time?",
+  "Mis‐Shapes",
+  "Something Changed",
+  "This Is Hardcore",
+  "Lipgloss",
+  "Sorted for E’s & Wizz",
+  "Help the Aged",
 ]
 
 doors = [
@@ -20,9 +25,13 @@ doors = [
 ]
 
 links = [
-  { to = "blur", type = "scene", note = "la britpop des années 90" },
   { to = "jarvis-cocker", type = "member", note = "carrière solo du chanteur" },
-  { to = "suede", type = "scene", note = "le glam anglais des mêmes années" },
+  { to = "suede", type = "scene", proximity = 4, note = "Both are art-minded, glam-tinged britpop bands of the 90s." },
+  { to = "blur", type = "scene", proximity = 4, note = "Both were leading britpop bands writing wry songs about English life." },
+  { to = "scott-walker", type = "influence", proximity = 4, note = "Walker shaped Pulp's dark, orchestral side and produced We Love Life." },
+  { to = "david-bowie", type = "influence", proximity = 3, note = "Bowie's art-pop theatrics shaped Jarvis Cocker's stage persona." },
+  { to = "roxy-music", type = "influence", proximity = 3, note = "Roxy Music's glam sophistication and synths fed into Pulp's sound." },
+  { to = "the-divine-comedy", type = "similar", proximity = 3, note = "Both make literate, ironic, orchestrated British pop." },
 ]
 
 description = """

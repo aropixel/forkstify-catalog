@@ -5,19 +5,22 @@ spotify = "0dT6c6YrbVHStlEuj8NsbN"
 begin = "1994"
 origin = "Paris"
 
-tags = ["hip-hop", "fr", "90s"]
+tags = ["hip-hop", "comedy-hip-hop", "rap-rock", "punk-rap", "fr", "90s"]
 
 tops = [
-  "Réveille Le Punk (Full Metal Mix)",
-  "Association De Gens Normals",
+  "Bois mes paroles",
+  "Krevard",
+  "Front contre front",
+  "Le Svink c’est chic",
+  "Ça recommence",
+  "Monde de merde",
+  "Tapis rouge",
+  "Dirty Centre",
   "Cereal Killer",
-  "Ça re-recommence !",
-  "Réveille le punk",
 ]
 
 links = [
-  { to = "ttc", type = "audience" },
-  { to = "stupeflip", type = "audience" },
-  { to = "iam", type = "similar" },
-  { to = "joeystarr", type = "similar" },
+  { to = "ttc", type = "scene", proximity = 4, note = "Offbeat, irreverent Paris rap crew of the same era." },
+  { to = "klub-des-loosers", type = "similar", proximity = 3, note = "Sardonic, provocative French rap with dark humour." },
+  { to = "beastie-boys", type = "influence", proximity = 4, note = "Rowdy punk-meets-rap party spirit Svinkels openly drew from." },
 ]

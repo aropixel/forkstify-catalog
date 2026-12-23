@@ -6,20 +6,27 @@ begin = "1982"
 end = "1987"
 origin = "Manchester"
 
-tags = ["jangle-pop", "indie-pop", "post-punk", "indie-rock", "uk", "80s"]
+tags = ["jangle-pop", "indie-pop", "indie-rock", "post-punk", "uk", "80s"]
 
 tops = [
   "There Is a Light That Never Goes Out",
-  "Back to the Old House",
-  "Bigmouth Strikes Again",
   "This Charming Man",
-  "Heaven Knows I'm Miserable Now",
+  "How Soon Is Now?",
+  "Bigmouth Strikes Again",
+  "Heaven Knows I’m Miserable Now",
+  "Please, Please, Please, Let Me Get What I Want",
+  "The Boy With the Thorn in His Side",
+  "Panic",
+  "Ask",
+  "Girlfriend in a Coma",
 ]
 
 links = [
   { to = "morrissey", type = "member", note = "member (1982–1987)" },
-  { to = "the-cure", type = "similar" },
-  { to = "new-order", type = "similar" },
-  { to = "echo-and-the-bunnymen", type = "audience" },
-  { to = "the-jesus-and-mary-chain", type = "audience" },
+  { to = "orange-juice", type = "influence", proximity = 4, note = "Their jangly Postcard indie pop opened the way for the Smiths." },
+  { to = "aztec-camera", type = "similar", proximity = 4, note = "Bright, literate British jangle pop from the same years." },
+  { to = "the-stone-roses", type = "scene", proximity = 3, note = "The next big Manchester guitar band after them." },
+  { to = "suede", type = "influence", proximity = 4, note = "A Britpop band that took a lot from the Smiths' sound and mood." },
+  { to = "the-housemartins", type = "similar", proximity = 3, note = "Mid-80s British jangle pop with wry, socially pointed lyrics." },
+  { to = "echo-and-the-bunnymen", type = "similar", proximity = 3, note = "Romantic, melodic British post-punk guitar music of the same era." },
 ]

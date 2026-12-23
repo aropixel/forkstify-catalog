@@ -5,19 +5,26 @@ spotify = "5BvJzeQpmsdsFp4HGUYUEx"
 begin = "2006"
 origin = "New York"
 
-tags = ["indie-rock", "indie-pop", "indietronica", "afrobeat", "us", "2000s"]
+tags = ["indie-rock", "indie-pop", "baroque-pop", "worldbeat", "us", "2000s"]
 
 tops = [
   "A-Punk",
-  "This Life",
-  "Step",
   "Oxford Comma",
-  "Campus",
+  "Cape Cod Kwassa Kwassa",
+  "Step",
+  "Harmony Hall",
+  "Diane Young",
+  "Hannah Hunt",
+  "Ya Hey",
+  "Horchata",
+  "This Life",
 ]
 
 links = [
-  { to = "arcade-fire", type = "similar" },
-  { to = "phoenix", type = "similar" },
-  { to = "foals", type = "similar" },
-  { to = "grizzly-bear", type = "similar" },
+  { to = "paul-simon", type = "influence", proximity = 4, note = "Graceland's African-pop guitars are the band's clearest root." },
+  { to = "talking-heads", type = "influence", proximity = 4, note = "Nervy, Afro-pop-inflected New York art rock." },
+  { to = "dirty-projectors", type = "similar", proximity = 3, note = "Brainy, rhythmically adventurous indie pop from the same circle." },
+  { to = "grizzly-bear", type = "scene", proximity = 3, note = "Leading Brooklyn/New York indie bands of the late 2000s." },
+  { to = "the-strokes", type = "scene", proximity = 3, note = "New York indie rock that came just before them." },
+  { to = "discovery", type = "similar", proximity = 3, note = "Bright, playful indie-electro pop from Rostam's side project." },
 ]

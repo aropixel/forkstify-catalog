@@ -5,20 +5,27 @@ spotify = "7qiRNP9z0FhN63YcLmb8Ai"
 begin = "2000"
 origin = "FR"
 
-tags = ["rap-francais", "punk", "experimental", "fr", "2000s"]
+tags = ["alternative-hip-hop", "experimental-hip-hop", "rap-rock", "electropunk", "fr", "2000s"]
 
 tops = [
-  "Stupeflip vite !!!",
-  "Je fume pu d'shit",
-  "Gaké",
+  "Stupeflip Vite !!!",
+  "Je fume pu d’shit",
+  "The Antidote",
   "La Menuiserie",
-  "Gem lé moch",
+  "Gem Lé Moch'",
+  "L.E.C.R.O.U.",
+  "Hater's Killah",
+  "La Religion du Stup",
+  "Creepy Slugs",
+  "Stup virus",
 ]
 
 links = [
-  { to = "svinkels", type = "scene", note = "rap français qui sent la bière et le bitume" },
-  { to = "ttc", type = "scene", note = "l'autre laboratoire du rap français des années 2000" },
   { to = "odezenne", type = "similar", note = "hors-format français" },
+  { to = "svinkels", type = "scene", proximity = 3, note = "Absurd, punk-minded French rap from the same 2000s alternative scene." },
+  { to = "ttc", type = "scene", proximity = 3, note = "Parisian alternative rap crew mixing electro and offbeat humour." },
+  { to = "klub-des-loosers", type = "similar", proximity = 3, note = "Dark, sardonic French underground rap with a cult following." },
+  { to = "beastie-boys", type = "influence", proximity = 3, note = "Rap-punk energy and samples that echo in Stupeflip's sound." },
 ]
 
 description = """

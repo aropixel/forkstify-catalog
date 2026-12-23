@@ -6,14 +6,19 @@ begin = "1960-03-27"
 end = "1970-04-10"
 origin = "Liverpool"
 
-tags = ["pop", "rock", "psychedelique", "uk", "60s"]
+tags = ["rock", "pop-rock", "merseybeat", "psychedelic-rock", "uk", "60s"]
 
 tops = [
-  "A Day in the Life",
+  "Hey Jude",
+  "Let It Be",
+  "Yesterday",
   "Come Together",
+  "Something",
+  "A Day in the Life",
   "Strawberry Fields Forever",
-  "Here Comes the Sun",
-  "Eleanor Rigby",
+  "I Want to Hold Your Hand",
+  "Help!",
+  "In My Life",
 ]
 
 doors = [
@@ -21,8 +26,14 @@ doors = [
 ]
 
 links = [
-  { to = "the-rolling-stones", type = "scene", note = "le duel fondateur des années 60" },
   { to = "the-kinks", type = "scene", note = "l'autre pop anglaise des sixties" },
+  { to = "the-rolling-stones", type = "similar", proximity = 4, note = "The other giant of the 1960s British Invasion." },
+  { to = "the-beach-boys", type = "influence", proximity = 4, note = "Their studio rivalry led to Pet Sounds and Sgt. Pepper." },
+  { to = "gerry-and-the-pacemakers", type = "scene", proximity = 4, note = "Liverpool Merseybeat band from the same scene, also managed by Brian Epstein." },
+  { to = "the-hollies", type = "similar", proximity = 3, note = "British beat group known for harmony-driven pop rock." },
+  { to = "buddy-holly", type = "influence", proximity = 4, note = "His songwriting and group line-up were a model for the young Beatles." },
+  { to = "chuck-berry", type = "influence", proximity = 4, note = "A core influence on their early rock 'n' roll; they covered several of his songs." },
+  { to = "bob-dylan", type = "influence", proximity = 3, note = "Moved Lennon toward more personal, introspective lyrics in the mid-60s." },
 ]
 
 description = """

@@ -5,19 +5,26 @@ spotify = "7EV6jW6dotBdvsHj6xPixi"
 begin = "1991"
 origin = "Enniskillen"
 
-tags = ["chamber-pop", "baroque-pop", "indie-rock", "art-pop", "uk", "90s"]
+tags = ["chamber-pop", "baroque-pop", "britpop", "art-pop", "uk", "90s"]
 
 tops = [
-  "The Heart is a Lonely Hunter",
-  "A Lady of a Certain Age",
-  "Our Mutual Friend",
+  "National Express",
+  "Something for the Weekend",
+  "Becoming More Like Alfie",
+  "Generation Sex",
+  "Everybody Knows (Except You)",
+  "The Frog Princess",
+  "At the Indie Disco",
   "Tonight We Fly",
-  "Achilles",
+  "Songs of Love",
+  "Catherine the Great",
 ]
 
 links = [
-  { to = "pj-harvey", type = "similar" },
-  { to = "nick-cave-and-the-bad-seeds", type = "audience" },
-  { to = "pulp", type = "audience" },
-  { to = "tindersticks", type = "similar" },
+  { to = "scott-walker", type = "influence", proximity = 5, note = "Neil Hannon's orchestral crooning comes straight from late-60s Scott Walker." },
+  { to = "jacques-brel", type = "influence", proximity = 4, note = "Theatrical chanson storytelling that Hannon often draws on." },
+  { to = "pulp", type = "scene", proximity = 4, note = "Witty, arch britpop-era chroniclers of British life." },
+  { to = "the-high-llamas", type = "similar", proximity = 3, note = "Lush, orchestral 90s British chamber pop." },
+  { to = "burt-bacharach", type = "influence", proximity = 3, note = "Sophisticated orchestral pop arrangements that Hannon loves and has covered." },
+  { to = "belle-and-sebastian", type = "scene", proximity = 3, note = "Literate 90s British indie pop with orchestral touches." },
 ]

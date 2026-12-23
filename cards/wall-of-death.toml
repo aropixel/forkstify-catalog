@@ -5,7 +5,7 @@ spotify = "0Bdf0t0XnqZ66GRRJIRoN5"
 begin = "2010"
 origin = "Paris"
 
-tags = ["psychedelic-rock", "fr", "2010s"]
+tags = ["psychedelic-rock", "neo-psychedelia", "garage-rock", "fr", "2010s"]
 
 tops = [
   "Away",
@@ -16,8 +16,8 @@ tops = [
 ]
 
 links = [
-  { to = "the-black-angels", type = "audience" },
-  { to = "the-brian-jonestown-massacre", type = "similar" },
-  { to = "fat-white-family", type = "audience" },
-  { to = "crocodiles", type = "audience" },
+  { to = "hanni-el-khatib", type = "influence", proximity = 3, note = "He produced their album Main Obsession for Innovative Leisure." },
+  { to = "temples", type = "similar", proximity = 3, note = "A 2010s band reviving 60s-style psychedelic rock in the same way." },
+  { to = "the-black-angels", type = "similar", proximity = 3, note = "Heavy, droning modern psychedelic rock." },
+  { to = "la-femme", type = "scene", proximity = 3, note = "Part of the same 2010s French psych-rock revival." },
 ]

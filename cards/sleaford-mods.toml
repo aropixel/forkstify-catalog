@@ -5,19 +5,26 @@ spotify = "0otAqZw8htTsGHfqR491Yh"
 begin = "2007"
 origin = "Nottingham"
 
-tags = ["post-punk", "art-punk", "electronic", "grime", "uk", "2000s"]
+tags = ["post-punk", "punk", "spoken-word", "uk", "2000s"]
 
 tops = [
-  "Nudge It",
+  "Jobseeker",
+  "Tied Up in Nottz",
+  "Tweet Tweet Tweet",
+  "Fizzy",
+  "Mr. Jolly Fucker",
+  "B.H.S.",
   "Mork n Mindy",
-  "Elitest G.O.A.T. (The Prodigy Acid Thunder Mix)",
-  "The Good Life",
-  "Elitest G.O.A.T.",
+  "Nudge It",
+  "Tarantula Deadly Cargo",
+  "Face to Faces",
 ]
 
 links = [
-  { to = "billy-nomates", type = "similar" },
-  { to = "idles", type = "similar" },
-  { to = "fat-white-family", type = "similar" },
-  { to = "fontaines-d-c", type = "similar" },
+  { to = "the-fall", type = "influence", proximity = 5, note = "Mark E. Smith's ranting, repetitive post-punk is their clearest model." },
+  { to = "john-cooper-clarke", type = "influence", proximity = 4, note = "Fast, sharp-tongued English punk poetry." },
+  { to = "dry-cleaning", type = "similar", proximity = 4, note = "Spoken vocals over stripped-down post-punk." },
+  { to = "the-streets", type = "similar", proximity = 3, note = "Everyday British life told in a thick regional accent over beats." },
+  { to = "idles", type = "scene", proximity = 3, note = "Same wave of angry, class-conscious British punk in the 2010s." },
+  { to = "bob-vylan", type = "similar", proximity = 3, note = "Political British punk mixed with rap." },
 ]

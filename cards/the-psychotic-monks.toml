@@ -4,7 +4,7 @@ mbid = "c9faf802-45b0-44fc-ba9e-6bb17a9f9335"
 spotify = "7GB1a2GjXTCbTtdSv3NTPy"
 origin = "Paris"
 
-tags = ["psychedelic-rock", "rock", "fr"]
+tags = ["noise-rock", "post-punk", "experimental-rock", "fr"]
 
 tops = [
   "It's Gone",
@@ -15,8 +15,9 @@ tops = [
 ]
 
 links = [
-  { to = "shame", type = "audience" },
-  { to = "the-murder-capital", type = "audience" },
-  { to = "idles", type = "audience" },
-  { to = "viagra-boys", type = "audience" },
+  { to = "lysistrata", type = "scene", proximity = 3, note = "Another young French band playing loud, tense noise rock in the same years." },
+  { to = "swans", type = "influence", proximity = 4, note = "Their long, crushing, trance-like noise builds owe a lot to Swans." },
+  { to = "daughters", type = "similar", proximity = 4, note = "Both make abrasive, unsettling noise rock with a post-punk edge." },
+  { to = "bambara", type = "similar", proximity = 3, note = "A dark, noisy post-punk band from the same generation." },
+  { to = "the-jesus-lizard", type = "influence", proximity = 3, note = "A noise-rock reference for their raw, abrasive guitar attack." },
 ]

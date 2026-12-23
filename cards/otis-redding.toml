@@ -6,19 +6,26 @@ begin = "1941"
 end = "1967"
 origin = "Dawson"
 
-tags = ["soul", "deep-soul", "southern-soul", "r-and-b", "us"]
+tags = ["southern-soul", "soul", "deep-soul", "r-and-b", "us"]
 
 tops = [
-  "(Sittin' On) the Dock of the Bay",
-  "My Girl",
-  "I've Been Loving You Too Long (Mono)",
+  "(Sittin' on) The Dock of the Bay",
+  "Try a Little Tenderness",
   "These Arms of Mine",
-  "Stand by Me",
+  "I've Been Loving You Too Long (To Stop Now)",
+  "Respect",
+  "Hard to Handle",
+  "Mr. Pitiful",
+  "I Can't Turn You Loose",
+  "Pain in My Heart",
+  "Fa-Fa-Fa-Fa-Fa (Sad Song",
 ]
 
 links = [
-  { to = "aretha-franklin", type = "similar" },
-  { to = "solomon-burke", type = "audience" },
-  { to = "wilson-pickett", type = "audience" },
-  { to = "james-brown", type = "audience" },
+  { to = "sam-cooke", type = "influence", proximity = 5, note = "Redding's main vocal model; he covered several Cooke songs." },
+  { to = "sam-and-dave", type = "scene", proximity = 4, note = "Fellow Stax/Memphis soul stars of the same years." },
+  { to = "wilson-pickett", type = "similar", proximity = 4, note = "Raw, gritty 1960s southern soul shouter." },
+  { to = "solomon-burke", type = "similar", proximity = 4, note = "Atlantic-era deep soul balladeer and belter." },
+  { to = "little-richard", type = "influence", proximity = 4, note = "Fellow Macon, Georgia singer whose style shaped Redding's early records." },
+  { to = "percy-sledge", type = "similar", proximity = 3, note = "Southern deep soul ballads of the same era." },
 ]

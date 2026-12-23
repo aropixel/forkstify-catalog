@@ -6,20 +6,27 @@ begin = "1987"
 end = "1995"
 origin = "Sèvres"
 
-tags = ["alternative-rock", "folk-punk", "punk", "ska-punk", "fr", "80s"]
+tags = ["latin-rock", "punk-rock", "world-fusion", "ska-punk", "fr", "80s"]
 
 tops = [
-  "Mala Vida",
-  "Out of Time Man",
-  "Pas assez de toi",
+  "Mala vida",
   "King Kong Five",
+  "Pas assez de toi",
+  "Santa Maradona (Larchuma Football Club)",
+  "Señor Matanza",
+  "Out of Time Man",
+  "Sidi’h’bibi",
+  "Patchanka",
+  "Indios de Barcelona",
   "Soledad",
 ]
 
 links = [
   { to = "manu-chao", type = "member" },
-  { to = "les-negresses-vertes", type = "similar" },
-  { to = "noir-desir", type = "audience" },
-  { to = "zebda", type = "audience" },
-  { to = "dionysos", type = "audience" },
+  { to = "the-clash", type = "influence", proximity = 5, note = "The Clash's punk mixed with reggae and world styles was the band's main model." },
+  { to = "les-negresses-vertes", type = "scene", proximity = 5, note = "Les Négresses Vertes were the other leading band of the late-80s Paris 'rock alternatif' scene, playing a mestizo punk-folk mix." },
+  { to = "los-fabulosos-cadillacs", type = "similar", proximity = 4, note = "Los Fabulosos Cadillacs mixed punk, ska and Latin rhythms into the same high-energy blend." },
+  { to = "berurier-noir", type = "scene", proximity = 4, note = "Bérurier Noir were pillars of the same French alternative punk scene in the 80s." },
+  { to = "the-pogues", type = "similar", proximity = 3, note = "The Pogues also fused punk with folk traditions in a rowdy, multilingual-minded way." },
+  { to = "ska-p", type = "similar", proximity = 3, note = "Ska-P play political ska-punk in Spanish and followed directly in Mano Negra's wake." },
 ]

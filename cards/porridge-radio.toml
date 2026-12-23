@@ -6,19 +6,25 @@ begin = "2015"
 end = "2025"
 origin = "Brighton"
 
-tags = ["indie-rock", "lo-fi", "post-punk", "alternative-rock", "uk", "2010s"]
+tags = ["indie-rock", "post-punk", "art-punk", "lo-fi", "uk", "2010s"]
 
 tops = [
-  "Good For You",
+  "Sweet",
+  "Lilac",
+  "Born Confused",
+  "Back to the Radio",
   "The Rip",
-  "7 Seconds",
-  "God Of Everything Else",
   "Long",
+  "Don't Ask Me Twice",
+  "Give/Take",
+  "Birthday Party",
+  "A Hole in the Ground",
 ]
 
 links = [
-  { to = "sorry", type = "audience" },
-  { to = "goat-girl", type = "audience" },
-  { to = "bar-italia", type = "audience" },
-  { to = "king-hannah", type = "similar" },
+  { to = "dry-cleaning", type = "scene", proximity = 4, note = "Part of the same late-2010s UK post-punk wave, with talky, wry lyrics." },
+  { to = "black-country-new-road", type = "scene", proximity = 3, note = "Came up in the same British art-rock scene at the same time." },
+  { to = "sorry", type = "similar", proximity = 3, note = "Moody, off-kilter UK indie rock from the same generation." },
+  { to = "snail-mail", type = "similar", proximity = 3, note = "Raw, confessional guitar songs that build into cathartic peaks." },
+  { to = "mitski", type = "similar", proximity = 3, note = "Intense, emotionally bare indie rock with repeated, pleading lines." },
 ]

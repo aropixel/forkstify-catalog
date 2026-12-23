@@ -5,19 +5,26 @@ spotify = "4TKTii6gnOnUXQHyuo9JaD"
 begin = "1962"
 origin = "Kennett"
 
-tags = ["pop", "rock", "americana", "alternative-rock", "us"]
+tags = ["pop-rock", "roots-rock", "country-rock", "singer-songwriter", "us"]
 
 tops = [
-  "If It Makes You Happy",
   "All I Wanna Do",
-  "On The Road Again (Live)",
-  "Soak Up The Sun",
-  "Roll Me Up and Smoke Me When I Die (Live)",
+  "If It Makes You Happy",
+  "Everyday Is a Winding Road",
+  "Strong Enough",
+  "My Favorite Mistake",
+  "Soak Up the Sun",
+  "Leaving Las Vegas",
+  "A Change Would Do You Good",
+  "Run, Baby, Run",
+  "The First Cut Is the Deepest",
 ]
 
 links = [
-  { to = "alanis-morissette", type = "similar" },
-  { to = "u2", type = "similar" },
-  { to = "sarah-mclachlan", type = "audience" },
-  { to = "the-cranberries", type = "similar" },
+  { to = "melissa-etheridge", type = "similar", proximity = 4, note = "90s American roots-inflected female rock singer-songwriter." },
+  { to = "bonnie-raitt", type = "influence", proximity = 4, note = "Bluesy, rootsy American rock that Crow's sound grows out of." },
+  { to = "shawn-colvin", type = "similar", proximity = 3, note = "Adult-alternative female songwriter of the same 90s radio era." },
+  { to = "tom-petty", type = "influence", proximity = 3, note = "Heartland, jangly roots rock she often draws on." },
+  { to = "alanis-morissette", type = "scene", proximity = 3, note = "Fellow mid-90s female rock radio star." },
+  { to = "lucinda-williams", type = "similar", proximity = 3, note = "Rootsy Americana-leaning songwriting." },
 ]

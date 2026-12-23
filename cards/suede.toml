@@ -5,19 +5,26 @@ spotify = "6PHIK3kjWggLtVygsOtpqS"
 begin = "1989"
 origin = "London"
 
-tags = ["britpop", "alternative-rock", "glam-rock", "art-rock", "uk", "80s"]
+tags = ["britpop", "glam-rock", "alternative-rock", "indie-rock", "uk", "80s"]
 
 tops = [
-  "Beautiful Ones",
   "Animal Nitrate",
-  "Saturday Night (Radio 1 Evening Session 29th August 1996)",
+  "The Drowners",
+  "Metal Mickey",
+  "So Young",
   "Trash",
-  "Trance State",
+  "Beautiful Ones",
+  "The Wild Ones",
+  "Saturday Night",
+  "Filmstar",
+  "We Are the Pigs",
 ]
 
 links = [
-  { to = "pulp", type = "similar" },
-  { to = "blur", type = "similar" },
-  { to = "the-las", type = "similar" },
-  { to = "pixies", type = "similar" },
+  { to = "pulp", type = "scene", proximity = 4, note = "Fellow Britpop band with a seedy, theatrical view of British life." },
+  { to = "david-bowie", type = "influence", proximity = 5, note = "The glam blueprint behind Brett Anderson's voice and androgynous persona." },
+  { to = "the-smiths", type = "influence", proximity = 4, note = "Guitar-and-croon partnership that Anderson and Butler modelled themselves on." },
+  { to = "blur", type = "scene", proximity = 4, note = "Britpop rivals from the same London scene." },
+  { to = "manic-street-preachers", type = "scene", proximity = 3, note = "Glamorous, literate British guitar rock of the same era." },
+  { to = "placebo", type = "similar", proximity = 3, note = "Androgynous, glam-tinged alternative rock that followed Suede." },
 ]

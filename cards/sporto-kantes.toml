@@ -4,19 +4,19 @@ mbid = "22afa07b-1bb0-4ea5-8736-c3a54054d3fe"
 spotify = "7FpOGzPK8QgIpFOky6PnGk"
 begin = "1998"
 
-tags = ["electronic", "fr", "90s"]
+tags = ["electronic", "big-beat", "trip-hop", "breakbeat", "fr", "90s"]
 
 tops = [
   "Whistle",
-  "Fuckin' Country",
-  "Slits",
-  "Car Video",
+  "Lee",
+  "Nickson",
   "Mundo",
+  "Buster",
+  "Party",
+  "Gimme Five",
 ]
 
 links = [
-  { to = "wax-tailor", type = "audience" },
-  { to = "belleruche", type = "audience" },
-  { to = "general-elektriks", type = "similar" },
-  { to = "chinese-man", type = "audience" },
+  { to = "chinese-man", type = "similar", proximity = 3, note = "French electronic acts built on samples, mixing hip hop, dub and big beat." },
+  { to = "wax-tailor", type = "similar", proximity = 3, note = "French sample-based downtempo and trip hop from the same era." },
 ]

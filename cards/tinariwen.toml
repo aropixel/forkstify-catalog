@@ -5,16 +5,26 @@ spotify = "2sf2owtFSCvz2MLfxmNdkb"
 begin = "1982"
 origin = "Kidal"
 
-tags = ["desert-blues", "folk", "traditional-pop", "ml", "80s"]
+tags = ["desert-blues", "ml", "80s"]
 
 tops = [
+  "Cler Achel",
+  "Amassakoul 'n' Ténéré",
+  "Chatma",
+  "Matadjem Yinmixan",
+  "Tenere Taqhim Tossam",
+  "Imidiwan Ma Tenam",
+  "Assouf",
   "Sastanàqqàm",
-  "Erghad Afewo",
-  "Nànnuflày",
-  "Tiwàyyen",
-  "Sagherat Assani (feat. Sulaf)",
+  "Toumast",
+  "Arawan",
 ]
 
 links = [
-  { to = "ali-farka-toure", type = "similar" },
+  { to = "tamikrest", type = "similar", proximity = 5, note = "Younger Malian Tuareg band playing the same electric desert blues." },
+  { to = "terakaft", type = "scene", proximity = 5, note = "Kidal Tuareg group closely tied to Tinariwen." },
+  { to = "bombino", type = "similar", proximity = 5, note = "Tuareg guitarist from Niger in the tishoumaren style Tinariwen pioneered." },
+  { to = "mdou-moctar", type = "similar", proximity = 4, note = "Nigerien Tuareg guitar hero who carries the style toward psych rock." },
+  { to = "imarhan", type = "similar", proximity = 4, note = "Algerian Tuareg band from Tamanrasset in the same lineage." },
+  { to = "ali-farka-toure", type = "similar", proximity = 3, note = "Malian guitar blues that brought the region's music to the world." },
 ]

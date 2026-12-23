@@ -5,16 +5,26 @@ spotify = "30uiS1n3uIGXJEYFR1GVDy"
 begin = "1990"
 origin = "San Francisco"
 
-tags = ["neo-psychedelia", "psychedelic-rock", "us", "90s"]
+tags = ["neo-psychedelia", "psychedelic-rock", "shoegaze", "garage-rock-revival", "us", "90s"]
 
 tops = [
-  "Anenome",
-  "Vad Hände Med Dem? ",
-  "It Girl",
+  "Anemone",
+  "Straight Up and Down",
+  "Servo",
+  "That Girl Suicide",
+  "Not If You Were the Last Dandy on Earth",
+  "Who?",
   "Nevertheless",
-  "Fingertips",
+  "Going to Hell",
+  "Super-Sonic",
+  "Wisdom",
 ]
 
 links = [
-  { to = "the-dandy-warhols", type = "similar" },
+  { to = "spacemen-3", type = "influence", proximity = 5, note = "Droning, repetitive psychedelia that Anton Newcombe openly took after (BJM even covered them)." },
+  { to = "the-dandy-warhols", type = "scene", proximity = 4, note = "Rival and friend band of the 90s West Coast neo-psych scene shown in the film Dig!." },
+  { to = "the-black-angels", type = "similar", proximity = 4, note = "Later American neo-psychedelic band with the same 60s-meets-drone sound." },
+  { to = "the-jesus-and-mary-chain", type = "influence", proximity = 4, note = "Noisy, reverb-soaked pop that shaped BJM's shoegaze side." },
+  { to = "the-rolling-stones", type = "influence", proximity = 4, note = "Their 60s psychedelic period is the model for much of BJM's sound and titles." },
+  { to = "spiritualized", type = "similar", proximity = 3, note = "Hypnotic, drug-hazed psychedelic rock from the same lineage." },
 ]

@@ -5,19 +5,26 @@ spotify = "4MXUO7sVCaFgFjoTI5ox5c"
 begin = "1975"
 origin = "Detroit"
 
-tags = ["indie-folk", "art-pop", "chamber-pop", "indietronica", "us"]
+tags = ["indie-folk", "chamber-pop", "baroque-pop", "singer-songwriter", "us"]
 
 tops = [
-  "Mystery of Love",
-  "Visions of Gideon",
+  "Chicago",
+  "Casimir Pulaski Day",
+  "John Wayne Gacy, Jr.",
   "Should Have Known Better",
-  "Death with Dignity",
-  "All of Me Wants All of You",
+  "Jacksonville",
+  "Flint (For the Unemployed and Underpaid)",
+  "To Be Alone With You",
+  "Video Game",
+  "Come On! Feel the Illinoise! Part I: The World’s Columbian Exposition Part II: Carl Sandburg Visits Me in a Dream",
+  "No Shade in the Shadow of the Cross",
 ]
 
 links = [
-  { to = "fleet-foxes", type = "audience" },
-  { to = "sharon-van-etten", type = "audience" },
-  { to = "billie-marten", type = "audience" },
-  { to = "big-thief", type = "audience" },
+  { to = "bon-iver", type = "similar", proximity = 4, note = "Fragile, layered American indie folk with falsetto and electronics." },
+  { to = "iron-and-wine", type = "similar", proximity = 4, note = "Hushed, literary indie folk of the same 2000s wave." },
+  { to = "elliott-smith", type = "influence", proximity = 4, note = "Whispered intimate songwriting echoed on Carrie & Lowell." },
+  { to = "nick-drake", type = "influence", proximity = 3, note = "Delicate fingerpicked folk that Sufjan has covered and echoes." },
+  { to = "andrew-bird", type = "similar", proximity = 3, note = "Orchestral, multi-instrumental Midwestern indie songwriting." },
+  { to = "owen-pallett", type = "similar", proximity = 3, note = "Baroque, string-laden chamber pop by an arranger-songwriter." },
 ]

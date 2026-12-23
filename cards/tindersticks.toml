@@ -5,19 +5,25 @@ spotify = "3dmSPhg0tdao8ePj4pySJ5"
 begin = "1991"
 origin = "Nottingham"
 
-tags = ["chamber-pop", "indie-rock", "ambient", "art-rock", "uk", "90s"]
+tags = ["chamber-pop", "indie-rock", "baroque-pop", "uk", "90s"]
 
 tops = [
-  "Show Me Everything",
-  "Always a Stranger",
-  "Let's Pretend",
-  "Yesterdays Tomorrows",
-  "New World (Edit)",
+  "City Sickness",
+  "Tiny Tears",
+  "No More Affairs",
+  "Travelling Light",
+  "My Sister",
+  "Bathtime",
+  "Can We Start Again?",
+  "Rented Rooms",
+  "Sometimes It Hurts",
+  "Marbles",
 ]
 
 links = [
-  { to = "cat-power", type = "audience" },
-  { to = "nick-cave-and-the-bad-seeds", type = "similar" },
-  { to = "timber-timbre", type = "audience" },
-  { to = "devendra-banhart", type = "audience" },
+  { to = "nick-cave-and-the-bad-seeds", type = "similar", proximity = 4, note = "Dark, literary baritone balladry with orchestral weight." },
+  { to = "scott-walker", type = "influence", proximity = 4, note = "His orchestral crooning is a model for Staples's voice and the band's arrangements." },
+  { to = "lambchop", type = "similar", proximity = 4, note = "Hushed, soulful chamber pop in the same '90s spirit." },
+  { to = "lee-hazlewood", type = "influence", proximity = 3, note = "Lush, melancholic baritone songs with strings." },
+  { to = "leonard-cohen", type = "influence", proximity = 3, note = "Slow, intimate songs about love and ruin." },
 ]

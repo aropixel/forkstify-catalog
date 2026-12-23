@@ -4,7 +4,7 @@ mbid = "66003585-5be1-4afa-8d37-e7c43743232b"
 spotify = "1Gj1LWIX0hp2FKaPNUN34Y"
 origin = "Hawaii"
 
-tags = ["indie-folk", "singer-songwriter", "slowcore", "us"]
+tags = ["lo-fi", "indie-folk", "singer-songwriter", "slowcore", "us"]
 
 tops = [
   "Hammertime",
@@ -15,8 +15,7 @@ tops = [
 ]
 
 links = [
-  { to = "shannon-wright", type = "audience" },
-  { to = "anna-calvi", type = "audience" },
-  { to = "tunng", type = "audience" },
-  { to = "tindersticks", type = "audience" },
+  { to = "sparklehorse", type = "similar", proximity = 4, note = "Fragile, whispered lo-fi songs full of home-recorded texture." },
+  { to = "elliott-smith", type = "similar", proximity = 4, note = "Hushed, melancholy singer-songwriter writing." },
+  { to = "smog", type = "similar", proximity = 3, note = "Spare, dark lo-fi songs from the American indie underground." },
 ]

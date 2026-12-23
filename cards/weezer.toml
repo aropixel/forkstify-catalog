@@ -5,19 +5,27 @@ spotify = "3jOstUTkEu2JkjvRdBA5Gu"
 begin = "1992"
 origin = "Los Angeles"
 
-tags = ["alternative-rock", "power-pop", "rock", "geek-rock", "us", "90s"]
+tags = ["alternative-rock", "power-pop", "pop-rock", "emo", "us", "90s"]
 
 tops = [
-  "Island In The Sun",
-  "Go Away",
+  "Buddy Holly",
+  "Say It Ain't So",
   "Undone - The Sweater Song",
-  "Say It Ain't So (Original Mix)",
-  "Say Yes",
+  "Island in the Sun",
+  "Hash Pipe",
+  "Beverly Hills",
+  "El Scorcho",
+  "The Good Life",
+  "Pork and Beans",
+  "Africa",
 ]
 
 links = [
-  { to = "foo-fighters", type = "similar" },
-  { to = "kings-of-leon", type = "similar" },
-  { to = "nada-surf", type = "similar" },
-  { to = "red-hot-chili-peppers", type = "similar" },
+  { to = "fountains-of-wayne", type = "similar", proximity = 4, note = "Witty, hook-heavy 90s power pop with crunchy guitars." },
+  { to = "nada-surf", type = "similar", proximity = 4, note = "Melodic 90s alternative rock with power-pop hooks." },
+  { to = "pixies", type = "influence", proximity = 4, note = "Rivers Cuomo cites their loud-quiet dynamics as an influence." },
+  { to = "the-cars", type = "influence", proximity = 4, note = "Ric Ocasek produced their first albums, and they share the Cars' new-wave pop sensibility." },
+  { to = "cheap-trick", type = "influence", proximity = 3, note = "Classic power-pop guitar hooks they grew up on." },
+  { to = "ozma", type = "similar", proximity = 3, note = "A Weezer-inspired band with synth-tinged power pop." },
+  { to = "jimmy-eat-world", type = "similar", proximity = 3, note = "Emo-leaning, anthemic alternative rock of the same era." },
 ]

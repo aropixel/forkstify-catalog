@@ -5,19 +5,26 @@ spotify = "2nAKP6etu8wXNnezKXgqgg"
 begin = "2015"
 origin = "Stockholm"
 
-tags = ["post-punk", "garage-punk", "art-punk", "cowpunk", "se", "2010s"]
+tags = ["post-punk", "art-punk", "dance-punk", "punk-rock", "se", "2010s"]
 
 tops = [
-  "Pyramid of Health",
   "Sports",
-  "Man Made of Meat",
+  "Research Chemicals",
+  "Ain’t No Thief",
   "Punk Rock Loser",
-  "Uno II",
+  "Troglodyte",
+  "Man Made of Meat",
+  "Just Like You",
+  "Down in the Basement",
+  "Girls & Boys",
+  "Return to Monke",
 ]
 
 links = [
-  { to = "idles", type = "similar" },
-  { to = "shame", type = "audience" },
-  { to = "thee-oh-sees", type = "audience" },
-  { to = "the-murder-capital", type = "audience" },
+  { to = "yard-act", type = "similar", proximity = 4, note = "Satirical talk-sung post-punk over a danceable groove." },
+  { to = "shame", type = "similar", proximity = 4, note = "A rowdy, sardonic band from the same post-punk revival." },
+  { to = "idles", type = "similar", proximity = 4, note = "Loud, confrontational post-punk from the same generation." },
+  { to = "amyl-and-the-sniffers", type = "similar", proximity = 3, note = "Raw, brash punk from the same era; Amy Taylor sings on their John Prine cover." },
+  { to = "the-fall", type = "influence", proximity = 3, note = "Repetitive grooves under a sneering spoken vocal." },
+  { to = "iggy-pop", type = "influence", proximity = 3, note = "A shirtless, unhinged punk frontman persona and a sleazy groove." },
 ]
