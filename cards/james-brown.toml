@@ -6,8 +6,28 @@ begin = "1933"
 end = "2006"
 origin = "Barnwell"
 
-tags = ["us"]
+tags = ["funk", "soul", "r-and-b", "us"]
 
 links = [
   { to = "the-j-b-s", type = "member", note = "member (…–…)" },
+  { to = "sly-and-the-family-stone", type = "similar", proximity = 4, note = "Fellow architects of late-1960s funk." },
+  { to = "parliament", type = "influence", proximity = 4, note = "P-Funk took Brown's grooves further, with his former players Bootsy Collins, Fred Wesley and Maceo Parker." },
+  { to = "fela-kuti", type = "influence", proximity = 4, note = "Afrobeat drew directly on Brown's interlocking funk grooves." },
+  { to = "otis-redding", type = "scene", proximity = 3, note = "Southern soul giant of the same 1960s era." },
+  { to = "little-richard", type = "influence", proximity = 3, note = "Georgia R&B shouter whose energy shaped young Brown." },
+  { to = "prince", type = "influence", proximity = 3, note = "Brown's showmanship and funk were central to Prince's style." },
+  { to = "wilson-pickett", type = "scene", proximity = 3, note = "Raw, shouting 1960s soul in the same vein." },
+]
+
+tops = [
+  "I Got You (I Feel Good)",
+  "Papa’s Got a Brand New Bag",
+  "It's a Man's Man's Man's World",
+  "Sex Machine",
+  "Cold Sweat",
+  "Please, Please, Please",
+  "Try Me",
+  "Say It Loud - I'm Black and I'm Proud, Part 1",
+  "Get Up Offa That Thing",
+  "Living in America",
 ]
