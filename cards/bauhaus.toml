@@ -6,4 +6,27 @@ begin = "1978"
 end = "2008"
 origin = "Northampton"
 
-tags = ["uk", "70s"]
+tags = ["gothic-rock", "post-punk", "deathrock", "uk", "70s"]
+
+tops = [
+  "Bela Lugosi’s Dead",
+  "She’s in Parties",
+  "Dark Entries",
+  "Kick in the Eye",
+  "The Passion of Lovers",
+  "Ziggy Stardust",
+  "In the Flat Field",
+  "Hollow Hills",
+  "Stigmata Martyr",
+  "Spirit",
+]
+
+links = [
+  { to = "siouxsie-and-the-banshees", type = "similar", proximity = 5, note = "Founders of British gothic post-punk alongside Bauhaus." },
+  { to = "the-sisters-of-mercy", type = "similar", proximity = 4, note = "Defining gothic rock band of the same years." },
+  { to = "joy-division", type = "scene", proximity = 4, note = "Dark British post-punk of the same moment." },
+  { to = "christian-death", type = "similar", proximity = 4, note = "American deathrock counterpart." },
+  { to = "the-cure", type = "scene", proximity = 3, note = "Shared the early-80s gothic post-punk shift." },
+  { to = "david-bowie", type = "influence", proximity = 4, note = "A key influence; Bauhaus had a hit with their cover of Ziggy Stardust." },
+  { to = "killing-joke", type = "scene", proximity = 3, note = "Heavy, tribal British post-punk peers." },
+]

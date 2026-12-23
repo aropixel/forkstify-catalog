@@ -5,4 +5,26 @@ spotify = "2reknFuZPFjVat474Q35SQ"
 begin = "1966"
 origin = "Guarana"
 
-tags = ["ml"]
+tags = ["griot", "desert-blues", "african-blues", "ml"]
+
+tops = [
+  "Jonkoloni",
+  "Segu Blue (Poyi)",
+  "I Speak Fula",
+  "Jama ko",
+  "Ladon",
+  "Musow (For Our Women)",
+  "Torin Torin",
+  "Lament for Ali Farka",
+  "Miri",
+  "Tabital Pulaaku",
+]
+
+links = [
+  { to = "toumani-diabate", type = "similar", proximity = 5, note = "Malian griot who modernised a traditional string instrument, the kora, as Kouyaté did the ngoni." },
+  { to = "ali-farka-toure", type = "scene", proximity = 4, note = "Kouyaté played ngoni with him and recorded a lament for him." },
+  { to = "vieux-farka-toure", type = "similar", proximity = 4, note = "Plugged-in Malian blues from the same Bamako circle." },
+  { to = "afel-bocoum", type = "similar", proximity = 3, note = "Malian river-blues storyteller in the Ali Farka lineage." },
+  { to = "oumou-sangare", type = "scene", proximity = 3, note = "A leading Malian voice of the same international era." },
+  { to = "salif-keita", type = "scene", proximity = 3, note = "Leading figure of modern Mandé music." },
+]
