@@ -5,8 +5,25 @@ spotify = "5bDxAyJiTYBat1YnFJhvEK"
 begin = "1947"
 origin = "Wichita"
 
-tags = ["us"]
+tags = ["hard-rock", "rock", "blues-rock", "us"]
 
 links = [
   { to = "eagles", type = "member", note = "member (1975–2016)" },
+  { to = "bob-seger", type = "similar", proximity = 4, note = "Midwestern guitar-driven 1970s American rock." },
+  { to = "steve-miller-band", type = "similar", proximity = 3, note = "Bluesy, radio-friendly 1970s classic rock." },
+  { to = "peter-frampton", type = "similar", proximity = 3, note = "1970s guitar hero who also used the talk box." },
+  { to = "glenn-frey", type = "scene", proximity = 3, note = "Eagles bandmate who had a solo career in the same LA rock scene." },
+]
+
+tops = [
+  "Life’s Been Good",
+  "Rocky Mountain Way",
+  "Turn to Stone",
+  "Meadows",
+  "A Life of Illusion",
+  "All Night Long",
+  "Walk Away (live Recording)",
+  "Help Me Thru the Night",
+  "Ordinary Average Guy",
+  "Space Age Whiz Kids",
 ]
