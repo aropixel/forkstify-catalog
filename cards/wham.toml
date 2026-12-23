@@ -6,8 +6,25 @@ begin = "1981"
 end = "1986"
 origin = "Bushey"
 
-tags = ["uk", "80s"]
+tags = ["synth-pop", "dance-pop", "blue-eyed-soul", "pop", "uk", "80s"]
 
 links = [
   { to = "george-michael", type = "member", note = "member (…–…)" },
+  { to = "culture-club", type = "scene", proximity = 4, note = "Fellow early-80s British chart pop with a soul flavour." },
+  { to = "duran-duran", type = "scene", proximity = 4, note = "Rival teen-idol British pop band of the same years." },
+  { to = "spandau-ballet", type = "scene", proximity = 4, note = "British white-soul pop of the mid-80s." },
+  { to = "hall-and-oates", type = "similar", proximity = 3, note = "Polished blue-eyed soul pop of the same era." },
+]
+
+tops = [
+  "Last Christmas",
+  "Wake Me Up Before You Go-Go",
+  "Careless Whisper",
+  "Club Tropicana",
+  "Everything She Wants",
+  "Freedom",
+  "I’m Your Man",
+  "The Edge of Heaven",
+  "Young Guns (Go for It)",
+  "Bad Boys",
 ]
