@@ -6,8 +6,27 @@ begin = "1963"
 end = "2008"
 origin = "London"
 
-tags = ["uk", "60s"]
+tags = ["british-blues", "blues-rock", "electric-blues", "uk", "60s"]
 
 links = [
   { to = "eric-clapton", type = "member", note = "member (1965–1966)" },
+  { to = "fleetwood-mac", type = "similar", proximity = 5, note = "Peter Green's early blues band, formed by former Bluesbreakers." },
+  { to = "cream", type = "scene", proximity = 4, note = "Clapton and Jack Bruce took the Bluesbreakers' blues into heavier rock." },
+  { to = "alexis-korner-s-blues-incorporated", type = "influence", proximity = 4, note = "A founding British blues band that set the stage for Mayall." },
+  { to = "chicken-shack", type = "scene", proximity = 4, note = "Part of the same late-1960s British blues boom." },
+  { to = "savoy-brown", type = "scene", proximity = 4, note = "A British blues band of the same era." },
+  { to = "the-paul-butterfield-blues-band", type = "similar", proximity = 4, note = "Their American counterpart: a white electric Chicago-blues band that launched top guitarists." },
+]
+
+tops = [
+  "All Your Love",
+  "Hideaway",
+  "Steppin’ Out",
+  "Ramblin’ on My Mind",
+  "Have You Heard",
+  "Crawling Up a Hill",
+  "Crocodile Walk",
+  "The Stumble",
+  "Parchman Farm",
+  "Double Crossing Time",
 ]

@@ -6,4 +6,27 @@ begin = "1932"
 end = "2003"
 origin = "Kingsland"
 
-tags = ["us"]
+tags = ["country", "rockabilly", "outlaw-country", "americana", "us"]
+
+tops = [
+  "I Walk the Line",
+  "Folsom Prison Blues",
+  "Ring of Fire",
+  "A Boy Named Sue",
+  "Hurt",
+  "Man in Black",
+  "Get Rhythm",
+  "Big River",
+  "Cry! Cry! Cry!",
+  "The Man Comes Around",
+]
+
+links = [
+  { to = "waylon-jennings", type = "similar", proximity = 4, note = "A fellow outlaw-country baritone and a member of The Highwaymen." },
+  { to = "kris-kristofferson", type = "similar", proximity = 4, note = "A songwriter of plain, story-driven country and a fellow Highwayman." },
+  { to = "willie-nelson", type = "similar", proximity = 4, note = "Another outlaw-country giant and a fellow Highwayman." },
+  { to = "carl-perkins", type = "scene", proximity = 4, note = "His Sun Records labelmate in mid-1950s Memphis rockabilly." },
+  { to = "elvis-presley", type = "scene", proximity = 3, note = "Came out of the same 1950s Sun Records scene." },
+  { to = "merle-haggard", type = "similar", proximity = 4, note = "Hard-living country that draws on prison and working-class stories." },
+  { to = "hank-williams", type = "influence", proximity = 4, note = "Cash's main early country model; he recorded a whole set of Hank's songs." },
+]

@@ -5,4 +5,24 @@ spotify = "1UQRtt7eHW6Bt4INNTUtb3"
 begin = "1983"
 origin = "Johannesburg"
 
-tags = ["uk"]
+tags = ["indie-folk", "contemporary-folk", "folk-rock", "uk"]
+
+tops = [
+  "The Box",
+  "Detectorists",
+  "Tickle Me Pink",
+  "Leftovers",
+  "The Water",
+  "Been Listening",
+  "Brown Trout Blues",
+  "Kentucky Pill",
+  "Sweet William",
+  "Raising the Dead",
+]
+
+links = [
+  { to = "laura-marling", type = "scene", proximity = 5, note = "The London nu-folk scene of the late 2000s; she sings with him on The Water." },
+  { to = "mumford-and-sons", type = "scene", proximity = 4, note = "From the same West London folk scene, playing the same rousing acoustic folk." },
+  { to = "noah-and-the-whale", type = "scene", proximity = 4, note = "Part of the same London nu-folk wave." },
+  { to = "fionn-regan", type = "similar", proximity = 3, note = "A literary, finger-picked singer-songwriter in the same vein." },
+]
