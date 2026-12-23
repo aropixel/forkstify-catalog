@@ -6,4 +6,24 @@ begin = "1979"
 end = "1981"
 origin = "Leeds"
 
-tags = ["uk", "70s"]
+tags = ["post-punk", "dance-punk", "uk", "70s"]
+
+tops = [
+  "Mind Your Own Business",
+  "Anticipation",
+  "You",
+  "Now That You've Gone",
+  "Shadow",
+  "Triangle",
+  "Make Up",
+  "Colour",
+]
+
+links = [
+  { to = "gang-of-four", type = "scene", proximity = 5, note = "Leeds post-punk scene of the same years, with the same angular funk and politics." },
+  { to = "the-mekons", type = "scene", proximity = 4, note = "Leeds university post-punk circle they came out of." },
+  { to = "the-au-pairs", type = "similar", proximity = 4, note = "Feminist, funky British post-punk of the same era." },
+  { to = "the-raincoats", type = "similar", proximity = 3, note = "Female-led DIY post-punk on the Rough Trade label." },
+  { to = "kleenex", type = "similar", proximity = 3, note = "Wiry, female-led post-punk of the same period." },
+  { to = "esg", type = "similar", proximity = 3, note = "Minimal, bass-driven dance-punk from the same era." },
+]
