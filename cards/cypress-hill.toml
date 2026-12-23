@@ -5,4 +5,25 @@ spotify = "4P0dddbxPil35MNN9G2MEX"
 begin = "1988"
 origin = "South Gate"
 
-tags = ["us", "80s"]
+tags = ["west-coast-hip-hop", "hardcore-hip-hop", "chicano-rap", "rap-rock", "us", "80s"]
+
+tops = [
+  "Insane in the Brain",
+  "How I Could Just Kill a Man",
+  "Hits From the Bong",
+  "(Rock) Superstar",
+  "I Wanna Get High",
+  "Throw Your Set in the Air",
+  "Dr. Greenthumb",
+  "Hand on the Pump",
+  "Tequila Sunrise",
+  "Illusions",
+]
+
+links = [
+  { to = "house-of-pain", type = "scene", proximity = 4, note = "LA Soul Assassins group whose hits were produced by DJ Muggs." },
+  { to = "funkdoobiest", type = "scene", proximity = 4, note = "Soul Assassins group with the same Muggs-made smoky, menacing funk sound." },
+  { to = "kid-frost", type = "influence", proximity = 3, note = "Pioneer of Latino LA rap who paved the way for Cypress Hill." },
+  { to = "delinquent-habits", type = "similar", proximity = 3, note = "LA Latino hip hop with a bilingual Chicano flavor." },
+  { to = "the-psycho-realm", type = "similar", proximity = 3, note = "Dark LA Chicano rap, linked to B-Real." },
+]

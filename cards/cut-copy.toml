@@ -5,4 +5,26 @@ spotify = "4EENT7N7rCBwrddM3s0vFS"
 begin = "2001"
 origin = "Melbourne"
 
-tags = ["au", "2000s"]
+tags = ["synth-pop", "indietronica", "alternative-dance", "nu-disco", "au", "2000s"]
+
+tops = [
+  "Hearts on Fire",
+  "Lights & Music",
+  "Future",
+  "Saturdays",
+  "Going Nowhere",
+  "So Haunted",
+  "Take Me Over",
+  "Need You Now",
+  "Where I'm Going",
+  "Free Your Mind",
+]
+
+links = [
+  { to = "the-presets", type = "scene", proximity = 4, note = "Australian electro-pop duo from the same Modular-era 2000s dance scene." },
+  { to = "new-order", type = "influence", proximity = 4, note = "Their mix of guitars and synth-driven dance music is the template Cut Copy builds on." },
+  { to = "midnight-juggernauts", type = "scene", proximity = 4, note = "Melbourne contemporaries playing a similar retro synth-rock and disco sound." },
+  { to = "hot-chip", type = "similar", proximity = 4, note = "Indie bands turned dance acts with an emotional, melodic synth-pop side." },
+  { to = "m83", type = "similar", proximity = 3, note = "Big, nostalgic, shoegaze-tinged synth anthems." },
+  { to = "van-she", type = "scene", proximity = 3, note = "Australian indie-dance band from the same Modular scene." },
+]

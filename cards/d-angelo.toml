@@ -6,4 +6,26 @@ begin = "1974"
 end = "2025"
 origin = "Richmond"
 
-tags = ["us"]
+tags = ["neo-soul", "r-and-b", "funk", "soul", "us"]
+
+tops = [
+  "Untitled (How Does It Feel?)",
+  "Brown Sugar",
+  "Lady",
+  "Really Love",
+  "Devil's Pie",
+  "Cruisin’",
+  "Left & Right",
+  "Me and Those Dreamin’ Eyes of Mine",
+  "Spanish Joint",
+  "Sugah Daddy",
+]
+
+links = [
+  { to = "erykah-badu", type = "scene", proximity = 5, note = "Neo soul cornerstone and fellow Soulquarians collective member." },
+  { to = "maxwell", type = "similar", proximity = 4, note = "Sensual 1990s neo soul that rose at the same time." },
+  { to = "prince", type = "influence", proximity = 5, note = "His falsetto funk and do-it-all approach shaped D'Angelo deeply." },
+  { to = "marvin-gaye", type = "influence", proximity = 4, note = "Classic layered soul vocals that D'Angelo carried forward." },
+  { to = "the-roots", type = "scene", proximity = 4, note = "Questlove's band, at the heart of the Soulquarians who made Voodoo." },
+  { to = "bilal", type = "scene", proximity = 3, note = "Soulquarians-era neo soul singer from the same circle." },
+]
