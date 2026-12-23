@@ -6,4 +6,25 @@ begin = "1931"
 end = "2017"
 origin = "Los Angeles"
 
-tags = ["us"]
+tags = ["orchestral-jazz", "psychedelic-soul", "jazz-funk", "jazz-fusion", "us"]
+
+tops = [
+  "Holy Thursday",
+  "The Human Abstract",
+  "A Divine Image",
+  "The Smile",
+  "Urizen",
+  "The Mental Traveler",
+  "London",
+  "Song of Innocence",
+  "The Warnings, Part I",
+  "Hallelujah",
+]
+
+links = [
+  { to = "charles-stepney", type = "similar", proximity = 4, note = "Fellow arranger of lush, psychedelic orchestral soul in the late 1960s." },
+  { to = "rotary-connection", type = "similar", proximity = 4, note = "Same blend of baroque orchestration, psychedelia and soul." },
+  { to = "dj-shadow", type = "influence", proximity = 4, note = "Sampled Axelrod heavily and helped revive interest in his records." },
+  { to = "lalo-schifrin", type = "similar", proximity = 3, note = "Funky, cinematic orchestral jazz from Los Angeles in the same years." },
+  { to = "cannonball-adderley", type = "scene", proximity = 3, note = "Capitol soul jazz of the period, much of it produced by Axelrod." },
+]

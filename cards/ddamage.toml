@@ -5,4 +5,24 @@ spotify = "0i6mBlFD0UhjRa2ppyvvs0"
 begin = "1997"
 end = "2019"
 
-tags = ["fr", "90s"]
+tags = ["breakcore", "idm", "experimental-hip-hop", "electro", "fr", "90s"]
+
+tops = [
+  "The Truth",
+  "Pressure",
+  "Aeroplanes",
+  "Sign My Name",
+  "Shimmy Shimmy Blade",
+  "Fuzzbox",
+  "Can of Worms",
+  "Ink808",
+  "100% Hate",
+  "S.I.N.",
+]
+
+links = [
+  { to = "kid606", type = "scene", proximity = 4, note = "Tigerbeat6 breakcore and glitch peer; he remixed The Truth." },
+  { to = "otto-von-schirach", type = "similar", proximity = 4, note = "Chaotic breakcore mixed with bass music and hip hop." },
+  { to = "venetian-snares", type = "similar", proximity = 4, note = "Hyperactive breakcore drum programming." },
+  { to = "krikor", type = "scene", proximity = 3, note = "French electronic peer who remixed Ink808." },
+]

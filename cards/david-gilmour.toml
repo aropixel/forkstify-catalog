@@ -5,8 +5,25 @@ spotify = "2FcC4sDMXme2ziI7tGKMK8"
 begin = "1946"
 origin = "Cambridge"
 
-tags = ["uk"]
+tags = ["progressive-rock", "art-rock", "rock", "soft-rock", "uk"]
 
 links = [
   { to = "pink-floyd", type = "member", note = "member (1968–…)" },
+  { to = "roger-waters", type = "similar", proximity = 4, note = "Solo work by his former Pink Floyd bandmate, from the same musical universe." },
+  { to = "mark-knopfler", type = "similar", proximity = 4, note = "Melodic, atmospheric guitar-led British rock by a singer-guitarist." },
+  { to = "steven-wilson", type = "influence", proximity = 4, note = "Modern progressive rock artist strongly shaped by Gilmour-era Floyd." },
+  { to = "camel", type = "similar", proximity = 3, note = "British progressive rock built on lyrical guitar." },
+]
+
+tops = [
+  "On an Island",
+  "Rattle That Lock",
+  "Smile",
+  "There’s No Way Out of Here",
+  "Blue Light",
+  "Comfortably Numb",
+  "Today",
+  "Faces of Stone",
+  "The Piper’s Call",
+  "Between Two Points",
 ]

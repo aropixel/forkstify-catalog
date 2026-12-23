@@ -4,4 +4,23 @@ mbid = "ab612b17-c1c9-4150-98b8-33727b7862d9"
 spotify = "4z8hp2djLQN4FGiB596ZDB"
 origin = "Marseille"
 
-tags = ["fr"]
+tags = ["electroclash", "electro", "synth-pop", "techno", "fr"]
+
+tops = [
+  "Vicious Game",
+  "Moskow Reise (original mix)",
+  "Dance Machine",
+  "New Disco Beat",
+  "Kill Your Radio",
+  "Disco Dance",
+  "Electronic Warfare",
+]
+
+links = [
+  { to = "the-hacker", type = "similar", proximity = 5, note = "French dark electro and electroclash from the same era and circles." },
+  { to = "miss-kittin-and-the-hacker", type = "scene", proximity = 4, note = "Leading names of the French electroclash wave Carretta belonged to." },
+  { to = "terence-fixmer", type = "similar", proximity = 4, note = "French EBM-tinged electro-techno; he remixed Carretta." },
+  { to = "black-strobe", type = "scene", proximity = 4, note = "French electroclash peers who remixed Moskow Reise and New Love." },
+  { to = "alexander-robotnick", type = "influence", proximity = 4, note = "Italo-disco and electro pioneer whose sound Carretta draws on; he remixed Dance Machine." },
+  { to = "gesaffelstein", type = "influence", proximity = 3, note = "Younger French dark-electro producer influenced by this scene; he remixed New Disco Beat." },
+]
