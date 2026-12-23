@@ -5,4 +5,27 @@ spotify = "0lZoBs4Pzo7R89JM9lxwoT"
 begin = "1978"
 origin = "Birmingham"
 
-tags = ["uk", "70s"]
+tags = ["new-romantic", "new-wave", "synth-pop", "pop-rock", "uk", "70s"]
+
+tops = [
+  "Hungry Like the Wolf",
+  "Rio",
+  "Ordinary World",
+  "Girls on Film",
+  "Save a Prayer",
+  "The Reflex",
+  "Notorious",
+  "Come Undone",
+  "A View to a Kill",
+  "The Wild Boys",
+]
+
+links = [
+  { to = "spandau-ballet", type = "scene", proximity = 5, note = "The other flagship band of early-80s British new romantic." },
+  { to = "japan", type = "influence", proximity = 4, note = "Their glam, art-pop new wave look and sound shaped the young Duran Duran." },
+  { to = "roxy-music", type = "influence", proximity = 4, note = "A main source of Duran's mix of art-rock glamour and danceable pop." },
+  { to = "abc", type = "similar", proximity = 4, note = "Polished, stylish British synth-funk pop from the same years." },
+  { to = "visage", type = "scene", proximity = 4, note = "A core new romantic club act from the same moment." },
+  { to = "simple-minds", type = "similar", proximity = 3, note = "British new wave that grew into stadium pop in the 80s." },
+  { to = "culture-club", type = "scene", proximity = 3, note = "Fellow stars of the MTV-era second British Invasion." },
+]

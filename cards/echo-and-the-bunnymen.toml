@@ -5,4 +5,27 @@ spotify = "0fgYKF9Avljex0L9Wt5b8Z"
 begin = "1978"
 origin = "Liverpool"
 
-tags = ["uk", "70s"]
+tags = ["post-punk", "neo-psychedelia", "new-wave", "alternative-rock", "uk", "70s"]
+
+tops = [
+  "The Killing Moon",
+  "Lips Like Sugar",
+  "The Cutter",
+  "Bring On the Dancing Horses",
+  "Seven Seas",
+  "Rescue",
+  "The Back of Love",
+  "Silver",
+  "Nothing Lasts Forever",
+  "People Are Strange",
+]
+
+links = [
+  { to = "the-teardrop-explodes", type = "scene", proximity = 5, note = "Their Liverpool twin band of the post-punk era." },
+  { to = "the-doors", type = "influence", proximity = 4, note = "Brooding, psychedelic rock McCulloch openly idolised." },
+  { to = "the-psychedelic-furs", type = "similar", proximity = 4, note = "Moody, atmospheric post-punk with a crooning frontman." },
+  { to = "the-chameleons", type = "similar", proximity = 4, note = "Northern English post-punk built on soaring, ringing guitars." },
+  { to = "the-sound", type = "similar", proximity = 4, note = "Dark, anthemic post-punk from the same years." },
+  { to = "joy-division", type = "scene", proximity = 3, note = "Northern English post-punk pioneers from the same moment." },
+  { to = "the-cure", type = "similar", proximity = 3, note = "Post-punk that turned into melancholy, melodic new wave." },
+]
