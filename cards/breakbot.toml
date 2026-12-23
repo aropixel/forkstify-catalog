@@ -5,4 +5,26 @@ spotify = "0iui2Be5CP8EWxvHYsVspL"
 begin = "1981"
 origin = "Yvelines"
 
-tags = ["fr"]
+tags = ["nu-disco", "french-house", "electro-funk", "funk", "fr"]
+
+tops = [
+  "Baby I’m Yours",
+  "Fantasy",
+  "One Out of Two",
+  "You Should Know",
+  "Back for More",
+  "Get Lost",
+  "2Good4Me",
+  "Make You Mine",
+  "Another You",
+  "Be Mine Tonight",
+]
+
+links = [
+  { to = "chromeo", type = "similar", proximity = 4, note = "Retro electro-funk and boogie revival with a pop touch." },
+  { to = "daft-punk", type = "influence", proximity = 4, note = "French house and disco-funk blueprint behind his sound." },
+  { to = "justice", type = "scene", proximity = 3, note = "Labelmates on Ed Banger in the same Paris scene." },
+  { to = "lifelike", type = "similar", proximity = 4, note = "Filtered French nu-disco with warm synth-funk." },
+  { to = "todd-terje", type = "similar", proximity = 3, note = "Playful, melodic nu-disco of the same era." },
+  { to = "kavinsky", type = "scene", proximity = 3, note = "Retro-minded French electronic artist of the same Paris circle." },
+]
