@@ -6,4 +6,26 @@ begin = "1946"
 end = "2016"
 origin = "Courbevoie"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "folk-pop", "fr"]
+
+tops = [
+  "Pour un flirt",
+  "Wight Is Wight",
+  "Le Chasseur",
+  "Que Marianne était jolie",
+  "Quand j'étais chanteur",
+  "Chez Laurette",
+  "Les Divorcés",
+  "Le Loir et Cher",
+  "Je l’attendais",
+  "Inventaire 66",
+]
+
+links = [
+  { to = "gerard-lenorman", type = "similar", proximity = 5, note = "Gentle, melodic 1970s French pop with the same tender voice." },
+  { to = "joe-dassin", type = "scene", proximity = 4, note = "A leading French variety singer of the same early-1970s era." },
+  { to = "michel-sardou", type = "scene", proximity = 4, note = "A fellow French pop star whose songs tell stories about society." },
+  { to = "julien-clerc", type = "scene", proximity = 3, note = "A melodic French singer-songwriter of the same generation." },
+  { to = "claude-francois", type = "scene", proximity = 3, note = "A rival on the French pop charts in the 1960s and 70s." },
+  { to = "herve-vilard", type = "scene", proximity = 3, note = "A French variety singer who rose in the same period." },
+]
