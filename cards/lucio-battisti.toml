@@ -6,4 +6,25 @@ begin = "1943"
 end = "1998"
 origin = "Poggio Bustone"
 
-tags = ["it"]
+tags = ["canzone-d-autore", "pop-rock", "progressive-pop", "art-pop", "it"]
+
+tops = [
+  "Emozioni",
+  "I giardini di marzo",
+  "Il mio canto libero",
+  "La canzone del sole",
+  "Pensieri e parole",
+  "Acqua azzurra, acqua chiara",
+  "Mi ritorni in mente",
+  "29 settembre",
+  "Una donna per amico",
+  "Con il nastro rosa",
+]
+
+links = [
+  { to = "lucio-dalla", type = "scene", proximity = 4, note = "A fellow giant of 1970s Italian songwriting who mixed pop with ambitious arrangements." },
+  { to = "mina", type = "scene", proximity = 4, note = "Leading Italian singer of the era who recorded his songs and sang with him on TV." },
+  { to = "formula-3", type = "scene", proximity = 4, note = "Italian rock band he produced on his Numero Uno label; they played on his records." },
+  { to = "equipe-84", type = "scene", proximity = 3, note = "Italian beat band from the same scene, who recorded early Battisti–Mogol songs." },
+  { to = "adriano-celentano", type = "scene", proximity = 3, note = "Italian pop-rock star from the same period whose career overlapped with his." },
+]

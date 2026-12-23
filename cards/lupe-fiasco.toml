@@ -5,4 +5,26 @@ spotify = "01QTIT5P1pFP3QnnFSdsJf"
 begin = "1982"
 origin = "Chicago"
 
-tags = ["us"]
+tags = ["conscious-hip-hop", "alternative-hip-hop", "political-hip-hop", "jazz-rap", "us"]
+
+tops = [
+  "Kick, Push",
+  "Superstar",
+  "The Show Goes On",
+  "Daydreamin’",
+  "Hip‐Hop Saved My Life",
+  "Paris, Tokyo",
+  "Hurt Me Soul",
+  "Words I Never Said",
+  "Battle Scars",
+  "Mural",
+]
+
+links = [
+  { to = "common", type = "similar", proximity = 5, note = "Chicago conscious rapper with soulful, thoughtful lyricism." },
+  { to = "yasiin-bey", type = "similar", proximity = 4, note = "Socially aware, lyric-heavy alternative rap." },
+  { to = "kanye-west", type = "scene", proximity = 4, note = "Chicago rapper who gave him an early break on 'Touch the Sky' and formed Child Rebel Soldier with him." },
+  { to = "kendrick-lamar", type = "similar", proximity = 4, note = "Dense, concept-driven political rap." },
+  { to = "talib-kweli", type = "similar", proximity = 4, note = "Conscious lyricism focused on wordplay and social themes." },
+  { to = "nas", type = "influence", proximity = 3, note = "Lupe names Nas as a key inspiration (see 'King Nas')." },
+]
