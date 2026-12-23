@@ -5,4 +5,26 @@ spotify = "40Yq4vzPs9VNUrIBG5Jr2i"
 begin = "1988"
 origin = "Chicago"
 
-tags = ["us", "80s"]
+tags = ["alternative-rock", "grunge", "shoegaze", "gothic-rock", "us", "80s"]
+
+tops = [
+  "1979",
+  "Tonight, Tonight",
+  "Bullet With Butterfly Wings",
+  "Today",
+  "Disarm",
+  "Cherub Rock",
+  "Zero",
+  "Ava Adore",
+  "Mayonaise",
+  "Thirty-Three",
+]
+
+links = [
+  { to = "hum", type = "similar", proximity = 4, note = "Illinois band playing heavy, dreamy, wall-of-guitar alternative rock." },
+  { to = "silversun-pickups", type = "influence", proximity = 4, note = "Their fuzzy, layered alt-rock follows directly from Siamese Dream." },
+  { to = "failure", type = "similar", proximity = 4, note = "Heavy, melodic 1990s alternative rock with space-rock textures." },
+  { to = "jane-s-addiction", type = "similar", proximity = 3, note = "Ambitious, psychedelic-leaning alt-rock of the Lollapalooza era." },
+  { to = "soundgarden", type = "similar", proximity = 3, note = "1990s alternative rock with a heavy, metal-tinged edge." },
+  { to = "catherine-wheel", type = "similar", proximity = 3, note = "Shoegaze turned into big alternative rock." },
+]

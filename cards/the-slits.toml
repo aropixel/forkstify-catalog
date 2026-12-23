@@ -6,8 +6,27 @@ begin = "1976"
 end = "2010"
 origin = "London"
 
-tags = ["uk", "70s"]
+tags = ["post-punk", "punk", "dub", "reggae", "uk", "70s"]
 
 links = [
   { to = "neneh-cherry", type = "member", note = "member (…–…)" },
+  { to = "the-raincoats", type = "similar", proximity = 5, note = "Fellow all-female London post-punk band with a raw, unconventional style." },
+  { to = "the-pop-group", type = "scene", proximity = 4, note = "Funk- and dub-laced post-punk; the two bands shared a split single." },
+  { to = "delta-5", type = "similar", proximity = 4, note = "Angular, feminist post-punk with a strong bass groove." },
+  { to = "esg", type = "similar", proximity = 4, note = "Minimal, rhythm-driven post-punk funk led by women." },
+  { to = "siouxsie-and-the-banshees", type = "scene", proximity = 3, note = "Came out of the same 1976 London punk scene." },
+  { to = "bikini-kill", type = "influence", proximity = 3, note = "Riot grrrl drew heavily on the Slits' example." },
+]
+
+tops = [
+  "Typical Girls",
+  "Shoplifting",
+  "Newtown",
+  "I Heard It Through the Grapevine",
+  "Spend, Spend, Spend",
+  "Instant Hit",
+  "Earthbeat",
+  "In the Beginning There Was Rhythm",
+  "So Tough",
+  "Man Next Door",
 ]
