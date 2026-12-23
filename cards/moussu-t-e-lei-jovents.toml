@@ -3,4 +3,24 @@ name = "Moussu T e lei jovents"
 mbid = "9d0ab086-84b7-4f29-be03-ff5df5d8952b"
 spotify = "5i7koazrOCz08lRRw2JltL"
 
-tags = []
+tags = ["folk", "blues", "chanson-francaise", "operetta"]
+
+tops = [
+  "Mademoiselle Marseille",
+  "Forever Polida",
+  "Bolega Banjò",
+  "À La Ciotat",
+  "Home Sweet Home",
+  "Putan de cançon",
+  "Va, navega!",
+  "Lo gabian",
+  "Artemis",
+  "Paul, Émile & Henri",
+]
+
+links = [
+  { to = "lo-cor-de-la-plana", type = "scene", proximity = 4, note = "Marseille band that revives Occitan song in the same spirit." },
+  { to = "fabulous-trobadors", type = "scene", proximity = 4, note = "Occitan southern-French songwriting that mixes tradition with modern grooves." },
+  { to = "dupain", type = "scene", proximity = 3, note = "Provençal Occitan music from the same Marseille scene." },
+  { to = "vincent-scotto", type = "influence", proximity = 3, note = "The 1930s Marseille operettas they revisit on Opérette." },
+]
