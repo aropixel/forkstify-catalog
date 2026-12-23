@@ -5,4 +5,26 @@ spotify = "5gqmbbfjcikQBzPB5Hv13I"
 begin = "1994"
 origin = "Châteauroux"
 
-tags = ["fr"]
+tags = ["drill", "uk-drill", "trap", "fr"]
+
+tops = [
+  "Drill FR 4",
+  "Molly (A Colors Show)",
+  "NOTRE DAME",
+  "MRC",
+  "Inceste",
+  "Drill time",
+  "Booska Poignard",
+  "SOBAD",
+  "Saiyan",
+  "LA RUE",
+]
+
+links = [
+  { to = "tiakola", type = "similar", proximity = 5, note = "His partner on the joint album LA MELO EST GANGX, mixing drill with melody." },
+  { to = "freeze-corleone", type = "scene", proximity = 4, note = "A pioneer of French drill in the same years." },
+  { to = "ziak", type = "similar", proximity = 4, note = "Dark, menacing French drill." },
+  { to = "leto", type = "similar", proximity = 3, note = "Parisian street trap and drill; they work together on NO LÈCHE." },
+  { to = "werenoi", type = "similar", proximity = 3, note = "Hard Parisian street rap from the same wave." },
+  { to = "pop-smoke", type = "influence", proximity = 4, note = "Pop Smoke's Brooklyn drill sound strongly shaped Gazo's style." },
+]

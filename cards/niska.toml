@@ -5,4 +5,26 @@ spotify = "7CUFPNi1TU8RowpnFRSsZV"
 begin = "1994"
 origin = "Villeneuve-Saint-Georges"
 
-tags = ["fr"]
+tags = ["trap", "afro-trap", "hip-hop", "fr"]
+
+tops = [
+  "Réseaux",
+  "Salé",
+  "Médicament",
+  "Matudi Charo (PSG)",
+  "Elle avait son djo",
+  "Du lundi au lundi",
+  "Tuba Life",
+  "Méchant",
+  "Bâtiment",
+  "Medellín",
+]
+
+links = [
+  { to = "kaaris", type = "similar", proximity = 4, note = "Raw, hard-hitting French trap with catchy chants." },
+  { to = "mhd", type = "similar", proximity = 4, note = "Dance-friendly afro trap from the same mid-2010s wave." },
+  { to = "ninho", type = "similar", proximity = 4, note = "Essonne-area street rap stars of the same era." },
+  { to = "koba-lad", type = "scene", proximity = 3, note = "Street trap from Évry, the same corner of Essonne." },
+  { to = "booba", type = "influence", proximity = 3, note = "A mentor-style influence who features on Médicament." },
+  { to = "sdm", type = "similar", proximity = 3, note = "The same rugged, catchy Île-de-France trap." },
+]
