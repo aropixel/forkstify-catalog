@@ -5,4 +5,26 @@ spotify = "56ZTgzPBDge0OvCGgMO3OY"
 begin = "2004"
 origin = "Baltimore"
 
-tags = ["us", "2000s"]
+tags = ["dream-pop", "indie-pop", "shoegaze", "us", "2000s"]
+
+tops = [
+  "Space Song",
+  "Myth",
+  "Norway",
+  "Zebra",
+  "Lazuli",
+  "Silver Soul",
+  "Take Care",
+  "Master of None",
+  "Wishes",
+  "Dark Spring",
+]
+
+links = [
+  { to = "cocteau-twins", type = "influence", proximity = 5, note = "Ethereal, reverb-soaked dream pop that Beach House's sound grew out of." },
+  { to = "mazzy-star", type = "similar", proximity = 4, note = "Slow, hazy, melancholic songs with a hypnotic female voice." },
+  { to = "galaxie-500", type = "influence", proximity = 4, note = "Slow, droning indie pop with a dreamy mood." },
+  { to = "slowdive", type = "similar", proximity = 4, note = "Washes of guitar and drifting vocals in the same dream pop vein." },
+  { to = "julee-cruise", type = "similar", proximity = 3, note = "Airy, nocturnal vocal pop that shares the same eerie mood." },
+  { to = "wild-nothing", type = "similar", proximity = 3, note = "Contemporary American dream pop with a similar soft-focus sound." },
+]

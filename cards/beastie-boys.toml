@@ -6,4 +6,26 @@ begin = "1979"
 end = "2014"
 origin = "New York"
 
-tags = ["us", "70s"]
+tags = ["alternative-hip-hop", "east-coast-hip-hop", "rap-rock", "hardcore-punk", "us", "70s"]
+
+tops = [
+  "Sabotage",
+  "Intergalactic",
+  "(You Gotta) Fight for Your Right (To Party!)",
+  "No Sleep Till Brooklyn",
+  "Sure Shot",
+  "So What’cha Want",
+  "Brass Monkey",
+  "Hey Ladies",
+  "Body Movin’",
+  "Ch-Check It Out",
+]
+
+links = [
+  { to = "run-d-m-c", type = "influence", proximity = 4, note = "New York rap-rock pioneers who toured with them in the Def Jam era." },
+  { to = "cypress-hill", type = "similar", proximity = 4, note = "Hip hop crossing into rock with a playful, sample-heavy sound." },
+  { to = "de-la-soul", type = "similar", proximity = 3, note = "Dense, playful sampling in the Paul's Boutique era." },
+  { to = "bad-brains", type = "influence", proximity = 4, note = "The hardcore punk band that inspired their early punk days." },
+  { to = "rage-against-the-machine", type = "similar", proximity = 3, note = "Rap-rock built on heavy guitar and shouted MCing." },
+  { to = "jurassic-5", type = "similar", proximity = 3, note = "Old-school, call-and-response rapping traded between several MCs." },
+]
