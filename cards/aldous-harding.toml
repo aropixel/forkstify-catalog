@@ -5,4 +5,25 @@ spotify = "3lmR0qMiGuoIF9UC54egcG"
 begin = "1990"
 origin = "Lyttelton"
 
-tags = ["nz"]
+tags = ["art-pop", "indie-folk", "chamber-folk", "singer-songwriter", "nz"]
+
+tops = [
+  "The Barrel",
+  "Horizon",
+  "Imagining My Man",
+  "Fixture Picture",
+  "Designer",
+  "Blend",
+  "Lawn",
+  "Old Peel",
+  "Zoo Eyes",
+  "Fever",
+]
+
+links = [
+  { to = "weyes-blood", type = "similar", proximity = 4, note = "Baroque, idiosyncratic singer-songwriter folk-pop." },
+  { to = "cate-le-bon", type = "similar", proximity = 4, note = "Quirky, angular art pop with a strong singular voice." },
+  { to = "joanna-newsom", type = "similar", proximity = 3, note = "Theatrical, unconventional folk singing." },
+  { to = "nico", type = "influence", proximity = 3, note = "Stark, eerie chamber folk that is often compared to Harding's style." },
+  { to = "perfume-genius", type = "similar", proximity = 3, note = "Intimate, theatrical art pop label-mate on 4AD-era indie." },
+]
