@@ -5,4 +5,26 @@ spotify = "4C6mJ6VZtsBnwzGKZmmzeF"
 begin = "1992"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["chamber-pop", "baroque-pop", "sunshine-pop", "indie-pop", "uk", "90s"]
+
+tops = [
+  "Checking In, Checking Out",
+  "Literature Is Fluff",
+  "Sparkle Up",
+  "Nomads",
+  "The Sun Beats Down",
+  "Homespin Rerun",
+  "Apricots",
+  "Giddy and Gay",
+  "The Dutchman",
+  "Hey Panda",
+]
+
+links = [
+  { to = "the-beach-boys", type = "influence", proximity = 5, note = "Pet Sounds/Smile-era arrangements are the band's core template." },
+  { to = "stereolab", type = "similar", proximity = 5, note = "Retro-futurist lounge pop; Sean O'Hagan also played and arranged in the band." },
+  { to = "van-dyke-parks", type = "influence", proximity = 4, note = "Ornate Americana orchestral pop that shaped their arrangements." },
+  { to = "cornelius", type = "similar", proximity = 4, note = "Kindred Beach Boys-loving pop craftsman who remixed them." },
+  { to = "the-sea-and-cake", type = "similar", proximity = 3, note = "Breezy, jazzy, post-rock-tinged indie pop of the same era." },
+  { to = "burt-bacharach", type = "influence", proximity = 3, note = "Sophisticated easy-listening orchestration behind their sound." },
+]

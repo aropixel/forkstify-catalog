@@ -5,4 +5,26 @@ spotify = "1O7aMVbDeSXY2LiVBhb13w"
 begin = "1993"
 origin = "London"
 
-tags = ["90s"]
+tags = ["trip-hop", "instrumental-hip-hop", "jazz-rap", "acid-jazz", "90s"]
+
+tops = [
+  "The Missing Suitcase",
+  "Something Wicked",
+  "Good Girl Gone Bad",
+  "Mission Improbable",
+  "The Blend",
+  "New + Improved",
+  "Gadget Funk",
+  "Can't Help This Feeling",
+  "Moon Sequence",
+]
+
+links = [
+  { to = "dj-food", type = "scene", proximity = 5, note = "Ninja Tune labelmates making jazzy, cinematic breakbeat." },
+  { to = "coldcut", type = "scene", proximity = 4, note = "Founders of Ninja Tune, the label that defined their sound." },
+  { to = "dj-vadim", type = "scene", proximity = 4, note = "Ninja Tune-related abstract hip hop producer of the same era." },
+  { to = "the-wiseguys", type = "similar", proximity = 4, note = "Funky big-band-sampling British hip hop instrumentals; they remixed each other." },
+  { to = "the-cinematic-orchestra", type = "scene", proximity = 3, note = "Ninja Tune jazz-rooted cinematic music." },
+  { to = "dj-shadow", type = "similar", proximity = 3, note = "Sample-based instrumental hip hop with filmic atmospheres." },
+  { to = "bonobo", type = "similar", proximity = 3, note = "Downtempo jazz-hip hop instrumentals from the same British scene." },
+]
