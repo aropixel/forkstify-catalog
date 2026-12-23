@@ -5,4 +5,26 @@ spotify = "4gn6f5jaOO75s0oF7ozqGG"
 begin = "1982"
 origin = "Nevada City"
 
-tags = ["us"]
+tags = ["freak-folk", "chamber-folk", "indie-folk", "baroque-pop", "us"]
+
+tops = [
+  "Sprout and the Bean",
+  "Peach, Plum, Pear",
+  "Emily",
+  "Sawdust & Diamonds",
+  "Good Intentions Paving Company",
+  "Bridges and Balloons",
+  "Sapokanikan",
+  "Cosmia",
+  "Only Skin",
+  "Divers",
+]
+
+links = [
+  { to = "devendra-banhart", type = "scene", proximity = 4, note = "Central figure of the 2000s freak-folk movement alongside her." },
+  { to = "van-dyke-parks", type = "influence", proximity = 4, note = "His ornate orchestral Americana shaped Ys, which he arranged." },
+  { to = "kate-bush", type = "influence", proximity = 3, note = "Idiosyncratic voice and literary, baroque songwriting." },
+  { to = "vashti-bunyan", type = "similar", proximity = 3, note = "Delicate, pastoral folk revered by the freak-folk scene." },
+  { to = "cocorosie", type = "scene", proximity = 3, note = "Whimsical, unusual-voiced freak folk of the same era." },
+  { to = "joni-mitchell", type = "influence", proximity = 3, note = "Complex, lyric-dense folk songwriting she grew from." },
+]

@@ -6,4 +6,26 @@ begin = "1952"
 end = "2023"
 origin = "Chamalières"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop-rock", "folk-rock", "singer-songwriter", "fr"]
+
+tops = [
+  "Si je devais manquer de toi",
+  "L'Ange déchu",
+  "Col de la Croix-Morand",
+  "Fort Alamo",
+  "Regrets (single version)",
+  "Le Cri du papillon",
+  "Jim",
+  "Les Jours du jaguar",
+  "Te garder près de moi",
+  "Perce‐neige",
+]
+
+links = [
+  { to = "dominique-a", type = "similar", proximity = 4, note = "Central name in literate, independent French chanson-rock." },
+  { to = "alain-bashung", type = "similar", proximity = 4, note = "Poetic, sensual French rock with a strong literary side." },
+  { to = "christophe", type = "similar", proximity = 3, note = "A loner of French pop, moody and melodic." },
+  { to = "miossec", type = "scene", proximity = 3, note = "Part of the same 1990s nouvelle chanson." },
+  { to = "bertrand-belin", type = "similar", proximity = 3, note = "Spare, poetic French songwriting with a folk-rock feel." },
+  { to = "neil-young", type = "influence", proximity = 3, note = "A big influence on his folk-rock and Americana side." },
+]

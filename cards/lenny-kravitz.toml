@@ -5,4 +5,25 @@ spotify = "5gznATMVO85ZcLTkE9ULU7"
 begin = "1964"
 origin = "Manhattan"
 
-tags = ["us"]
+tags = ["rock", "funk-rock", "soul", "pop-rock", "us"]
+
+tops = [
+  "Are You Gonna Go My Way",
+  "Fly Away",
+  "It Ain't Over 'til It's Over",
+  "Let Love Rule",
+  "American Woman (single version)",
+  "Again",
+  "Always on the Run",
+  "Believe",
+  "Mr. Cab Driver",
+  "Can’t Get You Off My Mind",
+]
+
+links = [
+  { to = "prince", type = "influence", proximity = 5, note = "Multi-instrumentalist who mixed funk, rock and soul, a direct model for Kravitz." },
+  { to = "jimi-hendrix", type = "influence", proximity = 4, note = "Kravitz's riff-driven psychedelic rock comes straight from Hendrix." },
+  { to = "sly-and-the-family-stone", type = "influence", proximity = 4, note = "Their mix of funk, soul and rock shaped Kravitz's retro sound." },
+  { to = "terence-trent-d-arby", type = "similar", proximity = 4, note = "Late-1980s retro soul-rock singer cut from the same cloth." },
+  { to = "living-colour", type = "scene", proximity = 3, note = "Black rock from New York in the same era." },
+]

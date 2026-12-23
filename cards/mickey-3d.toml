@@ -4,4 +4,22 @@ mbid = "bac316b8-e971-403d-a5e4-f81fa6a4efbb"
 spotify = "4Zdj4TMYyTqmh6ppJDLwgF"
 begin = "1996"
 
-tags = ["fr", "90s"]
+tags = ["alternative-rock", "chanson-francaise", "pop-rock", "indie-pop", "fr", "90s"]
+
+tops = [
+  "Respire",
+  "Ma grand‐mère",
+  "Johnny Rep",
+  "Matador",
+  "Des mots d'amour",
+  "La Trêve",
+  "Yalil (la fin des haricots)",
+]
+
+links = [
+  { to = "louise-attaque", type = "similar", proximity = 4, note = "French rock with folk-pop hooks and wry, chanson-style lyrics." },
+  { to = "indochine", type = "scene", proximity = 3, note = "Mickaël Furnon co-wrote 'J'ai demandé à la lune' for the band." },
+  { to = "dionysos", type = "scene", proximity = 3, note = "Quirky French alternative rock band from the same period." },
+  { to = "saez", type = "scene", proximity = 3, note = "Socially minded French rock from the early 2000s." },
+  { to = "tryo", type = "scene", proximity = 3, note = "Socially conscious French acoustic pop of the same years." },
+]

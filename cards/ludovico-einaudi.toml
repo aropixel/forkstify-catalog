@@ -5,4 +5,26 @@ spotify = "2uFUBdaVGtyMqckSeCl0Qj"
 begin = "1955"
 origin = "Torino"
 
-tags = ["it"]
+tags = ["post-classical", "modern-classical", "minimalism", "neoclassical-new-age", "it"]
+
+tops = [
+  "Nuvole bianche",
+  "Experience",
+  "Una mattina",
+  "Divenire",
+  "I giorni",
+  "Le onde",
+  "Fly",
+  "Primavera",
+  "Elegy for the Arctic",
+  "Oltremare",
+]
+
+links = [
+  { to = "yiruma", type = "similar", proximity = 5, note = "Simple, lyrical solo-piano pieces with huge popular reach." },
+  { to = "max-richter", type = "similar", proximity = 4, note = "Post-classical composer who writes emotional minimalist music for piano and strings." },
+  { to = "olafur-arnalds", type = "similar", proximity = 4, note = "Neo-classical piano and strings, sometimes with light electronics." },
+  { to = "yann-tiersen", type = "similar", proximity = 4, note = "Repetitive, melodic piano pieces known from films." },
+  { to = "nils-frahm", type = "similar", proximity = 3, note = "Modern piano composer in the post-classical scene." },
+  { to = "philip-glass", type = "influence", proximity = 3, note = "Minimalist repetition that underlies Einaudi's style." },
+]

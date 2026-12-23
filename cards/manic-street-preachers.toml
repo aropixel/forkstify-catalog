@@ -5,4 +5,26 @@ spotify = "2uH0RyPcX7fnCcT90HFDQX"
 begin = "1986"
 origin = "Blackwood"
 
-tags = ["uk", "80s"]
+tags = ["alternative-rock", "britpop", "glam-punk", "post-punk", "uk", "80s"]
+
+tops = [
+  "A Design for Life",
+  "If You Tolerate This Your Children Will Be Next",
+  "Motorcycle Emptiness",
+  "You Stole the Sun From My Heart",
+  "Your Love Alone Is Not Enough",
+  "Everything Must Go",
+  "Faster",
+  "Tsunami",
+  "You Love Us",
+  "The Masses Against the Classes",
+]
+
+links = [
+  { to = "stereophonics", type = "scene", proximity = 4, note = "Welsh guitar rock band that rose in the same late-1990s 'Cool Cymru' wave." },
+  { to = "the-clash", type = "influence", proximity = 4, note = "Political punk heroes who shaped the Manics' sloganeering, left-wing rock." },
+  { to = "super-furry-animals", type = "scene", proximity = 3, note = "Part of the same 1990s Welsh rock scene." },
+  { to = "catatonia", type = "scene", proximity = 3, note = "Welsh band from the same 'Cool Cymru' era." },
+  { to = "suede", type = "similar", proximity = 3, note = "Glam-tinged 1990s British alt-rock with dramatic, literate songs." },
+  { to = "guns-n-roses", type = "influence", proximity = 3, note = "Their hard-rock swagger was a model for the early Generation Terrorists sound." },
+]

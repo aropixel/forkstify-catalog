@@ -4,4 +4,24 @@ mbid = "e7c166f4-5965-4109-9b12-67e4e37d1e72"
 spotify = "5QWxhSb2qupA3pNE3X6VpM"
 begin = "1973"
 
-tags = ["fr"]
+tags = ["dancehall", "ragga", "ragga-hip-hop", "fr"]
+
+tops = [
+  "Cendrillon Du Ghetto",
+  "J'kiffe ton Bumpa",
+  "Morenas",
+  "Hornet",
+  "Dancehall Queen",
+  "Booming System",
+  "Week-End Love",
+  "Sexy Boom Boom (radio edit)",
+  "Hey Sexy Wow",
+]
+
+links = [
+  { to = "admiral-t", type = "similar", proximity = 4, note = "Leading French Caribbean dancehall MC." },
+  { to = "daddy-mory", type = "scene", proximity = 4, note = "French ragga MC from the same 1990s Paris scene." },
+  { to = "supreme-ntm", type = "scene", proximity = 3, note = "Paris rap peers; Kossity featured on their hit Ma Benz." },
+  { to = "neg-marrons", type = "scene", proximity = 3, note = "Paris ragga-rap blend of the late 1990s." },
+  { to = "princess-lover", type = "similar", proximity = 3, note = "French Antillean dancehall of the 2000s." },
+]

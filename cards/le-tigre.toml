@@ -5,4 +5,26 @@ spotify = "2n6FviARgtjjimZXu18uRM"
 begin = "1998"
 origin = "New York"
 
-tags = ["us", "90s"]
+tags = ["electroclash", "dance-punk", "riot-grrrl", "electropop", "us", "90s"]
+
+tops = [
+  "Deceptacon",
+  "Hot Topic",
+  "TKO",
+  "After Dark",
+  "My My Metrocard",
+  "Get Off the Internet",
+  "Keep on Livin’",
+  "Nanny Nanny Boo Boo",
+  "What’s Yr Take on Cassavetes",
+  "I'm So Excited",
+]
+
+links = [
+  { to = "peaches", type = "similar", proximity = 4, note = "Feminist electroclash of the same years; she also remixed TKO." },
+  { to = "chicks-on-speed", type = "similar", proximity = 4, note = "Arty, feminist electroclash that is lo-fi and political." },
+  { to = "gossip", type = "similar", proximity = 3, note = "Queer dance-punk with riot grrrl roots." },
+  { to = "sleater-kinney", type = "scene", proximity = 3, note = "From the same riot grrrl and feminist punk circle." },
+  { to = "yeah-yeah-yeahs", type = "scene", proximity = 3, note = "Part of the early-2000s New York dance-punk scene." },
+  { to = "electrelane", type = "similar", proximity = 3, note = "All-female band with motorik, feminist art-rock." },
+]

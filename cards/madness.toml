@@ -5,4 +5,26 @@ spotify = "4AYkFtEBnNnGuoo8HaHErd"
 begin = "1976"
 origin = "Camden Town"
 
-tags = ["uk", "70s"]
+tags = ["2-tone", "ska", "new-wave", "pop", "uk", "70s"]
+
+tops = [
+  "Our House",
+  "It Must Be Love",
+  "Baggy Trousers",
+  "One Step Beyond",
+  "House of Fun",
+  "My Girl",
+  "Night Boat to Cairo",
+  "Embarrassment",
+  "Driving in My Car",
+  "Wings of a Dove",
+]
+
+links = [
+  { to = "the-specials", type = "scene", proximity = 5, note = "The founding band of 2 Tone and their closest peers." },
+  { to = "the-selecter", type = "scene", proximity = 4, note = "Another 2 Tone ska band from the same 1979 wave." },
+  { to = "the-beat", type = "scene", proximity = 4, note = "A Birmingham 2 Tone band from the same ska revival." },
+  { to = "bad-manners", type = "similar", proximity = 4, note = "Comic, brassy British ska from the same years." },
+  { to = "prince-buster", type = "influence", proximity = 4, note = "The Jamaican ska legend whose song gave the band its name." },
+  { to = "ian-dury-and-the-blockheads", type = "influence", proximity = 3, note = "A London music-hall wit that shaped their lyrics and style." },
+]

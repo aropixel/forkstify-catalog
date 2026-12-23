@@ -6,4 +6,26 @@ begin = "1986"
 end = "2025"
 origin = "Los Angeles"
 
-tags = ["us", "80s"]
+tags = ["alternative-rock", "alternative-metal", "funk-rock", "psychedelic-rock", "us", "80s"]
+
+tops = [
+  "Jane Says",
+  "Been Caught Stealing",
+  "Mountain Song",
+  "Stop!",
+  "Three Days",
+  "Just Because",
+  "Ocean Size",
+  "Summertime Rolls",
+  "Had a Dad",
+  "Classic Girl",
+]
+
+links = [
+  { to = "red-hot-chili-peppers", type = "scene", proximity = 4, note = "Same late-80s Los Angeles alt-rock scene with funk roots; the two bands also shared members." },
+  { to = "faith-no-more", type = "similar", proximity = 4, note = "Late-80s Californian alternative rock that mixed metal and funk." },
+  { to = "soundgarden", type = "similar", proximity = 3, note = "Heavy, psychedelic alternative rock from the same years, before grunge broke." },
+  { to = "fishbone", type = "scene", proximity = 3, note = "Genre-blending band from the same Los Angeles club scene." },
+  { to = "living-colour", type = "similar", proximity = 3, note = "Late-80s rock that mixed hard rock and funk." },
+  { to = "led-zeppelin", type = "influence", proximity = 3, note = "Their epic, dynamic hard rock clearly shaped the band's sound." },
+]

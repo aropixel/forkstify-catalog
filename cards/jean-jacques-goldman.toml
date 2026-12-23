@@ -5,4 +5,25 @@ spotify = "2Cx19OTMqa6gpz2l60cGG2"
 begin = "1951"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["pop-rock", "chanson-francaise", "pop", "soft-rock", "fr"]
+
+tops = [
+  "Je te donne",
+  "Envole‐moi",
+  "Quand la musique est bonne",
+  "Il suffira (d'un signe)",
+  "Au bout de mes rêves",
+  "Encore un matin",
+  "Comme toi",
+  "Là‐bas",
+  "Puisque tu pars",
+  "Je marche seul",
+]
+
+links = [
+  { to = "michel-berger", type = "scene", proximity = 4, note = "A major French pop songwriter of the 1980s with the same melodic chanson-pop sound." },
+  { to = "daniel-balavoine", type = "scene", proximity = 4, note = "1980s French pop-rock singer-songwriter of the same generation." },
+  { to = "francis-cabrel", type = "scene", proximity = 3, note = "Leading French singer-songwriter of the same era." },
+  { to = "patrick-bruel", type = "similar", proximity = 3, note = "French pop singer-songwriter who drew a similarly huge mainstream audience." },
+  { to = "alain-souchon", type = "scene", proximity = 3, note = "French pop chanson star of the 1980s." },
+]

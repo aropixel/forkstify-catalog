@@ -5,4 +5,26 @@ spotify = "3RNrq3jvMZxD9ZyoOZbQOD"
 begin = "1993"
 origin = "Bakersfield"
 
-tags = ["us", "90s"]
+tags = ["nu-metal", "alternative-metal", "funk-metal", "us", "90s"]
+
+tops = [
+  "Freak on a Leash",
+  "Blind",
+  "Falling Away From Me",
+  "Got the Life",
+  "Here to Stay",
+  "Coming Undone",
+  "Twisted Transistor",
+  "A.D.I.D.A.S.",
+  "Did My Time",
+  "Make Me Bad",
+]
+
+links = [
+  { to = "limp-bizkit", type = "similar", proximity = 5, note = "Fellow nu metal leaders; Korn helped launch Limp Bizkit's career." },
+  { to = "deftones", type = "similar", proximity = 4, note = "Came up alongside Korn as pioneers of downtuned 90s alternative metal." },
+  { to = "coal-chamber", type = "similar", proximity = 4, note = "Bounce-heavy, downtuned nu metal from the same late-90s wave." },
+  { to = "slipknot", type = "similar", proximity = 4, note = "Heavier nu metal built on the template Korn set." },
+  { to = "linkin-park", type = "influence", proximity = 3, note = "Their mainstream nu metal took a lot from Korn's sound." },
+  { to = "faith-no-more", type = "influence", proximity = 3, note = "Their funk-metal crossover shaped Korn's groove and vocal swings." },
+]

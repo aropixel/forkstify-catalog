@@ -5,4 +5,26 @@ spotify = "5DGJC3n9DS0Y9eY5ul9y0O"
 begin = "1992"
 origin = "Hampshire"
 
-tags = ["uk"]
+tags = ["indie-folk", "indie-rock", "indie-pop", "uk"]
+
+tops = [
+  "Drown",
+  "Boyfriend",
+  "hand solo",
+  "i’m not where you are",
+  "all night",
+  "the one",
+  "Bath Is Black",
+  "No Caffeine",
+  "My Lover Cindy",
+  "Animal Fear",
+]
+
+links = [
+  { to = "laura-marling", type = "similar", proximity = 4, note = "Hushed British indie folk; they toured together early on." },
+  { to = "phoebe-bridgers", type = "similar", proximity = 4, note = "Wry, sad indie songwriting moving between folk and rock." },
+  { to = "the-big-moon", type = "scene", proximity = 4, note = "The London indie band who played on her grungy album I'm Not Your Man." },
+  { to = "let-s-eat-grandma", type = "scene", proximity = 3, note = "Current British indie-pop peers; Rosa reworked her song \"blow\"." },
+  { to = "soccer-mommy", type = "similar", proximity = 3, note = "Bedroom-born indie rock with frank lyrics, shading into grunge." },
+  { to = "mitski", type = "similar", proximity = 3, note = "Intense, candid indie songwriting about desire and loneliness." },
+]

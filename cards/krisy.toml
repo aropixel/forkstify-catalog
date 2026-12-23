@@ -3,4 +3,17 @@ name = "Krisy"
 mbid = "5c1b9ce3-88f0-40cb-8cb2-fe46dd561981"
 spotify = "6RwBaA9wZC0BPWZfmGeWMo"
 
-tags = ["be"]
+tags = ["hip-hop", "contemporary-r-and-b", "be"]
+
+tops = [
+  "Talk to You",
+  "euphorie",
+  "Paradis D'amour",
+  "Parmi Vous",
+  "Jouvence",
+]
+
+links = [
+  { to = "hamza", type = "scene", proximity = 3, note = "Brussels rap scene of the same era, with a melodic, R&B-leaning style." },
+  { to = "damso", type = "scene", proximity = 3, note = "Leading figure of the same Brussels rap generation." },
+]

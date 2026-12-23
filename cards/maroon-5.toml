@@ -5,4 +5,26 @@ spotify = "04gDigrS5kc9YWfZHwBETP"
 begin = "2001"
 origin = "Los Angeles"
 
-tags = ["us", "2000s"]
+tags = ["pop-rock", "pop", "dance-pop", "blue-eyed-soul", "us", "2000s"]
+
+tops = [
+  "This Love",
+  "She Will Be Loved",
+  "Moves Like Jagger",
+  "Sugar",
+  "Girls Like You",
+  "Payphone",
+  "Harder to Breathe",
+  "Makes Me Wonder",
+  "One More Night",
+  "Memories",
+]
+
+links = [
+  { to = "onerepublic", type = "similar", proximity = 4, note = "A US pop rock band that also moved into polished radio pop." },
+  { to = "bruno-mars", type = "similar", proximity = 4, note = "Funky, retro-soul flavored chart pop." },
+  { to = "justin-timberlake", type = "similar", proximity = 3, note = "Falsetto-led pop with R&B and funk grooves." },
+  { to = "train", type = "similar", proximity = 3, note = "Radio-friendly American pop rock." },
+  { to = "the-script", type = "similar", proximity = 3, note = "Soulful pop rock band with big romantic singles." },
+  { to = "stevie-wonder", type = "influence", proximity = 3, note = "His soul and funk shaped the groove of Songs About Jane." },
+]

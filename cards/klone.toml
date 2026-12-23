@@ -5,4 +5,25 @@ spotify = "0J2gE1fVwnMhsh0OxUpUPT"
 begin = "1995"
 origin = "Poitiers"
 
-tags = ["fr", "90s"]
+tags = ["progressive-metal", "alternative-metal", "post-metal", "progressive-rock", "fr", "90s"]
+
+tops = [
+  "Rocket Smoke",
+  "Into the Void",
+  "The Dreamer’s Hideaway",
+  "Yonder",
+  "Hidden Passenger",
+  "Breach",
+  "Immersion",
+  "Bystander",
+  "Interlaced",
+  "Army of Me",
+]
+
+links = [
+  { to = "katatonia", type = "similar", proximity = 4, note = "Moody, melodic atmospheric metal." },
+  { to = "anathema", type = "similar", proximity = 4, note = "Metal band that drifted toward atmospheric, melancholic prog rock." },
+  { to = "gojira", type = "scene", proximity = 3, note = "French metal peers; Klone toured with them." },
+  { to = "tool", type = "influence", proximity = 3, note = "Heavy, hypnotic prog-metal model behind Klone's sound." },
+  { to = "hypno5e", type = "scene", proximity = 3, note = "French atmospheric progressive metal from the same era." },
+]

@@ -5,4 +5,26 @@ spotify = "2iclO3rlyF0YVNE46ctYRj"
 begin = "1987"
 origin = "New York"
 
-tags = ["us", "80s"]
+tags = ["jazz-rap", "east-coast-hip-hop", "hip-house", "alternative-hip-hop", "us", "80s"]
+
+tops = [
+  "Because I Got It Like That",
+  "I’ll House You",
+  "Straight Out the Jungle",
+  "Beyond This World",
+  "What “U” Waitin’ 4?",
+  "Doin’ Our Own Dang",
+  "Black Is Black",
+  "Jimbrowski",
+  "Brain",
+  "V.I.P.",
+]
+
+links = [
+  { to = "a-tribe-called-quest", type = "scene", proximity = 5, note = "Fellow Native Tongues founders with the same jazzy, Afrocentric New York rap." },
+  { to = "de-la-soul", type = "scene", proximity = 5, note = "Core Native Tongues crew sharing playful, sample-rich alternative hip hop." },
+  { to = "black-sheep", type = "scene", proximity = 4, note = "Later Native Tongues members in the same laid-back, witty style." },
+  { to = "afrika-bambaataa", type = "influence", proximity = 4, note = "Zulu Nation pioneer whose Afrocentric vision and dance-minded beats shaped the group." },
+  { to = "queen-latifah", type = "scene", proximity = 3, note = "Native Tongues affiliate who shared their positive, Afrocentric outlook." },
+  { to = "leaders-of-the-new-school", type = "scene", proximity = 3, note = "New York crew close to the Native Tongues in sound and spirit." },
+]

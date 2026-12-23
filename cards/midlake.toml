@@ -5,4 +5,26 @@ spotify = "4YsP5zmteLQ7etNjHAOu30"
 begin = "1999"
 origin = "Denton"
 
-tags = ["us", "90s"]
+tags = ["indie-folk", "folk-rock", "soft-rock", "indie-rock", "us", "90s"]
+
+tops = [
+  "Roscoe",
+  "Young Bride",
+  "Head Home",
+  "Bandits",
+  "Van Occupanther",
+  "Core of Nature",
+  "Acts of Man",
+  "It Covers the Hillsides",
+  "Antiphon",
+  "Balloon Maker",
+]
+
+links = [
+  { to = "fleet-foxes", type = "similar", proximity = 4, note = "Pastoral, harmony-rich folk rock from the same late-2000s wave." },
+  { to = "band-of-horses", type = "similar", proximity = 4, note = "Reverb-heavy American indie rock with a 70s soft-rock feel." },
+  { to = "fleetwood-mac", type = "influence", proximity = 4, note = "Their 70s soft rock is all over The Trials of Van Occupanther." },
+  { to = "jonathan-wilson", type = "similar", proximity = 4, note = "Retro Laurel Canyon folk rock with a modern indie touch." },
+  { to = "pentangle", type = "influence", proximity = 3, note = "The Courage of Others draws on British folk revival bands like them." },
+  { to = "grandaddy", type = "similar", proximity = 3, note = "Melancholy, keyboard-tinged American indie rock from the same era." },
+]

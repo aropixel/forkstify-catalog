@@ -5,4 +5,23 @@ spotify = "4jpq9I7YbQDqNJA6KaZVFR"
 begin = "1995"
 origin = "Lyon"
 
-tags = ["fr", "90s"]
+tags = ["dub", "novo-dub", "electronic", "fr", "90s"]
+
+tops = [
+  "Rastaman Chant",
+  "Hard Man",
+  "Attention",
+  "Cykkklops",
+  "Jahsalgar",
+  "Running Dub",
+  "Lightin' the Shadows",
+  "Repercussions",
+]
+
+links = [
+  { to = "high-tone", type = "scene", proximity = 5, note = "Fellow Lyon live dub band and a pillar of the French new-dub scene; they also remixed Kaly." },
+  { to = "brain-damage", type = "scene", proximity = 4, note = "French electronic dub act from the same generation." },
+  { to = "zenzile", type = "scene", proximity = 4, note = "Live dub band central to the French dub scene of the 2000s." },
+  { to = "improvisators-dub", type = "scene", proximity = 4, note = "French live dub band from the same circuit and era." },
+  { to = "le-peuple-de-l-herbe", type = "scene", proximity = 3, note = "Lyon band mixing dub, hip hop and electronics in the same era." },
+]

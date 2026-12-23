@@ -5,4 +5,26 @@ spotify = "7gVzeNvBbUpj6PXX5ekCMs"
 begin = "1947"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "pop-rock", "fr"]
+
+tops = [
+  "Ce n’est rien",
+  "Mélissa",
+  "Femmes… je vous aime",
+  "Ma préférence",
+  "La Cavalerie",
+  "Fais‐moi une place",
+  "Hélène",
+  "Laissons entrer le soleil",
+  "Souffrir par toi n’est pas souffrir",
+  "Lili voulait aller danser",
+]
+
+links = [
+  { to = "michel-berger", type = "similar", proximity = 4, note = "A piano-led French pop songwriter of the same generation." },
+  { to = "alain-souchon", type = "scene", proximity = 4, note = "A leading figure of 1970s–80s French chanson pop." },
+  { to = "maxime-le-forestier", type = "scene", proximity = 4, note = "A post-1968 French singer-songwriter of the same era." },
+  { to = "michel-polnareff", type = "similar", proximity = 4, note = "Melodic, piano-driven French pop that emerged around 1968." },
+  { to = "veronique-sanson", type = "scene", proximity = 4, note = "A French piano-pop singer-songwriter of the 1970s." },
+  { to = "laurent-voulzy", type = "similar", proximity = 3, note = "Melodic French pop with a romantic touch." },
+]

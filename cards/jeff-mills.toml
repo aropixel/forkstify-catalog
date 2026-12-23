@@ -5,4 +5,27 @@ spotify = "2eIDAcLKnWc4D350YyzvgS"
 begin = "1963"
 origin = "Detroit"
 
-tags = ["us"]
+tags = ["detroit-techno", "techno", "minimal-techno", "ambient-techno", "us"]
+
+tops = [
+  "The Bells",
+  "Changes of Life",
+  "Berlin",
+  "Late Night",
+  "Condor to Mallorca",
+  "The Extremist",
+  "Alarms",
+  "Jerical",
+  "Man From Tomorrow",
+  "Gift of the Hills",
+]
+
+links = [
+  { to = "robert-hood", type = "similar", proximity = 5, note = "Former UR partner and fellow pioneer of stripped, minimal Detroit techno." },
+  { to = "underground-resistance", type = "scene", proximity = 4, note = "The militant Detroit collective Mills co-founded." },
+  { to = "juan-atkins", type = "influence", proximity = 4, note = "Detroit techno originator whose futurism shaped Mills." },
+  { to = "derrick-may", type = "scene", proximity = 4, note = "Detroit techno pioneer of the same scene." },
+  { to = "drexciya", type = "scene", proximity = 4, note = "Afrofuturist Detroit electro peers in the UR orbit." },
+  { to = "surgeon", type = "similar", proximity = 4, note = "Hard, loop-driven techno heavily shaped by Mills's style." },
+  { to = "carl-craig", type = "scene", proximity = 3, note = "Second-wave Detroit techno producer of the same era." },
+]

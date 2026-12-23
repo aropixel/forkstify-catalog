@@ -5,4 +5,26 @@ spotify = "1Yox196W7bzVNZI7RBaPnf"
 begin = "1983"
 origin = "Los Angeles"
 
-tags = ["us", "80s"]
+tags = ["thrash-metal", "heavy-metal", "speed-metal", "us", "80s"]
+
+tops = [
+  "Symphony of Destruction",
+  "Holy Wars… The Punishment Due",
+  "Hangar 18",
+  "Peace Sells",
+  "À tout le monde",
+  "Tornado of Souls",
+  "Sweating Bullets",
+  "Wake Up Dead",
+  "Trust",
+  "Rust in Peace… Polaris",
+]
+
+links = [
+  { to = "metallica", type = "similar", proximity = 5, note = "Fellow Big Four thrash band, and Mustaine was an early member." },
+  { to = "slayer", type = "similar", proximity = 5, note = "Big Four Californian thrash metal." },
+  { to = "anthrax", type = "similar", proximity = 4, note = "Big Four thrash band of the same era." },
+  { to = "testament", type = "similar", proximity = 4, note = "Technical Bay Area thrash." },
+  { to = "exodus", type = "scene", proximity = 4, note = "Bay Area thrash pioneers of the same era." },
+  { to = "diamond-head", type = "influence", proximity = 3, note = "NWOBHM riffing that shaped early thrash." },
+]

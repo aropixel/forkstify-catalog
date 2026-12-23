@@ -5,4 +5,25 @@ spotify = "6yJ6QQ3Y5l0s0tn7b0arrO"
 begin = "1989"
 origin = "Flatbush"
 
-tags = ["us"]
+tags = ["experimental-hip-hop", "abstract-hip-hop", "industrial-hip-hop", "glitch-hop", "us"]
+
+tops = [
+  "Baby I’m Bleeding",
+  "1539 N. Calvert",
+  "Rap Grow Old & Die x No Child Left Behind",
+  "Jesus Forgive Me, I Am a Thot",
+  "BALD!",
+  "COVERED IN MONEY!",
+  "Real Nega",
+  "Lean Beef Patty",
+  "SCARING THE HOES",
+  "don’t rely on other men",
+]
+
+links = [
+  { to = "danny-brown", type = "similar", proximity = 5, note = "Close collaborator (they made Scaring the Hoes together) with the same abrasive, offbeat rap." },
+  { to = "death-grips", type = "similar", proximity = 4, note = "Noisy, confrontational rap built on industrial and glitch sounds." },
+  { to = "injury-reserve", type = "similar", proximity = 4, note = "Experimental rap with heavily chopped, collage-style production." },
+  { to = "clipping", type = "similar", proximity = 3, note = "Noise-driven, avant-garde hip hop." },
+  { to = "paris-texas", type = "similar", proximity = 3, note = "Younger genre-blurring, punk-leaning rap duo in the same orbit." },
+]

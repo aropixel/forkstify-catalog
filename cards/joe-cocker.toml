@@ -6,4 +6,25 @@ begin = "1944"
 end = "2014"
 origin = "Crookes"
 
-tags = ["uk"]
+tags = ["blues-rock", "soul", "pop-rock", "rock", "uk"]
+
+tops = [
+  "With a Little Help From My Friends",
+  "You Are So Beautiful",
+  "Up Where We Belong",
+  "Unchain My Heart",
+  "You Can Leave Your Hat On",
+  "N'oubliez jamais",
+  "Delta Lady",
+  "Feeling Alright",
+  "The Letter",
+  "When the Night Comes",
+]
+
+links = [
+  { to = "ray-charles", type = "influence", proximity = 5, note = "Cocker's raspy soul phrasing comes straight from Ray Charles." },
+  { to = "rod-stewart", type = "similar", proximity = 4, note = "Gravel-voiced British rock-soul singer of the same generation." },
+  { to = "leon-russell", type = "scene", proximity = 4, note = "Led his Mad Dogs & Englishmen band and wrote Delta Lady." },
+  { to = "steve-winwood", type = "similar", proximity = 3, note = "A British singer steeped in American soul and R&B." },
+  { to = "van-morrison", type = "similar", proximity = 3, note = "Blue-eyed soul belter in the British R&B tradition." },
+]

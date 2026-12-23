@@ -5,4 +5,26 @@ spotify = "1xbjT6BnZk2j6PZhf5VZR7"
 begin = "1947"
 origin = "Drancy"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "soul", "blues", "jazz-pop", "fr"]
+
+tops = [
+  "Super nana",
+  "La Boîte de jazz",
+  "Les Vacances au bord de la mer",
+  "Lucille",
+  "Joueur de blues",
+  "J'veux pas qu'tu t'en ailles",
+  "Une seule journée passée sans elle",
+  "Groove Baby Groove",
+  "Les Wagonnets",
+  "Je voulais te dire que je t'attends",
+]
+
+links = [
+  { to = "claude-nougaro", type = "similar", proximity = 4, note = "Another French singer who brought jazz, blues and swing into chanson." },
+  { to = "michel-berger", type = "scene", proximity = 4, note = "1970s–80s French pop-chanson songwriter steeped in soul and Black American music." },
+  { to = "alain-souchon", type = "scene", proximity = 3, note = "Major French chanson singer-songwriter from the same generation." },
+  { to = "veronique-sanson", type = "scene", proximity = 3, note = "Piano-led French chanson of the same era with strong American soul influences." },
+  { to = "laurent-voulzy", type = "scene", proximity = 3, note = "Melodic French pop-chanson from the same period." },
+  { to = "ray-charles", type = "influence", proximity = 3, note = "A defining soul influence that Jonasz paid tribute to in his song 'Ray Charles'." },
+]

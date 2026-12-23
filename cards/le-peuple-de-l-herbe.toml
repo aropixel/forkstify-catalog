@@ -5,4 +5,26 @@ spotify = "3TQ7yQyNz2JvOXqiO5Tpz2"
 begin = "1997"
 origin = "Lyon"
 
-tags = ["fr", "90s"]
+tags = ["trip-hop", "dub", "big-beat", "breakbeat", "fr", "90s"]
+
+tops = [
+  "P.H. Theme",
+  "Herbman Skank",
+  "No Escape",
+  "El Paso",
+  "Mission",
+  "Plastic People",
+  "Judge Not",
+  "Look Up !",
+  "Parler le fracas",
+  "Tell the DJ..",
+]
+
+links = [
+  { to = "high-tone", type = "scene", proximity = 4, note = "Fellow Lyon band of the late 1990s mixing dub, hip hop and electronics." },
+  { to = "chinese-man", type = "similar", proximity = 4, note = "French collective mixing breakbeat, hip hop and dub samples in a similar way." },
+  { to = "kaly-live-dub", type = "scene", proximity = 3, note = "Another Lyon band from the same electro-dub scene." },
+  { to = "wax-tailor", type = "similar", proximity = 3, note = "French trip hop built on samples and guest MCs." },
+  { to = "birdy-nam-nam", type = "similar", proximity = 3, note = "French turntablist crew working with breakbeat and electronic music." },
+  { to = "ez3kiel", type = "similar", proximity = 3, note = "French electro-dub band from the same era." },
+]

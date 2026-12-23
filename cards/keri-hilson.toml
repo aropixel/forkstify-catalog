@@ -5,4 +5,23 @@ spotify = "63wjoROpeh5f11Qm93UiJ1"
 begin = "1982"
 origin = "Decatur"
 
-tags = ["us"]
+tags = ["contemporary-r-and-b", "dance-pop", "pop", "us"]
+
+tops = [
+  "Knock You Down",
+  "Pretty Girl Rock",
+  "Energy",
+  "Turnin Me On",
+  "Return The Favor",
+  "The Way I Are",
+  "Scream",
+  "Slow Dance",
+  "Numba 1 (Tide Is High) (radio main)",
+]
+
+links = [
+  { to = "ciara", type = "similar", proximity = 4, note = "An Atlanta R&B-pop singer of the same era with a similar club-leaning sound." },
+  { to = "kelly-rowland", type = "similar", proximity = 4, note = "Made late-2000s R&B-pop in the same polished mould." },
+  { to = "rihanna", type = "similar", proximity = 3, note = "Shared the producers and radio space of late-2000s urban pop." },
+  { to = "christina-milian", type = "similar", proximity = 3, note = "Sings R&B-pop in a similar style." },
+]

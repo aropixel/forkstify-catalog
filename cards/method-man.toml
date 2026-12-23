@@ -5,8 +5,28 @@ spotify = "4VmEWwd8y9MCLwexFMdpwt"
 begin = "1971"
 origin = "Hempstead"
 
-tags = ["us"]
+tags = ["east-coast-hip-hop", "hardcore-hip-hop", "hip-hop", "us"]
 
 links = [
   { to = "wu-tang-clan", type = "member", note = "member (1992–…)" },
+  { to = "redman", type = "similar", proximity = 5, note = "His longtime rhyme partner, with the same playful, smoked-out East Coast style." },
+  { to = "ghostface-killah", type = "scene", proximity = 5, note = "A fellow Wu-Tang MC who also had a major solo career in the mid-90s." },
+  { to = "raekwon", type = "scene", proximity = 4, note = "Another Staten Island Wu-Tang solo star of the same era." },
+  { to = "gza", type = "scene", proximity = 4, note = "A Wu-Tang member with gritty New York solo albums." },
+  { to = "ol-dirty-bastard", type = "scene", proximity = 4, note = "A Wu-Tang bandmate whose solo debut came out alongside Tical." },
+  { to = "rza", type = "influence", proximity = 4, note = "Produced Tical and shaped Meth's dark, murky sound." },
+  { to = "the-notorious-b-i-g", type = "scene", proximity = 3, note = "A leading 1990s New York hardcore rapper; the two traded verses on \"The What\"." },
+]
+
+tops = [
+  "Bring the Pain",
+  "How High",
+  "Release Yo’ Delf",
+  "I’ll Be There for You / You’re All I Need to Get By",
+  "Da Rockwilder",
+  "Judgement Day",
+  "Break Ups 2 Make Ups",
+  "All I Need",
+  "Tical",
+  "What the Blood Clot",
 ]

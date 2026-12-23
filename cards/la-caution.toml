@@ -3,4 +3,22 @@ name = "La Caution"
 mbid = "490fd221-c73f-4cfb-a50c-13ce2a6ca76d"
 spotify = "1MBqzcu6aiY7GzP5BfG56T"
 
-tags = ["fr"]
+tags = ["alternative-hip-hop", "experimental-hip-hop", "electro", "fr"]
+
+tops = [
+  "Thé à la menthe",
+  "Pilotes automatiques",
+  "Les Rues électriques",
+  "Peines de maures",
+  "Antimuse",
+  "Comme un sampler",
+  "Asphalte hurlante",
+  "Arc-en-ciel pour daltoniens",
+]
+
+links = [
+  { to = "ttc", type = "scene", proximity = 4, note = "Part of the same electronic, experimental Paris rap scene of the 2000s." },
+  { to = "klub-des-loosers", type = "scene", proximity = 3, note = "Also French alternative rap from the same era." },
+  { to = "grems", type = "scene", proximity = 3, note = "Also French rap with electronic, leftfield production." },
+  { to = "oxmo-puccino", type = "scene", proximity = 3, note = "A French rapper who worked with the duo." },
+]

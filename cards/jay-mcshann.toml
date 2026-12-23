@@ -6,4 +6,25 @@ begin = "1916"
 end = "2006"
 origin = "Muskogee"
 
-tags = ["us"]
+tags = ["swing", "jump-blues", "big-band", "boogie-woogie", "us"]
+
+tops = [
+  "Confessin' the Blues",
+  "Hootie Blues",
+  "Swingmatism",
+  "The Jumpin Blues",
+  "Vine Street Boogie",
+  "Sepian Bounce",
+  "Dexter Blues",
+  "Hold 'Em Hootie",
+  "Lonely Boy Blues",
+  "'Fore Day Rider",
+]
+
+links = [
+  { to = "count-basie", type = "scene", proximity = 5, note = "Riff-based, blues-heavy Kansas City swing from the same era." },
+  { to = "bennie-moten", type = "influence", proximity = 4, note = "The founding Kansas City big band that McShann's style grew out of." },
+  { to = "big-joe-turner", type = "scene", proximity = 4, note = "Kansas City blues shouter from the same club scene." },
+  { to = "pete-johnson", type = "similar", proximity = 4, note = "Kansas City boogie-woogie and blues pianist." },
+  { to = "andy-kirk-and-his-clouds-of-joy", type = "scene", proximity = 3, note = "Another Kansas City swing band of the 1930s and 40s." },
+]

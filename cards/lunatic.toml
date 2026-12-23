@@ -5,8 +5,26 @@ spotify = "2T94BUd6X8J1G5EfJj3hZr"
 begin = "1994"
 end = "2003"
 
-tags = ["fr", "90s"]
+tags = ["hardcore-hip-hop", "gangsta-rap", "hip-hop", "fr", "90s"]
 
 links = [
   { to = "booba", type = "member", note = "member (1994–2003)" },
+  { to = "arsenik", type = "scene", proximity = 5, note = "Raw, dark Paris-area hardcore rap from the same late-1990s period." },
+  { to = "ideal-j", type = "scene", proximity = 4, note = "Hardcore French rap crew from the same era with a gritty street message." },
+  { to = "mafia-k-1-fry", type = "scene", proximity = 4, note = "A collective that defined late-1990s Île-de-France street rap." },
+  { to = "113", type = "scene", proximity = 4, note = "A Vitry rap group from the same era that also sat between the street and the mainstream." },
+  { to = "kery-james", type = "scene", proximity = 3, note = "Hard-hitting, socially charged French rap from the same scene." },
+]
+
+tops = [
+  "Le crime paie",
+  "B.O (Banlieue Ouest)",
+  "Civilisé",
+  "Si tu kiffes pas",
+  "Le Son qui met la pression",
+  "Pas l’temps pour les regrets",
+  "Groupe sanguin",
+  "HLM 3",
+  "Hommes de l’ombre",
+  "Mauvais Œil",
 ]

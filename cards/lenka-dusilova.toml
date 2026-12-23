@@ -4,4 +4,18 @@ mbid = "4d60cb9c-81e2-4ae2-9976-b640b545a303"
 spotify = "3VbN94vOm46nI5TTJgnKtI"
 begin = "1975"
 
-tags = ["cz"]
+tags = ["alternative-rock", "art-pop", "singer-songwriter", "cz"]
+
+tops = [
+  "Spatřit světlo světa",
+  "Mezi světy",
+  "Baromantická",
+  "Řeka",
+  "Valerie",
+]
+
+links = [
+  { to = "iva-bittova", type = "similar", proximity = 3, note = "Czech singer known for experimental, voice-centred art songs." },
+  { to = "monika-naceva", type = "scene", proximity = 3, note = "Female Czech alternative singer from the same era." },
+  { to = "raduza", type = "scene", proximity = 3, note = "Czech female singer-songwriter from the same scene." },
+]

@@ -5,4 +5,26 @@ spotify = "2N4EYkIlG1kv25g6Wv8LGI"
 begin = "1975"
 origin = "Atlanta"
 
-tags = ["us"]
+tags = ["southern-hip-hop", "political-hip-hop", "conscious-hip-hop", "gangsta-rap", "us"]
+
+tops = [
+  "A.D.I.D.A.S.",
+  "Reagan",
+  "Big Beast",
+  "SCIENTISTS & ENGINEERS",
+  "Don’t Let the Devil",
+  "RUN",
+  "MOTHERLESS",
+  "Ready Set Go",
+  "Land of a Million Drums",
+  "The Whole World",
+]
+
+links = [
+  { to = "outkast", type = "influence", proximity = 5, note = "His mentors in Atlanta, who launched his career on their records." },
+  { to = "big-boi", type = "scene", proximity = 4, note = "Longtime Atlanta collaborator and Purple Ribbon labelmate." },
+  { to = "goodie-mob", type = "scene", proximity = 4, note = "Part of the Dungeon Family's socially conscious Atlanta rap." },
+  { to = "t-i", type = "scene", proximity = 3, note = "Came up in the same Atlanta street-rap era." },
+  { to = "ice-cube", type = "influence", proximity = 3, note = "Confrontational political rap that Mike cites as a model." },
+  { to = "ugk", type = "similar", proximity = 3, note = "Southern street rap with a strong regional identity." },
+]

@@ -5,4 +5,25 @@ spotify = "21LGsW7bziR4Ledx7WZ1Wf"
 begin = "1935"
 origin = "Gilmer"
 
-tags = ["us"]
+tags = ["traditional-pop", "easy-listening", "vocal-jazz", "christmas-music", "us"]
+
+tops = [
+  "Chances Are",
+  "Misty",
+  "Wonderful! Wonderful!",
+  "It's Not for Me to Say",
+  "The Twelfth of Never",
+  "Wild Is the Wind",
+  "Too Much, Too Little, Too Late",
+  "When Sunny Gets Blue",
+  "Warm",
+  "Gone, Gone, Gone",
+]
+
+links = [
+  { to = "nat-king-cole", type = "similar", proximity = 5, note = "A smooth, romantic pop crooner of the same school." },
+  { to = "tony-bennett", type = "similar", proximity = 4, note = "A Columbia Records crooner of standards in the same era." },
+  { to = "andy-williams", type = "similar", proximity = 4, note = "A soft-voiced easy-listening crooner known for Christmas albums too." },
+  { to = "perry-como", type = "similar", proximity = 4, note = "Relaxed, romantic traditional pop." },
+  { to = "frank-sinatra", type = "similar", proximity = 3, note = "The reference singer of the Great American Songbook standards Mathis also sang." },
+]

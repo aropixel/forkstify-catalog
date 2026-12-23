@@ -5,4 +5,26 @@ spotify = "4VuMnSnoTGrma3a79UhfMs"
 begin = "1977"
 origin = "Manchester"
 
-tags = ["uk", "70s"]
+tags = ["post-punk", "art-punk", "new-wave", "uk", "70s"]
+
+tops = [
+  "Shot by Both Sides",
+  "The Light Pours Out of Me",
+  "A Song From Under the Floorboards",
+  "Definitive Gaze",
+  "Permafrost",
+  "Motorcade",
+  "Rhythm of Cruelty",
+  "About the Weather",
+  "Sweetheart Contract",
+  "Parade",
+]
+
+links = [
+  { to = "wire", type = "similar", proximity = 4, note = "Arty, angular British post-punk from the same years." },
+  { to = "joy-division", type = "scene", proximity = 4, note = "Manchester post-punk peers from the late 1970s." },
+  { to = "gang-of-four", type = "similar", proximity = 3, note = "Smart, sharp-edged first-wave British post-punk." },
+  { to = "simple-minds", type = "influence", proximity = 3, note = "Early Simple Minds drew on Magazine's keyboard-led post-punk." },
+  { to = "ultravox", type = "similar", proximity = 3, note = "Synth-tinged British art punk moving into new wave." },
+  { to = "the-fall", type = "scene", proximity = 3, note = "Came out of the same Manchester post-punk scene." },
+]

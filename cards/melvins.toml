@@ -5,4 +5,27 @@ spotify = "6aVjo0xHSiuW5hkasoYSR3"
 begin = "1983"
 origin = "Montesano"
 
-tags = ["us", "80s"]
+tags = ["sludge-metal", "noise-rock", "stoner-rock", "grunge", "us", "80s"]
+
+tops = [
+  "Hooch",
+  "Honey Bucket",
+  "Night Goat",
+  "Revolve",
+  "Boris",
+  "Oven",
+  "Queen",
+  "Lizzy",
+  "Sweet Willy Rollbar",
+  "Zodiac",
+]
+
+links = [
+  { to = "nirvana", type = "influence", proximity = 4, note = "Kurt Cobain was a Melvins devotee, and the Melvins' sludge shaped early Nirvana." },
+  { to = "black-sabbath", type = "influence", proximity = 4, note = "Sabbath's slow, crushing riffs are the root of the Melvins' sound." },
+  { to = "black-flag", type = "influence", proximity = 4, note = "Slowed-down hardcore of the My War era inspired them." },
+  { to = "boris", type = "influence", proximity = 4, note = "Took their name from a Melvins song and carry on their heavy drone-sludge." },
+  { to = "mudhoney", type = "scene", proximity = 4, note = "Fellow pillars of the Pacific Northwest grunge underground." },
+  { to = "earth", type = "influence", proximity = 3, note = "Northwest drone metal that grew out of Melvins-style heaviness." },
+  { to = "isis", type = "similar", proximity = 3, note = "Sludgy post-metal, and a split release partner." },
+]

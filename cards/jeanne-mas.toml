@@ -5,4 +5,25 @@ spotify = "6ItMujsGa113JYrjlfrZXR"
 begin = "1958"
 origin = "Alicante"
 
-tags = ["fr"]
+tags = ["synth-pop", "new-wave", "pop", "fr"]
+
+tops = [
+  "Toute première fois",
+  "Johnny, Johnny",
+  "En rouge et noir",
+  "L'Enfant",
+  "Cœur en stéréo",
+  "Sauvez-moi",
+  "Les Crises de l'âme",
+  "Y'a des bons...",
+  "Shakespeare",
+  "J'accuse",
+]
+
+links = [
+  { to = "desireless", type = "similar", proximity = 4, note = "Female French synth-pop star of the mid-80s." },
+  { to = "mylene-farmer", type = "scene", proximity = 3, note = "Dark-toned French 80s pop sung by a woman." },
+  { to = "etienne-daho", type = "scene", proximity = 3, note = "Leading French new-wave pop of the same years." },
+  { to = "indochine", type = "scene", proximity = 3, note = "French new wave from the same chart era." },
+  { to = "jakie-quartz", type = "scene", proximity = 3, note = "Female French 80s pop of the same period." },
+]

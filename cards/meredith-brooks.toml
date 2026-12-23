@@ -5,4 +5,23 @@ spotify = "2QmLFuIDtNDmmJY3OtvinN"
 begin = "1958"
 origin = "Corvallis"
 
-tags = ["us"]
+tags = ["alternative-rock", "pop-rock", "alternative-pop", "us"]
+
+tops = [
+  "Bitch",
+  "I Need",
+  "What Would Happen",
+  "Lay Down (Candles in the Rain)",
+  "Stop",
+  "Shatter",
+  "You Don't Know Me",
+  "Where Lovers Meet",
+]
+
+links = [
+  { to = "alanis-morissette", type = "similar", proximity = 5, note = "Angsty, confessional late-90s female alt-rock with big radio hooks." },
+  { to = "sheryl-crow", type = "similar", proximity = 4, note = "Guitar-driven female pop rock from the same 90s radio era." },
+  { to = "paula-cole", type = "similar", proximity = 4, note = "Late-90s singer-songwriter hits about femininity and identity." },
+  { to = "joan-osborne", type = "similar", proximity = 3, note = "Mid-90s female rock singer with one huge provocative single." },
+  { to = "natalie-imbruglia", type = "similar", proximity = 3, note = "Late-90s female pop rock with radio-friendly alternative edge." },
+]

@@ -6,4 +6,26 @@ begin = "1930"
 end = "1998"
 origin = "Hudsonville"
 
-tags = []
+tags = ["hill-country-blues", "electric-blues", "blues"]
+
+tops = [
+  "All Night Long",
+  "Meet Me in the City",
+  "Sad Days, Lonely Nights",
+  "Done Got Old",
+  "You Better Run",
+  "Keep Your Hands Off Her",
+  "Lonesome in My Home",
+  "I Gotta Try You Girl",
+  "Most Things Haven’t Worked Out",
+  "Do the Romp",
+]
+
+links = [
+  { to = "r-l-burnside", type = "scene", proximity = 5, note = "North Mississippi hill country contemporary and Fat Possum labelmate with the same droning, trance-like grooves." },
+  { to = "mississippi-fred-mcdowell", type = "influence", proximity = 4, note = "Hill country forebear of the one-chord, hypnotic style Kimbrough electrified." },
+  { to = "jessie-mae-hemphill", type = "scene", proximity = 4, note = "North Mississippi hill country blues from the same region and tradition." },
+  { to = "t-model-ford", type = "scene", proximity = 4, note = "Raw Mississippi juke-joint blues, also on Fat Possum in the 1990s." },
+  { to = "the-black-keys", type = "influence", proximity = 4, note = "Garage-blues duo heavily shaped by Kimbrough, whose songs they covered on their Chulahoma EP." },
+  { to = "north-mississippi-allstars", type = "influence", proximity = 3, note = "Band that carried hill country blues, including Kimbrough's songs, into rock." },
+]

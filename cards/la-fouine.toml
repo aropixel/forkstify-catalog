@@ -5,4 +5,25 @@ spotify = "6QS84S3i4gwdEKqWoTtDLd"
 begin = "1981"
 origin = "Trappes"
 
-tags = ["fr"]
+tags = ["hip-hop", "gangsta-rap", "pop-rap", "fr"]
+
+tops = [
+  "Reste En Chien",
+  "Qui peut me stopper ?",
+  "Tombé pour elle",
+  "Ça fait mal",
+  "Du ferme",
+  "Passe-Leur Le Salam",
+  "Caillera for Life",
+  "Ma Meilleure",
+  "Papa",
+  "J'avais pas les mots",
+]
+
+links = [
+  { to = "booba", type = "scene", proximity = 4, note = "Rival and the other big name of 2000s-2010s Île-de-France street rap." },
+  { to = "rohff", type = "similar", proximity = 4, note = "Hard street rap from the Paris suburbs that also crossed over to the mainstream." },
+  { to = "sefyu", type = "scene", proximity = 3, note = "Fellow street rapper from the Paris suburbs in the same era." },
+  { to = "mac-tyer", type = "scene", proximity = 3, note = "Rugged Paris-area street rap from the same generation." },
+  { to = "soprano", type = "similar", proximity = 3, note = "Rap that mixes street tracks with radio-friendly hits." },
+]

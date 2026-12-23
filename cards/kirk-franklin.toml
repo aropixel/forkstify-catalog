@@ -5,4 +5,26 @@ spotify = "4akybxRTGHJZ1DXjLhJ1qu"
 begin = "1970"
 origin = "Fort Worth"
 
-tags = ["us"]
+tags = ["contemporary-gospel", "urban-contemporary-gospel", "gospel", "us"]
+
+tops = [
+  "Stomp (remix)",
+  "I Smile",
+  "Imagine Me",
+  "Looking for You",
+  "Lean on Me",
+  "Melodies From Heaven",
+  "Love Theory",
+  "Revolution",
+  "My Life Is in Your Hands",
+  "Wanna Be Happy?",
+]
+
+links = [
+  { to = "fred-hammond", type = "similar", proximity = 5, note = "Contemporary gospel leader blending R&B and choir." },
+  { to = "tye-tribbett", type = "similar", proximity = 5, note = "High-energy choir gospel with hip-hop and funk edges." },
+  { to = "hezekiah-walker", type = "similar", proximity = 4, note = "Urban choir gospel of the same generation." },
+  { to = "mary-mary", type = "similar", proximity = 4, note = "Gospel crossing over into R&B and pop radio." },
+  { to = "donnie-mcclurkin", type = "similar", proximity = 4, note = "Leading figure of 90s-2000s contemporary gospel." },
+  { to = "israel-houghton", type = "similar", proximity = 4, note = "Contemporary gospel and worship with soul grooves." },
+]

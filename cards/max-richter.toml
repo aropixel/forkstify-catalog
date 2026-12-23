@@ -5,4 +5,28 @@ spotify = "4XxrDxUsqtRQXHgcSktMSY"
 begin = "1966"
 origin = "Hamelin"
 
-tags = ["uk"]
+tags = ["modern-classical", "post-minimalism", "ambient", "post-classical", "uk"]
+
+tops = [
+  "On the Nature of Daylight",
+  "November",
+  "Vladimir’s Blues",
+  "Spring 1",
+  "Written on the Sky",
+  "Departure",
+  "Mercy",
+  "Autumn Music 2",
+  "Sarajevo",
+  "The Journey, Not the Destination",
+]
+
+links = [
+  { to = "johann-johannsson", type = "similar", proximity = 5, note = "Post-minimalist composer mixing orchestra, electronics and film work; they released a split together." },
+  { to = "olafur-arnalds", type = "similar", proximity = 4, note = "Piano-and-strings modern classical with electronic textures." },
+  { to = "nils-frahm", type = "similar", proximity = 4, note = "Leading figure of the same post-classical piano scene." },
+  { to = "arvo-part", type = "influence", proximity = 4, note = "His holy-minimalist calm deeply informs Richter's string writing." },
+  { to = "philip-glass", type = "influence", proximity = 4, note = "Minimalist pioneer whose repetitive structures Richter builds on." },
+  { to = "a-winged-victory-for-the-sullen", type = "similar", proximity = 4, note = "Slow ambient strings and piano in the same emotional register." },
+  { to = "dustin-o-halloran", type = "similar", proximity = 3, note = "Minimalist piano and film-score composer." },
+  { to = "hauschka", type = "similar", proximity = 3, note = "German post-classical pianist and film composer of the same scene." },
+]

@@ -5,4 +5,24 @@ spotify = "5Fkj0k7EPUhIsESSIEA9f1"
 begin = "1990"
 origin = "New York"
 
-tags = ["us", "90s"]
+tags = ["house", "garage-house", "latin-house", "deep-house", "us", "90s"]
+
+tops = [
+  "I Can't Get No Sleep",
+  "Work",
+  "To Be in Love",
+  "MAW Expensive",
+  "Like a Butterfly (You Send Me)",
+  "Lean on Me",
+  "Our Time Is Coming",
+  "Blood Vibes",
+]
+
+links = [
+  { to = "kerri-chandler", type = "similar", proximity = 4, note = "East Coast soulful/deep house of the same generation." },
+  { to = "david-morales", type = "scene", proximity = 4, note = "New York house producer and remixer of the same era." },
+  { to = "todd-terry", type = "scene", proximity = 4, note = "New York house with sampled breaks and hip-hop roots." },
+  { to = "blaze", type = "similar", proximity = 4, note = "Soulful vocal garage house from the New York area." },
+  { to = "joey-negro", type = "similar", proximity = 3, note = "Disco-rooted house; remixed Backfired." },
+  { to = "frankie-knuckles", type = "influence", proximity = 3, note = "House pioneer whose soulful style shaped theirs." },
+]

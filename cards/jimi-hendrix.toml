@@ -6,4 +6,26 @@ begin = "1942"
 end = "1970"
 origin = "Seattle"
 
-tags = ["us"]
+tags = ["psychedelic-rock", "blues-rock", "hard-rock", "acid-rock", "us"]
+
+tops = [
+  "Purple Haze",
+  "Hey Joe",
+  "All Along the Watchtower",
+  "Voodoo Chile (slight return)",
+  "Little Wing",
+  "Foxy Lady",
+  "The Wind Cries Mary",
+  "Fire",
+  "Red House",
+  "Crosstown Traffic",
+]
+
+links = [
+  { to = "cream", type = "similar", proximity = 4, note = "Late-60s power-trio blues-psych with heavy, improvised guitar." },
+  { to = "stevie-ray-vaughan", type = "influence", proximity = 4, note = "Built his Texas blues-rock style on Hendrix and covered him often." },
+  { to = "jeff-beck", type = "similar", proximity = 4, note = "A fellow guitar innovator of the London scene who pushed blues-rock into new sounds." },
+  { to = "buddy-guy", type = "influence", proximity = 3, note = "Hendrix learned showmanship and wild electric blues from him." },
+  { to = "funkadelic", type = "influence", proximity = 3, note = "Eddie Hazel's psychedelic funk guitar comes straight out of Hendrix." },
+  { to = "prince", type = "influence", proximity = 3, note = "Took Hendrix's flamboyant guitar style into funk and pop." },
+]

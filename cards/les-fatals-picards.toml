@@ -5,4 +5,24 @@ spotify = "3oaj9AlMadVi3FkChhwFAz"
 begin = "1997"
 origin = "Paris"
 
-tags = ["fr", "90s"]
+tags = ["comedy-rock", "chanson-francaise", "pop-rock", "punk-rock", "fr", "90s"]
+
+tops = [
+  "Bernard Lavilliers",
+  "Goldorak est mort",
+  "Le Jour de la mort de Johnny",
+  "Mon père était tellement de gauche",
+  "Et puis merde, je vote à droite !",
+  "Djembé man",
+  "Seul et célibataire",
+  "Picardia Independenza",
+  "Au mariage de Kevin et de ma sœur",
+  "Moi je vis chez Amélie",
+]
+
+links = [
+  { to = "les-wampas", type = "similar", proximity = 4, note = "Self-mocking French punk-rock with humorous lyrics." },
+  { to = "les-wriggles", type = "similar", proximity = 4, note = "Humorous French chanson group with a satirical approach." },
+  { to = "oldelaf", type = "similar", proximity = 3, note = "French comic songwriter from the same festival circuit." },
+  { to = "ludwig-von-88", type = "influence", proximity = 3, note = "Absurd French alternative punk that came before their style." },
+]

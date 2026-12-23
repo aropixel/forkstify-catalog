@@ -5,4 +5,24 @@ spotify = "6dbdXbyAWk2qx8Qttw0knR"
 begin = "1992"
 origin = "Vierzon"
 
-tags = ["fr"]
+tags = ["hip-hop", "trap", "cloud-rap", "fr"]
+
+tops = [
+  "Fucked Up [Part. II]",
+  "Factice",
+  "Feu.Bi",
+  "Petite Bulle",
+  "Vaccin",
+  "J'aime Bien!",
+  "Loto",
+  "Dans Le Ciel",
+  "MEGAZORD",
+  "Bambi",
+]
+
+links = [
+  { to = "laylow", type = "similar", proximity = 4, note = "Moody, atmospheric French rap of the same generation." },
+  { to = "lomepal", type = "scene", proximity = 3, note = "Melodic French rap from the same late-2010s wave." },
+  { to = "hamza", type = "similar", proximity = 3, note = "Melodic, R&B-leaning francophone trap." },
+  { to = "plk", type = "scene", proximity = 3, note = "French rappers who broke through at the same time." },
+]

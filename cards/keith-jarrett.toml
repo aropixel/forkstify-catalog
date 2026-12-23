@@ -5,4 +5,25 @@ spotify = "0F3Aew9DSd6fb6192K1K0Y"
 begin = "1945"
 origin = "Allentown"
 
-tags = ["us"]
+tags = ["jazz", "post-bop", "free-improvisation", "avant-garde-jazz", "us"]
+
+tops = [
+  "My Song",
+  "Country",
+  "Death and the Flower",
+  "Byablue",
+  "'Long as You Know You're Living Yours",
+  "Spiral Dance",
+  "The Journey Home",
+  "Questar",
+  "Mysteries",
+  "Treasure Island",
+]
+
+links = [
+  { to = "bill-evans", type = "influence", proximity = 5, note = "Evans's lyrical, impressionistic trio playing shaped Jarrett's piano voice." },
+  { to = "paul-bley", type = "influence", proximity = 4, note = "Bley's free, open ballad playing was a model for Jarrett's solo style." },
+  { to = "brad-mehldau", type = "influence", proximity = 4, note = "Mehldau's long-form trio and solo improvising grows directly out of Jarrett." },
+  { to = "chick-corea", type = "scene", proximity = 3, note = "A fellow pianist from the Miles Davis electric bands of the same era, also an ECM solo-piano pioneer." },
+  { to = "charles-lloyd", type = "scene", proximity = 3, note = "Jarrett made his name in Lloyd's late-1960s quartet." },
+]

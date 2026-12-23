@@ -5,4 +5,19 @@ spotify = "2M1oEnlS4vNxIW3grVQJ1h"
 begin = "2013"
 origin = "Mons"
 
-tags = ["be", "2010s"]
+tags = ["math-rock", "noise-rock", "krautrock", "experimental-rock", "be", "2010s"]
+
+tops = [
+  "Hahehiho",
+  "You Say Amen I Sway Sword",
+  "The Boring Age",
+  "In the Trance",
+  "Hey Ha Hey Ha",
+  "Technically You're Dead",
+]
+
+links = [
+  { to = "hyperculte", type = "similar", proximity = 4, note = "Split-single partners who play hypnotic trance rock as a duo." },
+  { to = "lightning-bolt", type = "similar", proximity = 4, note = "Frantic noise rock from a drums-and-strings duo." },
+  { to = "battles", type = "similar", proximity = 3, note = "Looped, repetitive math rock that pushes toward trance." },
+]

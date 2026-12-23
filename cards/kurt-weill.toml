@@ -6,4 +6,26 @@ begin = "1900"
 end = "1950"
 origin = "Dessau-Roßlau"
 
-tags = ["us"]
+tags = ["opera", "musical", "cabaret", "zeitoper", "us"]
+
+tops = [
+  "Die Dreigroschenoper: Moritat von Mackie Messer",
+  "Knickerbocker Holiday: September Song",
+  "Alabama-Song",
+  "One Touch of Venus: Speak Low",
+  "Die Dreigroschenoper: Seeräuber-Jenny",
+  "Happy End: Surabaya-Johnny",
+  "Lady in the Dark: My Ship",
+  "Youkali",
+  "Happy End: Bilbao Song",
+  "Lost in the Stars",
+]
+
+links = [
+  { to = "hanns-eisler", type = "similar", proximity = 5, note = "Also wrote songs and theatre music with Brecht in Weimar Germany." },
+  { to = "paul-dessau", type = "similar", proximity = 4, note = "Another composer who wrote theatre music for Brecht." },
+  { to = "ernst-krenek", type = "scene", proximity = 4, note = "Also wrote jazz-tinged 'zeitoper' in Weimar-era Germany." },
+  { to = "friedrich-hollaender", type = "scene", proximity = 4, note = "Berlin cabaret songwriter of the same era." },
+  { to = "marc-blitzstein", type = "influence", proximity = 4, note = "A Weill disciple who made the famous English adaptation of The Threepenny Opera." },
+  { to = "paul-hindemith", type = "scene", proximity = 3, note = "A Weimar modernist he worked with, for example on Der Lindberghflug." },
+]

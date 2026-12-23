@@ -5,4 +5,26 @@ spotify = "4YveAIZNQZBiWbt7iWsvCa"
 begin = "1975"
 origin = "Solothurn"
 
-tags = ["ch", "70s"]
+tags = ["hard-rock", "heavy-metal", "glam-metal", "ch", "70s"]
+
+tops = [
+  "Eat the Rich",
+  "Screaming in the Night",
+  "Long Stick Goes Boom",
+  "Bedside Radio",
+  "Heatstrokes",
+  "Midnite Maniac",
+  "Headhunter",
+  "American Woman",
+  "Ballroom Blitz",
+  "Rock City",
+]
+
+links = [
+  { to = "ac-dc", type = "similar", proximity = 5, note = "Krokus's riff-driven hard rock and Storace's vocals often get compared to Bon Scott-era AC/DC." },
+  { to = "accept", type = "similar", proximity = 4, note = "Continental European heavy metal of the same early-80s era." },
+  { to = "gotthard", type = "scene", proximity = 4, note = "The other big Swiss hard rock band; it followed in Krokus's footsteps." },
+  { to = "scorpions", type = "similar", proximity = 3, note = "European hard rock that also broke through in America in the 80s." },
+  { to = "quiet-riot", type = "similar", proximity = 3, note = "Arena metal of the 1983–84 boom that Krokus rode in the US." },
+  { to = "saxon", type = "similar", proximity = 3, note = "Straightforward early-80s heavy metal with a hard rock base." },
+]

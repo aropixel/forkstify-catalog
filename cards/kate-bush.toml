@@ -5,4 +5,26 @@ spotify = "1aSxMhuvixZ8h9dK9jIDwL"
 begin = "1958"
 origin = "Welling"
 
-tags = []
+tags = ["art-pop", "art-rock", "progressive-pop"]
+
+tops = [
+  "Running Up That Hill (A Deal With God)",
+  "Wuthering Heights",
+  "Babooshka",
+  "This Woman’s Work",
+  "Cloudbusting",
+  "Hounds of Love",
+  "The Man With the Child in His Eyes",
+  "Don’t Give Up",
+  "Army Dreamers",
+  "The Sensual World",
+]
+
+links = [
+  { to = "tori-amos", type = "similar", proximity = 5, note = "Theatrical, literate piano art pop, often compared to Bush." },
+  { to = "peter-gabriel", type = "similar", proximity = 4, note = "British art-rock peer and frequent collaborator, as on Don't Give Up." },
+  { to = "bjork", type = "similar", proximity = 4, note = "Idiosyncratic, visionary female art pop with experimental production." },
+  { to = "david-bowie", type = "influence", proximity = 4, note = "Bowie's theatrical art rock shaped the young Bush." },
+  { to = "florence-the-machine", type = "influence", proximity = 4, note = "Florence Welch's dramatic, mystical pop owes a lot to Bush." },
+  { to = "joanna-newsom", type = "similar", proximity = 3, note = "Whimsical, literary songs sung in a singular, high voice." },
+]

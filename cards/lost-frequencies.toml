@@ -5,4 +5,25 @@ spotify = "7f5Zgnp2spUuuzKplmRkt7"
 begin = "1993"
 origin = "Brussels"
 
-tags = ["be"]
+tags = ["deep-house", "tropical-house", "dance-pop", "edm", "be"]
+
+tops = [
+  "Are You With Me (radio edit)",
+  "Reality",
+  "Where Are You Now",
+  "Beautiful Life",
+  "Crazy",
+  "Melody",
+  "Back to You",
+  "Rise",
+  "Here With You",
+  "Love to Go",
+]
+
+links = [
+  { to = "robin-schulz", type = "similar", proximity = 5, note = "Melodic deep-house remixes that became radio hits around the same time." },
+  { to = "felix-jaehn", type = "similar", proximity = 4, note = "Part of the same mid-2010s tropical house pop wave." },
+  { to = "kygo", type = "similar", proximity = 4, note = "Laid-back tropical house with pop vocals." },
+  { to = "alok", type = "similar", proximity = 3, note = "Melodic festival house with crossover pop singles." },
+  { to = "dimitri-vegas-and-like-mike", type = "scene", proximity = 3, note = "Belgian EDM headliners from the same Tomorrowland world." },
+]

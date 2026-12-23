@@ -5,8 +5,25 @@ spotify = "5s8mrbpjYHWIuGYUzNTpEb"
 begin = "1968"
 origin = "Vincennes"
 
-tags = []
+tags = ["art-pop", "indie-pop", "chamber-pop", "psychedelic-pop"]
 
 links = [
   { to = "stereolab", type = "member", note = "member (1990–…)" },
+  { to = "broadcast", type = "similar", proximity = 4, note = "Retro-futurist, '60s-tinged pop with cool, cerebral vocals." },
+  { to = "cate-le-bon", type = "similar", proximity = 3, note = "Quirky, arty indie pop with an offbeat European feel." },
+  { to = "jane-weaver", type = "similar", proximity = 3, note = "Kosmische-influenced psych pop sung in a soft, airy voice." },
+  { to = "francoise-hardy", type = "influence", proximity = 3, note = "Restrained French pop singing she follows in." },
+]
+
+tops = [
+  "Then, I Will Love You Again",
+  "One Million Year Trip",
+  "Find Me the Pulse of the Universe",
+  "Dry Fruit",
+  "New Moon",
+  "Statues Can Bend",
+  "Next Time You See Me",
+  "Une Autre Attente",
+  "Who + What",
+  "Echo Port",
 ]

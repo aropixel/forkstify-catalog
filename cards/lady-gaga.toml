@@ -5,4 +5,26 @@ spotify = "1HY2Jd0NmPuamShAr6KMms"
 begin = "1986"
 origin = "Upper East Side"
 
-tags = ["us"]
+tags = ["dance-pop", "electropop", "pop", "synth-pop", "us"]
+
+tops = [
+  "Bad Romance",
+  "Poker Face",
+  "Just Dance",
+  "Shallow",
+  "Telephone",
+  "Paparazzi",
+  "Born This Way",
+  "Alejandro",
+  "Die With a Smile",
+  "Rain on Me",
+]
+
+links = [
+  { to = "madonna", type = "influence", proximity = 5, note = "The model for Gaga's provocative, reinvention-driven dance pop." },
+  { to = "katy-perry", type = "similar", proximity = 4, note = "Rival pop star of the same late-2000s wave." },
+  { to = "kesha", type = "similar", proximity = 4, note = "Electro-pop party hits from the same era and the same producers." },
+  { to = "britney-spears", type = "similar", proximity = 4, note = "Club-oriented mainstream dance pop." },
+  { to = "david-bowie", type = "influence", proximity = 4, note = "Glam theatricality and personas Gaga openly borrows from." },
+  { to = "queen", type = "influence", proximity = 3, note = "Her stage name comes from \"Radio Ga Ga\"." },
+]

@@ -6,8 +6,27 @@ begin = "1958"
 end = "2009"
 origin = "Gary"
 
-tags = ["us"]
+tags = ["pop", "dance-pop", "r-and-b", "funk", "us"]
 
 links = [
   { to = "janet-jackson", type = "family" },
+  { to = "prince", type = "similar", proximity = 5, note = "His great 1980s rival in funk-rooted pop stardom." },
+  { to = "stevie-wonder", type = "influence", proximity = 4, note = "A fellow Motown child star whose soul-pop deeply shaped Michael." },
+  { to = "james-brown", type = "influence", proximity = 4, note = "The model for his dancing and his funk grooves." },
+  { to = "justin-timberlake", type = "influence", proximity = 4, note = "Built his solo pop-R&B style on Michael's template." },
+  { to = "usher", type = "influence", proximity = 4, note = "A dancing R&B-pop star directly in Michael's lineage." },
+  { to = "bruno-mars", type = "influence", proximity = 4, note = "Retro funk-pop showmanship that comes straight from Off the Wall-era Michael." },
+]
+
+tops = [
+  "Billie Jean",
+  "Beat It",
+  "Thriller",
+  "Smooth Criminal",
+  "Don’t Stop ’til You Get Enough",
+  "Man in the Mirror",
+  "Black or White",
+  "Rock With You",
+  "The Way You Make Me Feel",
+  "Wanna Be Startin’ Somethin’",
 ]

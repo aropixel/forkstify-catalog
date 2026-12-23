@@ -6,8 +6,27 @@ begin = "1943"
 end = "1970"
 origin = "Port Arthur"
 
-tags = ["us"]
+tags = ["blues-rock", "psychedelic-rock", "soul", "acid-rock", "us"]
 
 links = [
   { to = "big-brother-and-the-holding-company", type = "member", note = "member (1966–1968)" },
+  { to = "jefferson-airplane", type = "scene", proximity = 4, note = "Leading band of the 1960s San Francisco psychedelic scene." },
+  { to = "grateful-dead", type = "scene", proximity = 3, note = "Same Haight-Ashbury scene and festival circuit." },
+  { to = "jimi-hendrix", type = "scene", proximity = 3, note = "Blues-based late-60s rock star who also died in 1970." },
+  { to = "big-mama-thornton", type = "influence", proximity = 4, note = "Joplin's signature song \"Ball and Chain\" was Thornton's." },
+  { to = "bessie-smith", type = "influence", proximity = 4, note = "Joplin's main blues idol." },
+  { to = "otis-redding", type = "influence", proximity = 4, note = "His raw soul singing shaped her phrasing." },
+]
+
+tops = [
+  "Me and Bobby McGee",
+  "Cry Baby",
+  "Mercedes Benz",
+  "Try (Just A Little Bit Harder)",
+  "Kozmic Blues",
+  "Get It While You Can",
+  "Down on Me",
+  "Move Over",
+  "Little Girl Blue",
+  "Half Moon",
 ]

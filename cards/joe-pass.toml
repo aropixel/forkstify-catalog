@@ -6,4 +6,27 @@ begin = "1929"
 end = "1994"
 origin = "New Brunswick"
 
-tags = ["us"]
+tags = ["jazz", "bebop", "bossa-nova", "us"]
+
+tops = [
+  "Night and Day",
+  "Stella by Starlight",
+  "How High the Moon",
+  "Cherokee",
+  "Here’s That Rainy Day",
+  "All the Things You Are",
+  "’Round Midnight",
+  "Have You Met Miss Jones?",
+  "Catch Me",
+  "For Django",
+]
+
+links = [
+  { to = "herb-ellis", type = "similar", proximity = 5, note = "Swing-bop jazz guitarist and frequent duo partner of Pass." },
+  { to = "barney-kessel", type = "similar", proximity = 5, note = "West Coast bebop guitarist with a close harmonic, chord-melody style." },
+  { to = "tal-farlow", type = "similar", proximity = 4, note = "Virtuoso bebop guitarist of the same generation." },
+  { to = "wes-montgomery", type = "similar", proximity = 4, note = "Defining post-war jazz guitarist, known for octaves and chord solos." },
+  { to = "kenny-burrell", type = "similar", proximity = 4, note = "Bluesy mainstream bebop guitarist." },
+  { to = "django-reinhardt", type = "influence", proximity = 4, note = "Key influence, honored by Pass on 'For Django'." },
+  { to = "jim-hall", type = "similar", proximity = 3, note = "Lyrical jazz guitarist, a master of standards and duo playing." },
+]

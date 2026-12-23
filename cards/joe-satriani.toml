@@ -5,8 +5,27 @@ spotify = "2yzxX2DI9LFK8VFTyW2zZ8"
 begin = "1956"
 origin = "Westbury"
 
-tags = ["us"]
+tags = ["instrumental-rock", "hard-rock", "heavy-metal", "us"]
 
 links = [
   { to = "deep-purple", type = "member", note = "member (1993–1994)" },
+  { to = "steve-vai", type = "similar", proximity = 5, note = "Fellow virtuoso of instrumental guitar rock and G3 partner." },
+  { to = "eric-johnson", type = "similar", proximity = 5, note = "Melodic instrumental guitar rock, part of the first G3 tour." },
+  { to = "paul-gilbert", type = "similar", proximity = 4, note = "Shred guitarist who plays melodic instrumental rock." },
+  { to = "yngwie-malmsteen", type = "similar", proximity = 3, note = "Prominent 1980s shred guitar virtuoso." },
+  { to = "jason-becker", type = "similar", proximity = 4, note = "Instrumental shred guitarist of the same late-1980s wave." },
+  { to = "jimi-hendrix", type = "influence", proximity = 4, note = "Satriani's main inspiration for taking up guitar." },
+]
+
+tops = [
+  "Surfing With the Alien",
+  "Satch Boogie",
+  "Always With Me, Always With You",
+  "Summer Song",
+  "Flying in a Blue Dream",
+  "Cryin’",
+  "Crushing Day",
+  "Ice 9",
+  "Big Bad Moon",
+  "The Extremist",
 ]

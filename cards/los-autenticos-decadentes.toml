@@ -4,4 +4,25 @@ mbid = "2d6d27d3-b18b-4436-b174-b155ca917ab6"
 spotify = "3HrbmsYpKjWH1lzhad7alj"
 begin = "1986"
 
-tags = ["ar", "80s"]
+tags = ["ska", "cumbia-argentina", "latin-rock", "murga", "ar", "80s"]
+
+tops = [
+  "La guitarra",
+  "Loco (tu forma de ser)",
+  "El murguero",
+  "Los piratas",
+  "Vení Raquel",
+  "Entregá el marrón",
+  "Corazón",
+  "Pendeviejo",
+  "Siga el baile",
+  "Amor",
+]
+
+links = [
+  { to = "los-fabulosos-cadillacs", type = "scene", proximity = 4, note = "A fellow Buenos Aires ska and Latin party band from the late 80s." },
+  { to = "kapanga", type = "similar", proximity = 4, note = "Festive Argentine mix of cuarteto, ska and rock." },
+  { to = "los-caligaris", type = "similar", proximity = 4, note = "Circus-like party rock that comes directly out of the Decadentes' style." },
+  { to = "bersuit-vergarabat", type = "similar", proximity = 3, note = "Argentine rock with murga and Latin dance rhythms." },
+  { to = "los-pericos", type = "scene", proximity = 3, note = "Shared the same late-80s Argentine scene and collaborated with them." },
+]

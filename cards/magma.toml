@@ -5,4 +5,26 @@ spotify = "5JeJHWfm2ZxNd09hrIf7Zb"
 begin = "1969"
 origin = "Paris"
 
-tags = ["fr", "60s"]
+tags = ["zeuhl", "progressive-rock", "avant-prog", "jazz-fusion", "fr", "60s"]
+
+tops = [
+  "Mekanïk Destruktïw Kommandöh",
+  "Köhntarkösz",
+  "De futura",
+  "Kobaïa",
+  "Da Zeuhl Ẁortz Mëkanïk",
+  "Hortz Fur Dëhn Stekëhn Ẁest",
+  "Mëkanïk Kömmandöh",
+  "Nebëhr Gudahtt",
+  "Üdü Wüdü",
+  "Kreühn Köhrmahn Iss Dëh Hündïn",
+]
+
+links = [
+  { to = "zao", type = "similar", proximity = 5, note = "French zeuhl band started by former Magma members." },
+  { to = "weidorje", type = "similar", proximity = 5, note = "Zeuhl offshoot named after a Magma piece." },
+  { to = "koenjihyakkei", type = "influence", proximity = 5, note = "Japanese zeuhl built directly on Magma's sound and made-up language." },
+  { to = "eskaton", type = "similar", proximity = 4, note = "Second-wave French zeuhl." },
+  { to = "univers-zero", type = "similar", proximity = 3, note = "Dark European avant-prog from the same era." },
+  { to = "ruins", type = "influence", proximity = 3, note = "Drum-and-bass zeuhl-rock duo that owes a lot to Magma." },
+]

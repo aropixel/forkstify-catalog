@@ -5,4 +5,26 @@ spotify = "6jJ0s89eD6GaHleKKya26X"
 begin = "1984"
 origin = "Santa Barbara"
 
-tags = ["us"]
+tags = ["dance-pop", "pop", "electropop", "pop-rock", "us"]
+
+tops = [
+  "Firework",
+  "Roar",
+  "Dark Horse",
+  "I Kissed a Girl",
+  "Hot n Cold",
+  "California Gurls",
+  "Teenage Dream",
+  "E.T.",
+  "Last Friday Night (T.G.I.F.)",
+  "The One That Got Away",
+]
+
+links = [
+  { to = "kesha", type = "similar", proximity = 5, note = "Same 2010s Dr. Luke/Max Martin dance-pop sound." },
+  { to = "lady-gaga", type = "similar", proximity = 4, note = "Rival late-2000s pop star with flamboyant dance-pop." },
+  { to = "taylor-swift", type = "similar", proximity = 4, note = "Major peer at the top of the 2010s pop charts." },
+  { to = "miley-cyrus", type = "similar", proximity = 4, note = "Same era of glossy, provocative American pop." },
+  { to = "rihanna", type = "similar", proximity = 3, note = "Shared producers and the same run of dance-pop hits." },
+  { to = "britney-spears", type = "influence", proximity = 3, note = "Max Martin's sound for Britney laid the groundwork for Perry's hits." },
+]

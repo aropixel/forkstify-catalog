@@ -4,4 +4,24 @@ mbid = "3ca4c7e4-9231-4209-a80b-68d6b4264f80"
 spotify = "5YdOZp94WgelKxaAlQ2j7y"
 begin = "1986"
 
-tags = ["fr", "80s"]
+tags = ["ska-punk", "comedy-rock", "punk-rock", "fr", "80s"]
+
+tops = [
+  "Les Vaches",
+  "La Boum à Cindy",
+  "Raoul et Alain",
+  "Comme un balai (in the Wind)",
+  "La Fée Dépovga",
+  "Les Femmes Panthères",
+  "Ramdam réclame",
+  "La 7ème compagnie en Jamaïque",
+  "Stewball",
+  "Body Building",
+]
+
+links = [
+  { to = "ludwig-von-88", type = "similar", proximity = 4, note = "Absurdist French punk with the same festive, joking spirit." },
+  { to = "les-fatals-picards", type = "similar", proximity = 4, note = "Comic French rock band from northern France with a similar humorous approach." },
+  { to = "les-wampas", type = "similar", proximity = 3, note = "Wild, comic French punk rock from the alternative scene." },
+  { to = "la-ruda-salska", type = "scene", proximity = 3, note = "Festive French ska-rock band from the same 1990s–2000s alternative circuit." },
+]

@@ -4,4 +4,25 @@ mbid = "fe50841b-f14b-4882-a4be-38a04f69374b"
 spotify = "7FnZWGw9lwOr7WzieTKEPR"
 begin = "1987"
 
-tags = ["ar", "80s"]
+tags = ["reggae", "ska", "latin-rock", "pop-rock", "ar", "80s"]
+
+tops = [
+  "Runaway",
+  "Waitin'",
+  "Pupilas lejanas",
+  "Párate y mira",
+  "Eu vi chegar",
+  "Jamaica reggae",
+  "Sin cadenas",
+  "El ritual de la banana",
+  "Complicado y aturdido",
+  "Mucha experiencia",
+]
+
+links = [
+  { to = "los-cafres", type = "similar", proximity = 4, note = "The other foundational Argentine reggae band of the late 80s." },
+  { to = "los-fabulosos-cadillacs", type = "scene", proximity = 3, note = "Came out of the same Buenos Aires ska and reggae wave." },
+  { to = "los-autenticos-decadentes", type = "scene", proximity = 3, note = "Peers in the same late-80s Argentine scene, with shared collaborations." },
+  { to = "bob-marley-and-the-wailers", type = "influence", proximity = 3, note = "Their main model; they cover Marley songs such as Iron Lion Zion and Natural Mystic." },
+  { to = "gondwana", type = "similar", proximity = 3, note = "Popular Spanish-language roots reggae from the Southern Cone." },
+]

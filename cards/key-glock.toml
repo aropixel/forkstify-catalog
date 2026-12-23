@@ -5,4 +5,25 @@ spotify = "0RESbWvOMyua0yuyVrztJ5"
 begin = "1997"
 origin = "Memphis"
 
-tags = ["us"]
+tags = ["memphis-rap", "trap", "southern-hip-hop", "gangsta-rap", "us"]
+
+tops = [
+  "Ambition for Cash",
+  "Mr. Glock",
+  "Dum & Dummer",
+  "Look at They Face",
+  "Gucci Sweatsuit",
+  "1997",
+  "Baby Joker",
+  "Something Bout Me",
+  "Proud",
+  "Russian Cream",
+]
+
+links = [
+  { to = "big-scarr", type = "scene", proximity = 4, note = "Memphis street rap of the same era and circle." },
+  { to = "moneybagg-yo", type = "scene", proximity = 4, note = "Leading Memphis trap rapper of the same generation." },
+  { to = "pooh-shiesty", type = "scene", proximity = 4, note = "Memphis trap with laid-back, menacing flows." },
+  { to = "gucci-mane", type = "influence", proximity = 3, note = "Southern trap template behind his punchline-heavy style." },
+  { to = "three-6-mafia", type = "influence", proximity = 3, note = "Foundational Memphis rap sound he draws on." },
+]

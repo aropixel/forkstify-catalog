@@ -5,4 +5,26 @@ spotify = "0EOkMBYWbDnVqwfHA4zq32"
 begin = "1949"
 origin = "Salford"
 
-tags = ["uk"]
+tags = ["punk-poetry", "spoken-word", "punk", "post-punk", "uk"]
+
+tops = [
+  "Evidently Chickentown",
+  "I Wanna Be Yours",
+  "Beasley Street",
+  "(I Married a) Monster From Outer Space",
+  "Twat",
+  "Health Fanatic",
+  "Gimmix",
+  "Salome Maloney",
+  "Post War Glamour Girl",
+  "Psycle Sluts, Parts 1 & 2",
+]
+
+links = [
+  { to = "attila-the-stockbroker", type = "similar", proximity = 5, note = "Another fast, funny British punk poet from the same years." },
+  { to = "patrik-fitzgerald", type = "similar", proximity = 4, note = "Another lone 'punk poet' who performed in front of punk crowds." },
+  { to = "linton-kwesi-johnson", type = "similar", proximity = 4, note = "Both are British performance poets who made records in the late 70s." },
+  { to = "joy-division", type = "scene", proximity = 3, note = "They shared Manchester stages and producer Martin Hannett." },
+  { to = "buzzcocks", type = "scene", proximity = 3, note = "Clarke regularly opened for them in late-70s Manchester punk." },
+  { to = "arctic-monkeys", type = "influence", proximity = 3, note = "They set his poem I Wanna Be Yours to music." },
+]

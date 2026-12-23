@@ -6,4 +6,26 @@ begin = "1992"
 end = "2018"
 origin = "Pittsburgh"
 
-tags = ["us"]
+tags = ["hip-hop", "alternative-hip-hop", "jazz-rap", "pop-rap", "us"]
+
+tops = [
+  "Self Care",
+  "Good News",
+  "Dang!",
+  "Small Worlds",
+  "Knock Knock",
+  "Weekend",
+  "Come Back to Earth",
+  "Blue World",
+  "Frick Park Market",
+  "2009",
+]
+
+links = [
+  { to = "earl-sweatshirt", type = "similar", proximity = 4, note = "A close friend who also made introspective, off-kilter rap." },
+  { to = "anderson-paak", type = "similar", proximity = 4, note = "A frequent collaborator in the same funk-soaked mix of rap and R&B." },
+  { to = "thundercat", type = "similar", proximity = 4, note = "Played bass with him and shares his jazzy, psychedelic soul sound." },
+  { to = "wiz-khalifa", type = "scene", proximity = 4, note = "Rose out of the same Pittsburgh rap scene at the same time." },
+  { to = "chance-the-rapper", type = "similar", proximity = 3, note = "Came up in the same mixtape era with warm, jazz-touched hip hop." },
+  { to = "schoolboy-q", type = "similar", proximity = 3, note = "A close friend and frequent collaborator from the same generation." },
+]

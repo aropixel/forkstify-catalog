@@ -5,4 +5,26 @@ spotify = "2VYQTNDsvvKN9wmU5W7xpj"
 begin = "1989"
 origin = "Fort Lauderdale"
 
-tags = ["us", "80s"]
+tags = ["industrial-metal", "industrial-rock", "alternative-metal", "gothic-rock", "us", "80s"]
+
+tops = [
+  "The Beautiful People",
+  "Sweet Dreams (Are Made of This)",
+  "The Dope Show",
+  "Tourniquet",
+  "mOBSCENE",
+  "Disposable Teens",
+  "Rock Is Dead",
+  "Coma White",
+  "Tainted Love",
+  "This Is the New Shit",
+]
+
+links = [
+  { to = "nine-inch-nails", type = "influence", proximity = 5, note = "The industrial rock template; Trent Reznor signed and produced the band." },
+  { to = "rob-zombie", type = "similar", proximity = 4, note = "Horror-themed, theatrical industrial metal from the same years." },
+  { to = "ministry", type = "similar", proximity = 4, note = "Pioneers of the pounding industrial metal sound." },
+  { to = "alice-cooper", type = "influence", proximity = 4, note = "The original shock-rock showman Manson grew out of." },
+  { to = "david-bowie", type = "influence", proximity = 3, note = "His glam rock shaped Mechanical Animals and its androgynous persona." },
+  { to = "rammstein", type = "similar", proximity = 3, note = "Provocative, theatrical industrial metal that was huge in the late 90s." },
+]

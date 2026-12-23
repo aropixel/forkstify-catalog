@@ -4,4 +4,23 @@ mbid = "9a8ce609-ea33-4cf3-b006-a76e08311653"
 spotify = "7s2JLzV0zW5mE7r58PdeHg"
 begin = "1998"
 
-tags = ["cz", "90s"]
+tags = ["pop-rock", "new-wave", "pop", "cz", "90s"]
+
+tops = [
+  "Snadné je žít",
+  "Malotraktorem",
+  "Slepic pírka",
+  "Hyjé!",
+  "Tančím",
+  "Člun",
+  "Budapešť",
+  "Žlutý dvojplošník",
+  "Vyhodili mě z kapely",
+  "Hej kámo!",
+]
+
+links = [
+  { to = "tata-bojs", type = "scene", proximity = 3, note = "Witty, playful Czech pop-rock from the same Prague scene." },
+  { to = "chinaski", type = "scene", proximity = 3, note = "Mainstream Czech pop-rock of the same period." },
+  { to = "wanastowi-vjecy", type = "scene", proximity = 3, note = "Czech rock with humorous lyrics, also fronted by actors and musicians from the same circles." },
+]

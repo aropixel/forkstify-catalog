@@ -6,4 +6,25 @@ begin = "1939"
 end = "2019"
 origin = "Soulac-sur-Mer"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "ye-ye", "folk-pop", "fr"]
+
+tops = [
+  "Viens sur la montagne",
+  "Les vendanges de l'amour",
+  "Ivan, Boris et moi",
+  "Mon amour, mon ami",
+  "Il a neigé sur Yesterday",
+  "Manchester et Liverpool",
+  "Marie douceur, Marie colère",
+  "Je voudrais tant que tu comprennes",
+  "Viens, viens",
+  "La bague au doigt",
+]
+
+links = [
+  { to = "francoise-hardy", type = "scene", proximity = 4, note = "A fellow 60s French singer with melancholy, folk-tinged songs." },
+  { to = "nana-mouskouri", type = "similar", proximity = 3, note = "Multilingual European folk-pop sung in a pure, clear voice." },
+  { to = "barbara", type = "scene", proximity = 3, note = "French chanson of the same era with a poetic, melancholy streak." },
+  { to = "sylvie-vartan", type = "scene", proximity = 3, note = "A French pop star of the same 60s yé-yé generation." },
+  { to = "joan-baez", type = "influence", proximity = 3, note = "American folk songs she adapted into French in the 60s." },
+]

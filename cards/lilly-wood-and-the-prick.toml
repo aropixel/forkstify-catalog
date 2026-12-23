@@ -5,4 +5,23 @@ spotify = "50OApTJurDusIo9dGTqSU4"
 begin = "2006"
 origin = "Paris"
 
-tags = ["fr", "2000s"]
+tags = ["indie-pop", "folk-pop", "indie-folk", "fr", "2000s"]
+
+tops = [
+  "Prayer in C",
+  "Middle of the Night",
+  "Down the Drain",
+  "This Is a Love Song",
+  "Where I Want to Be (California)",
+  "Let’s Not Pretend",
+  "I Love You",
+  "Long Way Back",
+]
+
+links = [
+  { to = "cocoon", type = "scene", proximity = 4, note = "French indie-folk act singing in English, active at the same time." },
+  { to = "the-d", type = "similar", proximity = 4, note = "Parisian duo with a female singer making English-language indie pop." },
+  { to = "pony-pony-run-run", type = "scene", proximity = 3, note = "Part of the same late-2000s wave of French bands singing in English." },
+  { to = "aaron", type = "scene", proximity = 3, note = "French duo making melancholic English-language pop in the same era." },
+  { to = "hyphen-hyphen", type = "scene", proximity = 3, note = "Later French indie-pop band singing in English, with a female lead." },
+]

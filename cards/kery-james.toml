@@ -5,4 +5,26 @@ spotify = "5ydAcIK2KdpBIbL0yGFJle"
 begin = "1977"
 origin = "Les Abymes"
 
-tags = ["fr"]
+tags = ["conscious-hip-hop", "political-hip-hop", "hip-hop", "hardcore-hip-hop", "fr"]
+
+tops = [
+  "Banlieusards",
+  "Lettre à la République",
+  "Le Retour du rap français",
+  "Musique nègre",
+  "Y'a pas d'couleur",
+  "Si c'était à refaire",
+  "28 décembre 1977",
+  "Le MC",
+  "Dernier MC",
+  "Des terres d'Afrique",
+]
+
+links = [
+  { to = "medine", type = "similar", proximity = 5, note = "Committed, politically engaged French rap with Muslim spirituality and social critique." },
+  { to = "youssoupha", type = "similar", proximity = 4, note = "Lyric-driven conscious French rap with a focus on identity and racism." },
+  { to = "rohff", type = "scene", proximity = 4, note = "Fellow Val-de-Marne rapper from the Mafia K'1 Fry circle." },
+  { to = "oxmo-puccino", type = "scene", proximity = 3, note = "Leading 1990s French rap lyricist of the same generation." },
+  { to = "arsenik", type = "scene", proximity = 3, note = "Hardcore Île-de-France rap from the late-1990s golden age." },
+  { to = "iam", type = "similar", proximity = 3, note = "Pioneers of thoughtful, socially aware French rap." },
+]

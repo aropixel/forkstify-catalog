@@ -5,4 +5,25 @@ spotify = "0hxQtmgWiPtEsDPeIuKxXq"
 begin = "1948"
 origin = "Carthage"
 
-tags = []
+tags = ["horror-synth", "electronic", "synthwave", "minimal-synth"]
+
+tops = [
+  "Halloween Theme",
+  "Assault on Precinct 13",
+  "Escape from New York",
+  "The Fog",
+  "Prince of Darkness",
+  "They Live",
+  "Christine",
+  "Porkchop Express (Big Trouble in Little China)",
+  "In the Mouth of Madness",
+  "Laurie’s Theme",
+]
+
+links = [
+  { to = "goblin", type = "similar", proximity = 5, note = "Goblin made the defining Italian horror scores of the same era, built on synths and pulsing rhythms." },
+  { to = "fabio-frizzi", type = "similar", proximity = 4, note = "He wrote synth-heavy horror scores for Lucio Fulci in the same period." },
+  { to = "tangerine-dream", type = "similar", proximity = 4, note = "Both are pioneers of the sequenced-synth film score." },
+  { to = "perturbator", type = "influence", proximity = 4, note = "His darksynth draws directly on Carpenter's scores." },
+  { to = "carpenter-brut", type = "influence", proximity = 4, note = "This synthwave act's name and sound are both a nod to Carpenter." },
+]

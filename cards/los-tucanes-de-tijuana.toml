@@ -3,4 +3,24 @@ name = "Los Tucanes de Tijuana"
 mbid = "f1802d84-5885-4cc0-81c6-c4823510ebf4"
 spotify = "014WIDx7H4BRCHB1faiisK"
 
-tags = []
+tags = ["norteno", "narcocorrido", "corrido", "regional-mexicano"]
+
+tops = [
+  "La chona",
+  "Mis tres animales",
+  "Secuestro de amor",
+  "El tucanazo",
+  "Clave privada",
+  "El centenario",
+  "Vicente Zambada",
+  "Espejeando",
+  "El Árbol",
+  "Mis Tres Viejas",
+]
+
+links = [
+  { to = "los-tigres-del-norte", type = "similar", proximity = 5, note = "The other giant of norteño corridos, with the same accordion-driven sound." },
+  { to = "los-huracanes-del-norte", type = "similar", proximity = 4, note = "A norteño group that plays corridos and party songs in the same vein." },
+  { to = "chalino-sanchez", type = "influence", proximity = 3, note = "Shaped the narcocorrido style that the Tucanes took mainstream." },
+  { to = "los-rieleros-del-norte", type = "similar", proximity = 3, note = "A norteño group that plays the same corrido and cumbia repertoire." },
+]

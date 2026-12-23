@@ -5,4 +5,24 @@ spotify = "47BNWfpngeFHYvBlPPyraM"
 begin = "1980"
 origin = "Tessenderlo"
 
-tags = ["be"]
+tags = ["eurodance", "dance-pop", "europop", "be"]
+
+tops = [
+  "Désenchantée",
+  "Libertine (radio edit)",
+  "Mon cœur résiste encore (radio edit)",
+  "Ella elle l'a",
+  "Voyage Voyage",
+  "Je t'adore",
+  "The Promise You Made",
+  "Scream for More",
+  "Alive",
+  "L.I.L.Y.",
+]
+
+links = [
+  { to = "mylene-farmer", type = "influence", proximity = 4, note = "Ryan's breakthrough hits were dance covers of Farmer songs." },
+  { to = "lasgo", type = "scene", proximity = 4, note = "Belgian eurodance act of the same early-2000s wave." },
+  { to = "sylver", type = "scene", proximity = 4, note = "Belgian trance-pop with a female singer, same era and market." },
+  { to = "ian-van-dahl", type = "scene", proximity = 3, note = "Belgian vocal dance-pop of the same period." },
+]

@@ -5,4 +5,26 @@ spotify = "0hgREqn4NXCCE7QCqLrHjB"
 begin = "1967"
 origin = "New Haven"
 
-tags = ["us"]
+tags = ["indie-rock", "alternative-rock", "lo-fi", "indie-pop", "us"]
+
+tops = [
+  "Fuck and Run",
+  "Never Said",
+  "Divorce Song",
+  "Supernova",
+  "Why Can’t I?",
+  "Polyester Bride",
+  "6′1″",
+  "Stratford-on-Guy",
+  "Help Me Mary",
+  "Extraordinary",
+]
+
+links = [
+  { to = "pj-harvey", type = "similar", proximity = 4, note = "Frank, confrontational female-fronted alternative rock of the early 1990s." },
+  { to = "juliana-hatfield", type = "similar", proximity = 4, note = "1990s indie singer-songwriter with candid guitar pop." },
+  { to = "the-breeders", type = "similar", proximity = 3, note = "Lo-fi-tinged 1990s alt-rock of the same moment." },
+  { to = "urge-overkill", type = "scene", proximity = 3, note = "Part of the early-1990s Chicago \"Guyville\" indie scene." },
+  { to = "veruca-salt", type = "scene", proximity = 3, note = "Chicago alt-rock contemporaries." },
+  { to = "the-rolling-stones", type = "influence", proximity = 3, note = "Exile in Guyville was built as a song-by-song reply to Exile on Main St." },
+]
