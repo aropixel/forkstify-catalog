@@ -6,8 +6,27 @@ begin = "1961"
 end = "1977"
 origin = "Detroit"
 
-tags = ["us", "60s"]
+tags = ["motown", "soul", "pop-soul", "r-and-b", "us", "60s"]
 
 links = [
   { to = "diana-ross", type = "member", note = "member (…–1967)" },
+  { to = "martha-and-the-vandellas", type = "scene", proximity = 5, note = "Motown girl group of the same years, also written for by Holland-Dozier-Holland." },
+  { to = "the-marvelettes", type = "scene", proximity = 5, note = "Motown's first big girl group and the Supremes' direct label rivals." },
+  { to = "the-temptations", type = "scene", proximity = 4, note = "Motown labelmates who made joint albums and TV specials with them." },
+  { to = "four-tops", type = "scene", proximity = 4, note = "Motown vocal group with the same Holland-Dozier-Holland hit sound." },
+  { to = "the-ronettes", type = "similar", proximity = 4, note = "A defining 1960s American girl group." },
+  { to = "the-shirelles", type = "similar", proximity = 4, note = "Early-60s girl-group pioneers who opened the way for the Supremes." },
+]
+
+tops = [
+  "Where Did Our Love Go",
+  "Baby Love",
+  "Stop! In the Name of Love",
+  "You Can’t Hurry Love",
+  "You Keep Me Hangin’ On",
+  "Come See About Me",
+  "Reflections",
+  "Love Child",
+  "Someday We’ll Be Together",
+  "I Hear a Symphony",
 ]

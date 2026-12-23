@@ -5,4 +5,26 @@ spotify = "3RwQ26hR2tJtA8F9p2n7jG"
 begin = "1960"
 origin = "Detroit"
 
-tags = ["us", "60s"]
+tags = ["motown", "soul", "psychedelic-soul", "r-and-b", "us", "60s"]
+
+tops = [
+  "My Girl",
+  "Ain’t Too Proud To Beg",
+  "Papa Was a Rollin’ Stone",
+  "Just My Imagination (Running Away with Me)",
+  "The Way You Do the Things You Do",
+  "Get Ready",
+  "(I Know) I’m Losing You",
+  "I Can't Get Next to You",
+  "Ball of Confusion (That’s What the World Is Today)",
+  "Cloud Nine",
+]
+
+links = [
+  { to = "four-tops", type = "scene", proximity = 5, note = "The other great Motown male vocal group of the 60s." },
+  { to = "the-miracles", type = "scene", proximity = 5, note = "Smokey Robinson's Motown group; Smokey wrote the Temptations' early hits." },
+  { to = "the-supremes", type = "scene", proximity = 4, note = "Motown labelmates they made joint albums and TV specials with." },
+  { to = "marvin-gaye", type = "scene", proximity = 4, note = "Motown labelmate; both recorded \"I Heard It Through the Grapevine\" with Norman Whitfield." },
+  { to = "sly-and-the-family-stone", type = "influence", proximity = 4, note = "Inspired the psychedelic soul turn of Cloud Nine and Psychedelic Shack." },
+  { to = "the-spinners", type = "similar", proximity = 3, note = "Detroit soul vocal group with close harmonies and a smooth sound." },
+]
