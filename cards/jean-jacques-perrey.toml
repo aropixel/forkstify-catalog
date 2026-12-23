@@ -6,4 +6,25 @@ begin = "1929"
 end = "2016"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["space-age-pop", "moogsploitation", "electronic", "exotica", "fr"]
+
+tops = [
+  "E.V.A.",
+  "The Elephant Never Forgets",
+  "Soul City",
+  "Passport to the Future",
+  "Moog Indigo",
+  "Gossipo Perpetuo",
+  "The Little Girl From Mars",
+  "Flight of the Bumblebee",
+  "Chicken on the Rocks",
+  "Mister James Bond",
+]
+
+links = [
+  { to = "dick-hyman", type = "similar", proximity = 4, note = "Made playful novelty Moog albums at the same time, like The Minotaur." },
+  { to = "hot-butter", type = "similar", proximity = 4, note = "Had a Moog pop novelty hit with Popcorn, written by Perrey's partner Kingsley." },
+  { to = "raymond-scott", type = "influence", proximity = 4, note = "A pioneer of whimsical electronic pop who shaped the same aesthetic." },
+  { to = "bruce-haack", type = "similar", proximity = 3, note = "Homemade electronic pop and children's records of the same era." },
+  { to = "tom-dissevelt", type = "similar", proximity = 3, note = "Early space-age electronic pop pioneer." },
+]
