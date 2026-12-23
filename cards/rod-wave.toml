@@ -5,4 +5,26 @@ spotify = "45TgXXqMDdF8BkjA83OM7z"
 begin = "1999"
 origin = "St. Petersburg"
 
-tags = ["us"]
+tags = ["trap-soul", "southern-hip-hop", "trap", "us"]
+
+tops = [
+  "Heart on Ice",
+  "Rags2Riches",
+  "Tombstone",
+  "Street Runner",
+  "Cold December",
+  "Great Gatsby",
+  "Through The Wire",
+  "Fight the Feeling",
+  "Call Your Friends",
+  "Already Won",
+]
+
+links = [
+  { to = "nocap", type = "similar", proximity = 5, note = "The same kind of pained, melodic Southern street soul." },
+  { to = "kevin-gates", type = "influence", proximity = 4, note = "A forerunner of emotional, sung Southern rap." },
+  { to = "toosii", type = "similar", proximity = 4, note = "Melodic rap about heartbreak and the streets." },
+  { to = "polo-g", type = "similar", proximity = 4, note = "Rap about pain over piano-driven melodic trap." },
+  { to = "lil-durk", type = "similar", proximity = 3, note = "Sung street rap; he features on Already Won." },
+  { to = "youngboy-never-broke-again", type = "similar", proximity = 3, note = "Emotional melodic trap with a huge, devoted fanbase." },
+]

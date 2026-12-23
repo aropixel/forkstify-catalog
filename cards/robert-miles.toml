@@ -6,4 +6,25 @@ begin = "1969"
 end = "2017"
 origin = "Fleurier"
 
-tags = ["it"]
+tags = ["dream-trance", "trance", "ambient", "progressive-house", "it"]
+
+tops = [
+  "Children",
+  "Fable",
+  "One and One",
+  "Freedom",
+  "Everyday Life",
+  "Full Moon",
+  "Paths",
+  "Red Zone",
+  "In My Dreams",
+  "Maresias",
+]
+
+links = [
+  { to = "bbe", type = "similar", proximity = 4, note = "A mid-90s dream-trance hit act with the same piano-led sound." },
+  { to = "zhi-vago", type = "similar", proximity = 4, note = "Italian dream house from the same mid-90s wave." },
+  { to = "nylon-moon", type = "similar", proximity = 4, note = "Italian dream-trance instrumentals of the same era." },
+  { to = "gigi-d-agostino", type = "scene", proximity = 3, note = "A melodic Italian club producer from the same scene and era." },
+  { to = "joe-t-vannelli", type = "scene", proximity = 3, note = "An Italian club producer who remixed Miles's singles." },
+]
