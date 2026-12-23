@@ -5,4 +5,24 @@ spotify = "1ZWDySC1tbFgkDexxJAM4C"
 begin = "1997"
 origin = "Lyon"
 
-tags = ["fr", "90s"]
+tags = ["dub", "novo-dub", "electronic", "dubstep", "fr", "90s"]
+
+tops = [
+  "Rajaskank",
+  "Bass Température",
+  "Wicked Tune",
+  "Mevlana In Dub",
+  "Dirty Urban Beat",
+  "Spank",
+  "A Fistful of Yen",
+  "Raag Step",
+]
+
+links = [
+  { to = "zenzile", type = "similar", proximity = 5, note = "French live dub band of the same generation, and partner in the joint Zentone project." },
+  { to = "brain-damage", type = "similar", proximity = 4, note = "French electro-dub act that moves between dub and bass music." },
+  { to = "kaly-live-dub", type = "scene", proximity = 4, note = "Lyon live dub band from the same scene and era." },
+  { to = "improvisators-dub", type = "similar", proximity = 4, note = "French dub band, partner in the joint Highvisators project." },
+  { to = "ez3kiel", type = "similar", proximity = 3, note = "French dub-rooted instrumental act with cinematic electronic textures." },
+  { to = "zion-train", type = "influence", proximity = 3, note = "UK dub pioneers who shaped the new-roots/electro dub sound and remixed High Tone." },
+]
