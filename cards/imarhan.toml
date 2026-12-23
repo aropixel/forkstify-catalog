@@ -5,4 +5,23 @@ spotify = "1KQ1687z0hWSabx0YswG54"
 begin = "2006"
 origin = "Tamanrasset"
 
-tags = ["dz", "2000s"]
+tags = ["desert-blues", "dz", "2000s"]
+
+tops = [
+  "Tahabort",
+  "Azzaman",
+  "Ehad Wa Dagh",
+  "Tumast",
+  "Imarhan",
+  "Taghadart",
+  "Temet",
+  "Alwa",
+]
+
+links = [
+  { to = "tinariwen", type = "influence", proximity = 5, note = "The pioneers of Tuareg guitar music and Imarhan’s direct mentors." },
+  { to = "tamikrest", type = "similar", proximity = 4, note = "A younger generation of Tuareg desert rock." },
+  { to = "bombino", type = "similar", proximity = 4, note = "Tuareg guitar blues with rock energy." },
+  { to = "mdou-moctar", type = "similar", proximity = 4, note = "Modern psychedelic Tuareg guitar music." },
+  { to = "terakaft", type = "similar", proximity = 3, note = "Tuareg desert blues tied to the Tinariwen family." },
+]

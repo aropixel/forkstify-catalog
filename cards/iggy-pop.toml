@@ -5,8 +5,27 @@ spotify = "33EUXrFKGjpUSGacqEHhU4"
 begin = "1947"
 origin = "Muskegon"
 
-tags = ["us"]
+tags = ["punk-rock", "proto-punk", "art-rock", "garage-rock", "us"]
 
 links = [
   { to = "the-stooges", type = "member", note = "member (1967–1970)" },
+  { to = "david-bowie", type = "influence", proximity = 5, note = "Produced and co-wrote The Idiot and Lust for Life, shaping his Berlin-era sound." },
+  { to = "lou-reed", type = "similar", proximity = 4, note = "A fellow proto-punk icon, raw and literate." },
+  { to = "mc5", type = "scene", proximity = 4, note = "Detroit-area proto-punk peers of the late 60s." },
+  { to = "ramones", type = "influence", proximity = 4, note = "Punk built directly on the Stooges’ primal rock." },
+  { to = "sex-pistols", type = "influence", proximity = 4, note = "British punk that drew heavily on Iggy’s attitude and songs." },
+  { to = "new-york-dolls", type = "similar", proximity = 3, note = "Proto-punk with a trashy, glammy rock and roll edge." },
+]
+
+tops = [
+  "Lust for Life",
+  "The Passenger",
+  "China Girl",
+  "Nightclubbing",
+  "Real Wild Child (Wild One)",
+  "Candy",
+  "Sister Midnight",
+  "Funtime",
+  "Five Foot One",
+  "Gardenia",
 ]

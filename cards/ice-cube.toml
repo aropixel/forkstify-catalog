@@ -5,8 +5,26 @@ spotify = "3Mcii5XWf6E0lrY3Uky4cA"
 begin = "1969"
 origin = "Crenshaw"
 
-tags = ["us"]
+tags = ["gangsta-rap", "west-coast-hip-hop", "hardcore-hip-hop", "g-funk", "us"]
 
 links = [
   { to = "n-w-a", type = "member", note = "member (1986–1989)" },
+  { to = "dr-dre", type = "scene", proximity = 5, note = "His N.W.A bandmate and the architect of West Coast gangsta rap." },
+  { to = "eazy-e", type = "scene", proximity = 4, note = "Compton gangsta rap from the same N.W.A era." },
+  { to = "mc-ren", type = "scene", proximity = 4, note = "His N.W.A bandmate, who also went on to hardcore solo albums." },
+  { to = "snoop-dogg", type = "similar", proximity = 4, note = "A leading West Coast gangsta/G-funk rapper of the 90s." },
+  { to = "2pac", type = "similar", proximity = 4, note = "Politically charged West Coast gangsta rap." },
+  { to = "public-enemy", type = "influence", proximity = 4, note = "Their Bomb Squad produced AmeriKKKa’s Most Wanted and shaped its political edge." },
+]
+
+tops = [
+  "It Was a Good Day",
+  "Check Yo Self",
+  "AmeriKKKa’s Most Wanted",
+  "Steady Mobbin'",
+  "Wicked",
+  "You Can Do It",
+  "Bop Gun (One Nation)",
+  "The Nigga Ya Love to Hate",
+  "You Know How We Do It",
 ]

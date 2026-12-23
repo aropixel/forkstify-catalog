@@ -5,4 +5,26 @@ spotify = "53XhwfbYqKCa1cC15pYq2q"
 begin = "2008"
 origin = "Las Vegas"
 
-tags = ["us", "2000s"]
+tags = ["pop-rock", "alternative-rock", "electropop", "arena-rock", "us", "2000s"]
+
+tops = [
+  "Radioactive",
+  "Demons",
+  "Believer",
+  "Thunder",
+  "It’s Time",
+  "Bones",
+  "Enemy (from the series Arcane League of Legends)",
+  "Whatever It Takes",
+  "Bad Liar",
+  "On Top of the World",
+]
+
+links = [
+  { to = "onerepublic", type = "similar", proximity = 4, note = "Big-chorus pop rock built for radio." },
+  { to = "x-ambassadors", type = "similar", proximity = 4, note = "Stomping, anthemic alt-pop rock." },
+  { to = "twenty-one-pilots", type = "similar", proximity = 4, note = "Genre-blending alternative pop from the same era." },
+  { to = "bastille", type = "similar", proximity = 4, note = "Anthemic indie pop with heavy percussion." },
+  { to = "the-killers", type = "scene", proximity = 3, note = "The other big Las Vegas arena-rock band." },
+  { to = "fall-out-boy", type = "similar", proximity = 3, note = "Arena-sized pop rock with electronic production." },
+]
