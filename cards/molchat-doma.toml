@@ -5,4 +5,24 @@ spotify = "1nVq0hKIVReeaiB3xJgKf0"
 begin = "2017"
 origin = "Minsk"
 
-tags = ["by", "2010s"]
+tags = ["post-punk", "coldwave", "synth-pop", "dark-wave", "by", "2010s"]
+
+tops = [
+  "Sudno (Boris Ryzhy)",
+  "Kletka",
+  "Tancevat",
+  "Volny",
+  "Toska",
+  "Коммерсанты",
+  "Звезды",
+  "Дискотека / Discoteque",
+  "Белая полоса / Belaya polosa",
+  "Сон / Son",
+]
+
+links = [
+  { to = "ploho", type = "similar", proximity = 5, note = "Russian-language post-punk in the same gloomy wave of the late 2010s." },
+  { to = "she-past-away", type = "similar", proximity = 4, note = "Cold, drum-machine darkwave sung in a language other than English." },
+  { to = "lebanon-hanover", type = "similar", proximity = 4, note = "Bleak, minimal coldwave from the same underground revival." },
+  { to = "motorama", type = "similar", proximity = 3, note = "Russian post-punk with a melancholic, jangly coldwave sound." },
+]

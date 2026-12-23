@@ -6,4 +6,23 @@ begin = "1998"
 end = "2002"
 origin = "Paris"
 
-tags = ["fr", "90s"]
+tags = ["french-house", "house", "dance-pop", "fr", "90s"]
+
+tops = [
+  "Lady (Hear Me Tonight)",
+  "Chillin'",
+  "What I Mean",
+  "No More Tears",
+  "On Fire",
+  "Too Good to Be True",
+  "Peace of Mind",
+]
+
+links = [
+  { to = "stardust", type = "similar", proximity = 5, note = "Another one-hit French filter-house anthem from the same years, built on a disco loop." },
+  { to = "alan-braxe", type = "scene", proximity = 4, note = "A leading producer of the Paris filter-house sound of the late 1990s." },
+  { to = "daft-punk", type = "influence", proximity = 4, note = "Set the template for the disco-sampling French touch that Modjo followed." },
+  { to = "cassius", type = "scene", proximity = 4, note = "A peer in the French touch wave around 2000." },
+  { to = "spiller", type = "similar", proximity = 4, note = "Groovejet, from the same year, is a vocal disco-house hit just like Lady." },
+  { to = "bob-sinclar", type = "scene", proximity = 3, note = "Made funky disco house in Paris during the same era." },
+]
