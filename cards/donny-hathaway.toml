@@ -6,4 +6,25 @@ begin = "1945"
 end = "1979"
 origin = "Chicago"
 
-tags = ["us"]
+tags = ["soul", "progressive-soul", "r-and-b", "gospel", "us"]
+
+tops = [
+  "A Song for You",
+  "This Christmas",
+  "The Ghetto",
+  "Where Is the Love",
+  "The Closer I Get to You",
+  "Someday We'll All Be Free",
+  "I Love You More Than You'll Ever Know",
+  "Little Ghetto Boy",
+  "You've Got a Friend",
+  "Back Together Again",
+]
+
+links = [
+  { to = "stevie-wonder", type = "similar", proximity = 4, note = "Ambitious, keyboard-led early-1970s soul with a social conscience." },
+  { to = "marvin-gaye", type = "similar", proximity = 4, note = "Socially aware, gospel-tinged progressive soul from the same era." },
+  { to = "curtis-mayfield", type = "scene", proximity = 4, note = "Chicago soul with a social message; Hathaway worked at Mayfield's Curtom label." },
+  { to = "leroy-hutson", type = "scene", proximity = 3, note = "Hathaway's Howard University roommate and fellow writer of lush Chicago soul." },
+  { to = "bill-withers", type = "similar", proximity = 3, note = "Warm, gospel-rooted 1970s soul by a singer-songwriter." },
+]
