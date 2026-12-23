@@ -5,4 +5,25 @@ spotify = "45yEuthJ9yq1rNXAOpBnqM"
 begin = "2012"
 origin = "Paris"
 
-tags = ["fr", "2010s"]
+tags = ["nu-disco", "electropop", "downtempo", "indietronica", "fr", "2010s"]
+
+tops = [
+  "Canopée",
+  "Nanä",
+  "Dorothy",
+  "Ani Kuni",
+  "Feel Good",
+  "Cœur croisé",
+  "Plage isolée (Soleil levant)",
+  "Pays imaginaire",
+  "Attrape‐rêve",
+  "Gengis",
+]
+
+links = [
+  { to = "l-imperatrice", type = "similar", proximity = 5, note = "Parisian band making dreamy, disco-tinged French pop in the same years." },
+  { to = "bon-entendeur", type = "similar", proximity = 4, note = "French trio making sunny, nostalgic electronic pop with samples." },
+  { to = "kid-francescoli", type = "similar", proximity = 4, note = "Romantic French electropop with a soft downtempo sound." },
+  { to = "myd", type = "scene", proximity = 3, note = "Parisian house producer of the same scene; made the 10th-anniversary version of Dorothy." },
+  { to = "parcels", type = "similar", proximity = 3, note = "Smooth nu-disco grooves aimed at the same festival audience." },
+]

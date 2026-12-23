@@ -5,4 +5,22 @@ spotify = "6RXZaVIbZfdngXJOSGrVH3"
 begin = "2003"
 origin = "Angers"
 
-tags = ["fr", "2000s"]
+tags = ["indie-pop", "electropop", "synth-pop", "indietronica", "fr", "2000s"]
+
+tops = [
+  "Hey You",
+  "Walking on a Line",
+  "Show Me Show Me",
+  "Just a Song",
+  "Out of Control",
+  "First Date Mullet",
+  "Cherry Love Brazil",
+  "1997 (She Said It’s Alright)",
+]
+
+links = [
+  { to = "naive-new-beaters", type = "scene", proximity = 4, note = "French bands singing catchy English-language electro-pop in the late 2000s." },
+  { to = "phoenix", type = "similar", proximity = 4, note = "French band with polished, hook-driven indie pop in English." },
+  { to = "two-door-cinema-club", type = "similar", proximity = 3, note = "Danceable, bright indie pop of the same moment." },
+  { to = "the-shoes", type = "scene", proximity = 3, note = "Indie-electro scene of late-2000s French bands outside Paris." },
+]
