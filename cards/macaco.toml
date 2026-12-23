@@ -5,4 +5,25 @@ spotify = "7mUBMaZW1MXGswaneb0JTT"
 begin = "1997"
 origin = "Barcelona"
 
-tags = ["es", "90s"]
+tags = ["rumba-catalana", "world-fusion", "reggae", "latin", "es", "90s"]
+
+tops = [
+  "Moving",
+  "Con la mano levantá",
+  "Seguiremos",
+  "Mama tierra",
+  "Somos luz",
+  "Tengo",
+  "Coincidir",
+  "Hijos de un mismo dios",
+  "Una sola voz",
+  "Love Is the Only Way",
+]
+
+links = [
+  { to = "manu-chao", type = "similar", proximity = 5, note = "The same Barcelona-based mix of rumba, reggae and multilingual songs." },
+  { to = "ojos-de-brujo", type = "scene", proximity = 4, note = "Barcelona fusion band that blends rumba and hip hop, and the band Dani Carbonell came from." },
+  { to = "muchachito-bombo-infierno", type = "scene", proximity = 4, note = "Part of the same Barcelona rumba-fusion scene." },
+  { to = "amparanoia", type = "similar", proximity = 3, note = "Spanish mestizo music with the same mix of rumba, reggae and Latin sounds." },
+  { to = "jarabe-de-palo", type = "similar", proximity = 3, note = "Catalan pop-rock with a strong Latin and rumba feel." },
+]

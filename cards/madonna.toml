@@ -5,4 +5,26 @@ spotify = "6tbjWDEIzxoDsBA1FuhfPW"
 begin = "1958"
 origin = "Bay City"
 
-tags = ["us"]
+tags = ["dance-pop", "pop", "synth-pop", "electropop", "us"]
+
+tops = [
+  "Like a Prayer",
+  "Vogue",
+  "Like a Virgin",
+  "Material Girl",
+  "La Isla Bonita",
+  "Into the Groove",
+  "Holiday",
+  "Papa Don’t Preach",
+  "Frozen",
+  "Music",
+]
+
+links = [
+  { to = "kylie-minogue", type = "similar", proximity = 4, note = "A long-running dance-pop icon who keeps changing her look and sound." },
+  { to = "janet-jackson", type = "similar", proximity = 4, note = "A fellow 1980s and 1990s dance-pop superstar." },
+  { to = "cyndi-lauper", type = "scene", proximity = 4, note = "Her main pop rival in the mid-1980s MTV era." },
+  { to = "lady-gaga", type = "influence", proximity = 4, note = "Openly shaped by Madonna's provocative dance-pop." },
+  { to = "britney-spears", type = "influence", proximity = 3, note = "A later pop star who follows directly in her footsteps." },
+  { to = "prince", type = "scene", proximity = 3, note = "A Midwestern 1980s pop-funk star and a collaborator." },
+]

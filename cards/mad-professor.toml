@@ -5,4 +5,24 @@ spotify = "3hbnUwHvxyFxeJ9veCzOE7"
 begin = "1955"
 origin = "Georgetown"
 
-tags = ["uk"]
+tags = ["dub", "lovers-rock", "roots-reggae", "ambient-dub", "uk"]
+
+tops = [
+  "Black Liberation Dub",
+  "Kunte Kinte - The African Warrior",
+  "Beyond the Realms Of Dub",
+  "Schizophrenic Dub",
+  "Asylum Of Dub",
+  "Super Ape in a Good Shape",
+  "Mystic Warrior Dub",
+  "Checkpoint Charlie",
+]
+
+links = [
+  { to = "scientist", type = "similar", proximity = 5, note = "A fellow second-generation dub mixing wizard with the same sci-fi spirit." },
+  { to = "adrian-sherwood", type = "scene", proximity = 4, note = "Another studio-based dub producer from the same London scene and era." },
+  { to = "lee-scratch-perry", type = "influence", proximity = 4, note = "A pioneer he looked up to, and a regular collaborator later on." },
+  { to = "king-tubby", type = "influence", proximity = 4, note = "Invented the dub mixing techniques he built on." },
+  { to = "jah-shaka", type = "scene", proximity = 4, note = "A London sound-system dub pioneer and a direct collaborator." },
+  { to = "dennis-bovell", type = "scene", proximity = 4, note = "A British producer who shaped both dub and lovers rock, like him." },
+]
