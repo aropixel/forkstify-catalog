@@ -5,8 +5,26 @@ spotify = "3JxCEqL9zjKnDJgUhRuRJD"
 begin = "1964"
 origin = "Stockholm"
 
-tags = ["se"]
+tags = ["pop-rap", "trip-hop", "dance-pop", "alternative-r-and-b", "se"]
 
 links = [
   { to = "the-slits", type = "member", note = "member (…–…)" },
+  { to = "massive-attack", type = "scene", proximity = 4, note = "Bristol collective close to her circle. 3D co-wrote 'Manchild'." },
+  { to = "soul-ii-soul", type = "scene", proximity = 4, note = "Late-80s London mix of club music, hip hop and soul." },
+  { to = "tricky", type = "similar", proximity = 4, note = "Dark, genre-blurring trip hop with rap and soul." },
+  { to = "bjork", type = "similar", proximity = 3, note = "Adventurous female pop artist moving between club and avant-garde music." },
+  { to = "robyn", type = "influence", proximity = 3, note = "Swedish pop artist who has named Cherry as an inspiration." },
+]
+
+tops = [
+  "Buffalo Stance",
+  "Manchild",
+  "7 Seconds",
+  "Woman",
+  "Kisses on the Wind",
+  "Heart",
+  "I’ve Got You Under My Skin (7″ version)",
+  "Buddy X",
+  "Kootchi",
+  "Everything",
 ]

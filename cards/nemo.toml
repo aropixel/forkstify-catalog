@@ -5,4 +5,21 @@ spotify = "1KbDYbNErlTGfWPENELJgM"
 begin = "1999"
 origin = "Biel/Bienne"
 
-tags = ["ch"]
+tags = ["pop", "electropop", "hip-hop", "hyperpop", "ch"]
+
+tops = [
+  "The Code",
+  "Himalaya",
+  "Du",
+  "Ke Bock",
+  "Eurostar",
+  "HAILEY",
+  "Dance With Me",
+  "Casanova",
+  "Unexplainable",
+  "Crush uf di",
+]
+
+links = [
+  { to = "lo-and-leduc", type = "scene", proximity = 3, note = "Swiss pop act from the same Bern-region dialect-pop scene." },
+]
