@@ -6,4 +6,25 @@ begin = "2001"
 end = "2007"
 origin = "Los Angeles"
 
-tags = ["us", "2000s"]
+tags = ["alternative-rock", "hard-rock", "post-grunge", "alternative-metal", "us", "2000s"]
+
+tops = [
+  "Like a Stone",
+  "Cochise",
+  "Show Me How to Live",
+  "Be Yourself",
+  "Doesn’t Remind Me",
+  "I Am the Highway",
+  "Original Fire",
+  "Your Time Has Come",
+  "Revelations",
+  "Set It Off",
+]
+
+links = [
+  { to = "velvet-revolver", type = "similar", proximity = 4, note = "Another 2000s supergroup that combined members of famous hard rock bands." },
+  { to = "alice-in-chains", type = "similar", proximity = 4, note = "Heavy, melodic rock from the same grunge lineage as Cornell." },
+  { to = "stone-temple-pilots", type = "similar", proximity = 3, note = "Riff-driven 1990s hard rock with a strong lead singer." },
+  { to = "led-zeppelin", type = "influence", proximity = 3, note = "Big blues-rock riffs and soaring vocals are the clear template." },
+  { to = "foo-fighters", type = "similar", proximity = 3, note = "Post-grunge hard rock that topped the charts in the same years." },
+]

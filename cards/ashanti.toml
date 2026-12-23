@@ -5,4 +5,25 @@ spotify = "5rkVyNGXEgeUqKkB5ccK83"
 begin = "1980"
 origin = "Glen Cove"
 
-tags = ["us"]
+tags = ["contemporary-r-and-b", "hip-hop-soul", "pop-rap", "us"]
+
+tops = [
+  "Foolish",
+  "Happy",
+  "Baby",
+  "Rock Wit U (Awww Baby)",
+  "Rain on Me",
+  "Always on Time",
+  "Only U",
+  "Mesmerize",
+  "Unfoolish",
+]
+
+links = [
+  { to = "ja-rule", type = "scene", proximity = 5, note = "Her Murder Inc. labelmate; they duetted on a run of early-2000s hits." },
+  { to = "mya", type = "similar", proximity = 4, note = "Light, airy R&B singer whose songs crossed over to pop radio in the same years." },
+  { to = "amerie", type = "similar", proximity = 4, note = "Early-2000s R&B singer who also worked with hip hop producers." },
+  { to = "keyshia-cole", type = "similar", proximity = 3, note = "2000s R&B singer rooted in hip hop soul." },
+  { to = "mary-j-blige", type = "influence", proximity = 3, note = "Mary J. Blige's hip hop soul template underlies Ashanti's sound." },
+  { to = "ciara", type = "similar", proximity = 3, note = "2000s R&B and pop singer whose hits featured rappers." },
+]
