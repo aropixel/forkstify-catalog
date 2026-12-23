@@ -5,8 +5,26 @@ spotify = "2GVBp7QyHckoOg7rYkLvrA"
 begin = "1941"
 origin = "Kannapolis"
 
-tags = ["us"]
+tags = ["p-funk", "funk", "electro-funk", "synth-funk", "us"]
 
 links = [
   { to = "parliament", type = "member", note = "member (…–…)" },
+  { to = "bootsy-collins", type = "similar", proximity = 5, note = "Clinton's main P-Funk partner, with the same cosmic funk sound." },
+  { to = "zapp", type = "similar", proximity = 4, note = "Clinton-adjacent early-1980s electro-funk with talk-box grooves." },
+  { to = "sly-and-the-family-stone", type = "influence", proximity = 4, note = "Psychedelic funk that shaped Parliament-Funkadelic." },
+  { to = "james-brown", type = "influence", proximity = 4, note = "His funk was the foundation P-Funk was built on, and the JB's alumni joined it." },
+  { to = "prince", type = "similar", proximity = 4, note = "Synth funk peer and collaborator who signed Clinton to Paisley Park." },
+  { to = "dr-dre", type = "influence", proximity = 4, note = "G-funk was built on Clinton's grooves, Atomic Dog above all." },
+]
+
+tops = [
+  "Atomic Dog",
+  "Loopzilla",
+  "Computer Games",
+  "Get Dressed",
+  "Do Fries Go With That Shake!?",
+  "Why Should I Dog U Out?",
+  "Tweakin'",
+  "Paint the White House Black",
+  "Nubian Nut",
 ]
