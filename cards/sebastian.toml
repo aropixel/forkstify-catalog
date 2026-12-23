@@ -5,4 +5,26 @@ spotify = "5tOWIviwLM1EIqGAbF8VSU"
 begin = "1981"
 origin = "Boulogne-Billancourt"
 
-tags = ["fr"]
+tags = ["french-electro", "electro-house", "electroclash", "fr"]
+
+tops = [
+  "Embody",
+  "Ross Ross Ross",
+  "Motor",
+  "C.T.F.O.",
+  "Love in Motion",
+  "Thirst",
+  "Better Now",
+  "H.A.L.",
+  "Run for Me",
+  "Dolami",
+]
+
+links = [
+  { to = "justice", type = "similar", proximity = 5, note = "Ed Banger labelmates with the same distorted electro-house sound." },
+  { to = "mr-oizo", type = "scene", proximity = 5, note = "Ed Banger labelmate who also co-wrote the Steak soundtrack with him." },
+  { to = "kavinsky", type = "scene", proximity = 4, note = "Same 2000s Paris electro scene." },
+  { to = "busy-p", type = "scene", proximity = 3, note = "Founded Ed Banger Records, the label that released his records." },
+  { to = "dj-mehdi", type = "scene", proximity = 3, note = "Ed Banger labelmate." },
+  { to = "breakbot", type = "scene", proximity = 3, note = "Ed Banger labelmate." },
+]
