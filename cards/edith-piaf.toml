@@ -6,4 +6,27 @@ begin = "1915"
 end = "1963"
 origin = "Belleville"
 
-tags = ["fr"]
+tags = ["chanson-realiste", "chanson-francaise", "cabaret", "fr"]
+
+tops = [
+  "La vie en rose",
+  "Non je ne regrette rien",
+  "Hymne à l’amour",
+  "Milord",
+  "Padam padam...",
+  "L’Accordéoniste",
+  "Mon légionnaire",
+  "La Foule",
+  "Les Amants d’un jour",
+  "Sous le ciel de paris",
+]
+
+links = [
+  { to = "frehel", type = "similar", proximity = 5, note = "Another major chanson réaliste singer from the Paris streets, and one Piaf learned from." },
+  { to = "damia", type = "influence", proximity = 4, note = "Damia's dramatic chanson réaliste style set the model for Piaf." },
+  { to = "charles-aznavour", type = "scene", proximity = 4, note = "Piaf mentored him, and he wrote for her in postwar Paris." },
+  { to = "juliette-greco", type = "scene", proximity = 4, note = "Another great of postwar Parisian chanson." },
+  { to = "barbara", type = "similar", proximity = 3, note = "A later French chanteuse with the same intense, personal style." },
+  { to = "jacques-brel", type = "similar", proximity = 3, note = "Brings the same theatrical intensity to French chanson." },
+  { to = "charles-trenet", type = "scene", proximity = 3, note = "Shared the stage and the recording studio with Piaf in the golden age of chanson." },
+]

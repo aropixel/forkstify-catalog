@@ -5,4 +5,25 @@ spotify = "64rxQRJsLgZwHHyWKB8fiF"
 begin = "1998"
 origin = "Torino"
 
-tags = ["it", "90s"]
+tags = ["eurodance", "italo-dance", "europop", "it", "90s"]
+
+tops = [
+  "Blue (Da Ba Dee)",
+  "Move Your Body",
+  "Too Much of Heaven",
+  "Back in Time",
+  "Lucky (In My Life)",
+  "80’s Stars",
+  "Cosa resterà",
+  "Quelli che non hanno età",
+  "My Console",
+  "Viaggia insieme a me",
+]
+
+links = [
+  { to = "gigi-d-agostino", type = "scene", proximity = 4, note = "Leading Turin/Italian dance producer of the same era." },
+  { to = "aqua", type = "similar", proximity = 4, note = "Catchy, novelty-leaning late-90s eurodance." },
+  { to = "vengaboys", type = "similar", proximity = 4, note = "Late-90s eurodance chart pop." },
+  { to = "alice-deejay", type = "similar", proximity = 3, note = "A Euro-trance pop hit act from the same 1999 era." },
+  { to = "molella", type = "scene", proximity = 3, note = "Part of the same Italian dance scene of the late 90s." },
+]
