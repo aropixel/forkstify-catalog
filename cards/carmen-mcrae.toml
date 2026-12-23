@@ -6,4 +6,26 @@ begin = "1920"
 end = "1994"
 origin = "Harlem"
 
-tags = ["us"]
+tags = ["vocal-jazz", "jazz", "bebop", "us"]
+
+tops = [
+  "Lush Life",
+  "Skylark",
+  "Good Morning, Heartache",
+  "My Foolish Heart",
+  "A Foggy Day",
+  "If You Could See Me Now",
+  "Yardbird Suite",
+  "Guess Who I Saw Today",
+  "I'm Coming Home Again",
+  "The Sound of Silence",
+]
+
+links = [
+  { to = "sarah-vaughan", type = "similar", proximity = 5, note = "A fellow bop-era jazz singer, a close friend, and the subject of McRae's tribute album Sarah." },
+  { to = "billie-holiday", type = "influence", proximity = 5, note = "McRae's main idol, honored on several tribute albums." },
+  { to = "betty-carter", type = "similar", proximity = 4, note = "A bebop-rooted jazz singer who also phrased behind the beat." },
+  { to = "ella-fitzgerald", type = "similar", proximity = 4, note = "One of the great interpreters of the standards in the same golden age." },
+  { to = "shirley-horn", type = "similar", proximity = 4, note = "A ballad-focused singer-pianist who worked with the same kind of understatement." },
+  { to = "dinah-washington", type = "similar", proximity = 3, note = "A 1950s jazz vocalist moving between jazz, blues and ballads." },
+]

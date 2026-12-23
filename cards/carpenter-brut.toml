@@ -5,4 +5,26 @@ spotify = "1l2oLiukA9i5jEtIyNWIEP"
 begin = "1977"
 origin = "Poitiers"
 
-tags = ["fr"]
+tags = ["darksynth", "synthwave", "outrun", "fr"]
+
+tops = [
+  "Turbo Killer",
+  "Roller Mobster",
+  "Le Perv",
+  "Hang'Em All",
+  "Escape From Midwitch Valley",
+  "Division Ruine",
+  "Leather Teeth",
+  "Paradise Warfare",
+  "Beware the Beast",
+  "MANIAC",
+]
+
+links = [
+  { to = "perturbator", type = "similar", proximity = 5, note = "The other French pillar of metal-tinged darksynth." },
+  { to = "kavinsky", type = "scene", proximity = 4, note = "A French pioneer of 80s-movie outrun synth." },
+  { to = "gost", type = "similar", proximity = 4, note = "Aggressive, horror-themed darksynth that crosses into metal." },
+  { to = "dance-with-the-dead", type = "similar", proximity = 4, note = "Guitar-heavy synthwave that feels like heavy metal." },
+  { to = "justice", type = "influence", proximity = 3, note = "Distorted French electro was a reference point for his saturated synths." },
+  { to = "mega-drive", type = "similar", proximity = 3, note = "Dark, cyberpunk-styled synthwave from the same wave." },
+]
