@@ -5,4 +5,24 @@ spotify = "5fikk4h5qbEebqK2Fc6e48"
 begin = "1988"
 origin = "Oakland"
 
-tags = ["us", "80s"]
+tags = ["contemporary-r-and-b", "new-jack-swing", "hip-hop-soul", "dance-pop", "us", "80s"]
+
+tops = [
+  "Hold On",
+  "My Lovin’ (You’re Never Gonna Get It)",
+  "Free Your Mind",
+  "Don’t Let Go (Love)",
+  "Whatta Man",
+  "Giving Him Something He Can Feel",
+  "Lies",
+  "Give It Up, Turn It Loose",
+  "Too Gone, Too Long",
+]
+
+links = [
+  { to = "tlc", type = "similar", proximity = 5, note = "Leading 1990s female R&B group, with the same mix of harmony and attitude." },
+  { to = "swv", type = "similar", proximity = 5, note = "1990s female R&B vocal trio with lush harmonies." },
+  { to = "xscape", type = "similar", proximity = 4, note = "Female R&B group of the same new jack era." },
+  { to = "destinys-child", type = "influence", proximity = 4, note = "Followed En Vogue's model of the glamorous female R&B group." },
+  { to = "salt-n-pepa", type = "scene", proximity = 3, note = "Shared the hit \"Whatta Man\" and the early-'90s crossover scene." },
+]

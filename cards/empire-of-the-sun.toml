@@ -5,4 +5,25 @@ spotify = "67hb7towEyKvt5Z8Bx306c"
 begin = "2006"
 origin = "Sydney"
 
-tags = ["au", "2000s"]
+tags = ["synth-pop", "electropop", "neo-psychedelia", "indietronica", "au", "2000s"]
+
+tops = [
+  "Walking on a Dream",
+  "We Are the People",
+  "Standing on the Shore",
+  "Alive",
+  "DNA",
+  "Half Mast",
+  "Without You",
+  "High and Low",
+  "Way to Go",
+  "Changes",
+]
+
+links = [
+  { to = "mgmt", type = "similar", proximity = 5, note = "Same late-2000s psychedelic synth-pop with falsetto hooks and a theatrical look." },
+  { to = "cut-copy", type = "scene", proximity = 4, note = "Australian electro-pop act of the same era, built on a mix of dance and indie." },
+  { to = "miami-horror", type = "similar", proximity = 4, note = "Australian disco-tinged synth-pop very close in sound." },
+  { to = "the-presets", type = "scene", proximity = 3, note = "Part of the same Sydney electronic boom of the late 2000s." },
+  { to = "passion-pit", type = "similar", proximity = 4, note = "Euphoric falsetto synth-pop from the same years." },
+]
