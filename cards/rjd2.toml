@@ -5,4 +5,26 @@ spotify = "1O3ZOjqFLEnbpZexcRjocn"
 begin = "1976"
 origin = "Eugene"
 
-tags = ["us"]
+tags = ["instrumental-hip-hop", "abstract-hip-hop", "trip-hop", "downtempo", "us"]
+
+tops = [
+  "Ghostwriter",
+  "A Beautiful Mine",
+  "The Horror",
+  "1976",
+  "Since We Last Spoke",
+  "Smoke & Mirrors",
+  "June",
+  "Here's What's Left",
+  "Exotic Talk",
+  "The Glow",
+]
+
+links = [
+  { to = "dj-shadow", type = "similar", proximity = 5, note = "The model for sample-built instrumental hip hop that RJD2 followed." },
+  { to = "blockhead", type = "similar", proximity = 4, note = "Soulful, cinematic instrumental hip hop with ties to Definitive Jux." },
+  { to = "pretty-lights", type = "similar", proximity = 3, note = "Funk- and soul-sampling beat music in the same vein." },
+  { to = "cut-chemist", type = "similar", proximity = 3, note = "Sample collages built from crate digging." },
+  { to = "el-p", type = "scene", proximity = 3, note = "Head of Definitive Jux, the label that released RJD2's early albums." },
+  { to = "bonobo", type = "similar", proximity = 3, note = "Downtempo instrumental beats with live and sampled instruments." },
+]
