@@ -5,4 +5,25 @@ spotify = "7lzordPuZEXxwt9aoVZYmG"
 begin = "1955"
 origin = "Stanmore"
 
-tags = ["uk"]
+tags = ["new-wave", "hard-rock", "pop-rock", "dance-rock", "uk"]
+
+tops = [
+  "Rebel Yell",
+  "White Wedding, Part 1",
+  "Dancing With Myself",
+  "Eyes Without a Face",
+  "Mony Mony",
+  "Hot in the City",
+  "Cradle of Love",
+  "Flesh for Fantasy",
+  "Catch My Fall",
+  "To Be a Lover",
+]
+
+links = [
+  { to = "iggy-pop", type = "influence", proximity = 4, note = "Snarling proto-punk frontman whose persona shaped Idol's." },
+  { to = "the-cult", type = "similar", proximity = 3, note = "British post-punk turned hard-rock act with a big guitar sound in the same 1980s years." },
+  { to = "the-psychedelic-furs", type = "similar", proximity = 3, note = "Punk-rooted British new wave with brooding vocals and MTV hits." },
+  { to = "adam-ant", type = "scene", proximity = 3, note = "Another London punk who became a glam new-wave pop star in the early '80s." },
+  { to = "david-bowie", type = "influence", proximity = 3, note = "Glam-rock showmanship that inspired Idol's look and style." },
+]
