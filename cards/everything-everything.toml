@@ -5,4 +5,26 @@ spotify = "1HOeqtP7tHkKNJNLzQ2tnr"
 begin = "2007"
 origin = "Manchester"
 
-tags = ["uk", "2000s"]
+tags = ["art-rock", "indie-rock", "art-pop", "alternative-rock", "uk", "2000s"]
+
+tops = [
+  "MY KZ, UR BF",
+  "Cough Cough",
+  "Kemosabe",
+  "Distant Past",
+  "Regret",
+  "No Reptiles",
+  "Can't Do",
+  "Photoshop Handsome",
+  "Night of the Long Knives",
+  "Arch Enemy",
+]
+
+links = [
+  { to = "foals", type = "similar", proximity = 4, note = "Twitchy, intricate British art-indie from the same 2010s generation." },
+  { to = "dutch-uncles", type = "scene", proximity = 4, note = "Mancunian art-pop with the same angular, mathy rhythms." },
+  { to = "alt-j", type = "similar", proximity = 4, note = "Cerebral, quirky British art rock with unusual vocals." },
+  { to = "wild-beasts", type = "similar", proximity = 3, note = "Arty British indie led by a falsetto voice." },
+  { to = "radiohead", type = "influence", proximity = 3, note = "Their mix of anxious art rock and electronics is a clear model." },
+  { to = "field-music", type = "similar", proximity = 3, note = "Intricate, angular British art-pop." },
+]

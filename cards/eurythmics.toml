@@ -6,4 +6,26 @@ begin = "1980"
 end = "2005"
 origin = "London"
 
-tags = ["uk", "80s"]
+tags = ["synth-pop", "new-wave", "pop-rock", "dance-pop", "uk", "80s"]
+
+tops = [
+  "Sweet Dreams (Are Made of This)",
+  "Here Comes the Rain Again",
+  "There Must Be an Angel (Playing With My Heart)",
+  "Love Is a Stranger",
+  "Would I Lie to You?",
+  "Sisters Are Doin’ It for Themselves",
+  "Who’s That Girl?",
+  "Thorn in My Side",
+  "Missionary Man",
+  "Right by Your Side",
+]
+
+links = [
+  { to = "yazoo", type = "similar", proximity = 4, note = "Yazoo was also a British synth-pop duo pairing a soulful female voice with electronics." },
+  { to = "tears-for-fears", type = "scene", proximity = 4, note = "Leading British synth-pop and new wave act of the mid-1980s." },
+  { to = "the-human-league", type = "scene", proximity = 4, note = "Part of the same early-1980s British synth-pop wave." },
+  { to = "soft-cell", type = "similar", proximity = 3, note = "A dark, stylish British synth-pop duo." },
+  { to = "pet-shop-boys", type = "similar", proximity = 3, note = "A British synth-pop duo with sophisticated, theatrical pop." },
+  { to = "depeche-mode", type = "scene", proximity = 3, note = "A pillar of the same British synth-pop era." },
+]

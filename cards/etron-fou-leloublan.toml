@@ -4,4 +4,13 @@ mbid = "56841f5a-6767-4009-8947-b1352c2a8a4c"
 spotify = "5myIkouy3aoHgcRa5MPbzr"
 begin = "1974"
 
-tags = ["fr", "70s"]
+tags = ["avant-prog", "experimental-rock", "progressive-rock", "fr", "70s"]
+
+links = [
+  { to = "henry-cow", type = "scene", proximity = 5, note = "They were fellow founders of the Rock in Opposition movement in 1978." },
+  { to = "stormy-six", type = "scene", proximity = 4, note = "Another founding Rock in Opposition band, also political and folk-tinged." },
+  { to = "samla-mammas-manna", type = "similar", proximity = 4, note = "A Rock in Opposition founder with the same absurdist, playful avant-rock." },
+  { to = "univers-zero", type = "scene", proximity = 4, note = "A founding Rock in Opposition band from the same continental avant-prog circle." },
+  { to = "art-zoyd", type = "scene", proximity = 4, note = "A French Rock in Opposition founder from the same era." },
+  { to = "aksak-maboul", type = "similar", proximity = 3, note = "Their avant-rock is just as wry and eclectic, and they joined the Rock in Opposition circle." },
+]
