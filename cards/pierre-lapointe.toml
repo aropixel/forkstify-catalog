@@ -5,4 +5,26 @@ spotify = "6zmMGBnFE2DCkAxaCVULRP"
 begin = "1981"
 origin = "Alma"
 
-tags = ["ca"]
+tags = ["chanson-quebecoise", "chanson-francaise", "chamber-pop", "art-pop", "ca"]
+
+tops = [
+  "Deux par deux rassemblés",
+  "Tel un seul homme",
+  "Je déteste ma vie",
+  "Le columbarium",
+  "Pointant le nord",
+  "Les remords ont faim",
+  "Plaisirs dénudés",
+  "Tous les visages",
+  "La science du cœur",
+  "Nu devant moi",
+]
+
+links = [
+  { to = "benjamin-biolay", type = "similar", proximity = 4, note = "Orchestral, melancholic chanson by a modern French dandy." },
+  { to = "klo-pelgag", type = "scene", proximity = 4, note = "Theatrical, baroque Quebec chanson from the next generation." },
+  { to = "barbara", type = "influence", proximity = 4, note = "A major influence on him; he covered her 'Le mal de vivre'." },
+  { to = "daniel-belanger", type = "scene", proximity = 3, note = "A fellow leading figure of modern Quebec art-pop songwriting." },
+  { to = "philippe-katerine", type = "similar", proximity = 3, note = "Offbeat, playful and arty French chanson." },
+  { to = "robert-charlebois", type = "influence", proximity = 3, note = "A pioneer of bold, modern Quebec chanson." },
+]

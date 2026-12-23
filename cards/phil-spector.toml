@@ -6,4 +6,12 @@ begin = "1939"
 end = "2021"
 origin = "The Bronx"
 
-tags = ["us"]
+tags = ["brill-building", "pop", "rock-and-roll", "doo-wop", "us"]
+
+links = [
+  { to = "jack-nitzsche", type = "scene", proximity = 4, note = "Arranged many of Spector's Wall of Sound records in early-'60s Los Angeles." },
+  { to = "brian-wilson", type = "influence", proximity = 5, note = "Wilson modeled his studio production directly on Spector's Wall of Sound." },
+  { to = "leiber-and-stoller", type = "influence", proximity = 4, note = "Spector learned record production as their apprentice in New York." },
+  { to = "joe-meek", type = "similar", proximity = 3, note = "A fellow auteur-producer of the early '60s who also built a signature studio sound." },
+  { to = "jeff-barry", type = "scene", proximity = 3, note = "A Brill Building songwriter behind many of Spector's girl-group hits." },
+]
