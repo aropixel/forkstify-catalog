@@ -5,4 +5,25 @@ spotify = "1bj5GrcLom5gZFF5t949Xl"
 begin = "1976"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["french-house", "dance-pop", "electro-house", "house", "fr"]
+
+tops = [
+  "Hello",
+  "The Night Out",
+  "Jealousy",
+  "Rejection",
+  "C'est la vie",
+  "Ready 2 Go",
+  "Everybody",
+  "Big in Japan",
+  "Do It Right",
+]
+
+links = [
+  { to = "bob-sinclar", type = "scene", proximity = 4, note = "Parisian house DJ-producer with the same mix of club and pop hits." },
+  { to = "david-guetta", type = "scene", proximity = 4, note = "French DJ who also crossed over to global EDM-pop." },
+  { to = "dragonette", type = "similar", proximity = 4, note = "Electropop band featured on Hello and other Solveig tracks." },
+  { to = "madeon", type = "similar", proximity = 3, note = "French electro-pop producer who remixed The Night Out." },
+  { to = "jax-jones", type = "similar", proximity = 3, note = "Pop-house producer he partnered with as Europa." },
+  { to = "fedde-le-grand", type = "similar", proximity = 3, note = "Big-room house producer who co-made the C'est la vie club mix." },
+]

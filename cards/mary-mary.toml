@@ -5,4 +5,25 @@ spotify = "12Kgt2eahvxNWhD5PnSUde"
 begin = "1998"
 origin = "Inglewood"
 
-tags = ["us", "90s"]
+tags = ["urban-contemporary-gospel", "contemporary-gospel", "contemporary-r-and-b", "us", "90s"]
+
+tops = [
+  "Shackles (Praise You)",
+  "God in Me",
+  "Yesterday",
+  "Walking",
+  "Heaven",
+  "In the Morning",
+  "Can’t Give Up Now",
+  "I Sings",
+  "Get Up",
+  "Thankful",
+]
+
+links = [
+  { to = "kirk-franklin", type = "similar", proximity = 5, note = "Urban gospel with hip-hop and R&B production." },
+  { to = "cece-winans", type = "similar", proximity = 4, note = "Contemporary gospel star with R&B crossover." },
+  { to = "yolanda-adams", type = "similar", proximity = 4, note = "Gospel singer with smooth R&B-style hits." },
+  { to = "tye-tribbett", type = "similar", proximity = 4, note = "High-energy modern urban gospel." },
+  { to = "fred-hammond", type = "similar", proximity = 3, note = "Contemporary gospel with R&B and funk grooves." },
+]

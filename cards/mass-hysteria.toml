@@ -4,4 +4,25 @@ mbid = "38a35139-7ef9-44e1-a565-e1018b4a7635"
 spotify = "30oV84oJ6PpIzrJFpVBlM6"
 begin = "1993"
 
-tags = ["fr", "90s"]
+tags = ["alternative-metal", "industrial-metal", "nu-metal", "groove-metal", "fr", "90s"]
+
+tops = [
+  "Donnez-vous la peine",
+  "Contraddiction",
+  "Furia",
+  "Plus que du métal",
+  "Chiens de la casse",
+  "World on Fire",
+  "L'Enfer des Dieux",
+  "Positif à bloc",
+  "Babylone",
+  "Respect to the Dance Floor",
+]
+
+links = [
+  { to = "lofofora", type = "scene", proximity = 5, note = "Founding band of French-language fusion metal from the same era." },
+  { to = "tagada-jones", type = "scene", proximity = 4, note = "French-language heavy band with an industrial edge, on the same scene." },
+  { to = "pleymo", type = "scene", proximity = 3, note = "French nu metal from the late-90s/2000s wave." },
+  { to = "treponem-pal", type = "scene", proximity = 3, note = "French industrial metal pioneers." },
+  { to = "rage-against-the-machine", type = "influence", proximity = 3, note = "Groove, rap-like vocals and political energy fed their early fusion sound." },
+]
