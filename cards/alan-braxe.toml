@@ -5,4 +5,26 @@ spotify = "24JRvbKfTcF2x7c2kCCJrW"
 begin = "1973"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["french-house", "house", "nu-disco", "fr"]
+
+tops = [
+  "Intro",
+  "Penthouse Serenade",
+  "Rubicon",
+  "Palladium",
+  "Vertigo",
+  "Most Wanted",
+  "Chrystal City",
+  "Time Machine",
+  "Lumberjack",
+  "Love Lost",
+]
+
+links = [
+  { to = "dj-falcon", type = "similar", proximity = 5, note = "Filtered, disco-sampling French house from the same circle." },
+  { to = "daft-punk", type = "scene", proximity = 4, note = "The leading names of the Paris French Touch scene of the late 1990s." },
+  { to = "thomas-bangalter", type = "scene", proximity = 4, note = "Roulé label filter house, close to Braxe's sound." },
+  { to = "kris-menace", type = "similar", proximity = 4, note = "Euphoric, synth-laden filter house in the Braxe and Falke style." },
+  { to = "cassius", type = "scene", proximity = 3, note = "Fellow pioneers of Paris French Touch." },
+  { to = "modjo", type = "scene", proximity = 3, note = "Disco-looped French house from the same era." },
+]

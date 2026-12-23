@@ -5,8 +5,27 @@ spotify = "79SJOUvbcH85tS57TH1f4H"
 begin = "1949"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "synth-pop", "fr"]
 
 links = [
   { to = "jacques-dutronc", type = "collab" },
+  { to = "christophe", type = "similar", proximity = 4, note = "A fellow French crooner of elegant, melancholy romantic pop." },
+  { to = "etienne-daho", type = "similar", proximity = 4, note = "A dandy of French pop with the same sophisticated, synth-tinged style." },
+  { to = "bertrand-burgalat", type = "similar", proximity = 4, note = "Refined, retro-elegant French pop in a direct line from Chamfort." },
+  { to = "michel-berger", type = "scene", proximity = 3, note = "A piano-led French pop songwriter of the same era." },
+  { to = "julien-clerc", type = "scene", proximity = 3, note = "A melodic French pop singer who rose in the same 1970s scene." },
+  { to = "benjamin-biolay", type = "influence", proximity = 3, note = "Picks up Chamfort's literate, orchestral dandy pop." },
+]
+
+tops = [
+  "Manureva",
+  "Bambou",
+  "La Fièvre dans le sang",
+  "Clara veut la lune",
+  "Palais royal",
+  "Géant",
+  "Chasseur d’ivoire",
+  "Traces de toi",
+  "Signe de vie, signe d'amour",
+  "L'Amour en France",
 ]
