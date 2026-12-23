@@ -6,4 +6,16 @@ begin = "1893"
 end = "1935"
 origin = "Kansas City"
 
-tags = ["us"]
+tags = ["big-band", "swing", "classic-jazz", "us"]
+
+tops = [
+  "Moten's Swing",
+  "Toby",
+]
+
+links = [
+  { to = "walter-page-s-blue-devils", type = "scene", proximity = 4, note = "Rival Kansas City territory band whose players joined Moten." },
+  { to = "andy-kirk-and-his-twelve-clouds-of-joy", type = "scene", proximity = 4, note = "Leading Kansas City swing band of the same era." },
+  { to = "jay-mcshann", type = "scene", proximity = 3, note = "Carried on Kansas City's blues-based swing in the next generation." },
+  { to = "fletcher-henderson", type = "similar", proximity = 3, note = "Big band pioneer from the same era." },
+]

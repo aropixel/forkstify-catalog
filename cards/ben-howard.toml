@@ -5,4 +5,25 @@ spotify = "5schNIzWdI9gJ1QRK8SBnc"
 begin = "1987"
 origin = "London"
 
-tags = ["uk"]
+tags = ["indie-folk", "singer-songwriter", "folk", "art-rock", "uk"]
+
+tops = [
+  "Keep Your Head Up",
+  "Old Pine",
+  "The Wolves",
+  "Only Love",
+  "The Fear",
+  "Black Flies",
+  "I Forget Where We Were",
+  "End of the Affair",
+  "Promise",
+  "A Boat to an Island on the Wall",
+]
+
+links = [
+  { to = "john-martyn", type = "influence", proximity = 4, note = "Percussive acoustic guitar and drifting folk that Howard's style comes out of." },
+  { to = "bon-iver", type = "similar", proximity = 4, note = "Intimate indie folk that grew into textured, experimental records." },
+  { to = "jose-gonzalez", type = "similar", proximity = 4, note = "Hushed, fingerpicked acoustic folk." },
+  { to = "nick-drake", type = "influence", proximity = 3, note = "Introspective English folk singer-songwriter tradition." },
+  { to = "damien-rice", type = "similar", proximity = 3, note = "Emotional acoustic singer-songwriter folk." },
+]
