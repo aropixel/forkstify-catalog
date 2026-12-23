@@ -6,4 +6,26 @@ begin = "1929"
 end = "1988"
 origin = "Yale"
 
-tags = ["us"]
+tags = ["cool-jazz", "vocal-jazz", "jazz", "us"]
+
+tops = [
+  "My Funny Valentine",
+  "But Not for Me",
+  "Let’s Get Lost",
+  "Time After Time",
+  "I Fall in Love Too Easily",
+  "Look for the Silver Lining",
+  "Like Someone In Love",
+  "There Will Never Be Another You",
+  "The Thrill Is Gone",
+  "Alone Together",
+]
+
+links = [
+  { to = "gerry-mulligan", type = "scene", proximity = 5, note = "His partner in the pianoless quartet that defined West Coast cool." },
+  { to = "art-pepper", type = "scene", proximity = 4, note = "West Coast cool jazz contemporary and occasional collaborator." },
+  { to = "paul-desmond", type = "similar", proximity = 4, note = "Lyrical, airy cool jazz soloist of the same era." },
+  { to = "miles-davis", type = "influence", proximity = 4, note = "Davis's restrained, muted trumpet shaped Baker's style." },
+  { to = "stan-getz", type = "similar", proximity = 3, note = "Soft-toned cool jazz lyricist; they recorded together." },
+  { to = "russ-freeman", type = "scene", proximity = 4, note = "Pianist of his '50s quartet and a key West Coast partner." },
+]
