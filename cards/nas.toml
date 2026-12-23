@@ -5,8 +5,28 @@ spotify = "20qISvAhX20dpIbOOzGK3q"
 begin = "1973"
 origin = "Brooklyn"
 
-tags = ["us"]
+tags = ["east-coast-hip-hop", "hardcore-hip-hop", "conscious-hip-hop", "boom-bap", "us"]
 
 links = [
   { to = "kelis", type = "family" },
+  { to = "az", type = "similar", proximity = 5, note = "Queens/Brooklyn lyricist of the same era who's featured on Illmatic and was his partner in The Firm." },
+  { to = "mobb-deep", type = "scene", proximity = 5, note = "Queensbridge peers making gritty mid-90s New York street rap." },
+  { to = "jay-z", type = "scene", proximity = 4, note = "Rival and later ally, a top New York lyricist of the same generation." },
+  { to = "the-notorious-b-i-g", type = "scene", proximity = 4, note = "Defined 1990s East Coast hip hop alongside him." },
+  { to = "rakim", type = "influence", proximity = 4, note = "His complex rhyme style directly shaped how Nas writes." },
+  { to = "kool-g-rap", type = "influence", proximity = 4, note = "A Queensbridge-linked street storyteller and an early model for Nas." },
+  { to = "common", type = "similar", proximity = 3, note = "Thoughtful, lyric-driven rap of the same era." },
+]
+
+tops = [
+  "N.Y. State of Mind",
+  "The World Is Yours",
+  "It Ain’t Hard to Tell",
+  "Life’s a Bitch",
+  "If I Ruled the World (Imagine That)",
+  "One Mic",
+  "Ether",
+  "Made You Look",
+  "Hate Me Now",
+  "Represent",
 ]

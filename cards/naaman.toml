@@ -6,4 +6,25 @@ begin = "1990"
 end = "2025"
 origin = "Mont-Saint-Aignan"
 
-tags = ["fr"]
+tags = ["reggae", "roots-reggae", "dancehall", "fr"]
+
+tops = [
+  "Outta Road",
+  "House of Love",
+  "Skanking Shoes",
+  "Rockers",
+  "Those Rays",
+  "Rebel for Life",
+  "Beyond",
+  "Lucky Day",
+  "Time Is To Rebel",
+  "Turn Me Loose",
+]
+
+links = [
+  { to = "tairo", type = "scene", proximity = 4, note = "Fellow leading voice of French reggae in the 2010s." },
+  { to = "dub-inc", type = "scene", proximity = 4, note = "French roots reggae band in the same festival circuit." },
+  { to = "danakil", type = "scene", proximity = 4, note = "French roots reggae band of the same generation." },
+  { to = "biga-ranx", type = "similar", proximity = 3, note = "French singer singing Jamaican-style reggae and dancehall in English." },
+  { to = "chronixx", type = "similar", proximity = 3, note = "Modern roots reggae of the same era, which Naâman's English-language style closely follows." },
+]
