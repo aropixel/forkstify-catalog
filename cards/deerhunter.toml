@@ -5,4 +5,25 @@ spotify = "38zTZcuN7nFvVJ6auhc6V3"
 begin = "2001"
 origin = "Atlanta"
 
-tags = ["us", "2000s"]
+tags = ["indie-rock", "neo-psychedelia", "shoegaze", "dream-pop", "us", "2000s"]
+
+tops = [
+  "Helicopter",
+  "Desire Lines",
+  "Nothing Ever Happened",
+  "Agoraphobia",
+  "Revival",
+  "Never Stops",
+  "Memory Boy",
+  "Monomania",
+  "Cover Me (Slowly)",
+  "Snakeskin",
+]
+
+links = [
+  { to = "animal-collective", type = "similar", proximity = 4, note = "Hazy, experimental 2000s indie psychedelia." },
+  { to = "women", type = "similar", proximity = 4, note = "Noisy, melodic post-punk and lo-fi psych indie rock." },
+  { to = "my-bloody-valentine", type = "influence", proximity = 4, note = "Their washed-out guitar textures shape Deerhunter's sound." },
+  { to = "beach-house", type = "similar", proximity = 3, note = "Dreamy, reverb-soaked indie from the same years." },
+  { to = "black-lips", type = "scene", proximity = 3, note = "Fellow Atlanta garage and indie band of the same era." },
+]

@@ -5,4 +5,24 @@ spotify = "2BTZIqw0ntH9MvilQ3ewNY"
 begin = "1953"
 origin = "Brooklyn"
 
-tags = ["us"]
+tags = ["pop", "new-wave", "synth-pop", "dance-pop", "us"]
+
+tops = [
+  "Girls Just Want to Have Fun",
+  "Time After Time",
+  "True Colors",
+  "She Bop",
+  "All Through the Night",
+  "Money Changes Everything",
+  "I Drove All Night",
+  "Change of Heart",
+  "Hey Now (Girls Just Want to Have Fun) (single edit)",
+  "The World Is Stone",
+]
+
+links = [
+  { to = "madonna", type = "similar", proximity = 4, note = "Her main rival as a colorful, dance-driven 1980s New York pop star." },
+  { to = "blondie", type = "influence", proximity = 3, note = "New York new wave led by a striking female singer, a model for Lauper." },
+  { to = "pat-benatar", type = "scene", proximity = 3, note = "Female rock-pop star who rose with 1980s MTV, just as Lauper did." },
+  { to = "belinda-carlisle", type = "similar", proximity = 3, note = "Upbeat 1980s American female pop with new wave roots." },
+]

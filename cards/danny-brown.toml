@@ -5,4 +5,26 @@ spotify = "7aA592KWirLsnfb5ulGWvU"
 begin = "1981"
 origin = "Detroit"
 
-tags = ["us"]
+tags = ["experimental-hip-hop", "hardcore-hip-hop", "alternative-hip-hop", "us"]
+
+tops = [
+  "Grown Up",
+  "Really Doe",
+  "Ain’t It Funny",
+  "When It Rain",
+  "Smokin & Drinkin",
+  "Dip",
+  "Blueberry (Pills & Cocaine)",
+  "Pneumonia",
+  "Kush Coma",
+  "Lean Beef Patty",
+]
+
+links = [
+  { to = "death-grips", type = "similar", proximity = 4, note = "Abrasive, noisy, experimental rap with unhinged delivery." },
+  { to = "earl-sweatshirt", type = "similar", proximity = 3, note = "Leftfield 2010s rap pushing into off-kilter production." },
+  { to = "ab-soul", type = "similar", proximity = 3, note = "Eccentric, drug-tinged lyrical rap; appears on Really Doe." },
+  { to = "black-milk", type = "scene", proximity = 3, note = "Detroit hip hop peer from the same era and city." },
+  { to = "clipping", type = "similar", proximity = 3, note = "Industrial, noise-driven experimental hip hop." },
+  { to = "ghostface-killah", type = "influence", proximity = 3, note = "Wu-Tang's vivid, manic storytelling shaped Brown's style." },
+]

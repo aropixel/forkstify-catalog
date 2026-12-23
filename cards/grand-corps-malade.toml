@@ -5,4 +5,25 @@ spotify = "3PsyPWjsftbfeXGorZv4AM"
 begin = "1977"
 origin = "Le Blanc-Mesnil"
 
-tags = ["fr"]
+tags = ["slam-poetry", "chanson-francaise", "spoken-word", "fr"]
+
+tops = [
+  "Les Voyages en train",
+  "Saint-Denis",
+  "Mental",
+  "Roméo kiffe Juliette",
+  "Mesdames",
+  "Mais je t’aime",
+  "Pas essentiel",
+  "Midi 20",
+  "Comme une évidence",
+  "Je viens de là",
+]
+
+links = [
+  { to = "abd-al-malik", type = "similar", proximity = 4, note = "French slam and spoken-word poetry over music." },
+  { to = "souleymane-diamanka", type = "similar", proximity = 4, note = "Slam poet from the same mid-2000s wave." },
+  { to = "gael-faye", type = "similar", proximity = 4, note = "Poetic French rap and slam with chanson touches." },
+  { to = "ben-mazue", type = "similar", proximity = 3, note = "Spoken-sung chanson; frequent collaborator and touring partner." },
+  { to = "oxmo-puccino", type = "similar", proximity = 3, note = "Literary French hip hop with a chanson sensibility." },
+]

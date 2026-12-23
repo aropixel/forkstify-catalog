@@ -5,4 +5,26 @@ spotify = "7r8RF1tN2A4CiGEplkp1oP"
 begin = "1970"
 origin = "Washington, D.C."
 
-tags = ["us"]
+tags = ["contemporary-r-and-b", "r-and-b", "hip-hop-soul", "new-jack-swing", "us"]
+
+tops = [
+  "Pony",
+  "Differences",
+  "So Anxious",
+  "In Those Jeans",
+  "Hell Yeah",
+  "Same Ol' G",
+  "What's So Different?",
+  "Only When Ur Lonely",
+  "There It Is",
+  "When Doves Cry",
+]
+
+links = [
+  { to = "aaliyah", type = "scene", proximity = 4, note = "Part of the same Timbaland-produced late-90s R&B camp." },
+  { to = "tyrese", type = "similar", proximity = 4, note = "Male R&B singer of the same era and his partner in TGT." },
+  { to = "missy-elliott", type = "scene", proximity = 3, note = "Came from the Swing Mob and Timbaland circle." },
+  { to = "joe", type = "similar", proximity = 3, note = "Smooth 90s and 2000s male R&B." },
+  { to = "tank", type = "similar", proximity = 3, note = "Male R&B singer of the same era and also in TGT." },
+  { to = "jodeci", type = "influence", proximity = 3, note = "Shaped the sensual 90s male R&B he followed." },
+]

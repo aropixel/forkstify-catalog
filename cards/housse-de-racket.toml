@@ -5,4 +5,25 @@ spotify = "3YklpiasaBYuNuVfKdJ9Mj"
 begin = "2005"
 origin = "Chaville"
 
-tags = ["fr", "2000s"]
+tags = ["synth-pop", "indie-pop", "electropop", "fr", "2000s"]
+
+tops = [
+  "Oh Yeah!",
+  "Synthétiseur",
+  "Roman",
+  "Chateau",
+  "Aquarium",
+  "Sur le papier",
+  "Forty Love",
+  "Champions",
+  "Alesia",
+]
+
+links = [
+  { to = "phoenix", type = "similar", proximity = 4, note = "Polished, catchy French indie pop with synths." },
+  { to = "the-teenagers", type = "scene", proximity = 4, note = "Same late-2000s Paris indie electro-pop scene." },
+  { to = "sebastien-tellier", type = "scene", proximity = 3, note = "French electronic pop of the same Paris scene." },
+  { to = "justice", type = "scene", proximity = 3, note = "Ed Banger-era French electro; Xavier de Rosnay produced Alésia." },
+  { to = "yelle", type = "similar", proximity = 3, note = "French-language synth-pop of the same era." },
+  { to = "tahiti-80", type = "similar", proximity = 3, note = "Light, melodic French indie pop." },
+]

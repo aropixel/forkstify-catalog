@@ -5,4 +5,26 @@ spotify = "3PhoLpVuITZKcymswpck5b"
 begin = "1947"
 origin = "Pinner"
 
-tags = ["uk"]
+tags = ["pop-rock", "piano-rock", "soft-rock", "glam-rock", "uk"]
+
+tops = [
+  "Your Song",
+  "Rocket Man (I Think It's Going To Be A Long Long Time)",
+  "Tiny Dancer",
+  "Bennie And The Jets",
+  "Goodbye Yellow Brick Road",
+  "Candle in the Wind",
+  "I'm Still Standing",
+  "Don’t Let the Sun Go Down on Me",
+  "Crocodile Rock",
+  "Sorry Seems to Be the Hardest Word",
+]
+
+links = [
+  { to = "billy-joel", type = "similar", proximity = 5, note = "Piano-led pop rock built on big melodies, from the same era." },
+  { to = "leon-russell", type = "influence", proximity = 4, note = "A key influence on Elton's piano style, and later a collaborator." },
+  { to = "harry-nilsson", type = "similar", proximity = 3, note = "Melodic 70s piano singer-songwriter pop." },
+  { to = "rod-stewart", type = "scene", proximity = 3, note = "A fellow British rock star of the 70s, and a friend." },
+  { to = "george-michael", type = "similar", proximity = 3, note = "British pop star and frequent duet partner." },
+  { to = "queen", type = "scene", proximity = 3, note = "Flamboyant, piano-driven 70s British rock." },
+]

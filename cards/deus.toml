@@ -5,4 +5,25 @@ spotify = "3zMir00BoCKhwNTjlT61KN"
 begin = "1989"
 origin = "Antwerp"
 
-tags = ["be", "80s"]
+tags = ["alternative-rock", "art-rock", "indie-rock", "experimental-rock", "be", "80s"]
+
+tops = [
+  "Suds & Soda",
+  "Instant Street",
+  "Little Arithmetics",
+  "Hotellounge (Be the Death of Me)",
+  "Roses",
+  "Theme From Turnpike",
+  "Fell Off the Floor, Man",
+  "Nothing Really Ends",
+  "Via",
+  "The Architect",
+]
+
+links = [
+  { to = "soulwax", type = "scene", proximity = 4, note = "Both led the 1990s Belgian alternative rock wave, and Soulwax remixed dEUS." },
+  { to = "girls-in-hawaii", type = "similar", proximity = 3, note = "Belgian indie rock that grew up in dEUS's wake." },
+  { to = "pavement", type = "similar", proximity = 3, note = "Shared '90s indie looseness, oddball songwriting and noisy guitars." },
+  { to = "tom-waits", type = "influence", proximity = 3, note = "Early dEUS drew on Waits's junkyard textures and off-kilter cabaret." },
+  { to = "captain-beefheart-and-his-magic-band", type = "influence", proximity = 3, note = "The jagged, collage-like experimentalism of Worst Case Scenario points back to Beefheart." },
+]

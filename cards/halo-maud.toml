@@ -4,4 +4,23 @@ mbid = "ace60f28-0dbe-444a-9531-13ffe307bd54"
 spotify = "6PXvOmtayxXQNE9stTpRMs"
 begin = "1985"
 
-tags = []
+tags = ["dream-pop", "psychedelic-pop", "indie-pop", "art-pop"]
+
+tops = [
+  "Du pouvoir",
+  "Wherever",
+  "Je suis une île",
+  "Baptism",
+  "Des bras",
+  "Celebrate",
+  "Live Again",
+  "Pesnopoïka",
+  "Surprise",
+]
+
+links = [
+  { to = "melody-s-echo-chamber", type = "similar", proximity = 4, note = "French dreamy psychedelic pop with ethereal female vocals." },
+  { to = "moodoid", type = "scene", proximity = 4, note = "Paris psychedelic pop band from the same circle." },
+  { to = "broadcast", type = "influence", proximity = 3, note = "Hazy, retro-futurist dream pop." },
+  { to = "stereolab", type = "similar", proximity = 3, note = "Franco-British art pop with airy female vocals." },
+]

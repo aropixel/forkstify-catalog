@@ -5,4 +5,26 @@ spotify = "2Tglaf8nvDzwSQnpSrjLHP"
 begin = "1998"
 origin = "Inglewood"
 
-tags = ["us"]
+tags = ["bedroom-pop", "psychedelic-pop", "dream-pop", "latin-pop", "us"]
+
+tops = [
+  "Lo que siento",
+  "Amor de siempre",
+  "Lover Is a Day",
+  "CR-V",
+  "Hydrocodone",
+  "Summer Time High Time",
+  "Bossa no sé",
+  "Sunnyside",
+  "Lucy",
+  "Feelings",
+]
+
+links = [
+  { to = "omar-apollo", type = "similar", proximity = 4, note = "A Mexican-American bedroom-pop singer working the same bilingual, soft-psych R&B territory." },
+  { to = "the-marias", type = "similar", proximity = 4, note = "Dreamy, bilingual LA pop with the same lounge and psychedelic touches." },
+  { to = "boy-pablo", type = "similar", proximity = 4, note = "Part of the same late-2010s wave of lo-fi bedroom pop, with Latin roots." },
+  { to = "inner-wave", type = "scene", proximity = 4, note = "Latino LA psych-pop band from the same scene and era." },
+  { to = "clairo", type = "similar", proximity = 3, note = "A peer in the YouTube-born bedroom-pop generation." },
+  { to = "mac-demarco", type = "influence", proximity = 3, note = "His woozy, detuned guitar pop shaped Cuco's early sound." },
+]

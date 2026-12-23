@@ -5,4 +5,26 @@ spotify = "3W4xM5XYtUp4ifYYPVKVdk"
 begin = "1992"
 origin = "Modesto"
 
-tags = ["us", "90s"]
+tags = ["indie-rock", "lo-fi", "indie-pop", "us", "90s"]
+
+tops = [
+  "A.M. 180",
+  "The Crystal Lake",
+  "He's Simple, He's Dumb, He's the Pilot",
+  "Hewlett's Daughter",
+  "Now It's On",
+  "Summer Here Kids",
+  "Jed the Humanoid",
+  "Chartsengrafs",
+  "El Caminos in the West",
+  "Way We Won't",
+]
+
+links = [
+  { to = "the-flaming-lips", type = "similar", proximity = 4, note = "Melancholic, synth-tinged psychedelic indie rock around 2000." },
+  { to = "mercury-rev", type = "similar", proximity = 4, note = "Dreamy, orchestral indie of the same era." },
+  { to = "sparklehorse", type = "similar", proximity = 4, note = "Fragile lo-fi Americana with odd electronic textures." },
+  { to = "pavement", type = "influence", proximity = 3, note = "90s lo-fi slacker indie that shaped the early sound." },
+  { to = "modest-mouse", type = "similar", proximity = 3, note = "West Coast indie rock with rural-suburban unease." },
+  { to = "neil-young", type = "influence", proximity = 3, note = "Jason Lytle's high voice and country-rock melancholy." },
+]

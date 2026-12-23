@@ -5,4 +5,26 @@ spotify = "6M2wZ9GZgrQXHCFfjv46we"
 begin = "1995"
 origin = "London"
 
-tags = ["uk"]
+tags = ["dance-pop", "pop", "nu-disco", "electropop", "uk"]
+
+tops = [
+  "New Rules",
+  "Don’t Start Now",
+  "Levitating",
+  "One Kiss",
+  "Physical",
+  "IDGAF",
+  "Break My Heart",
+  "Houdini",
+  "Be the One",
+  "Dance the Night",
+]
+
+links = [
+  { to = "kylie-minogue", type = "influence", proximity = 4, note = "A model for the disco-pop of Future Nostalgia." },
+  { to = "rita-ora", type = "similar", proximity = 4, note = "London dance-pop star, also of Kosovo-Albanian descent." },
+  { to = "doja-cat", type = "similar", proximity = 3, note = "Disco-tinged chart pop of the same era." },
+  { to = "madonna", type = "influence", proximity = 3, note = "The template for dance-floor pop she draws on." },
+  { to = "calvin-harris", type = "similar", proximity = 3, note = "House-pop hitmaker and her partner on \"One Kiss\"." },
+  { to = "sabrina-carpenter", type = "similar", proximity = 3, note = "Retro-styled, playful 2020s pop." },
+]

@@ -5,4 +5,26 @@ spotify = "7Gf3LSwa5hh8Cjo60WhVjC"
 begin = "1975"
 origin = "Denver"
 
-tags = []
+tags = ["neo-soul", "r-and-b", "soul", "singer-songwriter"]
+
+tops = [
+  "Video",
+  "Brown Skin",
+  "I Am Not My Hair",
+  "Ready for Love",
+  "Strength, Courage & Wisdom",
+  "Little Things",
+  "There's Hope",
+  "The Truth",
+  "Beautiful Flower",
+  "Wonderful (Stevie Wonder Dedication)",
+]
+
+links = [
+  { to = "jill-scott", type = "similar", proximity = 5, note = "Both broke through in the early-2000s neo soul wave with a warm, positive style." },
+  { to = "erykah-badu", type = "similar", proximity = 4, note = "A central neo soul figure with the same organic, spiritual approach." },
+  { to = "ms-lauryn-hill", type = "similar", proximity = 4, note = "Writes conscious, acoustic-leaning soul that speaks to self-worth." },
+  { to = "musiq-soulchild", type = "scene", proximity = 3, note = "A neo soul peer from the same era and label scene." },
+  { to = "alicia-keys", type = "scene", proximity = 3, note = "Another soul singer-songwriter who broke through in 2001." },
+  { to = "stevie-wonder", type = "influence", proximity = 4, note = "A main influence on her; she dedicated 'Wonderful' to him." },
+]

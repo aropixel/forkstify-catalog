@@ -6,4 +6,27 @@ begin = "1917"
 end = "1995"
 origin = "Steubenville"
 
-tags = ["us"]
+tags = ["traditional-pop", "vocal-jazz", "easy-listening", "country-pop", "us"]
+
+tops = [
+  "That’s Amore",
+  "Everybody Loves Somebody",
+  "Ain’t That a Kick in the Head",
+  "Sway",
+  "Memories Are Made of This",
+  "Volare (Nel blu dipinto di blu)",
+  "Return to Me",
+  "You’re Nobody ’Til Somebody Loves You",
+  "Let It Snow! Let It Snow! Let It Snow!",
+  "Buona sera",
+]
+
+links = [
+  { to = "frank-sinatra", type = "scene", proximity = 5, note = "Fellow Rat Pack crooner and his closest musical peer." },
+  { to = "sammy-davis-jr", type = "scene", proximity = 4, note = "Rat Pack partner on stage and on record." },
+  { to = "perry-como", type = "similar", proximity = 4, note = "Relaxed Italian-American crooner of the same era." },
+  { to = "bing-crosby", type = "influence", proximity = 4, note = "Martin modeled his easygoing crooning style on Crosby." },
+  { to = "tony-bennett", type = "similar", proximity = 4, note = "Italian-American singer of the Great American Songbook, same generation." },
+  { to = "louis-prima", type = "similar", proximity = 4, note = "Italian-American swing entertainer with a similar playful Italian flavor." },
+  { to = "jerry-vale", type = "similar", proximity = 3, note = "Italian-American pop crooner singing a similar repertoire." },
+]

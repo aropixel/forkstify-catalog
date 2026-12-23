@@ -5,4 +5,26 @@ spotify = "7DlD7rLG9MKuvXtTeACzkO"
 begin = "2017"
 origin = "London"
 
-tags = ["uk", "2010s"]
+tags = ["post-punk", "spoken-word", "art-punk", "indie-rock", "uk", "2010s"]
+
+tops = [
+  "Scratchcard Lanyard",
+  "Strong Feelings",
+  "New Long Leg",
+  "Magic of Meghan",
+  "Anna Calls From the Arctic",
+  "Don’t Press Me",
+  "Gary Ashby",
+  "Hit My Head All Day",
+  "Unsmart Lady",
+  "Viking Hair",
+]
+
+links = [
+  { to = "squid", type = "scene", proximity = 4, note = "Part of the same wave of London post-punk at the turn of the 2020s." },
+  { to = "yard-act", type = "similar", proximity = 4, note = "Deadpan spoken vocals over taut post-punk." },
+  { to = "life-without-buildings", type = "similar", proximity = 4, note = "Talk-sung, stream-of-consciousness vocals over angular indie rock." },
+  { to = "black-midi", type = "scene", proximity = 3, note = "Same 2020s British post-punk revival, from the Windmill Brixton circuit." },
+  { to = "shame", type = "scene", proximity = 3, note = "South London post-punk peers." },
+  { to = "the-fall", type = "influence", proximity = 3, note = "Model for spoken, sardonic post-punk." },
+]

@@ -6,4 +6,25 @@ begin = "1904"
 end = "1943"
 origin = "New York"
 
-tags = ["us"]
+tags = ["stride", "swing", "jazz", "vocal-jazz", "us"]
+
+tops = [
+  "Ain't Misbehavin'",
+  "Honeysuckle Rose",
+  "Your Feet's Too Big",
+  "The Joint Is Jumpin'",
+  "I'm Gonna Sit Right Down and Write Myself a Letter",
+  "Handful of Keys",
+  "The Jitterbug Waltz",
+  "It's A Sin To Tell A Lie",
+  "Squeeze Me",
+  "Viper's Drag",
+]
+
+links = [
+  { to = "james-p-johnson", type = "influence", proximity = 5, note = "Waller's mentor and the father of Harlem stride piano." },
+  { to = "willie-the-lion-smith", type = "scene", proximity = 5, note = "With Johnson and Waller, one of the big three Harlem stride pianists." },
+  { to = "art-tatum", type = "influence", proximity = 4, note = "Built on Waller's stride technique; Waller famously praised him." },
+  { to = "count-basie", type = "influence", proximity = 4, note = "Learned stride and organ from Waller in Harlem." },
+  { to = "louis-armstrong", type = "scene", proximity = 3, note = "Fellow jazz star of the era who made Waller's songs into hits." },
+]

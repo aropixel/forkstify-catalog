@@ -5,4 +5,24 @@ spotify = "00G1NTDAoU7rBpjG4KoYAM"
 begin = "1962"
 origin = "Tokyo"
 
-tags = ["jp"]
+tags = ["abstract-hip-hop", "trip-hop", "instrumental-hip-hop", "turntablism", "jp"]
+
+tops = [
+  "Kemuri",
+  "Meiso",
+  "Only the Strong Survive",
+  "Lost & Found (S.F.L.)",
+  "Final Home",
+  "Duality",
+  "Shin-Sekai",
+  "Escape",
+  "Yeah",
+]
+
+links = [
+  { to = "dj-shadow", type = "similar", proximity = 5, note = "Fellow Mo' Wax instrumental hip hop pioneer and collaborator." },
+  { to = "dj-cam", type = "similar", proximity = 4, note = "Moody abstract hip hop beats of the same era." },
+  { to = "nujabes", type = "influence", proximity = 4, note = "Later Japanese instrumental hip hop producer in his wake." },
+  { to = "dj-spooky", type = "similar", proximity = 3, note = "Illbient/abstract turntable experimentation." },
+  { to = "kid-koala", type = "similar", proximity = 3, note = "Turntablist working in instrumental hip hop." },
+]

@@ -5,4 +5,26 @@ spotify = "7oPftvlwr6VrsViSDV7fJY"
 begin = "1989"
 origin = "Berkeley"
 
-tags = ["us", "80s"]
+tags = ["pop-punk", "punk-rock", "alternative-rock", "us", "80s"]
+
+tops = [
+  "Basket Case",
+  "American Idiot",
+  "Boulevard of Broken Dreams",
+  "When I Come Around",
+  "Longview",
+  "Good Riddance (Time of Your Life)",
+  "Wake Me Up When September Ends",
+  "Holiday",
+  "Welcome to Paradise",
+  "21 Guns",
+]
+
+links = [
+  { to = "the-offspring", type = "similar", proximity = 5, note = "California punk band that broke into the mainstream in 1994 along with them." },
+  { to = "blink-182", type = "similar", proximity = 4, note = "Pop-punk band that came up right after them." },
+  { to = "rancid", type = "scene", proximity = 4, note = "Came out of the same East Bay Gilman Street punk scene." },
+  { to = "operation-ivy", type = "influence", proximity = 4, note = "East Bay ska-punk band that shaped early Green Day." },
+  { to = "the-clash", type = "influence", proximity = 4, note = "Model for their political punk anthems." },
+  { to = "jawbreaker", type = "scene", proximity = 3, note = "Bay Area punk contemporaries of the early 1990s." },
+]

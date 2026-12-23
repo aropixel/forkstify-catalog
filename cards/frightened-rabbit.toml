@@ -5,4 +5,26 @@ spotify = "6fVcDUckTwxqg56qNsEvUr"
 begin = "2003"
 origin = "Selkirk"
 
-tags = ["uk", "2000s"]
+tags = ["indie-rock", "indie-folk", "alternative-rock", "uk", "2000s"]
+
+tops = [
+  "The Modern Leper",
+  "Keep Yourself Warm",
+  "Swim Until You Can’t See Land",
+  "The Woodpile",
+  "Old Old Fashioned",
+  "Head Rolls Off",
+  "Holy",
+  "Living in Colour",
+  "Poke",
+  "Get Out",
+]
+
+links = [
+  { to = "the-twilight-sad", type = "scene", proximity = 5, note = "Fellow Scottish indie band from the same era with heavy Scottish-accented vocals, and close friends." },
+  { to = "we-were-promised-jetpacks", type = "scene", proximity = 4, note = "Scottish anthemic indie rock, also on Fat Cat Records." },
+  { to = "admiral-fallow", type = "similar", proximity = 4, note = "Scottish folk-tinged indie with confessional lyrics." },
+  { to = "the-national", type = "similar", proximity = 4, note = "Brooding, emotional indie rock with a cult following." },
+  { to = "idlewild", type = "scene", proximity = 3, note = "Earlier Scottish indie rock that shares their literate, emotional sound." },
+  { to = "biffy-clyro", type = "scene", proximity = 3, note = "Scottish alternative rock from the same years." },
+]

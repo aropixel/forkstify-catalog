@@ -5,4 +5,26 @@ spotify = "68HFSFMCZzyRjkkm9bv5Vt"
 begin = "1994"
 origin = "Tønsberg"
 
-tags = ["no", "90s"]
+tags = ["nu-jazz", "jazz-fusion", "post-rock", "progressive-rock", "no", "90s"]
+
+tops = [
+  "Animal Chin",
+  "Day",
+  "Oslo Skyline",
+  "Swedenborgske Rom",
+  "All I Know Is Tonight",
+  "One-Armed Bandit",
+  "Toccata",
+  "Starfire",
+  "Tomita",
+  "Kitty Wú",
+]
+
+links = [
+  { to = "tortoise", type = "similar", proximity = 4, note = "Instrumental post-rock blending jazz, electronics and intricate rhythms." },
+  { to = "the-cinematic-orchestra", type = "similar", proximity = 4, note = "Big-ensemble cinematic nu jazz with electronic textures, also on Ninja Tune." },
+  { to = "supersilent", type = "scene", proximity = 3, note = "Norwegian experimental jazz scene that mixes improvisation and electronics." },
+  { to = "bugge-wesseltoft", type = "scene", proximity = 3, note = "Leading figure of the Norwegian nu jazz movement of the same era." },
+  { to = "shining", type = "scene", proximity = 3, note = "Norwegian jazz-rooted band pushing into prog and rock territory." },
+  { to = "lindstrom", type = "scene", proximity = 3, note = "Norwegian cosmic disco producer who remixed and shares their synth-heavy, motorik side." },
+]

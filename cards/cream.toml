@@ -6,8 +6,26 @@ begin = "1966"
 end = "1968"
 origin = "London"
 
-tags = ["uk", "60s"]
+tags = ["blues-rock", "psychedelic-rock", "hard-rock", "acid-rock", "uk", "60s"]
 
 links = [
   { to = "eric-clapton", type = "member", note = "member (1966–1968)" },
+  { to = "the-jimi-hendrix-experience", type = "similar", proximity = 5, note = "The other loud, psychedelic blues power trio of late-'60s London." },
+  { to = "led-zeppelin", type = "influence", proximity = 4, note = "Built heavy blues rock on the ground Cream had laid." },
+  { to = "mountain", type = "influence", proximity = 4, note = "Heavy blues rock band led by Cream's producer Felix Pappalardi, closely modelled on Cream's sound." },
+  { to = "traffic", type = "scene", proximity = 3, note = "Psychedelic British blues-rock from the same era and circle of musicians." },
+  { to = "grand-funk-railroad", type = "influence", proximity = 3, note = "American power trio that took up Cream's heavy jamming approach." },
+]
+
+tops = [
+  "Sunshine of Your Love",
+  "White Room",
+  "Crossroads",
+  "Strange Brew",
+  "Badge",
+  "I Feel Free",
+  "Tales of Brave Ulysses",
+  "Spoonful",
+  "I’m So Glad",
+  "Politician",
 ]

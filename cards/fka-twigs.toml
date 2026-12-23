@@ -5,4 +5,25 @@ spotify = "6nB0iY1cjSY1KyhYyuIIKH"
 begin = "1988"
 origin = "Cheltenham"
 
-tags = []
+tags = ["art-pop", "alternative-r-and-b", "experimental-electronic", "trip-hop"]
+
+tops = [
+  "Two Weeks",
+  "cellophane",
+  "Water Me",
+  "Pendulum",
+  "Papi Pacify",
+  "home with you",
+  "Video Girl",
+  "Eusexua",
+  "tears in the club",
+  "Glass & Patron",
+]
+
+links = [
+  { to = "bjork", type = "similar", proximity = 4, note = "Both make avant-garde, bodily electronic pop with ambitious visuals." },
+  { to = "arca", type = "similar", proximity = 4, note = "Arca co-produced much of twigs' early work and has the same deconstructed sound." },
+  { to = "kelela", type = "similar", proximity = 4, note = "Both make experimental, club-tinged alternative R&B." },
+  { to = "sevdaliza", type = "similar", proximity = 4, note = "Both make dark, sensual art-pop and trip hop." },
+  { to = "kate-bush", type = "influence", proximity = 3, note = "Theatrical British art-pop that combines dance and voice." },
+]

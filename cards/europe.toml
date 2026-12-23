@@ -5,4 +5,27 @@ spotify = "7Js6Lde8thlIHXggv2SCBz"
 begin = "1982"
 origin = "Upplands Väsby"
 
-tags = ["se", "80s"]
+tags = ["glam-metal", "hard-rock", "heavy-metal", "aor", "se", "80s"]
+
+tops = [
+  "The Final Countdown",
+  "Rock the Night",
+  "Carrie",
+  "Cherokee",
+  "Superstitious",
+  "Open Your Heart",
+  "Seven Doors Hotel",
+  "Wings of Tomorrow",
+  "Prisoners in Paradise",
+  "Ninja",
+]
+
+links = [
+  { to = "bon-jovi", type = "similar", proximity = 4, note = "Bon Jovi made the same kind of anthemic, keyboard-heavy 1980s hard rock that topped the charts." },
+  { to = "def-leppard", type = "similar", proximity = 4, note = "Polished, melodic 1980s arena hard rock." },
+  { to = "whitesnake", type = "similar", proximity = 4, note = "Big, melodic hair-metal-era hard rock with strong vocals." },
+  { to = "treat", type = "scene", proximity = 4, note = "A Swedish melodic hard rock band from the same 1980s scene." },
+  { to = "dokken", type = "similar", proximity = 3, note = "Melodic 1980s metal driven by guitar heroics." },
+  { to = "rainbow", type = "influence", proximity = 3, note = "Rainbow's melodic hard rock was a stated early influence." },
+  { to = "deep-purple", type = "influence", proximity = 3, note = "Shaped their organ-and-guitar hard rock sound." },
+]

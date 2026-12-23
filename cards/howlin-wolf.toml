@@ -6,4 +6,26 @@ begin = "1910"
 end = "1976"
 origin = "White Station"
 
-tags = ["us"]
+tags = ["chicago-blues", "electric-blues", "delta-blues", "us"]
+
+tops = [
+  "Smokestack Lightning",
+  "Spoonful",
+  "The Red Rooster",
+  "Killing Floor",
+  "Back Door Man",
+  "Moanin’ at Midnight",
+  "Wang Dang Doodle",
+  "I Ain't Superstitious",
+  "Evil",
+  "Sittin’ on Top of the World",
+]
+
+links = [
+  { to = "muddy-waters", type = "similar", proximity = 5, note = "His Chess Records rival and fellow giant of Chicago blues." },
+  { to = "willie-dixon", type = "scene", proximity = 4, note = "Chess songwriter behind many of his hits." },
+  { to = "john-lee-hooker", type = "similar", proximity = 4, note = "Raw, hypnotic, deep-voiced postwar electric blues." },
+  { to = "little-walter", type = "scene", proximity = 4, note = "Chess Records Chicago blues of the 1950s." },
+  { to = "charley-patton", type = "influence", proximity = 4, note = "Delta mentor who shaped his style." },
+  { to = "elmore-james", type = "similar", proximity = 3, note = "Intense Delta-rooted electric blues." },
+]

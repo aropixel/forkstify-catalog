@@ -5,4 +5,25 @@ spotify = "5R874BNGBPyTMu2pxo834G"
 begin = "1994"
 origin = "La Riche"
 
-tags = ["fr", "90s"]
+tags = ["dub", "post-rock", "trip-hop", "electronic", "fr", "90s"]
+
+tops = [
+  "Volfoni’s Revenge",
+  "Leopoldine",
+  "Adamantium",
+  "Naphtaline",
+  "Break or Die",
+  "Le lac des signes",
+  "Via Continum",
+  "Firedamp",
+  "Born in Valhalla",
+  "Subaphonic",
+]
+
+links = [
+  { to = "high-tone", type = "scene", proximity = 4, note = "French electro-dub band from the same late-1990s scene." },
+  { to = "zenzile", type = "scene", proximity = 4, note = "French dub band that also moved toward post-rock and cinematic textures." },
+  { to = "hint", type = "similar", proximity = 3, note = "French band mixing post-rock and electronics; they toured together." },
+  { to = "brain-damage", type = "scene", proximity = 3, note = "Dark French dub project from the same scene." },
+  { to = "le-peuple-de-l-herbe", type = "scene", proximity = 3, note = "French electronic act of the same era mixing dub, trip hop and breakbeat." },
+]

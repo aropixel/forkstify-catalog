@@ -5,4 +5,27 @@ spotify = "6aaMZ3fcfLv4tEbmY7bjRM"
 begin = "1991"
 origin = "Chattanooga"
 
-tags = ["us"]
+tags = ["southern-hip-hop", "alternative-hip-hop", "hip-hop", "us"]
+
+tops = [
+  "Free Lunch",
+  "Lay Wit Ya",
+  "Heavenly Father",
+  "Wat U Sed",
+  "Park",
+  "4r Da Squaw",
+  "Rope // Rosegold",
+  "Headshots (4r Da Locals)",
+  "RIP Young",
+  "Shot You Down",
+]
+
+links = [
+  { to = "schoolboy-q", type = "scene", proximity = 4, note = "TDE labelmate with the same laid-back, hazy rap." },
+  { to = "ab-soul", type = "scene", proximity = 4, note = "TDE labelmate known for introspective, druggy verses." },
+  { to = "kendrick-lamar", type = "scene", proximity = 4, note = "Leading figure of the TDE roster Rashad came up in." },
+  { to = "sza", type = "scene", proximity = 3, note = "TDE labelmate from the same mid-2010s class of signees." },
+  { to = "outkast", type = "influence", proximity = 4, note = "Southern rap touchstone behind his drawl and rhythms." },
+  { to = "ugk", type = "influence", proximity = 3, note = "Classic Southern rap he often nods to." },
+  { to = "earl-sweatshirt", type = "similar", proximity = 3, note = "Mumbled, introspective rap about depression and addiction." },
+]

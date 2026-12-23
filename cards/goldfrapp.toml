@@ -5,4 +5,25 @@ spotify = "5BKsn7SCN2XmbF7apdCpRS"
 begin = "1999"
 origin = "Bath"
 
-tags = ["uk", "90s"]
+tags = ["synth-pop", "electronic", "trip-hop", "dream-pop", "uk", "90s"]
+
+tops = [
+  "Strict Machine",
+  "Ooh La La",
+  "Lovely Head",
+  "Utopia",
+  "Train",
+  "Number 1",
+  "Ride a White Horse",
+  "Rocket",
+  "Happiness",
+  "Black Cherry",
+]
+
+links = [
+  { to = "moloko", type = "similar", proximity = 4, note = "Quirky British electronic pop fronted by a striking female singer." },
+  { to = "roisin-murphy", type = "similar", proximity = 4, note = "Glamorous, art-leaning electro-disco pop." },
+  { to = "ladytron", type = "similar", proximity = 4, note = "Cool, glossy British synth-pop of the 2000s." },
+  { to = "portishead", type = "scene", proximity = 4, note = "Cinematic downtempo from Bristol and Bath, close to Felt Mountain." },
+  { to = "lamb", type = "similar", proximity = 3, note = "Atmospheric British trip hop with female vocals." },
+]

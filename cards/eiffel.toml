@@ -5,4 +5,22 @@ spotify = "5lntHrcFictDwCXOpdwHE9"
 begin = "1998"
 origin = "Paris"
 
-tags = ["fr", "90s"]
+tags = ["alternative-rock", "indie-rock", "fr", "90s"]
+
+tops = [
+  "Place de mon cœur",
+  "Hype",
+  "Te revoir",
+  "À tout moment la rue",
+  "Abricotine & Quality Street",
+  "Sombre",
+  "Foule monstre",
+]
+
+links = [
+  { to = "noir-desir", type = "similar", proximity = 5, note = "Intense French-language rock from the same Bordeaux circle." },
+  { to = "pixies", type = "influence", proximity = 4, note = "Their alt-rock dynamics shaped Eiffel's sound." },
+  { to = "saez", type = "similar", proximity = 3, note = "Impassioned French alt-rock from the 2000s." },
+  { to = "luke", type = "scene", proximity = 3, note = "Part of the same 2000s French rock scene." },
+  { to = "dionysos", type = "scene", proximity = 3, note = "Another French alternative rock band of the same era." },
+]

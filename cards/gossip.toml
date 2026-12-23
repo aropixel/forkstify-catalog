@@ -5,4 +5,26 @@ spotify = "3sFTupo9UGgrujjN21BjwR"
 begin = "1999"
 origin = "Searcy"
 
-tags = ["us", "90s"]
+tags = ["dance-punk", "indie-rock", "garage-punk", "post-punk-revival", "us", "90s"]
+
+tops = [
+  "Standing in the Way of Control",
+  "Heavy Cross",
+  "Listen Up!",
+  "Perfect World",
+  "Move in the Right Direction",
+  "Jealous Girls",
+  "Love Long Distance",
+  "Pop Goes the World",
+  "Yr Mangled Heart",
+  "Get a Job",
+]
+
+links = [
+  { to = "le-tigre", type = "similar", proximity = 4, note = "Queer feminist dance-punk with a riot grrrl background." },
+  { to = "bikini-kill", type = "influence", proximity = 4, note = "Riot grrrl punk that shaped Gossip's early raw sound and politics." },
+  { to = "sleater-kinney", type = "scene", proximity = 3, note = "Kill Rock Stars labelmates from the Olympia/Portland punk scene." },
+  { to = "yeah-yeah-yeahs", type = "similar", proximity = 4, note = "2000s garage punk led by a charismatic frontwoman, drifting toward dance." },
+  { to = "css", type = "similar", proximity = 3, note = "Sassy 2000s dance-punk; they also remixed Gossip." },
+  { to = "the-rapture", type = "similar", proximity = 3, note = "Disco-punk crossover of the same era." },
+]

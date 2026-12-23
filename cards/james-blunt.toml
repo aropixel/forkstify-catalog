@@ -5,4 +5,26 @@ spotify = "7KMqksf0UMdyA0UCf4R3ux"
 begin = "1974"
 origin = "Tidworth"
 
-tags = ["uk"]
+tags = ["pop-rock", "soft-rock", "singer-songwriter", "uk"]
+
+tops = [
+  "You're Beautiful",
+  "Goodbye My Lover",
+  "Wisemen",
+  "1973",
+  "High",
+  "Bonfire Heart",
+  "Same Mistake",
+  "Carry You Home",
+  "Stay the Night",
+  "OK",
+]
+
+links = [
+  { to = "james-morrison", type = "similar", proximity = 4, note = "British acoustic pop singer-songwriter from the same mid-2000s wave." },
+  { to = "daniel-powter", type = "similar", proximity = 4, note = "Piano-led mid-2000s soft pop ballads." },
+  { to = "david-gray", type = "similar", proximity = 3, note = "Emotional British singer-songwriter pop." },
+  { to = "paolo-nutini", type = "scene", proximity = 3, note = "UK singer-songwriter who broke through in the same era." },
+  { to = "ed-sheeran", type = "similar", proximity = 3, note = "Acoustic British pop songwriting; he co-wrote songs with Blunt." },
+  { to = "tom-odell", type = "similar", proximity = 3, note = "Heartfelt British piano and guitar pop ballads." },
+]

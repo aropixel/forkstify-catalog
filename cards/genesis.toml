@@ -6,9 +6,28 @@ begin = "1967"
 end = "2022"
 origin = "Godalming"
 
-tags = ["uk", "60s"]
+tags = ["progressive-rock", "symphonic-prog", "pop-rock", "art-rock", "uk", "60s"]
 
 links = [
   { to = "peter-gabriel", type = "member", note = "member (1967–1975)" },
   { to = "phil-collins", type = "member", note = "member (2006–2022)" },
+  { to = "yes", type = "similar", proximity = 5, note = "Fellow leading British symphonic prog band of the early 1970s." },
+  { to = "gentle-giant", type = "similar", proximity = 4, note = "Intricate, very English progressive rock from the same years." },
+  { to = "van-der-graaf-generator", type = "scene", proximity = 4, note = "Charisma Records labelmates in the early-1970s British prog scene." },
+  { to = "king-crimson", type = "influence", proximity = 4, note = "In the Court of the Crimson King shaped early Genesis's Mellotron-heavy sound." },
+  { to = "marillion", type = "influence", proximity = 4, note = "The leading neo-prog band, built largely on the Gabriel-era Genesis model." },
+  { to = "emerson-lake-and-palmer", type = "similar", proximity = 3, note = "Keyboard-driven British prog of the same era." },
+]
+
+tops = [
+  "Supper’s Ready",
+  "Firth of Fifth",
+  "The Carpet Crawlers",
+  "I Know What I Like (In Your Wardrobe)",
+  "The Musical Box",
+  "Follow You Follow Me",
+  "Turn It On Again",
+  "Mama",
+  "Invisible Touch",
+  "Land of Confusion",
 ]

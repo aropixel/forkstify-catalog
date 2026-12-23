@@ -5,4 +5,24 @@ spotify = "5KQuLhckFhcox1K9UCgLuV"
 begin = "2009"
 origin = "Nice"
 
-tags = ["fr", "2000s"]
+tags = ["indie-pop", "electropop", "synth-pop", "pop-rock", "fr", "2000s"]
+
+tops = [
+  "Just Need Your Love",
+  "Like boys",
+  "Young leaders",
+  "We Light the Sunshine",
+  "The Fear Is Blue",
+  "Too Young",
+  "Lonely Baby",
+  "Don’t Wait For Me",
+  "C’est la vie",
+  "Cause I Got a Chance",
+]
+
+links = [
+  { to = "pony-pony-run-run", type = "similar", proximity = 4, note = "French band singing catchy English-language electro-pop." },
+  { to = "christine-and-the-queens", type = "scene", proximity = 3, note = "French synth-pop from the same years, with a queer-positive image." },
+  { to = "phoenix", type = "similar", proximity = 3, note = "French band singing bright, English-language indie pop." },
+  { to = "shaka-ponk", type = "scene", proximity = 3, note = "High-energy French band singing in English, known for its live shows." },
+]

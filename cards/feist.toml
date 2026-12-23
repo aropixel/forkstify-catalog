@@ -5,4 +5,26 @@ spotify = "6CWTBjOJK75cTE8Xv8u1kj"
 begin = "1976"
 origin = "Amherst"
 
-tags = ["ca"]
+tags = ["indie-pop", "singer-songwriter", "chamber-pop", "indie-folk", "ca"]
+
+tops = [
+  "1234",
+  "Mushaboom",
+  "My Moon My Man",
+  "I Feel It All",
+  "Inside and Out",
+  "Let It Die",
+  "How Come You Never Go There",
+  "The Water",
+  "Secret Heart",
+  "The Limit to Your Love",
+]
+
+links = [
+  { to = "cat-power", type = "similar", proximity = 4, note = "Intimate, smoky singer-songwriter indie with a soul and folk undertow." },
+  { to = "emiliana-torrini", type = "similar", proximity = 4, note = "Delicate, playful folk-pop with a hushed, distinctive voice." },
+  { to = "chilly-gonzales", type = "scene", proximity = 4, note = "A fellow Canadian from the Berlin/Paris circle and her long-time co-producer and pianist." },
+  { to = "emily-haines", type = "scene", proximity = 3, note = "A Toronto singer from the same Broken Social Scene circle." },
+  { to = "regina-spektor", type = "similar", proximity = 3, note = "Quirky, piano-and-voice indie pop from the same 2000s wave." },
+  { to = "kings-of-convenience", type = "similar", proximity = 3, note = "Soft acoustic indie pop; she sang on their song Know-How." },
+]

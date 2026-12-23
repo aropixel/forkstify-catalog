@@ -5,4 +5,18 @@ spotify = "7mLoDOOVW8VlPUTii10xH5"
 begin = "1975"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["french-house", "house", "disco", "fr"]
+
+tops = [
+  "First",
+  "Honeymoon",
+  "Unplugged",
+]
+
+links = [
+  { to = "daft-punk", type = "scene", proximity = 4, note = "Core of the same Paris filter-house circle; Falcon co-produced on their records." },
+  { to = "alan-braxe", type = "similar", proximity = 4, note = "Same Roulé/Crydamoure-era French filter house." },
+  { to = "stardust", type = "scene", proximity = 4, note = "Roulé-label French touch from the same circle." },
+  { to = "cassius", type = "scene", proximity = 3, note = "Late-90s Paris French touch scene." },
+  { to = "fred-falke", type = "similar", proximity = 3, note = "Disco-sampling French house in the same vein." },
+]

@@ -5,4 +5,23 @@ spotify = "52MTyKpEJBAnWj1oVNYGTj"
 begin = "2000"
 origin = "Marly-le-Roi"
 
-tags = ["fr", "2000s"]
+tags = ["roots-reggae", "reggae", "dub", "fr", "2000s"]
+
+tops = [
+  "Marley",
+  "Quitter Paname",
+  "Non je ne regrette rien",
+  "Dialogue de sourds",
+  "Les pages se tournent",
+  "Poupées russes",
+  "Entre les lignes",
+  "La Route des songes",
+]
+
+links = [
+  { to = "broussai", type = "scene", proximity = 4, note = "French roots reggae band of the same era with conscious French lyrics." },
+  { to = "dub-inc", type = "scene", proximity = 4, note = "A leading band of the 2000s French reggae scene." },
+  { to = "sinsemilia", type = "similar", proximity = 4, note = "Activist French-language roots reggae band." },
+  { to = "naaman", type = "similar", proximity = 3, note = "French roots reggae act from the same circuit." },
+  { to = "tiken-jah-fakoly", type = "similar", proximity = 3, note = "Political roots reggae sung partly in French." },
+]

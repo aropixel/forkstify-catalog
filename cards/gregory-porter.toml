@@ -5,4 +5,25 @@ spotify = "06nevPmNVfWUXyZkccahL8"
 begin = "1971"
 origin = "Sacramento"
 
-tags = ["us"]
+tags = ["vocal-jazz", "soul-jazz", "soul", "us"]
+
+tops = [
+  "Liquid Spirit",
+  "Hey Laura",
+  "1960 What?",
+  "Be Good (Lion’s Song)",
+  "Take Me to the Alley",
+  "No Love Dying",
+  "Don’t Be a Fool",
+  "Revival",
+  "Holding On",
+  "Water Under Bridges",
+]
+
+links = [
+  { to = "kurt-elling", type = "similar", proximity = 4, note = "Contemporary male jazz baritone working the same straight-ahead and soul territory." },
+  { to = "jose-james", type = "similar", proximity = 4, note = "Jazz singer mixing soul and groove in the same generation." },
+  { to = "nat-king-cole", type = "influence", proximity = 5, note = "His main inspiration; he recorded a whole tribute album to Cole." },
+  { to = "bill-withers", type = "influence", proximity = 4, note = "Warm, plain-spoken soul songwriting he draws on." },
+  { to = "donny-hathaway", type = "influence", proximity = 4, note = "Gospel-rooted soul singing in the same vein." },
+]

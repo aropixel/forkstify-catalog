@@ -5,4 +5,25 @@ spotify = "2HHmvvSQ44ePDH7IKVzgK0"
 begin = "1992"
 origin = "Toulouse"
 
-tags = ["fr"]
+tags = ["electropop", "pop", "world-fusion", "afrobeats", "fr"]
+
+tops = [
+  "Come",
+  "Makeba",
+  "Heads Up",
+  "Alright",
+  "Star",
+  "The Fool",
+  "Take a Chance",
+  "Mr Johnson",
+  "Dynabeat",
+  "Oh Man",
+]
+
+links = [
+  { to = "christine-and-the-queens", type = "scene", proximity = 3, note = "French electropop star of the same mid-2010s generation." },
+  { to = "santigold", type = "similar", proximity = 4, note = "Pop with bright global beats, dub and African influences." },
+  { to = "m-i-a", type = "similar", proximity = 3, note = "Globally sourced rhythms and DIY electro-pop attitude." },
+  { to = "yael-naim", type = "scene", proximity = 3, note = "French artist with an English-language, worldly pop sound." },
+  { to = "stromae", type = "similar", proximity = 3, note = "French-speaking electropop drawing on African rhythms, with strong visual concepts." },
+]

@@ -6,10 +6,29 @@ begin = "1940"
 end = "1993"
 origin = "Baltimore"
 
-tags = ["us"]
+tags = ["experimental-rock", "progressive-rock", "jazz-fusion", "comedy-rock", "us"]
 
 links = [
   { to = "captain-beefheart", type = "collab" },
   { to = "tina-turner", type = "collab" },
   { to = "the-mothers-of-invention", type = "member", note = "member (1964–1975)" },
+  { to = "edgard-varese", type = "influence", proximity = 5, note = "The modernist composer Zappa called his central inspiration." },
+  { to = "the-residents", type = "similar", proximity = 4, note = "Satirical, experimental American rock." },
+  { to = "henry-cow", type = "similar", proximity = 3, note = "Avant-prog that mixes rock, jazz and contemporary composition." },
+  { to = "gentle-giant", type = "similar", proximity = 3, note = "Complex, very intricate progressive rock from the 1970s." },
+  { to = "mr-bungle", type = "influence", proximity = 4, note = "Genre-switching, absurdist rock in Zappa's lineage." },
+  { to = "primus", type = "influence", proximity = 3, note = "Quirky virtuoso rock with plenty of humor, openly Zappa-inspired." },
+]
+
+tops = [
+  "Peaches en Regalia",
+  "Bobby Brown",
+  "Valley Girl",
+  "Don’t Eat the Yellow Snow",
+  "Joe’s Garage",
+  "Willie the Pimp",
+  "Cosmik Debris",
+  "Inca Roads",
+  "Dancin’ Fool",
+  "Watermelon in Easter Hay",
 ]

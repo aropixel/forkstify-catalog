@@ -5,4 +5,26 @@ spotify = "1WHoAjAWGx5qLsgzpaOk7W"
 begin = "2004"
 origin = "New York"
 
-tags = ["us", "2000s"]
+tags = ["nu-disco", "house", "dance-pop", "electronic", "us", "2000s"]
+
+tops = [
+  "Blind",
+  "You Belong",
+  "Athene",
+  "Hercules Theme",
+  "My House",
+  "Painted Eyes",
+  "I Try to Talk to You",
+  "Do You Feel the Same?",
+  "Controller",
+  "Raise Me Up",
+]
+
+links = [
+  { to = "arthur-russell", type = "influence", proximity = 4, note = "Butler's disco-meets-avant-garde approach comes straight from Russell's left-field disco." },
+  { to = "hot-chip", type = "similar", proximity = 4, note = "Indie dance acts of the same era with emotional, disco-and-house-rooted songs." },
+  { to = "the-juan-maclean", type = "scene", proximity = 4, note = "New York DFA-era disco revival with house roots and dancefloor focus." },
+  { to = "roisin-murphy", type = "similar", proximity = 4, note = "Stylish, queer-friendly disco-house pop with a strong diva voice at the centre." },
+  { to = "lcd-soundsystem", type = "scene", proximity = 3, note = "Both came out of the 2000s New York scene that brought disco back to indie audiences." },
+  { to = "sylvester", type = "influence", proximity = 3, note = "The queer disco and hi-NRG tradition the project openly honours." },
+]

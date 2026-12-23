@@ -5,4 +5,26 @@ spotify = "53KwLdlmrlCelAZMaLVZqU"
 begin = "1988"
 origin = "Enfield"
 
-tags = ["uk"]
+tags = ["post-dubstep", "alternative-r-and-b", "electronic", "art-pop", "uk"]
+
+tops = [
+  "Retrograde",
+  "Limit to Your Love",
+  "The Wilhelm Scream",
+  "Overgrown",
+  "Life Round Here",
+  "Say What You Will",
+  "Don’t Miss It",
+  "Barefoot in the Park",
+  "Mile High",
+  "CMYK",
+]
+
+links = [
+  { to = "bon-iver", type = "similar", proximity = 4, note = "Fragile processed vocals and electronic soul; the two worked together on \"Fall Creek Boys Choir\"." },
+  { to = "mount-kimbie", type = "scene", proximity = 4, note = "London post-dubstep peers that Blake played live with." },
+  { to = "burial", type = "influence", proximity = 4, note = "Ghostly UK garage and dubstep that shaped Blake's early sound." },
+  { to = "sampha", type = "similar", proximity = 4, note = "British singer-producer making intimate, piano-led electronic soul." },
+  { to = "frank-ocean", type = "similar", proximity = 4, note = "Minimal, introspective alternative R&B; they have worked together." },
+  { to = "jamie-woon", type = "scene", proximity = 3, note = "London singer bridging soul and post-dubstep production in the same era." },
+]

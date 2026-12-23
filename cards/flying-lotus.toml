@@ -5,4 +5,28 @@ spotify = "29XOeO6KIWxGthejQqn793"
 begin = "1983"
 origin = "Los Angeles"
 
-tags = ["us"]
+tags = ["experimental-hip-hop", "wonky", "idm", "abstract-hip-hop", "us"]
+
+tops = [
+  "Never Catch Me",
+  "Zodiac Shit",
+  "Do the Astral Plane",
+  "Putty Boy Strut",
+  "Massage Situation",
+  "Tea Leaf Dancers",
+  "Until the Quiet Comes",
+  "See Thru to U",
+  "Coronus, the Terminator",
+  "Getting There",
+]
+
+links = [
+  { to = "j-dilla", type = "influence", proximity = 5, note = "His off-kilter beatmaking is the foundation of FlyLo's sound." },
+  { to = "thundercat", type = "similar", proximity = 4, note = "Close collaborator blending jazz fusion and cosmic funk on Brainfeeder." },
+  { to = "madlib", type = "similar", proximity = 4, note = "Jazz-steeped, psychedelic instrumental hip hop." },
+  { to = "teebs", type = "scene", proximity = 4, note = "Low End Theory / Brainfeeder beat scene in Los Angeles." },
+  { to = "the-gaslamp-killer", type = "scene", proximity = 4, note = "Fellow pillar of the LA beat scene." },
+  { to = "daedelus", type = "scene", proximity = 4, note = "LA beat scene peer with eclectic electronic hip hop." },
+  { to = "alice-coltrane", type = "influence", proximity = 4, note = "Spiritual jazz harps and cosmic mood run through his albums." },
+  { to = "aphex-twin", type = "influence", proximity = 3, note = "Warp-label IDM lineage in his glitchy production." },
+]

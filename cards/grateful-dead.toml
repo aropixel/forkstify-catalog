@@ -6,4 +6,26 @@ begin = "1965"
 end = "1995"
 origin = "Palo Alto"
 
-tags = ["us", "60s"]
+tags = ["psychedelic-rock", "jam-band", "country-rock", "folk-rock", "us", "60s"]
+
+tops = [
+  "Truckin’",
+  "Touch of Grey",
+  "Casey Jones",
+  "Uncle John's Band",
+  "Sugar Magnolia",
+  "Friend of the Devil",
+  "Ripple",
+  "Dark Star",
+  "Box of Rain",
+  "Scarlet Begonias",
+]
+
+links = [
+  { to = "jefferson-airplane", type = "scene", proximity = 5, note = "Core band of the 1960s San Francisco psychedelic scene." },
+  { to = "phish", type = "influence", proximity = 5, note = "Leading jam band that took up the Dead's improvising and touring model." },
+  { to = "quicksilver-messenger-service", type = "scene", proximity = 4, note = "San Francisco band known for long guitar jams." },
+  { to = "new-riders-of-the-purple-sage", type = "scene", proximity = 4, note = "Country-rock offshoot of the Dead's own circle." },
+  { to = "the-allman-brothers-band", type = "similar", proximity = 4, note = "Blues- and roots-based rock band known for extended live improvising." },
+  { to = "big-brother-and-the-holding-company", type = "scene", proximity = 3, note = "Played the same Haight-Ashbury ballrooms." },
+]

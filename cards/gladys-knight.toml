@@ -5,4 +5,26 @@ spotify = "2aXiJJHJei5BmCykxI37y0"
 begin = "1944"
 origin = "Atlanta"
 
-tags = ["us"]
+tags = ["soul", "motown", "r-and-b", "pop-soul", "us"]
+
+tops = [
+  "Midnight Train to Georgia",
+  "I Heard It Through the Grapevine",
+  "Neither One of Us (Wants to Be the First to Say Goodbye)",
+  "Every Beat of My Heart",
+  "If I Were Your Woman",
+  "Best Thing That Ever Happened to Me",
+  "I’ve Got to Use My Imagination",
+  "The Way We Were / Try to Remember",
+  "Friendship Train",
+  "Love Overboard",
+]
+
+links = [
+  { to = "aretha-franklin", type = "similar", proximity = 4, note = "Fellow great soul voice with gospel roots, from the same era." },
+  { to = "the-supremes", type = "scene", proximity = 4, note = "Motown labelmates in the 1960s." },
+  { to = "dionne-warwick", type = "similar", proximity = 4, note = "Soul-pop singer who duetted with her on That's What Friends Are For." },
+  { to = "patti-labelle", type = "similar", proximity = 4, note = "Soul diva who also rose fronting a vocal group." },
+  { to = "marvin-gaye", type = "scene", proximity = 3, note = "Motown labelmate who also recorded I Heard It Through the Grapevine." },
+  { to = "the-spinners", type = "similar", proximity = 3, note = "Smooth 70s soul vocal group, Motown alumni like the Pips." },
+]

@@ -5,9 +5,26 @@ spotify = "2FDsdMev4pzIXwoJGXi9zf"
 begin = "1972"
 origin = "Rodez"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop-rock", "electropop", "fr"]
 
 links = [
   { to = "tarmac", type = "member", note = "member (…–…)" },
   { to = "louise-attaque", type = "member", note = "member (1994–…)" },
+  { to = "m", type = "scene", proximity = 4, note = "French pop-rock songwriter of the same generation with a playful, catchy style." },
+  { to = "alain-bashung", type = "influence", proximity = 4, note = "Roussel wrote much of Bashung's late album Bleu pétrole; same poetic French rock tradition." },
+  { to = "benjamin-biolay", type = "scene", proximity = 3, note = "Leading figure of 2000s–2010s French chanson-pop." },
+  { to = "raphael", type = "scene", proximity = 3, note = "French pop-rock singer-songwriter of the same era." },
+]
+
+tops = [
+  "Help Myself (Nous Ne Faisons Que Passer)",
+  "Inside Outside",
+  "Des hauts, des bas",
+  "Dis‐moi encore que tu m’aimes",
+  "Éolienne",
+  "Hope",
+  "Je me jette à ton cou",
+  "Les Matins difficiles",
+  "Tu ne savais pas",
+  "Une seconde (ou la vie entière)",
 ]

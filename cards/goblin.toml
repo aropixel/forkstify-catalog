@@ -5,4 +5,26 @@ spotify = "7H92g6n1BvyzvQwaERZKZl"
 begin = "1972"
 origin = "Roma"
 
-tags = ["it", "70s"]
+tags = ["progressive-rock", "jazz-rock", "horror-synth", "it", "70s"]
+
+tops = [
+  "Profondo rosso",
+  "Suspiria",
+  "Zombi",
+  "L'alba dei morti viventi",
+  "Tenebre",
+  "Phenomena",
+  "Roller",
+  "Death Dies",
+  "Witch",
+  "La caccia",
+]
+
+links = [
+  { to = "fabio-frizzi", type = "similar", proximity = 4, note = "Fellow Italian composer of synth- and prog-driven horror scores from the same era." },
+  { to = "libra", type = "scene", proximity = 4, note = "Roman jazz-prog band that shared members and sound with Goblin." },
+  { to = "john-carpenter", type = "similar", proximity = 4, note = "Brooding synth-and-rhythm horror themes from the same late-70s period." },
+  { to = "premiata-forneria-marconi", type = "scene", proximity = 3, note = "Leading band of the 1970s Italian progressive rock scene." },
+  { to = "banco-del-mutuo-soccorso", type = "scene", proximity = 3, note = "Roman progressive rock contemporaries with a keyboard-heavy sound." },
+  { to = "zombi", type = "influence", proximity = 4, note = "US synth-prog duo named after Goblin's score and built on its sound." },
+]

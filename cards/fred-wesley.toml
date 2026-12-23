@@ -5,10 +5,28 @@ spotify = "2uE66NiUti6Wpz90SD4eam"
 begin = "1943"
 origin = "Columbus"
 
-tags = ["us"]
+tags = ["funk", "jazz-funk", "soul-jazz", "soul", "us"]
 
 links = [
   { to = "maceo-and-the-macks", type = "member", note = "member (…–…)" },
   { to = "parliament", type = "member", note = "member (1975–…)" },
   { to = "the-j-b-s", type = "member", note = "member (…–…)" },
+  { to = "maceo-parker", type = "similar", proximity = 5, note = "His fellow James Brown and P-Funk horn man, with the same horn-led funk." },
+  { to = "pee-wee-ellis", type = "similar", proximity = 4, note = "Another James Brown horn arranger who later made jazz-funk records." },
+  { to = "bootsy-collins", type = "scene", proximity = 4, note = "Part of the same move from the J.B.'s to P-Funk in the 1970s." },
+  { to = "george-clinton", type = "scene", proximity = 4, note = "Leader of the P-Funk world where Wesley arranged the horns." },
+  { to = "tower-of-power", type = "similar", proximity = 3, note = "Funk built around a tight horn section." },
+]
+
+tops = [
+  "House Party",
+  "If You Don’t Get It the First Time, Back Up and Try Again, Party",
+  "You Can Have Watergate Just Gimme Some Bucks and I’ll Be Straight",
+  "A Blow for Me, A Toot to You",
+  "Four Play",
+  "Up for the Down Stroke",
+  "Peace Fugue",
+  "Say Blow by Blow Backwards",
+  "Swing & Be Funky",
+  "Between Two Sheets",
 ]

@@ -5,4 +5,27 @@ spotify = "0hk8VgR64voU5ueK96W2DI"
 begin = "1997"
 origin = "Denver"
 
-tags = ["us", "90s"]
+tags = ["indie-rock", "gypsy-punk", "chamber-pop", "indie-folk", "us", "90s"]
+
+tops = [
+  "How It Ends",
+  "The Winner Is... (DeVotchKa Version)",
+  "You Love Me",
+  "Queen of the Surface Streets",
+  "100 Other Lovers",
+  "Transliterator",
+  "Along the Way",
+  "We're Leaving",
+  "The Clockwise Witness",
+  "Undone",
+]
+
+links = [
+  { to = "beirut", type = "similar", proximity = 5, note = "Brass, accordion and Eastern European melancholy blended with American indie." },
+  { to = "calexico", type = "similar", proximity = 4, note = "Cinematic indie rock with mariachi and Southwestern touches." },
+  { to = "gogol-bordello", type = "similar", proximity = 4, note = "Romani and Eastern European folk played with rock energy." },
+  { to = "a-hawk-and-a-hacksaw", type = "similar", proximity = 4, note = "American band steeped in Balkan and Romani folk." },
+  { to = "firewater", type = "similar", proximity = 3, note = "Dark carnival rock with world-music flavours." },
+  { to = "16-horsepower", type = "scene", proximity = 3, note = "Fellow Denver band from the dark, folk-tinged 1990s scene." },
+  { to = "neutral-milk-hotel", type = "similar", proximity = 3, note = "Indie rock with brass, saw and old-world folk sounds." },
+]

@@ -5,4 +5,26 @@ spotify = "4eFImh8D3F15dtZk0JQlpT"
 begin = "1991"
 origin = "Caen"
 
-tags = ["fr"]
+tags = ["downtempo", "electronica", "future-bass", "world-fusion", "fr"]
+
+tops = [
+  "La Lune rousse",
+  "Morning in Japan",
+  "Animal",
+  "Sheer-Khan",
+  "Silver (feat. Rae Morris)",
+  "Light Bullet",
+  "De la luz",
+  "Hinode",
+  "Lessons",
+  "Nausicaa",
+]
+
+links = [
+  { to = "petit-biscuit", type = "similar", proximity = 4, note = "Another young French producer of melodic, emotional electronica." },
+  { to = "superpoze", type = "scene", proximity = 4, note = "Fellow Caen beatmaker who came up at the same time." },
+  { to = "bonobo", type = "influence", proximity = 4, note = "Organic downtempo with world samples, a clear model for Fakear's sound." },
+  { to = "thylacine", type = "similar", proximity = 4, note = "French electronica built on travel-inspired world sounds." },
+  { to = "fkj", type = "scene", proximity = 3, note = "Part of the same 2010s French electronic generation." },
+  { to = "odesza", type = "similar", proximity = 3, note = "Lush, melodic chill electronica that reached the same audience." },
+]

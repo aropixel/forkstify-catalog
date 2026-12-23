@@ -6,4 +6,24 @@ begin = "1992"
 end = "2011"
 origin = "Brooklyn"
 
-tags = ["90s"]
+tags = ["jazz-rap", "alternative-hip-hop", "conscious-hip-hop", "east-coast-hip-hop", "90s"]
+
+tops = [
+  "Rebirth of Slick (Cool Like Dat)",
+  "Where I’m From",
+  "Nickel Bags",
+  "9th Wonder (Blackitolism)",
+  "Pacifics",
+  "It’s Good to Be Here",
+  "Jettin’",
+  "Black Ego",
+  "Time & Space (A New Refutation Of)",
+]
+
+links = [
+  { to = "a-tribe-called-quest", type = "similar", proximity = 5, note = "Defining jazz-sampling, laid-back East Coast hip hop of the same years." },
+  { to = "de-la-soul", type = "similar", proximity = 4, note = "Bohemian, playful alternative rap sharing the Native Tongues spirit." },
+  { to = "us3", type = "similar", proximity = 4, note = "Jazz-rap crossover hit-makers of 1993 built on Blue Note-style grooves." },
+  { to = "guru", type = "similar", proximity = 3, note = "Jazzmatazz fused live jazz and rap in the same moment." },
+  { to = "the-pharcyde", type = "similar", proximity = 3, note = "Jazzy, loose alternative hip hop of the early 90s." },
+]

@@ -5,4 +5,23 @@ spotify = "1blgL26JbtaUUKUEMR6Hs2"
 begin = "1977"
 origin = "Ballyporeen"
 
-tags = ["ie"]
+tags = ["indie-rock", "singer-songwriter", "indie-folk", "dream-pop", "ie"]
+
+tops = [
+  "Back of My Hand",
+  "Hanging Around",
+  "Let a Good Thing Go",
+  "Happy Sad",
+  "Ran for Miles",
+  "Night on My Side",
+  "Undercover",
+  "Keep Running",
+  "Wicked Game",
+]
+
+links = [
+  { to = "lisa-hannigan", type = "scene", proximity = 4, note = "Irish female singer-songwriter of the same era, delicate folk-pop." },
+  { to = "damien-rice", type = "scene", proximity = 3, note = "Irish 2000s singer-songwriter scene." },
+  { to = "mazzy-star", type = "similar", proximity = 3, note = "Hazy, dreamy guitar songs with soft vocals." },
+  { to = "cat-power", type = "similar", proximity = 3, note = "Intimate, melancholic indie songwriting." },
+]

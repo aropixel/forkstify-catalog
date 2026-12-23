@@ -5,4 +5,26 @@ spotify = "4Gso3d4CscCijv0lmajZWs"
 begin = "1994"
 origin = "Houston"
 
-tags = ["us"]
+tags = ["trap", "pop-rap", "alternative-r-and-b", "hip-hop", "us"]
+
+tops = [
+  "No Idea",
+  "After Party",
+  "Can’t Feel My Legs",
+  "Lemonade",
+  "Cardigan",
+  "Private Landing",
+  "Bandit",
+  "Too Many Nights",
+  "Tiramisu",
+  "What You Need",
+]
+
+links = [
+  { to = "travis-scott", type = "influence", proximity = 5, note = "The Houston mentor whose psychedelic, Auto-Tuned trap shaped Toliver's sound." },
+  { to = "sheck-wes", type = "scene", proximity = 3, note = "A fellow Cactus Jack artist from the same late-2010s crew." },
+  { to = "kid-cudi", type = "influence", proximity = 4, note = "Hummed, spacey melodic rap that Toliver's style comes from." },
+  { to = "swae-lee", type = "similar", proximity = 4, note = "A high, melodic singer-rapper making similar hook-heavy trap." },
+  { to = "future", type = "similar", proximity = 4, note = "Melodic, Auto-Tuned trap crooning; the two often feature on each other's songs." },
+  { to = "young-thug", type = "similar", proximity = 3, note = "Elastic, melodic vocal delivery over trap beats." },
+]

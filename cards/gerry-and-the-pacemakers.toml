@@ -5,4 +5,25 @@ spotify = "3UmBeGyNwr4iDWi1vTxWi8"
 begin = "1959"
 origin = "Liverpool"
 
-tags = ["uk", "50s"]
+tags = ["merseybeat", "beat-music", "rock-and-roll", "uk", "50s"]
+
+tops = [
+  "How Do You Do It",
+  "I Like It",
+  "You’ll Never Walk Alone",
+  "Ferry Cross the Mersey",
+  "Don’t Let the Sun Catch You Crying",
+  "I’m the One",
+  "It’s Gonna Be Alright",
+  "Walk Hand in Hand",
+  "I’ll Be There",
+]
+
+links = [
+  { to = "the-beatles", type = "scene", proximity = 5, note = "Liverpool rivals who shared manager Brian Epstein and producer George Martin." },
+  { to = "billy-j-kramer-and-the-dakotas", type = "scene", proximity = 5, note = "Fellow Epstein-managed Merseybeat hitmakers." },
+  { to = "the-searchers", type = "scene", proximity = 4, note = "Leading Merseybeat group of 1963–64." },
+  { to = "the-merseybeats", type = "scene", proximity = 4, note = "Liverpool beat group of the same moment." },
+  { to = "the-swinging-blue-jeans", type = "scene", proximity = 3, note = "Liverpool beat band from the same scene." },
+  { to = "the-fourmost", type = "scene", proximity = 3, note = "Another Epstein-managed Merseybeat act." },
+]

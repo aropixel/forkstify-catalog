@@ -6,4 +6,26 @@ begin = "1899"
 end = "1974"
 origin = "Washington, D.C."
 
-tags = ["us"]
+tags = ["big-band", "swing", "jazz", "classic-jazz", "us"]
+
+tops = [
+  "Take the \"A\" Train",
+  "Mood Indigo",
+  "It Don't Mean a Thing (If It Ain't Got That Swing)",
+  "Sophisticated Lady",
+  "Caravan",
+  "In a Sentimental Mood",
+  "Satin Doll",
+  "Black and Tan Fantasy",
+  "Cotton Tail",
+  "Don't Get Around Much Anymore",
+]
+
+links = [
+  { to = "count-basie", type = "similar", proximity = 5, note = "The other great big band leader of the swing era." },
+  { to = "fletcher-henderson", type = "influence", proximity = 4, note = "His early orchestra set the model for Ellington's big-band writing." },
+  { to = "jimmie-lunceford", type = "similar", proximity = 4, note = "Rival swing-era orchestra known for sophisticated arrangements." },
+  { to = "cab-calloway", type = "scene", proximity = 4, note = "Followed Ellington as house band at Harlem's Cotton Club." },
+  { to = "charles-mingus", type = "influence", proximity = 4, note = "Deeply shaped by Ellington's writing and orchestral colours." },
+  { to = "benny-goodman", type = "similar", proximity = 3, note = "Big band star of the swing era." },
+]

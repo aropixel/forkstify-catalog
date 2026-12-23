@@ -5,4 +5,25 @@ spotify = "5hE6NCoobhyEu6TRSbjOJY"
 begin = "1975"
 origin = "Nacka"
 
-tags = ["se"]
+tags = ["electronic", "synth-pop", "experimental-electronic", "art-pop", "se"]
+
+tops = [
+  "If I Had a Heart",
+  "When I Grow Up",
+  "Seven",
+  "Triangle Walks",
+  "Keep the Streets Empty for Me",
+  "To the Moon and Back",
+  "IDK About You",
+  "Mustn’t Hurry",
+  "Kandy",
+  "What They Call Us",
+]
+
+links = [
+  { to = "bjork", type = "similar", proximity = 4, note = "Strange, emotional art-pop electronics led by an unusual voice; she also remixed This Country." },
+  { to = "planningtorock", type = "similar", proximity = 4, note = "Queer, distorted-voice electronic pop; worked with the Dreijers." },
+  { to = "zola-jesus", type = "similar", proximity = 4, note = "Dark, ritualistic synth music with a commanding vocal." },
+  { to = "austra", type = "similar", proximity = 3, note = "Gothic, theatrical synth-pop." },
+  { to = "chelsea-wolfe", type = "similar", proximity = 3, note = "Shadowy, haunting atmospheres and a witchy aesthetic." },
+]

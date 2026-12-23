@@ -6,4 +6,25 @@ begin = "1970"
 end = "2021"
 origin = "Mount Vernon"
 
-tags = ["us"]
+tags = ["hardcore-hip-hop", "east-coast-hip-hop", "gangsta-rap", "us"]
+
+tops = [
+  "Ruff Ryders’ Anthem",
+  "X Gon' Give It to Ya (album version)",
+  "Party Up",
+  "What’s My Name?",
+  "Get At Me Dog",
+  "Slippin'",
+  "Where The Hood At",
+  "How’s It Goin’ Down",
+  "Who We Be",
+  "Lord Give Me a Sign",
+]
+
+links = [
+  { to = "the-lox", type = "scene", proximity = 4, note = "Fellow Ruff Ryders from Yonkers with the same raw New York sound." },
+  { to = "onyx", type = "similar", proximity = 4, note = "Gruff, shouted, aggressive New York hardcore rap." },
+  { to = "method-man", type = "scene", proximity = 3, note = "Gritty New York rapper of the same era who often worked with him." },
+  { to = "ja-rule", type = "scene", proximity = 3, note = "Def Jam labelmate and early collaborator with a similar rough delivery." },
+  { to = "eve", type = "scene", proximity = 3, note = "Ruff Ryders labelmate from the same late-90s run." },
+]

@@ -6,4 +6,26 @@ begin = "1939"
 end = "1975"
 origin = "Neuilly-sur-Seine"
 
-tags = ["fr"]
+tags = ["easy-listening", "electronic", "jazz", "fr"]
+
+tops = [
+  "Les Dunes d'Ostende",
+  "Le Vieux Fusil 1944",
+  "Dernier domicile connu",
+  "Chapi chapo",
+  "Les Lèvres rouges",
+  "Adieu l'ami",
+  "Lætitia",
+  "Les aventuriers",
+  "Le Ciel nous fait rêver",
+  "Les Grandes Gueules",
+]
+
+links = [
+  { to = "michel-magne", type = "scene", proximity = 4, note = "Inventive French film composer of the 1960s and 70s." },
+  { to = "jean-claude-vannier", type = "scene", proximity = 4, note = "Adventurous French arranger and composer of the same era." },
+  { to = "ennio-morricone", type = "similar", proximity = 4, note = "Cult European film scores mixing pop, whistling and experimental sounds." },
+  { to = "air", type = "influence", proximity = 4, note = "His analogue-synth cinematic pop strongly shaped Air." },
+  { to = "piero-umiliani", type = "similar", proximity = 3, note = "Groovy, jazz-tinged European soundtracks and early synth experiments." },
+  { to = "michel-legrand", type = "scene", proximity = 3, note = "Leading French film composer of the same period." },
+]

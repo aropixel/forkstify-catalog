@@ -5,4 +5,26 @@ spotify = "4OrizGCKhOrW6iDDJHN9xd"
 begin = "2011"
 origin = "Brooklyn"
 
-tags = ["us", "2010s"]
+tags = ["shoegaze", "dream-pop", "indie-rock", "post-punk-revival", "us", "2010s"]
+
+tops = [
+  "Doused",
+  "Under the Sun",
+  "Dopamine",
+  "How Long Have You Known?",
+  "Skin Game",
+  "Brown Paper Bag",
+  "Frog In Boiling Water",
+  "Is the Is Are",
+  "Sometime",
+  "Air Conditioning",
+]
+
+links = [
+  { to = "slowdive", type = "influence", proximity = 4, note = "Classic shoegaze haze clearly echoed on DIIV's later albums." },
+  { to = "my-bloody-valentine", type = "influence", proximity = 4, note = "Template for the wall-of-guitar sound of Deceiver and Frog in Boiling Water." },
+  { to = "wild-nothing", type = "similar", proximity = 4, note = "Contemporary American jangly dream pop of the Captured Tracks scene." },
+  { to = "cocteau-twins", type = "influence", proximity = 3, note = "Chiming, effects-drenched guitars behind the early DIIV sound." },
+  { to = "nothing", type = "similar", proximity = 3, note = "American heavy shoegaze revival peers." },
+  { to = "ride", type = "influence", proximity = 3, note = "Driving, melodic shoegaze guitar pop." },
+]

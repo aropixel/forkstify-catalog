@@ -5,4 +5,25 @@ spotify = "0b2XeWDPeBiLeskT6RFqMb"
 begin = "1970"
 origin = "Pomona"
 
-tags = ["us"]
+tags = ["west-coast-hip-hop", "g-funk", "gangsta-rap", "us"]
+
+tops = [
+  "Tonite",
+  "Born and Raised in Compton",
+  "Dollaz + Sense",
+  "Pitch in on a Party",
+  "Jus Lyke Compton",
+  "Safe + Sound",
+  "You’z a Ganxta",
+  "Quik Is the Name",
+  "Trouble",
+]
+
+links = [
+  { to = "dr-dre", type = "similar", proximity = 4, note = "Defining West Coast funk-based producer-rapper." },
+  { to = "suga-free", type = "scene", proximity = 4, note = "Pomona rapper whose debut Quik produced." },
+  { to = "2nd-ii-none", type = "scene", proximity = 4, note = "Compton duo produced by Quik." },
+  { to = "battlecat", type = "similar", proximity = 4, note = "LA G-funk producer of the same school." },
+  { to = "warren-g", type = "similar", proximity = 4, note = "Smooth 90s G-funk." },
+  { to = "mc-eiht", type = "scene", proximity = 3, note = "Compton contemporary and famous rival." },
+]

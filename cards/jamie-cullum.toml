@@ -5,4 +5,25 @@ spotify = "3XxxEq6BREC57nCWXbQZ7o"
 begin = "1979"
 origin = "Rochford"
 
-tags = ["uk"]
+tags = ["vocal-jazz", "jazz-pop", "singer-songwriter", "uk"]
+
+tops = [
+  "These Are the Days",
+  "Twentysomething",
+  "All at Sea",
+  "Everlasting Love",
+  "Mind Trick",
+  "Get Your Way",
+  "Gran Torino",
+  "High and Dry",
+  "Photograph",
+  "What a Difference a Day Made",
+]
+
+links = [
+  { to = "michael-buble", type = "similar", proximity = 4, note = "Young crooner who brought jazz standards back to the pop charts in the 2000s." },
+  { to = "harry-connick-jr", type = "similar", proximity = 4, note = "Piano-playing jazz singer mixing standards with pop." },
+  { to = "norah-jones", type = "similar", proximity = 4, note = "2000s jazz-pop crossover at the piano." },
+  { to = "gregory-porter", type = "similar", proximity = 3, note = "Contemporary vocal jazz with a broad audience." },
+  { to = "ben-folds", type = "similar", proximity = 3, note = "Energetic piano-pop singer-songwriting." },
+]

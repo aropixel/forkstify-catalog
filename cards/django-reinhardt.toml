@@ -6,4 +6,26 @@ begin = "1910"
 end = "1953"
 origin = "Liberchies"
 
-tags = ["fr"]
+tags = ["gypsy-jazz", "swing", "jazz", "fr"]
+
+tops = [
+  "Minor Swing",
+  "Nuages",
+  "Manoir de mes rêves",
+  "Djangology",
+  "Belleville",
+  "Swing 42",
+  "Douce Ambiance",
+  "Mélodie au crépuscule",
+  "Tears",
+  "Les Yeux noirs",
+]
+
+links = [
+  { to = "bireli-lagrene", type = "similar", proximity = 5, note = "The foremost heir of Django's gypsy jazz guitar style." },
+  { to = "the-rosenberg-trio", type = "influence", proximity = 4, note = "Sinti guitar trio built entirely on Django's repertoire and style." },
+  { to = "tchavolo-schmitt", type = "influence", proximity = 4, note = "Manouche guitarist playing straight in the Django tradition." },
+  { to = "eddie-lang", type = "influence", proximity = 3, note = "Pioneering jazz guitarist whose records Django admired." },
+  { to = "charlie-christian", type = "similar", proximity = 3, note = "His contemporary who also turned the guitar into a jazz solo voice." },
+  { to = "gus-viseur", type = "scene", proximity = 3, note = "Parisian swing musette accordionist of the same era and circle." },
+]

@@ -5,4 +5,12 @@ spotify = "71bpajvR3380e3XggHAjuY"
 begin = "1971"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["techno", "electroclash", "house", "fr"]
+
+links = [
+  { to = "andrew-weatherall", type = "similar", proximity = 4, note = "Another eclectic DJ known for dark, psychedelic, slow-burning dance sets." },
+  { to = "erol-alkan", type = "similar", proximity = 3, note = "Shared territory between electroclash, rock and leftfield club music." },
+  { to = "dj-hell", type = "similar", proximity = 3, note = "Electroclash-era tastemaker playing dark electro and techno." },
+  { to = "joakim", type = "scene", proximity = 3, note = "Parisian leftfield electronic producer and DJ from the same era." },
+  { to = "the-hacker", type = "scene", proximity = 3, note = "French dark electro and techno from the 2000s scene." },
+]

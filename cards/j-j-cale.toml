@@ -6,4 +6,26 @@ begin = "1938"
 end = "2013"
 origin = "Oklahoma City"
 
-tags = ["us"]
+tags = ["blues-rock", "roots-rock", "country-rock", "americana", "us"]
+
+tops = [
+  "After Midnight",
+  "Cocaine",
+  "Call Me the Breeze",
+  "Magnolia",
+  "Crazy Mama",
+  "Sensitive Kind",
+  "Lies",
+  "Cajun Moon",
+  "Travelin’ Light",
+  "Don’t Cry Sister",
+]
+
+links = [
+  { to = "eric-clapton", type = "influence", proximity = 5, note = "Turned Cale's songs into hits and made the duo album The Road to Escondido with him." },
+  { to = "leon-russell", type = "scene", proximity = 4, note = "Fellow founder of the laid-back Tulsa Sound." },
+  { to = "tony-joe-white", type = "similar", proximity = 4, note = "Swampy, understated, groove-based Southern songwriting." },
+  { to = "dire-straits", type = "influence", proximity = 4, note = "Mark Knopfler's relaxed fingerpicked style owes much to Cale." },
+  { to = "lynyrd-skynyrd", type = "influence", proximity = 3, note = "Their cover made 'Call Me the Breeze' a Southern rock standard." },
+  { to = "ry-cooder", type = "similar", proximity = 3, note = "Roots-based American guitar music that stays understated." },
+]

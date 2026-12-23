@@ -5,4 +5,23 @@ spotify = "3F2Y683ovlWT53WKCeq0oj"
 begin = "1991"
 origin = "Atlanta"
 
-tags = ["us", "90s"]
+tags = ["southern-hip-hop", "dirty-south", "conscious-hip-hop", "us", "90s"]
+
+tops = [
+  "Cell Therapy",
+  "Soul Food",
+  "Dirty South",
+  "Black Ice (feat. OutKast)",
+  "They Don't Dance No Mo' (feat. Lil' Will)",
+  "Fight to Win",
+  "Free",
+  "Still Standing",
+  "Special Education",
+]
+
+links = [
+  { to = "outkast", type = "scene", proximity = 5, note = "Atlanta Dungeon Family partners with the same soulful southern rap." },
+  { to = "ugk", type = "similar", proximity = 4, note = "Pioneering southern rap duo of the same era." },
+  { to = "killer-mike", type = "scene", proximity = 3, note = "Politically minded Atlanta rapper from the Dungeon Family orbit." },
+  { to = "arrested-development", type = "similar", proximity = 3, note = "Socially conscious southern hip hop from Atlanta." },
+]

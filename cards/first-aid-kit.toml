@@ -5,4 +5,26 @@ spotify = "21egYD1eInY6bGFcniCRT1"
 begin = "2007"
 origin = "Stockholm"
 
-tags = ["se", "2000s"]
+tags = ["indie-folk", "americana", "alternative-country", "folk-pop", "se", "2000s"]
+
+tops = [
+  "Emmylou",
+  "The Lion's Roar",
+  "My Silver Lining",
+  "Stay Gold",
+  "Ghost Town",
+  "King of the World",
+  "Wolf",
+  "It’s a Shame",
+  "Fireworks",
+  "Angel",
+]
+
+links = [
+  { to = "the-staves", type = "similar", proximity = 5, note = "Sister harmonies in folk and Americana." },
+  { to = "fleet-foxes", type = "influence", proximity = 4, note = "They broke through with a viral cover of Tiger Mountain Peasant Song." },
+  { to = "emmylou-harris", type = "influence", proximity = 4, note = "Classic country-folk harmony they celebrate in Emmylou." },
+  { to = "gillian-welch", type = "similar", proximity = 4, note = "Old-time and Americana songwriting built on close two-voice harmony." },
+  { to = "the-secret-sisters", type = "similar", proximity = 4, note = "Sister duo singing country-folk harmonies." },
+  { to = "conor-oberst", type = "similar", proximity = 3, note = "Folky Americana with a raw edge; he sings on King of the World." },
+]

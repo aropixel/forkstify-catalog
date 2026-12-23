@@ -4,8 +4,26 @@ mbid = "23f527e1-74ae-4f7c-94f3-4a5d5f379c51"
 spotify = "38u18VoGaIwVeSyVoA0eU5"
 begin = "2000"
 
-tags = ["us", "2000s"]
+tags = ["dream-pop", "slowcore", "psychedelic-folk", "us", "2000s"]
 
 links = [
   { to = "hope-sandoval", type = "member", note = "member (…–…)" },
+  { to = "cowboy-junkies", type = "similar", proximity = 4, note = "Hushed, slow, dreamy female-voiced folk rock." },
+  { to = "beach-house", type = "similar", proximity = 4, note = "Hazy, slow dream pop with a languid female voice." },
+  { to = "mojave-3", type = "similar", proximity = 4, note = "Soft dream folk from shoegaze veterans." },
+  { to = "low", type = "similar", proximity = 3, note = "Slow, spare, hypnotic songs." },
+  { to = "slowdive", type = "similar", proximity = 3, note = "Ethereal dream pop atmosphere." },
+]
+
+tops = [
+  "Suzanne",
+  "Blanchard",
+  "Let Me Get There",
+  "Isn’t It True",
+  "Around My Smile",
+  "Charlotte",
+  "Butterfly Mornings",
+  "On the Low",
+  "Wild Roses",
+  "Golden Hair",
 ]

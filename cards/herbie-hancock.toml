@@ -5,8 +5,27 @@ spotify = "2ZvrvbQNrHKwjT7qfGFFUW"
 begin = "1940"
 origin = "Chicago"
 
-tags = ["us"]
+tags = ["jazz-fusion", "jazz-funk", "post-bop", "hard-bop", "us"]
 
 links = [
   { to = "miles-davis-quintet", type = "member", note = "member (1963–1972)" },
+  { to = "wayne-shorter", type = "similar", proximity = 4, note = "Miles Davis Quintet bandmate and lifelong partner in modal post-bop." },
+  { to = "chick-corea", type = "similar", proximity = 4, note = "A fellow keyboardist who led the move from acoustic jazz to electric fusion." },
+  { to = "miles-davis", type = "influence", proximity = 5, note = "His bandleader and mentor, whose electric turn shaped Herbie's fusion." },
+  { to = "weather-report", type = "similar", proximity = 4, note = "Keyboard-driven jazz fusion of the 1970s." },
+  { to = "freddie-hubbard", type = "scene", proximity = 3, note = "Blue Note hard bop contemporary and frequent collaborator." },
+  { to = "george-duke", type = "similar", proximity = 3, note = "Keyboardist moving between jazz-funk and fusion." },
+]
+
+tops = [
+  "Watermelon Man",
+  "Cantaloupe Island",
+  "Maiden Voyage",
+  "Chameleon",
+  "Rockit",
+  "Dolphin Dance",
+  "Actual Proof",
+  "I Thought It Was You",
+  "Butterfly",
+  "Speak Like a Child",
 ]

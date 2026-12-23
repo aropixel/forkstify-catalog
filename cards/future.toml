@@ -5,4 +5,26 @@ spotify = "1RyvyyTE3xzB2ZywiAwp0i"
 begin = "1983"
 origin = "Atlanta"
 
-tags = ["us"]
+tags = ["trap", "southern-hip-hop", "hip-hop", "cloud-rap", "us"]
+
+tops = [
+  "Mask Off",
+  "March Madness",
+  "Fuck Up Some Commas",
+  "Low Life",
+  "Turn On the Lights",
+  "Same Damn Time",
+  "Life Is Good",
+  "Thought It Was a Drought",
+  "Move That Dope",
+  "Honest",
+]
+
+links = [
+  { to = "young-thug", type = "scene", proximity = 5, note = "Atlanta trap peer with the same melodic, Auto-Tuned approach; frequent collaborator." },
+  { to = "gucci-mane", type = "influence", proximity = 4, note = "Atlanta trap pioneer whose sound and work ethic paved Future's way." },
+  { to = "21-savage", type = "scene", proximity = 4, note = "Dark Atlanta trap, often on the same Metro Boomin beats." },
+  { to = "lil-baby", type = "scene", proximity = 4, note = "Later Atlanta trap star working in Future's melodic mold." },
+  { to = "travis-scott", type = "similar", proximity = 4, note = "Hazy, Auto-Tuned trap built on atmosphere." },
+  { to = "migos", type = "scene", proximity = 3, note = "Atlanta trap contemporaries of the 2010s." },
+]

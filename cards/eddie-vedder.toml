@@ -5,8 +5,27 @@ spotify = "0mXTJETA4XUa12MmmXxZJh"
 begin = "1964"
 origin = "Evanston"
 
-tags = []
+tags = ["singer-songwriter", "folk-rock", "alternative-rock"]
 
 links = [
   { to = "pearl-jam", type = "member", note = "member (1990–…)" },
+  { to = "glen-hansard", type = "similar", proximity = 4, note = "Passionate acoustic songwriter and frequent stage partner." },
+  { to = "chris-cornell", type = "similar", proximity = 4, note = "A fellow Seattle frontman who also went solo and acoustic." },
+  { to = "bruce-springsteen", type = "influence", proximity = 4, note = "Big-hearted American rock songwriting Vedder often covers." },
+  { to = "neil-young", type = "influence", proximity = 4, note = "Folk-and-rock mentor figure and long-time collaborator." },
+  { to = "pete-townshend", type = "influence", proximity = 3, note = "The Who were Vedder's formative rock heroes." },
+  { to = "ben-harper", type = "similar", proximity = 3, note = "Earnest American roots-rock songwriter in the same circle." },
+]
+
+tops = [
+  "Society",
+  "Guaranteed",
+  "Hard Sun",
+  "Rise",
+  "Long Nights",
+  "Better Days",
+  "Longing to Belong",
+  "Sleeping by Myself",
+  "Brother the Cloud",
+  "Long Way",
 ]

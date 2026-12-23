@@ -6,4 +6,27 @@ begin = "1989"
 end = "2012"
 origin = "Los Angeles"
 
-tags = ["us", "80s"]
+tags = ["alternative-rock", "grunge", "punk-rock", "noise-rock", "us", "80s"]
+
+tops = [
+  "Celebrity Skin",
+  "Doll Parts",
+  "Violet",
+  "Miss World",
+  "Malibu",
+  "Awful",
+  "Teenage Whore",
+  "Asking for It",
+  "Softer, Softest",
+  "Skinny Little Bitch",
+]
+
+links = [
+  { to = "babes-in-toyland", type = "similar", proximity = 5, note = "Raw, female-fronted early-'90s noise-punk and grunge." },
+  { to = "l7", type = "similar", proximity = 4, note = "Heavy, snarling, female-led grunge from Los Angeles in the same years." },
+  { to = "nirvana", type = "scene", proximity = 4, note = "The defining grunge band of the era, closely tied to Hole's story and sound." },
+  { to = "veruca-salt", type = "similar", proximity = 4, note = "Female-fronted '90s alt-rock with big hooks and loud guitars." },
+  { to = "bikini-kill", type = "scene", proximity = 3, note = "Female-led punk of the riot grrrl era next to Hole's early sound." },
+  { to = "sonic-youth", type = "influence", proximity = 3, note = "Noise-rock pioneers; Kim Gordon co-produced Pretty on the Inside." },
+  { to = "the-smashing-pumpkins", type = "similar", proximity = 3, note = "Polished '90s alt-rock; Billy Corgan co-wrote much of Celebrity Skin." },
+]

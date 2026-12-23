@@ -5,8 +5,26 @@ spotify = "0O98jlCaPzvsoei6U5jfEL"
 begin = "1968"
 origin = "Whitechapel"
 
-tags = ["uk"]
+tags = ["art-pop", "singer-songwriter", "alternative-rock", "world-fusion", "uk"]
 
 links = [
   { to = "blur", type = "member", note = "member (…–…)" },
+  { to = "ray-davies", type = "influence", proximity = 4, note = "His wry, very English songwriting shaped Albarn's own." },
+  { to = "brian-eno", type = "similar", proximity = 4, note = "Ambient-tinged art pop; Eno sings on Heavy Seas of Love." },
+  { to = "david-byrne", type = "similar", proximity = 3, note = "An art-pop songwriter who also works across African and world music." },
+  { to = "toumani-diabate", type = "similar", proximity = 3, note = "Malian kora master at the heart of Albarn's Mali Music era." },
+  { to = "jarvis-cocker", type = "scene", proximity = 3, note = "Fellow Britpop frontman who went on to a solo art-pop career." },
+]
+
+tops = [
+  "Everyday Robots",
+  "Lonely Press Play",
+  "Mr Tembo",
+  "Heavy Seas of Love",
+  "The Selfish Giant",
+  "Hostiles",
+  "Photographs (You Are Taking Now)",
+  "The Nearer The Fountain, More Pure The Stream Flows",
+  "Polaris",
+  "Royal Morning Blue",
 ]

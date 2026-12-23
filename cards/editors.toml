@@ -5,4 +5,26 @@ spotify = "6e9wIFWhBPHLE9bXK8gtBI"
 begin = "2002"
 origin = "Stafford"
 
-tags = ["2000s"]
+tags = ["post-punk-revival", "indie-rock", "dark-wave", "synth-pop", "2000s"]
+
+tops = [
+  "Munich",
+  "Smokers Outside the Hospital Doors",
+  "Papillon",
+  "Blood",
+  "Bullets",
+  "An End Has a Start",
+  "All Sparks",
+  "The Racing Rats",
+  "A Ton of Love",
+  "Ocean of Night",
+]
+
+links = [
+  { to = "interpol", type = "similar", proximity = 5, note = "Dark, baritone-led post-punk revival with angular guitars." },
+  { to = "white-lies", type = "similar", proximity = 4, note = "Brooding British post-punk revival with big choruses." },
+  { to = "joy-division", type = "influence", proximity = 4, note = "A key root of their gloomy post-punk sound." },
+  { to = "echo-and-the-bunnymen", type = "influence", proximity = 4, note = "Dramatic, guitar-driven new wave they often get compared to." },
+  { to = "bloc-party", type = "scene", proximity = 3, note = "Part of the same mid-2000s British indie post-punk wave." },
+  { to = "depeche-mode", type = "influence", proximity = 3, note = "Shaped their darker synth-led turn from In This Light and on This Evening onwards." },
+]

@@ -5,4 +5,26 @@ spotify = "339DNkQkuhHKEcHw6oK8f0"
 begin = "1985"
 origin = "Little Hulton"
 
-tags = ["uk", "80s"]
+tags = ["madchester", "alternative-dance", "indie-rock", "acid-house", "uk", "80s"]
+
+tops = [
+  "Step On",
+  "Kinky Afro",
+  "24 Hour Party People",
+  "Hallelujah",
+  "Wrote for Luck",
+  "Loose Fit",
+  "God’s Cop",
+  "Lazy Itis",
+  "Judge Fudge",
+  "Tart Tart",
+]
+
+links = [
+  { to = "the-stone-roses", type = "scene", proximity = 5, note = "The other flagship band of the Madchester/baggy movement." },
+  { to = "inspiral-carpets", type = "scene", proximity = 4, note = "Manchester baggy contemporaries with the same rave-indie crossover." },
+  { to = "the-charlatans", type = "scene", proximity = 4, note = "Groovy, organ-led baggy indie from the same era." },
+  { to = "new-order", type = "scene", proximity = 4, note = "Factory Records labelmates who fused rock and dance music in Manchester." },
+  { to = "primal-scream", type = "similar", proximity = 4, note = "Brought acid house into rock just as the Mondays did." },
+  { to = "808-state", type = "scene", proximity = 3, note = "Manchester acid house act of the Haçienda era." },
+]

@@ -5,4 +5,27 @@ spotify = "1uQWmt1OhuHGRKmZ2ZcL6p"
 begin = "1999"
 origin = "Austin"
 
-tags = ["us", "90s"]
+tags = ["post-rock", "instrumental-rock", "us", "90s"]
+
+tops = [
+  "Your Hand in Mine",
+  "The Only Moment We Were Alone",
+  "First Breath After Coma",
+  "Memorial",
+  "Greet Death",
+  "Six Days at the Bottom of the Ocean",
+  "Last Known Surroundings",
+  "Have You Passed Through This Night?",
+  "Postcard From 1952",
+  "Magic Hours",
+]
+
+links = [
+  { to = "mogwai", type = "similar", proximity = 5, note = "Instrumental post-rock built on slow crescendos and loud guitar climaxes." },
+  { to = "this-will-destroy-you", type = "scene", proximity = 5, note = "Texan post-rock band working in the same cinematic, crescendo-driven style." },
+  { to = "godspeed-you-black-emperor", type = "similar", proximity = 4, note = "Epic, slowly building instrumental post-rock from the same era." },
+  { to = "mono", type = "similar", proximity = 4, note = "Emotional, orchestral-leaning guitar post-rock with huge dynamic swings." },
+  { to = "sigur-ros", type = "similar", proximity = 4, note = "Atmospheric, swelling post-rock that is often used in film soundtracks." },
+  { to = "caspian", type = "similar", proximity = 4, note = "American instrumental post-rock band clearly drawing on the same template." },
+  { to = "god-is-an-astronaut", type = "similar", proximity = 3, note = "Melodic instrumental post-rock with soaring guitar climaxes." },
+]

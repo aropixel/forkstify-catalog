@@ -5,4 +5,25 @@ spotify = "7dGJo4pcD2V6oG8kP0tJRR"
 begin = "1972"
 origin = "St. Joseph"
 
-tags = ["us"]
+tags = ["hardcore-hip-hop", "hip-hop", "pop-rap", "horrorcore", "us"]
+
+tops = [
+  "The Real Slim Shady",
+  "Stan",
+  "Without Me",
+  "My Name Is",
+  "Cleanin’ Out My Closet",
+  "Mockingbird",
+  "Till I Collapse",
+  "Not Afraid",
+  "Rap God",
+]
+
+links = [
+  { to = "joyner-lucas", type = "similar", proximity = 4, note = "Fast, storytelling rapper often compared to Eminem; they made Lucky You together." },
+  { to = "hopsin", type = "similar", proximity = 4, note = "Rapid-fire, provocative, confessional rap." },
+  { to = "tech-n9ne", type = "similar", proximity = 4, note = "Technical speed rapper with dark themes." },
+  { to = "logic", type = "similar", proximity = 3, note = "A rapper's rapper known for fast technical flows." },
+  { to = "kendrick-lamar", type = "similar", proximity = 3, note = "Lyrical, conceptual rap that names Eminem as an influence." },
+  { to = "nas", type = "influence", proximity = 3, note = "A lyricist Eminem has cited as a key influence." },
+]

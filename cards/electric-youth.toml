@@ -5,4 +5,25 @@ spotify = "45YbCFM0an4hsEXMdQ4k3b"
 begin = "2011"
 origin = "Toronto"
 
-tags = ["ca", "2010s"]
+tags = ["synthwave", "synth-pop", "dream-pop", "electropop", "ca", "2010s"]
+
+tops = [
+  "A Real Hero",
+  "Faces",
+  "Runaway",
+  "The Best Thing",
+  "Innocence",
+  "Right Back to You",
+  "Where Did You Go",
+  "Modern Fears",
+  "The Life",
+  "Breathing",
+]
+
+links = [
+  { to = "college", type = "similar", proximity = 5, note = "Same dreamy retro-synth sound, and a co-writer of 'A Real Hero'." },
+  { to = "desire", type = "similar", proximity = 4, note = "Dreamy synth-pop with female vocals from the Italians Do It Better orbit." },
+  { to = "chromatics", type = "similar", proximity = 4, note = "Hazy, cinematic synth-pop that grew up with the Drive scene." },
+  { to = "kavinsky", type = "similar", proximity = 4, note = "A synthwave act also made famous by the Drive soundtrack." },
+  { to = "glass-candy", type = "similar", proximity = 3, note = "Retro synth-pop with female vocals." },
+]

@@ -5,4 +5,25 @@ spotify = "5VF0YkVLeVD4ytyiyVSIiF"
 begin = "2002"
 origin = "Brooklyn"
 
-tags = ["us", "2000s"]
+tags = ["art-pop", "indie-rock", "experimental-rock", "chamber-pop", "us", "2000s"]
+
+tops = [
+  "Stillness Is the Move",
+  "Gun Has No Trigger",
+  "Cannibal Resource",
+  "Temecula Sunrise",
+  "No Intention",
+  "Useful Chamber",
+  "Two Doves",
+  "About to Die",
+  "Swing Lo Magellan",
+  "Keep Your Name",
+]
+
+links = [
+  { to = "grizzly-bear", type = "scene", proximity = 4, note = "Brooklyn art-indie peers of the late 2000s with intricate vocal arrangements." },
+  { to = "animal-collective", type = "similar", proximity = 4, note = "Experimental, harmony-heavy indie that breaks pop structures apart." },
+  { to = "tune-yards", type = "similar", proximity = 4, note = "Polyrhythmic, hocketing vocals and angular art pop." },
+  { to = "deerhoof", type = "similar", proximity = 4, note = "Jagged, playful avant-rock with unusual guitar writing." },
+  { to = "bjork", type = "influence", proximity = 4, note = "Kindred adventurous art pop; they made Mount Wittenberg Orca together." },
+]

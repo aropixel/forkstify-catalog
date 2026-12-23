@@ -5,4 +5,23 @@ spotify = "4EtqRPBTABMndC9NYOkBAA"
 begin = "1977"
 origin = "Rennes"
 
-tags = ["fr", "70s"]
+tags = ["dark-wave", "industrial", "ebm", "minimal-synth", "fr", "70s"]
+
+tops = [
+  "Poupée Mécanique",
+  "Savage Logic",
+  "Slow Love",
+  "Heart of the Monster",
+  "Zoophilic Lolita",
+  "Teufel Im Leibe",
+  "After The Last Gaze",
+  "Deep Inside",
+]
+
+links = [
+  { to = "clair-obscur", type = "scene", proximity = 4, note = "French cold/dark wave contemporaries working with industrial textures in the 1980s." },
+  { to = "cabaret-voltaire", type = "influence", proximity = 4, note = "Early tape-and-synth industrial that shaped Die Form's first experimental records." },
+  { to = "throbbing-gristle", type = "influence", proximity = 4, note = "Founding industrial transgression echoed in Die Form's fetish and shock imagery." },
+  { to = "attrition", type = "similar", proximity = 3, note = "Long-running dark electro duo mixing industrial, darkwave and female/male vocals." },
+  { to = "front-242", type = "similar", proximity = 3, note = "Shared late-80s electronic body music club pulse." },
+]

@@ -6,8 +6,26 @@ begin = "1969"
 end = "2015"
 origin = "Bethel"
 
-tags = ["us", "60s"]
+tags = ["folk-rock", "country-rock", "rock", "soft-rock", "us", "60s"]
 
 links = [
   { to = "neil-young", type = "member", note = "member (…–…)" },
+  { to = "joni-mitchell", type = "scene", proximity = 4, note = "A central figure of the same Laurel Canyon folk-rock scene, and she wrote Woodstock." },
+  { to = "america", type = "similar", proximity = 4, note = "Acoustic folk-rock built on close vocal harmonies, in direct CSN&Y style." },
+  { to = "eagles", type = "influence", proximity = 4, note = "Built their harmony-heavy country rock on the CSN&Y model." },
+  { to = "poco", type = "similar", proximity = 3, note = "Harmony-driven country rock from the same California scene." },
+  { to = "jackson-browne", type = "scene", proximity = 3, note = "Singer-songwriter of the same Los Angeles early-'70s scene." },
+]
+
+tops = [
+  "Teach Your Children",
+  "Ohio",
+  "Woodstock",
+  "Our House",
+  "Carry On",
+  "Helpless",
+  "Almost Cut My Hair",
+  "Déjà vu",
+  "Find the Cost of Freedom",
+  "4 + 20",
 ]

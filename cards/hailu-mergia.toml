@@ -5,4 +5,25 @@ spotify = "0rsN9DKQhTCvkgbByOOBIm"
 begin = "1946"
 origin = "Debre Berhan"
 
-tags = ["et"]
+tags = ["ethio-jazz", "funk", "instrumental", "et"]
+
+tops = [
+  "Tezeta",
+  "Wegene",
+  "Tche Belew",
+  "Hari Meru Meru",
+  "Anchin Alay Alegn",
+  "Shemonmuanaye",
+  "Lala Belu",
+  "Yene Mircha",
+  "Ambasel",
+  "Gum Gum",
+]
+
+links = [
+  { to = "mulatu-astatke", type = "similar", proximity = 5, note = "Founder of Ethio-jazz, from the same Addis golden age." },
+  { to = "getatchew-mekurya", type = "scene", proximity = 4, note = "Ethiopian instrumentalist of the same 1970s Addis Ababa scene." },
+  { to = "mahmoud-ahmed", type = "scene", proximity = 4, note = "Ethiopian singer of the swinging Addis era, backed by the same bands." },
+  { to = "alemayehu-eshete", type = "scene", proximity = 3, note = "Ethiopian soul-funk singer of the same period." },
+  { to = "tlahoun-gessesse", type = "scene", proximity = 3, note = "Leading voice of 1960s–70s Ethiopian popular music." },
+]

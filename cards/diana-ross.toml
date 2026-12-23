@@ -5,8 +5,27 @@ spotify = "3MdG05syQeRYPPcClLaUGl"
 begin = "1944"
 origin = "Detroit"
 
-tags = ["us"]
+tags = ["soul", "disco", "r-and-b", "pop", "us"]
 
 links = [
   { to = "the-supremes", type = "member", note = "member (…–1967)" },
+  { to = "donna-summer", type = "similar", proximity = 4, note = "Defining female voice of the disco era." },
+  { to = "chic", type = "influence", proximity = 4, note = "Rodgers and Edwards shaped her sound on Diana." },
+  { to = "dionne-warwick", type = "similar", proximity = 4, note = "Elegant pop-soul diva of the 1960s and 70s." },
+  { to = "gladys-knight-and-the-pips", type = "scene", proximity = 4, note = "Motown labelmates on the same soul circuit." },
+  { to = "martha-and-the-vandellas", type = "scene", proximity = 3, note = "Detroit Motown girl group of the same era." },
+  { to = "whitney-houston", type = "influence", proximity = 4, note = "Followed her model of the glamorous crossover pop-soul diva." },
+]
+
+tops = [
+  "Ain't No Mountain High Enough",
+  "I’m Coming Out",
+  "Upside Down",
+  "Theme From Mahogany (Do You Know Where You're Going To)",
+  "Love Hangover",
+  "Endless Love",
+  "Touch Me in the Morning",
+  "Chain Reaction",
+  "Why Do Fools Fall In Love",
+  "Muscles",
 ]

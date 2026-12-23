@@ -4,4 +4,25 @@ mbid = "9f35bff0-a843-4303-a416-2c5303e4b080"
 spotify = "2IScPq8PNlEgMrxY22iufh"
 begin = "1995"
 
-tags = ["fr", "90s"]
+tags = ["chanson-francaise", "folk-rock", "klezmer", "fr", "90s"]
+
+tops = [
+  "La Pantomime",
+  "Les Mots d’amour",
+  "Te promettre la lune",
+  "Comme s'il en pleuvait",
+  "L’Homme à tue-tête",
+  "Les Moutons",
+  "Je cherche encore",
+  "Ma petite chérie",
+  "Ne vous mariez pas les filles",
+]
+
+links = [
+  { to = "les-ogres-de-barback", type = "similar", proximity = 5, note = "French alternative chanson with acoustic and folk instruments, from the same circuit." },
+  { to = "la-rue-ketanou", type = "similar", proximity = 4, note = "Festive acoustic French chanson with folk and gypsy colours." },
+  { to = "les-hurlements-dleo", type = "scene", proximity = 4, note = "Part of the same late-1990s French alternative chanson scene." },
+  { to = "tetes-raides", type = "influence", proximity = 4, note = "Pioneers of brass-and-accordion French alternative chanson." },
+  { to = "les-negresses-vertes", type = "influence", proximity = 3, note = "Earlier French band that mixed folk, chanson and rock in a festive way." },
+  { to = "tryo", type = "scene", proximity = 3, note = "Acoustic French alternative chanson of the same era." },
+]

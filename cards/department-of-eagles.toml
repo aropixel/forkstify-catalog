@@ -4,4 +4,24 @@ mbid = "60feda7a-9247-48fe-8892-79f9a7d0d503"
 spotify = "0d2BmAcZ7p8vrtBPY48WMW"
 begin = "2001"
 
-tags = ["us", "2000s"]
+tags = ["indie-folk", "chamber-pop", "indie-rock", "folktronica", "us", "2000s"]
+
+tops = [
+  "No One Does It Like You",
+  "In Ear Park",
+  "Sailing by Night",
+  "Romo-Goth",
+  "Teenagers",
+  "Phantom Other",
+  "Around the Bay",
+  "Noam Chomsky Spring Break 2002",
+  "Family Romance",
+  "Waves of Rye",
+]
+
+links = [
+  { to = "fleet-foxes", type = "similar", proximity = 4, note = "Pastoral, harmony-rich indie folk with intricate guitar arrangements." },
+  { to = "dirty-projectors", type = "scene", proximity = 4, note = "Brooklyn art-folk peers of the late 2000s with ornate, unusual arrangements." },
+  { to = "animal-collective", type = "scene", proximity = 3, note = "Same 2000s US experimental indie scene; the early sample-based Eagles records share its collage approach." },
+  { to = "beirut", type = "similar", proximity = 3, note = "Wistful, baroque-leaning indie folk from the same era." },
+]

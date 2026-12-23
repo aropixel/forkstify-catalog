@@ -6,4 +6,27 @@ begin = "1978"
 end = "1986"
 origin = "San Francisco"
 
-tags = ["us", "70s"]
+tags = ["hardcore-punk", "punk-rock", "us", "70s"]
+
+tops = [
+  "Holiday in Cambodia",
+  "California über alles",
+  "Kill the Poor",
+  "Too Drunk to Fuck",
+  "Nazi Punks Fuck Off",
+  "Police Truck",
+  "Let’s Lynch the Landlord",
+  "Halloween",
+  "Chemical Warfare",
+  "Moon Over Marin",
+]
+
+links = [
+  { to = "black-flag", type = "similar", proximity = 5, note = "Defining band of early-1980s American hardcore, alongside DK." },
+  { to = "circle-jerks", type = "similar", proximity = 4, note = "Fast, sardonic West Coast hardcore of the same years." },
+  { to = "bad-brains", type = "similar", proximity = 4, note = "Founding US hardcore band of the same era." },
+  { to = "minor-threat", type = "similar", proximity = 4, note = "Key early hardcore band, part of the same wave." },
+  { to = "mdc", type = "similar", proximity = 4, note = "Openly political hardcore punk, later based in San Francisco." },
+  { to = "d-o-a", type = "similar", proximity = 4, note = "Political West Coast hardcore that toured with DK." },
+  { to = "flipper", type = "scene", proximity = 3, note = "Part of the same late-1970s San Francisco punk scene." },
+]

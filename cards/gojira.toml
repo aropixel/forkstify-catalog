@@ -5,4 +5,26 @@ spotify = "0GDGKpJFhVpcjIGF8N6Ewt"
 begin = "1996"
 origin = "Ondres"
 
-tags = ["fr", "90s"]
+tags = ["progressive-metal", "death-metal", "groove-metal", "technical-death-metal", "fr", "90s"]
+
+tops = [
+  "Flying Whales",
+  "Stranded",
+  "Silvera",
+  "L’enfant sauvage",
+  "Amazonia",
+  "Born for One Thing",
+  "The Heaviest Matter of the Universe",
+  "Oroborus",
+  "Backbone",
+  "Mea Culpa (Ah! Ça ira!)",
+]
+
+links = [
+  { to = "mastodon", type = "similar", proximity = 5, note = "Heavy, progressive metal with nature themes from the same generation." },
+  { to = "meshuggah", type = "influence", proximity = 4, note = "Syncopated, polyrhythmic riffing that shaped Gojira's grooves." },
+  { to = "death", type = "influence", proximity = 4, note = "Chuck Schuldiner's technical death metal is a core influence." },
+  { to = "morbid-angel", type = "influence", proximity = 3, note = "Early death metal heaviness behind Gojira's roots." },
+  { to = "trepalium", type = "scene", proximity = 3, note = "Groove-death band from the same French metal scene." },
+  { to = "hacride", type = "scene", proximity = 3, note = "French progressive death metal band from the same scene and era." },
+]

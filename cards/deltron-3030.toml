@@ -5,4 +5,25 @@ spotify = "2efzHZrUGhawnSOTpyAHOQ"
 begin = "2000"
 origin = "San Francisco"
 
-tags = ["us", "2000s"]
+tags = ["alternative-hip-hop", "abstract-hip-hop", "experimental-hip-hop", "us", "2000s"]
+
+tops = [
+  "Virus",
+  "Positive Contact",
+  "Mastermind",
+  "3030",
+  "Madness",
+  "Memory Loss",
+  "Things You Can Do",
+  "Time Keeps on Slipping",
+  "City Rising From the Ashes",
+  "Battlesong",
+]
+
+links = [
+  { to = "gorillaz", type = "similar", proximity = 4, note = "Cartoonish, genre-bending hip hop pop shaped by the same Del and Automator collaboration." },
+  { to = "kool-keith", type = "similar", proximity = 4, note = "Surreal, sci-fi alter-ego rap in the same vein." },
+  { to = "cannibal-ox", type = "similar", proximity = 4, note = "Dense, dystopian sci-fi underground rap from the same era." },
+  { to = "madvillain", type = "similar", proximity = 3, note = "Concept-driven, abstract underground hip hop." },
+  { to = "company-flow", type = "similar", proximity = 3, note = "Dark, futuristic underground hip hop of the late 1990s." },
+]
