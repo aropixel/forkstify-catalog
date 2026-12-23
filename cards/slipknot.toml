@@ -5,4 +5,26 @@ spotify = "05fG473iIaoy82BF1aGhL8"
 begin = "1995"
 origin = "Des Moines"
 
-tags = ["us", "90s"]
+tags = ["nu-metal", "alternative-metal", "groove-metal", "heavy-metal", "us", "90s"]
+
+tops = [
+  "Duality",
+  "Psychosocial",
+  "Wait and Bleed",
+  "Before I Forget",
+  "Spit It Out",
+  "Vermilion",
+  "The Devil in I",
+  "People = Shit",
+  "Left Behind",
+  "Snuff",
+]
+
+links = [
+  { to = "korn", type = "similar", proximity = 4, note = "Nu metal pioneers who set the template for Slipknot's down-tuned aggression." },
+  { to = "mudvayne", type = "similar", proximity = 4, note = "Masked, theatrical, technical nu metal from the same late-90s wave." },
+  { to = "mushroomhead", type = "similar", proximity = 4, note = "Masked multi-member Midwest metal band with a similar industrial-tinged sound." },
+  { to = "machine-head", type = "similar", proximity = 3, note = "Groove metal heaviness that crossed into the nu metal era." },
+  { to = "sepultura", type = "influence", proximity = 3, note = "Their percussive, tribal groove metal shaped Slipknot's sound." },
+  { to = "system-of-a-down", type = "similar", proximity = 3, note = "Fellow chaotic, genre-bending stars of turn-of-the-century alternative metal." },
+]

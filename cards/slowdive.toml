@@ -5,4 +5,26 @@ spotify = "72X6FHxaShda0XeQw3vbeF"
 begin = "1989"
 origin = "Reading"
 
-tags = ["uk", "80s"]
+tags = ["shoegaze", "dream-pop", "ambient-pop", "uk", "80s"]
+
+tops = [
+  "Alison",
+  "When the Sun Hits",
+  "Souvlaki Space Station",
+  "Catch the Breeze",
+  "Sugar for the Pill",
+  "Star Roving",
+  "40 Days",
+  "Machine Gun",
+  "Dagger",
+  "kisses",
+]
+
+links = [
+  { to = "my-bloody-valentine", type = "similar", proximity = 5, note = "The other defining band of early-90s shoegaze." },
+  { to = "ride", type = "scene", proximity = 5, note = "Thames Valley shoegaze peers on Creation Records." },
+  { to = "chapterhouse", type = "scene", proximity = 4, note = "Reading shoegaze contemporaries with a similar dreamy wash." },
+  { to = "lush", type = "similar", proximity = 4, note = "Ethereal guitar pop from the same UK shoegaze scene." },
+  { to = "cocteau-twins", type = "influence", proximity = 4, note = "Their ethereal textures were a key model for Slowdive." },
+  { to = "beach-house", type = "similar", proximity = 3, note = "Later dream pop with the same slow, hazy melancholy." },
+]
