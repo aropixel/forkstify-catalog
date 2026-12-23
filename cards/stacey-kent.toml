@@ -5,4 +5,26 @@ spotify = "03EYBMnqSchCMp5D9qmFXi"
 begin = "1968"
 origin = "South Orange"
 
-tags = ["us"]
+tags = ["vocal-jazz", "bossa-nova", "traditional-pop", "chanson-francaise", "us"]
+
+tops = [
+  "Breakfast on the Morning Tram",
+  "The Ice Hotel",
+  "Raconte-moi…",
+  "Les Eaux de mars",
+  "Samba Saravah",
+  "Ces petits riens",
+  "So Nice",
+  "What a Wonderful World",
+  "They Can’t Take That Away From Me",
+  "I Wish I Could Go Travelling Again",
+]
+
+links = [
+  { to = "diana-krall", type = "similar", proximity = 4, note = "Contemporary jazz singer working the same Great American Songbook and bossa repertoire." },
+  { to = "jane-monheit", type = "similar", proximity = 4, note = "Same generation of standards-focused jazz vocalists." },
+  { to = "madeleine-peyroux", type = "similar", proximity = 3, note = "Soft-spoken modern jazz singer with a French-song streak." },
+  { to = "astrud-gilberto", type = "influence", proximity = 4, note = "Her light, cool bossa nova delivery is a clear model for Kent's style." },
+  { to = "blossom-dearie", type = "influence", proximity = 3, note = "Intimate, understated phrasing of standards that Kent follows." },
+  { to = "melody-gardot", type = "similar", proximity = 3, note = "Hushed jazz vocals mixed with bossa nova and French influences." },
+]

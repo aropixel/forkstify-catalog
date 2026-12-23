@@ -5,4 +5,25 @@ spotify = "7daPb40K64rRtF36wd3ZOk"
 begin = "1948"
 origin = "New York"
 
-tags = ["us"]
+tags = ["musical", "rock-musical", "pop", "us"]
+
+tops = [
+  "Defying Gravity",
+  "Popular",
+  "For Good",
+  "Day by Day",
+  "Colors of the Wind",
+  "When You Believe",
+  "Corner of the Sky",
+  "The Wizard and I",
+  "Magic to Do",
+  "Prepare Ye the Way of the Lord",
+]
+
+links = [
+  { to = "andrew-lloyd-webber", type = "similar", proximity = 4, note = "Pop- and rock-tinged blockbuster musicals from the same era." },
+  { to = "jason-robert-brown", type = "similar", proximity = 4, note = "Pop-inflected contemporary Broadway songwriting." },
+  { to = "stephen-sondheim", type = "similar", proximity = 3, note = "Leading Broadway composer-lyricist of the same period." },
+  { to = "lin-manuel-miranda", type = "similar", proximity = 3, note = "Broadway and Disney songwriter with crossover pop hits." },
+  { to = "tim-rice", type = "similar", proximity = 3, note = "Lyricist of rock musicals and Disney songs." },
+]

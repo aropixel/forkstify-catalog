@@ -5,8 +5,27 @@ spotify = "3Rj0tDHoX7C5NFq5DKIpHt"
 begin = "1990"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["art-pop", "post-rock", "space-age-pop", "krautrock", "uk", "90s"]
 
 links = [
   { to = "latitia-sadier", type = "member", note = "member (1990–…)" },
+  { to = "broadcast", type = "similar", proximity = 5, note = "Retro-futurist British art pop built on analogue synths and 60s library sounds." },
+  { to = "the-high-llamas", type = "similar", proximity = 4, note = "Lounge-leaning, Brian Wilson-esque art pop from the same London circle." },
+  { to = "neu", type = "influence", proximity = 4, note = "Motorik krautrock is the backbone of Stereolab's grooves." },
+  { to = "tortoise", type = "scene", proximity = 4, note = "Post-rock peers; John McEntire produced their late-90s albums." },
+  { to = "pram", type = "similar", proximity = 3, note = "Quirky, retro-electronic 90s British indie." },
+  { to = "silver-apples", type = "influence", proximity = 3, note = "Pioneering oscillator-driven drone pop they drew on." },
+]
+
+tops = [
+  "French Disko",
+  "Cybele’s Reverie",
+  "Metronomic Underground",
+  "Jenny Ondioline",
+  "Miss Modular",
+  "Ping Pong",
+  "Wow and Flutter",
+  "The Flower Called Nowhere",
+  "Brakhage",
+  "Percolator",
 ]
