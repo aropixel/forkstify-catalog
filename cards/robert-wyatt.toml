@@ -5,4 +5,27 @@ spotify = "5iksmHDN2qZQcgFfXqIXtT"
 begin = "1945"
 origin = "Bristol"
 
-tags = ["uk"]
+tags = ["canterbury-scene", "art-rock", "avant-garde-pop", "progressive-rock", "uk"]
+
+tops = [
+  "Sea Song",
+  "Shipbuilding",
+  "Alifib",
+  "I’m a Believer",
+  "Little Red Riding Hood Hit the Road",
+  "At Last I Am Free",
+  "Free Will and Testament",
+  "Maryan",
+  "Alifie",
+  "Stalin Wasn’t Stalling",
+]
+
+links = [
+  { to = "kevin-ayers", type = "scene", proximity = 5, note = "Wyatt's Soft Machine bandmate and fellow Canterbury singer-songwriter with a whimsical, art-pop leaning." },
+  { to = "hatfield-and-the-north", type = "scene", proximity = 4, note = "Canterbury scene jazz-rock band; Wyatt guested on their debut." },
+  { to = "henry-cow", type = "scene", proximity = 4, note = "Left-wing avant-prog contemporaries; Fred Frith played on Ruth Is Stranger Than Richard." },
+  { to = "caravan", type = "scene", proximity = 4, note = "Grew out of the same Wilde Flowers circle in Canterbury." },
+  { to = "brian-eno", type = "similar", proximity = 4, note = "Frequent collaborator who shares the same oblique, atmospheric art-rock sensibility." },
+  { to = "carla-bley", type = "influence", proximity = 3, note = "Wyatt sang on Escalator Over the Hill, and his jazz-inflected solo work is close to her style." },
+  { to = "gong", type = "scene", proximity = 3, note = "Daevid Allen's psychedelic band, part of the extended Canterbury family Wyatt came from." },
+]
