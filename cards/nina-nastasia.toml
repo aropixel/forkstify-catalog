@@ -5,4 +5,25 @@ spotify = "1llUGXhBESnmaCxpBV4zwe"
 begin = "1966"
 origin = "Hollywood"
 
-tags = ["us"]
+tags = ["singer-songwriter", "chamber-folk", "indie-folk", "alternative-folk", "us"]
+
+tops = [
+  "Ugly Face",
+  "Cry, Cry, Baby",
+  "You Can Take Your Time",
+  "This Is What It Is",
+  "Jim's Room",
+  "Our Discussion",
+  "In the Evening",
+  "Judy’s in the Sandbox",
+  "Too Soon",
+  "Superstar",
+]
+
+links = [
+  { to = "shannon-wright", type = "similar", proximity = 4, note = "Dark, intense indie songwriting, also recorded with Albini." },
+  { to = "marissa-nadler", type = "similar", proximity = 3, note = "Haunting, sparse American folk songwriting." },
+  { to = "mary-margaret-o-hara", type = "similar", proximity = 3, note = "Idiosyncratic, emotionally raw singer-songwriter." },
+  { to = "cat-power", type = "similar", proximity = 3, note = "Stark, brooding indie folk from the same era." },
+  { to = "bonnie-prince-billy", type = "similar", proximity = 3, note = "Gothic Americana folk with spare arrangements." },
+]

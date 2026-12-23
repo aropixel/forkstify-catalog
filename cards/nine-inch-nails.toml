@@ -5,4 +5,27 @@ spotify = "0X380XXQSNBYuleKzav5UO"
 begin = "1988"
 origin = "Cleveland"
 
-tags = ["us", "80s"]
+tags = ["industrial-rock", "industrial", "alternative-rock", "industrial-metal", "us", "80s"]
+
+tops = [
+  "Closer",
+  "Hurt",
+  "Head Like a Hole",
+  "The Hand That Feeds",
+  "March of the Pigs",
+  "Wish",
+  "Down in It",
+  "The Perfect Drug",
+  "Terrible Lie",
+  "Only",
+]
+
+links = [
+  { to = "ministry", type = "similar", proximity = 4, note = "American industrial rock and metal pioneers of the same era." },
+  { to = "marilyn-manson", type = "similar", proximity = 4, note = "Industrial-tinged shock rock, first signed to Reznor's label Nothing." },
+  { to = "skinny-puppy", type = "influence", proximity = 4, note = "Electro-industrial forerunners who shaped Pretty Hate Machine." },
+  { to = "kmfdm", type = "similar", proximity = 3, note = "Guitar-driven industrial rock from the same 90s wave." },
+  { to = "filter", type = "similar", proximity = 3, note = "Founded by NIN touring guitarist Richard Patrick; similar industrial rock." },
+  { to = "depeche-mode", type = "influence", proximity = 3, note = "Dark synth-pop that Reznor cites as a key influence." },
+  { to = "front-242", type = "influence", proximity = 3, note = "EBM pioneers behind the band's early electronic sound." },
+]

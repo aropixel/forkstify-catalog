@@ -6,4 +6,26 @@ begin = "1934"
 end = "1998"
 origin = "Genova"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "ye-ye", "soul", "progressive-rock", "fr"]
+
+tops = [
+  "Le Sud",
+  "Le Téléfon",
+  "Mirza",
+  "Les Cornichons",
+  "La rua Madureira",
+  "Je veux être noir",
+  "Agata",
+  "Mamadou Mémé",
+  "Alexandre",
+  "La Maison près de la fontaine",
+]
+
+links = [
+  { to = "jacques-dutronc", type = "scene", proximity = 4, note = "Ironic, humorous French pop of the late 60s." },
+  { to = "serge-gainsbourg", type = "similar", proximity = 4, note = "French chanson mixed with jazz, soul and rock, with playful lyrics." },
+  { to = "claude-nougaro", type = "similar", proximity = 3, note = "French chanson soaked in jazz and rhythm and blues." },
+  { to = "michel-polnareff", type = "scene", proximity = 3, note = "Inventive French pop star of the same era." },
+  { to = "antoine", type = "scene", proximity = 3, note = "Offbeat, satirical French yé-yé of the mid-60s." },
+  { to = "adriano-celentano", type = "scene", proximity = 3, note = "Italian rock-and-soul crooner; Ferrer also had hits in Italy." },
+]
