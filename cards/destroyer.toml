@@ -5,4 +5,26 @@ spotify = "22ojy4H4ZVpowC4lRRC8In"
 begin = "1995"
 origin = "Vancouver"
 
-tags = ["ca", "90s"]
+tags = ["indie-rock", "sophisti-pop", "art-rock", "soft-rock", "ca", "90s"]
+
+tops = [
+  "Kaputt",
+  "Chinatown",
+  "Suicide Demo for Kara Walker",
+  "Bay of Pigs",
+  "Rubies",
+  "European Oils",
+  "Times Square",
+  "Dream Lover",
+  "Tinseltown Swimming in Blood",
+  "Crimson Tide",
+]
+
+links = [
+  { to = "roxy-music", type = "influence", proximity = 4, note = "Bejar's arch, literate glam-crooner persona and the Kaputt sound owe a lot to Roxy Music." },
+  { to = "bryan-ferry", type = "influence", proximity = 4, note = "Ferry's lush, late-night sophisti-pop is the clearest model for Kaputt and ken." },
+  { to = "the-blue-nile", type = "similar", proximity = 4, note = "Both make melancholy, synth-washed sophisti-pop about the city at night." },
+  { to = "frog-eyes", type = "scene", proximity = 4, note = "Part of the same Vancouver/Victoria indie circle, and close collaborators." },
+  { to = "prefab-sprout", type = "similar", proximity = 3, note = "Wordy, sophisticated pop songwriting with an ear for smooth '80s production." },
+  { to = "david-bowie", type = "influence", proximity = 3, note = "Early Destroyer's theatrical glam-rock vocals and imagery echo Bowie." },
+]

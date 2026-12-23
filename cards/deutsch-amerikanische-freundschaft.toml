@@ -6,4 +6,26 @@ begin = "1978"
 end = "2020"
 origin = "Düsseldorf"
 
-tags = ["de", "70s"]
+tags = ["ebm", "electropunk", "neue-deutsche-welle", "synth-pop", "de", "70s"]
+
+tops = [
+  "Der Mussolini",
+  "Als wär's das letzte Mal",
+  "Der Räuber und der Prinz",
+  "Kebabträume",
+  "Verschwende Deine Jugend",
+  "Sato-Sato",
+  "Goldenes Spielzeug",
+  "Liebe auf den ersten Blick",
+  "Alle gegen Alle",
+  "Tanz mit mir",
+]
+
+links = [
+  { to = "nitzer-ebb", type = "influence", proximity = 5, note = "Nitzer Ebb's EBM grew straight out of DAF's sequenced bass and shouted vocals." },
+  { to = "front-242", type = "influence", proximity = 4, note = "Founders of EBM who drew heavily on DAF's minimal body music." },
+  { to = "die-krupps", type = "scene", proximity = 4, note = "From the same Düsseldorf scene, and early pioneers of industrial body music." },
+  { to = "der-plan", type = "scene", proximity = 4, note = "Fellow Düsseldorf Neue Deutsche Welle electronic experimenters." },
+  { to = "kraftwerk", type = "influence", proximity = 3, note = "Düsseldorf's electronic forefathers, who set the stage for DAF." },
+  { to = "suicide", type = "influence", proximity = 4, note = "A minimal synth-and-voice duo whose primal electronic punk set a model for DAF." },
+]

@@ -5,4 +5,26 @@ spotify = "0UKfenbZb15sqhfPC6zbt3"
 begin = "1972"
 origin = "Akron"
 
-tags = ["us", "70s"]
+tags = ["new-wave", "synth-pop", "art-punk", "post-punk", "us", "70s"]
+
+tops = [
+  "Whip It",
+  "Jocko Homo",
+  "Mongoloid",
+  "Uncontrollable Urge",
+  "Gates of Steel",
+  "Girl U Want",
+  "Freedom of Choice",
+  "Beautiful World",
+  "(I Can’t Get Me No) Satisfaction",
+  "Secret Agent Man",
+]
+
+links = [
+  { to = "talking-heads", type = "similar", proximity = 4, note = "Nervy, conceptual late-'70s American art-punk turned new wave." },
+  { to = "the-b-52s", type = "similar", proximity = 4, note = "Quirky, danceable, kitsch-loving American new wave." },
+  { to = "pere-ubu", type = "scene", proximity = 4, note = "From the same Akron/Cleveland art-punk underground." },
+  { to = "oingo-boingo", type = "similar", proximity = 4, note = "Hyperactive, satirical new wave with a theatrical streak." },
+  { to = "wall-of-voodoo", type = "similar", proximity = 3, note = "Odd, synth-driven American new wave." },
+  { to = "kraftwerk", type = "influence", proximity = 3, note = "Man-machine imagery and synthesizers shaped Devo's sound and concept." },
+]
