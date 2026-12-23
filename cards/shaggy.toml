@@ -5,4 +5,25 @@ spotify = "5EvFsr3kj42KNv97ZEnqij"
 begin = "1968"
 origin = "Kingston"
 
-tags = ["jm"]
+tags = ["dancehall", "reggae", "ragga", "pop-rap", "jm"]
+
+tops = [
+  "It Wasn’t Me",
+  "Boombastic",
+  "Angel",
+  "Oh Carolina",
+  "In the Summertime",
+  "Hey Sexy Lady",
+  "Luv Me, Luv Me",
+  "Hope",
+  "Strength of a Woman",
+  "Piece Of My Heart",
+]
+
+links = [
+  { to = "sean-paul", type = "similar", proximity = 5, note = "A Jamaican dancehall star who also crossed over into the pop charts." },
+  { to = "rayvon", type = "scene", proximity = 4, note = "A Jamaican singer who featured on many Shaggy hits." },
+  { to = "beenie-man", type = "scene", proximity = 4, note = "A leading dancehall deejay of the same era." },
+  { to = "super-cat", type = "similar", proximity = 3, note = "A dancehall deejay with the same 1990s crossover appeal." },
+  { to = "maxi-priest", type = "similar", proximity = 3, note = "Smooth reggae fusion aimed at pop audiences." },
+]

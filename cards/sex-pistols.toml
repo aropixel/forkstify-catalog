@@ -6,4 +6,26 @@ begin = "1975"
 end = "1978"
 origin = "London"
 
-tags = ["uk", "70s"]
+tags = ["punk-rock", "punk", "uk", "70s"]
+
+tops = [
+  "Anarchy in the U.K.",
+  "God Save the Queen",
+  "Pretty Vacant",
+  "Holidays in the Sun",
+  "Bodies",
+  "EMI",
+  "Problems",
+  "No Feelings",
+  "Submission",
+  "My Way",
+]
+
+links = [
+  { to = "the-clash", type = "scene", proximity = 5, note = "Their main rivals and peers in the 1976–77 London punk explosion." },
+  { to = "the-damned", type = "scene", proximity = 4, note = "Part of the first wave of London punk." },
+  { to = "buzzcocks", type = "scene", proximity = 4, note = "Manchester punks who formed after seeing the Pistols and booked their famous gigs there." },
+  { to = "ramones", type = "influence", proximity = 4, note = "Their stripped-down, fast rock shaped the sound of British punk." },
+  { to = "the-stooges", type = "influence", proximity = 4, note = "Proto-punk the Pistols covered (No Fun)." },
+  { to = "new-york-dolls", type = "influence", proximity = 4, note = "Proto-punk glam that Malcolm McLaren managed before the Pistols." },
+]
