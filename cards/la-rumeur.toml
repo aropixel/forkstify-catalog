@@ -5,4 +5,25 @@ spotify = "0sX9shkpi9yYK65nZCeeiW"
 begin = "1995"
 origin = "Paris"
 
-tags = ["fr", "90s"]
+tags = ["hardcore-hip-hop", "political-hip-hop", "conscious-hip-hop", "boom-bap", "fr", "90s"]
+
+tops = [
+  "L'Ombre sur la mesure",
+  "Le coffre-fort ne suivra pas le corbillard",
+  "Premier matin de Novembre",
+  "P.O.R.C. (Pourquoi on resterait calme)",
+  "Je connais tes cauchemars",
+  "Les écrits restent",
+  "Paris nous nourrit, Paris nous affame",
+  "À nous le bruit",
+  "Qui ça étonne encore !",
+  "Tout brûle déjà",
+]
+
+links = [
+  { to = "casey", type = "similar", proximity = 5, note = "Raw, political, anti-colonial French rap of the same kind." },
+  { to = "assassin", type = "influence", proximity = 4, note = "A forerunner of politically engaged Paris rap." },
+  { to = "kery-james", type = "similar", proximity = 3, note = "Conscious, socially charged French rap." },
+  { to = "lunatic", type = "scene", proximity = 3, note = "Dark, uncompromising underground rap from Paris around 2000." },
+  { to = "arsenik", type = "scene", proximity = 3, note = "Hardcore Île-de-France rap from the same era." },
+]

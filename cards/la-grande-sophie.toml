@@ -5,4 +5,23 @@ spotify = "76IqDKTydgWzyIuNpUD3Jg"
 begin = "1969"
 origin = "Thionville"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop-rock", "indie-pop", "fr"]
+
+tops = [
+  "Martin",
+  "Du courage",
+  "Les portes claquent",
+  "Quand le mois d’avril",
+  "Ne m'oublie pas",
+  "Sucrer les fraises",
+  "Suzanne",
+  "On savait (Devenir grand)",
+  "Quelqu’un d’autre",
+]
+
+links = [
+  { to = "jeanne-cherhal", type = "similar", proximity = 4, note = "French singer-songwriter of the same generation, with witty and personal chanson." },
+  { to = "pauline-croze", type = "similar", proximity = 4, note = "Guitar-led French pop chanson by a woman singer-songwriter." },
+  { to = "olivia-ruiz", type = "scene", proximity = 3, note = "Part of the same 2000s wave of French chanson." },
+  { to = "keren-ann", type = "similar", proximity = 3, note = "Understated French singer-songwriter pop." },
+]
