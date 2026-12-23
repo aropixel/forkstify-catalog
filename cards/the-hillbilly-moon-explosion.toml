@@ -5,4 +5,25 @@ spotify = "2osRW41mzIig6TuqQeNsJR"
 begin = "1998"
 origin = "Zurich"
 
-tags = ["ch", "90s"]
+tags = ["rockabilly", "psychobilly", "rock-and-roll", "ch", "90s"]
+
+tops = [
+  "My Love for Evermore",
+  "Chick Habit",
+  "Maniac Lover",
+  "Jackson",
+  "Bourgeois Baby",
+  "Buy Beg or Steal",
+  "Raw Deal",
+  "Enola Gay",
+  "Johnny Are You Gay?",
+  "Natascia",
+]
+
+links = [
+  { to = "imelda-may", type = "similar", proximity = 4, note = "Modern rockabilly led by a woman singer, with a retro look and sound." },
+  { to = "kitty-daisy-and-lewis", type = "similar", proximity = 3, note = "European revival band playing vintage rock'n'roll and rockabilly." },
+  { to = "demented-are-go", type = "similar", proximity = 3, note = "Psychobilly band; their singer Sparky sings on the hit 'My Love for Evermore'." },
+  { to = "stray-cats", type = "influence", proximity = 3, note = "The neo-rockabilly blueprint the band grew out of." },
+  { to = "wanda-jackson", type = "influence", proximity = 3, note = "The original queen of rockabilly behind their woman-fronted style." },
+]

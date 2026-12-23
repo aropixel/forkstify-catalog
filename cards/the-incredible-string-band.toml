@@ -6,4 +6,26 @@ begin = "1966"
 end = "1974"
 origin = "Edinburgh"
 
-tags = ["uk", "60s"]
+tags = ["psychedelic-folk", "progressive-folk", "freak-folk", "avant-folk", "uk", "60s"]
+
+tops = [
+  "October Song",
+  "A Very Cellular Song",
+  "The Minotaur’s Song",
+  "First Girl I Loved",
+  "Koeeoaddi There",
+  "Way Back in the 1960s",
+  "Painting Box",
+  "Chinese White",
+  "The Half‐Remarkable Question",
+  "Log Cabin Home in the Sky",
+]
+
+links = [
+  { to = "comus", type = "similar", proximity = 4, note = "Strange, intense British psychedelic folk." },
+  { to = "dr-strangely-strange", type = "similar", proximity = 4, note = "Irish acid-folk band directly modelled on the ISB." },
+  { to = "t-rex", type = "scene", proximity = 3, note = "Late-1960s UK underground hippie folk." },
+  { to = "donovan", type = "scene", proximity = 3, note = "Mystical British psychedelic folk of the same era." },
+  { to = "pentangle", type = "scene", proximity = 3, note = "Leading bands of the 1960s British folk revival." },
+  { to = "fairport-convention", type = "scene", proximity = 3, note = "Joe Boyd-produced British folk peers." },
+]

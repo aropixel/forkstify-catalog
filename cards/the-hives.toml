@@ -5,4 +5,26 @@ spotify = "4DToQR3aKrHQSSRzSz8Nzt"
 begin = "1993"
 origin = "Fagersta"
 
-tags = ["se", "90s"]
+tags = ["garage-rock-revival", "garage-punk", "punk-rock", "se", "90s"]
+
+tops = [
+  "Hate to Say I Told You So",
+  "Main Offender",
+  "Walk Idiot Walk",
+  "Tick Tick Boom",
+  "Die, All Right!",
+  "Two‐Timing Touch and Broken Bones",
+  "Go Right Ahead",
+  "Supply and Demand",
+  "Countdown to Shutdown",
+  "Bogus Operandi",
+]
+
+links = [
+  { to = "the-white-stripes", type = "scene", proximity = 4, note = "Leading bands of the early-2000s garage rock revival, alongside The Hives." },
+  { to = "the-strokes", type = "scene", proximity = 4, note = "Part of the same 2001 'The' bands garage revival wave." },
+  { to = "the-vines", type = "scene", proximity = 3, note = "Garage revival peers from the same era." },
+  { to = "the-hellacopters", type = "similar", proximity = 4, note = "Swedish high-energy garage punk rock'n'roll." },
+  { to = "mando-diao", type = "similar", proximity = 3, note = "Swedish garage rock band from the same wave." },
+  { to = "the-sonics", type = "influence", proximity = 4, note = "1960s proto-punk garage sound The Hives build on." },
+]
