@@ -6,4 +6,25 @@ begin = "1933"
 end = "1987"
 origin = "Cairo"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "euro-disco", "pop", "fr"]
+
+tops = [
+  "Bambino",
+  "Gigi l'amoroso",
+  "Paroles… paroles…",
+  "Il venait d’avoir 18 ans",
+  "Mourir sur scène",
+  "Je suis malade",
+  "Monday Tuesday... (Laissez-moi danser)",
+  "Les Enfants du Pirée",
+  "Le Temps des fleurs",
+  "Helwa ya baladi",
+]
+
+links = [
+  { to = "mireille-mathieu", type = "similar", proximity = 4, note = "A big-voiced French pop and chanson star of the same era." },
+  { to = "claude-francois", type = "scene", proximity = 4, note = "A French pop idol who also moved into disco in the 1970s." },
+  { to = "sheila", type = "scene", proximity = 4, note = "A French pop star who also crossed over to disco in the late 1970s." },
+  { to = "nana-mouskouri", type = "similar", proximity = 3, note = "A Mediterranean-born singer who became a multilingual French-language star." },
+  { to = "edith-piaf", type = "influence", proximity = 3, note = "Her dramatic chanson réaliste shaped Dalida's later tragic repertoire." },
+]

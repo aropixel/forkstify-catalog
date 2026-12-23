@@ -5,4 +5,26 @@ spotify = "4VMYDCV2IEDYJArk749S6m"
 begin = "1977"
 origin = "San Juan"
 
-tags = ["pr"]
+tags = ["reggaeton", "latin-pop", "trap-latino", "pr"]
+
+tops = [
+  "Gasolina",
+  "Lo que pasó, pasó",
+  "Rompe (album version)",
+  "Limbo",
+  "Dura",
+  "Impacto",
+  "Llamado de emergencia",
+  "Pose",
+  "Shaky Shaky",
+  "Despacito",
+]
+
+links = [
+  { to = "don-omar", type = "similar", proximity = 5, note = "His main rival and fellow pioneer of 2000s reggaeton." },
+  { to = "wisin-and-yandel", type = "similar", proximity = 5, note = "Leading reggaeton act of the same Puerto Rican generation." },
+  { to = "tego-calderon", type = "scene", proximity = 4, note = "Part of the same mid-2000s Puerto Rican reggaeton boom." },
+  { to = "nicky-jam", type = "scene", proximity = 4, note = "Former duo partner in Los Cangris, from the same underground scene." },
+  { to = "ivy-queen", type = "scene", proximity = 4, note = "Fellow veteran of the 1990s underground and the reggaeton boom." },
+  { to = "dj-playero", type = "influence", proximity = 4, note = "His underground mixtapes launched Daddy Yankee's career." },
+]

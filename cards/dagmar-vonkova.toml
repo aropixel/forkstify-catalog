@@ -5,4 +5,19 @@ spotify = "1m320Zn6Yo1DJFZPh45jBH"
 begin = "1948"
 origin = "Hradec Králové"
 
-tags = ["cz"]
+tags = ["avant-folk", "experimental", "singer-songwriter", "cz"]
+
+tops = [
+  "Živá voda",
+  "Ej, po poli jsem chodila",
+  "Skočila panenka z věže",
+  "Lipečka",
+  "V poli stojí trnina",
+  "Zlatá brána",
+  "Ej, sluníčko, vstaň už",
+]
+
+links = [
+  { to = "iva-bittova", type = "similar", proximity = 4, note = "A Czech woman reworking Moravian folk songs with an experimental voice and instrument." },
+  { to = "vladimir-merta", type = "scene", proximity = 3, note = "From the same Czech alternative folk and song scene of the 1970s and 80s." },
+]

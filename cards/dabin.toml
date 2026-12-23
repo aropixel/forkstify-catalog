@@ -3,4 +3,26 @@ name = "Dabin"
 mbid = "6d539d7d-454b-44b1-b7de-881a987d4edd"
 spotify = "7lZauDnRoAC3kmaYae2opv"
 
-tags = ["ca"]
+tags = ["melodic-dubstep", "future-bass", "melodic-bass", "ca"]
+
+tops = [
+  "Hold",
+  "Alive",
+  "Rings & Roses",
+  "Hope It Hurts",
+  "In Flames",
+  "Lights",
+  "Drown",
+  "Worlds Away",
+  "Touch",
+  "Two Hearts",
+]
+
+links = [
+  { to = "seven-lions", type = "similar", proximity = 5, note = "Emotional, guitar-tinged melodic bass, and they've collaborated." },
+  { to = "illenium", type = "similar", proximity = 5, note = "Big, vocal melodic dubstep built on cathartic drops." },
+  { to = "said-the-sky", type = "similar", proximity = 4, note = "Same instrument-driven, emotional melodic bass scene." },
+  { to = "trivecta", type = "similar", proximity = 4, note = "Melodic dubstep peer who remixed Alive and Nothing at All." },
+  { to = "mitis", type = "similar", proximity = 4, note = "Piano-led melodic dubstep in the same sound world." },
+  { to = "crystal-skies", type = "similar", proximity = 3, note = "Melodic bass duo from the same scene, and a remixer of his work." },
+]
