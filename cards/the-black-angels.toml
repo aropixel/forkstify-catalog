@@ -5,4 +5,26 @@ spotify = "0VNWuGf8SMVU2AerpdhMbP"
 begin = "2004"
 origin = "Austin"
 
-tags = ["us", "2000s"]
+tags = ["psychedelic-rock", "neo-psychedelia", "space-rock-revival", "garage-psych", "us", "2000s"]
+
+tops = [
+  "Young Men Dead",
+  "Black Grease",
+  "The First Vietnamese War",
+  "Bad Vibrations",
+  "Telephone",
+  "Entrance Song",
+  "Manipulation",
+  "Don’t Play With Guns",
+  "Currency",
+  "Bloodhounds on My Trail",
+]
+
+links = [
+  { to = "the-brian-jonestown-massacre", type = "similar", proximity = 5, note = "Droning, retro-60s American psych revival." },
+  { to = "13th-floor-elevators", type = "influence", proximity = 5, note = "Texas psych pioneers who shaped their sound." },
+  { to = "the-velvet-underground", type = "influence", proximity = 4, note = "The band takes its name from a VU song and shares the drone." },
+  { to = "spacemen-3", type = "influence", proximity = 4, note = "Hypnotic, minimal drone-rock template." },
+  { to = "black-rebel-motorcycle-club", type = "similar", proximity = 4, note = "Dark, fuzzed-out garage-psych rock." },
+  { to = "the-warlocks", type = "similar", proximity = 4, note = "Heavy, reverb-drenched modern psychedelia." },
+]

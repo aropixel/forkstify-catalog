@@ -5,4 +5,25 @@ spotify = "1xgFexIwrf2QjbU0buCNnp"
 begin = "1989"
 origin = "Boston"
 
-tags = ["us", "80s"]
+tags = ["alternative-rock", "indie-rock", "noise-pop", "us", "80s"]
+
+tops = [
+  "Cannonball",
+  "Divine Hammer",
+  "Saints",
+  "Safari",
+  "No Aloha",
+  "Do You Love Me Now?",
+  "Iris",
+  "Glorious",
+  "Huffer",
+  "Wait in the Car",
+]
+
+links = [
+  { to = "sonic-youth", type = "similar", proximity = 4, note = "Noisy, off-kilter American alt-rock of the same era." },
+  { to = "dinosaur-jr", type = "similar", proximity = 4, note = "Massachusetts alt-rock contemporaries; \"Divine Mascis\" nods to J Mascis." },
+  { to = "veruca-salt", type = "similar", proximity = 4, note = "Grungy, hook-filled alt-rock fronted by women." },
+  { to = "elastica", type = "similar", proximity = 3, note = "Wiry, punchy 90s alt-rock fronted by women." },
+  { to = "liz-phair", type = "similar", proximity = 3, note = "Wry, raw-edged 90s indie rock." },
+]
