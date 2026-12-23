@@ -5,8 +5,26 @@ spotify = "5CE2IfdYZEQGIDsfiRm8SI"
 begin = "1972"
 origin = "San Jose"
 
-tags = ["us"]
+tags = ["instrumental-hip-hop", "trip-hop", "abstract-hip-hop", "turntablism", "us"]
 
 links = [
   { to = "unkle", type = "member", note = "member (…–…)" },
+  { to = "dj-krush", type = "similar", proximity = 5, note = "Fellow Mo' Wax instrumental hip hop pioneer and collaborator." },
+  { to = "cut-chemist", type = "similar", proximity = 4, note = "Crate-digging turntablist and frequent partner." },
+  { to = "rjd2", type = "influence", proximity = 4, note = "Sample-collage instrumental hip hop following Endtroducing." },
+  { to = "blackalicious", type = "scene", proximity = 4, note = "Bay Area Solesides/Quannum crew." },
+  { to = "prince-paul", type = "influence", proximity = 3, note = "Sample-heavy, playful production that shaped him." },
+]
+
+tops = [
+  "Midnight in a Perfect World",
+  "Building Steam With a Grain of Salt",
+  "Organ Donor",
+  "Stem / Long Stem / Transmission 2",
+  "Six Days",
+  "Nobody Speak",
+  "High Noon",
+  "Mutual Slump",
+  "The Number Song",
+  "What Does Your Soul Look Like, Part 1: Blue Sky Revisit / Transmission 3",
 ]
