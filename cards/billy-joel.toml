@@ -5,4 +5,26 @@ spotify = "6zFYqv1mOsgBRQbae3JJ9e"
 begin = "1949"
 origin = "The Bronx"
 
-tags = ["us"]
+tags = ["soft-rock", "pop-rock", "singer-songwriter", "piano-rock", "us"]
+
+tops = [
+  "Piano Man",
+  "Just the Way You Are",
+  "Uptown Girl",
+  "We Didn’t Start the Fire",
+  "New York State of Mind",
+  "Movin' Out (Anthony's Song)",
+  "Only the Good Die Young",
+  "Vienna",
+  "She’s Always a Woman",
+  "Scenes From an Italian Restaurant",
+]
+
+links = [
+  { to = "elton-john", type = "similar", proximity = 5, note = "The other great piano-led pop-rock singer-songwriter of the 1970s; they toured together for years." },
+  { to = "bruce-springsteen", type = "scene", proximity = 3, note = "East Coast heartland storyteller of the same era, writing about working-class life." },
+  { to = "harry-chapin", type = "similar", proximity = 3, note = "Long Island singer-songwriter of the 1970s who wrote story songs too." },
+  { to = "paul-mccartney", type = "influence", proximity = 4, note = "His melodic, piano-based pop writing shaped Joel, who has covered him often." },
+  { to = "ben-folds", type = "influence", proximity = 3, note = "Piano-pop singer-songwriter who owes a lot to Joel's style." },
+  { to = "barry-manilow", type = "similar", proximity = 3, note = "New York piano balladeer of the same soft-rock era." },
+]

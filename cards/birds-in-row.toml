@@ -5,4 +5,24 @@ spotify = "2H5x6tCSjQ4N5Lh7pRrTNo"
 begin = "2009"
 origin = "Laval"
 
-tags = ["fr", "2000s"]
+tags = ["post-hardcore", "hardcore-punk", "screamo", "melodic-hardcore", "fr", "2000s"]
+
+tops = [
+  "Pilori",
+  "Cages",
+  "Love Is Political",
+  "We vs. Us",
+  "I Don’t Dance",
+  "Water Wings",
+  "Noah",
+  "Guillotine",
+]
+
+links = [
+  { to = "touche-amore", type = "similar", proximity = 4, note = "Emotional melodic post-hardcore with the same urgency." },
+  { to = "converge", type = "influence", proximity = 4, note = "Deathwish Inc. label founders; their chaotic hardcore shaped the band's sound." },
+  { to = "defeater", type = "similar", proximity = 3, note = "Deathwish melodic hardcore with heavy emotional storytelling." },
+  { to = "pianos-become-the-teeth", type = "similar", proximity = 3, note = "Screamo-leaning post-hardcore from the same wave." },
+  { to = "daitro", type = "scene", proximity = 3, note = "Leading French screamo band, part of the same DIY scene." },
+  { to = "comity", type = "scene", proximity = 3, note = "French hardcore band from the same DIY underground." },
+]

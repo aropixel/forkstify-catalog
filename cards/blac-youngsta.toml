@@ -5,4 +5,25 @@ spotify = "41klVmDluQZmGGqoidNfbe"
 begin = "1990"
 origin = "Memphis"
 
-tags = ["us"]
+tags = ["memphis-rap", "trap", "southern-hip-hop", "gangsta-rap", "us"]
+
+tops = [
+  "Booty",
+  "Heavy Camp",
+  "Hip Hopper",
+  "Birthday",
+  "Shake It",
+  "Cut Up",
+  "Ooouuu",
+  "Letter to Yo Gotti",
+  "Wait for It",
+]
+
+links = [
+  { to = "moneybagg-yo", type = "scene", proximity = 5, note = "Memphis trap rapper of the same generation and on the same CMG camp." },
+  { to = "yo-gotti", type = "scene", proximity = 4, note = "Memphis rap figure whose CMG label signed him." },
+  { to = "key-glock", type = "scene", proximity = 4, note = "Memphis street trap rapper from the same era." },
+  { to = "young-dolph", type = "scene", proximity = 4, note = "Memphis trap star of the same time; their feud was famous." },
+  { to = "pooh-shiesty", type = "scene", proximity = 3, note = "Younger Memphis trap rapper in the same street style." },
+  { to = "blocboy-jb", type = "scene", proximity = 3, note = "Memphis rapper of the same late-2010s wave." },
+]

@@ -6,4 +6,24 @@ begin = "1934"
 end = "2016"
 origin = "Philadelphia"
 
-tags = ["us"]
+tags = ["philly-soul", "soul", "quiet-storm", "vocal-jazz", "us"]
+
+tops = [
+  "Me and Mrs. Jones",
+  "Am I Black Enough for You?",
+  "Thanks for Saving My Life",
+  "Let 'em In",
+  "Only The Strong Survive",
+  "July, July, July, July",
+  "Let's Make a Baby",
+  "War of the Gods",
+  "Your Song",
+]
+
+links = [
+  { to = "harold-melvin-and-the-blue-notes", type = "scene", proximity = 5, note = "Fellow Gamble & Huff Philadelphia International soul act of the early 1970s." },
+  { to = "the-o-jays", type = "scene", proximity = 5, note = "Philadelphia International labelmates with the same lush Philly sound." },
+  { to = "teddy-pendergrass", type = "similar", proximity = 4, note = "Philly soul balladeer singing the same kind of romantic, sensual material." },
+  { to = "lou-rawls", type = "similar", proximity = 4, note = "Jazz-trained soul singer who also recorded for Philadelphia International." },
+  { to = "the-stylistics", type = "scene", proximity = 3, note = "Philadelphia soul balladeers of the same era." },
+]
