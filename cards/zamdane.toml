@@ -4,4 +4,22 @@ mbid = "64baacc9-13bb-4722-bf2e-10f2b4073fa0"
 spotify = "5CtPAGoxpJ4yLJLx6CSrO8"
 begin = "1997"
 
-tags = ["ma"]
+tags = ["hip-hop", "trap", "cloud-rap", "ma"]
+
+tops = [
+  "Mélancolie criminelle - A COLORS SHOW",
+  "Le grand cirque",
+  "Poussière (Affamé #14)",
+  "Affamé #13 - Marseille",
+  "Mais à quel prix ?",
+  "Rahma",
+  "Flouka",
+  "Mektoub",
+]
+
+links = [
+  { to = "dinos", type = "similar", proximity = 4, note = "Introspective, melancholic French rap focused on personal writing." },
+  { to = "laylow", type = "similar", proximity = 3, note = "Dark, atmospheric and emotional new-school French rap." },
+  { to = "hamza", type = "similar", proximity = 3, note = "Moody, melodic trap with sung hooks." },
+  { to = "damso", type = "influence", proximity = 3, note = "His melancholic, intimate writing shaped Zamdane's generation." },
+]

@@ -5,4 +5,24 @@ spotify = "3vUMXQ9kPnZAQkMkZZ7Hfh"
 begin = "1999"
 origin = "Bondy"
 
-tags = ["fr"]
+tags = ["afroswing", "afrobeats", "pop-rap", "afro-trap", "fr"]
+
+tops = [
+  "Meuda",
+  "Atasanté",
+  "Gasolina",
+  "Si j’savais",
+  "Soza",
+  "M3lo",
+  "Roro",
+  "Sans nouvelle",
+  "Mode AV",
+  "La Clé",
+]
+
+links = [
+  { to = "franglish", type = "similar", proximity = 3, note = "French afro-pop rap with sung, dancefloor hooks." },
+  { to = "keblack", type = "similar", proximity = 3, note = "Congolese-rooted French afro-pop sung in melodies." },
+  { to = "ninho", type = "scene", proximity = 3, note = "Leading melodic rap figure of the same Île-de-France scene." },
+  { to = "fally-ipupa", type = "influence", proximity = 3, note = "Congolese rumba and ndombolo melodies run through Tiakola's style." },
+]
