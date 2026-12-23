@@ -5,4 +5,27 @@ spotify = "0ONHkAv9pCAFxb0zJwDNTy"
 begin = "1977"
 origin = "The Bronx"
 
-tags = ["us"]
+tags = ["coke-rap", "hardcore-hip-hop", "east-coast-hip-hop", "hip-hop", "us"]
+
+tops = [
+  "Numbers on the Boards",
+  "If You Know You Know",
+  "The Story of Adidon",
+  "Nosetalgia",
+  "Mercy",
+  "Runaway",
+  "Diet Coke",
+  "Infrared",
+  "Santeria",
+  "Sweet Serenade",
+]
+
+links = [
+  { to = "kanye-west", type = "influence", proximity = 4, note = "Kanye produced much of his solo work and signed him to GOOD Music." },
+  { to = "roc-marciano", type = "similar", proximity = 4, note = "Same kind of cold, detailed coke rap with luxury imagery." },
+  { to = "benny-the-butcher", type = "similar", proximity = 4, note = "Griselda's dealer-turned-rapper storytelling is the closest modern kin." },
+  { to = "westside-gunn", type = "similar", proximity = 3, note = "Griselda's hard street rap over sparse, dark beats." },
+  { to = "jay-z", type = "influence", proximity = 4, note = "Hustler-to-mogul lyricism that shaped his writing." },
+  { to = "rick-ross", type = "similar", proximity = 3, note = "Kingpin-themed luxury rap, and frequent collaborators." },
+  { to = "freddie-gibbs", type = "similar", proximity = 3, note = "Gritty, technical street rap about the drug trade." },
+]

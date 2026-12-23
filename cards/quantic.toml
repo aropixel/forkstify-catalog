@@ -4,4 +4,27 @@ mbid = "f1560407-8826-4ec9-b78f-e0c3fa3ea4f5"
 spotify = "5ZMwoAjeDtLJ0XRwRTgaK8"
 origin = "Bewdley"
 
-tags = []
+tags = ["nu-jazz", "cumbia", "downtempo", "latin-funk"]
+
+tops = [
+  "Time Is the Enemy",
+  "Life in the Rain",
+  "Mi Swing Es Tropical",
+  "Sabor",
+  "Sweet Calling",
+  "Infinite Regression",
+  "Cumbia sobre el mar",
+  "Un canto a mi Tierra",
+  "Look Around the Corner",
+  "Atlantic Oscillations",
+]
+
+links = [
+  { to = "bonobo", type = "similar", proximity = 4, note = "British downtempo producer mixing jazz, soul and world music in the same way." },
+  { to = "nickodemus", type = "similar", proximity = 4, note = "Latin-tinged global grooves, and his partner on \"Mi Swing Es Tropical\"." },
+  { to = "frente-cumbiero", type = "scene", proximity = 4, note = "Bogotá cumbia revivalists from his Colombian circle." },
+  { to = "nostalgia-77", type = "similar", proximity = 3, note = "UK nu jazz with a funk and soul focus." },
+  { to = "thievery-corporation", type = "similar", proximity = 3, note = "Downtempo built on Latin and world influences." },
+  { to = "bomba-estereo", type = "similar", proximity = 3, note = "Modern electronic cumbia from Colombia." },
+  { to = "nicola-cruz", type = "similar", proximity = 3, note = "Andean and Latin roots mixed into electronic production." },
+]
