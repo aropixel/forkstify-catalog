@@ -6,4 +6,25 @@ begin = "1997"
 end = "2011"
 origin = "Detroit"
 
-tags = ["us", "90s"]
+tags = ["garage-rock-revival", "garage-rock", "punk-blues", "us", "90s"]
+
+tops = [
+  "C’mon C’mon",
+  "Tell Me What You See",
+  "It Came From Japan",
+  "Nite Train",
+  "No Regrets",
+  "Broken Man",
+  "Going Down",
+  "Pale Bride",
+  "Shut Your Mouth",
+  "Lack of Communication",
+]
+
+links = [
+  { to = "the-white-stripes", type = "scene", proximity = 4, note = "Detroit garage revival scene of the early 2000s." },
+  { to = "the-detroit-cobras", type = "scene", proximity = 4, note = "Raw Detroit garage rock and soul from the same scene." },
+  { to = "the-dirtbombs", type = "scene", proximity = 4, note = "Detroit garage-punk contemporaries." },
+  { to = "the-hives", type = "similar", proximity = 3, note = "High-energy garage revival band of the same wave." },
+  { to = "yeah-yeah-yeahs", type = "similar", proximity = 3, note = "Early-2000s garage rock with a female-fronted punk edge." },
+]
