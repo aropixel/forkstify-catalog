@@ -5,4 +5,26 @@ spotify = "3IW7ScrzXmPvZhB27hmfgy"
 begin = "1990"
 origin = "Marseille"
 
-tags = ["fr"]
+tags = ["hip-hop", "pop-rap", "trap", "fr"]
+
+tops = [
+  "Tchikita",
+  "Wesh alors",
+  "On m'appelle l'Ovni",
+  "Ibiza",
+  "Ma jolie",
+  "Je tourne en rond",
+  "My World",
+  "Mon bijou",
+  "Sousou",
+  "Briganté",
+]
+
+links = [
+  { to = "naps", type = "scene", proximity = 5, note = "A Marseille rapper with the same festive, autotuned sound, and a frequent collaborator." },
+  { to = "sch", type = "scene", proximity = 4, note = "A Marseille rapper of the same generation; both were on 'Bande organisée'." },
+  { to = "soso-maness", type = "scene", proximity = 4, note = "A Marseille street rapper from the 'Bande organisée' circle." },
+  { to = "alonzo", type = "scene", proximity = 4, note = "A Marseille rapper who blends rap with catchy pop hooks." },
+  { to = "l-algerino", type = "similar", proximity = 4, note = "Upbeat, sunny Marseille pop-rap with Mediterranean flavour." },
+  { to = "ninho", type = "similar", proximity = 3, note = "A prolific, chart-topping French street rapper of the same era." },
+]
