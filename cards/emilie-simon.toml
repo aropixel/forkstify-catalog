@@ -5,4 +5,25 @@ spotify = "6kLw7VpGwN4N0sBdmKhhfd"
 begin = "1978"
 origin = "Montpellier"
 
-tags = ["fr"]
+tags = ["electropop", "art-pop", "folktronica", "chanson-francaise", "fr"]
+
+tops = [
+  "Désert",
+  "Fleur de saison",
+  "Flowers",
+  "Song of the Storm",
+  "Dreamland",
+  "Rose hybride de thé",
+  "Il pleut",
+  "Mon chevalier",
+  "Ballad of the Big Machine",
+  "Menteur",
+]
+
+links = [
+  { to = "bjork", type = "similar", proximity = 4, note = "Experimental electronic art pop built on organic sounds." },
+  { to = "imogen-heap", type = "similar", proximity = 4, note = "A singer-producer who crafts ethereal electronic pop by herself." },
+  { to = "kate-bush", type = "influence", proximity = 3, note = "Theatrical, whimsical female art pop." },
+  { to = "goldfrapp", type = "similar", proximity = 3, note = "Cinematic, fairy-tale electronic pop." },
+  { to = "camille", type = "scene", proximity = 3, note = "Inventive French singer of the same 2000s generation." },
+]
