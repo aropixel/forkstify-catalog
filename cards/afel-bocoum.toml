@@ -5,4 +5,22 @@ spotify = "06Ib5crxFFg8jg3q8ZP77W"
 begin = "1955"
 origin = "Niafunké"
 
-tags = ["ml"]
+tags = ["desert-blues", "african-blues", "ml"]
+
+tops = [
+  "Alasidi",
+  "Niger",
+  "Jaman moro",
+  "Buribalal",
+  "Tabital Pulaaku",
+  "Bamako City",
+  "Diadie",
+]
+
+links = [
+  { to = "ali-farka-toure", type = "influence", proximity = 5, note = "His mentor from Niafunké, in whose band he played for years." },
+  { to = "vieux-farka-toure", type = "similar", proximity = 4, note = "Plays the same Niafunké guitar blues of the Songhai." },
+  { to = "boubacar-traore", type = "similar", proximity = 3, note = "Acoustic Malian guitar blues." },
+  { to = "toumani-diabate", type = "scene", proximity = 3, note = "A Malian contemporary he recorded with on Mali Music." },
+  { to = "habib-koite", type = "scene", proximity = 3, note = "A Malian guitarist-singer of the same generation, part of the Acoustic Africa tour." },
+]

@@ -5,4 +5,25 @@ spotify = "4dpARuHxo51G3z768sgnrY"
 begin = "1988"
 origin = "Tottenham"
 
-tags = ["uk"]
+tags = ["pop-soul", "soul", "pop", "blue-eyed-soul", "uk"]
+
+tops = [
+  "Rolling in the Deep",
+  "Someone Like You",
+  "Hello",
+  "Set Fire to the Rain",
+  "Skyfall",
+  "Easy on Me",
+  "Chasing Pavements",
+  "When We Were Young",
+  "Make You Feel My Love",
+  "Hometown Glory",
+]
+
+links = [
+  { to = "amy-winehouse", type = "similar", proximity = 4, note = "A London singer from the same retro-soul wave of the 2000s, with a powerful voice." },
+  { to = "duffy", type = "similar", proximity = 4, note = "A late-2000s British singer of soul-influenced pop, often grouped with Adele." },
+  { to = "sam-smith", type = "similar", proximity = 4, note = "Big-voiced British soul-pop ballads about heartbreak." },
+  { to = "lewis-capaldi", type = "similar", proximity = 3, note = "Piano-led British heartbreak ballads for the same mass audience." },
+  { to = "etta-james", type = "influence", proximity = 3, note = "A soul singer Adele cites as a formative influence." },
+]

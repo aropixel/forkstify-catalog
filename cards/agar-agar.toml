@@ -4,4 +4,22 @@ mbid = "f0edc96a-5883-45aa-b590-d8d91757d3d6"
 spotify = "5TkylUv5ysSbNoawmn3PBj"
 begin = "2015"
 
-tags = ["fr", "2010s"]
+tags = ["synth-pop", "electropop", "coldwave", "indietronica", "fr", "2010s"]
+
+tops = [
+  "Prettiest Virgin",
+  "Sorry About The Carpet",
+  "You're High",
+  "Fangs Out",
+  "Trouble",
+  "The visit",
+  "Cuidado, Peligro, Eclipse",
+  "I’m That Guy",
+]
+
+links = [
+  { to = "ela-minus", type = "similar", proximity = 3, note = "Moody, hand-made synth-pop. She remixed The visit." },
+  { to = "paradis", type = "scene", proximity = 3, note = "A Parisian electronic-pop duo of the same 2010s scene." },
+  { to = "grand-blanc", type = "scene", proximity = 3, note = "French cold-toned synth-pop from the same years." },
+  { to = "crystal-castles", type = "similar", proximity = 3, note = "A male/female electronic duo with lo-fi synths and haunting vocals." },
+]
