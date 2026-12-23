@@ -4,4 +4,23 @@ mbid = "a22d9d0f-2c44-4220-89d5-242ada9c45b3"
 spotify = "6flQb0ra6sAfLcnBSjQvpl"
 begin = "1975"
 
-tags = []
+tags = ["deep-house", "tech-house", "downtempo", "minimal-techno"]
+
+tops = [
+  "Come With Me",
+  "Pick It Up",
+  "Don't Hide It",
+  "Caracol",
+  "Nightshade",
+  "Love Letters",
+  "Arboré, Part 1",
+  "Bienvenida",
+  "Mint",
+]
+
+links = [
+  { to = "llorca", type = "scene", proximity = 4, note = "Fellow F Communications artist mixing house with jazzy, organic sounds; he also remixed Alexkid." },
+  { to = "laurent-garnier", type = "scene", proximity = 3, note = "Head of F Communications, the Paris label that released Alexkid's early albums." },
+  { to = "richard-dorfmeister", type = "similar", proximity = 3, note = "Shares the dubby downtempo sound and worked with him on the 'I Think' remix." },
+  { to = "chicken-lips", type = "similar", proximity = 3, note = "Dubby, disco-leaning house in the same vein; they remixed 'Nightshade'." },
+]

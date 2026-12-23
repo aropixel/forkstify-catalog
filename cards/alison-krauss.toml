@@ -5,4 +5,26 @@ spotify = "5J6L7N6B4nI1M5cwa29mQG"
 begin = "1971"
 origin = "Champaign"
 
-tags = ["us"]
+tags = ["bluegrass", "progressive-bluegrass", "country", "americana", "us"]
+
+tops = [
+  "When You Say Nothing At All",
+  "Whiskey Lullaby",
+  "Baby, Now That I've Found You",
+  "Ghost in This House",
+  "Restless",
+  "Forget About It",
+  "I’ve Got That Old Feeling",
+  "Paper Airplane",
+  "Too Late to Cry",
+  "Gentle River",
+]
+
+links = [
+  { to = "rhonda-vincent", type = "similar", proximity = 4, note = "Leading female bluegrass singer and bandleader of the same era." },
+  { to = "nickel-creek", type = "similar", proximity = 4, note = "Progressive bluegrass with crossover appeal; Krauss produced their early records." },
+  { to = "emmylou-harris", type = "similar", proximity = 4, note = "Ethereal country and Americana harmony singer who often sang with Krauss." },
+  { to = "ricky-skaggs", type = "similar", proximity = 3, note = "Bluegrass and country figure who took the genre to a wide audience." },
+  { to = "gillian-welch", type = "similar", proximity = 3, note = "Old-time Americana; both appeared on the 'O Brother' soundtrack." },
+  { to = "dolly-parton", type = "similar", proximity = 3, note = "Country and bluegrass singer with a pure high voice and acoustic roots." },
+]

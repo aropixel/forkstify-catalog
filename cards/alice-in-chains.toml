@@ -5,4 +5,26 @@ spotify = "64tNsm6TnZe2zpcMVMOoHL"
 begin = "1987"
 origin = "Seattle"
 
-tags = ["us", "80s"]
+tags = ["grunge", "alternative-metal", "sludge-metal", "heavy-metal", "us", "80s"]
+
+tops = [
+  "Man in the Box",
+  "Would?",
+  "Rooster",
+  "Them Bones",
+  "Down in a Hole",
+  "Nutshell",
+  "No Excuses",
+  "Angry Chair",
+  "Heaven Beside You",
+  "Check My Brain",
+]
+
+links = [
+  { to = "soundgarden", type = "scene", proximity = 5, note = "Seattle's other heavy, metal-leaning grunge giants." },
+  { to = "pearl-jam", type = "scene", proximity = 4, note = "One of the big four of the early-1990s Seattle grunge scene." },
+  { to = "nirvana", type = "scene", proximity = 4, note = "Seattle grunge from the same years." },
+  { to = "stone-temple-pilots", type = "similar", proximity = 4, note = "Dark, heavy 1990s alternative rock with similar vocal harmonies." },
+  { to = "screaming-trees", type = "scene", proximity = 3, note = "Same Pacific Northwest scene; Mark Lanegan also sang in Mad Season." },
+  { to = "black-sabbath", type = "influence", proximity = 4, note = "Sabbath's sludgy, downtuned riffs are at the core of the band's sound." },
+]
