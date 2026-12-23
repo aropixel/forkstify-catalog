@@ -6,4 +6,24 @@ begin = "1959"
 end = "1972"
 origin = "El Cerrito"
 
-tags = ["us", "50s"]
+tags = ["swamp-rock", "roots-rock", "country-rock", "rock", "us", "50s"]
+
+tops = [
+  "Fortunate Son",
+  "Have You Ever Seen the Rain",
+  "Bad Moon Rising",
+  "Proud Mary",
+  "Born on the Bayou",
+  "Down on the Corner",
+  "Up Around the Bend",
+  "Lookin’ out My Back Door",
+  "Who’ll Stop the Rain",
+  "Green River",
+]
+
+links = [
+  { to = "tony-joe-white", type = "similar", proximity = 4, note = "Swampy, bayou-flavoured roots rock from the same years." },
+  { to = "the-band", type = "similar", proximity = 4, note = "Rootsy Americana rock that, like CCR, turned away from psychedelia in the late '60s." },
+  { to = "lynyrd-skynyrd", type = "influence", proximity = 3, note = "Southern rock that took up CCR's swampy, down-to-earth sound." },
+  { to = "grateful-dead", type = "scene", proximity = 3, note = "Fellow San Francisco Bay Area band of the late '60s." },
+]

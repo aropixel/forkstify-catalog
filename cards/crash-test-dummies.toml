@@ -5,4 +5,23 @@ spotify = "1YEGETLT2p8k97LIo3deHL"
 begin = "1989"
 origin = "Winnipeg"
 
-tags = ["ca", "80s"]
+tags = ["alternative-rock", "folk-rock", "pop-rock", "ca", "80s"]
+
+tops = [
+  "Mmm Mmm Mmm Mmm",
+  "Superman’s Song",
+  "Afternoons & Coffeespoons",
+  "God Shuffled His Feet",
+  "The Ballad of Peter Pumpkinhead",
+  "Swimming in Your Ocean",
+  "He Liked to Feel It",
+  "The Ghosts That Haunt Me",
+  "Keep a Lid on Things",
+]
+
+links = [
+  { to = "barenaked-ladies", type = "scene", proximity = 4, note = "Witty Canadian folk-pop-rock band that broke out in the same early-'90s wave." },
+  { to = "spin-doctors", type = "similar", proximity = 3, note = "Quirky, hooky alt-rock radio hits from the same 1993 moment." },
+  { to = "blue-rodeo", type = "scene", proximity = 3, note = "Rootsy Canadian rock from the same era and circuit." },
+  { to = "the-tragically-hip", type = "scene", proximity = 3, note = "Canadian rock with literary lyrics, active in the same '90s scene." },
+]
