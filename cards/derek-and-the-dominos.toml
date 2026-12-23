@@ -6,8 +6,25 @@ begin = "1970"
 end = "1971"
 origin = "London"
 
-tags = ["us", "70s"]
+tags = ["blues-rock", "classic-rock", "rock", "us", "70s"]
 
 links = [
   { to = "eric-clapton", type = "member", note = "member (1970–1971)" },
+  { to = "jimi-hendrix", type = "influence", proximity = 4, note = "A major influence; the band covered \"Little Wing\" on Layla." },
+  { to = "free", type = "similar", proximity = 3, note = "Early-70s British blues rock built on soulful vocals and guitar." },
+  { to = "joe-cocker", type = "scene", proximity = 3, note = "Part of the same Delaney & Bonnie / Leon Russell circle of musicians around 1970." },
+  { to = "leon-russell", type = "scene", proximity = 3, note = "Same Tulsa-rooted session circle that gave the band its rhythm section." },
+]
+
+tops = [
+  "Layla",
+  "Bell Bottom Blues",
+  "Why Does Love Got to Be So Sad?",
+  "Tell the Truth",
+  "Keep On Growing",
+  "I Looked Away",
+  "Anyday",
+  "Little Wing",
+  "Have You Ever Loved a Woman",
+  "Got to Get Better in a Little While",
 ]
