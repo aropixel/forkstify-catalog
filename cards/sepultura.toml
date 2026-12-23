@@ -6,4 +6,26 @@ begin = "1984"
 end = "2026"
 origin = "Belo Horizonte"
 
-tags = ["br", "80s"]
+tags = ["thrash-metal", "groove-metal", "death-metal", "nu-metal", "br", "80s"]
+
+tops = [
+  "Roots Bloody Roots",
+  "Refuse/Resist",
+  "Arise",
+  "Territory",
+  "Dead Embryonic Cells",
+  "Ratamahatta",
+  "Inner Self",
+  "Beneath the Remains",
+  "Troops of Doom",
+  "Slave New World",
+]
+
+links = [
+  { to = "slayer", type = "influence", proximity = 4, note = "Their extreme thrash shaped Sepultura's early sound." },
+  { to = "pantera", type = "similar", proximity = 4, note = "Pioneers of 1990s groove metal alongside Chaos A.D." },
+  { to = "machine-head", type = "similar", proximity = 4, note = "Thrash band that moved into groove metal in the 1990s." },
+  { to = "sarcofago", type = "scene", proximity = 4, note = "Part of the same 1980s Belo Horizonte extreme metal scene." },
+  { to = "kreator", type = "similar", proximity = 3, note = "Aggressive thrash metal from the same years." },
+  { to = "celtic-frost", type = "influence", proximity = 3, note = "A formative influence on their early death and thrash records." },
+]
