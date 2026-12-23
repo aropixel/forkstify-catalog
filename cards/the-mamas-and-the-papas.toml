@@ -6,4 +6,26 @@ begin = "1965"
 end = "1972"
 origin = "New York"
 
-tags = ["us", "60s"]
+tags = ["folk-rock", "sunshine-pop", "pop", "close-harmony", "us", "60s"]
+
+tops = [
+  "California Dreamin’",
+  "Monday, Monday",
+  "Dedicated to the One I Love",
+  "Creeque Alley",
+  "I Saw Her Again",
+  "Words of Love",
+  "Go Where You Wanna Go",
+  "Dream a Little Dream of Me",
+  "Look Through My Window",
+  "Twelve Thirty",
+]
+
+links = [
+  { to = "the-lovin-spoonful", type = "scene", proximity = 4, note = "Folk-rock peers that came out of the same Greenwich Village circle." },
+  { to = "the-byrds", type = "similar", proximity = 4, note = "Mid-60s Californian folk rock built on vocal harmonies." },
+  { to = "the-association", type = "similar", proximity = 4, note = "Sunshine pop built on lush harmony vocals." },
+  { to = "the-turtles", type = "similar", proximity = 3, note = "LA folk-rock-turned-pop hitmakers of the same years." },
+  { to = "spanky-and-our-gang", type = "similar", proximity = 4, note = "A male and female harmony group in the same sunshine-pop style." },
+  { to = "the-beach-boys", type = "scene", proximity = 3, note = "Californian harmony pop of the mid-1960s." },
+]
