@@ -5,4 +5,26 @@ spotify = "5ksRONqssB7BR161NTtJAm"
 begin = "1990"
 origin = "Gothenburg"
 
-tags = ["se", "90s"]
+tags = ["eurodance", "europop", "reggae-pop", "dance-pop", "se", "90s"]
+
+tops = [
+  "All That She Wants",
+  "The Sign",
+  "Don’t Turn Around",
+  "Happy Nation",
+  "Beautiful Life",
+  "Wheel of Fortune",
+  "Living in Danger",
+  "Lucky Love",
+  "Cruel Summer",
+  "Life Is a Flower",
+]
+
+links = [
+  { to = "aqua", type = "similar", proximity = 4, note = "Scandinavian 1990s pop-dance group with a mixed male/female lineup and huge hits." },
+  { to = "dr-alban", type = "scene", proximity = 4, note = "Swedish eurodance hitmaker from the same Denniz Pop / SweMix circle." },
+  { to = "e-type", type = "scene", proximity = 4, note = "Swedish eurodance act of the same era with the same producers." },
+  { to = "roxette", type = "scene", proximity = 3, note = "Fellow Swedish pop export of the early 1990s." },
+  { to = "abba", type = "influence", proximity = 3, note = "Swedish pop forerunners, often compared for their catchy mixed-vocal hits." },
+  { to = "real-mccoy", type = "similar", proximity = 3, note = "Mid-1990s eurodance with the same chart-pop gloss." },
+]

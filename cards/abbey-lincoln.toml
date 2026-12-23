@@ -6,4 +6,26 @@ begin = "1930"
 end = "2010"
 origin = "Chicago"
 
-tags = ["us"]
+tags = ["vocal-jazz", "jazz", "post-bop", "avant-garde-jazz", "us"]
+
+tops = [
+  "Throw It Away",
+  "Bird Alone",
+  "Straight Ahead",
+  "Afro‐Blue",
+  "Left Alone",
+  "Caged Bird",
+  "The World Is Falling Down",
+  "Should've Been",
+  "People in Me",
+  "Wholly Earth",
+]
+
+links = [
+  { to = "billie-holiday", type = "influence", proximity = 5, note = "Her main model as a singer; she recorded two albums of Holiday songs." },
+  { to = "nina-simone", type = "similar", proximity = 4, note = "Jazz singer of the civil-rights era with the same political, uncompromising voice." },
+  { to = "betty-carter", type = "similar", proximity = 4, note = "Strong-minded jazz singer of the same generation who also had a late-career revival." },
+  { to = "cassandra-wilson", type = "influence", proximity = 4, note = "Later singer-songwriter in jazz who owes a lot to Lincoln's dark tone and phrasing." },
+  { to = "jeanne-lee", type = "similar", proximity = 3, note = "Jazz singer close to the avant-garde, interested in poetry and protest." },
+  { to = "carmen-mcrae", type = "similar", proximity = 3, note = "Jazz singer of the same era, also deeply shaped by Billie Holiday." },
+]

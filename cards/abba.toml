@@ -6,4 +6,26 @@ begin = "1972"
 end = "2022"
 origin = "Stockholm"
 
-tags = ["se", "70s"]
+tags = ["europop", "pop", "disco", "pop-rock", "se", "70s"]
+
+tops = [
+  "Dancing Queen",
+  "Mamma Mia",
+  "Waterloo",
+  "The Winner Takes It All",
+  "Take a Chance on Me",
+  "Gimme! Gimme! Gimme! (A Man After Midnight)",
+  "Knowing Me, Knowing You",
+  "Fernando",
+  "SOS",
+  "Super Trouper",
+]
+
+links = [
+  { to = "boney-m", type = "similar", proximity = 4, note = "Hugely popular 1970s European pop-disco act with a two-man, two-woman lineup." },
+  { to = "brotherhood-of-man", type = "similar", proximity = 4, note = "Eurovision-winning mixed-vocal pop group heavily modelled on ABBA's sound." },
+  { to = "bee-gees", type = "similar", proximity = 3, note = "Rivals at the top of late-1970s pop and disco, both known for lush harmonies." },
+  { to = "electric-light-orchestra", type = "similar", proximity = 3, note = "Polished, richly produced 1970s pop rock of the same era." },
+  { to = "ace-of-base", type = "influence", proximity = 3, note = "Swedish pop act from Gothenburg often called ABBA's 1990s heirs." },
+  { to = "roxette", type = "scene", proximity = 3, note = "Carried on Sweden's tradition of exporting pop hits worldwide." },
+]
