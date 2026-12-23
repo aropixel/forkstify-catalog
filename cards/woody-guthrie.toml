@@ -6,4 +6,26 @@ begin = "1912"
 end = "1967"
 origin = "Okemah"
 
-tags = ["us"]
+tags = ["folk", "talking-blues", "children-s-music", "us"]
+
+tops = [
+  "This Land Is Your Land",
+  "So Long, It’s Been Good to Know You",
+  "Pastures of Plenty",
+  "Do Re Mi",
+  "Pretty Boy Floyd",
+  "Hard Travelin'",
+  "Talkin’ Dust Bowl Blues",
+  "Grand Coulee Dam",
+  "Tom Joad, Part 1",
+  "Vigilante Man",
+]
+
+links = [
+  { to = "pete-seeger", type = "similar", proximity = 5, note = "His closest comrade in the American folk and protest song movement." },
+  { to = "cisco-houston", type = "scene", proximity = 5, note = "Longtime partner on records and on the road." },
+  { to = "lead-belly", type = "scene", proximity = 4, note = "Recorded alongside him in the 1940s New York folk scene and for Folkways." },
+  { to = "ramblin-jack-elliott", type = "influence", proximity = 5, note = "His direct disciple, who carried his style forward." },
+  { to = "bob-dylan", type = "influence", proximity = 5, note = "Built his early persona and songs on Guthrie's example." },
+  { to = "the-carter-family", type = "influence", proximity = 4, note = "Guthrie reused many of their melodies, including the tune of This Land Is Your Land." },
+]

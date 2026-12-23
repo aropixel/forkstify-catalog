@@ -5,4 +5,25 @@ spotify = "0XSqX2PB3C5dTMv7SZaxSm"
 begin = "2003"
 origin = "Montréal"
 
-tags = ["ca", "2000s"]
+tags = ["indie-rock", "art-rock", "post-punk-revival", "ca", "2000s"]
+
+tops = [
+  "I’ll Believe in Anything",
+  "Shine a Light",
+  "Modern World",
+  "This Heart’s on Fire",
+  "Dear Sons and Daughters of Hungry Ghosts",
+  "Grounds for Divorce",
+  "You Are a Runner and I Am My Father's Son",
+  "Call It a Ritual",
+  "Language City",
+  "Yulia",
+]
+
+links = [
+  { to = "arcade-fire", type = "scene", proximity = 4, note = "Leaders of the same mid-2000s Montréal indie rock boom." },
+  { to = "modest-mouse", type = "influence", proximity = 4, note = "Isaac Brock produced their debut, and their sound owes his band a clear debt." },
+  { to = "frog-eyes", type = "similar", proximity = 4, note = "Spencer Krug's frequent collaborators, with the same wild, theatrical indie rock." },
+  { to = "the-unicorns", type = "scene", proximity = 3, note = "Part of the same Montréal indie scene of the early 2000s." },
+  { to = "destroyer", type = "similar", proximity = 3, note = "Canadian indie rock with ornate, literate songs from the same circle (Swan Lake)." },
+]

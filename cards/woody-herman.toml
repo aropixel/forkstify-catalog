@@ -6,4 +6,26 @@ begin = "1913"
 end = "1987"
 origin = "Milwaukee"
 
-tags = ["us"]
+tags = ["big-band", "swing", "jazz", "bebop", "us"]
+
+tops = [
+  "Woodchopper's Ball",
+  "Four Brothers",
+  "Early Autumn",
+  "Apple Honey",
+  "Caldonia",
+  "Blue Flame",
+  "Northwest Passage",
+  "Bijou",
+  "Summer Sequence",
+  "Lemon Drop",
+]
+
+links = [
+  { to = "stan-kenton", type = "similar", proximity = 5, note = "A fellow progressive big band leader of the postwar era." },
+  { to = "count-basie", type = "similar", proximity = 4, note = "A hard-swinging blues-based big band that was his main swing-era model." },
+  { to = "benny-goodman", type = "similar", proximity = 4, note = "A clarinet-led swing big band of the same era." },
+  { to = "artie-shaw", type = "similar", proximity = 4, note = "Clarinettist and bandleader who was a swing-era peer." },
+  { to = "duke-ellington", type = "influence", proximity = 4, note = "Herman openly admired Ellington and modelled his band's sound on him." },
+  { to = "dizzy-gillespie", type = "influence", proximity = 3, note = "His bebop shaped the First and Second Herds." },
+]
