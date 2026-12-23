@@ -6,4 +6,26 @@ begin = "1970"
 end = "1981"
 origin = "Kingston"
 
-tags = ["jm", "70s"]
+tags = ["roots-reggae", "reggae", "rocksteady", "ska", "jm", "70s"]
+
+tops = [
+  "No Woman, No Cry",
+  "Redemption Song",
+  "One Love/People Get Ready",
+  "Three Little Birds",
+  "Could You Be Loved",
+  "Is This Love",
+  "Buffalo Soldier",
+  "Jamming",
+  "Stir It Up",
+  "Exodus",
+]
+
+links = [
+  { to = "toots-and-the-maytals", type = "scene", proximity = 5, note = "Fellow Kingston pioneers who took ska and rocksteady into reggae." },
+  { to = "burning-spear", type = "similar", proximity = 5, note = "Spiritual, Rasta roots reggae from the same years." },
+  { to = "jimmy-cliff", type = "scene", proximity = 4, note = "Jamaican reggae star of the same era who also broke through worldwide." },
+  { to = "culture", type = "similar", proximity = 4, note = "Conscious Rasta harmony roots reggae." },
+  { to = "third-world", type = "scene", proximity = 4, note = "Island Records reggae band of the late 70s." },
+  { to = "steel-pulse", type = "influence", proximity = 4, note = "British roots reggae directly shaped by Marley." },
+]

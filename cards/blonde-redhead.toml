@@ -5,4 +5,26 @@ spotify = "5isqImG0rLfAgBJSPMEVXF"
 begin = "1993"
 origin = "New York"
 
-tags = ["us", "90s"]
+tags = ["noise-rock", "dream-pop", "art-rock", "indie-rock", "us", "90s"]
+
+tops = [
+  "23",
+  "Misery Is a Butterfly",
+  "Elephant Woman",
+  "In Particular",
+  "Equally Damaged",
+  "Melody",
+  "Spring and by Summer Fall",
+  "Falling Man",
+  "Dr. Strangeluv",
+  "Here Sometimes",
+]
+
+links = [
+  { to = "sonic-youth", type = "influence", proximity = 5, note = "Their dissonant guitars shaped Blonde Redhead's early New York noise rock." },
+  { to = "deerhoof", type = "similar", proximity = 4, note = "Another art rock band with a quirky female lead, mixing noise and sweetness." },
+  { to = "dna", type = "influence", proximity = 4, note = "No wave band whose song gave Blonde Redhead its name." },
+  { to = "stereolab", type = "similar", proximity = 3, note = "Arty, melodic indie with European touches." },
+  { to = "broadcast", type = "similar", proximity = 3, note = "Hazy, cinematic dream pop like their later records." },
+  { to = "cocteau-twins", type = "similar", proximity = 3, note = "Their ethereal dream pop echoes Blonde Redhead from Misery Is a Butterfly on." },
+]
