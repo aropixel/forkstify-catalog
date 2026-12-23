@@ -5,4 +5,24 @@ spotify = "6dZdcowBonykRqLdlfb7qR"
 begin = "1999"
 origin = "Antwerp"
 
-tags = ["be", "90s"]
+tags = ["indietronica", "world-fusion", "electronic", "downtempo", "be", "90s"]
+
+tops = [
+  "Estupendo",
+  "Lotuk",
+  "Melvin",
+  "One Day at a Time",
+  "Longee",
+  "Mr. Doorman",
+  "Black Mountain (Beautiful Love)",
+  "Temul (Lie Low)",
+  "Amplify",
+  "Saudade, Part 1",
+]
+
+links = [
+  { to = "hooverphonic", type = "scene", proximity = 3, note = "Belgian electronic-pop band of the same era." },
+  { to = "buscemi", type = "scene", proximity = 3, note = "Antwerp producer blending lounge electronics with world rhythms." },
+  { to = "ozark-henry", type = "scene", proximity = 3, note = "Belgian electronic-tinged pop act from the same scene." },
+  { to = "thievery-corporation", type = "similar", proximity = 3, note = "Electronic production steeped in Brazilian, African and global grooves." },
+]

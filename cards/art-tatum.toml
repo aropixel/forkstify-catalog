@@ -6,4 +6,26 @@ begin = "1909"
 end = "1956"
 origin = "Toledo"
 
-tags = ["us"]
+tags = ["stride", "swing", "jazz", "us"]
+
+tops = [
+  "Tea For Two",
+  "Tiger Rag",
+  "Willow, weep for me",
+  "Humoresque",
+  "Body and Soul",
+  "Elegie",
+  "Yesterdays",
+  "Sweet Lorraine",
+  "Over the Rainbow",
+  "Begin the Beguine",
+]
+
+links = [
+  { to = "fats-waller", type = "influence", proximity = 5, note = "Stride master he cited as a key model." },
+  { to = "earl-hines", type = "influence", proximity = 4, note = "Virtuoso pianist whose style fed into his own." },
+  { to = "oscar-peterson", type = "influence", proximity = 5, note = "Dazzling virtuoso openly shaped by Tatum." },
+  { to = "teddy-wilson", type = "similar", proximity = 4, note = "Elegant swing-era jazz pianist of the same period." },
+  { to = "james-p-johnson", type = "influence", proximity = 4, note = "Father of Harlem stride piano." },
+  { to = "bud-powell", type = "influence", proximity = 3, note = "Bebop pianist who took up Tatum's speed and harmonic daring." },
+]
