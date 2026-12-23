@@ -5,4 +5,25 @@ spotify = "582KhTHEVOONNQLmQ5612r"
 begin = "1989"
 origin = "Latina"
 
-tags = ["it"]
+tags = ["indie-pop", "canzone-d-autore", "singer-songwriter", "pop", "it"]
+
+tops = [
+  "Paracetamolo",
+  "Pesto",
+  "Orgasmo",
+  "Cosa mi manchi a fare",
+  "Frosinone",
+  "Oroscopo",
+  "Gaetano",
+  "Del verde",
+  "Kiwi",
+  "Sorriso (Milano Dateo)",
+]
+
+links = [
+  { to = "thegiornalisti", type = "scene", proximity = 5, note = "Bands at the centre of the late-2010s Italian 'itpop' indie wave." },
+  { to = "gazzelle", type = "scene", proximity = 5, note = "A Roman itpop singer-songwriter with the same melancholy, everyday lyrics." },
+  { to = "coez", type = "scene", proximity = 4, note = "A Roman pop singer-songwriter who crossed over in the same itpop years." },
+  { to = "cosmo", type = "scene", proximity = 3, note = "Part of the same Italian indie wave that broke into the charts." },
+  { to = "lucio-dalla", type = "influence", proximity = 3, note = "A classic Italian cantautore whose melodic pop Calcutta's songs echo." },
+]

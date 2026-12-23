@@ -5,4 +5,25 @@ spotify = "28INUgyzTTRbvSphrJbgZ2"
 begin = "1998"
 origin = "Nantes"
 
-tags = ["fr", "90s"]
+tags = ["turntablism", "electronic", "breakbeat", "hip-hop", "fr", "90s"]
+
+tops = [
+  "Down the Road",
+  "Happy",
+  "Delta",
+  "Arcades",
+  "The Beat",
+  "Genius",
+  "F·U·Y·A",
+  "Because of You",
+  "Kings Season",
+  "Together",
+]
+
+links = [
+  { to = "birdy-nam-nam", type = "similar", proximity = 5, note = "A French turntablist crew that started on DMC battles and moved into electronic music, as C2C did." },
+  { to = "chinese-man", type = "scene", proximity = 4, note = "French scratch-heavy, sample-based hip hop and electro from the same era." },
+  { to = "wax-tailor", type = "similar", proximity = 3, note = "French sample-based instrumental hip hop with a cinematic sound." },
+  { to = "invisibl-skratch-piklz", type = "influence", proximity = 4, note = "The original crew of team turntablism, which C2C's battle routines grew out of." },
+  { to = "dj-shadow", type = "influence", proximity = 3, note = "His instrumental hip hop built from samples shaped C2C's album work." },
+]
