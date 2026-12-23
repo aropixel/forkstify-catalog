@@ -6,4 +6,26 @@ begin = "1922"
 end = "1979"
 origin = "Nogales"
 
-tags = ["us"]
+tags = ["hard-bop", "post-bop", "avant-garde-jazz", "big-band", "us"]
+
+tops = [
+  "Goodbye Pork Pie Hat",
+  "Fables of Faubus",
+  "Better Git It in Your Soul",
+  "Moanin'",
+  "Haitian Fight Song",
+  "Pithecanthropus Erectus",
+  "Boogie Stop Shuffle",
+  "Wednesday Night Prayer Meeting",
+  "Track A: Solo Dancer",
+  "Orange Was the Color of Her Dress, Then Silk Blues",
+]
+
+links = [
+  { to = "duke-ellington", type = "influence", proximity = 5, note = "His main compositional model; Mingus paid tribute in Open Letter to Duke and recorded Money Jungle with him." },
+  { to = "thelonious-monk", type = "similar", proximity = 4, note = "A fellow composer-led, idiosyncratic voice in postwar modern jazz." },
+  { to = "rahsaan-roland-kirk", type = "similar", proximity = 4, note = "Shared his raw, gospel- and blues-charged take on adventurous jazz, and played in his bands." },
+  { to = "ornette-coleman", type = "scene", proximity = 3, note = "Pushed jazz toward freer forms in New York around the same years." },
+  { to = "gil-evans", type = "similar", proximity = 3, note = "Another orchestral jazz arranger who expanded the palette of large ensembles." },
+  { to = "charlie-parker", type = "influence", proximity = 4, note = "Bebop's founder, whom Mingus played with and honored in many pieces." },
+]

@@ -5,4 +5,25 @@ spotify = "1lJhME1ZpzsEa5M0wW6Mso"
 begin = "1992"
 origin = "Ghent"
 
-tags = ["be"]
+tags = ["techno", "peak-time-techno", "hard-techno", "acid-techno", "be"]
+
+tops = [
+  "Doppler",
+  "Selected",
+  "Sgadi Li Mi",
+  "Formula",
+  "Apollo",
+  "Return to Nowhere",
+  "Overdrive",
+  "Universal Consciousness",
+  "Pressure",
+  "Rave on Time",
+]
+
+links = [
+  { to = "amelie-lens", type = "scene", proximity = 5, note = "Fellow Belgian star of the same dark, driving techno wave." },
+  { to = "adam-beyer", type = "similar", proximity = 4, note = "Drumcode boss making the same big-room peak-time techno." },
+  { to = "i-hate-models", type = "similar", proximity = 4, note = "Hard, rave-minded techno for big festival stages." },
+  { to = "reinier-zonneveld", type = "similar", proximity = 3, note = "Fast, acid-tinged peak-time techno from the same circuit." },
+  { to = "kobosil", type = "similar", proximity = 3, note = "Relentless, industrial-leaning techno of the same generation." },
+]

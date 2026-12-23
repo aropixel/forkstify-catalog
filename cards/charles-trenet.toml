@@ -6,4 +6,26 @@ begin = "1913"
 end = "2001"
 origin = "Narbonne"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "swing", "cabaret", "fr"]
+
+tops = [
+  "La Mer",
+  "Douce France",
+  "Y a d’la joie !",
+  "Que reste‐t‐il de nos amours ?",
+  "Je chante",
+  "Boum !!...",
+  "Route nationale 7",
+  "Le Jardin extraordinaire",
+  "L’Âme des poètes",
+  "Ménilmontant",
+]
+
+links = [
+  { to = "johnny-hess", type = "similar", proximity = 4, note = "Brought the same swing to French song in the late 1930s." },
+  { to = "ray-ventura-et-ses-collegiens", type = "scene", proximity = 4, note = "Big band at the heart of French swing in the 1930s–40s." },
+  { to = "jean-sablon", type = "scene", proximity = 4, note = "Brought crooning, American-style phrasing into 1930s French chanson." },
+  { to = "mireille", type = "scene", proximity = 3, note = "Wrote light, jazz-tinged chanson in the same prewar Paris scene." },
+  { to = "charles-aznavour", type = "influence", proximity = 4, note = "One of the singer-songwriters who followed in his footsteps." },
+  { to = "georges-brassens", type = "influence", proximity = 3, note = "Counted Trenet as a decisive influence on his songwriting." },
+]
