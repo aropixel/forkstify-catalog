@@ -4,4 +4,25 @@ mbid = "f0963a9e-0250-4c97-a26f-e6915034fc9d"
 spotify = "1hkRfKGoJisJDbo6eSf1pg"
 begin = "1997"
 
-tags = ["fr"]
+tags = ["synth-pop", "french-house", "electropop", "nu-disco", "fr"]
+
+tops = [
+  "Attitude",
+  "Plein de bisous (feat. Milena Leblanc)",
+  "Hey Lou",
+  "Je pense à toi",
+  "Yo bene",
+  "Misbehave",
+  "Highway",
+  "Siesta Freestyle",
+  "Las Bañistas",
+  "Flash",
+]
+
+links = [
+  { to = "polo-and-pan", type = "similar", proximity = 4, note = "Sunny, dreamy French electronic pop." },
+  { to = "sebastien-tellier", type = "similar", proximity = 4, note = "Playful, retro French synth-pop with a romantic touch." },
+  { to = "myd", type = "scene", proximity = 4, note = "Ed Banger-adjacent French electronic producer with pop sensibility." },
+  { to = "l-imperatrice", type = "similar", proximity = 3, note = "Contemporary French nu-disco and synth-pop." },
+  { to = "air", type = "influence", proximity = 3, note = "French synth-pop and touch whose vintage synth sound he follows." },
+]

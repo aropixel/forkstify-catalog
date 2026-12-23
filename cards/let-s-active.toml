@@ -6,4 +6,25 @@ begin = "1981"
 end = "1990"
 origin = "Winston-Salem"
 
-tags = ["us", "80s"]
+tags = ["jangle-pop", "power-pop", "alternative-rock", "indie-pop", "us", "80s"]
+
+tops = [
+  "Every Word Means No",
+  "Room With a View",
+  "Waters Part",
+  "In Between",
+  "Leader of Men",
+  "Edge of the World",
+  "Easy Does",
+  "Crows on a Phone Line",
+  "Writing the Book of Last Pages",
+  "Talking to Myself",
+]
+
+links = [
+  { to = "the-db-s", type = "similar", proximity = 5, note = "North Carolina jangly power pop from the same circle and era." },
+  { to = "r-e-m", type = "scene", proximity = 4, note = "Southern jangle-pop scene; Mitch Easter co-produced their early records." },
+  { to = "game-theory", type = "similar", proximity = 4, note = "Ornate 1980s college-rock power pop, also produced by Mitch Easter." },
+  { to = "don-dixon", type = "scene", proximity = 3, note = "North Carolina producer-songwriter from the same scene." },
+  { to = "the-windbreakers", type = "similar", proximity = 3, note = "Southern jangle pop from the same mid-1980s period." },
+]
