@@ -5,4 +5,26 @@ spotify = "1mcTU81TzQhprhouKaTkpq"
 begin = "1993"
 origin = "San Juan"
 
-tags = ["pr"]
+tags = ["reggaeton", "latin-pop", "trap-latino", "contemporary-r-and-b", "pr"]
+
+tops = [
+  "Todo de ti",
+  "Desesperados",
+  "LOKERA",
+  "Baby Hello",
+  "Tattoo",
+  "PUNTO 40",
+  "Santa",
+  "Elegí",
+  "Ponte pa’ mí",
+  "Dile a él",
+]
+
+links = [
+  { to = "myke-towers", type = "scene", proximity = 4, note = "A Puerto Rican star of the same urbano generation; they collaborate often." },
+  { to = "jhayco", type = "similar", proximity = 4, note = "Puerto Rican reggaeton that also mixes in R&B and electronic sounds." },
+  { to = "bad-bunny", type = "scene", proximity = 4, note = "Leads the same Puerto Rican reggaeton and trap wave." },
+  { to = "ozuna", type = "similar", proximity = 3, note = "Melodic, romantic Puerto Rican reggaeton." },
+  { to = "feid", type = "similar", proximity = 3, note = "Smooth reggaeton pop in the same chart era." },
+  { to = "sech", type = "similar", proximity = 3, note = "Sung, R&B-leaning reggaeton." },
+]

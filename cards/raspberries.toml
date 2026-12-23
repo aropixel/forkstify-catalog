@@ -6,4 +6,26 @@ begin = "1970"
 end = "1975"
 origin = "Cleveland"
 
-tags = ["us", "70s"]
+tags = ["power-pop", "pop-rock", "rock", "us", "70s"]
+
+tops = [
+  "Go All the Way",
+  "I Wanna Be With You",
+  "Let's Pretend",
+  "Overnight Sensation (Hit Record)",
+  "Tonight",
+  "Ecstasy",
+  "I Can Remember",
+  "Drivin' Around",
+  "Starting Over",
+  "Party's Over",
+]
+
+links = [
+  { to = "badfinger", type = "similar", proximity = 5, note = "The other defining early-70s power pop band: Beatles-style hooks played with a harder rock edge." },
+  { to = "big-star", type = "similar", proximity = 4, note = "American power pop from the same years, also a cult favourite rather than a big seller." },
+  { to = "the-beatles", type = "influence", proximity = 4, note = "The band's harmonies and songwriting come straight from the Beatles." },
+  { to = "the-who", type = "influence", proximity = 3, note = "The power chords and big rock dynamics come from the Who." },
+  { to = "cheap-trick", type = "influence", proximity = 3, note = "Took the Raspberries' blend of crunch and melody into late-70s arena power pop." },
+  { to = "the-rubinoos", type = "similar", proximity = 3, note = "1970s American power pop with the same sweet harmonies." },
+]

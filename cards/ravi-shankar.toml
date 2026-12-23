@@ -6,8 +6,27 @@ begin = "1920"
 end = "2012"
 origin = "Uttar Pradesh"
 
-tags = ["in"]
+tags = ["hindustani-classical", "indian-classical", "world-fusion", "in"]
 
 links = [
   { to = "norah-jones", type = "family" },
+  { to = "ali-akbar-khan", type = "similar", proximity = 5, note = "Sarod master from the same Maihar school; they played duets for decades." },
+  { to = "vilayat-khan", type = "similar", proximity = 4, note = "The other great sitar master of his generation." },
+  { to = "nikhil-banerjee", type = "similar", proximity = 4, note = "Sitar player also trained by Allauddin Khan in the Maihar tradition." },
+  { to = "alla-rakha", type = "scene", proximity = 4, note = "Tabla master who was his long-time accompanist, including at Monterey and Woodstock." },
+  { to = "george-harrison", type = "influence", proximity = 4, note = "Shankar's student; through him the sitar reached Western rock." },
+  { to = "philip-glass", type = "influence", proximity = 3, note = "Shankar shaped Glass's minimalism, and they recorded Passages together." },
+]
+
+tops = [
+  "Raga Jog",
+  "Dhun",
+  "Raga Khamaj",
+  "Raga Marwa",
+  "Prabhāti (Based On The Raga Gunkali)",
+  "Raga Mishra Piloo",
+  "Raga Ahir Bhairav",
+  "Alap and Jor in Raga Malkauns",
+  "Raga Desh",
+  "Tana Mana",
 ]
