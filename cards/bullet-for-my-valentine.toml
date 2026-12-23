@@ -5,4 +5,26 @@ spotify = "7iWiAD5LLKyiox2grgfmUT"
 begin = "2003"
 origin = "Bridgend"
 
-tags = ["uk", "2000s"]
+tags = ["metalcore", "heavy-metal", "melodic-metalcore", "thrash-metal", "uk", "2000s"]
+
+tops = [
+  "Tears Don’t Fall",
+  "Hand of Blood",
+  "Scream Aim Fire",
+  "Waking the Demon",
+  "All These Things I Hate (Revolve Around Me)",
+  "Your Betrayal",
+  "4 Words (To Choke Upon)",
+  "Suffocating Under Words of Sorrow (What Can I Do)",
+  "The Last Fight",
+  "Hearts Burst into Fire",
+]
+
+links = [
+  { to = "trivium", type = "similar", proximity = 5, note = "Metalcore with thrash riffs, rising at the same time in the mid-2000s." },
+  { to = "killswitch-engage", type = "similar", proximity = 4, note = "Metalcore built on screamed verses and sung, melodic choruses." },
+  { to = "avenged-sevenfold", type = "similar", proximity = 4, note = "Twin-guitar metal shaped by metalcore with big, anthemic hooks." },
+  { to = "atreyu", type = "similar", proximity = 4, note = "Melodic metalcore of the same era with emo-tinged choruses." },
+  { to = "metallica", type = "influence", proximity = 4, note = "Main thrash influence on the band, which covered 'Welcome Home (Sanitarium)'." },
+  { to = "as-i-lay-dying", type = "similar", proximity = 3, note = "Melodic metalcore of the 2000s wave." },
+]

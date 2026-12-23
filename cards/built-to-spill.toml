@@ -5,4 +5,25 @@ spotify = "3kbBWco9PZ5eSQsNScwG6U"
 begin = "1992"
 origin = "Boise"
 
-tags = ["us", "90s"]
+tags = ["indie-rock", "alternative-rock", "neo-psychedelia", "us", "90s"]
+
+tops = [
+  "Carry the Zero",
+  "Car",
+  "Big Dipper",
+  "Center of the Universe",
+  "Kicked It in the Sun",
+  "Randy Described Eternity",
+  "Untrustable / Part 2 (About Someone Else)",
+  "Distopian Dream Girl",
+  "Time Trap",
+  "Goin’ Against Your Mind",
+]
+
+links = [
+  { to = "dinosaur-jr", type = "similar", proximity = 4, note = "Indie rock built on long, melodic guitar solos and a high, fragile voice." },
+  { to = "pavement", type = "similar", proximity = 4, note = "Key 1990s American indie rock band, with sprawling, offbeat songs." },
+  { to = "modest-mouse", type = "influence", proximity = 4, note = "Northwest indie band that drew on Built to Spill and was signed to a major label in its wake." },
+  { to = "neil-young", type = "influence", proximity = 3, note = "Doug Martsch's long, ragged guitar jams owe a lot to Neil Young & Crazy Horse." },
+  { to = "archers-of-loaf", type = "similar", proximity = 3, note = "Noisy but melodic 1990s indie guitar rock." },
+]

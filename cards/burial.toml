@@ -5,4 +5,26 @@ spotify = "0uCCBpmg6MrPb1KY2msceF"
 begin = "1979"
 origin = "London"
 
-tags = ["uk"]
+tags = ["dubstep", "future-garage", "uk-garage", "ambient", "uk"]
+
+tops = [
+  "Archangel",
+  "Near Dark",
+  "Untrue",
+  "Etched Headplate",
+  "Distant Lights",
+  "Shell of Light",
+  "Kindred",
+  "Ashtray Wasp",
+  "Rival Dealer",
+  "Night Bus",
+]
+
+links = [
+  { to = "kode9", type = "scene", proximity = 5, note = "Founder of Hyperdub, Burial's label, and a pioneer of dark London dubstep." },
+  { to = "four-tet", type = "similar", proximity = 4, note = "London electronic producer who has released several joint singles with Burial." },
+  { to = "zomby", type = "similar", proximity = 4, note = "Nostalgic, rave-haunted London bass music from the same years." },
+  { to = "darkstar", type = "similar", proximity = 4, note = "Melancholic Hyperdub act with ghostly, pitched vocals." },
+  { to = "james-blake", type = "influence", proximity = 4, note = "His sparse, vocal post-dubstep grew directly out of Burial's sound." },
+  { to = "jamie-xx", type = "influence", proximity = 3, note = "Moody, garage-inflected London electronica in Burial's wake." },
+]
