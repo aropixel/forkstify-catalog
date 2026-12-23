@@ -5,4 +5,26 @@ spotify = "1EevBGfUh3RSQSGpluxgBm"
 begin = "1941"
 origin = "Staten Island"
 
-tags = ["us"]
+tags = ["contemporary-folk", "folk", "singer-songwriter", "country-folk", "us"]
+
+tops = [
+  "There But For Fortune",
+  "The Night They Drove Old Dixie Down",
+  "Joe Hill",
+  "We Shall Overcome",
+  "Here's to You",
+  "Silver Dagger",
+  "Farewell, Angelina",
+  "Donna Donna",
+  "House of the Rising Sun",
+  "Sweet Sir Galahad",
+]
+
+links = [
+  { to = "judy-collins", type = "similar", proximity = 5, note = "A clear-voiced interpreter from the folk revival who sang Dylan and traditional ballads." },
+  { to = "bob-dylan", type = "scene", proximity = 4, note = "Shared the 60s Greenwich Village protest-folk stage, and she popularized his songs." },
+  { to = "pete-seeger", type = "influence", proximity = 4, note = "Forerunner of the activist folk revival she joined." },
+  { to = "odetta", type = "influence", proximity = 4, note = "Her folk and spiritual singing inspired Baez." },
+  { to = "peter-paul-and-mary", type = "scene", proximity = 4, note = "Folk-revival protest singers of the same era." },
+  { to = "joni-mitchell", type = "similar", proximity = 3, note = "Folk singer-songwriter with a soprano voice, a generation of folk artists." },
+]

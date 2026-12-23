@@ -5,4 +5,26 @@ spotify = "3Ayl7mCk0nScecqOzvNp6s"
 begin = "1993"
 origin = "Mesa"
 
-tags = ["us", "90s"]
+tags = ["emo", "alternative-rock", "pop-punk", "indie-rock", "us", "90s"]
+
+tops = [
+  "The Middle",
+  "Sweetness",
+  "Bleed American",
+  "Pain",
+  "A Praise Chorus",
+  "Hear You Me",
+  "Lucky Denver Mint",
+  "Work",
+  "23",
+  "Futures",
+]
+
+links = [
+  { to = "the-get-up-kids", type = "similar", proximity = 5, note = "Melodic Midwest-style 90s emo that crossed into pop-punk." },
+  { to = "the-promise-ring", type = "similar", proximity = 4, note = "Second-wave emo peers with bright, poppy guitars." },
+  { to = "sunny-day-real-estate", type = "influence", proximity = 4, note = "Their 90s emo template shaped the Static Prevails and Clarity era." },
+  { to = "mineral", type = "scene", proximity = 4, note = "Shared split EPs and the 90s emo underground." },
+  { to = "saves-the-day", type = "similar", proximity = 4, note = "Emo-pop punk with big, catchy choruses from the same era." },
+  { to = "taking-back-sunday", type = "similar", proximity = 3, note = "Part of the 2000s emo wave that went mainstream." },
+]
