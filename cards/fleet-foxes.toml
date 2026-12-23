@@ -5,4 +5,26 @@ spotify = "4EVpmkEwrLYEg6jIsiPMIb"
 begin = "2006"
 origin = "Seattle"
 
-tags = ["us", "2000s"]
+tags = ["indie-folk", "chamber-folk", "baroque-pop", "folk-rock", "us", "2000s"]
+
+tops = [
+  "White Winter Hymnal",
+  "Mykonos",
+  "Helplessness Blues",
+  "Ragged Wood",
+  "Blue Ridge Mountains",
+  "Montezuma",
+  "Third of May / Ōdaigahara",
+  "Tiger Mountain Peasant Song",
+  "Sun It Rises",
+  "Can I Believe You",
+]
+
+links = [
+  { to = "bon-iver", type = "similar", proximity = 4, note = "Both led the late-2000s indie folk wave with layered vocals." },
+  { to = "grizzly-bear", type = "similar", proximity = 3, note = "Both make harmony-rich, baroque indie folk." },
+  { to = "band-of-horses", type = "scene", proximity = 3, note = "Both are Seattle Sub Pop bands with reverb-heavy Americana." },
+  { to = "midlake", type = "similar", proximity = 3, note = "Both play 1970s-flavoured pastoral folk rock." },
+  { to = "crosby-stills-nash-and-young", type = "influence", proximity = 4, note = "Their close folk-rock harmonies are a core model for Fleet Foxes." },
+  { to = "the-beach-boys", type = "influence", proximity = 3, note = "Their stacked choral harmonies influenced Pecknold's vocal arrangements." },
+]

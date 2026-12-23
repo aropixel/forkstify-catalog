@@ -5,4 +5,24 @@ spotify = "1moxjboGR7GNWYIMWsRjgG"
 begin = "2007"
 origin = "London"
 
-tags = ["2000s"]
+tags = ["indie-pop", "art-pop", "baroque-pop", "alternative-rock", "2000s"]
+
+tops = [
+  "Dog Days Are Over",
+  "Shake It Out",
+  "You've Got the Love",
+  "Cosmic Love",
+  "Kiss With a Fist",
+  "No Light, No Light",
+  "Spectrum",
+  "Hunger",
+  "Ship to Wreck",
+  "Never Let Me Go",
+]
+
+links = [
+  { to = "bat-for-lashes", type = "similar", proximity = 4, note = "Both are British singers making dramatic, mystical art-pop." },
+  { to = "kate-bush", type = "influence", proximity = 4, note = "Her theatrical, romantic art-pop is a clear model for Florence Welch." },
+  { to = "marina-and-the-diamonds", type = "scene", proximity = 3, note = "Both broke out as theatrical female-led British pop acts in 2009–2010." },
+  { to = "lykke-li", type = "similar", proximity = 3, note = "Both make drum-heavy, emotionally grand indie pop." },
+]
