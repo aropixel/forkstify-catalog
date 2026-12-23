@@ -5,4 +5,23 @@ spotify = "7blyuo5sQPRB2tmtUf2SpZ"
 begin = "1974"
 origin = "Sigtuna"
 
-tags = ["se"]
+tags = ["vocal-jazz", "jazz", "contemporary-jazz", "jazz-pop", "se"]
+
+tops = [
+  "Smile, Love and Spice",
+  "Solitary",
+  "Shining on You",
+  "Blame It on My Youth",
+  "Summer Calling",
+  "Letter to Herbie",
+  "Things That Happen",
+  "För älskad",
+  "Wonderful Life",
+]
+
+links = [
+  { to = "rigmor-gustafsson", type = "similar", proximity = 4, note = "Both are Swedish jazz singers on the ACT label who lean toward pop." },
+  { to = "lisa-ekdahl", type = "similar", proximity = 3, note = "Both are Swedish jazz-pop vocalists." },
+  { to = "lina-nyberg", type = "scene", proximity = 3, note = "Both are contemporary Swedish jazz singers." },
+  { to = "ida-sand", type = "similar", proximity = 3, note = "Both are Swedish singers who mix soul and jazz, recording for ACT." },
+]

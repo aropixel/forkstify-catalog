@@ -5,4 +5,26 @@ spotify = "3Uo7E7lR9Li0qXzxU8VmnF"
 begin = "1976"
 origin = "Évreux"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "singer-songwriter", "chamber-pop", "fr"]
+
+tops = [
+  "Fanny Ardant et moi",
+  "Les filles de 1973 ont trente ans",
+  "Kensington Square",
+  "Deauville sans Trintignant",
+  "Les Piqûres d’araignée",
+  "Châtenay Malabry",
+  "Le Baiser Modiano",
+  "Tes parents",
+  "Vole",
+  "Allan et Louise",
+]
+
+links = [
+  { to = "benabar", type = "scene", proximity = 4, note = "Both were leading names of the 2000s nouvelle chanson française." },
+  { to = "albin-de-la-simone", type = "similar", proximity = 4, note = "Both write delicate, piano-based chanson full of wry detail." },
+  { to = "alex-beaupain", type = "similar", proximity = 4, note = "Both are literate, film-minded French chanson songwriters." },
+  { to = "jeanne-cherhal", type = "scene", proximity = 3, note = "Both are piano-led singer-songwriters of the 2000s nouvelle chanson." },
+  { to = "benjamin-biolay", type = "scene", proximity = 3, note = "Both are central figures of 2000s French chanson." },
+  { to = "alain-souchon", type = "influence", proximity = 3, note = "His tender, ironic chanson is a clear model for Delerm." },
+]
