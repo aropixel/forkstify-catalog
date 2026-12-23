@@ -6,4 +6,26 @@ begin = "1929"
 end = "2007"
 origin = "Mannford"
 
-tags = ["us"]
+tags = ["country", "baroque-pop", "country-pop", "singer-songwriter", "us"]
+
+tops = [
+  "Some Velvet Morning",
+  "Summer Wine",
+  "Jackson",
+  "These Boots Are Made for Walkin’",
+  "Sand",
+  "Trouble Is a Lonesome Town",
+  "My Autumn’s Done Come",
+  "The Girl on Death Row",
+  "Run Boy Run",
+  "Lady Bird",
+]
+
+links = [
+  { to = "scott-walker", type = "similar", proximity = 4, note = "Deep baritone and dark, orchestral pop from the late 1960s." },
+  { to = "johnny-cash", type = "similar", proximity = 4, note = "Deep-voiced country storyteller of dark ballads; also famous for duets." },
+  { to = "serge-gainsbourg", type = "similar", proximity = 3, note = "Wry male–female pop duets with an older, worldly singer." },
+  { to = "mickey-newbury", type = "similar", proximity = 3, note = "Melancholy, orchestrated country songwriting." },
+  { to = "bobbie-gentry", type = "similar", proximity = 3, note = "Southern Gothic country pop of the same era; he covered her song." },
+  { to = "nick-cave-and-the-bad-seeds", type = "influence", proximity = 3, note = "Cave openly admired and covered Hazlewood's dark songs." },
+]

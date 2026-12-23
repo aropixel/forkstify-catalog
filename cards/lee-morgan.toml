@@ -6,4 +6,26 @@ begin = "1938"
 end = "1972"
 origin = "Philadelphia"
 
-tags = ["us"]
+tags = ["hard-bop", "soul-jazz", "post-bop", "bebop", "us"]
+
+tops = [
+  "The Sidewinder",
+  "Ceora",
+  "Search for the New Land",
+  "Cornbread",
+  "Speedball",
+  "The Rumproller",
+  "Totem Pole",
+  "Mr. Kenyatta",
+  "I Remember Clifford",
+  "Candy",
+]
+
+links = [
+  { to = "freddie-hubbard", type = "similar", proximity = 5, note = "Fellow hard bop trumpeter who replaced Morgan in Blakey's Messengers." },
+  { to = "clifford-brown", type = "influence", proximity = 5, note = "Morgan's main early model on trumpet." },
+  { to = "hank-mobley", type = "similar", proximity = 4, note = "Blue Note hard bop tenor player and a frequent sideman." },
+  { to = "donald-byrd", type = "similar", proximity = 4, note = "Fellow Blue Note hard bop trumpeter of the same era." },
+  { to = "blue-mitchell", type = "similar", proximity = 4, note = "Soulful hard bop trumpet on the same labels." },
+  { to = "kenny-dorham", type = "similar", proximity = 3, note = "Hard bop trumpeter in the Blue Note and Messengers circle." },
+]
