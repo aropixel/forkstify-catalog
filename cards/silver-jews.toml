@@ -6,4 +6,25 @@ begin = "1989"
 end = "2009"
 origin = "Charlottesville"
 
-tags = ["us", "80s"]
+tags = ["indie-rock", "alternative-country", "slacker-rock", "lo-fi", "us", "80s"]
+
+tops = [
+  "Random Rules",
+  "Punks in the Beerlight",
+  "Smith & Jones Forever",
+  "Trains Across the Sea",
+  "Tennessee",
+  "Black and Brown Blues",
+  "People",
+  "Horseleg Swastikas",
+  "Pretty Eyes",
+  "Death of an Heir of Sorrows",
+]
+
+links = [
+  { to = "pavement", type = "scene", proximity = 4, note = "Sibling band of 90s US indie rock, sharing members and a slacker sensibility." },
+  { to = "smog", type = "similar", proximity = 4, note = "Deadpan, literary lo-fi songwriting from the same Drag City stable." },
+  { to = "bonnie-prince-billy", type = "similar", proximity = 4, note = "Rough-hewn alt-country storytelling from the same 90s indie circles." },
+  { to = "lambchop", type = "similar", proximity = 3, note = "Nashville-leaning alt-country with wry, literate lyrics." },
+  { to = "leonard-cohen", type = "influence", proximity = 3, note = "Poet-songwriter model for the band's deep-voiced, bleakly funny lyricism." },
+]
