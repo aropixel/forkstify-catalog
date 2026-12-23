@@ -6,4 +6,26 @@ begin = "1961"
 end = "1981"
 origin = "Miami"
 
-tags = ["us", "60s"]
+tags = ["southern-soul", "soul", "r-and-b", "deep-soul", "us", "60s"]
+
+tops = [
+  "Soul Man",
+  "Hold On, I’m Comin’",
+  "I Thank You",
+  "When Something Is Wrong With My Baby",
+  "Soul Sister, Brown Sugar",
+  "You Don’t Know Like I Know",
+  "I Take What I Want",
+  "You Got Me Hummin’",
+  "Said I Wasn’t Gonna Tell Nobody",
+  "Wrap It Up",
+]
+
+links = [
+  { to = "otis-redding", type = "scene", proximity = 5, note = "The other great Stax/Volt soul voice of the mid-60s, from the same Memphis studio." },
+  { to = "wilson-pickett", type = "similar", proximity = 4, note = "Fiery, gospel-shouting Southern soul cut partly in Memphis at the same time." },
+  { to = "isaac-hayes", type = "scene", proximity = 4, note = "Wrote and produced most of their Stax hits with David Porter." },
+  { to = "booker-t-and-the-m-g-s", type = "scene", proximity = 4, note = "The Stax house band that played on their records." },
+  { to = "eddie-floyd", type = "scene", proximity = 4, note = "Stax labelmate making the same punchy, horn-driven soul." },
+  { to = "carla-thomas", type = "scene", proximity = 3, note = "Stax labelmate from the same Memphis soul scene." },
+]
