@@ -5,4 +5,26 @@ spotify = "6oBm8HB0yfrIc9IHbxs6in"
 begin = "1986"
 origin = "Ystad"
 
-tags = ["se"]
+tags = ["indie-pop", "art-pop", "dream-pop", "electropop", "se"]
+
+tops = [
+  "I Follow Rivers",
+  "Little Bit",
+  "I’m Good, I’m Gone",
+  "Get Some",
+  "No Rest for the Wicked",
+  "Sadness Is a Blessing",
+  "Possibility",
+  "Dance, Dance, Dance",
+  "Youth Knows No Pain",
+  "deep end",
+]
+
+links = [
+  { to = "robyn", type = "scene", proximity = 4, note = "Swedish pop singer from the same era who also mixes melancholy with dance beats." },
+  { to = "fever-ray", type = "scene", proximity = 3, note = "Moody, experimental Swedish pop from the same scene." },
+  { to = "lana-del-rey", type = "similar", proximity = 4, note = "Sad, glamorous, cinematic pop ballads." },
+  { to = "bat-for-lashes", type = "similar", proximity = 4, note = "Dark, atmospheric art pop led by a female singer-songwriter." },
+  { to = "florence-the-machine", type = "similar", proximity = 3, note = "Big, drum-heavy indie pop with dramatic vocals." },
+  { to = "peter-bjorn-and-john", type = "scene", proximity = 3, note = "Björn Yttling, who produced her early albums, plays in this Stockholm indie pop band." },
+]

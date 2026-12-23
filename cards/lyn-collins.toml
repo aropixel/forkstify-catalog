@@ -6,8 +6,23 @@ begin = "1948"
 end = "2005"
 origin = "Abilene"
 
-tags = ["us"]
+tags = ["funk", "soul", "us"]
 
 links = [
-  { to = "the-j-b-s", type = "member", note = "member (…–…)" },
+  { to = "vicki-anderson", type = "scene", proximity = 5, note = "Fellow female singer in the James Brown Revue, recording hard funk for the same label." },
+  { to = "marva-whitney", type = "scene", proximity = 5, note = "Earlier soul and funk singer in the James Brown Revue." },
+  { to = "james-brown", type = "influence", proximity = 5, note = "Wrote and produced her funk sound." },
+  { to = "bobby-byrd", type = "scene", proximity = 4, note = "Another James Brown camp vocalist on People Records." },
+  { to = "the-j-b-s", type = "scene", proximity = 4, note = "The same musicians playing the same People Records funk." },
+]
+
+tops = [
+  "Think (About It)",
+  "Mama Feelgood",
+  "Rock Me Again & Again & Again & Again & Again & Again (6 Times)",
+  "Take Me Just as I Am",
+  "We Want to Parrty, Parrty, Parrty",
+  "Give It Up or Turnit a Loose",
+  "Put It on the Line",
+  "Things Got to Get Better",
 ]
