@@ -5,4 +5,25 @@ spotify = "4Nrd0CtP8txoQhnnlRA6V6"
 begin = "1991"
 origin = "Pau"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "folk-pop", "pop", "fr"]
+
+tops = [
+  "Pas là",
+  "Je m’en vais",
+  "Moi aimer toi",
+  "Beau-papa",
+  "N’attendons pas",
+  "Je te déteste",
+  "Les Imbéciles",
+  "Dumbo",
+  "La même",
+  "Le Feu",
+]
+
+links = [
+  { to = "ben-mazue", type = "similar", proximity = 4, note = "Present-day French singer-songwriter with gentle, acoustic songs." },
+  { to = "benabar", type = "similar", proximity = 3, note = "Wry, everyday chanson that mixes humour and tenderness." },
+  { to = "claudio-capeo", type = "scene", proximity = 3, note = "Popular French chanson-pop of the same years." },
+  { to = "julien-dore", type = "scene", proximity = 3, note = "French pop singer-songwriter who rose in the same period." },
+  { to = "boulevard-des-airs", type = "scene", proximity = 3, note = "French pop band from the same southwest scene and era that Vianney has dueted with." },
+]
