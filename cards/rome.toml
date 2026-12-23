@@ -5,4 +5,26 @@ spotify = "5Y9b87BZjL8FYMFiWfSFAL"
 begin = "2005"
 origin = "Luxembourg"
 
-tags = ["lu", "2000s"]
+tags = ["neofolk", "dark-folk", "martial-industrial", "chanson-a-texte", "lu", "2000s"]
+
+tops = [
+  "Der Brandtaucher",
+  "Flowers From Exile",
+  "To Die Among Strangers",
+  "The Secret Sons of Europe",
+  "Les déracinés",
+  "One Fire",
+  "Odessa",
+  "Hate Us and See If We Mind",
+  "Who Only Europe Know",
+  "Wir Moorsoldaten",
+]
+
+links = [
+  { to = "death-in-june", type = "influence", proximity = 4, note = "The founding neofolk sound Rome grew out of, with martial drums and dark acoustic songs." },
+  { to = "sol-invictus", type = "similar", proximity = 4, note = "Literate, history-haunted neofolk songwriting." },
+  { to = "leonard-cohen", type = "influence", proximity = 4, note = "Reuter's deep-voiced, poetic singer-songwriter style owes a lot to Cohen." },
+  { to = "spiritual-front", type = "similar", proximity = 3, note = "European neofolk that leans toward chanson and cabaret." },
+  { to = "ordo-rosarius-equilibrio", type = "similar", proximity = 3, note = "Same European neofolk and martial scene." },
+  { to = "of-the-wand-and-the-moon", type = "similar", proximity = 3, note = "Acoustic neofolk with a European, mythic slant." },
+]
