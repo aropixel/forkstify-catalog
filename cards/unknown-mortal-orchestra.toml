@@ -5,4 +5,25 @@ spotify = "1LeVJ5GPeYDOVUjxx1y7Rp"
 begin = "2010"
 origin = "Auckland"
 
-tags = ["2010s"]
+tags = ["psychedelic-pop", "neo-psychedelia", "indie-rock", "lo-fi", "2010s"]
+
+tops = [
+  "Multi-Love",
+  "Ffunny Ffrends",
+  "How Can U Luv Me",
+  "Swim and Sleep (Like a Shark)",
+  "So Good at Being in Trouble",
+  "Can’t Keep Checking My Phone",
+  "Hunnybee",
+  "Thought Ballune",
+  "Necessary Evil",
+  "That Life",
+]
+
+links = [
+  { to = "tame-impala", type = "similar", proximity = 5, note = "Antipodean bedroom-built psychedelic pop with a funk groove." },
+  { to = "connan-mockasin", type = "similar", proximity = 4, note = "Woozy, falsetto New Zealand psych-pop." },
+  { to = "mac-demarco", type = "similar", proximity = 4, note = "Lo-fi, warped indie guitar pop from the same era." },
+  { to = "foxygen", type = "similar", proximity = 3, note = "Retro 60s/70s-inspired psychedelic indie." },
+  { to = "ariel-pink", type = "influence", proximity = 3, note = "Hazy lo-fi retro pop that paved the way for their sound." },
+]

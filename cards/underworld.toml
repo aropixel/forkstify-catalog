@@ -5,4 +5,26 @@ spotify = "1PXHzxRDiLnjqNrRn2Xbsa"
 begin = "1979"
 origin = "Romford"
 
-tags = ["uk", "70s"]
+tags = ["techno", "progressive-house", "electronica", "big-beat", "uk", "70s"]
+
+tops = [
+  "Born Slippy .NUXX",
+  "Rez",
+  "Cowgirl",
+  "Dark & Long",
+  "Mmm… Skyscraper I Love You",
+  "Pearls Girl",
+  "Push Upstairs",
+  "Two Months Off",
+  "Jumbo",
+  "Dirty Epic",
+]
+
+links = [
+  { to = "the-chemical-brothers", type = "similar", proximity = 5, note = "Fellow pillars of 90s British big-tent dance music, rock-scaled electronic albums." },
+  { to = "orbital", type = "similar", proximity = 5, note = "Long, melodic, hypnotic techno built for both albums and festivals." },
+  { to = "leftfield", type = "scene", proximity = 4, note = "Same 90s UK progressive house and techno album scene." },
+  { to = "the-prodigy", type = "scene", proximity = 3, note = "90s UK rave acts that crossed over to rock audiences." },
+  { to = "fluke", type = "similar", proximity = 4, note = "Spoken-vocal progressive techno with a similar trancey drive." },
+  { to = "kraftwerk", type = "influence", proximity = 3, note = "Foundational electronic influence on their repetitive machine music." },
+]
