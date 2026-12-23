@@ -5,4 +5,24 @@ spotify = "1WudHeuEN3d18SXVos95mc"
 begin = "1996"
 origin = "Toronto"
 
-tags = ["ca", "90s"]
+tags = ["post-rock", "experimental-rock", "instrumental-rock", "ca", "90s"]
+
+tops = [
+  "Auberge le Mouton Noir",
+  "Fredericia",
+  "The Universe!",
+  "Minmin",
+  "Classic Noodlanding",
+  "Horns of a Rabbit",
+  "A With Living",
+  "In Mind",
+  "Bound and Boundless",
+  "Goodbye Enemy Airship",
+]
+
+links = [
+  { to = "tortoise", type = "similar", proximity = 5, note = "Jazz-inflected, rhythm-driven instrumental post-rock." },
+  { to = "godspeed-you-black-emperor", type = "scene", proximity = 4, note = "Constellation labelmates and pillars of Canadian post-rock." },
+  { to = "mogwai", type = "similar", proximity = 3, note = "Instrumental post-rock built on slow-building dynamics." },
+  { to = "explosions-in-the-sky", type = "similar", proximity = 3, note = "Guitar-led instrumental post-rock with crescendos." },
+]

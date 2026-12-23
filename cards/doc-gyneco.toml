@@ -5,4 +5,24 @@ spotify = "4GX9CqwqWtb76wuXwbXR6b"
 begin = "1974"
 origin = "Clichy-sous-Bois"
 
-tags = ["fr"]
+tags = ["hip-hop", "pop-rap", "g-funk", "fr"]
+
+tops = [
+  "Viens voir le docteur",
+  "Nirvana",
+  "Né ici",
+  "Vanessa",
+  "Passement de jambes",
+  "C'est Beau La Vie",
+  "Dans ma rue (High for the Chronic!)",
+  "Classez‐moi dans la variet",
+  "Frotti-Frotta (C'est l'amour qui contrôle)",
+  "Funky Maxime",
+]
+
+links = [
+  { to = "stomy-bugsy", type = "scene", proximity = 4, note = "Fellow Secteur Ä rapper with the same laid-back 90s Paris-suburb sound." },
+  { to = "passi", type = "scene", proximity = 4, note = "Secteur Ä and Ministère A.M.E.R. rapper of the same crew and era." },
+  { to = "ministere-amer", type = "scene", proximity = 4, note = "The Sarcelles group that launched his career." },
+  { to = "mc-solaar", type = "similar", proximity = 3, note = "Melodic, pop-crossover French rap of the same decade." },
+]
