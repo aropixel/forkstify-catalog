@@ -5,4 +5,26 @@ spotify = "57LYzLEk2LcFghVwuWbcuS"
 begin = "1996"
 origin = "Atlanta"
 
-tags = ["us"]
+tags = ["alternative-r-and-b", "contemporary-r-and-b", "trap-soul", "us"]
+
+tops = [
+  "Girls Need Love",
+  "Playing Games",
+  "Come Thru",
+  "Session 32",
+  "No Love (with SZA)",
+  "Ex for a Reason",
+  "Body",
+  "Heart of a Woman",
+  "Over It",
+  "CPR",
+]
+
+links = [
+  { to = "sza", type = "similar", proximity = 5, note = "Candid, moody alternative R&B about relationships; they've collaborated on \"No Love\"." },
+  { to = "jhene-aiko", type = "similar", proximity = 4, note = "Soft-voiced, confessional R&B over spare beats." },
+  { to = "bryson-tiller", type = "similar", proximity = 4, note = "The trap-soul blend of R&B and hip hop production." },
+  { to = "ari-lennox", type = "similar", proximity = 4, note = "Contemporary R&B singer of the same generation; they've collaborated." },
+  { to = "kehlani", type = "similar", proximity = 4, note = "Intimate, frank modern R&B of the same era." },
+  { to = "her", type = "similar", proximity = 3, note = "Moody late-2010s R&B revival." },
+]
