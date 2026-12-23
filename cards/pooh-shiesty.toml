@@ -5,4 +5,26 @@ spotify = "5F1aAS1duwlzExnPs3l2Xe"
 begin = "2000"
 origin = "Memphis"
 
-tags = ["us"]
+tags = ["memphis-rap", "trap", "gangsta-rap", "southern-hip-hop", "us"]
+
+tops = [
+  "Back in Blood",
+  "Monday to Sunday",
+  "Neighbors",
+  "Guard Up",
+  "SUVs (Black on Black)",
+  "Box of Churches",
+  "Making a Mess",
+  "Twerksum",
+  "Ugly",
+  "FDO",
+]
+
+links = [
+  { to = "big30", type = "scene", proximity = 5, note = "A fellow Memphis rapper and Pooh Shiesty's closest collaborator, with the same menacing street-trap style." },
+  { to = "key-glock", type = "scene", proximity = 4, note = "A Memphis trap rapper from the same generation with a similarly low-key, threatening flow." },
+  { to = "gucci-mane", type = "influence", proximity = 4, note = "Signed Pooh Shiesty to 1017 and passed on his laid-back street-rap style." },
+  { to = "lil-durk", type = "similar", proximity = 4, note = "His hit collaborator on 'Back in Blood' and close kin in drill-tinged street rap." },
+  { to = "est-gee", type = "similar", proximity = 3, note = "Southern street rapper from the same wave with a grim, gun-heavy delivery." },
+  { to = "moneybagg-yo", type = "scene", proximity = 3, note = "Another Memphis trap star from the same period." },
+]

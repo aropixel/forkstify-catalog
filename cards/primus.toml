@@ -5,4 +5,26 @@ spotify = "64mPnRMMeudAet0E62ypkx"
 begin = "1984"
 origin = "El Sobrante"
 
-tags = ["us", "80s"]
+tags = ["funk-metal", "alternative-rock", "experimental-rock", "funk-rock", "us", "80s"]
+
+tops = [
+  "Jerry Was a Race Car Driver",
+  "Tommy the Cat",
+  "My Name Is Mud",
+  "Wynona’s Big Brown Beaver",
+  "John the Fisherman",
+  "Too Many Puppies",
+  "Mr. Krinkle",
+  "Here Come the Bastards",
+  "DMV",
+  "Southbound Pachyderm",
+]
+
+links = [
+  { to = "mr-bungle", type = "similar", proximity = 4, note = "Eccentric, genre-mashing Northern California rock with dark humour." },
+  { to = "frank-zappa", type = "influence", proximity = 4, note = "His absurd humour and virtuosic weirdness are central to Primus." },
+  { to = "faith-no-more", type = "scene", proximity = 4, note = "Bay Area funk metal of the same era; Primus toured with them." },
+  { to = "ween", type = "similar", proximity = 3, note = "Absurd, off-kilter alternative rock from the 1990s." },
+  { to = "rush", type = "influence", proximity = 3, note = "Geddy Lee's bass and the prog complexity shaped Claypool, who later toured with them." },
+  { to = "captain-beefheart", type = "influence", proximity = 3, note = "His surreal, angular avant-rock is a clear model for Primus." },
+]
