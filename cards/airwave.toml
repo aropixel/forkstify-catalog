@@ -5,4 +5,24 @@ spotify = "4WrJFQnID7vIIA3LZzkhcO"
 begin = "1977"
 origin = "Brussels"
 
-tags = ["be"]
+tags = ["progressive-trance", "trance", "progressive-house", "be"]
+
+tops = [
+  "Above the Sky",
+  "Ladyblue",
+  "Save Me",
+  "When Things Go Wrong...",
+  "Escape From Nowhere",
+  "Innerspace",
+  "Sunspot",
+  "Alone In The Dark",
+  "Trilogique",
+  "Another Dimension",
+]
+
+links = [
+  { to = "push", type = "scene", proximity = 4, note = "Belgian trance producer from the same late-'90s and early-2000s wave." },
+  { to = "markus-schulz", type = "similar", proximity = 3, note = "Progressive trance; Schulz remixed \"Ladyblue\"." },
+  { to = "ferry-tayle", type = "similar", proximity = 3, note = "Melodic trance producer who remixed several Airwave tracks." },
+  { to = "solarstone", type = "similar", proximity = 3, note = "Melodic, atmospheric progressive trance from the same era." },
+]

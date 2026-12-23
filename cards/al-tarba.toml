@@ -4,4 +4,22 @@ mbid = "19e7f2b3-8331-414c-906b-4869daa0eeba"
 spotify = "3ssUeoVViu1S2RGl1hLmUh"
 origin = "Toulouse"
 
-tags = []
+tags = ["instrumental-hip-hop", "abstract-hip-hop", "trip-hop", "boom-bap"]
+
+tops = [
+  "Lullaby for Insomniacs",
+  "Bedsong for Addicts",
+  "Let The Ghosts Scream",
+  "La nuit se lève",
+  "Thelma",
+  "Walk With the Beast",
+  "Purple Heart Attack",
+  "Welcome to Fear City",
+]
+
+links = [
+  { to = "degiheugi", type = "scene", proximity = 4, note = "French beatmaker making sample-based instrumental hip hop; they collaborated on Le Cabinet des curiosités." },
+  { to = "mani-deiz", type = "scene", proximity = 3, note = "French underground hip hop producer and collaborator." },
+  { to = "wax-tailor", type = "similar", proximity = 3, note = "French cinematic, sample-heavy trip hop." },
+  { to = "dj-shadow", type = "influence", proximity = 3, note = "Dark, crate-digging instrumental hip hop of the kind Al'Tarba builds on." },
+]
