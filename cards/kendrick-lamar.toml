@@ -5,20 +5,30 @@ spotify = "2YZyLoL8N0Wb9xBt1NhZWg"
 begin = "1987-06-17"
 origin = "Compton"
 
-tags = ["hip-hop", "conscious", "jazz-rap", "west-coast", "us", "2010s"]
+tags = ["conscious-hip-hop", "west-coast-hip-hop", "jazz-rap", "hip-hop", "us", "2010s"]
 
 tops = [
-  "Alright",
   "HUMBLE.",
-  "King Kunta",
+  "Alright",
+  "Not Like Us",
+  "Swimming Pools (Drank)",
   "Money Trees",
+  "m.A.A.d city",
   "DNA.",
+  "Bitch, Don’t Kill My Vibe",
+  "King Kunta",
+  "All the Stars",
 ]
 
 links = [
   { to = "dr-dre", type = "collab", note = "signé et produit sur Aftermath" },
   { to = "sza", type = "collab", note = "compagne de label TDE, duos récurrents" },
-  { to = "2pac", type = "influence", note = "l'ombre tutélaire de Compton" },
+  { to = "schoolboy-q", type = "scene", proximity = 5, note = "His TDE and Black Hippy partner from Los Angeles." },
+  { to = "j-cole", type = "similar", proximity = 4, note = "A lyrical, story-driven rapper of the same generation." },
+  { to = "ab-soul", type = "scene", proximity = 4, note = "TDE and Black Hippy partner with the same introspective bent." },
+  { to = "jay-rock", type = "scene", proximity = 4, note = "Fellow TDE and Black Hippy rapper from Watts, a frequent collaborator." },
+  { to = "2pac", type = "influence", proximity = 5, note = "The West Coast icon he names as his main inspiration, heard on Mortal Man." },
+  { to = "isaiah-rashad", type = "scene", proximity = 3, note = "TDE labelmate making soulful, reflective rap." },
 ]
 
 description = """

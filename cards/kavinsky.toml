@@ -6,17 +6,26 @@ begin = "1975"
 end = "2026"
 origin = "Seine-Saint-Denis"
 
-tags = ["synthwave", "electro-house", "french-electro", "french-house", "fr"]
+tags = ["synthwave", "outrun", "french-electro", "electro-house", "fr"]
 
 tops = [
   "Nightcall",
   "Roadgame",
+  "ProtoVision",
   "Odd Look",
-  "Outsider",
+  "Testarossa Autodrive",
+  "Pacific Coast Highway",
   "Zenith",
+  "Renegade",
+  "Blizzard",
+  "First Blood",
 ]
 
 links = [
-  { to = "daft-punk", type = "similar" },
-  { to = "jabberwocky", type = "audience" },
+  { to = "college", type = "similar", proximity = 5, note = "A French synthwave producer who also appears on the Drive soundtrack, with the same retro-80s sound." },
+  { to = "justice", type = "scene", proximity = 4, note = "Part of the same late-2000s Paris electro wave." },
+  { to = "sebastian", type = "scene", proximity = 4, note = "A Paris electro producer who co-produced OutRun." },
+  { to = "daft-punk", type = "influence", proximity = 4, note = "Guy-Manuel de Homem-Christo co-produced Nightcall, and the French touch shaped Kavinsky's sound." },
+  { to = "carpenter-brut", type = "similar", proximity = 4, note = "A French synthwave act in the retro-car, horror-movie aesthetic Kavinsky helped launch." },
+  { to = "electric-youth", type = "similar", proximity = 3, note = "Dreamy synthwave from the same Drive soundtrack." },
 ]

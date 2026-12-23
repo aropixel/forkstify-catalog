@@ -5,19 +5,23 @@ spotify = "5Jd4dFTFgTta5lqPvamjZn"
 begin = "1979"
 origin = "Romans-sur-Isère"
 
-tags = ["indie-rock", "rock", "fr"]
+tags = ["indie-folk", "indie-rock", "alternative-country", "singer-songwriter", "fr"]
 
 tops = [
-  "Blue Rose",
-  "La nuit est entrée en lui",
+  "Crazy Ones",
+  "Kid We Own the Summer",
   "Night Moves",
-  "Suzanne",
-  "Late Bloomers",
+  "Stranger",
+  "Midlife",
+  "Sunset Park",
+  "We Go Way Back",
+  "Big Surprise",
 ]
 
 links = [
-  { to = "cat-power", type = "audience" },
-  { to = "the-d", type = "similar" },
-  { to = "angus-and-julia-stone", type = "audience" },
-  { to = "girls-in-hawaii", type = "similar" },
+  { to = "bill-callahan", type = "similar", proximity = 4, note = "Deep-voiced, understated American-style songwriting." },
+  { to = "kurt-vile", type = "similar", proximity = 3, note = "Easygoing guitar-driven indie rock with Americana roots." },
+  { to = "leonard-cohen", type = "influence", proximity = 4, note = "A major influence; Burns on the Wire is an album of Cohen covers." },
+  { to = "bruce-springsteen", type = "influence", proximity = 3, note = "Shaped his heartland, road-song side." },
+  { to = "dominique-a", type = "scene", proximity = 3, note = "French songwriter peer who sings on Dark Eyes." },
 ]

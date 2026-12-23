@@ -5,19 +5,26 @@ spotify = "2Jv5eshHtLycR6R8KQCdc4"
 begin = "2002"
 origin = "Brooklyn"
 
-tags = ["indie-folk", "art-rock", "indie-rock", "psychedelic-folk", "us", "2000s"]
+tags = ["indie-rock", "indie-folk", "chamber-pop", "baroque-pop", "us", "2000s"]
 
 tops = [
   "Two Weeks",
+  "While You Wait for the Others",
+  "Knife",
   "Yet Again",
-  "Slow Life (with Victoria Legrand)",
-  "gun-shy",
-  "Mourning Sound",
+  "Sleeping Ute",
+  "Ready, Able",
+  "Southern Point",
+  "Cheerleader",
+  "On a Neck, on a Spit",
+  "Three Rings",
 ]
 
 links = [
-  { to = "the-national", type = "similar" },
-  { to = "half-moon-run", type = "similar" },
-  { to = "alt-j", type = "similar" },
-  { to = "father-john-misty", type = "similar" },
+  { to = "department-of-eagles", type = "similar", proximity = 4, note = "Daniel Rossen's other band, with the same layered, folk-tinged indie sound." },
+  { to = "fleet-foxes", type = "similar", proximity = 4, note = "Lush vocal harmonies and baroque indie folk from the same late-2000s wave." },
+  { to = "dirty-projectors", type = "scene", proximity = 4, note = "Brooklyn art-indie peers known for intricate arrangements and harmonies." },
+  { to = "beach-house", type = "similar", proximity = 3, note = "Hazy, atmospheric late-2000s indie with a dreamy, slow-building feel." },
+  { to = "tv-on-the-radio", type = "scene", proximity = 3, note = "Leading art-rock band of the 2000s Brooklyn scene." },
+  { to = "animal-collective", type = "scene", proximity = 3, note = "Experimental, harmony-heavy indie from the same Brooklyn era." },
 ]

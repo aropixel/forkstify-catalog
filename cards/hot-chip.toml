@@ -5,18 +5,26 @@ spotify = "37uLId6Z5ZXCx19vuruvv5"
 begin = "2000"
 origin = "London"
 
-tags = ["indietronica", "alternative-dance", "electropop", "deep-house", "uk", "2000s"]
+tags = ["synth-pop", "indietronica", "electropop", "dance-punk", "uk", "2000s"]
 
 tops = [
-  "Straight To The Morning (Myd Remix)",
-  "Hungry Child (Edit)",
-  "Flutes",
+  "Over and Over",
+  "Ready for the Floor",
+  "Boy From School",
+  "I Feel Better",
   "One Life Stand",
-  "Look At Where We Are",
+  "Night and Day",
+  "Flutes",
+  "Huarache Lights",
+  "Hungry Child",
+  "Colours",
 ]
 
 links = [
-  { to = "metronomy", type = "similar" },
-  { to = "lcd-soundsystem", type = "similar" },
-  { to = "the-rapture", type = "similar" },
+  { to = "lcd-soundsystem", type = "similar", proximity = 5, note = "Witty, dance-driven indie electronics; they share DFA ties and a member." },
+  { to = "metronomy", type = "similar", proximity = 4, note = "Quirky British synth-pop made for the dancefloor." },
+  { to = "cut-copy", type = "similar", proximity = 4, note = "Indie dance-pop made with synths and house beats." },
+  { to = "new-order", type = "influence", proximity = 4, note = "Melancholy synth-pop for the dancefloor, a key model for the band." },
+  { to = "hercules-and-love-affair", type = "similar", proximity = 3, note = "Indie-minded house and disco revival from the same era." },
+  { to = "pet-shop-boys", type = "influence", proximity = 3, note = "Wry, emotional British electropop." },
 ]

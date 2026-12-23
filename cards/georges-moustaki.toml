@@ -6,18 +6,26 @@ begin = "1934"
 end = "2013"
 origin = "Al Iskandarīyah"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "chanson-a-texte", "bossa-nova", "fr"]
 
 tops = [
-  "Le métèque",
-  "La dame brune",
-  "Les eaux de Mars",
+  "Le Métèque",
+  "Ma solitude",
+  "Il y avait un jardin",
   "Sans la nommer",
-  "Ma liberté (Live)",
+  "Le Facteur",
+  "Les Eaux de mars",
+  "Joseph",
+  "La mer m'a donné",
+  "Marche de Sacco et Vanzetti",
+  "Bahia",
 ]
 
 links = [
-  { to = "georges-brassens", type = "audience" },
-  { to = "francoise-hardy", type = "audience" },
-  { to = "serge-gainsbourg", type = "audience" },
+  { to = "georges-brassens", type = "influence", proximity = 5, note = "His mentor figure; he took the name Georges in Brassens's honour." },
+  { to = "barbara", type = "scene", proximity = 4, note = "Fellow poet-singer and friend from the Paris chanson scene; they also worked together." },
+  { to = "maxime-le-forestier", type = "similar", proximity = 4, note = "Gentle acoustic chanson with the same free-spirited 1970s mood." },
+  { to = "jacques-brel", type = "scene", proximity = 3, note = "A major chanson à texte contemporary in Paris." },
+  { to = "leo-ferre", type = "scene", proximity = 3, note = "Libertarian chanson figure of the same post-1968 era." },
+  { to = "henri-salvador", type = "similar", proximity = 3, note = "French chanson leaning on Brazilian bossa rhythms." },
 ]

@@ -4,7 +4,7 @@ mbid = "d4bf99a7-8a05-4980-b08b-4bd4cf2dcbaa"
 begin = "1998"
 origin = "Prague"
 
-tags = ["hip-hop", "cz", "90s"]
+tags = ["hip-hop", "boom-bap", "cz", "90s"]
 
 tops = [
   "Noc je 1/2",
@@ -12,4 +12,10 @@ tops = [
   "Pohyb 2",
   "V jazycích propleteni",
   "Zlatokop",
+]
+
+links = [
+  { to = "psh", type = "scene", proximity = 4, note = "Founding acts of 1990s–2000s Czech hip hop." },
+  { to = "prago-union", type = "scene", proximity = 4, note = "Prague rap of the same era and boom-bap style." },
+  { to = "supercrooo", type = "scene", proximity = 3, note = "A key group from the same Czech rap scene." },
 ]

@@ -5,19 +5,26 @@ spotify = "3ceQN2NVlLg1hgTzljDE4n"
 begin = "2010"
 origin = "Montréal"
 
-tags = ["indie-folk", "indie-pop", "indie-rock", "ca", "2010s"]
+tags = ["indie-rock", "indie-folk", "alternative-rock", "ca", "2010s"]
 
 tops = [
   "Full Circle",
+  "Call Me in the Afternoon",
+  "Drug You",
+  "She Wants to Know",
+  "Trust",
+  "Turn Your Love",
+  "Then Again",
   "Fire Escape",
-  "Loose Ends",
   "Need It",
-  "Give Up",
+  "You Can Let Go",
 ]
 
 links = [
-  { to = "the-national", type = "similar" },
-  { to = "beirut", type = "similar" },
-  { to = "local-natives", type = "audience" },
-  { to = "alt-j", type = "similar" },
+  { to = "alt-j", type = "similar", proximity = 4, note = "Intricate, rhythm-driven indie rock with layered harmonies." },
+  { to = "local-natives", type = "similar", proximity = 4, note = "Percussive indie rock built on three-part vocal harmonies." },
+  { to = "bon-iver", type = "similar", proximity = 3, note = "Atmospheric indie folk with a fragile falsetto." },
+  { to = "radiohead", type = "influence", proximity = 3, note = "Their moody, textured art rock shaped the band's sound." },
+  { to = "patrick-watson", type = "scene", proximity = 3, note = "A fellow Montréal act making cinematic, folk-leaning indie music." },
+  { to = "fleet-foxes", type = "similar", proximity = 3, note = "Harmony-rich indie folk." },
 ]

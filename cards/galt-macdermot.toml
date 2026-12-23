@@ -6,19 +6,24 @@ begin = "1928"
 end = "2018"
 origin = "Montréal"
 
-tags = ["ca", "jazz"]
+tags = ["rock-musical", "musical", "funk", "soul-jazz", "ca"]
 
 tops = [
-  "Coffee Cold",
-  "Let The Sunshine In",
-  "I Got Life",
+  "Aquarius",
+  "Let the Sunshine In",
+  "Good Morning Starshine",
   "Hair",
-  "Ripped Open By Metal Explosions",
+  "Easy to Be Hard",
+  "I Got Life",
+  "Frank Mills",
+  "Where Do I Go?",
+  "Ain't Got No",
+  "Space",
 ]
 
 links = [
-  { to = "james-rado", type = "audience" },
-  { to = "lou-reed", type = "audience" },
-  { to = "rachel-sweet", type = "audience" },
-  { to = "paul-williams", type = "audience" },
+  { to = "david-axelrod", type = "similar", proximity = 4, note = "Late-60s orchestral funk and jazz with heavy drum breaks, both much loved by hip hop crate-diggers." },
+  { to = "andrew-lloyd-webber", type = "similar", proximity = 3, note = "Rock musicals of the same era: Jesus Christ Superstar followed in Hair's wake." },
+  { to = "stephen-schwartz", type = "similar", proximity = 3, note = "Godspell, another early-70s pop-rock Broadway musical from the same counterculture current." },
+  { to = "quincy-jones", type = "similar", proximity = 3, note = "Funky early-70s film scores in the same vein as Cotton Comes to Harlem." },
 ]

@@ -6,18 +6,27 @@ begin = "1987"
 end = "1991"
 origin = "Cambridge"
 
-tags = ["dream-pop", "slowcore", "shoegaze", "indie-rock", "us", "80s"]
+tags = ["dream-pop", "slowcore", "indie-rock", "neo-psychedelia", "us", "80s"]
 
 tops = [
-  "Blue Thunder",
-  "Strange",
   "Tugboat",
-  "Isn't It A Pity",
+  "Blue Thunder",
+  "Fourth of July",
+  "Strange",
+  "When Will You Come Home",
+  "Flowers",
+  "Snowstorm",
+  "Decomposing Trees",
   "Ceremony",
+  "Don't Let Our Youth Go to Waste",
 ]
 
 links = [
-  { to = "ride", type = "similar" },
-  { to = "sonic-youth", type = "audience" },
-  { to = "yo-la-tengo", type = "similar" },
+  { to = "the-velvet-underground", type = "influence", proximity = 5, note = "Their droning minimalism is Galaxie 500's main source." },
+  { to = "low", type = "similar", proximity = 4, note = "Slow, hushed, reverb-washed indie rock." },
+  { to = "codeine", type = "similar", proximity = 4, note = "Fellow founders of slowcore's slow, sparse sound." },
+  { to = "spacemen-3", type = "similar", proximity = 4, note = "Hypnotic, Velvets-derived drone rock of the same years." },
+  { to = "yo-la-tengo", type = "similar", proximity = 4, note = "Gentle, feedback-tinged American indie rock." },
+  { to = "red-house-painters", type = "similar", proximity = 3, note = "Slow, melancholic indie rock from the same lineage." },
+  { to = "mazzy-star", type = "similar", proximity = 3, note = "Dreamy, slowed-down psychedelic pop." },
 ]

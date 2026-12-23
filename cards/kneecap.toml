@@ -5,19 +5,25 @@ spotify = "1ZVACPeq7ccGCoUXwtafUU"
 begin = "2017"
 origin = "Belfast"
 
-tags = ["hip-hop", "political-hip-hop", "gangsta-rap", "ie", "2010s"]
+tags = ["hip-hop", "political-hip-hop", "rave", "ie", "2010s"]
 
 tops = [
   "H.O.O.D",
-  "Smugglers & Scholars",
-  "Big Bad Mo",
+  "C.E.A.R.T.A",
   "Get Your Brits Out",
-  "FENIAN",
+  "Fine Art",
+  "Better Way To Live",
+  "Sick in the Head",
+  "3CAG",
+  "I bhFiacha Linne",
+  "Guilty Conscience",
+  "Amach Anocht",
 ]
 
 links = [
-  { to = "genesis-owusu", type = "audience" },
-  { to = "fat-dog", type = "audience" },
-  { to = "wet-leg", type = "audience" },
-  { to = "man-woman-chainsaw", type = "audience" },
+  { to = "bob-vylan", type = "similar", proximity = 4, note = "Confrontational, political rap-punk duo; the two often get named together." },
+  { to = "fontaines-d-c", type = "scene", proximity = 3, note = "Part of the same Irish wave; Grian Chatten features on Better Way To Live." },
+  { to = "the-streets", type = "influence", proximity = 3, note = "Everyday, wry rapping over club beats that Kneecap builds on." },
+  { to = "sleaford-mods", type = "similar", proximity = 3, note = "Abrasive, funny, political vocals over sparse electronic beats." },
+  { to = "kojaque", type = "scene", proximity = 3, note = "Leading figure of the same Irish hip hop scene." },
 ]

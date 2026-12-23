@@ -5,12 +5,25 @@ spotify = "5q3WViYe7mEvzU9CY6lixh"
 begin = "1967"
 origin = "Saint-Denis"
 
-tags = ["hip-hop", "fr"]
+tags = ["hardcore-hip-hop", "hip-hop", "ragga-hip-hop", "dancehall", "fr"]
 
 tops = [
-  "Outro",
-  "Grimpe",
-  "Zicmu: Intro",
-  "La poursuite des chiens",
-  "Présentation des personnages",
+  "Gaz-L",
+  "Pose ton Gun 2",
+  "Métèque",
+  "Jour de sortie",
+  "Gare au Jaguarr",
+  "Paris est magic",
+  "Mon rôle",
+  "Dans mon secteur",
+  "Carnival",
+  "Wine Up Myself",
+]
+
+links = [
+  { to = "kool-shen", type = "similar", proximity = 5, note = "His NTM partner, with a solo career in the same hardcore Paris rap." },
+  { to = "lord-kossity", type = "similar", proximity = 4, note = "French ragga deejay who worked closely with JoeyStarr, same mix of rap and dancehall." },
+  { to = "assassin", type = "scene", proximity = 4, note = "Committed Paris rap group from the same early-90s scene." },
+  { to = "ministere-a-m-e-r", type = "scene", proximity = 4, note = "Hard-edged Paris-suburb rap of the same era." },
+  { to = "iam", type = "scene", proximity = 3, note = "The other big founding group of 90s French rap, NTM's rivals." },
 ]

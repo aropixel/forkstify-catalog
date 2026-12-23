@@ -4,4 +4,11 @@ mbid = "efb84788-8c04-477e-85f1-e64986b8e955"
 spotify = "7BFNwB3h6axgx4O5N3Nupv"
 begin = "1982"
 
-tags = ["fr", "80s"]
+tags = ["punk-rock", "punk", "fr", "80s"]
+
+links = [
+  { to = "ludwig-von-88", type = "scene", proximity = 3, note = "Parodic, provocative French punk from the same 1980s alternative scene." },
+  { to = "berurier-noir", type = "scene", proximity = 3, note = "Leading band of the 1980s French alternative punk scene." },
+  { to = "parabellum", type = "scene", proximity = 3, note = "Raw Parisian punk rock from the same years." },
+  { to = "les-wampas", type = "scene", proximity = 3, note = "Rowdy French punk from the same 1980s Parisian scene." },
+]

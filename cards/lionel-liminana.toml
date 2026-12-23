@@ -3,20 +3,22 @@ name = "Lionel Limiñana"
 mbid = "76b75bf6-c0ad-43dc-bec0-3cc832cc1da8"
 spotify = "0VpzSIbLokBNmaHM7oWGI9"
 
-tags = ["fr"]
+tags = ["garage-rock", "psychedelic-rock", "neo-psychedelia", "fr"]
 
 tops = [
-  "Hypnose en bas de gamme",
-  "Snatcher",
-  "De la part des copains",
-  "Fin du monde",
-  "One Blood Circle",
+  "Heureux Gagnants",
+  "Le Riffifi brille en jaune",
+  "Elvis Has Left the Building",
+  "The devil inside me",
+  "The Iron Lady",
+  "Le retour de Black Sabata",
 ]
 
 links = [
   { to = "the-liminanas", type = "member" },
-  { to = "the-brian-jonestown-massacre", type = "audience" },
-  { to = "fat-white-family", type = "audience" },
-  { to = "the-dandy-warhols", type = "audience" },
-  { to = "baxter-dury", type = "audience" },
+  { to = "the-brian-jonestown-massacre", type = "similar", proximity = 4, note = "The same droning, fuzzed-out garage psychedelia; Anton Newcombe worked closely with the Limiñanas." },
+  { to = "serge-gainsbourg", type = "influence", proximity = 4, note = "His spoken-word, bass-driven 60s–70s pop is a key model for Limiñana's French-language songs and scores." },
+  { to = "ennio-morricone", type = "influence", proximity = 3, note = "His spaghetti-western scoring runs through Limiñana's soundtrack work." },
+  { to = "the-velvet-underground", type = "influence", proximity = 3, note = "The minimal, repetitive, hypnotic rock at the root of his sound." },
+  { to = "jacques-dutronc", type = "influence", proximity = 3, note = "French 60s garage-pop attitude that the Limiñanas openly draw on." },
 ]

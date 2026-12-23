@@ -2,20 +2,20 @@ format = 1
 name = "Juste Robert"
 mbid = "01caea34-0453-4837-87fc-0f18c7d89db1"
 spotify = "4lll5qbnN7kMIi5jOZUpVi"
+origin = "Québec"
 
-tags = ["folk", "folk-rock"]
+tags = ["indie-folk", "chanson-quebecoise", "indie-pop", "ca"]
 
 tops = [
-  "Il tombe des cordes",
-  "Pissenlits de lumières",
-  "Golden storm",
-  "Des drapeaux blancs",
-  "La lettre",
+  "Le Capitaine Flamme",
+  "Mon mammifère préféré",
+  "Une chanson pour Avril",
+  "Ta théorie sur la lumière",
+  "Ta constellation",
 ]
 
 links = [
-  { to = "tire-le-coyote", type = "audience" },
-  { to = "mentana", type = "audience" },
-  { to = "kashtin", type = "audience" },
-  { to = "emile-proulx-cloutier", type = "audience" },
+  { to = "daniel-belanger", type = "similar", proximity = 3, note = "Québec songwriting with a poetic, dreamy pop touch." },
+  { to = "patrick-watson", type = "similar", proximity = 3, note = "Delicate folk-pop from Québec, a soft voice in airy, cinematic arrangements." },
+  { to = "louis-jean-cormier", type = "scene", proximity = 3, note = "Québec singer-songwriters of the same scene, folk-rock in French." },
 ]

@@ -5,19 +5,25 @@ spotify = "4SJSGUVZ04tezaGrxc96EE"
 begin = "1971"
 origin = "Stockholm municipality"
 
-tags = ["jazz", "pop", "vocal-jazz", "contemporary-jazz", "se"]
+tags = ["vocal-jazz", "singer-songwriter", "pop", "se"]
 
 tops = [
-  "All I Really Want Is Love",
-  "It's Oh So Quiet (feat. Patrik Boman & Ronnie Gardiner)",
+  "Vem vet",
+  "Öppna upp ditt fönster",
+  "Benen i kors",
+  "Vraket",
+  "Ljudlöst och salt",
   "Daybreak",
-  "Rivers of Love",
-  "I Know You Love Me (feat. Ibrahim Maalouf) (Single version)",
+  "When Did You Leave Heaven",
+  "It’s Oh So Quiet",
+  "Nature Boy",
+  "Bortom det blå",
 ]
 
 links = [
-  { to = "madeleine-peyroux", type = "similar" },
-  { to = "melody-gardot", type = "similar" },
-  { to = "stacey-kent", type = "audience" },
-  { to = "malia", type = "audience" },
+  { to = "rebecka-tornqvist", type = "scene", proximity = 4, note = "A Swedish jazz-pop singer from the same 90s Stockholm scene." },
+  { to = "norah-jones", type = "similar", proximity = 4, note = "Soft, intimate jazz-pop singing." },
+  { to = "madeleine-peyroux", type = "similar", proximity = 4, note = "A breathy, retro take on vocal jazz standards." },
+  { to = "viktoria-tolstoy", type = "scene", proximity = 3, note = "A Swedish jazz singer of the same generation." },
+  { to = "melody-gardot", type = "similar", proximity = 3, note = "Hushed, close-miked vocal jazz." },
 ]

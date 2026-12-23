@@ -5,18 +5,25 @@ spotify = "2rBb2WwvpcIHNiofmw22vn"
 begin = "1948"
 origin = "Al Ismā‘īlīyah"
 
-tags = ["singer-songwriter", "fr"]
+tags = ["chanson-francaise", "pop-rock", "singer-songwriter", "fr"]
 
 tops = [
   "Ainsi soit-il",
-  "T'as beau pas être beau",
-  "Vive nous",
-  "Tout ce qu'on veut dans la vie",
+  "T'as beau pas être beau...",
+  "Anne, ma sœur Anne",
   "On ne dit jamais assez aux gens qu'on aime qu'on les aime",
+  "Ces mots sont pour toi...",
+  "Le Chacha de l'insécurité",
+  "Égomane",
+  "Bouc Bel Air",
+  "Danseur mondain",
+  "Tu peux compter sur moi",
 ]
 
 links = [
   { to = "m", type = "family" },
-  { to = "francoise-hardy", type = "audience" },
-  { to = "etienne-daho", type = "audience" },
+  { to = "alain-souchon", type = "similar", proximity = 5, note = "A close friend from the same generation of gentle, witty, pop-flavoured French songwriters." },
+  { to = "laurent-voulzy", type = "similar", proximity = 4, note = "French pop melodist of the same era with a light, airy, tender touch." },
+  { to = "yves-simon", type = "scene", proximity = 3, note = "Part of the 1970s wave of new French chanson singer-songwriters." },
+  { to = "maxime-le-forestier", type = "scene", proximity = 3, note = "A contemporary in 1970s–80s French chanson who sings warm, humanist songs." },
 ]

@@ -6,19 +6,25 @@ begin = "1980"
 end = "2007"
 origin = "Paris"
 
-tags = ["pop-rock", "rock", "fr", "80s"]
+tags = ["new-wave", "pop-rock", "art-pop", "chanson-francaise", "fr", "80s"]
 
 tops = [
-  "Marcia Baïla",
-  "C'est comme ça",
+  "Marcia Baila",
+  "C'Est Comme Ça",
   "Andy",
-  "Ding Dang Dong (Ringing at Your Bell)",
-  "Les histoires d'a",
+  "Les Histoires D'a",
+  "Le petit train",
+  "Y'a d'la haine",
+  "Restez avec moi",
+  "Mandolino City",
+  "Singing in the Shower",
+  "Communiqueur d'amour",
 ]
 
 links = [
-  { to = "alain-bashung", type = "similar" },
-  { to = "etienne-daho", type = "similar" },
-  { to = "m", type = "similar" },
-  { to = "arno", type = "similar" },
+  { to = "sparks", type = "similar", proximity = 4, note = "Theatrical, quirky art pop; they duetted on 'Singing in the Shower'." },
+  { to = "etienne-daho", type = "scene", proximity = 3, note = "Leading names of 1980s French pop's new wave." },
+  { to = "elli-et-jacno", type = "scene", proximity = 3, note = "Paris new wave duo from the same years." },
+  { to = "taxi-girl", type = "scene", proximity = 3, note = "Early-1980s Parisian new wave scene." },
+  { to = "talking-heads", type = "similar", proximity = 3, note = "Funk-inflected, offbeat new wave with art-school flair." },
 ]

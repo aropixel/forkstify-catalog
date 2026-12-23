@@ -5,18 +5,26 @@ spotify = "6ogXCiVOaz2afPmMNHph7Z"
 begin = "1948"
 origin = "Paris"
 
-tags = ["chanson-francaise", "fr"]
+tags = ["chanson-francaise", "pop-rock", "soft-rock", "fr"]
 
 tops = [
-  "Rockollection",
-  "Jeanne",
+  "Rockollection, Part I",
+  "Le cœur grenadine",
+  "Belle-Île-en-Mer, Marie Galante",
+  "Les Nuits sans Kim Wilde",
+  "Le soleil donne",
+  "Désir, désir, Part 1",
+  "Lucienne est américaine",
+  "Jésus",
   "Le pouvoir des fleurs",
-  "La même tribu (Version 2)",
-  "Belle-Île-en-Mer, Marie-Galante",
+  "My Song of You",
 ]
 
 links = [
-  { to = "francis-cabrel", type = "similar" },
-  { to = "france-gall", type = "similar" },
-  { to = "michel-berger", type = "similar" },
+  { to = "michel-berger", type = "similar", proximity = 4, note = "Melodic, Anglo-pop-minded French songwriting from the same era." },
+  { to = "the-beatles", type = "influence", proximity = 4, note = "Voulzy's harmonies and melodies come straight from the Beatles; Rockollection pays tribute to British pop." },
+  { to = "the-beach-boys", type = "influence", proximity = 4, note = "Layered vocal harmonies and surf-pop sunshine run through his records." },
+  { to = "francis-cabrel", type = "scene", proximity = 3, note = "Leading French singer-songwriters of the 1980s–90s variety scene." },
+  { to = "jean-jacques-goldman", type = "scene", proximity = 3, note = "Shared the same era of mainstream French pop and charity collectives." },
+  { to = "daniel-balavoine", type = "scene", proximity = 3, note = "French pop from the late 1970s and 1980s with a rock and Anglo influence." },
 ]

@@ -6,7 +6,7 @@ begin = "1984"
 end = "1998"
 origin = "Montpellier"
 
-tags = ["punk", "rock", "fr", "80s"]
+tags = ["punk-rock", "pop-punk", "fr", "80s"]
 
 tops = [
   "Jouer avec le feu",
@@ -17,8 +17,8 @@ tops = [
 ]
 
 links = [
-  { to = "parabellum", type = "similar" },
-  { to = "ludwig-von-88", type = "similar" },
-  { to = "berurier-noir", type = "similar" },
-  { to = "molodoi", type = "audience" },
+  { to = "les-wampas", type = "scene", proximity = 4, note = "Leading bands of the 1980s–90s French punk rock scene." },
+  { to = "burning-heads", type = "similar", proximity = 4, note = "Fast, melodic French punk of the same era." },
+  { to = "ludwig-von-88", type = "scene", proximity = 3, note = "Part of the same French alternative punk scene." },
+  { to = "ramones", type = "influence", proximity = 4, note = "Their short, catchy punk songs follow the Ramones model." },
 ]

@@ -5,19 +5,25 @@ spotify = "0IF46mUS8NXjgHabxk2MCM"
 begin = "1979"
 origin = "Manhattan"
 
-tags = ["contemporary-r-and-b", "electro-house", "electropop", "pop", "us"]
+tags = ["alternative-r-and-b", "contemporary-r-and-b", "electropop", "neo-soul", "us"]
 
 tops = [
-  "Trick Me",
   "Milkshake",
-  "Milkshake 20 (Alex Wann Remix)",
-  "Caught Out There (Single Radio Edit)",
+  "Caught Out There",
+  "Bossy",
+  "Trick Me",
   "Millionaire",
+  "Acapella",
+  "Good Stuff",
+  "Young, Fresh n' New",
+  "Get Along With You",
+  "Jerk Ribs",
 ]
 
 links = [
-  { to = "missy-elliott", type = "similar" },
-  { to = "fabolous", type = "audience" },
-  { to = "destinys-child", type = "similar" },
-  { to = "jermaine-dupri", type = "audience" },
+  { to = "n-e-r-d", type = "influence", proximity = 4, note = "The Neptunes made her first two albums and she sang on N.E.R.D's debut." },
+  { to = "missy-elliott", type = "similar", proximity = 4, note = "Odd, futuristic R&B with a hip hop edge, the same boldness and humour." },
+  { to = "pharrell-williams", type = "influence", proximity = 4, note = "Pharrell co-wrote and produced her best-known early songs, Milkshake among them." },
+  { to = "santigold", type = "similar", proximity = 3, note = "Genre-hopping pop that mixes R&B, electronic and rock attitude." },
+  { to = "janelle-monae", type = "similar", proximity = 3, note = "Offbeat, theatrical R&B that crosses into electronic and funk." },
 ]

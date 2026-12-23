@@ -3,7 +3,7 @@ name = "Laurent Bardainne"
 mbid = "f7c1e135-6821-4dbb-81ad-f0e83bac5598"
 spotify = "077jd0crcXmExS5nOSDhQw"
 
-tags = []
+tags = ["spiritual-jazz", "jazz", "contemporary-jazz"]
 
 tops = [
   "Oiseau",
@@ -14,8 +14,6 @@ tops = [
 ]
 
 links = [
-  { to = "thomas-de-pourquery", type = "audience" },
-  { to = "oan-kim-and-the-dirty-jazz", type = "audience" },
-  { to = "anne-paceo", type = "audience" },
-  { to = "limousine", type = "audience" },
+  { to = "pharoah-sanders", type = "influence", proximity = 4, note = "The spiritual jazz tenor sound his Tigre d'Eau Douce project builds on." },
+  { to = "kamasi-washington", type = "similar", proximity = 3, note = "Present-day revival of warm, groove-based spiritual jazz." },
 ]

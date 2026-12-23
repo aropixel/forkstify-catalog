@@ -5,7 +5,7 @@ spotify = "3AmWjMXXtBJOmNGpUFSOAl"
 begin = "1977"
 origin = "Leeds"
 
-tags = ["post-punk", "new-wave", "alternative-dance", "art-punk", "uk", "70s"]
+tags = ["post-punk", "dance-punk", "art-punk", "funk-rock", "uk", "70s"]
 
 tops = [
   "Damaged Goods",
@@ -16,8 +16,12 @@ tops = [
 ]
 
 links = [
-  { to = "wire", type = "audience" },
-  { to = "the-fall", type = "similar" },
-  { to = "public-image-limited", type = "audience" },
-  { to = "magazine", type = "audience" },
+  { to = "the-mekons", type = "scene", proximity = 5, note = "Leeds University art-punk scene of the late 70s, with the same Marxist politics." },
+  { to = "delta-5", type = "scene", proximity = 4, note = "Leeds post-punk scene, with angular funk basslines and political lyrics." },
+  { to = "the-pop-group", type = "similar", proximity = 4, note = "Political post-punk fused with funk and dub." },
+  { to = "wire", type = "similar", proximity = 4, note = "Angular, minimal first-wave British post-punk." },
+  { to = "talking-heads", type = "similar", proximity = 3, note = "Nervy funk-inflected new wave of the same years." },
+  { to = "bloc-party", type = "influence", proximity = 4, note = "A leading 2000s post-punk revival band built on Gang of Four's jagged guitars." },
+  { to = "franz-ferdinand", type = "influence", proximity = 4, note = "Openly took the danceable angular-guitar template from Entertainment!." },
+  { to = "red-hot-chili-peppers", type = "influence", proximity = 3, note = "Andy Gill produced their debut, and their punk-funk owes him a lot." },
 ]

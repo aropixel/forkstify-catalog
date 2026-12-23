@@ -6,14 +6,19 @@ begin = "2010"
 end = "2025-11-26"
 origin = "Biarritz"
 
-tags = ["psychedelique", "coldwave", "surf", "fr", "2010s"]
+tags = ["new-wave", "psychedelic-rock", "coldwave", "synth-pop", "fr", "2010s"]
 
 tops = [
   "Sur la planche",
-  "Où va le monde",
-  "Elle ne t'aime pas",
   "Antitaxi",
+  "It's Time to Wake Up (2023)",
+  "Packshot",
+  "Où va le monde",
+  "Sphynx",
   "Si un jour",
+  "Le Blues de Françoise",
+  "Paris 2012",
+  "ELLE NE T'AIME PAS",
 ]
 
 doors = [
@@ -23,7 +28,11 @@ doors = [
 links = [
   { to = "rendez-vous", type = "scene", note = "coldwave française, même décennie" },
   { to = "the-liminanas", type = "similar", note = "psychédélisme hexagonal" },
-  { to = "taxi-girl", type = "influence", note = "la coldwave française des années 80" },
+  { to = "juniore", type = "similar", proximity = 4, note = "French retro surf, yé-yé and new wave pop with a dark edge." },
+  { to = "taxi-girl", type = "influence", proximity = 4, note = "French new wave pioneers whose sound La Femme revives." },
+  { to = "lescop", type = "scene", proximity = 3, note = "French coldwave revival of the early 2010s." },
+  { to = "bagarre", type = "scene", proximity = 3, note = "Paris collective blending new wave and club pop." },
+  { to = "aquaserge", type = "scene", proximity = 3, note = "French psych scene of the same years." },
 ]
 
 description = """

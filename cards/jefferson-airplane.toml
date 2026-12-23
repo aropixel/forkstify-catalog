@@ -6,18 +6,25 @@ begin = "1965"
 end = "1973"
 origin = "San Francisco"
 
-tags = ["psychedelic-rock", "rock", "acid-rock", "folk-rock", "us", "60s"]
+tags = ["psychedelic-rock", "acid-rock", "folk-rock", "us", "60s"]
 
 tops = [
   "White Rabbit",
   "Somebody to Love",
+  "Volunteers",
   "Today",
-  "High Flying Bird",
-  "Somebody to Love (Mono Single Version)",
+  "Comin' Back to Me",
+  "Wooden Ships",
+  "Embryonic Journey",
+  "Plastic Fantastic Lover",
+  "Crown of Creation",
+  "The Ballad of You & Me & Pooneil",
 ]
 
 links = [
-  { to = "the-kinks", type = "similar" },
-  { to = "donovan", type = "audience" },
-  { to = "love", type = "similar" },
+  { to = "grateful-dead", type = "scene", proximity = 5, note = "The other flagship band of the 1960s San Francisco psychedelic scene." },
+  { to = "quicksilver-messenger-service", type = "scene", proximity = 4, note = "San Francisco acid rock of the same era." },
+  { to = "big-brother-and-the-holding-company", type = "scene", proximity = 4, note = "San Francisco psychedelic rock from the Fillmore and Avalon ballroom days." },
+  { to = "country-joe-and-the-fish", type = "scene", proximity = 4, note = "Bay Area psychedelic folk rock of the late 1960s." },
+  { to = "the-doors", type = "similar", proximity = 3, note = "A US psychedelic rock band of 1967 with a dark, hypnotic edge." },
 ]

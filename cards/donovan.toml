@@ -24,7 +24,7 @@ links = [
   { to = "bob-dylan", type = "influence", proximity = 4, note = "Donovan was first hailed as Britain's answer to Dylan." },
   { to = "the-incredible-string-band", type = "similar", proximity = 4, note = "Whimsical, mystical British psychedelic folk of the late 60s." },
   { to = "bert-jansch", type = "influence", proximity = 4, note = "Guitar mentor figure, honoured in the song 'House of Jansch'." },
-  { to = "tyrannosaurus-rex", type = "similar", proximity = 3, note = "Fey, fairy-tale acoustic psychedelia from late-60s London." },
+  { to = "t-rex", type = "similar", proximity = 3, note = "Fey, fairy-tale acoustic psychedelia from late-60s London." },
   { to = "cat-stevens", type = "scene", proximity = 3, note = "Gentle British folk-pop singer-songwriters of the same era." },
   { to = "derroll-adams", type = "influence", proximity = 3, note = "Banjo player and early mentor, honoured in 'Epistle to Derroll'." },
 ]

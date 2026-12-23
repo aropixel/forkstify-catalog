@@ -5,7 +5,7 @@ spotify = "2KIWKzkuz5AX8k5UTk86yH"
 begin = "2012"
 origin = "Liège"
 
-tags = ["noise-rock", "be", "2010s"]
+tags = ["noise-rock", "post-hardcore", "alternative-rock", "be", "2010s"]
 
 tops = [
   "Social Dodger",
@@ -16,8 +16,7 @@ tops = [
 ]
 
 links = [
-  { to = "viagra-boys", type = "audience" },
-  { to = "metz", type = "audience" },
-  { to = "the-bobby-lees", type = "audience" },
-  { to = "mad-foxes", type = "audience" },
+  { to = "sonic-youth", type = "influence", proximity = 3, note = "Dissonant guitar noise and loud-quiet dynamics." },
+  { to = "shellac", type = "similar", proximity = 3, note = "Dry, abrasive, rhythm-heavy noise rock." },
+  { to = "la-jungle", type = "scene", proximity = 3, note = "Noisy Walloon rock band from the same Belgian underground." },
 ]

@@ -4,7 +4,7 @@ mbid = "27d2b5e9-9aed-4e7e-88fb-72dd060a44c3"
 spotify = "1oVjBus2DBRTQmPEb0XhWQ"
 begin = "1983"
 
-tags = ["punk", "fr", "80s"]
+tags = ["punk-rock", "comedy-rock", "ska-punk", "fr", "80s"]
 
 tops = [
   "Louison Bobet For Ever",
@@ -15,8 +15,8 @@ tops = [
 ]
 
 links = [
-  { to = "les-sheriff", type = "audience" },
-  { to = "berurier-noir", type = "similar" },
-  { to = "parabellum", type = "audience" },
-  { to = "les-garcons-bouchers", type = "audience" },
+  { to = "berurier-noir", type = "scene", proximity = 5, note = "Bands at the heart of the 1980s French alternative rock scene that shared stages and audiences." },
+  { to = "les-wampas", type = "scene", proximity = 4, note = "Parisian punk of the same era with the same goofy, festive energy." },
+  { to = "les-garcons-bouchers", type = "scene", proximity = 4, note = "A Boucherie Productions band from the same rock alternatif movement." },
+  { to = "mano-negra", type = "scene", proximity = 3, note = "Came out of the same late-80s Paris alternative scene, mixing punk with ska." },
 ]

@@ -5,19 +5,25 @@ spotify = "5bWRCM3vFGqamlNxSzNj1O"
 begin = "1969"
 origin = "Cherbourg-Octeville"
 
-tags = ["indie-pop", "fr"]
+tags = ["chanson-francaise", "indie-pop", "alternative-folk", "fr"]
 
 tops = [
+  "Ma colère",
+  "Michka Soka",
+  "La Conquête",
+  "Loon-plage",
+  "Tarifa",
+  "Le Jardin d’Eden",
+  "Deep Sea Diver",
   "Si tu disais",
+  "Zoo",
   "Mes péchés s'accumulent",
-  "Dérive urbaine dans la ville cannibale",
-  "La danse des ombres",
-  "L'Origine du monde",
 ]
 
 links = [
-  { to = "arthur-h", type = "audience" },
-  { to = "dominique-a", type = "similar" },
-  { to = "bertrand-belin", type = "audience" },
-  { to = "radio-elvis", type = "audience" },
+  { to = "dominique-a", type = "similar", proximity = 5, note = "He wrote her first songs and shares her spare, melancholic take on French indie chanson." },
+  { to = "holden", type = "similar", proximity = 4, note = "Delicate French indie pop with a dreamy female voice from the same era." },
+  { to = "mendelson", type = "scene", proximity = 3, note = "Part of the same late-1990s French independent chanson wave." },
+  { to = "yann-tiersen", type = "scene", proximity = 3, note = "Collaborator from the same Breton-rooted French indie scene." },
+  { to = "calexico", type = "scene", proximity = 3, note = "Joey Burns and his band played on her records, which brought in their dusty Americana colours." },
 ]

@@ -5,7 +5,7 @@ spotify = "5iU7Lpu5eYf2WoVegI6Thi"
 begin = "1979"
 end = "1983"
 
-tags = ["punk", "fr", "70s"]
+tags = ["art-punk", "no-wave", "punk", "fr", "70s"]
 
 tops = [
   "Kick Your Ass",
@@ -16,8 +16,6 @@ tops = [
 ]
 
 links = [
-  { to = "metal-urbain", type = "audience" },
-  { to = "warum-joe", type = "audience" },
-  { to = "les-olivensteins", type = "audience" },
-  { to = "camera-silens", type = "audience" },
+  { to = "berurier-noir", type = "scene", proximity = 3, note = "Part of the same early-80s Paris alternative punk underground." },
+  { to = "metal-urbain", type = "scene", proximity = 3, note = "Abrasive Paris punk pioneers of the same era." },
 ]

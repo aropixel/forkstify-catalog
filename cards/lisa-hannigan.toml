@@ -5,19 +5,25 @@ spotify = "0z7Yuv7DuDQ5SaVn4VSlLt"
 begin = "1981"
 origin = "Kilcloon"
 
-tags = ["folk", "indie-folk", "pop", "singer-songwriter", "ie"]
+tags = ["indie-folk", "singer-songwriter", "chamber-folk", "contemporary-folk", "ie"]
 
 tops = [
-  "Toxic (feat. Lisa Hannigan)",
-  "The Little Drummer Boy",
-  "Oh! You Pretty Things",
-  "My Little Reason Why",
-  "My Lagan Love",
+  "I Don't Know",
+  "Lille",
+  "Knots",
+  "Passenger",
+  "Fall",
+  "Ora",
+  "Undertow",
+  "Prayer for the Dying",
+  "Splishy Splashy",
+  "What'll I Do",
 ]
 
 links = [
-  { to = "laura-marling", type = "similar" },
-  { to = "damien-rice", type = "similar" },
-  { to = "glen-hansard", type = "similar" },
-  { to = "iron-and-wine", type = "similar" },
+  { to = "laura-marling", type = "similar", proximity = 4, note = "Literate, folk-rooted songwriting with a delicate voice." },
+  { to = "villagers", type = "scene", proximity = 4, note = "Irish chamber-folk from the same Dublin scene and era." },
+  { to = "feist", type = "similar", proximity = 3, note = "Whimsical, warm indie folk-pop sung by a woman." },
+  { to = "this-is-the-kit", type = "similar", proximity = 3, note = "Gentle, banjo- and guitar-led indie folk." },
+  { to = "gemma-hayes", type = "scene", proximity = 3, note = "An Irish singer-songwriter of the same generation." },
 ]

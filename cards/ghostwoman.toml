@@ -3,19 +3,23 @@ name = "GHOSTWOMAN"
 mbid = "3136f4a3-f711-4729-a722-363610056681"
 spotify = "4IEpQR24sUgq6BQw2MdZIy"
 
-tags = ["garage-rock", "psychedelic-rock", "stoner-rock", "ca"]
+tags = ["garage-psych", "neo-psychedelia", "psychedelic-rock", "ca"]
 
 tops = [
-  "The End of a Gun",
+  "Anne, If",
+  "Along",
   "Do You",
   "All the Time",
-  "Along",
-  "Alright Alright",
+  "Dead & Gone",
+  "Highly Unlikely",
+  "Welcome to the Civilized World",
+  "Clockwork",
 ]
 
 links = [
-  { to = "the-brian-jonestown-massacre", type = "similar" },
-  { to = "ty-segall", type = "audience" },
-  { to = "the-mystery-lights", type = "audience" },
-  { to = "goat", type = "audience" },
+  { to = "the-brian-jonestown-massacre", type = "similar", proximity = 4, note = "Hazy, droning retro psych rock in the same vein." },
+  { to = "night-beats", type = "similar", proximity = 4, note = "Reverb-soaked garage psych with a 1960s feel." },
+  { to = "ty-segall", type = "similar", proximity = 3, note = "Fuzzy, lo-fi garage psychedelia." },
+  { to = "the-black-angels", type = "similar", proximity = 3, note = "Dark, hypnotic neo-psychedelic rock." },
+  { to = "allah-las", type = "similar", proximity = 3, note = "Laid-back, jangly retro psych." },
 ]

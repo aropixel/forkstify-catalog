@@ -5,7 +5,7 @@ spotify = "01x541cuqfktQA8WYDrdn3"
 begin = "1953"
 origin = "Ostrava"
 
-tags = ["folk", "cz"]
+tags = ["singer-songwriter", "folk", "contemporary-folk", "cz"]
 
 tops = [
   "Tři čuníci",
@@ -16,9 +16,9 @@ tops = [
 ]
 
 links = [
-  { to = "wabi-danek", type = "audience" },
-  { to = "karel-kryl", type = "audience" },
-  { to = "lucie", type = "audience" },
-  { to = "waldemar-matuska", type = "audience" },
-  { to = "olympic", type = "audience" },
+  { to = "karel-kryl", type = "scene", proximity = 4, note = "A leading Czech protest singer-songwriter with a guitar." },
+  { to = "vladimir-vysotsky", type = "influence", proximity = 4, note = "Nohavica translated and sang his songs, and his guitar poetry is close." },
+  { to = "bulat-okudzhava", type = "influence", proximity = 4, note = "Russian bard tradition Nohavica openly follows." },
+  { to = "karel-plihal", type = "scene", proximity = 4, note = "A fellow Czech guitar songwriter, witty and poetic." },
+  { to = "jaroslav-hutka", type = "scene", proximity = 3, note = "Czech folk songwriter from the same underground generation." },
 ]

@@ -5,19 +5,26 @@ spotify = "2qk9voo8llSGYcZ6xrBzKx"
 begin = "1999"
 origin = "Nashville"
 
-tags = ["alternative-rock", "indie-rock", "southern-rock", "garage-rock", "us", "90s"]
+tags = ["alternative-rock", "garage-rock-revival", "southern-rock", "arena-rock", "us", "90s"]
 
 tops = [
   "Sex on Fire",
   "Use Somebody",
-  "Find Me",
+  "Molly's Chambers",
+  "Notion",
+  "Revelry",
   "Closer",
-  "Wait for Me",
+  "Pyro",
+  "Radioactive",
+  "Fans",
+  "Supersoaker",
 ]
 
 links = [
-  { to = "the-black-keys", type = "similar" },
-  { to = "blur", type = "similar" },
-  { to = "nada-surf", type = "similar" },
-  { to = "weezer", type = "similar" },
+  { to = "the-strokes", type = "scene", proximity = 4, note = "Leading garage rock revival bands of the early 2000s." },
+  { to = "the-black-keys", type = "similar", proximity = 4, note = "Bluesy, southern-tinged American rock revival." },
+  { to = "the-killers", type = "similar", proximity = 4, note = "2000s American rock that grew into stadium anthems." },
+  { to = "band-of-horses", type = "similar", proximity = 3, note = "Reverb-heavy southern indie rock." },
+  { to = "my-morning-jacket", type = "similar", proximity = 3, note = "Southern rock roots played with a big, echoing sound." },
+  { to = "creedence-clearwater-revival", type = "influence", proximity = 3, note = "Swampy southern rock in their early sound." },
 ]

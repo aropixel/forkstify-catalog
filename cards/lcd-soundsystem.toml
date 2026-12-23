@@ -5,19 +5,25 @@ spotify = "066X20Nz7iquqkkCW6Jxy6"
 begin = "2001"
 origin = "New York"
 
-tags = ["dance-punk", "electronic", "alternative-dance", "new-wave", "us", "2000s"]
+tags = ["dance-punk", "alternative-dance", "indietronica", "post-punk-revival", "us", "2000s"]
 
 tops = [
-  "New York, I Love You but You're Bringing Me Down",
-  "Dance Yrself Clean",
-  "Dancer",
   "All My Friends",
-  "oh baby",
+  "Losing My Edge",
+  "Daft Punk Is Playing at My House",
+  "Someone Great",
+  "Dance Yrself Clean",
+  "New York, I Love You But You're Bringing Me Down",
+  "North American Scum",
+  "I Can Change",
+  "Home",
+  "Oh Baby",
 ]
 
 links = [
-  { to = "the-rapture", type = "similar" },
-  { to = "hot-chip", type = "similar" },
-  { to = "metronomy", type = "audience" },
-  { to = "the-knife", type = "similar" },
+  { to = "the-rapture", type = "scene", proximity = 5, note = "New York DFA dance-punk of the early 2000s, produced by James Murphy." },
+  { to = "the-juan-maclean", type = "scene", proximity = 4, note = "DFA label mates making long, disco-punk electronic tracks." },
+  { to = "hot-chip", type = "similar", proximity = 4, note = "Witty, emotional indie dance music; Murphy and Hot Chip's Alexis Taylor have collaborated." },
+  { to = "talking-heads", type = "influence", proximity = 4, note = "Nervy art-funk grooves and Byrne-like delivery shape the band's sound." },
+  { to = "david-bowie", type = "influence", proximity = 4, note = "Berlin-era Bowie is all over their songwriting; Murphy played on Blackstar." },
 ]

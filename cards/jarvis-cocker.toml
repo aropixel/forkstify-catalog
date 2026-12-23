@@ -5,20 +5,26 @@ spotify = "13W7XLRXdWeLmIu9vacE1w"
 begin = "1963"
 origin = "Sheffield"
 
-tags = ["britpop", "uk"]
+tags = ["art-pop", "alternative-rock", "chamber-pop", "indie-rock", "uk"]
 
 tops = [
-  "The Tearjerker Returns",
-  "Aline",
-  "Magic Works",
-  "Do the Hippogriff",
-  "Fantastic Mr. Fox AKA Petey's Song",
+  "Running the World",
+  "Don’t Let Him Waste Your Time",
+  "Black Magic",
+  "Fat Children",
+  "“Further Complications.”",
+  "Angela",
+  "Tearjerker",
+  "Room 29",
+  "Straight to the Morning",
+  "Theme From ‘Likely Stories’",
 ]
 
 links = [
   { to = "pulp", type = "member" },
-  { to = "eels", type = "similar" },
-  { to = "the-divine-comedy", type = "similar" },
-  { to = "nouvelle-vague", type = "audience" },
-  { to = "nick-cave-and-the-bad-seeds", type = "audience" },
+  { to = "scott-walker", type = "influence", proximity = 4, note = "Baroque, crooned art pop Cocker has long championed." },
+  { to = "richard-hawley", type = "scene", proximity = 4, note = "Sheffield crooner, a former Pulp guitarist, from the same scene." },
+  { to = "serge-gainsbourg", type = "influence", proximity = 4, note = "Wry, louche spoken-sung songs about sex." },
+  { to = "the-divine-comedy", type = "similar", proximity = 4, note = "Witty, literate British chamber pop." },
+  { to = "leonard-cohen", type = "influence", proximity = 3, note = "Deadpan, literary songwriting Cocker admires." },
 ]

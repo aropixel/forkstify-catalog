@@ -5,17 +5,25 @@ spotify = "75mafsNqNE1WSEVxIKuY5C"
 begin = "2009"
 origin = "Bristol"
 
-tags = ["post-punk", "art-punk", "art-rock", "post-hardcore", "uk", "2000s"]
+tags = ["post-punk", "punk-rock", "post-punk-revival", "noise-rock", "uk", "2000s"]
 
 tops = [
-  "The God of Lying (feat. IDLES)",
-  "Dancer",
-  "Never Fight A Man With A Perm",
-  "Gift Horse",
-  "The Beachland Ballroom",
+  "Danny Nedelko",
+  "Never Fight a Man With a Perm",
+  "Mother",
+  "Colossus",
+  "Samaritans",
+  "Grace",
+  "Model Village",
+  "Mr. Motivator",
+  "Car Crash",
+  "Well Done",
 ]
 
 links = [
-  { to = "fontaines-d-c", type = "similar" },
-  { to = "sleaford-mods", type = "similar" },
+  { to = "fontaines-d-c", type = "similar", proximity = 5, note = "Leading band of the same late-2010s post-punk revival." },
+  { to = "shame", type = "scene", proximity = 4, note = "Abrasive British post-punk band of the same generation." },
+  { to = "sleaford-mods", type = "similar", proximity = 4, note = "Angry, political British class commentary with a punk spirit." },
+  { to = "viagra-boys", type = "similar", proximity = 4, note = "Rowdy, ironic post-punk that pulls in the same audience." },
+  { to = "the-fall", type = "influence", proximity = 3, note = "Their wiry, confrontational post-punk feeds into IDLES' sound." },
 ]

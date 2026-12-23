@@ -5,19 +5,25 @@ spotify = "0baGqHSXVphCsotxWDv7NX"
 begin = "1987"
 end = "2001"
 
-tags = ["punk", "worldbeat", "fr", "80s"]
+tags = ["musette", "folk-punk", "worldbeat", "chanson-francaise", "fr", "80s"]
 
 tops = [
   "Voilà l'été",
-  "Sous le soleil de Bodega",
   "Zobi la mouche",
+  "Face à la mer",
   "C'est pas la mer à boire",
-  "L'homme des marais",
+  "Sous le soleil de bodega",
+  "L'Homme des marais",
+  "Hou ! Mamma mia…",
+  "Famille heureuse",
+  "Après la pluie",
+  "Mambo Show",
 ]
 
 links = [
-  { to = "mano-negra", type = "similar" },
-  { to = "les-rita-mitsouko", type = "audience" },
-  { to = "sanseverino", type = "audience" },
-  { to = "dionysos", type = "audience" },
+  { to = "mano-negra", type = "scene", proximity = 5, note = "Late-1980s Paris rock alternatif bands mixing punk and world music." },
+  { to = "les-garcons-bouchers", type = "scene", proximity = 4, note = "Accordion-driven punk musette from the same alternative scene." },
+  { to = "the-pogues", type = "similar", proximity = 4, note = "Punk energy on top of traditional acoustic folk." },
+  { to = "pigalle", type = "scene", proximity = 4, note = "Realist chanson played with punk attitude in the same era." },
+  { to = "gipsy-kings", type = "similar", proximity = 3, note = "Flamenco-rumba guitars and Mediterranean party feel." },
 ]

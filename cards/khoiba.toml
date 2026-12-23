@@ -5,7 +5,7 @@ spotify = "5iQLIGJ8CIJZHs2Y1rcprB"
 begin = "2002"
 origin = "Prague"
 
-tags = ["downtempo", "electronic", "cz", "2000s"]
+tags = ["trip-hop", "electronic", "cz", "2000s"]
 
 tops = [
   "Make No Silence",
@@ -16,9 +16,7 @@ tops = [
 ]
 
 links = [
-  { to = "doz1jee", type = "audience" },
-  { to = "ancient-astronauts", type = "audience" },
-  { to = "cyesm", type = "audience" },
-  { to = "doctor-noodle", type = "audience" },
-  { to = "berry-weight", type = "audience" },
+  { to = "portishead", type = "influence", proximity = 3, note = "The Bristol trip hop the Prague band grew from: slow beats and a haunting female voice." },
+  { to = "morcheeba", type = "similar", proximity = 3, note = "Mellow trip hop led by a female singer." },
+  { to = "the-ecstasy-of-saint-theresa", type = "scene", proximity = 3, note = "Czech electronic music of the same years, dreamy and sung in English." },
 ]

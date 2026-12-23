@@ -5,19 +5,24 @@ spotify = "5TEGxYftTkeKmLXkZjHNUE"
 begin = "1980"
 origin = "Reims"
 
-tags = ["jazz", "fr"]
+tags = ["synth-pop", "electropop", "art-pop", "dark-wave", "fr"]
 
 tops = [
-  "Mutate",
-  "Look at Them",
-  "Au Revoir",
-  "Falling Hearts",
   "A War Is Coming",
+  "Look at Them",
+  "Be Sensational",
+  "Back to Summer",
+  "Radiate",
+  "Mutate",
+  "Both Sides",
+  "Falling Hearts",
+  "Suddenly",
+  "Hey Boy",
 ]
 
 links = [
-  { to = "the-d", type = "audience" },
-  { to = "keren-ann", type = "audience" },
-  { to = "h-burns", type = "audience" },
-  { to = "camille", type = "audience" },
+  { to = "flora-fishbach", type = "scene", proximity = 4, note = "French singer of dark, dramatic 1980s-tinged synth-pop from the same years." },
+  { to = "austra", type = "similar", proximity = 4, note = "Dark, intense synth-pop carried by a strong trained voice." },
+  { to = "christine-and-the-queens", type = "scene", proximity = 3, note = "French electropop of the 2010s that also sings in English." },
+  { to = "zola-jesus", type = "similar", proximity = 3, note = "Powerful vocals over cold, dark electronic pop." },
 ]

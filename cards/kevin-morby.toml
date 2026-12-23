@@ -5,19 +5,25 @@ spotify = "6fxk3UXHTFYET8qCT9WlBF"
 begin = "1988"
 origin = "Lubbock"
 
-tags = ["folk-rock", "indie-folk", "singer-songwriter", "us"]
+tags = ["indie-folk", "indie-rock", "singer-songwriter", "folk-rock", "us"]
 
 tops = [
+  "Harlem River",
+  "Dorothy",
+  "I Have Been to the Mountain",
+  "City Music",
   "Beautiful Strangers",
-  "100,000",
-  "Javelin",
-  "The Dark Don’t Hide It",
-  "Badlands",
+  "Parade",
+  "No Halo",
+  "Oh My God",
+  "This Is a Photograph",
+  "Miles, Miles, Miles",
 ]
 
 links = [
-  { to = "bill-callahan", type = "similar" },
-  { to = "jose-gonzalez", type = "similar" },
-  { to = "beirut", type = "similar" },
-  { to = "bob-dylan", type = "influence", proximity = 3, note = "Wandering folk-rock songwriting with a laconic, storytelling vocal delivery." },
+  { to = "kurt-vile", type = "similar", proximity = 4, note = "Laid-back, rambling guitar songs in the same indie-rock lineage." },
+  { to = "cass-mccombs", type = "similar", proximity = 4, note = "Wandering, literary American songwriting in a folk-rock mould." },
+  { to = "bob-dylan", type = "influence", proximity = 4, note = "His phrasing and imagery come straight from Dylan." },
+  { to = "lou-reed", type = "influence", proximity = 3, note = "City Music shows the Velvet Underground and Reed influence clearly." },
+  { to = "angel-olsen", type = "similar", proximity = 3, note = "Contemporary indie folk-rock with country and classic-rock roots." },
 ]

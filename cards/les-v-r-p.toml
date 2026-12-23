@@ -6,4 +6,12 @@ begin = "1988"
 end = "1993"
 origin = "Paris"
 
-tags = ["fr", "80s"]
+tags = ["chanson-francaise", "folk-punk", "fr", "80s"]
+
+links = [
+  { to = "les-negresses-vertes", type = "scene", proximity = 4, note = "Acoustic, street-style chanson from the Paris alternative scene of the late 1980s." },
+  { to = "pigalle", type = "scene", proximity = 4, note = "Same new realist chanson movement within French alternative rock." },
+  { to = "les-garcons-bouchers", type = "scene", proximity = 3, note = "Accordion-driven alternative chanson of the same years." },
+  { to = "tetes-raides", type = "similar", proximity = 3, note = "Theatrical acoustic chanson with a punk edge." },
+  { to = "les-ogres-de-barback", type = "influence", proximity = 3, note = "A later band in the same acoustic chanson tradition." },
+]

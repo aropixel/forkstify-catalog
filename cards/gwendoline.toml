@@ -5,19 +5,22 @@ spotify = "0KeEMBn34d4rKeACHxK9AF"
 begin = "2017"
 origin = "Rennes"
 
-tags = ["coldwave", "new-wave", "post-punk", "synthwave", "fr", "2010s"]
+tags = ["coldwave", "post-punk", "minimal-synth", "fr", "2010s"]
 
 tops = [
-  "Audi rtt",
-  "Rock 2000",
+  "Audi RTT",
   "Chevalier Ricard",
-  "Chèques Vacances",
-  "Clubs",
+  "Voldebière",
+  "Start-up nationale",
+  "Chèques vacances",
+  "Du lundi au vendredi",
+  "Saint-Valentin",
+  "Au festival",
+  "Loin de moi",
 ]
 
 links = [
-  { to = "astereotypie", type = "audience" },
-  { to = "la-femme", type = "similar" },
-  { to = "ventre-de-biche", type = "audience" },
-  { to = "flora-fishbach", type = "audience" },
+  { to = "joy-division", type = "influence", proximity = 4, note = "Their bleak, drum-machine post-punk owes a lot to Joy Division." },
+  { to = "frustration", type = "similar", proximity = 3, note = "Contemporary French coldwave and post-punk." },
+  { to = "kas-product", type = "influence", proximity = 3, note = "Pioneers of French minimal synth and coldwave." },
 ]

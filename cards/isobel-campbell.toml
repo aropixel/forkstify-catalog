@@ -5,19 +5,25 @@ spotify = "55dlp5I9jyc4UjzlrcKMnq"
 begin = "1976"
 origin = "Glasgow"
 
-tags = ["indie-pop", "pop", "uk"]
+tags = ["chamber-pop", "alternative-folk", "baroque-pop", "indie-folk", "uk"]
 
 tops = [
-  "Come Undone",
+  "Ramblin' Man",
+  "Honey Child What Can I Do?",
+  "Ballad of the Broken Seas",
   "Come on Over (Turn Me On)",
-  "Something to Believe",
-  "Snake Song",
+  "Who Built the Road",
+  "Time Is Just the Same",
+  "Black Mountain",
   "Deus Ibi Est",
+  "Revolver",
+  "Hawk",
 ]
 
 links = [
-  { to = "cat-power", type = "audience" },
-  { to = "tom-waits", type = "audience" },
-  { to = "nick-cave-and-the-bad-seeds", type = "audience" },
-  { to = "tindersticks", type = "audience" },
+  { to = "nancy-sinatra-and-lee-hazlewood", type = "influence", proximity = 4, note = "Her duets with Mark Lanegan follow their beauty-and-the-beast duet model." },
+  { to = "hope-sandoval-and-the-warm-inventions", type = "similar", proximity = 4, note = "Breathy, dreamy female vocals over slow folk-pop." },
+  { to = "vashti-bunyan", type = "influence", proximity = 3, note = "Fragile British folk singing that runs through her solo work." },
+  { to = "camera-obscura", type = "scene", proximity = 3, note = "Glasgow chamber pop from the same scene." },
+  { to = "mazzy-star", type = "similar", proximity = 3, note = "Hushed, smoky vocals over languid Americana." },
 ]

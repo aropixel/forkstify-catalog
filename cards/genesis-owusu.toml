@@ -5,19 +5,26 @@ spotify = "1HvH97rzvCH6lfnLlgyfke"
 begin = "1998"
 origin = "Ghana"
 
-tags = ["hip-hop", "alternative-hip-hop", "alternative-r-and-b", "funk", "au"]
+tags = ["alternative-hip-hop", "funk", "post-punk", "alternative-r-and-b", "au"]
 
 tops = [
-  "STAMPEDE",
-  "LIFE KEEPS GOING",
-  "HELLSTAR",
-  "THE WORLDWIDE SCOURGE",
-  "Stay Blessed",
+  "Gold Chains",
+  "Don’t Need You",
+  "The Other Black Dog",
+  "Leaving The Light",
+  "Smiling With No Teeth",
+  "Waitin’ on Ya",
+  "Drown",
+  "Same Thing",
+  "Tied Up!",
+  "Centrefold",
 ]
 
 links = [
-  { to = "lava-la-rue", type = "audience" },
-  { to = "sudan-archives", type = "audience" },
-  { to = "mykki-blanco", type = "audience" },
-  { to = "deki-alem", type = "audience" },
+  { to = "childish-gambino", type = "similar", proximity = 4, note = "Genre-shifting mix of rap, funk and falsetto soul." },
+  { to = "prince", type = "influence", proximity = 4, note = "His funk and falsetto are all over Smiling with No Teeth." },
+  { to = "outkast", type = "influence", proximity = 4, note = "Eccentric, funk-heavy rap with a pop sense." },
+  { to = "danny-brown", type = "similar", proximity = 3, note = "Wild-voiced rap over post-punk and odd beats." },
+  { to = "talking-heads", type = "influence", proximity = 3, note = "Nervy post-punk funk that echoes through STRUGGLER." },
+  { to = "tkay-maidza", type = "scene", proximity = 3, note = "African-born Australian artist blending rap, pop and dance in the same years." },
 ]

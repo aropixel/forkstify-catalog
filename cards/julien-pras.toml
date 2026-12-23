@@ -3,7 +3,7 @@ name = "Julien Pras"
 mbid = "0b276c2d-dedc-4708-a100-5cdec521d19c"
 spotify = "7jOPQWFfOTcUFwDb7P7c9R"
 
-tags = ["fr"]
+tags = ["indie-folk", "singer-songwriter", "folk-pop", "fr"]
 
 tops = [
   "Tell Me I'm Wrong",
@@ -14,8 +14,7 @@ tops = [
 ]
 
 links = [
-  { to = "other-lives", type = "audience" },
-  { to = "elias-dris", type = "audience" },
-  { to = "loney-dear", type = "audience" },
-  { to = "h-burns", type = "audience" },
+  { to = "elliott-smith", type = "influence", proximity = 4, note = "Hushed, intricate guitar songwriting with close double-tracked vocals." },
+  { to = "nick-drake", type = "influence", proximity = 3, note = "Delicate fingerpicked folk with a melancholy mood." },
+  { to = "syd-matters", type = "scene", proximity = 3, note = "A French indie folk sung in English, from the same 2000s generation." },
 ]

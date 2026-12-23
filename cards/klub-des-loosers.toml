@@ -5,19 +5,25 @@ spotify = "37XJyLeYnt66QW3QoE518q"
 begin = "2000"
 origin = "Versailles"
 
-tags = ["hip-hop", "fr", "2000s"]
+tags = ["abstract-hip-hop", "underground-hip-hop", "hip-hop", "instrumental-hip-hop", "fr", "2000s"]
 
 tops = [
-  "Volutes",
-  "Destin d'hymen",
-  "Vieille branche",
-  "De l'amour à la haine",
   "Baise les gens",
+  "Sous le signe du V",
+  "Poussière d'enfants",
+  "L'Hymne",
+  "Le Parapluie",
+  "La Fin de l’espèce",
+  "Non‐père",
+  "Volutes",
+  "Depuis que j'étais enfant",
+  "Le chat",
 ]
 
 links = [
-  { to = "le-klub-des-7", type = "audience" },
-  { to = "soklak", type = "audience" },
-  { to = "lucio-bukowski", type = "audience" },
-  { to = "roce", type = "audience" },
+  { to = "ttc", type = "scene", proximity = 4, note = "Leading French alternative rap of the 2000s, from the same left-field Paris-area scene." },
+  { to = "la-caution", type = "scene", proximity = 4, note = "Abstract, wordplay-heavy French underground rap of the same years." },
+  { to = "virus", type = "similar", proximity = 4, note = "Dark, misanthropic French rap with dense, literary writing." },
+  { to = "orelsan", type = "influence", proximity = 3, note = "Has named Fuzati's self-mocking, loser persona as an influence." },
+  { to = "svinkels", type = "scene", proximity = 3, note = "Sarcastic, off-the-wall French rap from the same alternative scene." },
 ]

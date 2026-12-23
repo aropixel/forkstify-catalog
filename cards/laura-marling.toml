@@ -5,19 +5,26 @@ spotify = "7B2edU3Q7btJoNsoHCNohM"
 begin = "1990"
 origin = "Eversley"
 
-tags = ["folk", "indie-folk", "folk-rock", "rock", "uk"]
+tags = ["indie-folk", "contemporary-folk", "singer-songwriter", "british-folk-rock", "uk"]
 
 tops = [
-  "What He Wrote",
   "Ghosts",
-  "Your Only Doll (Dora)",
-  "How Can I",
-  "Curse of the Contemporary",
+  "Rambling Man",
+  "Devil’s Spoke",
+  "Sophia",
+  "Master Hunter",
+  "Goodbye England (Covered in Snow)",
+  "What He Wrote",
+  "Night Terror",
+  "New Romantic",
+  "Short Movie",
 ]
 
 links = [
-  { to = "jose-gonzalez", type = "similar" },
-  { to = "iron-and-wine", type = "similar" },
-  { to = "lisa-hannigan", type = "similar" },
-  { to = "angus-and-julia-stone", type = "similar" },
+  { to = "joni-mitchell", type = "influence", proximity = 5, note = "Her open tunings and confessional writing are the clearest model for Marling." },
+  { to = "johnny-flynn", type = "scene", proximity = 4, note = "Part of the same late-2000s London nu-folk scene." },
+  { to = "marika-hackman", type = "similar", proximity = 4, note = "English singer-songwriter with an intimate, guitar-led folk style." },
+  { to = "bert-jansch", type = "influence", proximity = 4, note = "British folk fingerpicking that shaped her guitar playing." },
+  { to = "nick-drake", type = "influence", proximity = 3, note = "Hushed English pastoral folk in the same lineage." },
+  { to = "sandy-denny", type = "influence", proximity = 3, note = "Female voice of British folk that she is often compared to." },
 ]

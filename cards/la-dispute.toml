@@ -5,12 +5,25 @@ spotify = "7lQKE6HaKQcCsgLRMhsh5W"
 begin = "2004"
 origin = "Grand Rapids"
 
-tags = ["post-hardcore", "spoken-word", "emo", "screamo", "us", "2000s"]
+tags = ["post-hardcore", "emo", "screamo", "spoken-word", "us", "2000s"]
 
 tops = [
-  "Andria",
-  "I Shaved My Head",
+  "King Park",
+  "Such Small Hands",
   "Said the King to the River",
-  "Damaged Goods",
   "New Storms for Older Lovers",
+  "The Most Beautiful Bitter Fruit",
+  "First Reactions After Falling Through the Ice",
+  "Woman (in mirror)",
+  "St. Paul Missionary Baptist Church Blues",
+  "Fulton Street I",
+  "Andria",
+]
+
+links = [
+  { to = "touche-amore", type = "similar", proximity = 5, note = "Core band of 'The Wave', the same cathartic post-hardcore." },
+  { to = "pianos-become-the-teeth", type = "similar", proximity = 5, note = "Wave band with the same emotional, screamed post-hardcore." },
+  { to = "defeater", type = "scene", proximity = 4, note = "Narrative melodic hardcore from 'The Wave'." },
+  { to = "mewithoutyou", type = "similar", proximity = 4, note = "Literary, half-spoken vocals over post-hardcore." },
+  { to = "thursday", type = "influence", proximity = 3, note = "Earlier, dramatic post-hardcore that shaped the band's sound." },
 ]

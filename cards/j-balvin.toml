@@ -5,18 +5,26 @@ spotify = "4veAf5hFxUDeWaeyjfOVT5"
 begin = "1985"
 origin = "Medellín"
 
-tags = ["reggaeton", "hip-hop", "latin", "latin-pop", "co"]
+tags = ["reggaeton", "latin-pop", "trap-latino", "co"]
 
 tops = [
-  "Say My Name",
-  "Loco Contigo",
-  "Azul",
-  "LA CANCIÓN",
-  "I Like It",
+  "Mi gente",
+  "Ginza",
+  "Ay vamos",
+  "6 AM",
+  "Machika",
+  "Bobo",
+  "Ambiente",
+  "Tranquila",
+  "Blanco",
+  "Rojo",
 ]
 
 links = [
-  { to = "ozuna", type = "similar" },
-  { to = "daddy-yankee", type = "audience" },
-  { to = "farruko", type = "audience" },
+  { to = "maluma", type = "scene", proximity = 5, note = "A fellow Medellín reggaeton star of the same generation." },
+  { to = "karol-g", type = "scene", proximity = 4, note = "Another Medellín artist from the same urban Colombian wave." },
+  { to = "bad-bunny", type = "similar", proximity = 4, note = "Leading figure of the same global reggaeton and Latin trap boom, and a frequent collaborator." },
+  { to = "ozuna", type = "similar", proximity = 4, note = "Melodic reggaeton of the same era." },
+  { to = "nicky-jam", type = "similar", proximity = 4, note = "Romantic reggaeton peer with many shared hits." },
+  { to = "daddy-yankee", type = "influence", proximity = 4, note = "The reggaeton pioneer whose sound J Balvin built on." },
 ]

@@ -5,19 +5,25 @@ spotify = "3AA28KZvwAUcZuOKwyblJQ"
 begin = "1999"
 origin = "Essex"
 
-tags = ["electronic", "alternative-rock", "trip-hop", "hip-hop", "uk", "90s"]
+tags = ["alternative-hip-hop", "trip-hop", "alternative-rock", "electronic", "uk", "90s"]
 
 tops = [
   "Feel Good Inc.",
   "Clint Eastwood",
+  "DARE",
   "On Melancholy Hill",
-  "DARE (feat. Shaun Ryder & Roses Gabor)",
+  "19-2000",
+  "Dirty Harry",
+  "Kids With Guns",
+  "Stylo",
+  "Tomorrow Comes Today",
   "Rhinestone Eyes",
 ]
 
 links = [
-  { to = "the-strokes", type = "audience" },
-  { to = "tame-impala", type = "similar" },
-  { to = "arctic-monkeys", type = "similar" },
-  { to = "phoenix", type = "similar" },
+  { to = "deltron-3030", type = "similar", proximity = 4, note = "Sci-fi concept hip hop from the same circle as Gorillaz's first album: Del the Funky Homosapien and Dan the Automator." },
+  { to = "beck", type = "similar", proximity = 4, note = "Genre-hopping mix of hip hop, rock and electronics." },
+  { to = "massive-attack", type = "similar", proximity = 3, note = "Moody British trip hop that relies on guest vocalists." },
+  { to = "de-la-soul", type = "similar", proximity = 3, note = "Playful alternative hip hop, and frequent Gorillaz guests." },
+  { to = "damon-albarn", type = "similar", proximity = 3, note = "Albarn's solo records share Gorillaz's melancholy melodies." },
 ]

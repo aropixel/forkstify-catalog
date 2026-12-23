@@ -5,7 +5,7 @@ spotify = "7gUAB3cvO42nbKY0mulGVU"
 begin = "1986"
 end = "1997"
 
-tags = ["punk", "fr", "80s"]
+tags = ["punk-rock", "alternative-rock", "chanson-francaise", "fr", "80s"]
 
 tops = [
   "La Lambada On N'Aime Pas Ca",
@@ -16,8 +16,8 @@ tops = [
 ]
 
 links = [
-  { to = "parabellum", type = "audience" },
-  { to = "les-sheriff", type = "audience" },
-  { to = "ludwig-von-88", type = "similar" },
-  { to = "berurier-noir", type = "similar" },
+  { to = "berurier-noir", type = "scene", proximity = 4, note = "Another key band of the late-80s French alternative rock movement." },
+  { to = "les-negresses-vertes", type = "scene", proximity = 4, note = "Same era, same mix of punk energy with accordion and street chanson." },
+  { to = "mano-negra", type = "scene", proximity = 4, note = "Same 80s Paris alternative scene with festive punk energy." },
+  { to = "les-wampas", type = "scene", proximity = 3, note = "Fellow French alternative punk band from the same years." },
 ]

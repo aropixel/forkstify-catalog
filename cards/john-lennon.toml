@@ -6,20 +6,27 @@ begin = "1940"
 end = "1980"
 origin = "Liverpool"
 
-tags = ["rock", "pop", "experimental", "singer-songwriter", "uk"]
+tags = ["rock", "pop-rock", "singer-songwriter", "art-rock", "uk"]
 
 tops = [
   "Imagine",
-  "Beautiful Boy (Darling Boy)",
   "Jealous Guy",
+  "Instant Karma!",
+  "Working Class Hero",
+  "Mother",
+  "(Just Like) Starting Over",
   "Woman",
-  "Instant Karma! (We All Shine On)",
+  "Happy Xmas (War Is Over)",
+  "Watching the Wheels",
+  "Give Peace a Chance",
 ]
 
 links = [
   { to = "the-beatles", type = "member", note = "membre (1960–1969)" },
-  { to = "paul-mccartney", type = "similar" },
-  { to = "bob-dylan", type = "similar" },
-  { to = "the-beach-boys", type = "similar" },
-  { to = "the-kinks", type = "similar" },
+  { to = "paul-mccartney", type = "similar", proximity = 5, note = "His Beatles writing partner, with a parallel solo career." },
+  { to = "george-harrison", type = "similar", proximity = 4, note = "Fellow ex-Beatle whose early-70s solo records share the same producer and spirit." },
+  { to = "harry-nilsson", type = "similar", proximity = 4, note = "Close friend and collaborator; melodic, confessional singer-songwriter rock." },
+  { to = "bob-dylan", type = "influence", proximity = 4, note = "Pushed Lennon toward personal and political songwriting." },
+  { to = "chuck-berry", type = "influence", proximity = 4, note = "Rock'n'roll root Lennon covered all his life, all the way to the Rock 'n' Roll album." },
+  { to = "elvis-presley", type = "influence", proximity = 3, note = "The idol who made Lennon want to play rock'n'roll." },
 ]

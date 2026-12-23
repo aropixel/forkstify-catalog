@@ -5,7 +5,7 @@ begin = "1981"
 end = "1983"
 origin = "Prague"
 
-tags = ["cz", "80s"]
+tags = ["punk-rock", "new-wave", "cz", "80s"]
 
 tops = [
   "Ryba Badys",
@@ -13,9 +13,7 @@ tops = [
 
 links = [
   { to = "hudba-praha", type = "family", note = "Michal Ambrož's band before Hudba Praha" },
-  { to = "michal-pavlicek", type = "audience" },
-  { to = "kasparek-v-rohliku", type = "audience" },
-  { to = "mnaga-a-zdorp", type = "audience" },
-  { to = "karel-plihal", type = "audience" },
-  { to = "ticha-dohoda", type = "audience" },
+  { to = "visaci-zamek", type = "scene", proximity = 4, note = "A fellow pioneer of Czechoslovak punk in the early 1980s." },
+  { to = "prazsky-vyber", type = "scene", proximity = 3, note = "A Prague new wave band that the communist authorities also banned in the early 1980s." },
+  { to = "garaz", type = "scene", proximity = 3, note = "Part of the same Prague underground and alternative rock circles." },
 ]

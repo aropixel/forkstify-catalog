@@ -5,19 +5,27 @@ spotify = "2FS22haX3FYbyOsUAkuYqZ"
 begin = "1985"
 origin = "Buenos Aires"
 
-tags = ["latin", "ska", "latin-rock", "ar", "80s"]
+tags = ["ska", "latin-rock", "reggae", "ska-punk", "ar", "80s"]
 
 tops = [
-  "Matador",
-  "Mal Bicho",
-  "Vasos Vacíos",
-  "Siguiendo La Luna",
-  "Calaveras y Diablitos",
+  "Mal bicho",
+  "Vasos vacíos",
+  "El satánico Dr. Cadillac",
+  "Siguiendo la Luna",
+  "Carmela",
+  "Manuel Santillán, el león (Reggae)",
+  "Yo no me sentaría en tu mesa",
+  "Demasiada presión",
+  "Calaveras y diablitos",
+  "Padre nuestro",
 ]
 
 links = [
-  { to = "los-autenticos-decadentes", type = "audience" },
-  { to = "soda-stereo", type = "audience" },
-  { to = "illya-kuryaki-and-the-valderramas", type = "audience" },
-  { to = "los-enanitos-verdes", type = "audience" },
+  { to = "maldita-vecindad-y-los-hijos-del-quinto-patio", type = "similar", proximity = 5, note = "Ska-driven Latin rock that mixes in local styles." },
+  { to = "los-autenticos-decadentes", type = "scene", proximity = 4, note = "A festive Buenos Aires band from the 80s ska and rock scene." },
+  { to = "los-pericos", type = "scene", proximity = 4, note = "Argentine reggae and ska from the same era." },
+  { to = "mano-negra", type = "similar", proximity = 4, note = "Multilingual punk-ska-Latin mestizo rock." },
+  { to = "the-clash", type = "influence", proximity = 4, note = "Their punk-reggae blend shaped LFC, who covered them." },
+  { to = "cafe-tacvba", type = "similar", proximity = 3, note = "Rock en español that folds Latin American traditions into rock." },
+  { to = "desorden-publico", type = "similar", proximity = 3, note = "Latin American ska with political bite." },
 ]

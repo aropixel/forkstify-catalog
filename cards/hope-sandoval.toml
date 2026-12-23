@@ -5,14 +5,26 @@ spotify = "7zS53Xa6sVgfoh00kckgyV"
 begin = "1966"
 origin = "Los Angeles"
 
-tags = ["dream-pop", "folk-rock", "indie-pop", "psychedelic-pop", "us"]
+tags = ["dream-pop", "slowcore", "psychedelic-folk", "us"]
 
 tops = [
-  "Big Boss Man",
-  "The Long Walk Home",
+  "Suzanne",
+  "Blanchard",
+  "Isn’t It True",
+  "Let Me Get There",
+  "Charlotte",
+  "Around My Smile",
+  "Butterfly Mornings",
+  "Wild Roses",
+  "On the Low",
+  "Bavarian Fruit Bread",
 ]
 
 links = [
   { to = "mazzy-star", type = "member", note = "membre (1988–…)" },
   { to = "love", type = "scene", note = "même époque et pays, genres proches : folk-rock, psychedelic-pop" },
+  { to = "cowboy-junkies", type = "similar", proximity = 4, note = "Hushed, slow, dreamy alt-country and folk sung by a languid female voice." },
+  { to = "mojave-3", type = "similar", proximity = 4, note = "Slow, gentle dream folk." },
+  { to = "beach-house", type = "influence", proximity = 4, note = "Their hazy dream pop owes a lot to her vocal style." },
+  { to = "julee-cruise", type = "similar", proximity = 3, note = "An ethereal female voice floating over slow, dreamlike arrangements." },
 ]

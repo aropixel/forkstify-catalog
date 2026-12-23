@@ -6,18 +6,22 @@ begin = "1957"
 end = "2009"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["synth-pop", "new-wave", "minimal-synth", "chanson-francaise", "fr"]
 
 tops = [
-  "Le Sport",
-  "Tous ces mots là",
-  "Sentimental bourreau",
+  "Rectangle",
+  "Anne cherchait l'amour",
+  "Triangle",
+  "Tant De Baisers Perdus",
+  "T'es loin, t'es près",
+  "Une idée derrière la tête",
+  "Je ne suis pas toujours de mon avis",
   "Tant de temps",
-  "Baiser empoisonné",
 ]
 
 links = [
-  { to = "taxi-girl", type = "audience" },
-  { to = "les-rita-mitsouko", type = "audience" },
-  { to = "etienne-daho", type = "audience" },
+  { to = "taxi-girl", type = "scene", proximity = 4, note = "Parisian synth-led new wave from the same early-1980s scene." },
+  { to = "marie-et-les-garcons", type = "scene", proximity = 3, note = "Came out of the same late-1970s Paris punk and new-wave circle." },
+  { to = "mathematiques-modernes", type = "scene", proximity = 3, note = "French minimal synth-pop from the same years." },
+  { to = "kraftwerk", type = "influence", proximity = 3, note = "Their minimal electronic pop shaped Jacno's instrumental Rectangle sound." },
 ]

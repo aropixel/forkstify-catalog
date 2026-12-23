@@ -6,17 +6,27 @@ begin = "1978"
 end = "1980"
 origin = "Salford"
 
-tags = ["post-punk", "new-wave", "gothic-rock", "rock", "uk", "70s"]
+tags = ["post-punk", "gothic-rock", "dark-wave", "uk", "70s"]
 
 tops = [
   "Love Will Tear Us Apart",
-  "Disorder",
   "Atmosphere",
+  "She’s Lost Control",
   "Transmission",
-  "She's Lost Control",
+  "Disorder",
+  "Shadowplay",
+  "Isolation",
+  "Dead Souls",
+  "Decades",
+  "New Dawn Fades",
 ]
 
 links = [
-  { to = "siouxsie-and-the-banshees", type = "similar" },
-  { to = "the-cure", type = "similar" },
+  { to = "the-cure", type = "similar", proximity = 4, note = "Gloomy, atmospheric post-punk of the same years." },
+  { to = "siouxsie-and-the-banshees", type = "similar", proximity = 4, note = "Dark post-punk pioneers who also shaped gothic rock." },
+  { to = "bauhaus", type = "similar", proximity = 3, note = "Stark, brooding post-punk that turned into goth." },
+  { to = "the-durutti-column", type = "scene", proximity = 3, note = "Fellow Factory Records act from Manchester, with the same producer, Martin Hannett." },
+  { to = "the-fall", type = "scene", proximity = 3, note = "Came out of the same late-70s Manchester post-punk scene." },
+  { to = "interpol", type = "influence", proximity = 4, note = "Their baritone-led post-punk revival draws heavily on Joy Division." },
+  { to = "the-velvet-underground", type = "influence", proximity = 3, note = "A key influence on their dark, minimal rock." },
 ]

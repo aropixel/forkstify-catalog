@@ -5,19 +5,25 @@ spotify = "1ViF5mdcW7pEn7md71YjOL"
 begin = "1964"
 origin = "Antony"
 
-tags = ["acid-jazz", "downtempo", "trip-hop", "turntablism", "fr"]
+tags = ["trip-hop", "downtempo", "electronica", "lounge", "fr"]
 
 tops = [
-  "The Passenger",
-  "A grand love theme",
-  "Relaxin' with cherry",
-  "She's my lover",
-  "Here come the munchies",
+  "She’s My Lover",
+  "Love Me Sweet",
+  "A Little Bit of Soul",
+  "Relaxin With Cherry",
+  "Calling Aventura King",
+  "A Grand Love Theme",
+  "Sister Curare",
+  "Alone Again So",
+  "Cosmic Supernatural",
+  "The Graffiti Artist",
 ]
 
 links = [
-  { to = "nightmares-on-wax", type = "audience" },
-  { to = "thievery-corporation", type = "audience" },
-  { to = "tosca", type = "audience" },
-  { to = "dj-cam", type = "similar" },
+  { to = "air", type = "scene", proximity = 4, note = "Late-1990s French downtempo with lush retro textures." },
+  { to = "kruder-and-dorfmeister", type = "similar", proximity = 4, note = "Smoky, dubby downtempo of the same era." },
+  { to = "st-germain", type = "scene", proximity = 3, note = "A pillar of the 1990s French electronic scene, also on jazzy, mellow grooves." },
+  { to = "dj-cam", type = "scene", proximity = 4, note = "French trip-hop pioneer of the same years." },
+  { to = "thievery-corporation", type = "similar", proximity = 3, note = "Lounge-inflected, dub-tinged downtempo." },
 ]

@@ -6,12 +6,23 @@ begin = "1993"
 end = "2012"
 origin = "Saumur"
 
-tags = ["ska", "pop", "punk", "fr", "90s"]
+tags = ["ska", "ska-punk", "third-wave-ska", "chanson-francaise", "fr", "90s"]
 
 tops = [
-  "L'art de la joie",
-  "Le bruit du bang",
-  "L'instinct du meilleur - Live",
-  "Orange",
-  "Trianon",
+  "L’Art de la joie",
+  "24 Images/Seconde",
+  "Les Frères Volfoni",
+  "Tant d’argent dans le monde",
+  "Le Prix du silence",
+  "Du riffifi chez les branques",
+  "Numéro 23",
+  "La Trajectoire de l'homme canon",
+]
+
+links = [
+  { to = "babylon-circus", type = "scene", proximity = 4, note = "French ska bands of the same era, both mixing ska with chanson and big brass." },
+  { to = "skarface", type = "scene", proximity = 3, note = "Another key band of the 1990s French ska scene." },
+  { to = "marcel-et-son-orchestre", type = "scene", proximity = 3, note = "Brass-heavy French festive rock from the same circuit of alternative bands." },
+  { to = "ska-p", type = "similar", proximity = 3, note = "Energetic European ska punk with a horn section, from the same years." },
+  { to = "the-specials", type = "influence", proximity = 3, note = "The 2 tone ska these bands built on." },
 ]

@@ -5,20 +5,27 @@ spotify = "5Y2zIJHtZaVmgjOpOxyuPP"
 begin = "1969"
 origin = "Brooklyn"
 
-tags = ["pop-rap", "east-coast-hip-hop", "hip-hop", "boom-bap", "us"]
+tags = ["east-coast-hip-hop", "hip-hop", "hardcore-hip-hop", "pop-rap", "us"]
 
 tops = [
-  "Empire State Of Mind",
-  "03' Bonnie & Clyde",
-  "Ni**as in Paris",
-  "Run This Town",
+  "99 Problems",
+  "Izzo (H.O.V.A.)",
+  "Big Pimpin’",
   "Hard Knock Life (Ghetto Anthem)",
+  "Dirt Off Your Shoulder",
+  "Can’t Knock the Hustle",
+  "Dead Presidents II",
+  "Niggas in Paris",
+  "Run This Town",
+  "Song Cry",
 ]
 
 links = [
   { to = "beyonce", type = "family" },
-  { to = "busta-rhymes", type = "similar" },
-  { to = "snoop-dogg", type = "similar" },
-  { to = "outkast", type = "similar" },
-  { to = "2pac", type = "similar" },
+  { to = "the-notorious-b-i-g", type = "similar", proximity = 5, note = "Brooklyn peer and friend with the same mafioso-styled New York rap." },
+  { to = "nas", type = "scene", proximity = 5, note = "A fellow New York rapper of the 1990s and his famous rival." },
+  { to = "kanye-west", type = "influence", proximity = 4, note = "His Roc-A-Fella protégé and producer, and later his partner on Watch the Throne." },
+  { to = "beanie-sigel", type = "scene", proximity = 3, note = "Rapper on Roc-A-Fella who often appeared on his records." },
+  { to = "memphis-bleek", type = "scene", proximity = 3, note = "A Roc-A-Fella protégé who appears throughout his late-1990s albums." },
+  { to = "dmx", type = "scene", proximity = 3, note = "Late-1990s New York rap star of the same era, who toured with him on Hard Knock Life." },
 ]

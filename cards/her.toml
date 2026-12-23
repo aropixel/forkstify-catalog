@@ -6,19 +6,21 @@ begin = "2015"
 end = "2019"
 origin = "Rennes"
 
-tags = ["chanson-francaise", "indie-pop", "indietronica", "industrial", "fr", "2010s"]
+tags = ["alternative-r-and-b", "neo-soul", "indie-pop", "fr", "2010s"]
 
 tops = [
   "Five Minutes",
-  "Union",
-  "Five Minutes (Her Rework)",
-  "Blossom Roses",
   "Quite Like",
+  "Queens",
+  "We Choose",
+  "Neighborhood",
+  "Swim",
+  "Blossom Roses",
+  "On & On",
 ]
 
 links = [
-  { to = "isaac-delusion", type = "similar" },
-  { to = "metronomy", type = "similar" },
-  { to = "baxter-dury", type = "similar" },
-  { to = "the-xx", type = "similar" },
+  { to = "jungle", type = "similar", proximity = 4, note = "Smooth, falsetto-led electronic soul." },
+  { to = "rhye", type = "similar", proximity = 4, note = "Hushed, sensual, minimal soul-pop." },
+  { to = "isaac-delusion", type = "scene", proximity = 3, note = "French indie-pop act of the same period with a soft, groovy electronic sound." },
 ]

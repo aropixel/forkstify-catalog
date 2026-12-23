@@ -4,19 +4,24 @@ mbid = "e9ec4424-2d6f-4332-b969-6c07caedf371"
 spotify = "5ly9gfnncBXv77g2zuRG9m"
 origin = "Paris"
 
-tags = ["alternative-rock", "electronic", "funk", "jazz", "fr"]
+tags = ["funk", "indietronica", "electro-funk", "alternative-hip-hop", "fr"]
 
 tops = [
+  "Tu M'intrigues",
   "Raid the Radio",
-  "What You Want to Do",
-  "Whisper to Me",
+  "F'acing That Void",
+  "Take You Out Tonight",
+  "Tomorrow We're Leaving",
+  "Summer Is Here",
   "Little Lady",
-  "J'me Fais des Films",
+  "David Lynch Moments",
+  "Different Blue",
+  "Party Like a Human",
 ]
 
 links = [
-  { to = "sporto-kantes", type = "similar" },
-  { to = "wax-tailor", type = "audience" },
-  { to = "bumcello", type = "audience" },
-  { to = "applause", type = "audience" },
+  { to = "beck", type = "similar", proximity = 4, note = "Playful collage of funk, soul and hip hop beats with vintage keyboards." },
+  { to = "breakbot", type = "similar", proximity = 3, note = "French funk-pop built on vintage keys and grooves." },
+  { to = "lyrics-born", type = "scene", proximity = 3, note = "Bay Area Quannum circle, where Hervé Salters worked." },
+  { to = "chromeo", type = "similar", proximity = 3, note = "Retro electro-funk with a pop edge." },
 ]

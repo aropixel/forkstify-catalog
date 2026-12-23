@@ -5,19 +5,25 @@ spotify = "4v1YZL83eLyemlt32wWAoA"
 begin = "1974"
 origin = "Caesarea"
 
-tags = ["folk", "rock", "il"]
+tags = ["chanson-francaise", "indie-folk", "singer-songwriter", "il"]
 
 tops = [
-  "Jardin d'hiver",
-  "Lay Your Head Down",
-  "My Name Is Trouble",
-  "Au coin du monde (Streets Go Down)",
   "Not Going Anywhere",
+  "Jardin d’hiver",
+  "Lay Your Head Down",
+  "Sailor & Widow",
+  "La tentation",
+  "Que n’ai-je ?",
+  "End of May",
+  "Seule",
+  "Nolita",
+  "My Name Is Trouble",
 ]
 
 links = [
-  { to = "camille", type = "similar" },
-  { to = "yael-naim", type = "similar" },
-  { to = "charlotte-gainsbourg", type = "similar" },
-  { to = "arthur-h", type = "audience" },
+  { to = "benjamin-biolay", type = "scene", proximity = 5, note = "Her early co-writer and producer, a fellow figure of the 2000s nouvelle chanson." },
+  { to = "carla-bruni", type = "similar", proximity = 4, note = "Quiet, intimate French chanson sung over acoustic guitar." },
+  { to = "francoiz-breut", type = "similar", proximity = 4, note = "Hushed, melancholy French songwriting from the same years." },
+  { to = "feist", type = "similar", proximity = 3, note = "Soft-voiced indie folk-pop that crosses between English and French." },
+  { to = "cat-power", type = "similar", proximity = 3, note = "Sparse, smoky singer-songwriter mood in her English-language work." },
 ]

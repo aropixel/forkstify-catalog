@@ -5,20 +5,26 @@ spotify = "1HRqqu7DoKzpIBvdU7Jjib"
 begin = "2000"
 origin = "Braine-l'Alleud"
 
-tags = ["indie-rock", "indie-pop", "be", "2000s"]
+tags = ["indie-rock", "indie-pop", "indie-folk", "be", "2000s"]
 
 tops = [
-  "Goddess",
+  "Flavor",
+  "Found in the Ground",
+  "Bees & Butterflies",
+  "This Farm Will End Up in Fire",
   "Misses",
-  "Is It Happening Right Now?",
-  "Eldorado",
-  "Guinea Pig",
+  "Not Dead",
+  "Organeum",
+  "Fields of Gold",
+  "Switzerland",
+  "Short Song for a Short Mind",
 ]
 
 links = [
   { to = "antoine-wielemans", type = "member", note = "membre (2000–…)" },
-  { to = "pj-harvey", type = "similar" },
-  { to = "cat-power", type = "audience" },
-  { to = "the-d", type = "similar" },
-  { to = "beirut", type = "similar" },
+  { to = "grandaddy", type = "similar", proximity = 4, note = "Melancholy lo-fi indie rock with soft vocals and keyboards; a frequent comparison." },
+  { to = "deus", type = "scene", proximity = 4, note = "A key Belgian indie rock band that came before them." },
+  { to = "ghinzu", type = "scene", proximity = 4, note = "Belgian indie rock that rose in the same years." },
+  { to = "sparklehorse", type = "similar", proximity = 3, note = "Fragile, melancholy indie rock." },
+  { to = "balthazar", type = "scene", proximity = 3, note = "Belgian indie rock from a slightly later generation." },
 ]

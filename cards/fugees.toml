@@ -5,21 +5,27 @@ spotify = "2WKdxPFRD7IqZvlIAvhMgY"
 begin = "1992"
 origin = "South Orange"
 
-tags = ["hip-hop", "alternative-hip-hop", "contemporary-r-and-b", "boom-bap", "us", "90s"]
+tags = ["hip-hop", "conscious-hip-hop", "alternative-hip-hop", "r-and-b", "us", "90s"]
 
 tops = [
-  "Killing Me Softly With His Song",
+  "Killing Me Softly",
   "Ready or Not",
-  "Fu-Gee-La",
-  "No Woman, No Cry (L.P. Version)",
+  "Fu‐Gee‐La",
   "No Woman, No Cry",
+  "Vocab",
+  "Nappy Heads",
+  "How Many Mics",
+  "The Mask",
+  "Cowboys",
+  "Family Business",
 ]
 
 links = [
   { to = "ms-lauryn-hill", type = "member" },
   { to = "wyclef-jean", type = "member" },
-  { to = "busta-rhymes", type = "similar" },
-  { to = "de-la-soul", type = "similar" },
-  { to = "ol-dirty-bastard", type = "audience" },
-  { to = "outkast", type = "similar" },
+  { to = "a-tribe-called-quest", type = "similar", proximity = 4, note = "Musical, socially aware 1990s East Coast hip hop." },
+  { to = "the-roots", type = "similar", proximity = 4, note = "Musical, soulful alternative hip hop from the same mid-90s moment." },
+  { to = "de-la-soul", type = "similar", proximity = 3, note = "Alternative East Coast hip hop that grew out of the Native Tongues." },
+  { to = "digable-planets", type = "similar", proximity = 3, note = "Laid-back alternative hip hop of the same period." },
+  { to = "bob-marley-and-the-wailers", type = "influence", proximity = 3, note = "Their reggae roots run through the Fugees, who covered No Woman, No Cry." },
 ]

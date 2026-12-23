@@ -5,19 +5,23 @@ spotify = "1vxsourLLLfobrxyWAcuQH"
 begin = "2013"
 origin = "Paris"
 
-tags = ["art-pop", "indie-pop", "pop", "psychedelic", "fr", "2010s"]
+tags = ["ye-ye", "indie-pop", "garage-rock", "surf-rock", "fr", "2010s"]
 
 tops = [
-  "Je fais le mort",
+  "Marabout",
+  "Panique",
+  "La Route",
   "Ah bah d'accord",
-  "La route",
-  "A la plage",
-  "Panique (Instrumental)",
+  "En solitaire",
+  "Christine",
+  "Dans le noir",
+  "Ouh là là",
+  "Le Silence",
+  "Difficile",
 ]
 
 links = [
-  { to = "la-femme", type = "audience" },
-  { to = "flavien-berger", type = "similar" },
-  { to = "lescop", type = "audience" },
-  { to = "jeanne-added", type = "audience" },
+  { to = "la-femme", type = "scene", proximity = 4, note = "A Parisian band of the 2010s reviving 1960s surf and yé-yé with a dark edge." },
+  { to = "francoise-hardy", type = "influence", proximity = 4, note = "The melancholy 1960s yé-yé that Juniore's sound openly recalls." },
+  { to = "jacques-dutronc", type = "influence", proximity = 3, note = "Wry French garage pop of the 1960s." },
 ]
