@@ -6,4 +6,26 @@ begin = "1938"
 end = "2016"
 origin = "Kingston"
 
-tags = ["jm"]
+tags = ["jamaican-ska", "rocksteady", "reggae", "jm"]
+
+tops = [
+  "Al Capone",
+  "Madness",
+  "Judge Dread",
+  "Ten Commandments",
+  "Shaking Up Orange Street",
+  "Enjoy Yourself",
+  "Hard Man Fe Dead",
+  "Rough Rider",
+  "Wreck a Pum Pum",
+  "Time Longer Than Rope",
+]
+
+links = [
+  { to = "derrick-morgan", type = "scene", proximity = 5, note = "Kingston ska pioneer and Buster's famous rival on record in the early '60s." },
+  { to = "the-skatalites", type = "scene", proximity = 4, note = "Kingston's core ska band, from the same studio scene that backed Buster's records." },
+  { to = "laurel-aitken", type = "similar", proximity = 4, note = "Another ska and early-reggae pioneer who was big in the UK." },
+  { to = "desmond-dekker", type = "scene", proximity = 4, note = "Jamaican ska and rocksteady star of the same era." },
+  { to = "madness", type = "influence", proximity = 4, note = "2 Tone band named after his song, whose first hit was a tribute to him." },
+  { to = "the-specials", type = "influence", proximity = 4, note = "Their 2 Tone sound drew directly on Buster's ska records." },
+]

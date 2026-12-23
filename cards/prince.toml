@@ -6,4 +6,27 @@ begin = "1958"
 end = "2016"
 origin = "Minneapolis"
 
-tags = ["us"]
+tags = ["minneapolis-sound", "funk", "pop-rock", "r-and-b", "us"]
+
+tops = [
+  "Purple Rain",
+  "When Doves Cry",
+  "Kiss",
+  "Little Red Corvette",
+  "1999",
+  "Let’s Go Crazy",
+  "Raspberry Beret",
+  "I Wanna Be Your Lover",
+  "U Got the Look",
+  "Cream",
+]
+
+links = [
+  { to = "the-time", type = "scene", proximity = 5, note = "Minneapolis funk band built on the same sound, rivals on screen in Purple Rain." },
+  { to = "sly-and-the-family-stone", type = "influence", proximity = 4, note = "Their mixed-race, genre-blending psychedelic funk shaped Prince's sound and his bands." },
+  { to = "james-brown", type = "influence", proximity = 4, note = "A major model for Prince's funk grooves and stage showmanship." },
+  { to = "sheila-e", type = "scene", proximity = 4, note = "Percussionist and singer from the Paisley Park circle with the same pop-funk style." },
+  { to = "rick-james", type = "similar", proximity = 4, note = "Rival in early-'80s punk-funk, with the same mix of sex, synths and rock guitar." },
+  { to = "d-angelo", type = "influence", proximity = 4, note = "His neo-soul draws heavily on Prince's falsetto, funk and studio approach." },
+  { to = "michael-jackson", type = "similar", proximity = 3, note = "His great '80s pop-funk superstar rival." },
+]
