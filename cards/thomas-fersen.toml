@@ -5,4 +5,26 @@ spotify = "1e8wNOOTAfcvZnYAqxqHZM"
 begin = "1963"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "chanson-a-texte", "fr"]
+
+tops = [
+  "Louise",
+  "Les Papillons",
+  "Bijou",
+  "Deux pieds",
+  "Monsieur",
+  "Hyacinthe",
+  "Le Chat botté",
+  "Pickpocket",
+  "Les Ronds de carotte",
+  "Diane de Poitiers",
+]
+
+links = [
+  { to = "mathieu-boogaerts", type = "similar", proximity = 4, note = "Quirky, minimal French chanson with playful wordplay." },
+  { to = "boby-lapointe", type = "influence", proximity = 4, note = "Absurd puns and comic storytelling, a clear ancestor of Fersen's style." },
+  { to = "georges-brassens", type = "influence", proximity = 4, note = "Witty, literary chanson à texte." },
+  { to = "albin-de-la-simone", type = "scene", proximity = 3, note = "Paris nouvelle chanson peer with whimsical arrangements." },
+  { to = "arthur-h", type = "scene", proximity = 3, note = "Theatrical, poetic Paris chanson from the same era." },
+  { to = "vincent-delerm", type = "similar", proximity = 3, note = "Wry, observational French chanson." },
+]

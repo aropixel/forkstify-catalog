@@ -5,9 +5,27 @@ spotify = "6ADpAfFsO5dJadJoBKv3nz"
 begin = "1973"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["gypsy-jazz", "chanson-francaise", "jazz", "fr"]
 
 links = [
   { to = "francoise-hardy", type = "family" },
   { to = "jacques-dutronc", type = "family" },
+  { to = "bireli-lagrene", type = "similar", proximity = 4, note = "French gypsy jazz guitar virtuoso from the same manouche tradition." },
+  { to = "django-reinhardt", type = "influence", proximity = 4, note = "The founder of gypsy jazz, Dutronc's main model on guitar." },
+  { to = "sanseverino", type = "similar", proximity = 4, note = "Witty French chanson played over swing and manouche guitar." },
+  { to = "stochelo-rosenberg", type = "similar", proximity = 3, note = "Leading modern manouche jazz guitarist." },
+  { to = "m", type = "scene", proximity = 3, note = "Paris guitar-playing chanson peer, also the child of a famous French musician." },
+]
+
+tops = [
+  "J’aime plus Paris",
+  "Comme un manouche sans guitare",
+  "Jeune, je ne savais rien",
+  "Demain",
+  "Sésame",
+  "Clint (Silence on tourne)",
+  "Seul, seul, seul",
+  "Aragon",
+  "Les P’tits Bonheurs",
+  "Il n'est jamais trop tard",
 ]

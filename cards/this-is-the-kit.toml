@@ -5,4 +5,26 @@ spotify = "0ZUyFEafMwocvApBjTXvdo"
 begin = "2003"
 origin = "Winchester"
 
-tags = ["uk", "2000s"]
+tags = ["indie-folk", "alternative-folk", "folk", "chamber-folk", "uk", "2000s"]
+
+tops = [
+  "Bashed Out",
+  "Silver John",
+  "Moonshine Freeze",
+  "Hotter Colder",
+  "Two Wooden Spoons",
+  "This Is What You Did",
+  "Was Magician",
+  "Started Again",
+  "Earthquake",
+  "Easy on the Thieves",
+]
+
+links = [
+  { to = "rozi-plain", type = "similar", proximity = 5, note = "Gentle, off-kilter British folk-pop from the same circle of musicians." },
+  { to = "rachael-dadd", type = "similar", proximity = 4, note = "Longtime collaborator with the same hand-made, banjo-led folk sound." },
+  { to = "aldous-harding", type = "similar", proximity = 4, note = "Odd, intimate folk songwriting with a hypnotic, unusual vocal style." },
+  { to = "jesca-hoop", type = "similar", proximity = 4, note = "Inventive, rhythmic folk songwriting with layered voices." },
+  { to = "francois-and-the-atlas-mountains", type = "scene", proximity = 3, note = "Paris-based indie folk peers and remix collaborators." },
+  { to = "laura-marling", type = "similar", proximity = 3, note = "Contemporary British folk songwriting." },
+]
