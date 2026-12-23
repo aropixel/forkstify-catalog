@@ -6,4 +6,25 @@ begin = "1967"
 end = "1999"
 origin = "Toronto"
 
-tags = ["ca", "60s"]
+tags = ["americana", "roots-rock", "folk-rock", "country-rock", "ca", "60s"]
+
+tops = [
+  "The Weight",
+  "The Night They Drove Old Dixie Down",
+  "Up on Cripple Creek",
+  "Rag Mama Rag",
+  "The Shape I’m In",
+  "Stage Fright",
+  "Chest Fever",
+  "It Makes No Difference",
+  "I Shall Be Released",
+  "Ophelia",
+]
+
+links = [
+  { to = "creedence-clearwater-revival", type = "similar", proximity = 4, note = "Late-60s roots rock steeped in Southern American music." },
+  { to = "little-feat", type = "similar", proximity = 4, note = "Rootsy American rock that blends Southern styles." },
+  { to = "the-flying-burrito-brothers", type = "similar", proximity = 3, note = "Pioneering late-60s country rock." },
+  { to = "grateful-dead", type = "similar", proximity = 3, note = "Their Americana turn around 1970 followed the Band's lead." },
+  { to = "wilco", type = "influence", proximity = 3, note = "Alt-country and Americana heirs of the Band's sound." },
+]

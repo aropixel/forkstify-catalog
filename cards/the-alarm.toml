@@ -5,4 +5,25 @@ spotify = "0oQLexIBY9SlMhtbSIPFAO"
 begin = "1981"
 origin = "Rhyl"
 
-tags = ["uk", "80s"]
+tags = ["alternative-rock", "new-wave", "post-punk", "folk-rock", "uk", "80s"]
+
+tops = [
+  "68 Guns",
+  "The Stand",
+  "Strength",
+  "Rain in the Summertime",
+  "Spirit of ’76",
+  "Where Were You Hiding When the Storm Broke?",
+  "Blaze of Glory",
+  "Absolute Reality",
+  "Sold Me Down the River",
+  "A New South Wales",
+]
+
+links = [
+  { to = "u2", type = "similar", proximity = 5, note = "Anthemic, earnest early-80s rock; the Alarm toured with U2 and were often compared to them." },
+  { to = "big-country", type = "similar", proximity = 5, note = "Celtic-tinged anthemic British rock from the same years." },
+  { to = "the-waterboys", type = "similar", proximity = 4, note = "Big-music Celtic rock of the mid-80s." },
+  { to = "simple-minds", type = "similar", proximity = 3, note = "Stadium-sized British new wave anthems of the same era." },
+  { to = "the-clash", type = "influence", proximity = 3, note = "Their punk roots and political stance came from the Clash." },
+]

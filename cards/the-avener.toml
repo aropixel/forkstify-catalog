@@ -5,4 +5,27 @@ spotify = "0e6qzpphJHtObTSwD75mi0"
 begin = "1987"
 origin = "Nice"
 
-tags = ["fr"]
+tags = ["deep-house", "house", "downtempo", "fr"]
+
+tops = [
+  "Fade Out Lines",
+  "To Let Myself Go",
+  "Castle in the Snow",
+  "Hate Street Dialogue",
+  "Panama",
+  "Lonely Boy",
+  "Beautiful",
+  "You Belong",
+  "Under the Waterfall",
+  "Wild - The Avener Rework",
+]
+
+links = [
+  { to = "klingande", type = "similar", proximity = 5, note = "French melodic deep house from the same mid-2010s wave." },
+  { to = "synapson", type = "scene", proximity = 4, note = "French electronic duo from the same scene; they remixed Fade Out Lines." },
+  { to = "feder", type = "scene", proximity = 4, note = "Producer from Nice making the same radio-friendly deep house." },
+  { to = "kungs", type = "similar", proximity = 4, note = "French producer known for reworking older songs into dance hits." },
+  { to = "robin-schulz", type = "similar", proximity = 4, note = "Deep-house remixes that turned existing songs into chart hits." },
+  { to = "lost-frequencies", type = "similar", proximity = 3, note = "Mellow, folk-tinged deep house of the same era." },
+  { to = "alle-farben", type = "similar", proximity = 3, note = "German melodic deep house; remixed Fade Out Lines." },
+]
