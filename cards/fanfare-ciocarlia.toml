@@ -5,4 +5,26 @@ spotify = "40iJCAOCz6nhRs6CbsAtOg"
 begin = "1990"
 origin = "Iași"
 
-tags = ["ro", "90s"]
+tags = ["brass-band", "world-fusion", "ro", "90s"]
+
+tops = [
+  "Asfalt tango",
+  "Lume, lume",
+  "Iag Bari",
+  "Caravan",
+  "Born to Be Wild",
+  "Ah Ya Bibi",
+  "Sîrbă de la Zece Prăjini",
+  "Radio Pașcani",
+  "Ibrahim",
+  "Godzila",
+]
+
+links = [
+  { to = "boban-i-marko-markovic-orkestar", type = "similar", proximity = 5, note = "Serbian Romani brass band, their rival in the Balkan Brass Battle." },
+  { to = "kocani-orkestar", type = "similar", proximity = 5, note = "Macedonian Romani brass band playing the same fast Balkan styles." },
+  { to = "taraf-de-haidouks", type = "scene", proximity = 4, note = "Romanian Romani lăutari who made it big abroad at the same time." },
+  { to = "mahala-rai-banda", type = "similar", proximity = 4, note = "Romanian Romani brass mixed with modern influences." },
+  { to = "goran-bregovic", type = "similar", proximity = 3, note = "Made brass-driven Balkan music popular around the world." },
+  { to = "shantel", type = "similar", proximity = 3, note = "His Balkan beat remixes and DJ sets made brass bands like this one popular in clubs." },
+]

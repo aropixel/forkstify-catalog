@@ -5,4 +5,26 @@ spotify = "4UXqAaa6dQYAk18Lv7PEgX"
 begin = "2001"
 origin = "Wilmette"
 
-tags = ["us", "2000s"]
+tags = ["pop-punk", "emo-pop", "alternative-rock", "pop-rock", "us", "2000s"]
+
+tops = [
+  "Sugar, We’re Goin Down",
+  "Dance, Dance",
+  "Thnks fr th Mmrs",
+  "This Ain’t a Scene, It’s an Arms Race",
+  "My Songs Know What You Did in the Dark (Light em Up)",
+  "Centuries",
+  "Grand Theft Autumn/Where Is Your Boy",
+  "I Don't Care",
+  "The Phoenix",
+  "Immortals",
+]
+
+links = [
+  { to = "panic-at-the-disco", type = "similar", proximity = 5, note = "Theatrical emo pop signed to Pete Wentz's Decaydance label." },
+  { to = "my-chemical-romance", type = "scene", proximity = 4, note = "Leading bands of the same mid-2000s emo boom." },
+  { to = "paramore", type = "similar", proximity = 4, note = "Pop punk that went mainstream in the same era." },
+  { to = "the-all-american-rejects", type = "similar", proximity = 4, note = "Catchy 2000s pop punk with big radio hits." },
+  { to = "taking-back-sunday", type = "scene", proximity = 3, note = "Came out of the same early-2000s emo and pop punk scene." },
+  { to = "cobra-starship", type = "scene", proximity = 3, note = "Danceable pop punk from the Decaydance label circle." },
+]
