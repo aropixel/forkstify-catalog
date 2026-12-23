@@ -5,4 +5,26 @@ spotify = "7sbwBqdkynNUDgiWU3TQ5J"
 begin = "1981"
 origin = "East Kilbride"
 
-tags = ["uk", "80s"]
+tags = ["jangle-pop", "indie-pop", "sophisti-pop", "new-wave", "uk", "80s"]
+
+tops = [
+  "Oblivious",
+  "Walk Out to Winter",
+  "Somewhere in My Heart",
+  "Pillar to Post",
+  "Just Like Gold",
+  "How Men Are",
+  "Working in a Goldmine",
+  "Good Morning Britain",
+  "Deep & Wide & Tall",
+  "Spanish Horses",
+]
+
+links = [
+  { to = "orange-juice", type = "scene", proximity = 5, note = "Fellow Postcard Records band and Scottish jangle-pop peers." },
+  { to = "the-pale-fountains", type = "similar", proximity = 4, note = "Bright, acoustic, Bacharach-tinged early-80s guitar pop." },
+  { to = "lloyd-cole-and-the-commotions", type = "similar", proximity = 4, note = "Literate, jangly 1980s Glasgow guitar pop." },
+  { to = "prefab-sprout", type = "similar", proximity = 4, note = "Sophisticated 80s guitar pop with jazzy chords." },
+  { to = "josef-k", type = "scene", proximity = 3, note = "Postcard Records labelmates from the Scottish post-punk scene." },
+  { to = "the-smiths", type = "similar", proximity = 3, note = "1980s British jangle guitar pop." },
+]

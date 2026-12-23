@@ -5,4 +5,26 @@ spotify = "0dmPX6ovclgOy8WWJaFEUU"
 begin = "1970"
 origin = "Düsseldorf"
 
-tags = ["de", "70s"]
+tags = ["electronic", "synth-pop", "krautrock", "electro", "de", "70s"]
+
+tops = [
+  "The Model",
+  "Autobahn",
+  "Trans Europe Express",
+  "Computer Love",
+  "The Robots",
+  "Radioactivity",
+  "Numbers",
+  "Tour de France",
+  "Pocket Calculator",
+  "Neon Lights",
+]
+
+links = [
+  { to = "yellow-magic-orchestra", type = "similar", proximity = 4, note = "Japanese synth-pop pioneers working in the same machine-music vein." },
+  { to = "cluster", type = "scene", proximity = 4, note = "Krautrock-era German electronic explorers from the same period." },
+  { to = "tangerine-dream", type = "scene", proximity = 3, note = "Fellow 70s German electronic pioneers." },
+  { to = "afrika-bambaataa", type = "influence", proximity = 5, note = "Planet Rock was built on Trans Europe Express and Numbers, which helped create electro." },
+  { to = "juan-atkins", type = "influence", proximity = 4, note = "Detroit techno grew directly out of Kraftwerk's machine funk." },
+  { to = "depeche-mode", type = "influence", proximity = 3, note = "Synth-pop shaped by Kraftwerk's electronic pop." },
+]

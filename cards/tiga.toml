@@ -5,4 +5,25 @@ spotify = "5l9wiTZVfqQTfMDOt0HtwC"
 begin = "1974"
 origin = "Montréal"
 
-tags = ["ca"]
+tags = ["electroclash", "techno", "electro", "tech-house", "ca"]
+
+tops = [
+  "You Gonna Want Me",
+  "(Far From) Home",
+  "Pleasure From the Bass",
+  "Bugatti",
+  "Shoes",
+  "Sunglasses at Night",
+  "Beep Beep Beep",
+  "Mind Dimension",
+  "3 Weeks",
+]
+
+links = [
+  { to = "soulwax", type = "similar", proximity = 4, note = "Close collaborators who co-produced Sexor and share the same electro-rock club sound." },
+  { to = "felix-da-housecat", type = "similar", proximity = 4, note = "Big electroclash figure of the early 2000s with the same camp, sleazy electro." },
+  { to = "fischerspooner", type = "scene", proximity = 3, note = "Part of the same early-2000s electroclash wave." },
+  { to = "vitalic", type = "similar", proximity = 3, note = "Hard, catchy electro-techno for the same clubs." },
+  { to = "boys-noize", type = "similar", proximity = 3, note = "Electro-techno producer and frequent remixer of Tiga." },
+  { to = "chromeo", type = "scene", proximity = 3, note = "Montreal electro acts who came up alongside Tiga." },
+]

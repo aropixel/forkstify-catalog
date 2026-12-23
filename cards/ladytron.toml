@@ -5,4 +5,26 @@ spotify = "0ucLPotcQNI7AViFytdhBz"
 begin = "1999"
 origin = "Liverpool"
 
-tags = ["uk", "90s"]
+tags = ["synth-pop", "electroclash", "dark-wave", "electropop", "uk", "90s"]
+
+tops = [
+  "Seventeen",
+  "Destroy Everything You Touch",
+  "Playgirl",
+  "Ghosts",
+  "Sugar",
+  "Blue Jeans",
+  "Evil",
+  "Runaway",
+  "Ace of Hz",
+  "International Dateline",
+]
+
+links = [
+  { to = "client", type = "similar", proximity = 4, note = "Cool, detached female-fronted British synth-pop." },
+  { to = "miss-kittin-and-the-hacker", type = "similar", proximity = 4, note = "Leading names of the same electroclash wave." },
+  { to = "fischerspooner", type = "similar", proximity = 3, note = "Fellow electroclash act of the early 2000s." },
+  { to = "the-human-league", type = "influence", proximity = 4, note = "Classic analog synth-pop that Ladytron's sound draws from." },
+  { to = "goldfrapp", type = "similar", proximity = 3, note = "Glamorous, dark British electronic pop." },
+  { to = "my-bloody-valentine", type = "influence", proximity = 3, note = "Shoegaze washes behind Witching Hour." },
+]

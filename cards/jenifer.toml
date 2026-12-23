@@ -5,4 +5,25 @@ spotify = "7p0bICJNx2HM4jS28qexvv"
 begin = "1982"
 origin = "Nice"
 
-tags = ["fr"]
+tags = ["pop", "chanson-francaise", "pop-rock", "fr"]
+
+tops = [
+  "J'attends l'amour",
+  "Au soleil",
+  "Des mots qui résonnent !",
+  "Donne-moi le temps",
+  "Ma révolution",
+  "Le Souvenir de ce jour",
+  "Serre moi",
+  "Tourner ma page",
+  "L'amour & Moi",
+  "Sauve qui aime",
+]
+
+links = [
+  { to = "nolwenn-leroy", type = "scene", proximity = 4, note = "Star Academy winner right after her, from the same French TV-pop generation." },
+  { to = "lorie", type = "similar", proximity = 4, note = "Early-2000s French pop singer with the same young audience." },
+  { to = "chimene-badi", type = "scene", proximity = 3, note = "French pop singer who came out of reality TV in the same years." },
+  { to = "priscilla", type = "similar", proximity = 3, note = "Early-2000s French teen pop." },
+  { to = "christophe-willem", type = "scene", proximity = 3, note = "Reality-TV French pop star of the 2000s." },
+]

@@ -6,4 +6,26 @@ begin = "1940"
 end = "2010"
 origin = "Philadelphia"
 
-tags = ["us"]
+tags = ["soul", "southern-soul", "r-and-b", "gospel", "us"]
+
+tops = [
+  "Cry to Me",
+  "Everybody Needs Somebody to Love",
+  "If You Need Me",
+  "Got to Get You Off My Mind",
+  "Just Out of Reach",
+  "Down in the Valley",
+  "Goodbye Baby (Baby Goodbye)",
+  "Tonight My Heart She Is Crying",
+  "The Price",
+  "Proud Mary",
+]
+
+links = [
+  { to = "otis-redding", type = "similar", proximity = 4, note = "Powerful 60s Southern soul singing." },
+  { to = "wilson-pickett", type = "similar", proximity = 4, note = "A fellow Atlantic soul shouter of the 60s." },
+  { to = "ben-e-king", type = "scene", proximity = 4, note = "Atlantic soul labelmate who was also in the Soul Clan." },
+  { to = "joe-tex", type = "scene", proximity = 4, note = "Country-tinged 60s soul and a Soul Clan bandmate." },
+  { to = "don-covay", type = "scene", proximity = 4, note = "Atlantic-era soul writer and singer, co-founder of the Soul Clan." },
+  { to = "sam-cooke", type = "similar", proximity = 3, note = "Gospel-rooted soul that grew out of the church." },
+]

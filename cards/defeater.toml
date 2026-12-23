@@ -5,4 +5,26 @@ spotify = "1L3hqVCHSL1Ajy3m0z1bAT"
 begin = "2004"
 origin = "Boston"
 
-tags = ["us", "2000s"]
+tags = ["melodic-hardcore", "post-hardcore", "hardcore-punk", "us", "2000s"]
+
+tops = [
+  "Blessed Burden",
+  "Empty Glass",
+  "Cowardice",
+  "The Red, White and Blues",
+  "Dear Father",
+  "Bastards",
+  "Hopeless Again",
+  "Rabbit Foot",
+  "Spared In Hell",
+  "Warm Blood Rush",
+]
+
+links = [
+  { to = "touche-amore", type = "similar", proximity = 5, note = "Emotional, poetic melodic hardcore from the same 2010s wave." },
+  { to = "modern-life-is-war", type = "similar", proximity = 4, note = "Narrative, working-class melodic hardcore that inspired the 'wave' bands." },
+  { to = "have-heart", type = "scene", proximity = 4, note = "Massachusetts melodic hardcore of the same years." },
+  { to = "la-dispute", type = "similar", proximity = 4, note = "Story-driven post-hardcore with concept-album storytelling." },
+  { to = "pianos-become-the-teeth", type = "similar", proximity = 4, note = "Cathartic, literate post-hardcore from the same circle." },
+  { to = "verse", type = "scene", proximity = 3, note = "New England melodic hardcore peers." },
+]

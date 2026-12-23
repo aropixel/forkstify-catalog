@@ -5,4 +5,25 @@ spotify = "1l0eT7EY5r7U1gMVm2SyoS"
 begin = "1981"
 origin = "Los Angeles"
 
-tags = ["us", "80s"]
+tags = ["paisley-underground", "alternative-rock", "neo-psychedelia", "jangle-pop", "us", "80s"]
+
+tops = [
+  "Tell Me When It’s Over",
+  "The Days of Wine and Roses",
+  "That’s What You Always Say",
+  "Halloween",
+  "John Coltrane Stereo Blues",
+  "The Medicine Show",
+  "Boston",
+  "When You Smile",
+  "Merrittville",
+]
+
+links = [
+  { to = "green-on-red", type = "scene", proximity = 5, note = "Paisley Underground peers from early-80s Los Angeles." },
+  { to = "rain-parade", type = "scene", proximity = 5, note = "Paisley Underground band; together on the Rainy Day project." },
+  { to = "the-long-ryders", type = "scene", proximity = 4, note = "LA Paisley Underground band on the roots-rock side." },
+  { to = "the-velvet-underground", type = "influence", proximity = 5, note = "Drone and guitar noise were the base of their early sound." },
+  { to = "neil-young", type = "influence", proximity = 4, note = "Long, raw guitar jams; they covered Mr. Soul." },
+  { to = "television", type = "influence", proximity = 3, note = "Two guitars weaving long improvised lines." },
+]

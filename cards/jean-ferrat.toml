@@ -6,4 +6,26 @@ begin = "1930"
 end = "2010"
 origin = "Vaucresson"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "chanson-a-texte", "fr"]
+
+tops = [
+  "La Montagne",
+  "Aimer à perdre la raison",
+  "Que serais-je sans toi ?",
+  "Nuit et Brouillard",
+  "Ma France",
+  "La femme est l’avenir de l’homme",
+  "C’est beau la vie",
+  "Potemkine",
+  "Camarade",
+  "Les Poètes",
+]
+
+links = [
+  { to = "georges-brassens", type = "scene", proximity = 4, note = "Another major French chanson à texte songwriter of the same era." },
+  { to = "leo-ferre", type = "similar", proximity = 4, note = "Politically committed chanson writer who also set poets to music, Aragon among them." },
+  { to = "jacques-brel", type = "scene", proximity = 4, note = "One of the great singer-songwriters of 1960s chanson." },
+  { to = "isabelle-aubret", type = "similar", proximity = 4, note = "A leading interpreter of Ferrat's songs and of his Aragon settings." },
+  { to = "francesca-solleville", type = "similar", proximity = 3, note = "Committed left-wing chanson singer of the same Rive Gauche tradition." },
+  { to = "barbara", type = "scene", proximity = 3, note = "Leading figure of 1960s French poetic chanson." },
+]

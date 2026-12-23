@@ -5,4 +5,26 @@ spotify = "7Hjbimq43OgxaBRpFXic4x"
 begin = "1994"
 origin = "Chicago"
 
-tags = ["us"]
+tags = ["conscious-hip-hop", "alternative-hip-hop", "jazz-rap", "us"]
+
+tops = [
+  "LIFE",
+  "BUSY / SIRENS",
+  "PROM / KING",
+  "Westside Bound 3",
+  "Photosynthesis",
+  "Church / Liquor Store",
+  "Few Good Things",
+  "Stop That",
+  "Fearmonger",
+  "Survivor’s Guilt",
+]
+
+links = [
+  { to = "noname", type = "scene", proximity = 5, note = "Fellow Chicago rapper with the same soft-spoken, jazzy, introspective style; they collaborate often." },
+  { to = "smino", type = "similar", proximity = 4, note = "Melodic, playful neo-soul-leaning rap from the same Midwest circle." },
+  { to = "mick-jenkins", type = "scene", proximity = 4, note = "Chicago peer making thoughtful, jazz-tinged conscious rap." },
+  { to = "chance-the-rapper", type = "scene", proximity = 4, note = "Chicago's 2010s alternative rap wave; Saba was featured on 'Angels'." },
+  { to = "kendrick-lamar", type = "influence", proximity = 3, note = "Narrative, deeply personal concept albums in the same vein." },
+  { to = "joey-purp", type = "scene", proximity = 3, note = "Part of the same 2010s Chicago independent hip hop scene." },
+]

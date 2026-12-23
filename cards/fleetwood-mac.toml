@@ -6,4 +6,23 @@ begin = "1967"
 end = "2022"
 origin = "London"
 
-tags = ["uk", "60s"]
+tags = ["soft-rock", "pop-rock", "british-blues", "blues-rock", "uk", "60s"]
+
+tops = [
+  "Dreams",
+  "Go Your Own Way",
+  "The Chain",
+  "Rhiannon",
+  "Landslide",
+  "Everywhere",
+  "Albatross",
+  "Don’t Stop",
+  "Sara",
+]
+
+links = [
+  { to = "eagles", type = "similar", proximity = 4, note = "Both are definitive 1970s California soft rock hitmakers." },
+  { to = "john-mayall-and-the-bluesbreakers", type = "scene", proximity = 4, note = "The founders of the Peter Green era came from this band during the British blues boom." },
+  { to = "chicken-shack", type = "scene", proximity = 3, note = "They were Blue Horizon stablemates in the late-1960s British blues boom; Christine McVie came from this band." },
+  { to = "haim", type = "influence", proximity = 3, note = "Their harmony-driven soft rock draws openly on Rumours-era Fleetwood Mac." },
+]

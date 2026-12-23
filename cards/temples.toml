@@ -5,4 +5,26 @@ spotify = "4ogwGU9VPWrnVBs1GEwZVV"
 begin = "2012"
 origin = "Kettering"
 
-tags = ["uk", "2010s"]
+tags = ["neo-psychedelia", "psychedelic-rock", "psychedelic-pop", "uk", "2010s"]
+
+tops = [
+  "Shelter Song",
+  "Keep in the Dark",
+  "Mesmerise",
+  "Colours to Life",
+  "The Golden Throne",
+  "Sun Structures",
+  "Certainty",
+  "Strange or Be Forgotten",
+  "Hot Motion",
+  "Move With the Season",
+]
+
+links = [
+  { to = "tame-impala", type = "similar", proximity = 5, note = "The leading 2010s neo-psychedelic band, with the same 60s-inspired sound." },
+  { to = "pond", type = "similar", proximity = 4, note = "Glammy psych-pop revivalists from the same wave." },
+  { to = "jacco-gardner", type = "similar", proximity = 4, note = "Baroque 60s psych-pop revival from the same years." },
+  { to = "mgmt", type = "similar", proximity = 3, note = "Synthy psychedelic pop close to Temples' later records." },
+  { to = "t-rex", type = "influence", proximity = 4, note = "Bagshaw's glam-psych look and sound owes much to Marc Bolan." },
+  { to = "the-byrds", type = "influence", proximity = 4, note = "The jangly 12-string psych of Sun Structures comes from them." },
+]

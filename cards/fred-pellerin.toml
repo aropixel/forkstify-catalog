@@ -5,4 +5,17 @@ spotify = "4mmbxcnICvLE3Z3FC3YFh9"
 begin = "1976"
 origin = "Saint-Élie-de-Caxton"
 
-tags = []
+tags = ["chanson-quebecoise", "contemporary-folk", "spoken-word"]
+
+tops = [
+  "Silence",
+  "Mommy",
+  "C’est un monde",
+  "Plus tard qu’on pense",
+  "La Mère‐chanson",
+]
+
+links = [
+  { to = "gilles-vigneault", type = "influence", proximity = 4, note = "Quebec poet-singer rooted in rural storytelling and tradition." },
+  { to = "michel-faubert", type = "similar", proximity = 4, note = "Quebec storyteller and singer who revives traditional songs and tales." },
+]

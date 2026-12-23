@@ -5,4 +5,26 @@ spotify = "7keGfmQR4X5w0two1xKZ7d"
 begin = "1996"
 origin = "Aix-en-Provence"
 
-tags = ["fr"]
+tags = ["tropical-house", "dance-pop", "house", "nu-disco", "fr"]
+
+tops = [
+  "This Girl",
+  "Never Going Home",
+  "Clap Your Hands",
+  "Don’t You Know",
+  "I Feel So Bad",
+  "Lipstick",
+  "Substitution",
+  "Be Right Here",
+  "Paris",
+  "Dopamine",
+]
+
+links = [
+  { to = "lost-frequencies", type = "similar", proximity = 5, note = "Melodic, radio-friendly deep/tropical house from the same generation; he also remixed Kungs." },
+  { to = "robin-schulz", type = "similar", proximity = 4, note = "Leading figure of mid-2010s chart tropical house; he remixed 'Clap Your Hands'." },
+  { to = "purple-disco-machine", type = "similar", proximity = 4, note = "Disco-house pop; the two made 'Substitution' together." },
+  { to = "felix-jaehn", type = "similar", proximity = 4, note = "Young European producer who also scored chart hits by remixing an organic, soulful track into tropical house." },
+  { to = "ofenbach", type = "scene", proximity = 3, note = "French chart house producers of the same era." },
+  { to = "martin-solveig", type = "scene", proximity = 3, note = "An earlier French house-pop hitmaker who blazed the same trail." },
+]

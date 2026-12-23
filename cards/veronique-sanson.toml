@@ -5,4 +5,26 @@ spotify = "4zxH2Yu5AvPNRdEDBz120D"
 begin = "1949"
 origin = "Boulogne-Billancourt"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop-rock", "singer-songwriter", "fr"]
+
+tops = [
+  "Amoureuse",
+  "Besoin de personne",
+  "Chanson sur une drôle de vie",
+  "Vancouver",
+  "Ma révérence",
+  "Une nuit sur son épaule",
+  "Rien que de l'eau",
+  "Le temps est assassin",
+  "Toute une vie sans te voir",
+  "Alia Souza",
+]
+
+links = [
+  { to = "france-gall", type = "scene", proximity = 4, note = "French pop of the same era, shaped by Michel Berger's songwriting." },
+  { to = "michel-polnareff", type = "similar", proximity = 4, note = "French pop led by piano and influenced by American music, with ambitious arrangements." },
+  { to = "william-sheller", type = "similar", proximity = 3, note = "French singer-songwriter who writes at the piano and leans toward rich, orchestral pop." },
+  { to = "julien-clerc", type = "scene", proximity = 3, note = "Major voice of 1970s French variété." },
+  { to = "carole-king", type = "similar", proximity = 3, note = "Piano-based songwriting of the 1970s, close to Sanson's American influences." },
+  { to = "joni-mitchell", type = "similar", proximity = 3, note = "Female singer-songwriter of the 1970s with complex, personal songs." },
+]

@@ -5,4 +5,26 @@ spotify = "1hcdI2N1023RvSwLzTtdsp"
 begin = "1984"
 origin = "Coatepec"
 
-tags = ["mx"]
+tags = ["latin-pop", "bolero", "son-jarocho", "folk-pop", "mx"]
+
+tops = [
+  "Hasta la raíz",
+  "Tú sí sabes quererme",
+  "Nunca es suficiente",
+  "En el 2000",
+  "Ella es bonita",
+  "Lo que construimos",
+  "Mi tierra veracruzana",
+  "Danza de gardenias",
+  "La llorona",
+  "De todas las flores",
+]
+
+links = [
+  { to = "julieta-venegas", type = "similar", proximity = 4, note = "Mexican singer-songwriter with folk-tinged pop, a frequent kindred voice." },
+  { to = "carla-morrison", type = "scene", proximity = 4, note = "Mexican indie-pop singer-songwriter of the same era." },
+  { to = "silvana-estrada", type = "similar", proximity = 4, note = "Veracruz-rooted singer who revisits Latin American song traditions." },
+  { to = "mon-laferte", type = "similar", proximity = 3, note = "Mixes pop with boleros and Latin American folklore, and has collaborated with her." },
+  { to = "ximena-sarinana", type = "scene", proximity = 3, note = "Mexican pop singer-songwriter of the same generation." },
+  { to = "jorge-drexler", type = "similar", proximity = 3, note = "Poetic Latin American songwriting, and a collaborator." },
+]

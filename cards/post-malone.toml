@@ -5,4 +5,25 @@ spotify = "246dkjvS1zLTtiykXe5h60"
 begin = "1995"
 origin = "Syracuse"
 
-tags = ["us"]
+tags = ["pop-rap", "pop", "hip-hop", "country-pop", "us"]
+
+tops = [
+  "rockstar",
+  "Circles",
+  "Sunflower (Spider‐Man: Into the Spider‐Verse)",
+  "Congratulations",
+  "White Iverson",
+  "Better Now",
+  "Psycho",
+  "Wow.",
+  "I Had Some Help",
+  "Goodbyes",
+]
+
+links = [
+  { to = "juice-wrld", type = "similar", proximity = 4, note = "Melodic, emotional rap that sits between hip hop and pop-rock." },
+  { to = "the-kid-laroi", type = "similar", proximity = 4, note = "Melodic rap-pop that crosses into rock, following Post Malone's lead." },
+  { to = "swae-lee", type = "similar", proximity = 4, note = "Melodic hip hop crooner and his partner on 'Sunflower'." },
+  { to = "travis-scott", type = "scene", proximity = 3, note = "A leading voice of the same late-2010s wave of melodic trap." },
+  { to = "morgan-wallen", type = "similar", proximity = 3, note = "His country-era collaborator ('I Had Some Help'), mixing country with hip hop." },
+]

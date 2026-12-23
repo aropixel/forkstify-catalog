@@ -5,4 +5,25 @@ spotify = "2BpAc5eK7Rz5GAwSp9UYXa"
 begin = "1983"
 origin = "Leksand"
 
-tags = ["se"]
+tags = ["contemporary-folk", "singer-songwriter", "indie-folk", "se"]
+
+tops = [
+  "King of Spain",
+  "Love Is All",
+  "The Gardener",
+  "The Wild Hunt",
+  "1904",
+  "I Won’t Be Found",
+  "Revelation Blues",
+  "Burden of Tomorrow",
+  "Troubles Will Be Gone",
+  "Sagres",
+]
+
+links = [
+  { to = "bob-dylan", type = "influence", proximity = 4, note = "Matsson's nasal voice and fingerpicked folk are often compared to early Dylan." },
+  { to = "jose-gonzalez", type = "similar", proximity = 4, note = "Swedish solo acoustic singer-songwriter of the same era." },
+  { to = "bon-iver", type = "similar", proximity = 3, note = "Intimate 2000s–2010s indie folk; the two have toured together." },
+  { to = "iron-and-wine", type = "similar", proximity = 3, note = "Delicate fingerpicked indie folk." },
+  { to = "first-aid-kit", type = "scene", proximity = 3, note = "Swedish band that also plays American-style folk." },
+]

@@ -5,10 +5,28 @@ spotify = "3ayds6VIVBx3CU5NSNCDbq"
 begin = "1943"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "ye-ye", "garage-rock", "beat-music", "fr"]
 
 links = [
   { to = "thomas-dutronc", type = "family" },
   { to = "francoise-hardy", type = "family" },
   { to = "alain-chamfort", type = "collab" },
+  { to = "serge-gainsbourg", type = "similar", proximity = 4, note = "A fellow ironic, provocative French pop dandy of the 60s and 70s." },
+  { to = "antoine", type = "scene", proximity = 4, note = "Sharp, satirical French beat-pop of the same 1966–67 Paris moment." },
+  { to = "nino-ferrer", type = "scene", proximity = 4, note = "Similar mix of humour, rhythm & blues and rock in 60s French pop." },
+  { to = "michel-polnareff", type = "scene", proximity = 3, note = "Major French pop-rock figure of the same late-60s generation." },
+  { to = "the-kinks", type = "influence", proximity = 3, note = "Dutronc's sardonic, social-satire beat songs echo Ray Davies' style." },
+]
+
+tops = [
+  "Et moi, et moi, et moi",
+  "Les Cactus",
+  "Il est cinq heures, Paris s’éveille",
+  "L'Opportuniste",
+  "Le Responsable",
+  "On nous cache tout, on nous dit rien",
+  "Les Play Boys",
+  "J’aime les filles",
+  "L’Hôtesse de l’air",
+  "Gentleman cambrioleur",
 ]

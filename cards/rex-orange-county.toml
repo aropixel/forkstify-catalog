@@ -5,4 +5,25 @@ spotify = "7pbDxGE6nQSZVfiFdq9lOL"
 begin = "1998"
 origin = "Haslemere"
 
-tags = []
+tags = ["bedroom-pop", "indie-pop", "alternative-r-and-b", "soul"]
+
+tops = [
+  "Loving Is Easy",
+  "Best Friend",
+  "Sunflower",
+  "Pluto Projector",
+  "10/10",
+  "Television / So Far So Good",
+  "Happiness",
+  "Face to Face",
+  "Corduroy Dreams",
+  "Never Had the Balls",
+]
+
+links = [
+  { to = "cuco", type = "similar", proximity = 4, note = "Gentle, jazzy bedroom pop from the same late-2010s internet wave." },
+  { to = "clairo", type = "similar", proximity = 4, note = "Young bedroom-pop songwriter of the same generation and audience." },
+  { to = "boy-pablo", type = "similar", proximity = 4, note = "Sweet, lo-fi indie pop love songs from the same scene." },
+  { to = "benny-sings", type = "similar", proximity = 4, note = "Soft-soul piano pop; the two wrote and recorded 'Loving Is Easy' together." },
+  { to = "tyler-the-creator", type = "influence", proximity = 3, note = "Championed Rex early, featured him on Flower Boy, and shares his jazzy chords." },
+]

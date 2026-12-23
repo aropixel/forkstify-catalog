@@ -5,4 +5,25 @@ spotify = "72OaDtakiy6yFqkt4TsiFt"
 begin = "1946"
 origin = "El Centro"
 
-tags = ["us"]
+tags = ["dance-pop", "pop-rock", "pop", "folk-rock", "us"]
+
+tops = [
+  "Believe",
+  "If I Could Turn Back Time",
+  "Gypsys, Tramps & Thieves",
+  "Half-Breed",
+  "Dark Lady",
+  "Bang Bang (My Baby Shot Me Down)",
+  "The Shoop Shoop Song (It's in His Kiss)",
+  "I Found Someone",
+  "Strong Enough",
+  "Just Like Jesse James",
+]
+
+links = [
+  { to = "tina-turner", type = "similar", proximity = 4, note = "A '60s singer who reinvented herself as an '80s pop-rock diva." },
+  { to = "madonna", type = "similar", proximity = 4, note = "Pop icon known for constant reinvention and dance-pop comebacks." },
+  { to = "bette-midler", type = "similar", proximity = 3, note = "Big-voiced entertainer moving between pop, ballads and showbiz." },
+  { to = "kylie-minogue", type = "similar", proximity = 3, note = "Dance-pop diva with the same late-'90s disco-pop revival." },
+  { to = "dusty-springfield", type = "similar", proximity = 3, note = "'60s female pop singer who also recorded soul albums in Memphis." },
+]

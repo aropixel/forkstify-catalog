@@ -5,8 +5,26 @@ spotify = "7lMgpN1tEBQKpRoUMKB8iw"
 begin = "1984"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["pop-rap", "hip-hop", "afrobeats", "fr"]
 
 links = [
   { to = "sexion-d-assaut", type = "member", note = "member (…–…)" },
+  { to = "gims", type = "scene", proximity = 5, note = "Fellow Sexion d'Assaut member with the same pop-rap crossover career." },
+  { to = "lefa", type = "scene", proximity = 4, note = "Another Sexion d'Assaut rapper who went solo." },
+  { to = "soprano", type = "similar", proximity = 4, note = "Family-friendly French pop rap aimed at the radio." },
+  { to = "dadju", type = "similar", proximity = 4, note = "Parisian urban pop that mixes rap and Afro sounds." },
+  { to = "keblack", type = "similar", proximity = 3, note = "French urban pop with Afro-tinged choruses." },
+]
+
+tops = [
+  "Sur ma route",
+  "Mme Pavoshko",
+  "Je suis chez moi",
+  "Ailleurs",
+  "On s’fait du mal",
+  "Je garde le sourire",
+  "La nuit porte conseil",
+  "Tu sais (Hymne officiel de la francophonie)",
+  "Bon (Prologue)",
+  "Death Note",
 ]

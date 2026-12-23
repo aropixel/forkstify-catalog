@@ -5,4 +5,27 @@ spotify = "0XNa1vTidXlvJ2gHSsRi4A"
 begin = "2001"
 origin = "Glasgow"
 
-tags = ["uk", "2000s"]
+tags = ["indie-rock", "post-punk-revival", "dance-punk", "art-rock", "uk", "2000s"]
+
+tops = [
+  "Take Me Out",
+  "Do You Want To",
+  "The Dark of the Matinée",
+  "No You Girls",
+  "Michael",
+  "This Fire",
+  "Walk Away",
+  "Ulysses",
+  "Love Illumination",
+  "Right Action",
+]
+
+links = [
+  { to = "bloc-party", type = "similar", proximity = 5, note = "Angular, danceable UK post-punk revival from the same years." },
+  { to = "the-strokes", type = "similar", proximity = 4, note = "Key band of the early-2000s garage and post-punk revival." },
+  { to = "kaiser-chiefs", type = "scene", proximity = 4, note = "Arty British indie with catchy hooks from the mid-2000s." },
+  { to = "interpol", type = "similar", proximity = 3, note = "Post-punk revivalists of the same wave." },
+  { to = "the-rapture", type = "similar", proximity = 3, note = "Dance-punk with disco beats and wiry guitars." },
+  { to = "talking-heads", type = "influence", proximity = 4, note = "Nervy, rhythmic art-punk that shaped their sound." },
+  { to = "orange-juice", type = "influence", proximity = 4, note = "Glasgow post-punk forerunners of their jangly, arch style." },
+]

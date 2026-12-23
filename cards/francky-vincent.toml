@@ -5,4 +5,23 @@ spotify = "2f1sCYchPgMRLazyu8XG2h"
 begin = "1956"
 origin = "Pointe-à-Pitre"
 
-tags = ["gp"]
+tags = ["zouk", "comedy", "gp"]
+
+tops = [
+  "Fruit de la passion",
+  "Alice ça glisse",
+  "Tu veux mon zizi",
+  "Le Tourment d’amour",
+  "Le Tombeur",
+  "Vas Y Francky, C'Est Bon (Nouvelle Génération)",
+  "La chatte à la voisine",
+  "Ma cousine",
+  "Belle",
+  "Ça va chauffer",
+]
+
+links = [
+  { to = "zouk-machine", type = "scene", proximity = 4, note = "Guadeloupean zouk hitmakers who were on French charts in the same years." },
+  { to = "kassav", type = "scene", proximity = 3, note = "The band that defined the zouk Francky Vincent plays." },
+  { to = "patrick-sebastien", type = "similar", proximity = 3, note = "Saucy, comic party songs aimed at French festive audiences." },
+]

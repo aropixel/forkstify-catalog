@@ -4,4 +4,21 @@ mbid = "cfd5ad67-2603-41c2-a2c3-9e9659dc3bd6"
 spotify = "2VXsRo1aTjdh4KydrrKtF2"
 begin = "1978"
 
-tags = ["fr"]
+tags = ["hip-hop", "experimental-hip-hop", "abstract-hip-hop", "fr"]
+
+tops = [
+  "Airmax",
+  "Broka Billy",
+  "Algèbre",
+  "Guacha",
+  "Sea Sex et Grems",
+  "Vampire",
+  "Buffy",
+  "Place de la com",
+]
+
+links = [
+  { to = "fuzati", type = "scene", proximity = 4, note = "Fellow member of Klub des 7 from the left-field French rap scene." },
+  { to = "ttc", type = "similar", proximity = 4, note = "Offbeat, electro-leaning French rap of the 2000s." },
+  { to = "svinkels", type = "scene", proximity = 3, note = "Group of Gérard Baste, his Klub des 7 bandmate, from the same irreverent French rap scene." },
+]

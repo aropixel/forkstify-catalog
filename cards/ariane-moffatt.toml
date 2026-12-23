@@ -5,4 +5,26 @@ spotify = "5x9UA1g9OYt1wCyPb0YN8l"
 begin = "1979"
 origin = "Saint-Romuald"
 
-tags = []
+tags = ["chanson-quebecoise", "electropop", "indie-pop", "singer-songwriter"]
+
+tops = [
+  "Point de mire",
+  "Poussière d’ange",
+  "Je veux tout",
+  "Réverbère",
+  "Mon corps",
+  "Hiver Mile‐End",
+  "Debout",
+  "Les apparences",
+  "Soleil chaleur (Soleil + chaleur + toi + moi)",
+  "Montréal",
+]
+
+links = [
+  { to = "pierre-lapointe", type = "scene", proximity = 4, note = "Leading figure of the same 2000s Québec pop-chanson generation." },
+  { to = "cour-de-pirate", type = "similar", proximity = 4, note = "Montréal singer-songwriter in a French-language pop vein." },
+  { to = "daniel-belanger", type = "influence", proximity = 4, note = "Québec pop auteur whose electronic-tinged chanson prefigured hers." },
+  { to = "marie-pierre-arthur", type = "scene", proximity = 4, note = "Québec singer-songwriter from the same Montréal circle." },
+  { to = "salome-leclerc", type = "similar", proximity = 3, note = "Québec singer-songwriter mixing chanson and indie textures." },
+  { to = "klo-pelgag", type = "scene", proximity = 3, note = "Inventive Québec chanson-pop artist from a younger wave." },
+]

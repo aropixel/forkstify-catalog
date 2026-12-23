@@ -5,4 +5,24 @@ spotify = "0QcZD8V0Ug1KINWBSyG0dB"
 begin = "1981"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["hardcore-hip-hop", "hip-hop", "trap", "comedy-hip-hop", "fr"]
+
+tops = [
+  "Pyramides",
+  "Plus haut (Les marches de l’empereur Saison 3 / épisode 1)",
+  "Inferno",
+  "Mariah",
+  "Ogre",
+  "Sadisme et Perversion",
+  "Purification",
+  "Amour",
+  "Tricératops",
+  "Hybride Exo",
+]
+
+links = [
+  { to = "seth-gueko", type = "scene", proximity = 4, note = "A fellow Néochrome rapper with the same vulgar, punchline-heavy hardcore style." },
+  { to = "zekwe-ramos", type = "scene", proximity = 4, note = "Néochrome founder and a frequent partner on the crew's Île-de-France street rap." },
+  { to = "kaaris", type = "similar", proximity = 3, note = "Dark, over-the-top trap rap built on crude, outrageous imagery." },
+  { to = "vald", type = "similar", proximity = 3, note = "Absurd, provocative 'trash' French rap that owes a lot to Alkpote's persona." },
+]

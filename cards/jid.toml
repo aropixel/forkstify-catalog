@@ -5,4 +5,26 @@ spotify = "6U3ybJ9UHNKEdsH7ktGBZ7"
 begin = "1990"
 origin = "Atlanta"
 
-tags = ["us"]
+tags = ["southern-hip-hop", "hip-hop", "conscious-hip-hop", "alternative-hip-hop", "us"]
+
+tops = [
+  "Surround Sound",
+  "Off Deez",
+  "NEVER",
+  "151 Rum",
+  "Skrawberries",
+  "Crack Sandwich",
+  "Dance Now",
+  "Hasta Luego",
+  "EdEddnEddy",
+  "Enemy (from the series Arcane League of Legends)",
+]
+
+links = [
+  { to = "earthgang", type = "scene", proximity = 5, note = "Fellow Atlanta rappers, his bandmates in Spillage Village and labelmates at Dreamville." },
+  { to = "j-cole", type = "influence", proximity = 4, note = "His mentor and label boss, a lyric-heavy rapper who shaped his path." },
+  { to = "kendrick-lamar", type = "similar", proximity = 4, note = "Dense, technical, jazz-tinged lyricism." },
+  { to = "denzel-curry", type = "similar", proximity = 4, note = "A Southern rapper with fast, aggressive, technical flows from the same generation." },
+  { to = "smino", type = "similar", proximity = 3, note = "Elastic flows over soulful, offbeat production." },
+  { to = "outkast", type = "influence", proximity = 4, note = "The Atlanta forerunners whose eccentric Southern style he carries on." },
+]

@@ -6,4 +6,27 @@ begin = "1975"
 end = "2015"
 origin = "London"
 
-tags = ["uk", "70s"]
+tags = ["heavy-metal", "speed-metal", "hard-rock", "nwobhm", "uk", "70s"]
+
+tops = [
+  "Ace of Spades",
+  "Overkill",
+  "Bomber",
+  "Orgasmatron",
+  "Iron Fist",
+  "Killed by Death",
+  "Motörhead",
+  "No Class",
+  "Eat the Rich",
+  "Stay Clean",
+]
+
+links = [
+  { to = "venom", type = "influence", proximity = 4, note = "Took Motörhead's raw speed and dirt toward black and thrash metal." },
+  { to = "tank", type = "similar", proximity = 4, note = "Power trio openly modelled on Motörhead's fast, filthy rock'n'roll." },
+  { to = "girlschool", type = "scene", proximity = 4, note = "Close NWOBHM allies; together they made the St Valentines Day Massacre EP." },
+  { to = "metallica", type = "influence", proximity = 4, note = "Thrash pioneers who name Motörhead as a core influence." },
+  { to = "discharge", type = "influence", proximity = 3, note = "UK hardcore that crossed punk with Motörhead-style speed." },
+  { to = "ramones", type = "similar", proximity = 3, note = "Fast, stripped-down rock'n'roll; Motörhead wrote the song 'Ramones' as a tribute." },
+  { to = "saxon", type = "scene", proximity = 3, note = "Leading bands of the same British heavy metal wave." },
+]

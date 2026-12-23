@@ -5,4 +5,26 @@ spotify = "4mw86zm4QZIL8SksdyE6OU"
 begin = "1997"
 origin = "Reykjavík"
 
-tags = ["is", "90s"]
+tags = ["folktronica", "idm", "indietronica", "experimental-electronic", "is", "90s"]
+
+tops = [
+  "Green Grass of Tunnel",
+  "Við erum með landakort af píanóinu",
+  "The Ballad of the Broken Birdie Records",
+  "Sing Me Out the Window",
+  "Weeping Rock, Rock",
+  "Nightly Cares",
+  "They Made Frogs Smoke ’til They Exploded",
+  "Smell Memory",
+  "Awake on a Train",
+  "Blessed Brambles",
+]
+
+links = [
+  { to = "sigur-ros", type = "scene", proximity = 4, note = "Reykjavík post-rock peers of the same era, sharing members and a dreamy Icelandic sound." },
+  { to = "amiina", type = "scene", proximity = 4, note = "Icelandic chamber-electronic ensemble with a similar delicate, toy-instrument sound." },
+  { to = "lali-puna", type = "similar", proximity = 4, note = "Soft female vocals over glitchy indietronica." },
+  { to = "boards-of-canada", type = "similar", proximity = 4, note = "Nostalgic, warped analog electronica." },
+  { to = "the-notwist", type = "similar", proximity = 3, note = "Indietronica mixing acoustic instruments with glitch." },
+  { to = "four-tet", type = "similar", proximity = 3, note = "Folktronica built on organic samples and fragile textures." },
+]

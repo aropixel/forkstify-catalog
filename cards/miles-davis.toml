@@ -6,8 +6,27 @@ begin = "1926"
 end = "1991"
 origin = "Alton"
 
-tags = ["us"]
+tags = ["modal-jazz", "hard-bop", "cool-jazz", "jazz-fusion", "us"]
 
 links = [
   { to = "miles-davis-quintet", type = "member", note = "member (…–…)" },
+  { to = "chet-baker", type = "similar", proximity = 4, note = "Lyrical, muted cool-jazz trumpet from the same era." },
+  { to = "clifford-brown", type = "similar", proximity = 4, note = "Defining hard bop trumpeter of the mid-1950s." },
+  { to = "dizzy-gillespie", type = "influence", proximity = 4, note = "The bebop trumpet master young Miles learned from." },
+  { to = "freddie-hubbard", type = "similar", proximity = 3, note = "Hard bop and post-bop trumpet in Miles's footsteps." },
+  { to = "weather-report", type = "influence", proximity = 3, note = "Jazz fusion band that grew out of Miles's electric period." },
+  { to = "mahavishnu-orchestra", type = "influence", proximity = 3, note = "Fusion offshoot of the Bitches Brew sessions." },
+]
+
+tops = [
+  "So What",
+  "Blue in Green",
+  "All Blues",
+  "Freddie Freeloader",
+  "’Round Midnight",
+  "Milestones",
+  "My Funny Valentine",
+  "Concierto de Aranjuez",
+  "Flamenco Sketches",
+  "Miles Runs the Voodoo Down",
 ]

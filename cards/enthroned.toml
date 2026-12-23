@@ -5,4 +5,23 @@ spotify = "5lmT6zZl7aPNg8hv5UrJGz"
 begin = "1993"
 origin = "Brussels"
 
-tags = ["be", "90s"]
+tags = ["black-metal", "be", "90s"]
+
+tops = [
+  "Evil Church",
+  "Ha Shaitan",
+  "Under the Holocaust",
+  "Rites of the Northern Fullmoon",
+  "At the Sound of the Millennium Black Bells",
+  "Armoured Bestial Hell",
+  "Carnage in Worlds Beyond",
+  "Goatlust",
+  "Pentagrammaton",
+]
+
+links = [
+  { to = "marduk", type = "similar", proximity = 4, note = "Fast, relentless orthodox black metal of the same era." },
+  { to = "dark-funeral", type = "similar", proximity = 4, note = "Blasting satanic black metal of the second wave." },
+  { to = "ancient-rites", type = "scene", proximity = 3, note = "The other leading Belgian black metal band of the 1990s." },
+  { to = "gorgoroth", type = "similar", proximity = 3, note = "Raw second-wave satanic black metal." },
+]

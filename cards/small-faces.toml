@@ -6,4 +6,26 @@ begin = "1965"
 end = "1978"
 origin = "London"
 
-tags = ["uk", "60s"]
+tags = ["mod", "british-rhythm-and-blues", "psychedelic-rock", "freakbeat", "uk", "60s"]
+
+tops = [
+  "Itchycoo Park",
+  "All or Nothing",
+  "Lazy Sunday",
+  "Tin Soldier",
+  "Sha-La-La-La-Lee",
+  "Here Come the Nice",
+  "What'cha Gonna Do About It",
+  "Afterglow of Your Love",
+  "My Mind’s Eye",
+  "Song of a Baker",
+]
+
+links = [
+  { to = "the-who", type = "scene", proximity = 5, note = "The other great London mod band of the mid-60s." },
+  { to = "the-kinks", type = "similar", proximity = 4, note = "Very English, music-hall-tinged 60s beat and pop." },
+  { to = "the-creation", type = "scene", proximity = 4, note = "Mod and freakbeat contemporaries." },
+  { to = "the-action", type = "scene", proximity = 4, note = "Soul-loving London mod band of the same era." },
+  { to = "paul-weller", type = "influence", proximity = 3, note = "A long-time champion of the Small Faces whose mod revival owes them a lot." },
+  { to = "ocean-colour-scene", type = "influence", proximity = 3, note = "90s band built on the Small Faces' mod-soul sound." },
+]

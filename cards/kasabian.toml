@@ -5,4 +5,25 @@ spotify = "11wRdbnoYqRddKBrpHt4Ue"
 begin = "1997"
 origin = "Leicester"
 
-tags = ["uk", "90s"]
+tags = ["indie-rock", "post-britpop", "electronic-rock", "neo-psychedelia", "uk", "90s"]
+
+tops = [
+  "Club Foot",
+  "Fire",
+  "Underdog",
+  "Shoot the Runner",
+  "Empire",
+  "L.S.F. (Lost Souls Forever)",
+  "Vlad the Impaler",
+  "Days Are Forgotten",
+  "Where Did All the Love Go?",
+  "Processed Beats",
+]
+
+links = [
+  { to = "primal-scream", type = "similar", proximity = 5, note = "The same mix of rock swagger, psychedelia and dance beats." },
+  { to = "oasis", type = "similar", proximity = 4, note = "Big-chorus British lad rock. Kasabian were seen as heirs to Oasis." },
+  { to = "the-stone-roses", type = "influence", proximity = 4, note = "Madchester's groove and attitude shaped Kasabian's sound." },
+  { to = "happy-mondays", type = "influence", proximity = 3, note = "Their baggy dance-rock hedonism is a clear ancestor." },
+  { to = "the-prodigy", type = "similar", proximity = 3, note = "Electronic rock with breakbeats; the two bands collaborated on Rocket Fuel." },
+]

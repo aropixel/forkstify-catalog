@@ -6,4 +6,25 @@ begin = "1989"
 end = "2009"
 origin = "Wigan"
 
-tags = ["uk", "80s"]
+tags = ["britpop", "neo-psychedelia", "alternative-rock", "shoegaze", "uk", "80s"]
+
+tops = [
+  "Bitter Sweet Symphony",
+  "The Drugs Don’t Work",
+  "Lucky Man",
+  "Sonnet",
+  "History",
+  "Love Is Noise",
+  "Slide Away",
+  "This Is Music",
+  "On Your Own",
+  "Blue",
+]
+
+links = [
+  { to = "spiritualized", type = "similar", proximity = 4, note = "Spacey, drawn-out psychedelic rock with orchestral swells." },
+  { to = "oasis", type = "scene", proximity = 4, note = "Northern English Britpop peers and friends." },
+  { to = "the-stone-roses", type = "influence", proximity = 3, note = "Northern psychedelic guitar rock that came before them." },
+  { to = "ride", type = "similar", proximity = 3, note = "Early-'90s UK guitar music with layered, dreamy sounds." },
+  { to = "doves", type = "similar", proximity = 3, note = "Sweeping, melancholic Northern English rock." },
+]

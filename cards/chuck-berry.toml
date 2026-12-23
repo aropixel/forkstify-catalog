@@ -6,4 +6,27 @@ begin = "1926"
 end = "2017"
 origin = "St. Louis"
 
-tags = ["us"]
+tags = ["rock-and-roll", "r-and-b", "blues", "us"]
+
+tops = [
+  "Johnny B. Goode",
+  "Maybellene",
+  "Roll Over Beethoven",
+  "Rock and Roll Music",
+  "Sweet Little Sixteen",
+  "You Never Can Tell",
+  "No Particular Place to Go",
+  "Memphis, Tennessee",
+  "Carol",
+  "Too Much Monkey Business",
+]
+
+links = [
+  { to = "little-richard", type = "scene", proximity = 4, note = "A fellow founding father of 1950s rock and roll." },
+  { to = "bo-diddley", type = "scene", proximity = 4, note = "Another Chess Records pioneer of guitar-driven rock and roll." },
+  { to = "louis-jordan", type = "influence", proximity = 4, note = "His jump blues shaped Berry's storytelling and rhythm." },
+  { to = "the-rolling-stones", type = "influence", proximity = 4, note = "Their early repertoire and Keith Richards' guitar came straight from Berry." },
+  { to = "the-beatles", type = "influence", proximity = 4, note = "Covered his songs and took up his songwriting model." },
+  { to = "jerry-lee-lewis", type = "scene", proximity = 3, note = "Another first-generation rock and roll star." },
+  { to = "t-bone-walker", type = "influence", proximity = 3, note = "His electric blues guitar style fed into Berry's licks." },
+]

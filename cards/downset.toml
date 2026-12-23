@@ -5,4 +5,23 @@ spotify = "6SBgDfIRb6IE9TrA6w8Zg6"
 begin = "1989"
 origin = "Los Angeles"
 
-tags = ["us", "80s"]
+tags = ["rap-metal", "rapcore", "hardcore-punk", "nu-metal", "us", "80s"]
+
+tops = [
+  "Anger",
+  "Ritual",
+  "About Ta Blast",
+  "Empower",
+  "Pocket Full of Fatcaps",
+  "Downset",
+  "Breed the Killer",
+  "Check Your People",
+]
+
+links = [
+  { to = "rage-against-the-machine", type = "similar", proximity = 5, note = "Political rap-metal from Los Angeles in the same years." },
+  { to = "biohazard", type = "similar", proximity = 4, note = "Hardcore crossed with hip-hop vocals." },
+  { to = "dog-eat-dog", type = "similar", proximity = 3, note = "Mid-1990s rapcore with hardcore roots." },
+  { to = "stuck-mojo", type = "similar", proximity = 3, note = "Heavy groove riffs under rapped vocals." },
+  { to = "hed-p-e", type = "scene", proximity = 3, note = "A Southern California rap-metal band from the same scene." },
+]

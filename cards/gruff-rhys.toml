@@ -5,8 +5,26 @@ spotify = "0dLSQG3IV62UNVhWUe6mx6"
 begin = "1970"
 origin = "Haverfordwest"
 
-tags = []
+tags = ["psychedelic-pop", "indie-pop", "art-pop", "alternative-rock"]
 
 links = [
   { to = "super-furry-animals", type = "member", note = "member (1994–…)" },
+  { to = "cate-le-bon", type = "scene", proximity = 4, note = "Welsh art-pop songwriter who sings in Welsh and English and has worked with Rhys." },
+  { to = "euros-childs", type = "scene", proximity = 4, note = "Welsh writer of whimsical, psychedelic bilingual pop from the same Cool Cymru generation." },
+  { to = "gorky-s-zygotic-mynci", type = "scene", proximity = 4, note = "Welsh psychedelic-folk-pop band from the 1990s scene that also produced Super Furry Animals." },
+  { to = "the-flaming-lips", type = "similar", proximity = 3, note = "Warm, playful psychedelic pop that mixes the cosmic with the absurd." },
+  { to = "kevin-ayers", type = "influence", proximity = 3, note = "Laid-back, eccentric British psych-pop songwriting that Rhys's solo work clearly draws on." },
+]
+
+tops = [
+  "Candylion",
+  "Shark Ridden Waters",
+  "American Interior",
+  "Sensations in the Dark",
+  "Honey All Over",
+  "Gyrru Gyrru Gyrru",
+  "Ni Yw Y Byd",
+  "Loan Your Loneliness",
+  "Can’t Carry On",
+  "Lonsome Words",
 ]

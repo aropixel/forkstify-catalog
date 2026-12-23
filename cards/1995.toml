@@ -6,9 +6,25 @@ begin = "2008"
 end = "2019"
 origin = "15e arrondissement de Paris"
 
-tags = ["fr", "2000s"]
+tags = ["hip-hop", "boom-bap", "fr", "2000s"]
 
 links = [
   { to = "alpha-wann", type = "member", note = "member (…–…)" },
   { to = "nekfeu", type = "member", note = "member (…–…)" },
+  { to = "sexion-d-assaut", type = "scene", proximity = 4, note = "Paris rap crew that broke through at the same time, early 2010s." },
+  { to = "lomepal", type = "scene", proximity = 3, note = "Paris rapper from the same early-2010s lyrical, boom-bap revival." },
+  { to = "hugo-tsr", type = "similar", proximity = 3, note = "Parisian boom-bap rap built on dense, technical lyrics." },
+  { to = "iam", type = "influence", proximity = 3, note = "Golden-age French rap the group openly paid tribute to." },
+  { to = "lunatic", type = "influence", proximity = 3, note = "Mid-90s French rap classic from the era the group's name refers to." },
+]
+
+tops = [
+  "La Source",
+  "La Flemme",
+  "Laisser une empreinte",
+  "Bienvenüe",
+  "La Suite",
+  "Réel",
+  "Bla bla bla",
+  "Flingue dessus",
 ]

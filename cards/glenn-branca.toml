@@ -6,4 +6,25 @@ begin = "1948"
 end = "2018"
 origin = "Harrisburg"
 
-tags = ["us"]
+tags = ["no-wave", "avant-garde", "experimental-rock", "minimalism", "us"]
+
+tops = [
+  "Lesson No. 1 for Electric Guitar",
+  "The Ascension",
+  "Dissonance",
+  "Light Field (In Consonance)",
+  "The Spectacular Commodity",
+  "Symphony No. 9: L'eve future",
+  "Indeterminate Activity of Resultant Masses",
+  "Lesson No. 2",
+  "Structure",
+]
+
+links = [
+  { to = "rhys-chatham", type = "similar", proximity = 5, note = "The other composer of massed, loud electric guitar music in 1970s–80s New York." },
+  { to = "sonic-youth", type = "influence", proximity = 4, note = "Their alternate tunings and guitar noise came directly from Branca's ensembles." },
+  { to = "swans", type = "scene", proximity = 4, note = "Loud, droning post–no wave band from the same downtown New York scene." },
+  { to = "tony-conrad", type = "influence", proximity = 3, note = "Drone and just-intonation pioneer behind Branca's overtone experiments." },
+  { to = "band-of-susans", type = "similar", proximity = 3, note = "Multi-guitar drone rock in the Branca/Chatham tradition." },
+  { to = "dna", type = "scene", proximity = 3, note = "Fellow figures of the late-70s no wave scene." },
+]

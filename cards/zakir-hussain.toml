@@ -6,4 +6,26 @@ begin = "1951"
 end = "2024"
 origin = "Mumbai"
 
-tags = ["in"]
+tags = ["hindustani-classical", "indian-classical", "world-fusion", "jazz-fusion", "in"]
+
+tops = [
+  "Making Music",
+  "Zakir",
+  "Water Girl",
+  "Toni",
+  "Sabah",
+  "Balinese Fantasy",
+  "Night Spinner",
+  "Triveni",
+  "Lineage",
+  "Sambandh",
+]
+
+links = [
+  { to = "ravi-shankar", type = "scene", proximity = 4, note = "Leading figure of Hindustani classical music, whom Hussain often accompanied." },
+  { to = "hariprasad-chaurasia", type = "scene", proximity = 4, note = "Bansuri master and frequent partner on classical and fusion records." },
+  { to = "shivkumar-sharma", type = "scene", proximity = 4, note = "Santoor player he recorded many classical albums with." },
+  { to = "trilok-gurtu", type = "similar", proximity = 4, note = "Indian percussionist who also bridges tabla tradition and jazz fusion." },
+  { to = "ali-akbar-khan", type = "scene", proximity = 3, note = "Sarod maestro from the same Hindustani classical world, with long US ties." },
+  { to = "john-mclaughlin", type = "similar", proximity = 4, note = "Indo-jazz fusion guitarist, his main partner in that style." },
+]

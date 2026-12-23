@@ -5,4 +5,27 @@ spotify = "3mZqziCJj4pq3P2VBpmK6p"
 begin = "2006"
 origin = "City of St Albans"
 
-tags = ["uk", "2000s"]
+tags = ["indietronica", "alternative-dance", "dance-punk", "indie-pop", "uk", "2000s"]
+
+tops = [
+  "Paris",
+  "Jump in the Pool",
+  "Skeleton Boy",
+  "On Board",
+  "Hawaiian Air",
+  "Live Those Days Tonight",
+  "Ex-Lover",
+  "Strobe",
+  "Love Like Waves",
+  "Silhouettes",
+]
+
+links = [
+  { to = "foals", type = "scene", proximity = 4, note = "Danceable British indie of the late 2000s, with math-rock and funk touches." },
+  { to = "delphic", type = "similar", proximity = 4, note = "Euphoric indie dance mixing guitars and house." },
+  { to = "cut-copy", type = "similar", proximity = 4, note = "Indie-dance with sunny synths and disco grooves." },
+  { to = "hot-chip", type = "similar", proximity = 4, note = "British electronic indie pop made for dancing." },
+  { to = "metronomy", type = "scene", proximity = 4, note = "Same British indietronica wave, same era." },
+  { to = "two-door-cinema-club", type = "similar", proximity = 3, note = "Upbeat, danceable indie pop of the same period." },
+  { to = "klaxons", type = "scene", proximity = 3, note = "From the same late-2000s UK indie-rave scene." },
+]

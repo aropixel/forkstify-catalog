@@ -5,4 +5,26 @@ spotify = "2wJ4vsxWd7df7dRU4KcoDe"
 begin = "1981"
 origin = "Clinton"
 
-tags = ["us"]
+tags = ["indie-rock", "indie-folk", "singer-songwriter", "us"]
+
+tops = [
+  "Every Time the Sun Comes Up",
+  "Seventeen",
+  "Serpents",
+  "Comeback Kid",
+  "Love More",
+  "One Day",
+  "Give Out",
+  "Jupiter 4",
+  "Taking Chances",
+  "Afraid of Nothing",
+]
+
+links = [
+  { to = "angel-olsen", type = "similar", proximity = 5, note = "Emotionally raw indie singer-songwriter moving from folk to fuller rock, like Van Etten." },
+  { to = "cat-power", type = "similar", proximity = 4, note = "Brooding, intimate indie songwriting led by a smoky voice." },
+  { to = "pj-harvey", type = "influence", proximity = 3, note = "Intense, confessional rock that shaped Van Etten's darker side." },
+  { to = "the-national", type = "scene", proximity = 3, note = "Brooklyn indie peers; Aaron Dessner produced her album Tramp." },
+  { to = "mitski", type = "similar", proximity = 3, note = "Confessional indie rock built on dramatic vocal delivery." },
+  { to = "weyes-blood", type = "similar", proximity = 3, note = "Moody, cinematic singer-songwriter rock with a lush sound." },
+]

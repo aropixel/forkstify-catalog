@@ -6,4 +6,24 @@ begin = "1917"
 end = "2008"
 origin = "Cayenne"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "bossa-nova", "jazz", "comedy", "fr"]
+
+tops = [
+  "Syracuse",
+  "Dans mon île",
+  "Le Loup, la Biche et le Chevalier",
+  "Le lion est mort ce soir",
+  "Zorro est arrivé",
+  "Le travail c'est la santé",
+  "Maladie d'amour",
+  "Minnie, petite souris",
+  "Le Martien",
+]
+
+links = [
+  { to = "antonio-carlos-jobim", type = "influence", proximity = 4, note = "Said \"Dans mon île\" helped inspire bossa nova's gentle style." },
+  { to = "joao-gilberto", type = "similar", proximity = 3, note = "Soft-voiced, hushed bossa-style crooning." },
+  { to = "charles-trenet", type = "scene", proximity = 3, note = "Swing-influenced French chanson of the same era." },
+  { to = "bourvil", type = "scene", proximity = 3, note = "Fellow French comic singer and entertainer." },
+  { to = "sacha-distel", type = "similar", proximity = 3, note = "Jazz guitarist turned light-hearted French crooner." },
+]

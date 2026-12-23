@@ -5,4 +5,25 @@ spotify = "6379rD5bSEwInazkKhZ9DM"
 begin = "1980"
 origin = "Nicosia"
 
-tags = ["fr"]
+tags = ["hip-hop", "pop-rap", "conscious-hip-hop", "fr"]
+
+tops = [
+  "La Boulette (génération nan nan)",
+  "DJ",
+  "Jeune demoiselle",
+  "Ma France à moi",
+  "Confessions nocturnes",
+  "Dans ma bulle",
+  "Incassables",
+  "Peter Pan",
+  "Enfants du désert",
+  "Mon répertoire",
+]
+
+links = [
+  { to = "keny-arkana", type = "similar", proximity = 4, note = "Female French rapper with committed, socially aware lyrics." },
+  { to = "kery-james", type = "similar", proximity = 4, note = "Conscious French rap with introspective writing." },
+  { to = "sinik", type = "scene", proximity = 3, note = "French rap star of the same mid-2000s mainstream wave." },
+  { to = "abd-al-malik", type = "scene", proximity = 3, note = "Literary, socially minded French rap from the same era." },
+  { to = "vitaa", type = "similar", proximity = 3, note = "French urban pop that Diam's helped launch through \"Confessions nocturnes\"." },
+]

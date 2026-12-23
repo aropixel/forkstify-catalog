@@ -6,8 +6,26 @@ begin = "1964"
 end = "2022"
 origin = "Ellensburg"
 
-tags = ["us"]
+tags = ["alternative-rock", "singer-songwriter", "blues-rock", "americana", "us"]
 
 links = [
   { to = "queens-of-the-stone-age", type = "member", note = "member (2001–2005)" },
+  { to = "nick-cave-and-the-bad-seeds", type = "similar", proximity = 4, note = "Dark baritone murder ballads and gothic blues." },
+  { to = "tom-waits", type = "similar", proximity = 4, note = "Gravel-voiced, dark American roots songwriting." },
+  { to = "gun-club", type = "influence", proximity = 4, note = "Jeffrey Lee Pierce's punk blues is a key influence; Lanegan sang on tributes to him." },
+  { to = "leonard-cohen", type = "influence", proximity = 3, note = "Deep-voiced, solemn songs about mortality and faith." },
+  { to = "nirvana", type = "scene", proximity = 3, note = "Same Pacific Northwest grunge era; Cobain played on The Winding Sheet." },
+]
+
+tops = [
+  "Methamphetamine Blues",
+  "Hit the City",
+  "The Gravedigger’s Song",
+  "One Way Street",
+  "Ode to Sad Disco",
+  "Strange Religion",
+  "Harborview Hospital",
+  "Bombed",
+  "Kingdoms of Rain",
+  "Down in the Dark",
 ]

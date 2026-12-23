@@ -5,4 +5,26 @@ spotify = "356c8AN5YWKvz86B4Sb1yf"
 begin = "2008"
 origin = "Long Beach"
 
-tags = ["us", "2000s"]
+tags = ["hard-rock", "blues-rock", "psychedelic-rock", "us", "2000s"]
+
+tops = [
+  "Pressure and Time",
+  "Electric Man",
+  "Do Your Worst",
+  "Keep on Swinging",
+  "Open My Eyes",
+  "Too Bad",
+  "Sugar on the Bone",
+  "Secret",
+  "Face of Light",
+  "Torture",
+]
+
+links = [
+  { to = "led-zeppelin", type = "influence", proximity = 4, note = "The central model for their blues-based hard rock and wailing vocals." },
+  { to = "the-black-crowes", type = "similar", proximity = 4, note = "American retro blues rock with soulful vocals." },
+  { to = "greta-van-fleet", type = "similar", proximity = 4, note = "A contemporary band reviving 1970s hard rock." },
+  { to = "the-temperance-movement", type = "similar", proximity = 4, note = "Modern band playing classic-sounding blues rock." },
+  { to = "free", type = "influence", proximity = 3, note = "Early-1970s soulful blues rock that echoes through their sound." },
+  { to = "wolfmother", type = "similar", proximity = 3, note = "A riff-heavy revival of 1970s rock." },
+]

@@ -5,4 +5,28 @@ spotify = "6kBDZFXuLrZgHnvmPu9NsG"
 begin = "1971"
 origin = "Limerick"
 
-tags = []
+tags = ["idm", "ambient-techno", "acid-techno", "drill-and-bass"]
+
+tops = [
+  "Windowlicker",
+  "Avril 14th",
+  "Xtal",
+  "Come to Daddy (Pappy mix)",
+  "Flim",
+  "Girl/Boy Song",
+  "Alberto Balsalm",
+  "Ageispolis",
+  "[Rhubarb]",
+  "minipops 67 [120.2][source field mix]",
+]
+
+links = [
+  { to = "squarepusher", type = "similar", proximity = 5, note = "Warp label-mate making the same hyperactive drill-and-bass, and a close friend." },
+  { to = "ziq", type = "similar", proximity = 5, note = "Mike Paradinas worked with Richard D. James and shared his playful, melodic braindance." },
+  { to = "autechre", type = "scene", proximity = 4, note = "The other pillar of early-'90s Warp IDM." },
+  { to = "luke-vibert", type = "similar", proximity = 4, note = "Cornish acid and breakbeat oddball who collaborated with James." },
+  { to = "boards-of-canada", type = "similar", proximity = 4, note = "Warp ambient IDM with the same hazy, nostalgic melodies as the Selected Ambient Works." },
+  { to = "venetian-snares", type = "influence", proximity = 3, note = "His breakcore builds directly on Aphex Twin's drill-and-bass." },
+  { to = "plaid", type = "scene", proximity = 3, note = "Melodic Warp electronica from the same era." },
+  { to = "brian-eno", type = "influence", proximity = 3, note = "Eno's ambient work shaped the Selected Ambient Works records." },
+]

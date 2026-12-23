@@ -5,4 +5,26 @@ spotify = "40HeNm05FEAxGx8gUOV4my"
 begin = "2009"
 end = "2024"
 
-tags = ["us", "2000s"]
+tags = ["post-punk", "dark-wave", "coldwave", "industrial", "us", "2000s"]
+
+tops = [
+  "Circles",
+  "Breathe the Fire",
+  "Parallels",
+  "Want",
+  "Black",
+  "Far",
+  "Burn",
+  "Insides",
+  "Die Life",
+  "Into the Depths",
+]
+
+links = [
+  { to = "boy-harsher", type = "similar", proximity = 4, note = "Dark, pulsing synth-driven post-punk built for the club." },
+  { to = "drab-majesty", type = "similar", proximity = 4, note = "Same 2010s US dark wave revival, cold and hypnotic." },
+  { to = "cold-cave", type = "similar", proximity = 4, note = "US darkwave and industrial-tinged post-punk from the same era." },
+  { to = "lebanon-hanover", type = "similar", proximity = 3, note = "Minimal coldwave on the same European dark circuit." },
+  { to = "joy-division", type = "influence", proximity = 4, note = "The motorik bass and bleak mood at the core of the sound." },
+  { to = "nine-inch-nails", type = "influence", proximity = 3, note = "The harsher industrial turn of Criminal and Exister." },
+]

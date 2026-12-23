@@ -6,8 +6,23 @@ begin = "1934"
 end = "2007"
 origin = "Toccoa"
 
-tags = ["us"]
+tags = ["funk", "soul", "us"]
 
 links = [
-  { to = "the-j-b-s", type = "member", note = "member (…–1973)" },
+  { to = "lyn-collins", type = "similar", proximity = 5, note = "Another singer from James Brown's camp, with the same J.B.'s-backed hard funk." },
+  { to = "marva-whitney", type = "similar", proximity = 4, note = "James Brown Revue singer who cut raw funk singles in the same years." },
+  { to = "the-j-b-s", type = "scene", proximity = 5, note = "The house band of the James Brown organisation, which played on his records." },
+  { to = "maceo-parker", type = "scene", proximity = 4, note = "Core James Brown sideman of the same era of funk." },
+  { to = "eric-b-and-rakim", type = "influence", proximity = 3, note = "Their \"I Know You Got Soul\" is built on his song, and many hip-hop records went on to sample him." },
+]
+
+tops = [
+  "I Know You Got Soul",
+  "Hot Pants - I’m Coming, I’m Coming, I’m Coming",
+  "I Need Help (I Can't Do It Alone), Part 1",
+  "Back From the Dead",
+  "Keep On Doin’ What You’re Doin’",
+  "If You Got a Love You Better (Hold On to It)",
+  "I'm on the Move",
+  "Hang Ups We Don't Need (The Hungry We Got to Feed)",
 ]

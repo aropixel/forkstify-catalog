@@ -5,4 +5,26 @@ spotify = "3kVUvbeRdcrqQ3oHk5hPdx"
 begin = "2009"
 origin = "Los Angeles"
 
-tags = ["us", "2000s"]
+tags = ["indie-pop", "indie-rock", "alternative-rock", "us", "2000s"]
+
+tops = [
+  "Tongue Tied",
+  "Colours",
+  "Ways to Go",
+  "Itchin’ on a Photograph",
+  "Shark Attack",
+  "Welcome to Your Life",
+  "Let Me In - From The Fault in Our Stars Soundtrack",
+  "Borderlines and Aliens",
+  "Deleter",
+  "Good Morning",
+]
+
+links = [
+  { to = "foster-the-people", type = "similar", proximity = 5, note = "Same early-2010s LA wave of sunny, hooky indie pop with big choruses." },
+  { to = "walk-the-moon", type = "similar", proximity = 4, note = "Upbeat, shout-along indie pop rock from the same alt-radio era." },
+  { to = "young-the-giant", type = "similar", proximity = 4, note = "Southern California indie rock band that broke through on alt radio at the same time." },
+  { to = "mgmt", type = "similar", proximity = 3, note = "Psychedelic-tinged, playful indie pop that cleared the way for Grouplove's sound." },
+  { to = "cage-the-elephant", type = "similar", proximity = 3, note = "Energetic, scrappy alt-rock from the same festival and radio circuit." },
+  { to = "portugal-the-man", type = "similar", proximity = 3, note = "Colourful, genre-mixing alt-pop with a similar feel-good bent." },
+]

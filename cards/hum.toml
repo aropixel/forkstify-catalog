@@ -5,4 +5,25 @@ spotify = "6sM2JCBjZprP7JLMTZZSxX"
 begin = "1989"
 origin = "Champaign"
 
-tags = ["us", "80s"]
+tags = ["alternative-rock", "space-rock", "shoegaze", "post-hardcore", "us", "80s"]
+
+tops = [
+  "Stars",
+  "The Pod",
+  "Comin’ Home",
+  "Iron Clad Lou",
+  "Suicide Machine",
+  "Little Dipper",
+  "Isle of the Cheetah",
+  "Green to Me",
+  "Desert Rambler",
+  "Firehead",
+]
+
+links = [
+  { to = "failure", type = "similar", proximity = 5, note = "1990s space-rock with heavy, layered guitars and sci-fi themes." },
+  { to = "shiner", type = "similar", proximity = 4, note = "Midwestern heavy, melodic post-hardcore with dense guitars." },
+  { to = "deftones", type = "influence", proximity = 4, note = "Deftones often name Hum as an influence on their shoegaze-heavy sound." },
+  { to = "swervedriver", type = "similar", proximity = 4, note = "Loud, driving shoegaze that sits close to Hum's guitar wall." },
+  { to = "sunny-day-real-estate", type = "similar", proximity = 3, note = "1990s emo/alternative band with the same huge, emotional guitar sound." },
+]

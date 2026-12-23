@@ -6,4 +6,25 @@ begin = "1932"
 end = "2019"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["cinematic-classical", "jazz", "chanson-francaise", "big-band", "fr"]
+
+tops = [
+  "The Windmills of Your Mind",
+  "Les Parapluies de Cherbourg",
+  "I Will Wait for You",
+  "What Are You Doing the Rest of Your Life?",
+  "Chanson des jumelles",
+  "The Summer Knows",
+  "You Must Believe in Spring",
+  "Watch What Happens",
+  "Once Upon a Summertime",
+  "Brian's Song",
+]
+
+links = [
+  { to = "francis-lai", type = "similar", proximity = 4, note = "French film composer of the same era known for lush, melodic themes." },
+  { to = "georges-delerue", type = "similar", proximity = 4, note = "French film-score master from the New Wave years." },
+  { to = "henry-mancini", type = "similar", proximity = 4, note = "Hollywood composer who also blended jazz with melodic film themes." },
+  { to = "vladimir-cosma", type = "similar", proximity = 3, note = "Prolific French film composer with jazz and melodic leanings." },
+  { to = "miles-davis", type = "influence", proximity = 3, note = "Jazz giant featured on Legrand Jazz (1958) and later on Dingo." },
+]

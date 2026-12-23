@@ -5,4 +5,24 @@ spotify = "1D5DI6S5zIiGPBf1IAuAJh"
 begin = "1995"
 origin = "Nantes"
 
-tags = ["fr", "90s"]
+tags = ["jazz-rap", "alternative-hip-hop", "hip-hop", "fr", "90s"]
+
+tops = [
+  "Malade",
+  "On and On",
+  "Hip Hop ?",
+  "Vocab !",
+  "Smile",
+  "Place 54",
+  "Équilibre",
+  "Recyclé",
+  "Du sable sur les paupières",
+  "J'attends",
+]
+
+links = [
+  { to = "the-roots", type = "influence", proximity = 4, note = "Hip hop played by a live band with jazz and soul colours, the model for Hocus Pocus." },
+  { to = "a-tribe-called-quest", type = "influence", proximity = 4, note = "Jazzy, laid-back, conscious hip hop that shaped 20Syl's production." },
+  { to = "jazz-liberatorz", type = "similar", proximity = 4, note = "French jazz-rap producers in the same soulful, sample-and-jazz vein." },
+  { to = "oxmo-puccino", type = "similar", proximity = 3, note = "French rap with a jazz lean and a focus on lyrics, a fellow traveller." },
+]

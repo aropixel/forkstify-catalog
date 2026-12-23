@@ -5,4 +5,26 @@ spotify = "7wlFDEWiM5OoIAt8RSli8b"
 begin = "1999"
 origin = "Baton Rouge"
 
-tags = ["us"]
+tags = ["trap", "southern-hip-hop", "gangsta-rap", "us"]
+
+tops = [
+  "Outside Today",
+  "Kacey Talk",
+  "Slime Belief",
+  "Through the Storm",
+  "I Hate YoungBoy",
+  "Make No Sense",
+  "Bandit",
+  "Dirty Iyanna",
+  "Lost Motives",
+  "Right Foot Creep",
+]
+
+links = [
+  { to = "boosie-badazz", type = "influence", proximity = 5, note = "Baton Rouge street-rap forerunner whose raw, emotional style YoungBoy took up." },
+  { to = "kevin-gates", type = "scene", proximity = 4, note = "Fellow Baton Rouge rapper mixing melodic hooks with hard, confessional street rap." },
+  { to = "rod-wave", type = "similar", proximity = 4, note = "Pained, soulful melodic trap from the same generation." },
+  { to = "lil-durk", type = "similar", proximity = 4, note = "Melodic street rap full of grief, loyalty and violence." },
+  { to = "kodak-black", type = "similar", proximity = 4, note = "Prolific Southern rapper with a similar mix of melody and street storytelling." },
+  { to = "nocap", type = "similar", proximity = 3, note = "Gulf Coast melodic 'pain music' rapper in the same vein." },
+]

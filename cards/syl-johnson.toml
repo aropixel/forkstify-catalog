@@ -6,4 +6,26 @@ begin = "1936"
 end = "2022"
 origin = "Holly Springs"
 
-tags = ["us"]
+tags = ["chicago-soul", "soul", "southern-soul", "funk", "us"]
+
+tops = [
+  "Different Strokes",
+  "Is It Because I'm Black",
+  "Take Me to the River",
+  "Back for a Taste of Your Love",
+  "Come on Sock It to Me",
+  "Dresses Too Short",
+  "Sorry Bout Dat",
+  "Concrete Reservation",
+  "We Did It",
+  "Annie Got Hot Pants Power, Part 1",
+]
+
+links = [
+  { to = "otis-clay", type = "similar", proximity = 5, note = "A fellow Chicago soul singer who also recorded for Hi Records in Memphis." },
+  { to = "al-green", type = "scene", proximity = 4, note = "Hi Records labelmate in Willie Mitchell's Memphis sound; Johnson covered his song Take Me to the River." },
+  { to = "o-v-wright", type = "similar", proximity = 4, note = "Gritty Hi Records southern soul from the same years." },
+  { to = "tyrone-davis", type = "scene", proximity = 4, note = "Chicago soul hitmaker of the same era." },
+  { to = "ann-peebles", type = "scene", proximity = 3, note = "Hi Records labelmate with the same Willie Mitchell production." },
+  { to = "james-brown", type = "influence", proximity = 3, note = "His hard funk shaped Johnson's late-60s Twinight sides." },
+]

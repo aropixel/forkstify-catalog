@@ -5,4 +5,26 @@ spotify = "6O74knDqdv3XaWtkII7Xjp"
 begin = "1988"
 origin = "Philadelphia"
 
-tags = ["us", "80s"]
+tags = ["contemporary-r-and-b", "new-jack-swing", "quiet-storm", "soul", "us", "80s"]
+
+tops = [
+  "End of the Road",
+  "I'll Make Love to You",
+  "On Bended Knee",
+  "Motownphilly",
+  "It’s So Hard to Say Goodbye to Yesterday",
+  "Water Runs Dry",
+  "A Song For Mama",
+  "Uhh Ahh",
+  "4 Seasons Of Loneliness",
+  "Thank You",
+]
+
+links = [
+  { to = "jodeci", type = "similar", proximity = 4, note = "The other big early-'90s R&B vocal group." },
+  { to = "new-edition", type = "influence", proximity = 4, note = "Their model; Michael Bivins of New Edition discovered and mentored them." },
+  { to = "shai", type = "similar", proximity = 4, note = "Early-'90s harmony group singing similar a cappella-style ballads." },
+  { to = "all-4-one", type = "similar", proximity = 4, note = "Smooth harmony ballads of the same mid-'90s moment." },
+  { to = "color-me-badd", type = "similar", proximity = 3, note = "Contemporary new jack swing vocal group." },
+  { to = "dru-hill", type = "similar", proximity = 3, note = "Late-'90s R&B vocal group following in their footsteps." },
+]

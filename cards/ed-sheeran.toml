@@ -5,4 +5,26 @@ spotify = "6eUKZXaKkcviH0Ku9w2n3V"
 begin = "1991"
 origin = "Halifax"
 
-tags = ["uk"]
+tags = ["pop", "singer-songwriter", "folk-pop", "uk"]
+
+tops = [
+  "Shape of You",
+  "Perfect",
+  "Thinking Out Loud",
+  "The A Team",
+  "Photograph",
+  "Castle on the Hill",
+  "Bad Habits",
+  "Shivers",
+  "Lego House",
+  "Galway Girl",
+]
+
+links = [
+  { to = "lewis-capaldi", type = "similar", proximity = 4, note = "British singer-songwriter pop built on big heartfelt ballads." },
+  { to = "shawn-mendes", type = "similar", proximity = 4, note = "Guitar-led singer-songwriter pop for the same audience." },
+  { to = "passenger", type = "similar", proximity = 4, note = "British busker-turned-songwriter with acoustic folk pop." },
+  { to = "damien-rice", type = "influence", proximity = 4, note = "Sheeran names him as the reason he started writing songs." },
+  { to = "james-bay", type = "similar", proximity = 3, note = "British acoustic singer-songwriter pop from the 2010s." },
+  { to = "sam-smith", type = "scene", proximity = 3, note = "Fellow British pop-soul hitmaker of the 2010s." },
+]

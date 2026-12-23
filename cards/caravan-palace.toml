@@ -5,4 +5,25 @@ spotify = "37J1PlAkhRK7yrZUtqaUpQ"
 begin = "2005"
 origin = "Paris"
 
-tags = ["fr", "2000s"]
+tags = ["electro-swing", "gypsy-jazz", "nu-jazz", "fr", "2000s"]
+
+tops = [
+  "Lone Digger",
+  "Jolie coquine",
+  "Suzy",
+  "Rock It for Me",
+  "Wonderland",
+  "Miracle",
+  "Dramophone",
+  "Clash",
+  "Comics",
+  "Black Betty",
+]
+
+links = [
+  { to = "parov-stelar", type = "similar", proximity = 5, note = "The other leading name in electro swing, mixing swing samples with house beats." },
+  { to = "club-des-belugas", type = "similar", proximity = 4, note = "Swing and jazz samples reworked into dance tracks." },
+  { to = "bart-and-baker", type = "scene", proximity = 4, note = "Parisian electro-swing DJs from the same French scene." },
+  { to = "caro-emerald", type = "similar", proximity = 3, note = "Retro swing vocals set over modern pop and electronic production." },
+  { to = "django-reinhardt", type = "influence", proximity = 4, note = "The band's manouche guitar and violin come from Django's gypsy jazz." },
+]

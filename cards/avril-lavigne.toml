@@ -5,4 +5,26 @@ spotify = "0p4nmQO2msCgU4IF37Wi3j"
 begin = "1984"
 origin = "Belleville"
 
-tags = ["ca"]
+tags = ["pop-punk", "pop-rock", "alternative-rock", "teen-pop", "ca"]
+
+tops = [
+  "Complicated",
+  "Sk8er Boi",
+  "I'm With You",
+  "Girlfriend",
+  "My Happy Ending",
+  "Losing Grip",
+  "Nobody’s Home",
+  "When You're Gone",
+  "What the Hell",
+  "Keep Holding On",
+]
+
+links = [
+  { to = "kelly-clarkson", type = "similar", proximity = 4, note = "Guitar-driven 2000s pop rock with big choruses." },
+  { to = "michelle-branch", type = "similar", proximity = 4, note = "Early-2000s singer-songwriter pop rock for the same teenage audience." },
+  { to = "paramore", type = "similar", proximity = 4, note = "Female-fronted pop punk that followed in her wake." },
+  { to = "ashlee-simpson", type = "similar", proximity = 3, note = "Mid-2000s pop with a pop-punk attitude." },
+  { to = "simple-plan", type = "scene", proximity = 3, note = "Canadian mainstream pop punk from the same years." },
+  { to = "p-nk", type = "similar", proximity = 3, note = "Rebellious pop rock aimed at the charts." },
+]

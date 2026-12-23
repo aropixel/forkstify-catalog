@@ -5,9 +5,28 @@ spotify = "2lxX1ivRYp26soIavdG9bX"
 begin = "1963"
 origin = "London"
 
-tags = ["uk", "60s"]
+tags = ["british-rhythm-and-blues", "psychedelic-rock", "blues-rock", "rock", "uk", "60s"]
 
 links = [
   { to = "eric-clapton", type = "member", note = "member (1963–1965)" },
   { to = "jeff-beck", type = "member", note = "member (1965–1966)" },
+  { to = "the-rolling-stones", type = "scene", proximity = 4, note = "Fellow London R&B band; the Yardbirds took over their Crawdaddy Club residency." },
+  { to = "the-pretty-things", type = "similar", proximity = 4, note = "London R&B band that went psychedelic in the same years." },
+  { to = "the-animals", type = "scene", proximity = 3, note = "Part of the same 1960s British rhythm & blues boom." },
+  { to = "them", type = "similar", proximity = 3, note = "Raw British R&B from the mid-60s beat era." },
+  { to = "cream", type = "scene", proximity = 3, note = "Clapton's later blues-rock power trio carried on the Yardbirds' blues-rock approach." },
+  { to = "the-kinks", type = "scene", proximity = 3, note = "London beat contemporaries whose guitar-driven singles came out alongside theirs." },
+]
+
+tops = [
+  "For Your Love",
+  "Heart Full of Soul",
+  "Shapes of Things",
+  "Over Under Sideways Down",
+  "Still I’m Sad",
+  "Evil Hearted You",
+  "Happenings Ten Years Time Ago",
+  "The Train Kept A‐Rollin’",
+  "I’m a Man",
+  "I Wish You Would",
 ]

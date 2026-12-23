@@ -5,4 +5,25 @@ spotify = "67YNiSqhrx1P8oPvIIvbP5"
 begin = "1989"
 origin = "Liverpool"
 
-tags = ["uk", "80s"]
+tags = ["britpop", "indie-pop", "jangle-pop", "synth-pop", "uk", "80s"]
+
+tops = [
+  "Pure",
+  "Three Lions",
+  "The Life of Riley",
+  "Lucky You",
+  "Change",
+  "Marvellous",
+  "Perfect",
+  "Sugar Coated Iceberg",
+  "You Showed Me",
+  "Ready or Not",
+]
+
+links = [
+  { to = "the-boo-radleys", type = "similar", proximity = 4, note = "Bright, melodic 1990s British guitar pop with a studio sheen." },
+  { to = "the-las", type = "scene", proximity = 4, note = "Liverpool jangle-pop songwriting from the same era." },
+  { to = "cast", type = "scene", proximity = 3, note = "Liverpool Britpop band with the same tuneful, upbeat approach." },
+  { to = "echo-and-the-bunnymen", type = "scene", proximity = 3, note = "Liverpool post-punk scene Ian Broudie came from as a producer." },
+  { to = "the-byrds", type = "influence", proximity = 3, note = "Jangly 1960s pop that Broudie's melodies draw on." },
+]

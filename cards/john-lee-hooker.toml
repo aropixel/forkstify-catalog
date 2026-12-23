@@ -6,4 +6,26 @@ begin = "1917"
 end = "2001"
 origin = "Coahoma County"
 
-tags = ["us"]
+tags = ["electric-blues", "delta-blues", "country-blues", "boogie-woogie", "us"]
+
+tops = [
+  "Boogie Chillen’",
+  "Boom Boom",
+  "I’m in the Mood",
+  "Crawlin’ King Snake",
+  "One Bourbon, One Scotch, One Beer",
+  "Dimples",
+  "Hobo Blues",
+  "The Healer",
+  "Baby Lee",
+  "Mr. Lucky",
+]
+
+links = [
+  { to = "lightnin-hopkins", type = "similar", proximity = 4, note = "Another solo country-blues guitarist and singer from the same postwar years, with the same loose, talking style." },
+  { to = "muddy-waters", type = "similar", proximity = 4, note = "A Mississippi-born bluesman who electrified the Delta sound in a northern city, as Hooker did in Detroit." },
+  { to = "howlin-wolf", type = "similar", proximity = 4, note = "Raw, hypnotic Delta-rooted electric blues from the same generation." },
+  { to = "r-l-burnside", type = "similar", proximity = 4, note = "Drone-heavy, one-chord boogie blues very close to Hooker's groove." },
+  { to = "junior-kimbrough", type = "similar", proximity = 3, note = "Trance-like hill country blues built on the same droning riffs." },
+  { to = "canned-heat", type = "influence", proximity = 4, note = "A boogie-rock band built on Hooker's style, and his partners on Hooker 'n Heat." },
+]

@@ -5,4 +5,27 @@ spotify = "4tNxq9NGKTKaX8OkZBLgf0"
 begin = "1988"
 origin = "Leeds"
 
-tags = ["uk", "80s"]
+tags = ["trip-hop", "downtempo", "chillout", "bleep-techno", "uk", "80s"]
+
+tops = [
+  "Les Nuits",
+  "Aftermath",
+  "Dextrous",
+  "You Wish",
+  "Finer",
+  "Nights Introlude",
+  "Morse",
+  "Groove St.",
+  "70s 80s",
+  "Me + You",
+]
+
+links = [
+  { to = "kruder-and-dorfmeister", type = "similar", proximity = 4, note = "Slow, dubby, soulful downtempo that defined the 90s chill-out sound." },
+  { to = "coldcut", type = "similar", proximity = 4, note = "Breakbeat- and sample-based British downtempo from the same era." },
+  { to = "bonobo", type = "similar", proximity = 4, note = "Warm, jazzy instrumental downtempo that follows the Smokers Delight blueprint." },
+  { to = "thievery-corporation", type = "similar", proximity = 4, note = "Lounge-leaning downtempo full of dub, soul and world influences." },
+  { to = "rae-and-christian", type = "similar", proximity = 3, note = "Northern English trip hop rooted in hip hop and soul; they also remixed NOW." },
+  { to = "lfo", type = "scene", proximity = 4, note = "Leeds bleep-techno pioneers on Warp alongside early Nightmares on Wax." },
+  { to = "mr-scruff", type = "similar", proximity = 3, note = "Funky, sample-heavy northern English downtempo." },
+]

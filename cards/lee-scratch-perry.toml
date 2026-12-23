@@ -6,4 +6,26 @@ begin = "1936"
 end = "2021"
 origin = "Kendal"
 
-tags = ["jm"]
+tags = ["dub", "roots-reggae", "reggae", "jm"]
+
+tops = [
+  "Roast Fish & Corn Bread",
+  "Dreadlocks in Moonlight",
+  "City Too Hot",
+  "Disco Devil",
+  "Bafflin' Smoke Signal",
+  "The Upsetter",
+  "Station Underground News",
+  "Curly Locks",
+  "Soul Fire",
+  "Punky Reggae Party",
+]
+
+links = [
+  { to = "king-tubby", type = "similar", proximity = 5, note = "Fellow inventor of dub in 1970s Kingston." },
+  { to = "scientist", type = "similar", proximity = 4, note = "Dub mixer who also made several joint dub albums with Perry." },
+  { to = "mad-professor", type = "influence", proximity = 4, note = "UK dub producer shaped by Perry, and later a regular collaborator." },
+  { to = "augustus-pablo", type = "scene", proximity = 4, note = "Part of the same 1970s Jamaican dub and roots scene." },
+  { to = "adrian-sherwood", type = "influence", proximity = 4, note = "On-U Sound producer deeply shaped by Perry, and later his producer." },
+  { to = "bob-marley-and-the-wailers", type = "scene", proximity = 3, note = "Perry produced the Wailers' early records, and they came up in the same Kingston scene." },
+]

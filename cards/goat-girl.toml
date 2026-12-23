@@ -5,4 +5,26 @@ spotify = "1ukEEwzjucRtFTxiw2DrDZ"
 begin = "2016"
 origin = "London"
 
-tags = ["uk", "2010s"]
+tags = ["post-punk", "indie-rock", "alternative-rock", "uk", "2010s"]
+
+tops = [
+  "Cracker Drool",
+  "The Man",
+  "Country Sleaze",
+  "Throw Me a Bone",
+  "Sad Cowboy",
+  "Creep",
+  "The Crack",
+  "Badibaba",
+  "Crow Cries",
+  "motorway",
+]
+
+links = [
+  { to = "shame", type = "scene", proximity = 4, note = "Came out of the same South London scene around the Windmill in Brixton." },
+  { to = "fat-white-family", type = "scene", proximity = 4, note = "South London scuzz-rock elders with the same sleazy, country-tinged edge." },
+  { to = "black-midi", type = "scene", proximity = 3, note = "Windmill post-punk peers who also worked with producer Dan Carey." },
+  { to = "dry-cleaning", type = "similar", proximity = 3, note = "South London post-punk of the same wave." },
+  { to = "squid", type = "scene", proximity = 3, note = "Part of the same Speedy Wunderground and Windmill post-punk wave." },
+  { to = "black-country-new-road", type = "scene", proximity = 3, note = "Windmill-scene contemporaries with an art-rock bent." },
+]

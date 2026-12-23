@@ -5,4 +5,25 @@ spotify = "5eKLa1xyHLq8ERWmT1CRHj"
 begin = "1993"
 origin = "Las Vegas"
 
-tags = ["90s"]
+tags = ["big-beat", "breakbeat", "electronica", "electronic", "90s"]
+
+tops = [
+  "Busy Child",
+  "Keep Hope Alive",
+  "(Can’t You) Trip Like I Do",
+  "Comin' Back",
+  "Name of the Game",
+  "Vapor Trail",
+  "High Roller",
+  "Wild, Sweet and Cool",
+  "Come Back Clean",
+]
+
+links = [
+  { to = "the-chemical-brothers", type = "similar", proximity = 5, note = "Defining big beat duo working in the same breakbeat-rock vein." },
+  { to = "the-prodigy", type = "similar", proximity = 4, note = "Aggressive, rock-friendly breakbeat electronica of the late 1990s." },
+  { to = "fatboy-slim", type = "similar", proximity = 4, note = "Big beat hits built on heavy breaks and samples." },
+  { to = "propellerheads", type = "similar", proximity = 4, note = "Cinematic big beat duo of the same era." },
+  { to = "uberzone", type = "scene", proximity = 3, note = "US West Coast breaks artist from the same scene who remixed Busy Child." },
+  { to = "hybrid", type = "similar", proximity = 3, note = "Cinematic breakbeat act that remixed and toured alongside them." },
+]

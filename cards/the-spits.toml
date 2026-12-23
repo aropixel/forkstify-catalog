@@ -5,4 +5,25 @@ spotify = "3nTp46BPWuUUhBV6GXQiY6"
 begin = "2000"
 origin = "Kalamazoo"
 
-tags = ["2000s"]
+tags = ["punk-rock", "garage-punk", "electropunk", "2000s"]
+
+tops = [
+  "Black Kar",
+  "Remote Kontrol",
+  "Spit Me Out",
+  "Tired and Lonely",
+  "Die Die Die",
+  "Dumb",
+  "Live in a Van",
+  "Rat Face",
+  "Fire!",
+  "Violence Cup",
+]
+
+links = [
+  { to = "the-briefs", type = "scene", proximity = 4, note = "Pacific Northwest punk peers who shared a split EP with them." },
+  { to = "lost-sounds", type = "similar", proximity = 4, note = "Synth-laced garage punk from the same 2000s underground." },
+  { to = "digital-leather", type = "similar", proximity = 3, note = "Lo-fi synth punk in the same vein." },
+  { to = "ramones", type = "influence", proximity = 4, note = "Short, dumb, catchy punk songs." },
+  { to = "devo", type = "influence", proximity = 3, note = "Cheap synths and mutant new wave." },
+]

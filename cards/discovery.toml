@@ -5,4 +5,21 @@ spotify = "1fg65Qx6tRt0aXBfz5I4w5"
 begin = "2005"
 origin = "New York"
 
-tags = ["us", "2000s"]
+tags = ["synth-pop", "indietronica", "electropop", "us", "2000s"]
+
+tops = [
+  "Orange Shirt",
+  "Osaka Loop Line",
+  "Carby",
+  "So Insane",
+  "Can You Discover?",
+  "Swing Tree",
+  "I Wanna Be Your Boyfriend",
+  "I Want You Back (In Discovery)",
+]
+
+links = [
+  { to = "passion-pit", type = "similar", proximity = 4, note = "Falsetto-led, glitchy indie synth-pop from the same years." },
+  { to = "the-postal-service", type = "similar", proximity = 4, note = "An indie side project that turned into laptop synth-pop." },
+  { to = "hot-chip", type = "similar", proximity = 3, note = "Playful electronic pop with R&B touches." },
+]

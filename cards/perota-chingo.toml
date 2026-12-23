@@ -4,4 +4,24 @@ mbid = "634c0f42-0b98-480d-98ad-be4c92ddcb04"
 spotify = "5cMTiWeaWidGI8hVoZY8Ox"
 begin = "2009"
 
-tags = ["ar", "2000s"]
+tags = ["folk", "neofolklore", "world-fusion", "indie-folk", "ar", "2000s"]
+
+tops = [
+  "Ríe chinito",
+  "Inés",
+  "Alma nao tem cor",
+  "Reverdecer",
+  "Tonada de luna llena",
+  "Bañado norte",
+  "Canción para el viento",
+  "Aurora",
+  "Toca",
+  "Mezcla con aire",
+]
+
+links = [
+  { to = "sofia-viola", type = "scene", proximity = 3, note = "Argentine indie-folk singer drawing on local folk forms in the same years." },
+  { to = "loli-molina", type = "scene", proximity = 3, note = "Gentle Argentine folk-pop songwriter from the same generation." },
+  { to = "natalia-lafourcade", type = "similar", proximity = 3, note = "Reworks Latin American folk traditions into intimate modern songs." },
+  { to = "mercedes-sosa", type = "influence", proximity = 3, note = "Shaped the Argentine folklore repertoire the duo draws from." },
+]

@@ -5,4 +5,26 @@ spotify = "2X3pNc13eRGofTO9Yt3sMi"
 begin = "1979"
 origin = "Los Angeles"
 
-tags = ["us", "70s"]
+tags = ["ska-punk", "funk-metal", "funk-rock", "alternative-rock", "us", "70s"]
+
+tops = [
+  "Everyday Sunshine",
+  "Party At Ground Zero",
+  "Ma and Pa",
+  "Sunless Saturday",
+  "Bonin’ in the Boneyard",
+  "Freddie’s Dead",
+  "Lyin' Ass Bitch",
+  "Fight the Youth",
+  "Unyielding Conditioning",
+  "Swim",
+]
+
+links = [
+  { to = "red-hot-chili-peppers", type = "scene", proximity = 4, note = "They came up in the same 1980s Los Angeles funk-punk scene." },
+  { to = "bad-brains", type = "similar", proximity = 4, note = "Both are Black American bands mixing hardcore punk with reggae and ska." },
+  { to = "living-colour", type = "similar", proximity = 4, note = "Both are Black rock bands of the late 1980s blending funk and metal." },
+  { to = "primus", type = "similar", proximity = 3, note = "Both play bass-driven, offbeat funk metal." },
+  { to = "no-doubt", type = "influence", proximity = 3, note = "This Southern California ska band was shaped by Fishbone's ska-punk." },
+  { to = "the-specials", type = "influence", proximity = 3, note = "The 2 Tone ska revival fed Fishbone's early sound." },
+]

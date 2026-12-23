@@ -5,4 +5,26 @@ spotify = "6vbY3hOaCAhC7VjucswgdS"
 begin = "1973"
 origin = "Chicago"
 
-tags = ["us"]
+tags = ["chopper", "hip-hop", "gangsta-rap", "southern-hip-hop", "us"]
+
+tops = [
+  "Slow Jamz",
+  "Overnight Celebrity",
+  "Hope",
+  "Po Pimp (radio version)",
+  "Adrenaline Rush",
+  "Sunshine",
+  "So Sexy",
+  "Emotions",
+  "Wetter",
+  "Mr. Tung Twista (Vocal)",
+]
+
+links = [
+  { to = "do-or-die", type = "scene", proximity = 5, note = "Chicago rap group known for fast flows, who teamed up with Twista on Po Pimp." },
+  { to = "tech-n9ne", type = "similar", proximity = 4, note = "Midwest rapper famous for the same rapid-fire chopper style." },
+  { to = "bone-thugs-n-harmony", type = "similar", proximity = 4, note = "Midwest group with fast, melodic flows." },
+  { to = "busta-rhymes", type = "similar", proximity = 3, note = "Rapper known for very fast, technical delivery." },
+  { to = "kanye-west", type = "scene", proximity = 3, note = "Fellow Chicago rapper and producer who worked on Slow Jamz and Overnight Celebrity." },
+  { to = "krayzie-bone", type = "similar", proximity = 3, note = "Midwest speed rapper and frequent comparison." },
+]

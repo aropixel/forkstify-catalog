@@ -6,4 +6,26 @@ begin = "1979"
 end = "1987"
 origin = "Saint Paul"
 
-tags = ["us", "70s"]
+tags = ["alternative-rock", "hardcore-punk", "post-hardcore", "punk-rock", "us", "70s"]
+
+tops = [
+  "Makes No Sense at All",
+  "Don't Want to Know If You Are Lonely",
+  "Celebrated Summer",
+  "Diane",
+  "Pink Turns to Blue",
+  "New Day Rising",
+  "Eight Miles High",
+  "Sorry Somehow",
+  "Could You Be the One?",
+  "Something I Learned Today",
+]
+
+links = [
+  { to = "the-replacements", type = "scene", proximity = 5, note = "Their Minneapolis rivals, both moving from punk to melodic alternative rock." },
+  { to = "minutemen", type = "scene", proximity = 4, note = "SST label-mates who pushed hardcore into new territory." },
+  { to = "meat-puppets", type = "scene", proximity = 4, note = "SST band that also grew out of hardcore into something more melodic." },
+  { to = "black-flag", type = "similar", proximity = 4, note = "A defining American hardcore band of the early 1980s and an SST label-mate." },
+  { to = "pixies", type = "influence", proximity = 3, note = "Hüsker Dü's mix of noise and pop helped shape late-1980s alternative rock." },
+  { to = "foo-fighters", type = "influence", proximity = 3, note = "Dave Grohl names Hüsker Dü as a key influence." },
+]

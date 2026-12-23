@@ -6,4 +6,26 @@ begin = "1969"
 end = "2011"
 origin = "Long Beach"
 
-tags = ["us"]
+tags = ["g-funk", "west-coast-hip-hop", "hip-hop-soul", "gangsta-rap", "us"]
+
+tops = [
+  "Regulate (LP version)",
+  "Never Leave Me Alone",
+  "Area Codes (LP version)",
+  "Bitch Please II (album version)",
+  "Ooh Wee (album version)",
+  "I Got Love",
+  "Where I Wanna Be (original LP version)",
+  "Nobody Does It Better",
+  "Lay Low (dirty)",
+  "Gangsta Party (LP)",
+]
+
+links = [
+  { to = "warren-g", type = "similar", proximity = 5, note = "Long Beach G-funk partner who made 'Regulate' with him." },
+  { to = "snoop-dogg", type = "scene", proximity = 5, note = "Long Beach friend and Death Row labelmate. Nate Dogg sang the hooks on many of Snoop's tracks." },
+  { to = "kurupt", type = "scene", proximity = 4, note = "Another Death Row G-funk artist from the Dogg Pound circle." },
+  { to = "dr-dre", type = "influence", proximity = 4, note = "Dre's G-funk production shaped his sound, and he sang on Dre's records." },
+  { to = "daz-dillinger", type = "scene", proximity = 4, note = "Death Row producer and rapper from the Dogg Pound camp." },
+  { to = "tha-dogg-pound", type = "scene", proximity = 4, note = "Death Row duo of the same Long Beach G-funk era." },
+]

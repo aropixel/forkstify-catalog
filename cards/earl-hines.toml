@@ -6,4 +6,26 @@ begin = "1903"
 end = "1983"
 origin = "Duquesne"
 
-tags = ["us"]
+tags = ["stride", "swing", "big-band", "jazz", "us"]
+
+tops = [
+  "Weather Bird",
+  "West End Blues",
+  "A Monday Date",
+  "Rosetta",
+  "Boogie Woogie on St. Louis Blues",
+  "Blues In Thirds",
+  "Piano Man",
+  "Jelly Jelly",
+  "Second Balcony Jump",
+  "Deep Forest",
+]
+
+links = [
+  { to = "teddy-wilson", type = "influence", proximity = 5, note = "Built his swing piano style straight on Hines's 'trumpet-style' playing." },
+  { to = "art-tatum", type = "similar", proximity = 4, note = "A fellow virtuoso who took stride piano into swing." },
+  { to = "fats-waller", type = "similar", proximity = 4, note = "A contemporary master of stride-based jazz piano." },
+  { to = "james-p-johnson", type = "influence", proximity = 4, note = "Harlem stride, the tradition Hines grew out of and changed." },
+  { to = "jimmie-noone", type = "scene", proximity = 4, note = "Clarinetist Hines recorded with at Chicago's Apex Club in 1928." },
+  { to = "erroll-garner", type = "influence", proximity = 3, note = "A later pianist who owed a lot to Hines's orchestral attack." },
+]

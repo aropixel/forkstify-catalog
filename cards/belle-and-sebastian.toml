@@ -5,8 +5,27 @@ spotify = "4I2BJf80C0skQpp1sQmA0h"
 begin = "1996"
 origin = "Glasgow"
 
-tags = ["uk", "90s"]
+tags = ["indie-pop", "twee-pop", "chamber-pop", "jangle-pop", "uk", "90s"]
 
 links = [
   { to = "isobel-campbell", type = "member", note = "member (1996–2002)" },
+  { to = "camera-obscura", type = "similar", proximity = 5, note = "Glasgow chamber-pop band with the same wistful, orchestrated indie pop sound." },
+  { to = "the-smiths", type = "influence", proximity = 4, note = "Literate, melancholy jangle pop that shaped Stuart Murdoch's writing." },
+  { to = "nick-drake", type = "influence", proximity = 4, note = "Hushed, autumnal folk that clearly shaped the band's early records." },
+  { to = "felt", type = "influence", proximity = 4, note = "Delicate, bookish 1980s indie pop the band drew on." },
+  { to = "the-pastels", type = "scene", proximity = 3, note = "Mainstays of the Glasgow indie pop scene." },
+  { to = "the-magnetic-fields", type = "similar", proximity = 3, note = "Witty, arch chamber-pop songwriting with a similar sensibility." },
+]
+
+tops = [
+  "The State I Am In",
+  "Get Me Away From Here, I’m Dying",
+  "The Boy With the Arab Strap",
+  "Like Dylan in the Movies",
+  "Another Sunny Day",
+  "Judy and the Dream of Horses",
+  "Lazy Line Painter Jane",
+  "Step Into My Office, Baby",
+  "The Fox in the Snow",
+  "Expectations",
 ]

@@ -6,8 +6,27 @@ begin = "1944"
 end = "2023"
 origin = "Wallington"
 
-tags = ["uk"]
+tags = ["blues-rock", "jazz-fusion", "instrumental-rock", "hard-rock", "uk"]
 
 links = [
   { to = "the-yardbirds", type = "member", note = "member (1965–1966)" },
+  { to = "jimmy-page", type = "similar", proximity = 4, note = "Fellow Yardbirds guitarist and British blues-rock guitar giant." },
+  { to = "eric-clapton", type = "similar", proximity = 4, note = "The third of the great Yardbirds guitarists, rooted in British blues rock." },
+  { to = "jan-hammer", type = "similar", proximity = 4, note = "Jazz-fusion keyboard player who worked closely with Beck on Wired." },
+  { to = "mahavishnu-orchestra", type = "influence", proximity = 4, note = "Pushed Beck toward instrumental jazz fusion in the mid-70s." },
+  { to = "joe-satriani", type = "influence", proximity = 3, note = "Instrumental rock guitarist following his lead." },
+  { to = "allan-holdsworth", type = "similar", proximity = 3, note = "British guitar-led jazz fusion." },
+]
+
+tops = [
+  "Beck’s Bolero",
+  "Cause We’ve Ended as Lovers",
+  "Freeway Jam",
+  "Led Boots",
+  "People Get Ready",
+  "Blue Wind",
+  "Where Were You",
+  "Goodbye Pork Pie Hat",
+  "Hi Ho Silver Lining",
+  "Shapes of Things",
 ]

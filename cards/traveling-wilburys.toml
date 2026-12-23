@@ -6,11 +6,28 @@ begin = "1988"
 end = "1990"
 origin = "Malibu"
 
-tags = ["us", "80s"]
+tags = ["folk-rock", "rock", "roots-rock", "heartland-rock", "us", "80s"]
 
 links = [
   { to = "bob-dylan", type = "member", note = "member (1988–1990)" },
   { to = "george-harrison", type = "member", note = "member (1988–1990)" },
   { to = "tom-petty", type = "member", note = "member (1988–1990)" },
   { to = "jeff-lynne", type = "member", note = "member (1988–1990)" },
+  { to = "tom-petty-and-the-heartbreakers", type = "similar", proximity = 4, note = "Same jangly, Lynne-produced late-80s roots rock, like 'Full Moon Fever'." },
+  { to = "the-byrds", type = "influence", proximity = 4, note = "The jangling 12-string folk rock that runs through the Wilburys' sound." },
+  { to = "the-everly-brothers", type = "influence", proximity = 3, note = "Close-harmony early rock and roll that the group's vocal blend draws on." },
+  { to = "electric-light-orchestra", type = "similar", proximity = 3, note = "Jeff Lynne's polished pop production gives both acts their sheen." },
+]
+
+tops = [
+  "Handle With Care",
+  "End of the Line",
+  "Tweeter and the Monkey Man",
+  "Last Night",
+  "Heading for the Light",
+  "Not Alone Any More",
+  "Wilbury Twist",
+  "She’s My Baby",
+  "Inside Out",
+  "Congratulations",
 ]

@@ -5,4 +5,26 @@ spotify = "6AVLthptCPhfrxlHadOBJD"
 begin = "1972"
 origin = "Philadelphia"
 
-tags = ["us"]
+tags = ["neo-soul", "r-and-b", "soul", "spoken-word", "us"]
+
+tops = [
+  "A Long Walk",
+  "Gettin’ in the Way",
+  "He Loves Me (Lyzel in E Flat)",
+  "Golden",
+  "Love Rain",
+  "Hate on Me",
+  "The Way",
+  "Cross My Mind",
+  "Crown Royal",
+  "So in Love",
+]
+
+links = [
+  { to = "erykah-badu", type = "similar", proximity = 5, note = "A defining neo-soul voice with a poetic, earthy style." },
+  { to = "india-arie", type = "similar", proximity = 4, note = "Warm, uplifting neo-soul from the same era." },
+  { to = "musiq-soulchild", type = "scene", proximity = 4, note = "Part of the same turn-of-the-millennium Philadelphia neo-soul scene." },
+  { to = "the-roots", type = "scene", proximity = 4, note = "Philadelphia collective whose circle launched her (she co-wrote 'You Got Me')." },
+  { to = "ms-lauryn-hill", type = "similar", proximity = 3, note = "Soulful R&B rooted in hip hop with a conscious, spoken edge." },
+  { to = "floetry", type = "similar", proximity = 3, note = "Neo-soul that mixes singing with spoken-word poetry." },
+]

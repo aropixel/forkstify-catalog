@@ -6,8 +6,26 @@ begin = "2015"
 end = "2022"
 origin = "San Marcos"
 
-tags = ["us", "2010s"]
+tags = ["alternative-hip-hop", "hip-hop", "experimental-hip-hop", "alternative-r-and-b", "us", "2010s"]
 
 links = [
   { to = "kevin-abstract", type = "member", note = "member (…–…)" },
+  { to = "odd-future", type = "similar", proximity = 5, note = "The model for a DIY, multi-member internet hip hop collective." },
+  { to = "tyler-the-creator", type = "similar", proximity = 4, note = "Genre-blurring, openly personal alternative rap from the same generation." },
+  { to = "frank-ocean", type = "influence", proximity = 4, note = "His queer-coded, introspective R&B shaped their softer songs." },
+  { to = "kanye-west", type = "influence", proximity = 4, note = "A key influence on their maximalist, genre-hopping production." },
+  { to = "injury-reserve", type = "similar", proximity = 3, note = "Experimental alternative hip hop groups of the same era." },
+]
+
+tops = [
+  "GOLD",
+  "STAR",
+  "BOOGIE",
+  "SWEET",
+  "SUGAR",
+  "BLEACH",
+  "JUNKY",
+  "FACE",
+  "SAN MARCOS",
+  "NEW ORLEANS",
 ]

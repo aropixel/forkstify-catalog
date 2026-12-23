@@ -5,4 +5,26 @@ spotify = "3UpIbyXfGzmHG6TMH4dJEk"
 begin = "1960"
 origin = "Richmond"
 
-tags = ["us"]
+tags = ["singer-songwriter", "alternative-rock", "pop-rock", "chamber-pop", "us"]
+
+tops = [
+  "Save Me",
+  "Wise Up",
+  "That’s Just What You Are",
+  "I Should've Known",
+  "Red Vines",
+  "Deathly",
+  "Stupid Thing",
+  "Humpty Dumpty",
+  "Goose Snow Cone",
+  "Momentum",
+]
+
+links = [
+  { to = "elliott-smith", type = "similar", proximity = 4, note = "Melancholy, finely crafted songwriting rooted in Beatles-style pop, from the same Los Angeles circle in the late '90s." },
+  { to = "fiona-apple", type = "scene", proximity = 4, note = "Both were part of Jon Brion's Largo scene in Los Angeles in the late '90s." },
+  { to = "suzanne-vega", type = "similar", proximity = 3, note = "Literate, understated singer-songwriter pop." },
+  { to = "liz-phair", type = "similar", proximity = 3, note = "Sharp-tongued female singer-songwriters of '90s alternative rock." },
+  { to = "neko-case", type = "similar", proximity = 3, note = "Wry adult songwriting with a cult following, moving between rock and folk." },
+  { to = "elvis-costello", type = "influence", proximity = 3, note = "Wordy, bitter pop craft that Mann's writing grows out of." },
+]

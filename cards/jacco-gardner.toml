@@ -5,4 +5,24 @@ spotify = "5RfKXXQQn2OhZiT5iSggZn"
 begin = "1988"
 origin = "Hoorn"
 
-tags = ["nl"]
+tags = ["baroque-pop", "psychedelic-pop", "neo-psychedelia", "nl"]
+
+tops = [
+  "Clear the air",
+  "The One Eyed King",
+  "Where Will You Go",
+  "Puppets Dangling",
+  "Hypnophobia",
+  "Find Yourself",
+  "Another You",
+  "Watching the Moon",
+  "Brightly",
+]
+
+links = [
+  { to = "syd-barrett", type = "influence", proximity = 4, note = "Gardner's whimsical, slightly eerie psych-pop draws directly on Barrett's late-60s songbook." },
+  { to = "the-zombies", type = "influence", proximity = 4, note = "The harpsichord-and-harmony baroque pop of Odessey and Oracle is a key model." },
+  { to = "temples", type = "similar", proximity = 4, note = "Peers in the 2010s revival of 60s-style psychedelic pop." },
+  { to = "sagittarius", type = "influence", proximity = 3, note = "Curt Boettcher's lush sunshine psych matches Gardner's studio-crafted sound." },
+  { to = "allah-las", type = "similar", proximity = 3, note = "Contemporaries in the retro-60s psych scene who shared bills and labels." },
+]

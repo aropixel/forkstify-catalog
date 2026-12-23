@@ -5,4 +5,25 @@ spotify = "17dbJyUCrxh4I7iyUrjaHU"
 begin = "1969"
 origin = "Detroit"
 
-tags = ["us"]
+tags = ["detroit-techno", "techno", "ambient-techno", "deep-house", "us"]
+
+tops = [
+  "At Les",
+  "Darkness",
+  "Sandstorms",
+  "Science Fiction",
+  "A Wonderful Life",
+  "Suspiria",
+  "Landcruising",
+  "Domina",
+  "Twilight",
+]
+
+links = [
+  { to = "derrick-may", type = "influence", proximity = 5, note = "Craig's mentor, who first released him on Transmat." },
+  { to = "juan-atkins", type = "scene", proximity = 4, note = "A Detroit techno founder whose futurist sound Craig carried forward." },
+  { to = "kenny-larkin", type = "scene", proximity = 4, note = "Second-wave Detroit techno producer who remixed Science Fiction." },
+  { to = "stacey-pullen", type = "scene", proximity = 4, note = "A fellow second-wave Detroit techno producer." },
+  { to = "moodymann", type = "scene", proximity = 4, note = "Detroit producer who blends house, soul and techno in a similar way." },
+  { to = "underground-resistance", type = "scene", proximity = 3, note = "The same Detroit techno scene from the early 1990s." },
+]

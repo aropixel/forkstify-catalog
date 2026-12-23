@@ -6,4 +6,26 @@ begin = "1984"
 end = "2024"
 origin = "New Hope"
 
-tags = ["us", "80s"]
+tags = ["alternative-rock", "experimental-rock", "psychedelic-rock", "comedy-rock", "us", "80s"]
+
+tops = [
+  "Push th’ Little Daisies",
+  "Voodoo Lady",
+  "Ocean Man",
+  "Piss Up a Rope",
+  "Freedom of ’76",
+  "Roses Are Free",
+  "Bananas and Blow",
+  "Mutilated Lips",
+  "Even If You Don’t",
+  "Buenas tardes amigo",
+]
+
+links = [
+  { to = "butthole-surfers", type = "influence", proximity = 4, note = "Their warped, absurdist psych-punk was a key model for early Ween." },
+  { to = "primus", type = "similar", proximity = 4, note = "Fellow 90s alt-rock oddballs, with the same humour and players' chops." },
+  { to = "frank-zappa", type = "influence", proximity = 4, note = "Genre-hopping satire played by serious musicians." },
+  { to = "mr-bungle", type = "similar", proximity = 3, note = "Genre-jumping, prankish experimental rock from the same era." },
+  { to = "prince", type = "influence", proximity = 3, note = "Gene and Dean's falsetto funk numbers borrow heavily from Prince." },
+  { to = "the-flaming-lips", type = "similar", proximity = 3, note = "Psychedelic alt-rock weirdos of the 90s major-label boom." },
+]

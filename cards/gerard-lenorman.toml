@@ -5,4 +5,25 @@ spotify = "5yyYswdvKadmf03amOvBDx"
 begin = "1945"
 origin = "Bénouville"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "ballad", "fr"]
+
+tops = [
+  "La Ballade des gens heureux",
+  "Si j'étais président",
+  "Voici les clés",
+  "Michèle",
+  "Le Petit Prince",
+  "Les Matins D'Hiver",
+  "Gentil Dauphin triste",
+  "Quelque chose et moi",
+  "La Clairière de l'enfance",
+  "Il",
+]
+
+links = [
+  { to = "michel-delpech", type = "scene", proximity = 4, note = "French 1970s variety singer with the same gentle, nostalgic songs." },
+  { to = "joe-dassin", type = "scene", proximity = 4, note = "Leading 1970s French pop crooner." },
+  { to = "michel-fugain", type = "scene", proximity = 3, note = "Upbeat 1970s French pop from the same years." },
+  { to = "daniel-guichard", type = "scene", proximity = 3, note = "Sentimental 1970s French chanson." },
+  { to = "pierre-bachelet", type = "similar", proximity = 3, note = "Melodic French singer of romantic ballads." },
+]

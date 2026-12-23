@@ -6,9 +6,28 @@ begin = "1926"
 end = "1967"
 origin = "Hamlet"
 
-tags = ["us"]
+tags = ["hard-bop", "modal-jazz", "spiritual-jazz", "free-jazz", "us"]
 
 links = [
   { to = "john-coltrane-quartet", type = "member", note = "member (1959–1965)" },
   { to = "miles-davis-quintet", type = "member", note = "member (1955–1961)" },
+  { to = "sonny-rollins", type = "similar", proximity = 5, note = "He was Coltrane's great tenor sax peer in 1950s hard bop." },
+  { to = "pharoah-sanders", type = "influence", proximity = 5, note = "Sanders played in Coltrane's late band and carried on his spiritual jazz." },
+  { to = "eric-dolphy", type = "similar", proximity = 4, note = "A close collaborator who also pushed past bop's limits in the early 60s." },
+  { to = "albert-ayler", type = "influence", proximity = 4, note = "Ayler and Coltrane shaped each other as free jazz took shape." },
+  { to = "miles-davis", type = "scene", proximity = 4, note = "Coltrane grew up as a player in Miles's bands, and they shared the shift to modal jazz." },
+  { to = "archie-shepp", type = "similar", proximity = 4, note = "A protégé in the same free and spiritual jazz scene." },
+]
+
+tops = [
+  "My Favorite Things",
+  "Giant Steps",
+  "A Love Supreme, Part 1: Acknowledgement",
+  "Naima",
+  "Blue Train",
+  "Impressions",
+  "Moment’s Notice",
+  "In a Sentimental Mood",
+  "Lush Life",
+  "Lonnie's Lament",
 ]

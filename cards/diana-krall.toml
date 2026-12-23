@@ -5,8 +5,29 @@ spotify = "5z1VAFwT35EVvCp1XlZZuL"
 begin = "1964"
 origin = "Nanaimo"
 
-tags = ["ca"]
+tags = ["vocal-jazz", "jazz", "traditional-pop", "bossa-nova", "ca"]
 
 links = [
   { to = "elvis-costello", type = "family" },
+  { to = "norah-jones", type = "similar", proximity = 4, note = "Hushed piano-led jazz-pop singer of the same era." },
+  { to = "stacey-kent", type = "similar", proximity = 4, note = "Intimate vocal jazz built on standards and bossa nova." },
+  { to = "jane-monheit", type = "similar", proximity = 4, note = "Contemporary singer of the Great American Songbook." },
+  { to = "melody-gardot", type = "similar", proximity = 4, note = "Smoky, understated modern vocal jazz." },
+  { to = "madeleine-peyroux", type = "similar", proximity = 3, note = "Retro-styled jazz vocalist with the same audience." },
+  { to = "nat-king-cole", type = "influence", proximity = 4, note = "She paid tribute to his piano-trio style on All for You." },
+  { to = "shirley-horn", type = "influence", proximity = 4, note = "Singer-pianist whose slow, intimate delivery shaped Krall." },
+  { to = "michael-buble", type = "scene", proximity = 3, note = "Fellow Canadian who brought standards back to the charts." },
+]
+
+tops = [
+  "The Look Of Love",
+  "Peel Me a Grape",
+  "Temptation",
+  "Let's Fall in Love",
+  "I've Got You Under My Skin",
+  "Narrow Daylight",
+  "Frim Fram Sauce",
+  "Quiet Nights",
+  "Departure Bay",
+  "Popsicle Toes",
 ]

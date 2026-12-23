@@ -5,4 +5,22 @@ spotify = "5ylOD196qui8JgXBrQUzok"
 begin = "1994"
 origin = "Verneuil-sur-Seine"
 
-tags = ["fr", "90s"]
+tags = ["pop-rock", "alternative-rock", "fr", "90s"]
+
+tops = [
+  "Dernière danse",
+  "Le Chemin (feat. Sita)",
+  "Je saigne encore",
+  "Je cours",
+  "L’Or de nos vies",
+  "Ton mec",
+  "Margaux, Omar, Marlow",
+  "Mon époque",
+]
+
+links = [
+  { to = "superbus", type = "scene", proximity = 4, note = "Also French pop rock that was big in the early 2000s." },
+  { to = "indochine", type = "influence", proximity = 4, note = "The French pop-rock band that shaped Kyo's sound and fan base." },
+  { to = "luke", type = "scene", proximity = 3, note = "A French rock band from the same 2000s scene." },
+  { to = "saez", type = "scene", proximity = 3, note = "Also emotional French rock from the same era." },
+]

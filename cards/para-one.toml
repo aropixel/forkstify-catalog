@@ -5,8 +5,25 @@ spotify = "5MRONaryo2z75lLiuJ0NWJ"
 begin = "1979"
 origin = "Orléans"
 
-tags = ["fr"]
+tags = ["electro", "french-house", "electronic", "ambient", "fr"]
 
 links = [
   { to = "ttc", type = "member", note = "member (…–…)" },
+  { to = "surkin", type = "scene", proximity = 4, note = "Fellow Institubes-label electro producer from 2000s Paris." },
+  { to = "mr-oizo", type = "scene", proximity = 4, note = "French electro peer of the same era; remixed \"Mother\"." },
+  { to = "justice", type = "scene", proximity = 3, note = "Leading names of the same 2000s French electro wave." },
+  { to = "boys-noize", type = "similar", proximity = 3, note = "Electro-house producer of the same wave; remixed \"Dudun-Dun\"." },
+]
+
+tops = [
+  "Dudun-Dun",
+  "Midnight Swim",
+  "Beat Down",
+  "Lean on Me",
+  "When the Night",
+  "Naissance des pieuvres",
+  "Alpes",
+  "Shin Sekai",
+  "Mother",
+  "Kiwi",
 ]

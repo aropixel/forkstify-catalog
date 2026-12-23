@@ -6,4 +6,25 @@ begin = "1977"
 end = "1995"
 origin = "Deptford"
 
-tags = ["uk", "70s"]
+tags = ["rock", "roots-rock", "pub-rock", "blues-rock", "uk", "70s"]
+
+tops = [
+  "Sultans of Swing",
+  "Money for Nothing",
+  "Walk of Life",
+  "Brothers in Arms",
+  "Romeo and Juliet",
+  "Private Investigations",
+  "Telegraph Road",
+  "So Far Away",
+  "Tunnel of Love",
+  "Lady Writer",
+]
+
+links = [
+  { to = "j-j-cale", type = "influence", proximity = 4, note = "Knopfler's laid-back fingerpicked tone and murmured vocals owe a lot to Cale." },
+  { to = "chris-rea", type = "similar", proximity = 4, note = "Same era of polished, guitar-led British adult rock with a husky voice." },
+  { to = "bob-dylan", type = "influence", proximity = 3, note = "Knopfler's talk-sung storytelling comes from Dylan, and Knopfler later played on Slow Train Coming." },
+  { to = "eric-clapton", type = "similar", proximity = 3, note = "Blues-rooted British guitar hero rock; the two often shared stages in the 1980s." },
+  { to = "bruce-springsteen", type = "similar", proximity = 3, note = "Making Movies used Springsteen's keyboardist Roy Bittan and has the same widescreen narrative rock feel." },
+]

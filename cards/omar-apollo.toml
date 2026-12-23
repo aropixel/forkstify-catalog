@@ -5,4 +5,26 @@ spotify = "5FxD8fkQZ6KcsSYupDVoSO"
 begin = "1997"
 origin = "Hobart"
 
-tags = ["us"]
+tags = ["alternative-r-and-b", "bedroom-pop", "indie-pop", "latin-pop", "us"]
+
+tops = [
+  "Evergreen",
+  "Ugotme",
+  "Kamikaze",
+  "Go Away",
+  "Tamagotchi",
+  "Invincible",
+  "Spite",
+  "Ashamed",
+  "Frío",
+  "Archetype",
+]
+
+links = [
+  { to = "steve-lacy", type = "similar", proximity = 5, note = "Funky, intimate bedroom R&B from the same generation of guitar-led crooners." },
+  { to = "daniel-caesar", type = "similar", proximity = 4, note = "Silky, emotional alt-R&B balladry; he features on \"Invincible\"." },
+  { to = "dominic-fike", type = "similar", proximity = 4, note = "Genre-fluid pop that mixes R&B and indie, aimed at the same young audience." },
+  { to = "kali-uchis", type = "similar", proximity = 4, note = "Bilingual R&B-pop that blends Latin roots with soul." },
+  { to = "frank-ocean", type = "influence", proximity = 4, note = "Frank Ocean's confessional, falsetto-led alt-R&B shaped Apollo's style." },
+  { to = "cuco", type = "similar", proximity = 3, note = "Chicano bedroom-pop star who mixes English and Spanish." },
+]

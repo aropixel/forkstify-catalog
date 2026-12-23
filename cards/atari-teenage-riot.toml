@@ -5,4 +5,25 @@ spotify = "1EMlPfrse4I1I1hA3iwhk9"
 begin = "1992"
 origin = "Berlin"
 
-tags = ["de", "90s"]
+tags = ["digital-hardcore", "breakbeat-hardcore", "industrial", "punk", "de", "90s"]
+
+tops = [
+  "Revolution Action",
+  "Speed",
+  "Kids Are United",
+  "Deutschland Has Gotta Die!",
+  "Sick to Death",
+  "Start The Riot!",
+  "Destroy 2000 Years of Culture",
+  "Too Dead for Me",
+  "Into The Death",
+  "Atari Teenage Riot",
+]
+
+links = [
+  { to = "ec8or", type = "scene", proximity = 5, note = "Fellow Berlin digital hardcore act on Digital Hardcore Recordings." },
+  { to = "shizuo", type = "scene", proximity = 4, note = "Labelmate on Digital Hardcore Recordings who makes the same chaotic punk-breakbeat noise." },
+  { to = "christoph-de-babalon", type = "scene", proximity = 3, note = "Labelmate on Digital Hardcore Recordings with dark breakbeat hardcore." },
+  { to = "the-prodigy", type = "similar", proximity = 3, note = "Aggressive rave music with a punk attitude, from the same decade." },
+  { to = "death-grips", type = "influence", proximity = 3, note = "Abrasive electronic punk-rap that follows in ATR's line." },
+]

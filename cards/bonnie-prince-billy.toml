@@ -5,4 +5,25 @@ spotify = "2zAvisjImPICTNsRgagqlV"
 begin = "1970"
 origin = "Louisville"
 
-tags = ["us"]
+tags = ["alternative-country", "indie-folk", "americana", "singer-songwriter", "us"]
+
+tops = [
+  "I See a Darkness",
+  "Master and Everyone",
+  "Ease Down the Road",
+  "Wolf Among Wolves",
+  "Cursed Sleep",
+  "Lay and Love",
+  "I Am Drinking Again",
+  "Black Dissimulation",
+  "Strange Form of Life",
+  "Agnes, Queen of Sorrow",
+]
+
+links = [
+  { to = "smog", type = "similar", proximity = 5, note = "Bill Callahan's spare, dark, literate lo-fi Americana, from the same Drag City circle." },
+  { to = "silver-jews", type = "similar", proximity = 4, note = "David Berman's wry alt-country, also on Drag City." },
+  { to = "songs-ohia", type = "similar", proximity = 4, note = "Jason Molina's haunted, minimal alt-country." },
+  { to = "mark-kozelek", type = "similar", proximity = 3, note = "Slow, melancholic singer-songwriter folk." },
+  { to = "johnny-cash", type = "influence", proximity = 3, note = "A country model for him, who later covered \"I See a Darkness\" with him." },
+]

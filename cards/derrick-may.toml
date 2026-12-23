@@ -5,4 +5,24 @@ spotify = "0v6N0xV7AfHHKVcgUOjC51"
 begin = "1963"
 origin = "Detroit"
 
-tags = ["us"]
+tags = ["detroit-techno", "techno", "us"]
+
+tops = [
+  "Icon (Montage mix) (Rhythim Is Rhythim)",
+  "Serenity (Classic cut)",
+  "Mysterious Traveller (Groovy Intent mix)",
+  "Big Sky City (Mayday mix)",
+  "Altitude (Mayday mix)",
+  "Fractal Liaison",
+  "Prototype 1 (Electron mix)",
+  "I Travel (original mix)",
+]
+
+links = [
+  { to = "juan-atkins", type = "scene", proximity = 5, note = "Fellow Belleville Three founder of Detroit techno." },
+  { to = "kevin-saunderson", type = "scene", proximity = 5, note = "Fellow Belleville Three founder of Detroit techno." },
+  { to = "carl-craig", type = "influence", proximity = 4, note = "May's protégé, who started out on Transmat." },
+  { to = "underground-resistance", type = "scene", proximity = 4, note = "Second-wave Detroit techno that grew out of the original sound." },
+  { to = "jeff-mills", type = "scene", proximity = 3, note = "Detroit techno figure from the following wave." },
+  { to = "kraftwerk", type = "influence", proximity = 4, note = "Key electronic influence on the Belleville Three." },
+]

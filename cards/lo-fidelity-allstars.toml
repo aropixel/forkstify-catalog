@@ -5,4 +5,25 @@ spotify = "2YiWXa7E1raYyY0uQDLpgs"
 begin = "1996"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["big-beat", "breakbeat", "alternative-dance", "trip-hop", "uk", "90s"]
+
+tops = [
+  "Battle Flag",
+  "Disco Machine Gun",
+  "Vision Incision",
+  "Kool Rok Bass",
+  "Blisters on My Brain",
+  "Lo Fi's in Ibiza",
+  "Sleeping Faster",
+  "How to Operate With a Blown Mind",
+]
+
+links = [
+  { to = "fatboy-slim", type = "scene", proximity = 5, note = "The heart of Skint Records' big beat sound, their label home." },
+  { to = "the-chemical-brothers", type = "similar", proximity = 4, note = "Psychedelic breakbeat dance-rock of the late 1990s." },
+  { to = "bentley-rhythm-ace", type = "scene", proximity = 4, note = "Fellow Skint big beat act." },
+  { to = "propellerheads", type = "similar", proximity = 4, note = "Funky late-1990s British big beat." },
+  { to = "death-in-vegas", type = "similar", proximity = 3, note = "Dark, rock-leaning electronic breakbeat." },
+  { to = "midfield-general", type = "scene", proximity = 3, note = "Skint labelmate who remixed \"Vision Incision\"." },
+  { to = "pigeonhed", type = "similar", proximity = 3, note = "Seattle duo whose song became the base of the \"Battleflag\" hit." },
+]

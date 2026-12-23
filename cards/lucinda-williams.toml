@@ -5,4 +5,26 @@ spotify = "60ht0hWRy1yjUDfNsLuHuP"
 begin = "1953"
 origin = "Lake Charles"
 
-tags = ["us"]
+tags = ["americana", "alternative-country", "country-rock", "singer-songwriter", "us"]
+
+tops = [
+  "Car Wheels on a Gravel Road",
+  "Passionate Kisses",
+  "Drunken Angel",
+  "Right in Time",
+  "Joy",
+  "Changed the Locks",
+  "Lake Charles",
+  "Essence",
+  "Righteously",
+  "Side of the Road",
+]
+
+links = [
+  { to = "steve-earle", type = "similar", proximity = 5, note = "Rough-edged Southern roots rock and alt-country songwriting from the same generation; he co-produced Car Wheels." },
+  { to = "emmylou-harris", type = "similar", proximity = 4, note = "A pillar of Americana who covered her songs and shares her country-rock songwriting world." },
+  { to = "gillian-welch", type = "similar", proximity = 4, note = "Literate, rootsy Americana songwriting steeped in Southern tradition." },
+  { to = "patty-griffin", type = "similar", proximity = 4, note = "Raw, emotionally direct roots songwriting in the Americana field." },
+  { to = "townes-van-zandt", type = "influence", proximity = 4, note = "Texas songwriter whose dark, poetic folk-country shaped her writing." },
+  { to = "bob-dylan", type = "influence", proximity = 3, note = "His blend of poetry and roots music was a big early influence on her." },
+]

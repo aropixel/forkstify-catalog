@@ -5,4 +5,25 @@ spotify = "2ePIzx9NjxplS724QMZtsf"
 begin = "1977"
 origin = "Reims"
 
-tags = ["fr"]
+tags = ["french-electro", "nu-disco", "electropop", "electro-house", "fr"]
+
+tops = [
+  "Tonight",
+  "Extraball",
+  "Off the Wall",
+  "On a Train",
+  "The Edge",
+  "Always on the Run",
+  "Take a Ride",
+  "Cadenza",
+  "Dance’O’Drome",
+]
+
+links = [
+  { to = "brodinski", type = "scene", proximity = 4, note = "Fellow Reims producer from the same late-2000s French electro wave." },
+  { to = "the-shoes", type = "scene", proximity = 4, note = "Reims electro-pop duo from the same scene." },
+  { to = "justice", type = "similar", proximity = 4, note = "Leading act of the late-2000s French electro sound." },
+  { to = "breakbot", type = "similar", proximity = 4, note = "French producer of funky, disco-leaning electropop." },
+  { to = "aeroplane", type = "similar", proximity = 3, note = "Nu-disco producers from the same blog-house era." },
+  { to = "the-bewitched-hands", type = "scene", proximity = 3, note = "Reims indie band that Yuksek produced and covered." },
+]

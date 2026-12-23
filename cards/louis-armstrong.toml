@@ -6,4 +6,27 @@ begin = "1901"
 end = "1971"
 origin = "New Orleans"
 
-tags = ["us"]
+tags = ["jazz", "dixieland", "vocal-jazz", "swing", "us"]
+
+tops = [
+  "What a Wonderful World",
+  "West End Blues",
+  "Hello Dolly",
+  "La vie en rose",
+  "When the Saints Go Marching In",
+  "Heebie Jeebies",
+  "St. James Infirmary",
+  "Mack the Knife",
+  "Blueberry Hill",
+  "Struttin’ With Some Barbecue",
+]
+
+links = [
+  { to = "king-oliver", type = "influence", proximity = 5, note = "Armstrong's mentor, whose Creole Jazz Band brought him to Chicago." },
+  { to = "sidney-bechet", type = "scene", proximity = 4, note = "Fellow New Orleans pioneer and the other great early jazz soloist." },
+  { to = "earl-hines", type = "scene", proximity = 4, note = "Pianist on the late Hot Five sides, including 'Weather Bird'." },
+  { to = "jelly-roll-morton", type = "scene", proximity = 4, note = "New Orleans jazz pioneer of the same 1920s era." },
+  { to = "bix-beiderbecke", type = "influence", proximity = 3, note = "1920s cornet star who learned a lot from Armstrong." },
+  { to = "ella-fitzgerald", type = "similar", proximity = 4, note = "Frequent duet partner on classic vocal jazz albums." },
+  { to = "kid-ory", type = "scene", proximity = 4, note = "New Orleans trombonist in the Hot Five." },
+]

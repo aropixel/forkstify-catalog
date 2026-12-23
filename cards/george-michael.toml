@@ -6,8 +6,25 @@ begin = "1963"
 end = "2016"
 origin = "East Finchley"
 
-tags = ["uk"]
+tags = ["pop", "dance-pop", "blue-eyed-soul", "contemporary-r-and-b", "uk"]
 
 links = [
   { to = "wham", type = "member", note = "member (…–…)" },
+  { to = "elton-john", type = "similar", proximity = 4, note = "British pop star, duet partner and friend." },
+  { to = "prince", type = "similar", proximity = 3, note = "1980s pop-funk star with the same sensual, self-produced R&B-pop." },
+  { to = "simply-red", type = "similar", proximity = 3, note = "British blue-eyed soul pop of the same era." },
+  { to = "lisa-stansfield", type = "similar", proximity = 3, note = "British white soul with a dance-pop edge; she also shared the Five Live EP." },
+  { to = "stevie-wonder", type = "influence", proximity = 3, note = "Michael's main soul influence, often covered by him." },
+]
+
+tops = [
+  "Faith",
+  "Father Figure",
+  "Freedom 90",
+  "One More Try",
+  "Jesus to a Child",
+  "Fastlove",
+  "Praying for Time",
+  "Kissing a Fool",
+  "A Different Corner",
 ]

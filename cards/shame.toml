@@ -5,4 +5,26 @@ spotify = "4IeWU3NYBI9mISFVhzXG8f"
 begin = "2014"
 origin = "London"
 
-tags = ["uk", "2010s"]
+tags = ["post-punk-revival", "post-punk", "indie-rock", "uk", "2010s"]
+
+tops = [
+  "One Rizla",
+  "Concrete",
+  "Tasteless",
+  "Alphabet",
+  "Water in the Well",
+  "Fingers of Steel",
+  "Six‐Pack",
+  "Snow Day",
+  "Born in Luton",
+  "Gold Hole",
+]
+
+links = [
+  { to = "idles", type = "similar", proximity = 5, note = "Shouted, confrontational British post-punk from the same late-2010s wave." },
+  { to = "fontaines-d-c", type = "similar", proximity = 4, note = "Contemporaries in the guitar post-punk revival, both talk-sung and literate." },
+  { to = "squid", type = "scene", proximity = 4, note = "Part of the same South London post-punk scene." },
+  { to = "black-midi", type = "scene", proximity = 3, note = "Came out of the same South London Windmill venue scene." },
+  { to = "goat-girl", type = "scene", proximity = 3, note = "Brixton contemporaries who emerged alongside shame." },
+  { to = "the-fall", type = "influence", proximity = 3, note = "Their sneering spoken-shouted post-punk is a clear ancestor of shame." },
+]

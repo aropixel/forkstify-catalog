@@ -5,4 +5,25 @@ spotify = "5ogTAPKFGN5rgfLIN7m6zh"
 begin = "1948"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "comedy", "fr"]
+
+tops = [
+  "Le Sampa",
+  "Primitif",
+  "Le Mambo du décalco",
+  "Femmes à lunettes",
+  "Youpi, c'est l'été",
+  "Le Youki",
+  "Chipie",
+  "Poil au tableau",
+  "La Ballade de l'obsédé",
+  "Nadine à oilpé",
+]
+
+links = [
+  { to = "boby-lapointe", type = "influence", proximity = 4, note = "His wordplay-heavy comic songs set the template for Gotainer's style." },
+  { to = "carlos", type = "scene", proximity = 3, note = "Festive, comic French variety hits of the same era." },
+  { to = "pierre-perret", type = "similar", proximity = 3, note = "Cheeky, playful French songs full of slang." },
+  { to = "philippe-katerine", type = "similar", proximity = 3, note = "Absurd, offbeat French pop with a later Gotainer-like humour." },
+  { to = "les-charlots", type = "scene", proximity = 3, note = "French novelty and comedy songs." },
+]

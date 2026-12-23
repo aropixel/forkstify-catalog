@@ -5,4 +5,25 @@ spotify = "3Oim8XBPbznAa8Jj8QzNc8"
 begin = "2010"
 origin = "Manhattan"
 
-tags = ["us", "2010s"]
+tags = ["indie-pop", "dream-pop", "noise-pop", "us", "2010s"]
+
+tops = [
+  "Go Outside",
+  "Always Forever",
+  "Abducted",
+  "You Know What I Mean",
+  "Oh My God",
+  "Bad Things",
+  "High Road",
+  "I Can Hardly Make You Mine",
+  "Most Wanted",
+  "Gilded Lily",
+]
+
+links = [
+  { to = "best-coast", type = "similar", proximity = 4, note = "Hazy indie pop of the same era, built on retro girl-group hooks." },
+  { to = "dum-dum-girls", type = "similar", proximity = 4, note = "Reverb-heavy noise pop with a 60s girl-group feel." },
+  { to = "beach-house", type = "similar", proximity = 3, note = "A boy-girl duo making dreamy, vintage-sounding pop." },
+  { to = "tennis", type = "similar", proximity = 3, note = "A retro-pop couple duo from the same early-2010s blog era." },
+  { to = "alvvays", type = "similar", proximity = 3, note = "Jangly, melancholy indie pop with bright female vocals." },
+]

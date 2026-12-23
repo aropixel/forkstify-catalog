@@ -5,4 +5,25 @@ spotify = "16lg8y62dC3J6ok1pNAbFJ"
 begin = "2010"
 origin = "Stockton"
 
-tags = ["2010s"]
+tags = ["indie-pop", "dream-pop", "synth-pop", "jangle-pop", "2010s"]
+
+tops = [
+  "After the Moment",
+  "Party Talk",
+  "Your Tomb",
+  "Scandinavian Crush",
+  "Love Well Spent",
+  "From the Morning Heat",
+  "Gallery",
+  "Komorebi",
+  "Breaking the Angle Against the Tide",
+  "Changing Faces",
+]
+
+links = [
+  { to = "wild-nothing", type = "similar", proximity = 5, note = "Captured Tracks label-mates making the same 80s-inspired dreamy synth-pop." },
+  { to = "beach-fossils", type = "similar", proximity = 4, note = "Jangly, reverb-heavy indie pop on Captured Tracks." },
+  { to = "diiv", type = "similar", proximity = 4, note = "Dreamy guitar pop from the same label and era." },
+  { to = "the-drums", type = "similar", proximity = 4, note = "Retro jangle pop with a new wave feel." },
+  { to = "new-order", type = "influence", proximity = 4, note = "Their melancholic synth-and-guitar pop is the clear template." },
+]

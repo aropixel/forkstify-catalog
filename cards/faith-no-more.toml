@@ -5,4 +5,27 @@ spotify = "6GbCJZrI318Ybm8mY36Of5"
 begin = "1983"
 origin = "San Francisco"
 
-tags = ["us", "80s"]
+tags = ["alternative-metal", "funk-metal", "experimental-rock", "rap-metal", "us", "80s"]
+
+tops = [
+  "Epic",
+  "Midlife Crisis",
+  "Falling to Pieces",
+  "We Care a Lot",
+  "A Small Victory",
+  "Ashes to Ashes",
+  "Digging the Grave",
+  "From Out of Nowhere",
+  "Last Cup of Sorrow",
+  "Easy",
+]
+
+links = [
+  { to = "primus", type = "scene", proximity = 4, note = "Quirky Bay Area funk metal from the same late-1980s scene." },
+  { to = "red-hot-chili-peppers", type = "similar", proximity = 3, note = "Funk-rock and rap crossover from the same era." },
+  { to = "fishbone", type = "similar", proximity = 3, note = "Genre-mixing funk metal band from the same era." },
+  { to = "living-colour", type = "similar", proximity = 3, note = "Mixed metal with funk and other styles, breaking out at the same time." },
+  { to = "system-of-a-down", type = "influence", proximity = 4, note = "Their theatrical, genre-jumping alt-metal owes a lot to Faith No More." },
+  { to = "korn", type = "influence", proximity = 4, note = "Nu metal band strongly shaped by Faith No More's funk-rap-metal mix." },
+  { to = "deftones", type = "influence", proximity = 3, note = "Name Faith No More as a key influence on their alternative metal." },
+]

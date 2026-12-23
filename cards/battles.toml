@@ -5,4 +5,25 @@ spotify = "3EMSpwRtkvUTxfB4aS5xnA"
 begin = "2002"
 origin = "New York"
 
-tags = ["us", "2000s"]
+tags = ["math-rock", "experimental-rock", "post-rock", "us", "2000s"]
+
+tops = [
+  "Atlas",
+  "Tonto",
+  "Ice Cream",
+  "My Machines",
+  "Leyendecker",
+  "Race : In",
+  "Ddiamondd",
+  "Futura",
+  "Africastle",
+  "The Yabba",
+]
+
+links = [
+  { to = "hella", type = "similar", proximity = 4, note = "Hyperkinetic, drum-driven American math rock." },
+  { to = "tera-melos", type = "similar", proximity = 4, note = "Playful, effects-heavy math rock." },
+  { to = "tortoise", type = "similar", proximity = 3, note = "Instrumental rock built on loops and electronics." },
+  { to = "lightning-bolt", type = "scene", proximity = 3, note = "Noisy instrumental rock of the same 2000s American underground." },
+  { to = "foals", type = "influence", proximity = 3, note = "Their early angular, looping guitar work owes a lot to Battles." },
+]

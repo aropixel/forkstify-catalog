@@ -5,4 +5,25 @@ spotify = "6euPnGzBlDysAC5ecVguNZ"
 begin = "1985"
 origin = "Strasbourg"
 
-tags = ["fr"]
+tags = ["dance-pop", "contemporary-r-and-b", "pop", "fr"]
+
+tops = [
+  "Elle me contrôle",
+  "Showbiz (The Battle)",
+  "Juste une photo de toi",
+  "De retour",
+  "Mirage",
+  "Les Planètes",
+  "Cette année-là",
+  "Si on disait",
+  "Le Monde",
+  "Envole‐moi",
+]
+
+links = [
+  { to = "justin-timberlake", type = "influence", proximity = 4, note = "His main model for R&B-pop and dancing on stage." },
+  { to = "kendji-girac", type = "scene", proximity = 3, note = "French talent-show pop star filling the same charts and arenas." },
+  { to = "amel-bent", type = "scene", proximity = 3, note = "French R&B-pop singer who also started on 2000s TV talent shows." },
+  { to = "shy-m", type = "scene", proximity = 3, note = "Mainstream French dance-pop and R&B singer of the same era." },
+  { to = "christophe-mae", type = "scene", proximity = 3, note = "French pop star of the same generation." },
+]

@@ -5,4 +5,19 @@ spotify = "1H7whstswAxP1t4AHlAYii"
 begin = "1991"
 origin = "Paris"
 
-tags = ["fr", "90s"]
+tags = ["trip-hop", "abstract-hip-hop", "electro-funk", "fr", "90s"]
+
+tops = [
+  "Ravers Suck Our Sound (Carl Craig remix)",
+  "Motor Bass Get Phunked Up (Electrofunk remix)",
+  "Abstract Fever",
+  "Freestyle linguistique",
+  "Clever Mind",
+]
+
+links = [
+  { to = "dj-shadow", type = "scene", proximity = 4, note = "Labelmate on Mo' Wax in the same instrumental abstract hip hop wave." },
+  { to = "dj-krush", type = "similar", proximity = 4, note = "Dark, atmospheric instrumental hip hop of the mid-90s Mo' Wax era." },
+  { to = "dj-cam", type = "scene", proximity = 3, note = "French abstract hip hop and trip hop of the same years." },
+  { to = "attica-blues", type = "scene", proximity = 3, note = "Fellow Mo' Wax trip hop act." },
+]

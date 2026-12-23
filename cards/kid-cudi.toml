@@ -5,4 +5,25 @@ spotify = "0fA0VVWsXO9YnASrzqfmYu"
 begin = "1984"
 origin = "Cleveland"
 
-tags = ["us"]
+tags = ["alternative-hip-hop", "hip-hop", "psychedelic", "pop-rap", "us"]
+
+tops = [
+  "Day 'n' Nite",
+  "Pursuit of Happiness (Nightmare)",
+  "Soundtrack 2 My Life",
+  "Mr. Rager",
+  "Erase Me",
+  "Memories",
+  "Up Up & Away",
+  "Make Her Say",
+  "Just What I Am",
+  "Frequency",
+]
+
+links = [
+  { to = "travis-scott", type = "influence", proximity = 5, note = "Psychedelic, melodic rap directly shaped by Cudi." },
+  { to = "juice-wrld", type = "influence", proximity = 4, note = "Emotional, melodic emo rap heir to Cudi's openness about mental health." },
+  { to = "king-chip", type = "scene", proximity = 3, note = "Cleveland rapper and early collaborator." },
+  { to = "lupe-fiasco", type = "similar", proximity = 3, note = "Late-2000s alternative rap outside gangsta conventions." },
+  { to = "childish-gambino", type = "similar", proximity = 3, note = "Genre-crossing rap mixing introspection with psychedelia and rock." },
+]

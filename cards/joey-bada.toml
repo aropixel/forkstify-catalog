@@ -5,4 +5,26 @@ spotify = "2P5sC9cVZDToPxyomzF1UH"
 begin = "1995"
 origin = "Flatbush"
 
-tags = ["us"]
+tags = ["east-coast-hip-hop", "boom-bap", "conscious-hip-hop", "hip-hop", "us"]
+
+tops = [
+  "Christ Conscious",
+  "Devastated",
+  "Land of the Free",
+  "Paper Trail$",
+  "Hazeus View",
+  "Unorthodox (explicit)",
+  "Waves (single version)",
+  "Temptation",
+  "Rockabye Baby",
+  "Teach Me",
+]
+
+links = [
+  { to = "capital-steez", type = "scene", proximity = 5, note = "Pro Era cofounder who rapped in the same 90s-revival Brooklyn style." },
+  { to = "flatbush-zombies", type = "scene", proximity = 4, note = "Brooklyn group from the same Beast Coast scene." },
+  { to = "the-underachievers", type = "scene", proximity = 4, note = "Flatbush rap duo from the Beast Coast collective." },
+  { to = "nas", type = "influence", proximity = 4, note = "Classic 90s New York lyricism that Joey's style draws on." },
+  { to = "the-notorious-b-i-g", type = "influence", proximity = 4, note = "Brooklyn rap icon, a key influence." },
+  { to = "kendrick-lamar", type = "similar", proximity = 3, note = "Politically conscious, lyric-focused rap of the 2010s." },
+]

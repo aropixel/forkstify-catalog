@@ -5,4 +5,25 @@ spotify = "0VsS7WKuNEsKGNIWuiwSyZ"
 begin = "1985"
 origin = "İstanbul"
 
-tags = ["tr"]
+tags = ["anatolian-rock", "psychedelic-rock", "surf-rock", "turkish-folk", "tr"]
+
+tops = [
+  "Develerle Yaşıyorum",
+  "Bağrımızda Taş",
+  "Nargile",
+  "Kendimden Kaçmaktan",
+  "Hologram",
+  "İsyan Manifestosu",
+  "Anadolu Ejderi",
+  "Bir Yaralı Kuştum",
+  "Laziko",
+  "Uzat Saçını İstanbul",
+]
+
+links = [
+  { to = "altin-gun", type = "similar", proximity = 4, note = "Modern revival of psychedelic Anatolian rock." },
+  { to = "derya-yildirim-and-grup-simsek", type = "similar", proximity = 4, note = "Female-fronted modern Anatolian psych." },
+  { to = "selda-bagcan", type = "influence", proximity = 4, note = "1970s Anatolian rock singer and a role model for her." },
+  { to = "erkin-koray", type = "influence", proximity = 4, note = "Founding figure of Turkish psychedelic rock." },
+  { to = "baba-zula", type = "scene", proximity = 3, note = "Istanbul band mixing Turkish tradition with psychedelia." },
+]

@@ -5,4 +5,24 @@ spotify = "0m5FakHKCQdA7UN0PIzMcL"
 begin = "1992"
 origin = "Henderson"
 
-tags = ["us"]
+tags = ["indie-rock", "lo-fi", "bedroom-pop", "post-punk", "us"]
+
+tops = [
+  "A Different Age",
+  "New Flesh",
+  "Kids",
+  "Become the Warm Jets",
+  "Blondie",
+  "Fear",
+  "My Nights Are More Beautiful Than Your Days",
+  "Desire",
+  "American Honey",
+  "Dancer in the Dark",
+]
+
+links = [
+  { to = "car-seat-headrest", type = "similar", proximity = 4, note = "Emotional lo-fi indie rock that grew out of bedroom recordings." },
+  { to = "alex-g", type = "similar", proximity = 4, note = "A DIY lo-fi songwriter with the same cult following." },
+  { to = "the-drums", type = "similar", proximity = 3, note = "Melancholy indie pop with post-punk reverb." },
+  { to = "beach-fossils", type = "similar", proximity = 3, note = "Reverb-soaked, jangly indie in a similar mood." },
+]

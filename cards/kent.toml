@@ -5,4 +5,23 @@ spotify = "6BeMrApStwTLvMHa91BMzf"
 begin = "1957"
 origin = "Lyon"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop-rock", "new-wave", "fr"]
+
+tops = [
+  "Tous les mômes",
+  "J'aime un pays",
+  "Intime connexion",
+  "Manhattan",
+  "On fait c'qu'on peut…",
+  "La Terre tourne",
+  "60 millions de Poulidor",
+  "Nos amis, les autres",
+  "Je ne suis qu'une chanson",
+  "À nos amours",
+]
+
+links = [
+  { to = "jean-louis-murat", type = "scene", proximity = 3, note = "A provincial French singer-songwriter of the same generation who also moved from rock into literate chanson." },
+  { to = "alain-souchon", type = "similar", proximity = 3, note = "Writes gentle, wry French pop-chanson in the same vein." },
+  { to = "alain-bashung", type = "scene", proximity = 3, note = "Another French artist of the 1980s who went from rock and new wave to auteur chanson." },
+]

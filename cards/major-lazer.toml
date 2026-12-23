@@ -5,4 +5,25 @@ spotify = "738wLrAtLtCtFOLvQBXOXp"
 begin = "2008"
 origin = "Los Angeles"
 
-tags = ["jm", "2000s"]
+tags = ["moombahton", "dancehall", "edm", "tropical-house", "jm", "2000s"]
+
+tops = [
+  "Lean On",
+  "Cold Water",
+  "Light It Up",
+  "Pon de Floor",
+  "Get Free",
+  "Watch Out for This (Bumaye)",
+  "Bubble Butt",
+  "Lost",
+  "Run Up",
+  "Know No Better",
+]
+
+links = [
+  { to = "dj-snake", type = "similar", proximity = 4, note = "Global EDM hits with dancehall and trap touches; worked with them on \"Lean On\"." },
+  { to = "dillon-francis", type = "similar", proximity = 4, note = "Moombahton and party EDM from the same circle." },
+  { to = "buraka-som-sistema", type = "similar", proximity = 4, note = "Bass-heavy club music built on global rhythms." },
+  { to = "skrillex", type = "scene", proximity = 3, note = "Big US EDM names of the 2010s and frequent collaborators." },
+  { to = "toddla-t", type = "similar", proximity = 3, note = "Mixes dancehall with UK bass club sounds." },
+]

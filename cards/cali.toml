@@ -5,4 +5,26 @@ spotify = "1ULXG4gd6YSvdjuFBJ6sAA"
 begin = "1968"
 origin = "Perpignan"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop-rock", "singer-songwriter", "fr"]
+
+tops = [
+  "C'est quand le bonheur",
+  "Elle m’a dit",
+  "Pensons à l’avenir",
+  "L’Amour parfait",
+  "Menteur",
+  "Je m’en vais",
+  "Comme j’étais en vie",
+  "Tes désirs font désordre",
+  "Dolorosa",
+  "Mes vieux cinglés",
+]
+
+links = [
+  { to = "miossec", type = "similar", proximity = 4, note = "Raw, emotional French rock-chanson about love and drinking." },
+  { to = "benjamin-biolay", type = "scene", proximity = 3, note = "Part of the same 2000s nouvelle chanson française generation." },
+  { to = "raphael", type = "scene", proximity = 3, note = "A romantic French pop-rock singer-songwriter of the mid-2000s." },
+  { to = "benabar", type = "scene", proximity = 3, note = "A popular 2000s French chanson singer-songwriter." },
+  { to = "noir-desir", type = "influence", proximity = 3, note = "Their passionate French-language rock is a reference point for Cali's live energy." },
+  { to = "leo-ferre", type = "influence", proximity = 4, note = "Cali devoted a whole album to Ferré's songs." },
+]

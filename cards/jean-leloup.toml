@@ -5,4 +5,25 @@ spotify = "4wxSKb9ur3AbGRCv81xFAd"
 begin = "1961"
 origin = "Sainte-Foy"
 
-tags = []
+tags = ["rock", "chanson-quebecoise", "pop-rock", "alternative-rock"]
+
+tops = [
+  "1990",
+  "Isabelle",
+  "Le roi se meurt",
+  "Cookie",
+  "Edgar",
+  "Balade à Toronto",
+  "Sara",
+  "Johnny Go",
+  "Printemps été",
+  "Laura",
+]
+
+links = [
+  { to = "daniel-belanger", type = "scene", proximity = 4, note = "Quebec singer-songwriter of the same 1990s generation." },
+  { to = "les-colocs", type = "scene", proximity = 4, note = "Eclectic Quebec rock band of the same Montreal 1990s scene." },
+  { to = "plume-latraverse", type = "influence", proximity = 3, note = "Irreverent, offbeat Québécois rock storyteller who came before him." },
+  { to = "robert-charlebois", type = "influence", proximity = 3, note = "Founding figure of Quebec rock chanson." },
+  { to = "eric-lapointe", type = "scene", proximity = 3, note = "A Quebec rock star of the same era." },
+]

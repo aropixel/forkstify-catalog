@@ -6,9 +6,28 @@ begin = "1986"
 end = "1992"
 origin = "Compton"
 
-tags = ["us", "80s"]
+tags = ["gangsta-rap", "west-coast-hip-hop", "hardcore-hip-hop", "us", "80s"]
 
 links = [
   { to = "ice-cube", type = "member", note = "member (1986–1989)" },
   { to = "dr-dre", type = "member", note = "member (1986–1992)" },
+  { to = "ice-t", type = "scene", proximity = 4, note = "A Los Angeles gangsta rap pioneer from the same years." },
+  { to = "above-the-law", type = "scene", proximity = 4, note = "A Ruthless Records group from the same Los Angeles gangsta rap scene." },
+  { to = "compton-s-most-wanted", type = "scene", proximity = 4, note = "Also from Compton, in the same era and the same style." },
+  { to = "public-enemy", type = "similar", proximity = 3, note = "The East Coast counterpart in politically confrontational late-1980s rap." },
+  { to = "geto-boys", type = "similar", proximity = 3, note = "Equally provocative gangsta rap, from Houston." },
+  { to = "snoop-dogg", type = "influence", proximity = 3, note = "Carried on the West Coast sound that N.W.A started, through Dr. Dre." },
+]
+
+tops = [
+  "Straight Outta Compton",
+  "Fuck tha Police",
+  "Express Yourself",
+  "Gangsta Gangsta",
+  "Dope Man",
+  "100 Miles and Runnin’",
+  "Alwayz Into Somethin’",
+  "If It Ain’t Ruff",
+  "Appetite for Destruction",
+  "8‐Ball",
 ]

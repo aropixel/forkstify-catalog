@@ -6,4 +6,26 @@ begin = "1941"
 end = "1994"
 origin = "Brooklyn"
 
-tags = ["us"]
+tags = ["singer-songwriter", "baroque-pop", "pop-rock", "soft-rock", "us"]
+
+tops = [
+  "Without You",
+  "Everybody’s Talkin’",
+  "Coconut",
+  "Jump Into the Fire",
+  "Me and My Arrow",
+  "Gotta Get Up",
+  "One",
+  "Remember",
+  "The Puppy Song",
+  "Spaceman",
+]
+
+links = [
+  { to = "randy-newman", type = "similar", proximity = 4, note = "Witty, piano-based songwriting; Nilsson recorded a whole album of his songs." },
+  { to = "the-beatles", type = "influence", proximity = 4, note = "Major influence on his layered pop, and they named him their favourite American artist." },
+  { to = "van-dyke-parks", type = "scene", proximity = 4, note = "Ornate, theatrical Los Angeles baroque pop of the late 1960s." },
+  { to = "brian-wilson", type = "similar", proximity = 3, note = "Lush multi-tracked vocal harmonies and studio craft." },
+  { to = "jimmy-webb", type = "similar", proximity = 3, note = "Orchestral, sophisticated pop songwriting of the same era." },
+  { to = "emitt-rhodes", type = "similar", proximity = 3, note = "Beatlesque, one-man-studio Los Angeles pop." },
+]

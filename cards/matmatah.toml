@@ -5,4 +5,26 @@ spotify = "4bhynkwu2d1ZbjPTNBkI2t"
 begin = "1995"
 origin = "Brest"
 
-tags = ["fr", "90s"]
+tags = ["celtic-rock", "folk-rock", "rock", "alternative-rock", "fr", "90s"]
+
+tops = [
+  "Lambé An Dro",
+  "Emma",
+  "L'apologie",
+  "Les moutons",
+  "La fille du Chat Noir",
+  "Au conditionnel",
+  "Quelques sourires",
+  "Le Souvenir",
+  "Marée haute",
+  "Kerfautras",
+]
+
+links = [
+  { to = "merzhin", type = "scene", proximity = 4, note = "Fellow Breton band of the same era mixing rock with Celtic folk." },
+  { to = "louise-attaque", type = "similar", proximity = 4, note = "Late-90s French folk-rock breakthrough with a similar wordy, acoustic punch." },
+  { to = "tri-yann", type = "influence", proximity = 3, note = "Breton folk-rock elders whose Celtic-rock blend Matmatah carried on." },
+  { to = "red-cardell", type = "scene", proximity = 3, note = "Breton rock band that also folds traditional dances into rock." },
+  { to = "miossec", type = "scene", proximity = 3, note = "Brest songwriter who came up in the same local scene in the 1990s." },
+  { to = "dolly", type = "scene", proximity = 3, note = "Nantes-area French rock band of the same late-90s wave." },
+]

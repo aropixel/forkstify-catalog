@@ -5,4 +5,26 @@ spotify = "0VRj0yCOv2FXJNP47XQnx5"
 begin = "1991"
 origin = "Lawrenceville"
 
-tags = ["us"]
+tags = ["trap", "southern-hip-hop", "hip-hop", "us"]
+
+tops = [
+  "I’m the One",
+  "Pick Up the Phone",
+  "Strip That Down",
+  "Intentions",
+  "Champions",
+  "Ice Tray",
+  "W O R K I N M E",
+  "Go Off",
+  "HUNCHO DREAMS",
+  "Turn Yo Clic Up",
+]
+
+links = [
+  { to = "young-thug", type = "scene", proximity = 4, note = "Atlanta trap peer with the same melodic, ad-lib-heavy style." },
+  { to = "travis-scott", type = "similar", proximity = 4, note = "Autotuned melodic trap, and his Huncho Jack partner." },
+  { to = "future", type = "scene", proximity = 4, note = "Atlanta trap star with the same autotune-heavy sound." },
+  { to = "lil-baby", type = "scene", proximity = 4, note = "Labelmate on Atlanta's Quality Control." },
+  { to = "gucci-mane", type = "influence", proximity = 3, note = "Atlanta trap pioneer who backed Migos early on." },
+  { to = "21-savage", type = "scene", proximity = 3, note = "Atlanta trap from the same era." },
+]

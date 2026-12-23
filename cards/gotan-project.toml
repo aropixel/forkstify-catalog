@@ -5,4 +5,26 @@ spotify = "44ejFPE33H5aOInxNV2BFP"
 begin = "1999"
 origin = "Paris"
 
-tags = ["fr", "90s"]
+tags = ["electrotango", "nuevo-tango", "downtempo", "lounge", "fr", "90s"]
+
+tops = [
+  "Santa María (Del Buen Ayre)",
+  "Época",
+  "Diferente",
+  "Una música brutal",
+  "Mi Confesión",
+  "La del ruso",
+  "Queremos paz",
+  "Tríptico",
+  "El capitalismo foráneo",
+  "Rayuela",
+]
+
+links = [
+  { to = "bajofondo", type = "similar", proximity = 5, note = "Río de la Plata electrotango collective of the same years." },
+  { to = "tanghetto", type = "similar", proximity = 4, note = "Argentine electrotango band blending bandoneón and beats." },
+  { to = "otros-aires", type = "similar", proximity = 4, note = "Electronic tango built on old tango recordings and grooves." },
+  { to = "narcotango", type = "similar", proximity = 4, note = "Laid-back electro-tango for the dancefloor." },
+  { to = "thievery-corporation", type = "similar", proximity = 3, note = "Lounge/downtempo mixed with world music, the same café-chill crowd." },
+  { to = "st-germain", type = "scene", proximity = 3, note = "Paris downtempo/nu-jazz of the early 2000s." },
+]

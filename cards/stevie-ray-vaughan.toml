@@ -6,4 +6,27 @@ begin = "1954"
 end = "1990"
 origin = "Dallas"
 
-tags = ["us"]
+tags = ["texas-blues", "blues-rock", "electric-blues", "electric-texas-blues", "us"]
+
+tops = [
+  "Pride and Joy",
+  "Texas Flood",
+  "Couldn’t Stand the Weather",
+  "Cold Shot",
+  "Lenny",
+  "Scuttle Buttin’",
+  "Crossfire",
+  "Riviera Paradise",
+  "Voodoo Chile (slight return)",
+  "Mary Had a Little Lamb",
+]
+
+links = [
+  { to = "jimi-hendrix", type = "influence", proximity = 5, note = "SRV's main rock idol; he covered Voodoo Child and Little Wing." },
+  { to = "albert-king", type = "influence", proximity = 5, note = "SRV's bending, string-pushing lead style comes straight from Albert King." },
+  { to = "johnny-winter", type = "similar", proximity = 4, note = "Another fiery Texas blues-rock guitar hero." },
+  { to = "freddie-king", type = "influence", proximity = 4, note = "Texas blues guitarist who shaped SRV's tone and repertoire." },
+  { to = "albert-collins", type = "similar", proximity = 4, note = "Texan electric blues guitarist with the same biting attack." },
+  { to = "kenny-wayne-shepherd", type = "influence", proximity = 4, note = "Leading heir to SRV's Texas blues-rock sound." },
+  { to = "lonnie-mack", type = "influence", proximity = 4, note = "Early blues-rock guitar hero SRV admired and later produced." },
+]

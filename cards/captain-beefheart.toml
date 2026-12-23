@@ -6,9 +6,27 @@ begin = "1941"
 end = "2010"
 origin = "Glendale"
 
-tags = ["us"]
+tags = ["experimental-rock", "avant-garde", "blues-rock", "psychedelic-rock", "us"]
 
 links = [
   { to = "frank-zappa", type = "collab" },
   { to = "captain-beefheart-and-his-magic-band", type = "member", note = "member (…–…)" },
+  { to = "howlin-wolf", type = "influence", proximity = 4, note = "Beefheart's growl and Delta-to-Chicago blues roots come straight from Wolf." },
+  { to = "tom-waits", type = "influence", proximity = 4, note = "Waits's junkyard blues and gravel voice from the 1980s on owe a lot to Beefheart." },
+  { to = "the-residents", type = "similar", proximity = 4, note = "Fellow American avant-rock oddballs who took apart rock forms in the same way." },
+  { to = "pere-ubu", type = "influence", proximity = 4, note = "Their angular avant-garage sound is openly built on Trout Mask Replica." },
+  { to = "ornette-coleman", type = "influence", proximity = 3, note = "Free jazz shaped the clashing, freely moving lines of Beefheart's music." },
+]
+
+tops = [
+  "Abba Zaba",
+  "Ella Guru",
+  "Big Eyed Beans From Venus",
+  "Electricity",
+  "Moonlight on Vermont",
+  "Frownland",
+  "Sure ’Nuff ’n Yes I Do",
+  "Zig Zag Wanderer",
+  "Click Clack",
+  "Pachuco Cadaver",
 ]

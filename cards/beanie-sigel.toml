@@ -5,4 +5,23 @@ spotify = "0tCtGc5vt29zFZp6KXzN50"
 begin = "1974"
 origin = "Philadelphia"
 
-tags = ["us"]
+tags = ["east-coast-hip-hop", "hardcore-hip-hop", "gangsta-rap", "us"]
+
+tops = [
+  "The Truth",
+  "Feel It in the Air",
+  "Remember Them Days",
+  "Mac Man",
+  "Gotta Have It",
+  "What Your Life Like",
+  "Look at Me Now",
+  "Change",
+]
+
+links = [
+  { to = "freeway", type = "scene", proximity = 5, note = "Fellow Philadelphia Roc-A-Fella MC and State Property partner." },
+  { to = "jay-z", type = "scene", proximity = 4, note = "Roc-A-Fella boss and frequent collaborator." },
+  { to = "memphis-bleek", type = "scene", proximity = 4, note = "Roc-A-Fella labelmate from the same era." },
+  { to = "cassidy", type = "scene", proximity = 3, note = "Philadelphia street rapper of the 2000s." },
+  { to = "meek-mill", type = "influence", proximity = 3, note = "A later Philly street rapper shaped by Sigel's style." },
+]

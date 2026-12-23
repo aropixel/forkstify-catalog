@@ -5,4 +5,21 @@ spotify = "5deGLIzMGQhnJcmW5eT1mf"
 begin = "1958"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["children-s-music", "comedy", "fr"]
+
+tops = [
+  "Le Roi des papas",
+  "Super papa",
+  "Mon prout s’en va en guerre",
+  "L’ours qui pète et qui rote",
+  "Le Roi du mérengué",
+  "Les Moustiques",
+  "La chanson du prince pas charmant",
+  "Papa les p’tit bateaux",
+]
+
+links = [
+  { to = "henri-des", type = "similar", proximity = 4, note = "Classic French-language children's songwriter with a playful, family-oriented repertoire." },
+  { to = "aldebert", type = "similar", proximity = 4, note = "Humorous French children's songs written for kids and parents alike." },
+  { to = "steve-waring", type = "similar", proximity = 3, note = "Whimsical, funny songs for children in the French tradition." },
+]

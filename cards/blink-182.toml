@@ -5,4 +5,26 @@ spotify = "6FBDaR13swtiWwGhX1WQsP"
 begin = "1992"
 origin = "Poway"
 
-tags = ["us", "90s"]
+tags = ["pop-punk", "skate-punk", "punk-rock", "alternative-rock", "us", "90s"]
+
+tops = [
+  "All the Small Things",
+  "What’s My Age Again?",
+  "I Miss You",
+  "Adam’s Song",
+  "The Rock Show",
+  "First Date",
+  "Dammit",
+  "Feeling This",
+  "Josie",
+  "Down",
+]
+
+links = [
+  { to = "green-day", type = "similar", proximity = 5, note = "The other giant of 90s Californian pop punk." },
+  { to = "new-found-glory", type = "similar", proximity = 4, note = "Pop punk of the same era, built on the same catchy, teenage formula." },
+  { to = "sum-41", type = "similar", proximity = 4, note = "Bratty pop punk that came right in blink-182's wake." },
+  { to = "good-charlotte", type = "similar", proximity = 4, note = "Early-2000s pop punk heavily shaped by blink-182." },
+  { to = "the-offspring", type = "scene", proximity = 4, note = "Southern California punk breakthrough of the same years." },
+  { to = "descendents", type = "influence", proximity = 4, note = "Their melodic, juvenile punk laid the blueprint blink-182 followed." },
+]

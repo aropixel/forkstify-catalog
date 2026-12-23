@@ -5,4 +5,26 @@ spotify = "3tJoFztHeIJkJWMrx0td2f"
 begin = "1991"
 origin = "Memphis"
 
-tags = ["us"]
+tags = ["trap", "memphis-rap", "southern-hip-hop", "gangsta-rap", "us"]
+
+tops = [
+  "Time Today",
+  "Said Sum",
+  "Wockesha",
+  "Scared Money",
+  "See Wat I'm Sayin",
+  "All Dat",
+  "Hard for the Next",
+  "Rocky Road",
+  "Bussin",
+  "U Played",
+]
+
+links = [
+  { to = "yo-gotti", type = "scene", proximity = 5, note = "The Memphis boss of CMG, the label that signed him, and his mentor." },
+  { to = "key-glock", type = "scene", proximity = 4, note = "Memphis street rap from the same generation." },
+  { to = "pooh-shiesty", type = "scene", proximity = 4, note = "A Memphis labelmate at CMG with a similar hard-edged trap style." },
+  { to = "blac-youngsta", type = "scene", proximity = 4, note = "A Memphis labelmate at CMG." },
+  { to = "lil-baby", type = "similar", proximity = 3, note = "Mainstream Southern trap with confessional street storytelling." },
+  { to = "kevin-gates", type = "similar", proximity = 3, note = "Emotional, confessional Southern gangsta rap." },
+]

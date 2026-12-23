@@ -5,4 +5,26 @@ spotify = "1Cs0zKBU1kc0i8ypK3B9ai"
 begin = "1967"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["electro-house", "edm", "dance-pop", "house", "fr"]
+
+tops = [
+  "Titanium",
+  "When Love Takes Over",
+  "Memories",
+  "Sexy Bitch",
+  "Without You",
+  "Love Is Gone",
+  "Turn Me On",
+  "Hey Mama",
+  "Where Them Girls At",
+  "Lovers on the Sun",
+]
+
+links = [
+  { to = "calvin-harris", type = "similar", proximity = 5, note = "EDM pop hits with star vocalists, from the same era." },
+  { to = "afrojack", type = "similar", proximity = 4, note = "Big-room electro house; frequent collaborator." },
+  { to = "avicii", type = "similar", proximity = 4, note = "Leading figure of the 2010s EDM-pop crossover." },
+  { to = "swedish-house-mafia", type = "similar", proximity = 4, note = "Festival progressive and electro house of the same boom." },
+  { to = "tiesto", type = "similar", proximity = 4, note = "Superstar DJ who also moved into chart EDM-pop." },
+  { to = "bob-sinclar", type = "scene", proximity = 4, note = "Parisian house DJ of the same generation who also crossed over to pop." },
+]

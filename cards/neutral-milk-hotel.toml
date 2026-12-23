@@ -6,4 +6,26 @@ begin = "1989"
 end = "1998"
 origin = "Ruston"
 
-tags = ["us", "80s"]
+tags = ["indie-folk", "indie-rock", "lo-fi", "psychedelic-folk", "us", "80s"]
+
+tops = [
+  "In the Aeroplane Over the Sea",
+  "Holland, 1945",
+  "Two‐Headed Boy",
+  "The King of Carrot Flowers, Pt. One",
+  "Oh Comely",
+  "Ghost",
+  "Communist Daughter",
+  "Song Against Sex",
+  "Naomi",
+  "Everything Is",
+]
+
+links = [
+  { to = "the-olivia-tremor-control", type = "scene", proximity = 5, note = "Core Elephant 6 band sharing the same lo-fi psychedelic aesthetic." },
+  { to = "the-microphones", type = "similar", proximity = 4, note = "Raw, emotionally intense lo-fi indie folk of the same era." },
+  { to = "the-apples-in-stereo", type = "scene", proximity = 4, note = "Fellow Elephant 6 collective band." },
+  { to = "elf-power", type = "scene", proximity = 4, note = "Elephant 6 band from Athens with a similar fuzzy folk-pop sound." },
+  { to = "of-montreal", type = "scene", proximity = 3, note = "Part of the same Elephant 6 scene in Athens." },
+  { to = "arcade-fire", type = "influence", proximity = 3, note = "Drew openly on Neutral Milk Hotel's fervent, brass-laden folk-rock." },
+]

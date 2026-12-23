@@ -5,4 +5,25 @@ spotify = "6gk4ierjjSVPoZep27VfZz"
 begin = "1966"
 origin = "Manhattan"
 
-tags = ["br"]
+tags = ["bossa-nova", "mpb", "downtempo", "electronica", "br"]
+
+tops = [
+  "Tanto tempo",
+  "Samba da benção",
+  "So Nice (Summer Samba)",
+  "Sem contenção",
+  "August Day Song",
+  "Aganjú",
+  "All Around",
+  "Bananeira",
+  "Simplesmente",
+  "Momento",
+]
+
+links = [
+  { to = "suba", type = "scene", proximity = 4, note = "Produced Tanto Tempo, which blends bossa nova with electronics." },
+  { to = "thievery-corporation", type = "similar", proximity = 4, note = "Downtempo lounge built on Brazilian grooves; they remixed her." },
+  { to = "ceu", type = "similar", proximity = 4, note = "Modern Brazilian singer mixing MPB with electronic and lounge textures." },
+  { to = "cibelle", type = "similar", proximity = 4, note = "Bossa-tinged electronica from the same Crammed/Suba circle." },
+  { to = "marisa-monte", type = "similar", proximity = 3, note = "Contemporary MPB singer with a refined, intimate style." },
+]

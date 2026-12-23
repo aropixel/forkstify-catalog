@@ -5,4 +5,26 @@ spotify = "3Uqu1mEdkUJxPe7s31n1M9"
 begin = "1988"
 origin = "Santa Monica"
 
-tags = ["us"]
+tags = ["chamber-pop", "baroque-pop", "singer-songwriter", "art-pop", "us"]
+
+tops = [
+  "Andromeda",
+  "Everyday",
+  "Movies",
+  "A Lot’s Gonna Change",
+  "Seven Words",
+  "It’s Not Just Me, It’s Everybody",
+  "Something to Believe",
+  "Do You Need My Love",
+  "Grapevine",
+  "God Turn Me Into a Flower",
+]
+
+links = [
+  { to = "father-john-misty", type = "similar", proximity = 4, note = "Lush 70s-style LA singer-songwriter pop from the same circle." },
+  { to = "carpenters", type = "influence", proximity = 4, note = "Her voice and soft-rock arrangements often draw Karen Carpenter comparisons." },
+  { to = "harry-nilsson", type = "influence", proximity = 3, note = "Orchestral 70s songwriting she openly admires." },
+  { to = "aldous-harding", type = "similar", proximity = 3, note = "Contemporary art-folk singer-songwriter with an idiosyncratic voice." },
+  { to = "lana-del-rey", type = "similar", proximity = 3, note = "Cinematic, nostalgic Californian pop; the two have collaborated." },
+  { to = "ariel-pink", type = "scene", proximity = 3, note = "LA hypnagogic scene; she played in his live band." },
+]

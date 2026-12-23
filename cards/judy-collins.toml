@@ -5,4 +5,26 @@ spotify = "5yzE49FicYiSxN61oaxkNn"
 begin = "1939"
 origin = "Seattle"
 
-tags = ["us"]
+tags = ["contemporary-folk", "folk-pop", "folk", "singer-songwriter", "us"]
+
+tops = [
+  "Both Sides Now",
+  "Send in the Clowns",
+  "Amazing Grace",
+  "Suzanne",
+  "Someday Soon",
+  "Who Knows Where the Time Goes",
+  "My Father",
+  "Since You Asked",
+  "Turn! Turn! Turn! (To Everything There Is a Season)",
+  "Hey, That's No Way to Say Goodbye",
+]
+
+links = [
+  { to = "joan-baez", type = "similar", proximity = 5, note = "The other great soprano voice of the early-1960s folk revival, singing traditional ballads and Dylan songs." },
+  { to = "joni-mitchell", type = "scene", proximity = 4, note = "Collins made Mitchell's 'Both Sides Now' a hit, and both belong to the late-1960s singer-songwriter folk scene." },
+  { to = "leonard-cohen", type = "influence", proximity = 4, note = "Collins brought Cohen to listeners with 'Suzanne' and recorded many of his songs." },
+  { to = "buffy-sainte-marie", type = "scene", proximity = 4, note = "Another Greenwich Village folk singer of the 1960s." },
+  { to = "peter-paul-and-mary", type = "scene", proximity = 4, note = "Both came out of the 1960s folk revival and took folk songs into the pop charts." },
+  { to = "linda-ronstadt", type = "similar", proximity = 3, note = "An interpretive singer who also moved from folk to Broadway-style pop standards." },
+]

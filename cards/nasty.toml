@@ -5,4 +5,25 @@ spotify = "7GnX7pGXdWtLObs16B1mFB"
 begin = "2004"
 origin = "Kelmis"
 
-tags = ["be", "2000s"]
+tags = ["beatdown-hardcore", "hardcore-punk", "tough-guy-hardcore", "metalcore", "be", "2000s"]
+
+tops = [
+  "Declaring War",
+  "Chaos",
+  "The Boys",
+  "Famebitch Holocaust",
+  "Love",
+  "Shokka",
+  "Realigion",
+  "Menace",
+  "Heartbreak Criminals",
+  "Zero Tolerance",
+]
+
+links = [
+  { to = "lionheart", type = "similar", proximity = 4, note = "Heavy tough-guy hardcore with breakdowns, on the same touring circuit." },
+  { to = "desolated", type = "similar", proximity = 4, note = "European beatdown hardcore of the same generation." },
+  { to = "born-from-pain", type = "scene", proximity = 3, note = "Neighbouring Benelux metallic hardcore scene." },
+  { to = "terror", type = "similar", proximity = 3, note = "Aggressive modern hardcore that Nasty often tours alongside." },
+  { to = "hatebreed", type = "influence", proximity = 3, note = "A blueprint for metallic, breakdown-heavy hardcore." },
+]

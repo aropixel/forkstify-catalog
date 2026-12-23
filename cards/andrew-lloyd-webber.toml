@@ -5,4 +5,24 @@ spotify = "4aP1lp10BRYZO658B2NwkG"
 begin = "1948"
 origin = "Kensington"
 
-tags = ["uk"]
+tags = ["musical", "rock-opera", "rock-musical", "uk"]
+
+tops = [
+  "Memory",
+  "Don’t Cry for Me Argentina",
+  "The Phantom of the Opera",
+  "The Music of the Night",
+  "I Don't Know How to Love Him",
+  "Superstar",
+  "Any Dream Will Do",
+  "All I Ask of You",
+  "Gethsemane (I Only Want to Say)",
+  "Love Changes Everything",
+]
+
+links = [
+  { to = "claude-michel-schonberg", type = "similar", proximity = 4, note = "Fellow composer of the 1980s West End megamusicals (Les Misérables, Miss Saigon)." },
+  { to = "stephen-sondheim", type = "similar", proximity = 3, note = "The other dominant musical-theatre composer of the same era." },
+  { to = "richard-rodgers", type = "influence", proximity = 3, note = "His classic Broadway musicals shaped Lloyd Webber's melodic style." },
+  { to = "alan-menken", type = "similar", proximity = 3, note = "Big melodic show tunes for stage and screen." },
+]

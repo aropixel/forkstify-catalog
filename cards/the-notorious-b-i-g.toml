@@ -6,4 +6,26 @@ begin = "1972"
 end = "1997"
 origin = "Clinton Hill"
 
-tags = ["us"]
+tags = ["east-coast-hip-hop", "hardcore-hip-hop", "gangsta-rap", "mafioso-rap", "us"]
+
+tops = [
+  "Juicy",
+  "Big Poppa",
+  "Hypnotize",
+  "Mo Money Mo Problems",
+  "One More Chance",
+  "Sky’s the Limit",
+  "Ten Crack Commandments",
+  "Warning",
+  "Gimme the Loot",
+  "Notorious Thugs",
+]
+
+links = [
+  { to = "nas", type = "scene", proximity = 5, note = "A defining New York rapper of the mid-90s East Coast golden era." },
+  { to = "jay-z", type = "scene", proximity = 5, note = "Brooklyn peer and collaborator with the same luxury-minded mafioso style." },
+  { to = "2pac", type = "similar", proximity = 4, note = "His West Coast counterpart and rival, a hardcore storyteller of the same era." },
+  { to = "mobb-deep", type = "scene", proximity = 4, note = "Gritty mid-90s New York hardcore hip hop." },
+  { to = "big-l", type = "scene", proximity = 4, note = "New York lyricist of the same era known for dense wordplay." },
+  { to = "the-lox", type = "scene", proximity = 3, note = "Fellow Bad Boy act and close collaborators on 'We'll Always Love Big Poppa'." },
+]

@@ -5,9 +5,26 @@ spotify = "4vnmifnGOeRXfNTRtgd4Tj"
 begin = "2002"
 origin = "Paris"
 
-tags = ["fr", "2000s"]
+tags = ["hip-hop", "pop-rap", "fr", "2000s"]
 
 links = [
   { to = "black-m", type = "member", note = "member (…–…)" },
   { to = "gims", type = "member", note = "member (…–…)" },
+  { to = "1995", type = "scene", proximity = 4, note = "A Paris rap collective of the same years that also broke through with a crew format." },
+  { to = "psy-4-de-la-rime", type = "similar", proximity = 3, note = "A French rap group of the same era that also crossed over into mainstream success." },
+  { to = "sniper", type = "similar", proximity = 3, note = "A French rap group from the Paris suburbs that came just before them." },
+  { to = "soprano", type = "similar", proximity = 3, note = "Mainstream French rap that blends street lyrics with pop hooks." },
+]
+
+tops = [
+  "Désolé",
+  "Wati by Night",
+  "Paris va bien",
+  "Avant qu'elle parte",
+  "Ma direction",
+  "Casquette A L'Envers",
+  "T'es bête ou quoi ?",
+  "Wati House",
+  "Problèmes d’adultes",
+  "Plus Qu'un Son",
 ]

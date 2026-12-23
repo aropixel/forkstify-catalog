@@ -6,4 +6,26 @@ begin = "1945"
 end = "2021"
 origin = "Riposto"
 
-tags = ["it"]
+tags = ["canzone-d-autore", "art-pop", "progressive-rock", "experimental", "it"]
+
+tops = [
+  "Centro di gravità permanente",
+  "La cura",
+  "Voglio vederti danzare",
+  "Cuccurucucù",
+  "Bandiera bianca",
+  "I treni di Tozeur",
+  "La stagione dell’amore",
+  "Prospettiva Nevski",
+  "E ti vengo a cercare",
+  "L’era del cinghiale bianco",
+]
+
+links = [
+  { to = "alice", type = "similar", proximity = 5, note = "Longtime collaborator whose art pop grew out of Battiato's own songwriting." },
+  { to = "giuni-russo", type = "similar", proximity = 4, note = "Experimental Italian pop singer from the same Sicilian circle and the same era." },
+  { to = "lucio-dalla", type = "scene", proximity = 3, note = "Major Italian cantautore who also pushed the form in his own direction." },
+  { to = "area", type = "scene", proximity = 3, note = "1970s Italian avant-garde progressive rock, the scene Battiato's early albums belong to." },
+  { to = "juri-camisasca", type = "similar", proximity = 3, note = "Mystical cantautore who wrote with and was produced by Battiato." },
+  { to = "karlheinz-stockhausen", type = "influence", proximity = 3, note = "Shaped Battiato's electronic and experimental 1970s work." },
+]

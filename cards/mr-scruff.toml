@@ -5,4 +5,26 @@ spotify = "2B0PgHZi2zaDqjKe86Gaip"
 begin = "1972"
 origin = "Macclesfield"
 
-tags = ["uk"]
+tags = ["trip-hop", "downtempo", "nu-jazz", "funky-breaks", "uk"]
+
+tops = [
+  "Get a Move On",
+  "Sweet Smoke",
+  "Kalimba",
+  "Honeydew",
+  "Shrimp",
+  "Fish",
+  "Chicken in a Box",
+  "Giffin",
+  "Beyond",
+  "Jazz Potato",
+]
+
+links = [
+  { to = "coldcut", type = "similar", proximity = 4, note = "Playful, sample-heavy breaks from Ninja Tune, his label." },
+  { to = "dj-food", type = "similar", proximity = 4, note = "Jazzy, funky Ninja Tune beat collages." },
+  { to = "kid-koala", type = "similar", proximity = 4, note = "Whimsical, cartoonish turntable music on Ninja Tune." },
+  { to = "bonobo", type = "similar", proximity = 4, note = "Warm, jazz-tinged British downtempo." },
+  { to = "the-cinematic-orchestra", type = "similar", proximity = 3, note = "Ninja Tune's take on jazz-infused downtempo." },
+  { to = "fila-brazillia", type = "similar", proximity = 3, note = "Eclectic, funky British downtempo of the late 90s." },
+]

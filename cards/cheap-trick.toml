@@ -5,4 +5,26 @@ spotify = "1LB8qB5BPb3MHQrfkvifXU"
 begin = "1973"
 origin = "Rockford"
 
-tags = ["us", "70s"]
+tags = ["power-pop", "hard-rock", "arena-rock", "us", "70s"]
+
+tops = [
+  "I Want You to Want Me",
+  "Surrender",
+  "Dream Police",
+  "The Flame",
+  "Voices",
+  "Southern Girls",
+  "Hello There",
+  "He’s a Whore",
+  "Ain't That a Shame",
+  "If You Want My Love",
+]
+
+links = [
+  { to = "raspberries", type = "similar", proximity = 4, note = "Midwestern power pop with Beatles hooks and loud guitars." },
+  { to = "the-move", type = "influence", proximity = 4, note = "Roy Wood's band shaped their sound; Cheap Trick covered 'California Man'." },
+  { to = "the-beatles", type = "influence", proximity = 4, note = "Their chief melodic model; they covered 'Day Tripper' and other Beatles songs." },
+  { to = "big-star", type = "similar", proximity = 3, note = "Classic American power pop of the same tradition." },
+  { to = "the-knack", type = "similar", proximity = 3, note = "Late-'70s hook-driven power pop on the same radio wave." },
+  { to = "enuff-z-nuff", type = "similar", proximity = 3, note = "Illinois band that carried on the Cheap Trick blend of pop and hard rock." },
+]

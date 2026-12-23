@@ -5,8 +5,27 @@ spotify = "568ZhdwyaiCyOGJRtNYhWf"
 begin = "1968"
 origin = "Hertford"
 
-tags = ["uk", "60s"]
+tags = ["hard-rock", "heavy-metal", "progressive-rock", "psychedelic-rock", "uk", "60s"]
 
 links = [
   { to = "joe-satriani", type = "member", note = "member (1993–1994)" },
+  { to = "led-zeppelin", type = "similar", proximity = 5, note = "Fellow founders of British hard rock and heavy metal in the early 1970s." },
+  { to = "black-sabbath", type = "similar", proximity = 4, note = "The third founder of British heavy rock, from the same era." },
+  { to = "uriah-heep", type = "similar", proximity = 5, note = "Organ-heavy British hard rock with progressive touches." },
+  { to = "vanilla-fudge", type = "influence", proximity = 4, note = "Their heavy, slowed-down organ covers shaped early Deep Purple." },
+  { to = "judas-priest", type = "influence", proximity = 3, note = "British heavy metal band that grew out of the hard rock Purple helped create." },
+  { to = "iron-maiden", type = "influence", proximity = 3, note = "Their galloping, twin-lead metal owes a lot to Purple's speed and drama." },
+]
+
+tops = [
+  "Smoke on the Water",
+  "Highway Star",
+  "Child in Time",
+  "Black Night",
+  "Hush!",
+  "Burn",
+  "Perfect Strangers",
+  "Strange Kind of Woman",
+  "Lazy",
+  "Woman From Tokyo",
 ]

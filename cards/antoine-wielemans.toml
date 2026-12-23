@@ -4,8 +4,20 @@ mbid = "776c4d0d-74be-4c02-9813-4ed0d1e8f176"
 spotify = "1UWUCHZoGKigq1AdScIJtF"
 origin = "Brussels"
 
-tags = ["be"]
+tags = ["indie-pop", "indie-folk", "chanson-francaise", "be"]
 
 links = [
   { to = "girls-in-hawaii", type = "member", note = "member (2000–…)" },
+  { to = "dominique-a", type = "similar", proximity = 4, note = "Spare, melancholy French-language indie songwriting." },
+  { to = "bertrand-belin", type = "similar", proximity = 3, note = "Understated, poetic French indie chanson." },
+]
+
+tops = [
+  "Bruxelles",
+  "Sel",
+  "De l'Or",
+  "Fin d'été",
+  "Blanche",
+  "Chien",
+  "Ici",
 ]

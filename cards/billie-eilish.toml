@@ -5,4 +5,25 @@ spotify = "6qqNVTkY8uBg9cP3Jd7DAH"
 begin = "2001"
 origin = "Los Angeles"
 
-tags = ["us"]
+tags = ["alternative-pop", "electropop", "pop", "bedroom-pop", "us"]
+
+tops = [
+  "bad guy",
+  "Ocean Eyes",
+  "lovely",
+  "when the party’s over",
+  "everything i wanted",
+  "Happier Than Ever",
+  "What Was I Made For?",
+  "BIRDS OF A FEATHER",
+  "bury a friend",
+  "idontwannabeyouanymore",
+]
+
+links = [
+  { to = "lorde", type = "similar", proximity = 4, note = "Minimal, dark teen-born alt-pop with whispered vocals." },
+  { to = "lana-del-rey", type = "influence", proximity = 4, note = "Moody, cinematic pop she has named as a key inspiration." },
+  { to = "melanie-martinez", type = "similar", proximity = 3, note = "Dark, playful alt-pop with a strong visual persona." },
+  { to = "olivia-rodrigo", type = "similar", proximity = 3, note = "Gen-Z pop confessionals in the same generation of stars." },
+  { to = "clairo", type = "similar", proximity = 3, note = "Soft, intimate bedroom pop from the same wave." },
+]

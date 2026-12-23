@@ -4,4 +4,24 @@ mbid = "f83b635c-08b2-4c18-a574-71742d02b02f"
 spotify = "6TRHBkv8BBumCvAekctZiJ"
 begin = "1974"
 
-tags = []
+tags = ["deep-house", "nu-jazz", "house", "downtempo"]
+
+tops = [
+  "My Precious Thing",
+  "Indigo Blues",
+  "The End (Hepop original)",
+  "I Cry (original mix)",
+  "Can't Take It (original mix)",
+  "Any How",
+  "The Novel Sound",
+  "Lights Behind Windows",
+]
+
+links = [
+  { to = "st-germain", type = "similar", proximity = 4, note = "French jazz-inflected deep house of the late 1990s." },
+  { to = "laurent-garnier", type = "scene", proximity = 4, note = "Founder of F Communications, the label behind Llorca's main records." },
+  { to = "jazzanova", type = "similar", proximity = 3, note = "Soulful nu jazz and broken house of the same era." },
+  { to = "ian-pooley", type = "similar", proximity = 3, note = "Warm deep house producer who remixed \"My Precious Thing\"." },
+  { to = "faze-action", type = "similar", proximity = 3, note = "Organic disco-house producers who remixed \"Indigo Blues\"." },
+  { to = "alexkid", type = "scene", proximity = 3, note = "French F Communications-era house producer and remixer." },
+]

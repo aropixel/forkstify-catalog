@@ -5,4 +5,27 @@ spotify = "6l3HvQ5sa6mXTsMTB19rO5"
 begin = "1985"
 origin = "Frankfurt am Main"
 
-tags = ["us"]
+tags = ["hip-hop", "conscious-hip-hop", "pop-rap", "southern-hip-hop", "us"]
+
+tops = [
+  "No Role Modelz",
+  "Wet Dreamz",
+  "MIDDLE CHILD",
+  "Love Yourz",
+  "Power Trip",
+  "Crooked Smile",
+  "Work Out",
+  "G.O.M.D.",
+  "ATM",
+  "Apparently",
+]
+
+links = [
+  { to = "kendrick-lamar", type = "similar", proximity = 5, note = "The other leading introspective, lyric-focused rap star of the 2010s." },
+  { to = "drake", type = "scene", proximity = 4, note = "His 2010s mainstream rap peer and frequent collaborator." },
+  { to = "nas", type = "influence", proximity = 4, note = "Cole's key lyrical idol, as he says in 'Let Nas Down'." },
+  { to = "jid", type = "scene", proximity = 4, note = "Dreamville signee with dense, technical Southern rap." },
+  { to = "big-sean", type = "scene", proximity = 3, note = "Came up in the same blog-era class of rappers." },
+  { to = "kanye-west", type = "influence", proximity = 3, note = "Rapper-producer model behind his self-produced soul samples." },
+  { to = "wale", type = "scene", proximity = 3, note = "Blog-era peer making conscious, mixtape-rooted rap." },
+]

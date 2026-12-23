@@ -5,4 +5,26 @@ spotify = "2CSEKlTT9empsZ8vZWsrKO"
 begin = "2011"
 origin = "Los Angeles"
 
-tags = ["us", "2010s"]
+tags = ["dark-wave", "coldwave", "ethereal-wave", "post-punk", "us", "2010s"]
+
+tops = [
+  "Too Soon to Tell",
+  "Not Just a Name",
+  "Dot in the Sky",
+  "39 by Design",
+  "Ellipsis",
+  "Oxytocin",
+  "Long Division",
+  "Cold Souls",
+  "The Demon",
+  "Kissing the Ground",
+]
+
+links = [
+  { to = "cold-cave", type = "similar", proximity = 4, note = "A modern American darkwave/synth act; Cold Cave remixed one of their songs." },
+  { to = "boy-harsher", type = "scene", proximity = 3, note = "Part of the same 2010s American darkwave revival." },
+  { to = "lebanon-hanover", type = "similar", proximity = 3, note = "Minimal coldwave with melancholy vocals." },
+  { to = "cocteau-twins", type = "influence", proximity = 4, note = "Their shimmering, chorused guitars are a core influence." },
+  { to = "the-chameleons", type = "influence", proximity = 3, note = "Their atmospheric 1980s post-punk guitar sound shaped the band." },
+  { to = "twin-tribes", type = "similar", proximity = 3, note = "Modern American darkwave with post-punk guitars." },
+]

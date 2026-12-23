@@ -5,4 +5,26 @@ spotify = "6nZ1wn9URV4oWk4UKuG872"
 begin = "2008"
 origin = "Kidal"
 
-tags = ["ml", "2000s"]
+tags = ["desert-blues", "ml", "2000s"]
+
+tops = [
+  "Aratan N Tinariwen",
+  "Tisnant an Chatma",
+  "Toumastin",
+  "Outamachek",
+  "Imanin bas zihoun",
+  "Adagh",
+  "Timtar",
+  "Tihoussay",
+  "Amzagh",
+  "Djanegh etoumast",
+]
+
+links = [
+  { to = "tinariwen", type = "influence", proximity = 5, note = "Founders of Tuareg guitar music and a direct inspiration for Tamikrest." },
+  { to = "terakaft", type = "similar", proximity = 4, note = "Tuareg desert-blues band from Mali with a similar rock-leaning guitar sound." },
+  { to = "bombino", type = "similar", proximity = 4, note = "Tuareg guitarist from Niger playing electric desert blues." },
+  { to = "mdou-moctar", type = "similar", proximity = 4, note = "Psychedelic Tuareg guitar rock from the same tradition." },
+  { to = "imarhan", type = "similar", proximity = 3, note = "Younger Tuareg band mixing desert blues with rock and funk." },
+  { to = "dirtmusic", type = "influence", proximity = 3, note = "Collaborated with Tamikrest and helped introduce them to Western audiences." },
+]

@@ -5,8 +5,26 @@ spotify = "4BFMTELQyWJU1SwqcXMBm3"
 begin = "1967"
 origin = "Ann Arbor"
 
-tags = ["us", "60s"]
+tags = ["proto-punk", "garage-rock", "punk-rock", "hard-rock", "us", "60s"]
 
 links = [
   { to = "iggy-pop", type = "member", note = "member (1967–1970)" },
+  { to = "mc5", type = "scene", proximity = 5, note = "Fellow Detroit-area proto-punk band of the late 60s; they shared stages and a label." },
+  { to = "the-velvet-underground", type = "similar", proximity = 4, note = "The other key proto-punk band of the era; John Cale produced the Stooges' debut." },
+  { to = "ramones", type = "influence", proximity = 4, note = "Took the Stooges' raw, stripped-down attack and turned it into punk." },
+  { to = "sex-pistols", type = "influence", proximity = 4, note = "Covered \"No Fun\" and owed much of their snarl to the Stooges." },
+  { to = "new-york-dolls", type = "similar", proximity = 3, note = "Loud, sleazy early-70s American proto-punk." },
+]
+
+tops = [
+  "I Wanna Be Your Dog",
+  "No Fun",
+  "1969",
+  "Down on the Street",
+  "Loose",
+  "T.V. Eye",
+  "Real Cool Time",
+  "Dirt",
+  "Fun House",
+  "Ann",
 ]

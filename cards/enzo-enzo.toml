@@ -5,4 +5,22 @@ spotify = "4nWMNl9Y8X0eRGNoYlsAwD"
 begin = "1959"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "fr"]
+
+tops = [
+  "Juste quelqu’un de bien",
+  "Les yeux ouverts",
+  "Deux minutes de soleil en plus",
+  "Les Naufragés volontaires",
+  "La même lune que moi",
+  "Pacifico",
+  "Blanche Neige",
+  "Les Idées bizarres",
+]
+
+links = [
+  { to = "clarika", type = "similar", proximity = 4, note = "French chanson singer of the 1990s–2000s with gentle, witty songs." },
+  { to = "zazie", type = "scene", proximity = 3, note = "French female pop-chanson singer of the same 1990s generation." },
+  { to = "maurane", type = "similar", proximity = 3, note = "French-language chanson singer of the same era with a similar tone." },
+  { to = "juliette", type = "scene", proximity = 3, note = "Part of the same 1990s nouvelle chanson revival." },
+]

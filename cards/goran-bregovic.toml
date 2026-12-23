@@ -5,4 +5,25 @@ spotify = "491v9k5NTGBGanwqPNSkuS"
 begin = "1950"
 origin = "Sarajevo"
 
-tags = ["ba"]
+tags = ["world-fusion", "brass-band", "rock", "ba"]
+
+tops = [
+  "Ederlezi",
+  "Kalasnjikov",
+  "Mesečina / Moonlight",
+  "In the Deathcar",
+  "Ausência",
+  "Underground‐Čoček",
+  "Gas Gas",
+  "Champagne for Gypsies",
+  "Ima neka tajna veza",
+  "Bella ciao",
+]
+
+links = [
+  { to = "boban-markovic", type = "similar", proximity = 4, note = "Serbian Balkan brass band music." },
+  { to = "fanfare-ciocarlia", type = "similar", proximity = 4, note = "High-energy Romani brass from the Balkans." },
+  { to = "emir-kusturica-and-the-no-smoking-orchestra", type = "similar", proximity = 4, note = "Wild Balkan film-music party sound." },
+  { to = "taraf-de-haidouks", type = "similar", proximity = 3, note = "Romani music from the region that reached a world-music audience." },
+  { to = "shantel", type = "influence", proximity = 3, note = "Balkan beat producer who followed in Bregović's footsteps." },
+]

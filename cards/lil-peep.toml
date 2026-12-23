@@ -6,4 +6,26 @@ begin = "1996"
 end = "2017"
 origin = "Allentown"
 
-tags = ["us"]
+tags = ["emo-rap", "cloud-rap", "trap", "pop-punk", "us"]
+
+tops = [
+  "Star Shopping",
+  "Benz Truck (гелик)",
+  "Awful Things",
+  "Save That Shit",
+  "beamer boy",
+  "Falling Down",
+  "Spotlight",
+  "The Brightside",
+  "4 Gold Chains",
+  "witchblades",
+]
+
+links = [
+  { to = "lil-tracy", type = "similar", proximity = 5, note = "Close collaborator who shaped the emo-rap sound with him." },
+  { to = "wicca-phase-springs-eternal", type = "scene", proximity = 4, note = "His GothBoiClique bandmate, blending emo with rap." },
+  { to = "xxxtentacion", type = "similar", proximity = 4, note = "A leading voice of emo rap and his partner on Falling Down." },
+  { to = "juice-wrld", type = "influence", proximity = 4, note = "Took Peep's emo-rap blend into the mainstream." },
+  { to = "bladee", type = "similar", proximity = 3, note = "Moody cloud rap from the same online underground." },
+  { to = "uicideboy", type = "similar", proximity = 3, note = "Dark SoundCloud rap aimed at the same fanbase." },
+]

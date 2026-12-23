@@ -5,4 +5,26 @@ spotify = "3G3Gdm0ZRAOxLrbyjfhii5"
 begin = "1983"
 origin = "Dublin"
 
-tags = ["ie", "80s"]
+tags = ["shoegaze", "dream-pop", "noise-pop", "alternative-rock", "ie", "80s"]
+
+tops = [
+  "Only Shallow",
+  "When You Sleep",
+  "Soon",
+  "To Here Knows When",
+  "Sometimes",
+  "You Made Me Realise",
+  "Feed Me With Your Kiss",
+  "Loomer",
+  "Soft as Snow (but Warm Inside)",
+  "new you",
+]
+
+links = [
+  { to = "slowdive", type = "similar", proximity = 5, note = "Core shoegaze band of the same era." },
+  { to = "ride", type = "similar", proximity = 4, note = "Leading early-'90s shoegaze group on Creation's orbit." },
+  { to = "the-jesus-and-mary-chain", type = "influence", proximity = 4, note = "Pop melodies buried in feedback, a direct forerunner." },
+  { to = "lush", type = "similar", proximity = 4, note = "Ethereal vocals over washes of guitar." },
+  { to = "cocteau-twins", type = "influence", proximity = 3, note = "Dreamy, effects-heavy textures shaping the dream pop side." },
+  { to = "sonic-youth", type = "influence", proximity = 3, note = "Alternate tunings and guitar noise as texture." },
+]

@@ -6,4 +6,27 @@ begin = "1996"
 end = "2012"
 origin = "Barcelona"
 
-tags = ["es", "90s"]
+tags = ["nuevo-flamenco", "rumba-catalana", "world-fusion", "flamenco", "es", "90s"]
+
+tops = [
+  "Ventilaor R‐80",
+  "Tiempo de soleá",
+  "Calé barí",
+  "Rumba Dub Style",
+  "Corre Lola corre",
+  "Todo tiende",
+  "Silencio",
+  "Nueva vida",
+  "Una verdad incómoda",
+  "Baraka",
+]
+
+links = [
+  { to = "macaco", type = "scene", proximity = 4, note = "Barcelona mestizo rumba-fusion of the same era, led by a former Ojos de Brujo member." },
+  { to = "ketama", type = "influence", proximity = 4, note = "Pioneers of flamenco fusion with pop, funk and world sounds." },
+  { to = "chambao", type = "similar", proximity = 4, note = "Flamenco mixed with electronic grooves, same 2000s wave." },
+  { to = "amparanoia", type = "scene", proximity = 4, note = "Spanish mestizo scene mixing rumba, reggae and Latin rhythms." },
+  { to = "manu-chao", type = "scene", proximity = 3, note = "Figurehead of the Barcelona mestizo scene they belonged to." },
+  { to = "peret", type = "influence", proximity = 3, note = "Father of Catalan rumba, the root of their rhythm." },
+  { to = "muchachito-bombo-infierno", type = "scene", proximity = 3, note = "Barcelona rumba-fusion band of the same scene." },
+]

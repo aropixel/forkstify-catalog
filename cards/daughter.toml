@@ -5,4 +5,26 @@ spotify = "46CitWgnWrvF9t70C2p1Me"
 begin = "2010"
 origin = "London"
 
-tags = ["uk", "2010s"]
+tags = ["indie-folk", "dream-pop", "indie-rock", "uk", "2010s"]
+
+tops = [
+  "Youth",
+  "Smother",
+  "Medicine",
+  "Landfill",
+  "Home",
+  "Still",
+  "Numbers",
+  "Doing the Right Thing",
+  "Be on Your Way",
+  "Human",
+]
+
+links = [
+  { to = "the-xx", type = "similar", proximity = 4, note = "Hushed, reverb-heavy London indie with intimate vocals." },
+  { to = "london-grammar", type = "similar", proximity = 4, note = "Brooding, atmospheric British indie with a striking female voice." },
+  { to = "bon-iver", type = "similar", proximity = 4, note = "Fragile, layered indie folk built on emotional falsetto ache." },
+  { to = "ben-howard", type = "scene", proximity = 3, note = "Same early-2010s British melancholic indie-folk wave." },
+  { to = "phoebe-bridgers", type = "similar", proximity = 3, note = "Devastating, whispery confessional songwriting." },
+  { to = "warpaint", type = "similar", proximity = 3, note = "Dreamy, atmospheric guitar textures; remixed Daughter's Winter." },
+]

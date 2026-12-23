@@ -5,4 +5,26 @@ spotify = "4MVyzYMgTwdP7Z49wAZHx0"
 begin = "1964"
 origin = "Jacksonville"
 
-tags = ["us", "60s"]
+tags = ["southern-rock", "hard-rock", "blues-rock", "country-rock", "us", "60s"]
+
+tops = [
+  "Sweet Home Alabama",
+  "Free Bird",
+  "Simple Man",
+  "Gimme Three Steps",
+  "Tuesday’s Gone",
+  "That Smell",
+  "Call Me the Breeze",
+  "Saturday Night Special",
+  "The Ballad of Curtis Loew",
+  "What's Your Name",
+]
+
+links = [
+  { to = "the-allman-brothers-band", type = "scene", proximity = 5, note = "The other founding southern rock band, also known for long twin-guitar jams." },
+  { to = "molly-hatchet", type = "scene", proximity = 5, note = "Jacksonville southern hard rock that followed directly in their wake." },
+  { to = "the-marshall-tucker-band", type = "scene", proximity = 4, note = "1970s southern rock from the same circuit." },
+  { to = "the-outlaws", type = "scene", proximity = 4, note = "Florida southern rock built on guitar battles." },
+  { to = "blackfoot", type = "scene", proximity = 4, note = "Jacksonville southern hard rock with shared personnel." },
+  { to = "zz-top", type = "similar", proximity = 3, note = "Boogie and blues rock from the American South." },
+]

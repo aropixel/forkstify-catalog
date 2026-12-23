@@ -6,4 +6,26 @@ begin = "1979"
 end = "2001"
 origin = "Brooklyn"
 
-tags = ["us"]
+tags = ["contemporary-r-and-b", "hip-hop-soul", "r-and-b", "us"]
+
+tops = [
+  "Try Again",
+  "Are You That Somebody? (album version)",
+  "One in a Million",
+  "Rock The Boat",
+  "More Than A Woman",
+  "Back and Forth",
+  "At Your Best You Are Love",
+  "If Your Girl Only Knew",
+  "4 Page Letter",
+  "Age Ain’t Nothing but a Number",
+]
+
+links = [
+  { to = "brandy", type = "similar", proximity = 4, note = "Teen R&B star of the same 90s generation." },
+  { to = "missy-elliott", type = "similar", proximity = 4, note = "Shared Timbaland's futuristic production and wrote much of One in a Million." },
+  { to = "ginuwine", type = "scene", proximity = 4, note = "Part of the same Timbaland-produced late-90s R&B circle." },
+  { to = "monica", type = "similar", proximity = 3, note = "Young 90s R&B singer from the same wave." },
+  { to = "janet-jackson", type = "influence", proximity = 3, note = "Model for Aaliyah's mix of cool vocals, dance and R&B-pop." },
+  { to = "tlc", type = "similar", proximity = 3, note = "Leading 90s hip hop-soul act." },
+]

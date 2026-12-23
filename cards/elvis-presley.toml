@@ -6,4 +6,26 @@ begin = "1935"
 end = "1977"
 origin = "Tupelo"
 
-tags = ["us"]
+tags = ["rock-and-roll", "rockabilly", "traditional-pop", "gospel", "us"]
+
+tops = [
+  "Heartbreak Hotel",
+  "Hound Dog",
+  "Jailhouse Rock",
+  "Don't Be Cruel",
+  "Can’t Help Falling in Love",
+  "Love Me Tender",
+  "All Shook Up",
+  "It’s Now or Never",
+  "Burning Love",
+  "That’s All Right",
+]
+
+links = [
+  { to = "carl-perkins", type = "scene", proximity = 5, note = "Fellow Sun Records rockabilly pioneer who wrote Blue Suede Shoes." },
+  { to = "jerry-lee-lewis", type = "scene", proximity = 4, note = "Sun Records rock and roll wildman of the same era." },
+  { to = "johnny-cash", type = "scene", proximity = 3, note = "Came up alongside him at Sun Records in Memphis." },
+  { to = "buddy-holly", type = "similar", proximity = 4, note = "A defining voice of 1950s rock and roll." },
+  { to = "gene-vincent", type = "similar", proximity = 4, note = "Rockabilly singer who modeled his style on early Elvis." },
+  { to = "arthur-crudup", type = "influence", proximity = 3, note = "Blues singer whose That's All Right launched Elvis's career." },
+]

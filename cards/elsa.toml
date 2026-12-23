@@ -4,4 +4,23 @@ mbid = "747b136c-4cea-4916-b8d3-72b50c34341e"
 spotify = "4Uk5eLOfWucThb2X4QLcX1"
 begin = "1973"
 
-tags = ["fr"]
+tags = ["pop", "chanson-francaise", "teen-pop", "fr"]
+
+tops = [
+  "T’en va pas",
+  "Jour de neige",
+  "Quelque chose dans mon cœur",
+  "Un roman d’amitié",
+  "À la même heure dans deux ans",
+  "Pleure doucement",
+  "Rien que pour ça",
+  "Bouscule-moi",
+  "Qu’est ce que ça peut lui faire",
+  "Chaque jour est un long chemin",
+]
+
+links = [
+  { to = "vanessa-paradis", type = "scene", proximity = 4, note = "Another French teen pop star of the late 80s." },
+  { to = "jeanne-mas", type = "scene", proximity = 3, note = "French pop singer from the same years." },
+  { to = "mylene-farmer", type = "scene", proximity = 3, note = "Part of the same late-80s French pop charts." },
+]

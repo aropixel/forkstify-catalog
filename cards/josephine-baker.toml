@@ -6,4 +6,25 @@ begin = "1906"
 end = "1975"
 origin = "St. Louis"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "music-hall", "cabaret", "jazz", "fr"]
+
+tops = [
+  "J’ai deux amours",
+  "La Petite Tonkinoise",
+  "Si j’étais blanche",
+  "Haïti",
+  "Dans mon village",
+  "Sur deux notes",
+  "Paris mes amours",
+  "Madiana",
+  "Les Mots d’amour",
+  "Partir sur un bateau tout blanc",
+]
+
+links = [
+  { to = "mistinguett", type = "scene", proximity = 4, note = "Rival queen of the Paris music-hall revues of the 1920s–30s." },
+  { to = "maurice-chevalier", type = "scene", proximity = 3, note = "Fellow Paris music-hall star of the same era and repertoire." },
+  { to = "adelaide-hall", type = "similar", proximity = 4, note = "African-American revue singer and dancer who also made her career in Europe." },
+  { to = "florence-mills", type = "similar", proximity = 3, note = "Harlem revue star of the same 1920s Black Broadway tradition." },
+  { to = "lucienne-boyer", type = "scene", proximity = 3, note = "Interwar French chanson singer of the same Paris cabaret world." },
+]

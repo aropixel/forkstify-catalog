@@ -4,4 +4,26 @@ mbid = "cf2115e9-fa60-4561-8b6e-f72d34ad800e"
 spotify = "5wVeG4RM2VXsFwyylF8vXi"
 begin = "1956"
 
-tags = ["us", "50s"]
+tags = ["soul-jazz", "hard-bop", "jazz", "us", "50s"]
+
+tops = [
+  "Willow Weep for Me",
+  "Black Orchid",
+  "Babe's Blues",
+  "Sermonette",
+  "Blue Hour",
+  "Here We Come",
+  "It Just Got to Be",
+  "Soul Symphony",
+  "Goin' Home",
+  "Coldwater Flat",
+]
+
+links = [
+  { to = "ramsey-lewis-trio", type = "similar", proximity = 5, note = "Bluesy, accessible soul-jazz piano trio of the same era." },
+  { to = "ahmad-jamal", type = "influence", proximity = 4, note = "His spacious, swinging trio style shaped Gene Harris's approach." },
+  { to = "les-mccann", type = "similar", proximity = 4, note = "Gospel-tinged soul-jazz piano trio sound." },
+  { to = "oscar-peterson", type = "influence", proximity = 4, note = "Gene Harris's swing and blues piano owes much to Peterson." },
+  { to = "jimmy-smith", type = "scene", proximity = 3, note = "Fellow Blue Note soul-jazz hitmaker of the late 1950s and early '60s." },
+  { to = "horace-silver", type = "scene", proximity = 3, note = "Blue Note funky hard bop from the same years." },
+]

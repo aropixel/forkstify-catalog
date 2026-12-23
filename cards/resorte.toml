@@ -4,4 +4,22 @@ mbid = "e93539c7-eeb9-4aa5-a09b-81912419ba91"
 spotify = "29AMdFTZ4Ahs3fFXIq8Dic"
 begin = "1995"
 
-tags = ["mx", "90s"]
+tags = ["rap-metal", "nu-metal", "rapcore", "latin-rock", "mx", "90s"]
+
+tops = [
+  "América",
+  "República de ciegos",
+  "Puro rock",
+  "Opina o muere",
+  "Caliente",
+  "Aquí no es donde",
+  "Cerdo",
+  "Rojo",
+  "Chínguense",
+]
+
+links = [
+  { to = "molotov", type = "scene", proximity = 4, note = "Mexico City rap-rock with the same angry, political energy in the late 90s." },
+  { to = "control-machete", type = "scene", proximity = 3, note = "Late-90s Mexican rap-rock crossover from the same Latin alternative wave." },
+  { to = "rage-against-the-machine", type = "influence", proximity = 4, note = "The model for their political rap-metal fusion." },
+]

@@ -6,4 +6,24 @@ begin = "1995"
 end = "2003"
 origin = "Bath"
 
-tags = ["uk", "90s"]
+tags = ["big-beat", "breakbeat", "electronica", "uk", "90s"]
+
+tops = [
+  "History Repeating",
+  "Spybreak!",
+  "Take California",
+  "On Her Majesty's Secret Service",
+  "Bang On!",
+  "Crash!",
+  "Velvet Pants",
+  "360° (Oh Yeah)",
+]
+
+links = [
+  { to = "the-chemical-brothers", type = "similar", proximity = 5, note = "The top British big beat act, with the same heavy breaks." },
+  { to = "fatboy-slim", type = "similar", proximity = 5, note = "Late-'90s UK big beat full of samples and funky breakbeats." },
+  { to = "the-crystal-method", type = "similar", proximity = 4, note = "American big beat with rock energy, also heard on film soundtracks." },
+  { to = "wiseguys", type = "similar", proximity = 4, note = "Playful, funky UK big beat from the Wall of Sound era." },
+  { to = "lionrock", type = "scene", proximity = 3, note = "From the same UK big beat wave." },
+  { to = "david-holmes", type = "similar", proximity = 3, note = "Mixes breakbeats with spy-movie and soundtrack sounds." },
+]

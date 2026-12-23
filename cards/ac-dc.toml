@@ -5,4 +5,26 @@ spotify = "711MCceyCBcFnzjGY4Q7Un"
 begin = "1973"
 origin = "Sydney"
 
-tags = ["au", "70s"]
+tags = ["hard-rock", "rock", "blues-rock", "heavy-metal", "au", "70s"]
+
+tops = [
+  "Highway to Hell",
+  "Back in Black",
+  "Thunderstruck",
+  "You Shook Me All Night Long",
+  "Hells Bells",
+  "T.N.T.",
+  "It’s a Long Way to the Top (If You Wanna Rock ’n’ Roll)",
+  "Dirty Deeds Done Dirt Cheap",
+  "Whole Lotta Rosie",
+  "Shoot to Thrill",
+]
+
+links = [
+  { to = "airbourne", type = "similar", proximity = 5, note = "Australian band that openly copies AC/DC's riff-driven hard rock." },
+  { to = "rose-tattoo", type = "scene", proximity = 4, note = "Gritty Australian pub-rock band from the same Alberts label stable in the 1970s." },
+  { to = "krokus", type = "similar", proximity = 4, note = "Swiss hard rock band built closely on the AC/DC model." },
+  { to = "the-angels", type = "scene", proximity = 3, note = "Key Australian hard-rocking pub band of the same era, also on Alberts." },
+  { to = "nazareth", type = "similar", proximity = 3, note = "1970s hard rock band with a raspy frontman and blues-based riffs." },
+  { to = "chuck-berry", type = "influence", proximity = 3, note = "Angus Young's rock 'n' roll guitar comes straight from Berry." },
+]

@@ -5,4 +5,26 @@ spotify = "07dZirN9KFAGIHeBvSDfuO"
 begin = "2009"
 origin = "Seattle"
 
-tags = ["us", "2000s"]
+tags = ["garage-psych", "psychedelic-rock", "garage-rock-revival", "us", "2000s"]
+
+tops = [
+  "Puppet on a String",
+  "Sunday Mourning",
+  "Love Ain’t Strange (Everything Else Is)",
+  "No Cops",
+  "Celebration #1",
+  "Eyes On Me",
+  "Footprints",
+  "That's All You Got",
+  "Revolution",
+  "Hell in Texas",
+]
+
+links = [
+  { to = "the-black-angels", type = "scene", proximity = 5, note = "Austin psych revival allies; Night Beats came up through Levitation and the Reverberation Appreciation Society." },
+  { to = "the-sonics", type = "influence", proximity = 4, note = "Pacific Northwest garage pioneers they paid tribute to with a whole covers album." },
+  { to = "allah-las", type = "similar", proximity = 4, note = "Retro 60s-inspired garage and psych revival." },
+  { to = "black-lips", type = "similar", proximity = 4, note = "Raw, R&B-rooted modern garage rock." },
+  { to = "ty-segall", type = "similar", proximity = 3, note = "Fuzzy, 60s-inspired garage psych from the same era." },
+  { to = "the-13th-floor-elevators", type = "influence", proximity = 3, note = "Texan psychedelic forebears of their reverb-heavy sound." },
+]

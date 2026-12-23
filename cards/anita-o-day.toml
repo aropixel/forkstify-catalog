@@ -6,4 +6,26 @@ begin = "1919"
 end = "2006"
 origin = "Chicago"
 
-tags = ["us"]
+tags = ["vocal-jazz", "swing", "cool-jazz", "big-band", "us"]
+
+tops = [
+  "Let Me Off Uptown",
+  "Sweet Georgia Brown",
+  "Tea for Two",
+  "Boogie Blues",
+  "Drum Boogie",
+  "Honeysuckle Rose",
+  "Love for Sale",
+  "Four Brothers",
+  "Them There Eyes",
+  "Opus 1",
+]
+
+links = [
+  { to = "june-christy", type = "similar", proximity = 5, note = "Christy took over Anita O'Day's chair in the Kenton band and sang in the same cool, hip way." },
+  { to = "chris-connor", type = "similar", proximity = 5, note = "Another husky, cool-toned singer from the Kenton line." },
+  { to = "billie-holiday", type = "influence", proximity = 4, note = "A big influence on O'Day's phrasing and on her pull toward the blues." },
+  { to = "ella-fitzgerald", type = "similar", proximity = 4, note = "A fellow swing-era singer who scatted and recorded songbook albums for Verve." },
+  { to = "helen-merrill", type = "similar", proximity = 3, note = "A 1950s cool jazz singer with an intimate style." },
+  { to = "peggy-lee", type = "similar", proximity = 3, note = "Another big-band singer who became a cool, understated solo star." },
+]

@@ -5,4 +5,27 @@ spotify = "13y7CgLHjMVRMDqxdx0Xdo"
 begin = "1980"
 origin = "Bessemer"
 
-tags = ["us"]
+tags = ["trap", "southern-hip-hop", "gangsta-rap", "dirty-south", "us"]
+
+tops = [
+  "Icy",
+  "Lemonade",
+  "Wasted",
+  "Freaky Gurl",
+  "My Chain",
+  "Spotlight",
+  "I Get the Bag",
+  "Both",
+  "Wake Up in the Sky",
+  "Stoopid (main mix)",
+]
+
+links = [
+  { to = "young-jeezy", type = "scene", proximity = 5, note = "Fellow Atlanta trap pioneer; they made \"Icy\" together before their long feud." },
+  { to = "waka-flocka-flame", type = "similar", proximity = 5, note = "Hard-hitting Atlanta trap from Gucci's own 1017 circle." },
+  { to = "t-i", type = "scene", proximity = 4, note = "Atlanta rapper who helped shape and name trap music in the same era." },
+  { to = "young-thug", type = "influence", proximity = 4, note = "Atlanta rapper Gucci mentored and signed early, a direct heir of his style." },
+  { to = "future", type = "similar", proximity = 4, note = "Atlanta trap star and frequent collaborator." },
+  { to = "migos", type = "influence", proximity = 4, note = "Atlanta trio built on Gucci's trap template, with whom he collaborated." },
+  { to = "oj-da-juiceman", type = "scene", proximity = 3, note = "Early 1017 Brick Squad partner with the same raw trap sound." },
+]

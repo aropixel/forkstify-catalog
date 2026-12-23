@@ -5,4 +5,25 @@ spotify = "6KJIIOCWsWtNc7ICINtPEw"
 begin = "1974"
 origin = "Forest City"
 
-tags = ["us"]
+tags = ["folk-rock", "psychedelic-rock", "singer-songwriter", "americana", "us"]
+
+tops = [
+  "Desert Raven",
+  "Gentle Spirit",
+  "Can We Really Party Today?",
+  "Natural Rhapsody",
+  "Love to Love",
+  "Dear Friend",
+  "Trafalgar Square",
+  "There's a Light",
+  "69 Corvette",
+  "Korean Tea",
+]
+
+links = [
+  { to = "father-john-misty", type = "scene", proximity = 4, note = "Wilson produced his albums, and both are part of the same LA scene that revives the Laurel Canyon sound." },
+  { to = "dawes", type = "scene", proximity = 4, note = "A Laurel Canyon revival band that came out of the same Echo Park jams." },
+  { to = "neil-young", type = "influence", proximity = 4, note = "Long, hazy folk-rock guitar jams in the classic Young style." },
+  { to = "david-crosby", type = "influence", proximity = 4, note = "Dreamy West Coast harmonies and psychedelic folk; the two later worked together." },
+  { to = "midlake", type = "similar", proximity = 3, note = "Lush retro folk rock with a 1970s soft-rock sheen." },
+]

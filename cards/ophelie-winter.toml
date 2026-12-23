@@ -4,4 +4,22 @@ mbid = "c4163ff6-1616-409e-ad70-614b6b8119b6"
 spotify = "1CWf9Py9ugzhwqunEEIFYP"
 begin = "1974"
 
-tags = ["fr"]
+tags = ["dance-pop", "contemporary-r-and-b", "europop", "fr"]
+
+tops = [
+  "Dieu m'a donné la foi",
+  "Le Feu qui m'attise",
+  "Shame on You",
+  "Keep It on the Red Light",
+  "Je marche à l'envers",
+  "Rien que pour lui",
+  "Elle pleure",
+  "Je cours",
+  "Ce que je suis",
+  "When I Got the Mood",
+]
+
+links = [
+  { to = "native", type = "scene", proximity = 3, note = "French R&B-pop act from the same mid-90s TV-pop era." },
+  { to = "laam", type = "scene", proximity = 3, note = "French pop-soul singer who charted in the same late-90s period." },
+]

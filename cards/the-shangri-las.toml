@@ -6,4 +6,24 @@ begin = "1963"
 end = "1968"
 origin = "Cambria Heights"
 
-tags = ["us", "60s"]
+tags = ["brill-building", "pop", "doo-wop", "rock-and-roll", "us", "60s"]
+
+tops = [
+  "Leader of the Pack",
+  "Remember (Walking in the Sand)",
+  "I Can Never Go Home Anymore",
+  "Give Him a Great Big Kiss",
+  "Out in the Streets",
+  "Past, Present and Future",
+  "Give Us Your Blessings",
+  "Heaven Only Knows",
+]
+
+links = [
+  { to = "the-ronettes", type = "similar", proximity = 5, note = "Tough New York girl group of the same years with big, dramatic productions." },
+  { to = "the-crystals", type = "similar", proximity = 4, note = "Leading girl group of the early 1960s, also known for melodramatic songs." },
+  { to = "the-dixie-cups", type = "scene", proximity = 4, note = "Labelmates on Red Bird Records in the same girl-group boom." },
+  { to = "the-shirelles", type = "similar", proximity = 4, note = "Pioneers of the girl-group sound that the Shangri-Las built on." },
+  { to = "new-york-dolls", type = "influence", proximity = 3, note = "The Dolls borrowed the Shangri-Las' street-tough image and quoted their songs." },
+  { to = "amy-winehouse", type = "influence", proximity = 3, note = "She openly drew on their girl-group melodrama." },
+]

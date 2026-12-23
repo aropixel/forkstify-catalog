@@ -5,4 +5,26 @@ spotify = "3VEG6gxFIMfl4Cdog26avS"
 begin = "1959"
 end = "1980"
 
-tags = ["us", "50s"]
+tags = ["cool-jazz", "post-bop", "modal-jazz", "jazz", "us", "50s"]
+
+tops = [
+  "Waltz For Debby",
+  "Autumn Leaves",
+  "Blue In Green",
+  "Someday My Prince Will Come",
+  "My Foolish Heart",
+  "Nardis",
+  "Gloria's Step",
+  "Israel",
+  "Alice In Wonderland",
+  "Peace Piece",
+]
+
+links = [
+  { to = "ahmad-jamal", type = "similar", proximity = 4, note = "Spacious, lyrical piano trio jazz from the same era." },
+  { to = "keith-jarrett", type = "influence", proximity = 4, note = "His trio grew out of Evans's interactive, lyrical approach." },
+  { to = "brad-mehldau", type = "influence", proximity = 4, note = "Modern piano-trio leader deeply shaped by the Evans trio." },
+  { to = "miles-davis", type = "influence", proximity = 4, note = "Evans's time with Davis on Kind of Blue shaped the trio's modal harmony." },
+  { to = "herbie-hancock", type = "influence", proximity = 3, note = "Took on Evans's impressionist voicings in his own piano playing." },
+  { to = "paul-bley", type = "similar", proximity = 3, note = "Introspective, open-form piano trio jazz of the 1960s." },
+]

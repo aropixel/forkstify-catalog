@@ -5,8 +5,27 @@ spotify = "5hqB3Fxgin9YGYa0mIGf1G"
 begin = "1947"
 origin = "Glen Ellyn"
 
-tags = ["us"]
+tags = ["avant-garde", "art-pop", "experimental", "spoken-word", "us"]
 
 links = [
   { to = "lou-reed", type = "family" },
+  { to = "meredith-monk", type = "similar", proximity = 4, note = "Downtown New York performance art built around experimental vocal work." },
+  { to = "david-byrne", type = "scene", proximity = 4, note = "Arty New York pop that mixes in experimental ideas." },
+  { to = "robert-ashley", type = "similar", proximity = 3, note = "Opera made of spoken word and electronics." },
+  { to = "peter-gabriel", type = "similar", proximity = 3, note = "Art pop with a high-tech sound; he worked with her on 'Excellent Birds'." },
+  { to = "brian-eno", type = "similar", proximity = 3, note = "Conceptual electronic art pop." },
+  { to = "philip-glass", type = "scene", proximity = 3, note = "Part of the same downtown minimalist and performance world." },
+]
+
+tops = [
+  "O Superman",
+  "Big Science",
+  "Sharkey's Day",
+  "Language Is a Virus",
+  "From the Air",
+  "Let X=X / It Tango",
+  "Strange Angels",
+  "Gravity's Angel",
+  "Babydoll",
+  "Walking & Falling",
 ]

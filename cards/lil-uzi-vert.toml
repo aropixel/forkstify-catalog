@@ -5,4 +5,27 @@ spotify = "4O15NlyKLIASxsJ0PrXPfz"
 begin = "1994"
 origin = "Francisville"
 
-tags = ["us"]
+tags = ["trap", "emo-rap", "rage", "cloud-rap", "us"]
+
+tops = [
+  "XO TOUR Llif3",
+  "Money Longer",
+  "Just Wanna Rock",
+  "The Way Life Goes",
+  "Sanguine Paradise",
+  "Futsal Shuffle 2020",
+  "That Way",
+  "Bad and Boujee",
+  "Baby Pluto",
+  "444+222",
+]
+
+links = [
+  { to = "playboi-carti", type = "similar", proximity = 5, note = "Melodic, ad-lib-heavy SoundCloud-era trap with a rock-star image; the two have recorded together often." },
+  { to = "trippie-redd", type = "similar", proximity = 4, note = "Emo-tinged melodic trap from the same generation." },
+  { to = "lil-yachty", type = "similar", proximity = 4, note = "Colourful, playful melodic rap from the same 2016 class." },
+  { to = "juice-wrld", type = "similar", proximity = 4, note = "Emo rap built on heartbreak hooks, following the path XO TOUR Llif3 opened." },
+  { to = "young-thug", type = "influence", proximity = 4, note = "His elastic, melodic flows shaped Uzi's style." },
+  { to = "future", type = "influence", proximity = 3, note = "His Auto-Tuned, melancholic trap is a direct ancestor." },
+  { to = "travis-scott", type = "similar", proximity = 3, note = "Psychedelic, high-energy trap made for mosh pits." },
+]

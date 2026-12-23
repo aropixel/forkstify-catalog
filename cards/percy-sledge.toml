@@ -6,4 +6,25 @@ begin = "1940"
 end = "2015"
 origin = "Leighton"
 
-tags = ["us"]
+tags = ["deep-soul", "southern-soul", "soul", "r-and-b", "us"]
+
+tops = [
+  "When a Man Loves a Woman",
+  "Warm and Tender Love",
+  "It Tears Me Up",
+  "Take Time to Know Her",
+  "Out of Left Field",
+  "Cover Me",
+  "Love Me Like You Mean It",
+  "My Special Prayer",
+  "The Dark End of the Street",
+]
+
+links = [
+  { to = "james-carr", type = "similar", proximity = 5, note = "Southern deep-soul balladeer with the same aching, gospel-rooted delivery." },
+  { to = "otis-redding", type = "similar", proximity = 4, note = "Defining Southern soul voice of the same mid-60s years." },
+  { to = "arthur-alexander", type = "scene", proximity = 4, note = "Alabama/Muscle Shoals soul singer blending country and soul." },
+  { to = "solomon-burke", type = "similar", proximity = 4, note = "Country-tinged soul balladry with a preacher's warmth." },
+  { to = "joe-tex", type = "similar", proximity = 3, note = "Southern soul contemporary on Atlantic-distributed labels." },
+  { to = "clarence-carter", type = "scene", proximity = 3, note = "Alabama soul singer recording in Muscle Shoals in the same era." },
+]

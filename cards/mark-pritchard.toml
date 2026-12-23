@@ -5,4 +5,25 @@ spotify = "7wDfZhaCORLgP3K62R3MJK"
 begin = "1971"
 origin = "Yeovil"
 
-tags = ["uk"]
+tags = ["electronic", "ambient", "idm", "uk"]
+
+tops = [
+  "Beautiful People",
+  "The Blinds Cage",
+  "Sad Alron",
+  "You Wash My Soul",
+  "Under the Sun",
+  "Falling",
+  "Elephant Dub",
+  "Back in the Game",
+  "Give It Your Choir",
+  "Where Do They Go, the Butterflies",
+]
+
+links = [
+  { to = "boards-of-canada", type = "similar", proximity = 4, note = "Hazy, nostalgic analog electronica close to Under the Sun." },
+  { to = "plaid", type = "scene", proximity = 4, note = "British Warp-era IDM peers from the same early-90s scene." },
+  { to = "the-black-dog", type = "scene", proximity = 4, note = "Pioneers of 90s British 'intelligent techno' alongside Global Communication." },
+  { to = "aphex-twin", type = "similar", proximity = 3, note = "Shares Warp and the melodic ambient/IDM tradition." },
+  { to = "bibio", type = "similar", proximity = 3, note = "Warp labelmate with warm, folk-tinged electronica; guest on The Blinds Cage." },
+]

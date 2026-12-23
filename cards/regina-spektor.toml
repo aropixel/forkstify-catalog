@@ -5,4 +5,26 @@ spotify = "3z6Gk257P9jNcZbBXJNX5i"
 begin = "1980"
 origin = "Moscow"
 
-tags = ["us"]
+tags = ["anti-folk", "indie-pop", "singer-songwriter", "chamber-pop", "us"]
+
+tops = [
+  "Samson",
+  "Fidelity",
+  "On the Radio",
+  "Us",
+  "Better",
+  "Hotel Song",
+  "Eet",
+  "Laughing With",
+  "The Call",
+  "You’ve Got Time",
+]
+
+links = [
+  { to = "tori-amos", type = "similar", proximity = 4, note = "Piano-led, quirky and emotional singer-songwriter pop." },
+  { to = "fiona-apple", type = "similar", proximity = 4, note = "Idiosyncratic piano songwriting with theatrical vocals." },
+  { to = "kimya-dawson", type = "scene", proximity = 4, note = "Fellow figure of New York's early-2000s anti-folk scene." },
+  { to = "adam-green", type = "scene", proximity = 4, note = "Anti-folk peer from the Sidewalk Café scene." },
+  { to = "feist", type = "similar", proximity = 3, note = "Whimsical, intimate 2000s indie pop songwriting." },
+  { to = "ingrid-michaelson", type = "similar", proximity = 3, note = "Piano-based, charming indie-pop singer-songwriter." },
+]

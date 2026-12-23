@@ -5,4 +5,27 @@ spotify = "2HPaUgqeutzr3jx5a9WyDV"
 begin = "1993"
 origin = "Mississauga"
 
-tags = ["ca"]
+tags = ["alternative-r-and-b", "contemporary-r-and-b", "trap-soul", "dancehall", "ca"]
+
+tops = [
+  "Come and See Me",
+  "Recognize",
+  "Break From Toronto",
+  "Not Nice",
+  "LOYAL",
+  "Belong to the City",
+  "Over Here",
+  "Her Old Friends",
+  "Damage",
+  "Wus Good / Curious",
+]
+
+links = [
+  { to = "the-weeknd", type = "scene", proximity = 5, note = "Dark, moody Toronto R&B from the same wave." },
+  { to = "bryson-tiller", type = "similar", proximity = 5, note = "Trap-soul R&B with the same murky, late-night feel." },
+  { to = "dvsn", type = "scene", proximity = 4, note = "Fellow OVO Sound R&B act from Toronto." },
+  { to = "majid-jordan", type = "scene", proximity = 4, note = "OVO Toronto R&B duo from the same era." },
+  { to = "tory-lanez", type = "scene", proximity = 4, note = "Mixes Toronto R&B and Caribbean sounds in the same way." },
+  { to = "jeremih", type = "similar", proximity = 4, note = "Hazy, sensual R&B on the edge of hip hop." },
+  { to = "6lack", type = "similar", proximity = 3, note = "Low-key, brooding trap-R&B." },
+]

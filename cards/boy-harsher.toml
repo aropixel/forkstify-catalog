@@ -5,4 +5,25 @@ spotify = "4iom7VVRU6AHRIu1JUXpLG"
 begin = "2013"
 origin = "Savannah"
 
-tags = ["us", "2010s"]
+tags = ["dark-wave", "coldwave", "minimal-synth", "ebm", "us", "2010s"]
+
+tops = [
+  "Pain",
+  "Modulations",
+  "Motion",
+  "Come Closer",
+  "Tears",
+  "LA",
+  "Lust",
+  "Morphine",
+  "Country Girl",
+  "Fate",
+]
+
+links = [
+  { to = "drab-majesty", type = "similar", proximity = 4, note = "Present-day American darkwave with a cold, dreamy synth sound." },
+  { to = "cold-cave", type = "similar", proximity = 4, note = "Brooding synth-driven darkwave; the two bands toured together." },
+  { to = "the-soft-moon", type = "similar", proximity = 4, note = "Industrial-tinged post-punk electronics; remixed “Pain”." },
+  { to = "lebanon-hanover", type = "similar", proximity = 4, note = "A duo playing minimal coldwave with a similar gloomy feel." },
+  { to = "kontravoid", type = "similar", proximity = 3, note = "Darkwave and EBM club music from the same modern scene." },
+]

@@ -5,4 +5,25 @@ spotify = "1afjj7vSBkpIjkiJdSV6bV"
 begin = "1983"
 origin = "Le Havre"
 
-tags = []
+tags = ["conscious-hip-hop", "political-hip-hop", "hip-hop"]
+
+tops = [
+  "Don't Laïk",
+  "Grand Paris",
+  "Alger pleure",
+  "Biopic",
+  "Arabia",
+  "Enfant du destin (David)",
+  "Self-Defense",
+  "Gaza Soccer Beach",
+  "Prose élite",
+  "Ratata",
+]
+
+links = [
+  { to = "kery-james", type = "similar", proximity = 5, note = "Committed, political French rap rooted in identity and banlieue issues." },
+  { to = "youssoupha", type = "similar", proximity = 4, note = "Lyrical, socially conscious French rapper of the same generation." },
+  { to = "keny-arkana", type = "similar", proximity = 4, note = "Militant, anti-system French rap." },
+  { to = "iam", type = "influence", proximity = 4, note = "Pioneers of storytelling, culturally aware French rap." },
+  { to = "roce", type = "similar", proximity = 3, note = "Politically engaged French rap concerned with postcolonial themes." },
+]

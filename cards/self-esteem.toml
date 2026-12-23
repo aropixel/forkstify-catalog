@@ -5,4 +5,25 @@ spotify = "3K9muOlJVKLgH4SIwwZiDe"
 begin = "1986"
 origin = "Rotherham"
 
-tags = ["uk"]
+tags = ["art-pop", "alternative-pop", "electropop", "synth-pop", "uk"]
+
+tops = [
+  "I Do This All the Time",
+  "Prioritise Pleasure",
+  "How Can I Help You",
+  "Moody",
+  "The Best",
+  "Rollout",
+  "Fucking Wizardry",
+  "Girl Crush",
+  "You Forever",
+  "Focus Is Power",
+]
+
+links = [
+  { to = "christine-and-the-queens", type = "similar", proximity = 4, note = "Theatrical, choreographed art pop about gender and self-image." },
+  { to = "robyn", type = "similar", proximity = 4, note = "Emotionally frank, empowering electropop." },
+  { to = "caroline-polachek", type = "similar", proximity = 3, note = "Indie musician who reinvented herself as an art-pop solo artist." },
+  { to = "the-streets", type = "similar", proximity = 3, note = "Talk-sung British confessional lyrics, as on I Do This All the Time." },
+  { to = "kae-tempest", type = "similar", proximity = 3, note = "Blunt British spoken word over electronic backing." },
+]

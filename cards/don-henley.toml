@@ -5,8 +5,25 @@ spotify = "5dbuFbrHa1SJlQhQX9OUJ2"
 begin = "1947"
 origin = "Gilmer"
 
-tags = ["us"]
+tags = ["soft-rock", "pop-rock", "rock", "country-rock", "us"]
 
 links = [
   { to = "eagles", type = "member", note = "member (…–…)" },
+  { to = "jackson-browne", type = "scene", proximity = 4, note = "Southern California singer-songwriter rock from the same circle." },
+  { to = "bruce-hornsby", type = "similar", proximity = 4, note = "Piano-led, reflective late-80s adult rock; co-wrote The End of the Innocence." },
+  { to = "tom-petty", type = "similar", proximity = 3, note = "Classic American radio rock of the same era." },
+  { to = "bob-seger", type = "similar", proximity = 3, note = "Mature, Heartland-tinged American rock songwriting." },
+]
+
+tops = [
+  "The Boys of Summer",
+  "Dirty Laundry",
+  "The End of the Innocence",
+  "All She Wants to Do Is Dance",
+  "The Heart of the Matter",
+  "New York Minute",
+  "Sunset Grill",
+  "The Last Worthless Evening",
+  "Taking You Home",
+  "Sometimes Love Just Ain’t Enough",
 ]

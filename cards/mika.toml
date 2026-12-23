@@ -5,4 +5,25 @@ spotify = "5MmVJVhhYKQ86izuGHzJYA"
 begin = "1983"
 origin = "Beirut"
 
-tags = ["uk"]
+tags = ["pop", "dance-pop", "pop-rock", "chanson-francaise", "uk"]
+
+tops = [
+  "Grace Kelly",
+  "Relax (Take It Easy)",
+  "Love Today",
+  "Big Girl (You Are Beautiful)",
+  "Lollipop",
+  "Happy Ending / Over My Shoulder",
+  "We Are Golden",
+  "Rain",
+  "Elle me dit",
+  "Popular Song",
+]
+
+links = [
+  { to = "queen", type = "influence", proximity = 4, note = "Theatrical falsetto pop; Grace Kelly openly nods to Freddie Mercury." },
+  { to = "elton-john", type = "influence", proximity = 4, note = "Piano-driven, flamboyant 70s pop that shaped his style." },
+  { to = "scissor-sisters", type = "similar", proximity = 4, note = "Campy, glam-tinged 2000s dance-pop of the same moment." },
+  { to = "rufus-wainwright", type = "similar", proximity = 3, note = "Ornate, theatrical piano pop." },
+  { to = "harry-nilsson", type = "influence", proximity = 3, note = "A melodic pop songwriter Mika often names as an influence." },
+]

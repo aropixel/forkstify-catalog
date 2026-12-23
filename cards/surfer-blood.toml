@@ -5,4 +5,25 @@ spotify = "0IlQRCafsMrd0QkTRBU6n0"
 begin = "2009"
 origin = "West Palm Beach"
 
-tags = ["us", "2000s"]
+tags = ["indie-rock", "indie-pop", "noise-pop", "surf-rock", "us", "2000s"]
+
+tops = [
+  "Swim",
+  "Take It Easy",
+  "Floating Vibes",
+  "Demon Dance",
+  "Weird Shapes",
+  "Twin Peaks",
+  "Harmonix",
+  "Miranda",
+  "Anchorage",
+  "I Was Wrong",
+]
+
+links = [
+  { to = "vampire-weekend", type = "similar", proximity = 3, note = "Bright, catchy indie rock that blew up on blogs around 2010." },
+  { to = "wavves", type = "similar", proximity = 4, note = "Beach-themed, fuzzy surf-pop of the same years." },
+  { to = "best-coast", type = "similar", proximity = 3, note = "Sunny, reverb-heavy indie pop of the same wave." },
+  { to = "weezer", type = "influence", proximity = 4, note = "Big, fuzzy power-pop hooks run through Astro Coast." },
+  { to = "real-estate", type = "similar", proximity = 3, note = "Jangly beach-flavoured indie of the same era." },
+]

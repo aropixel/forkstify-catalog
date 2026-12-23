@@ -5,4 +5,25 @@ spotify = "0Q5EUbHvUWlYpSwmKKbUSF"
 begin = "1982"
 origin = "Boulogne-Billancourt"
 
-tags = []
+tags = ["conscious-hip-hop", "political-hip-hop", "hip-hop"]
+
+tops = [
+  "La Rage",
+  "Le missile est lancé (original)",
+  "Victoria",
+  "Cinquième Soleil",
+  "Gens Pressés",
+  "Jeunesse du monde",
+  "Réveillez-vous",
+  "J'sais pas faire autrement",
+  "Ordre mondial",
+  "Je me barre",
+]
+
+links = [
+  { to = "casey", type = "similar", proximity = 4, note = "A hard-hitting, politically committed French rapper with a similar tone." },
+  { to = "kery-james", type = "similar", proximity = 4, note = "Writes conscious, protest-minded French rap." },
+  { to = "iam", type = "scene", proximity = 4, note = "The defining group of Marseille hip hop, Arkana's home scene." },
+  { to = "medine", type = "similar", proximity = 3, note = "Makes militant, socially engaged French rap." },
+  { to = "fonky-family", type = "scene", proximity = 3, note = "A Marseille rap crew that came before her." },
+]

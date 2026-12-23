@@ -5,4 +5,26 @@ spotify = "0Fj0cWPHOpexJCZRdSHioP"
 begin = "1989"
 origin = "Washington, D.C."
 
-tags = ["us", "80s"]
+tags = ["post-hardcore", "alternative-rock", "indie-rock", "us", "80s"]
+
+tops = [
+  "Savory",
+  "Motorist",
+  "FF=66",
+  "Cooling Card",
+  "Absenter",
+  "Static",
+  "Jackpot Plus!",
+  "Mirrorful",
+  "Tongues",
+  "Chicago Piano",
+]
+
+links = [
+  { to = "shudder-to-think", type = "scene", proximity = 4, note = "DC Dischord band from the same years that also moved to a major label." },
+  { to = "fugazi", type = "scene", proximity = 4, note = "Defining band of the DC post-hardcore scene Jawbox came from." },
+  { to = "quicksand", type = "similar", proximity = 4, note = "Angular, melodic post-hardcore from the early 90s." },
+  { to = "jawbreaker", type = "similar", proximity = 3, note = "Melodic 90s post-hardcore; the two bands released a split single." },
+  { to = "girls-against-boys", type = "scene", proximity = 3, note = "Noisy post-hardcore band from the DC scene." },
+  { to = "hum", type = "similar", proximity = 3, note = "Dense, textured 90s alternative rock." },
+]

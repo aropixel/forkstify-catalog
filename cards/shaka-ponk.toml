@@ -6,4 +6,25 @@ begin = "2004"
 end = "2024"
 origin = "Paris"
 
-tags = ["fr", "2000s"]
+tags = ["alternative-rock", "nu-metal", "rap-rock", "electronic-rock", "fr", "2000s"]
+
+tops = [
+  "I’m Picky",
+  "My Name Is Stain",
+  "Let’s Bang",
+  "Sex Ball",
+  "Palabra mi amor",
+  "How We Kill Stars",
+  "Wanna Get Free",
+  "Smell Like Teen Spirit",
+  "13000 heures",
+  "Tout le monde danse",
+]
+
+links = [
+  { to = "skip-the-use", type = "scene", proximity = 4, note = "French rock bands of the same era, both high-energy and dance-tinged, sung in English." },
+  { to = "mass-hysteria", type = "scene", proximity = 3, note = "French alternative metal with the same heavy, groove-driven crossover sound." },
+  { to = "rage-against-the-machine", type = "influence", proximity = 3, note = "Their rap-rock fusion of funk grooves and heavy riffs shaped Shaka Ponk's sound." },
+  { to = "red-hot-chili-peppers", type = "influence", proximity = 3, note = "Funk-rock bounce and slap-bass energy that Shaka Ponk borrow from." },
+  { to = "gorillaz", type = "similar", proximity = 3, note = "Both mix genres and front the band with a virtual animated character." },
+]

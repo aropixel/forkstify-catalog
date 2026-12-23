@@ -5,4 +5,26 @@ spotify = "0kyQwKHCZnKE7kTXkxXjrB"
 begin = "1985"
 origin = "Caracas"
 
-tags = ["ve", "80s"]
+tags = ["ska", "ska-punk", "latin-rock", "third-wave-ska", "ve", "80s"]
+
+tops = [
+  "Valle de balas",
+  "Allá cayó",
+  "Tiembla",
+  "Skándalo",
+  "Políticos paralíticos",
+  "Canto popular de la vida y muerte",
+  "La danza de los esqueletos",
+  "Combate",
+  "Tetero de petróleo",
+  "Rosas azules",
+]
+
+links = [
+  { to = "los-fabulosos-cadillacs", type = "similar", proximity = 5, note = "Pioneers of Latin American ska mixed with Caribbean rhythms and social commentary." },
+  { to = "maldita-vecindad-y-los-hijos-del-quinto-patio", type = "similar", proximity = 4, note = "Latin rock-ska blending with local folk styles, from the same era." },
+  { to = "panteon-rococo", type = "similar", proximity = 4, note = "Political Latin ska with horns." },
+  { to = "the-specials", type = "influence", proximity = 4, note = "2 Tone ska was a founding influence." },
+  { to = "todos-tus-muertos", type = "similar", proximity = 3, note = "Politically charged Latin punk-ska-reggae." },
+  { to = "los-amigos-invisibles", type = "scene", proximity = 3, note = "Fellow mainstays of the Caracas rock scene from the 1990s on." },
+]

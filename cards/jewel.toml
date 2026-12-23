@@ -5,4 +5,26 @@ spotify = "6FbDoZnMBTdhhhLuJBOOqP"
 begin = "1974"
 origin = "Payson"
 
-tags = ["us"]
+tags = ["folk-pop", "singer-songwriter", "pop-rock", "country-pop", "us"]
+
+tops = [
+  "Who Will Save Your Soul",
+  "You Were Meant for Me",
+  "Foolish Games",
+  "Hands",
+  "Intuition",
+  "Standing Still",
+  "Down So Long",
+  "Stand",
+  "Again and Again",
+  "Pieces of You",
+]
+
+links = [
+  { to = "sarah-mclachlan", type = "similar", proximity = 4, note = "A fellow 1990s confessional singer-songwriter and Lilith Fair headliner." },
+  { to = "lisa-loeb", type = "similar", proximity = 4, note = "Gentle acoustic folk-pop that hit the charts in the same mid-90s wave." },
+  { to = "paula-cole", type = "similar", proximity = 4, note = "Intimate late-90s female singer-songwriter pop with radio hits." },
+  { to = "shawn-colvin", type = "similar", proximity = 3, note = "Acoustic folk-pop storytelling from the same era." },
+  { to = "alanis-morissette", type = "scene", proximity = 3, note = "Both led the mid-90s boom of female singer-songwriters." },
+  { to = "sheryl-crow", type = "similar", proximity = 3, note = "Roots-leaning 90s pop rock that later drifted toward country." },
+]

@@ -6,4 +6,26 @@ begin = "1928"
 end = "2020"
 origin = "Roma"
 
-tags = ["it"]
+tags = ["cinematic-classical", "orchestral", "contemporary-classical", "easy-listening", "it"]
+
+tops = [
+  "Il buono, il brutto, il cattivo",
+  "Once Upon a Time in the West",
+  "Gabriel’s Oboe",
+  "Chi mai",
+  "Per un pugno di dollari",
+  "Deborah’s Theme",
+  "Cinema Paradiso",
+  "Here's to You",
+  "Giù la testa",
+  "Per qualche dollaro in più",
+]
+
+links = [
+  { to = "bruno-nicolai", type = "scene", proximity = 5, note = "Longtime conductor and collaborator who wrote Italian film scores in a very close style." },
+  { to = "nino-rota", type = "scene", proximity = 4, note = "The other great Italian film composer of the same era." },
+  { to = "piero-umiliani", type = "scene", proximity = 4, note = "Italian film and library composer of the 1960s–70s." },
+  { to = "riz-ortolani", type = "scene", proximity = 4, note = "Italian film composer of the same period, including westerns and gialli." },
+  { to = "stelvio-cipriani", type = "scene", proximity = 3, note = "Italian 1970s film composer working in the same genres." },
+  { to = "john-barry", type = "similar", proximity = 3, note = "Wrote iconic, melody-driven film themes in the same decades." },
+]

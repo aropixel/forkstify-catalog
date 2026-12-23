@@ -5,4 +5,26 @@ spotify = "0du5cEVh5yTK9QJze8zA0C"
 begin = "1985"
 origin = "Honolulu"
 
-tags = ["us"]
+tags = ["pop", "contemporary-r-and-b", "funk", "pop-soul", "us"]
+
+tops = [
+  "Just the Way You Are",
+  "Grenade",
+  "Locked Out of Heaven",
+  "When I Was Your Man",
+  "Uptown Funk",
+  "The Lazy Song",
+  "24K Magic",
+  "That's What I Like",
+  "Treasure",
+  "Die With a Smile",
+]
+
+links = [
+  { to = "michael-jackson", type = "influence", proximity = 4, note = "Core influence on his retro pop-funk showmanship." },
+  { to = "prince", type = "influence", proximity = 4, note = "Funk-pop and Minneapolis-sound influence." },
+  { to = "mark-ronson", type = "similar", proximity = 4, note = "Retro funk-pop producer behind Uptown Funk." },
+  { to = "justin-timberlake", type = "similar", proximity = 4, note = "Polished pop with R&B and funk grooves." },
+  { to = "charlie-puth", type = "similar", proximity = 3, note = "Mainstream pop singer-songwriter with soul leanings." },
+  { to = "the-weeknd", type = "similar", proximity = 3, note = "Chart R&B-pop with retro 80s touches." },
+]

@@ -5,4 +5,27 @@ spotify = "0YrtvWJMgSdVrk3SfNjTbx"
 begin = "1997"
 origin = "Bellingham"
 
-tags = ["us", "90s"]
+tags = ["indie-rock", "indie-pop", "alternative-rock", "emo", "us", "90s"]
+
+tops = [
+  "I Will Follow You Into the Dark",
+  "Soul Meets Body",
+  "Transatlanticism",
+  "The Sound of Settling",
+  "I Will Possess Your Heart",
+  "Title and Registration",
+  "The New Year",
+  "A Movie Script Ending",
+  "Crooked Teeth",
+  "What Sarah Said",
+]
+
+links = [
+  { to = "the-shins", type = "similar", proximity = 4, note = "Melodic, wistful 2000s indie rock with the same crossover appeal." },
+  { to = "modest-mouse", type = "scene", proximity = 4, note = "Pacific Northwest indie peers who also moved to a major label." },
+  { to = "built-to-spill", type = "influence", proximity = 4, note = "Northwest indie guitar rock that shaped DCB's early sound." },
+  { to = "bright-eyes", type = "similar", proximity = 4, note = "Confessional 2000s indie songwriting with a close audience." },
+  { to = "rilo-kiley", type = "similar", proximity = 4, note = "Literate 2000s indie pop and rock, often toured and paired with DCB." },
+  { to = "nada-surf", type = "similar", proximity = 3, note = "Earnest, melodic indie rock of the same era." },
+  { to = "pedro-the-lion", type = "scene", proximity = 3, note = "Introspective Seattle-area indie rock from the same scene." },
+]

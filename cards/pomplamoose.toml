@@ -5,4 +5,21 @@ spotify = "5dHfLBNU8zoypgKefzEB1c"
 begin = "2008"
 origin = "Corte Madera"
 
-tags = ["us", "2000s"]
+tags = ["indie-pop", "jazz-pop", "funk", "us", "2000s"]
+
+tops = [
+  "Mister Sandman",
+  "Single Ladies",
+  "Telephone",
+  "Le Commun Des Mortels",
+  "Jungle Animal",
+  "Pharrell Mashup",
+  "Gotye Call Me Maybe Mashup",
+  "Beat It",
+]
+
+links = [
+  { to = "postmodern-jukebox", type = "similar", proximity = 4, note = "YouTube cover project rearranging pop hits in retro styles." },
+  { to = "walk-off-the-earth", type = "similar", proximity = 4, note = "Band that became famous for inventive YouTube cover videos." },
+  { to = "vulfpeck", type = "similar", proximity = 3, note = "Internet-era funk with a DIY, video-first approach." },
+]

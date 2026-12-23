@@ -5,4 +5,25 @@ spotify = "3L4wiBOSDLkJ18OISXZDA8"
 begin = "1993"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "fr"]
+
+tops = [
+  "Voilà",
+  "Le jour se lève",
+  "Saute",
+  "l’homme et l’oiseau",
+  "Bravo",
+  "La Pieva (Chez moi)",
+  "Pas grandir",
+  "Marianne",
+  "Exister",
+  "Je sers",
+]
+
+links = [
+  { to = "edith-piaf", type = "influence", proximity = 4, note = "Her dramatic, réaliste delivery on Voilà was widely compared to Piaf's." },
+  { to = "barbara", type = "influence", proximity = 4, note = "She claims this author-singer's intimate chanson as a model." },
+  { to = "zaz", type = "similar", proximity = 3, note = "Modern French singing rooted in classic chanson." },
+  { to = "juliette-armanet", type = "scene", proximity = 3, note = "Part of the same 2020s new French chanson scene." },
+  { to = "pomme", type = "scene", proximity = 3, note = "A contemporary French singer-songwriter of the same generation." },
+]

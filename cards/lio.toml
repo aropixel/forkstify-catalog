@@ -5,4 +5,26 @@ spotify = "48sZWxnqspohWtxJNg7OsI"
 begin = "1962"
 origin = "Mangualde"
 
-tags = ["be"]
+tags = ["new-wave", "synth-pop", "chanson-francaise", "pop", "be"]
+
+tops = [
+  "Le Banana Split",
+  "Amoureux solitaires",
+  "Sage comme une image",
+  "Amicalement vôtre",
+  "Mona Lisa",
+  "Les brunes comptent pas pour des prunes",
+  "Fallait pas commencer",
+  "Zip A Doo Wah",
+  "Tétèoù ?",
+  "Je casse tout ce que je touche",
+]
+
+links = [
+  { to = "elli-et-jacno", type = "similar", proximity = 4, note = "French new wave pop of the same era; Lio's hit \"Amoureux solitaires\" was written by Jacno." },
+  { to = "telex", type = "scene", proximity = 4, note = "Belgian synth-pop pioneers whose members Marc Moulin and Dan Lacksman produced her early records." },
+  { to = "lizzy-mercier-descloux", type = "similar", proximity = 3, note = "Francophone new wave singer from the ZE Records orbit." },
+  { to = "sparks", type = "influence", proximity = 3, note = "The Mael brothers wrote English lyrics for her and shared her arch, playful pop." },
+  { to = "vanessa-paradis", type = "similar", proximity = 3, note = "French girl-pop with a knowing yé-yé lineage." },
+  { to = "mikado", type = "scene", proximity = 3, note = "Light, ironic French synth-pop of the early 1980s." },
+]

@@ -5,4 +5,26 @@ spotify = "1SupJlEpv7RS2tPNRaHViT"
 begin = "1980"
 origin = "Boston"
 
-tags = ["pr"]
+tags = ["reggaeton", "latin-pop", "trap-latino", "pr"]
+
+tops = [
+  "El perdón",
+  "Hasta el amanecer",
+  "X",
+  "Travesuras",
+  "Si tú la ves",
+  "Te busco",
+  "Live It Up (The Official Song of 2018 FIFA World Cup Russia)",
+  "Te robaré",
+  "Fan de tus fotos",
+  "Muévelo",
+]
+
+links = [
+  { to = "j-balvin", type = "similar", proximity = 5, note = "Melodic, romantic reggaeton from the same Medellín-centered mid-2010s boom; they collaborated on \"X\"." },
+  { to = "ozuna", type = "similar", proximity = 4, note = "Smooth, romantic Puerto Rican reggaeton of the same era, and a frequent collaborator." },
+  { to = "maluma", type = "similar", proximity = 4, note = "Colombian pop-reggaeton star in the same romantic crossover vein." },
+  { to = "arcangel", type = "scene", proximity = 4, note = "Puerto Rican reggaeton veteran from the same underground-to-mainstream generation." },
+  { to = "wisin-and-yandel", type = "scene", proximity = 4, note = "Defining duo of the 2000s Puerto Rican reggaeton scene where Nicky Jam started out." },
+  { to = "farruko", type = "similar", proximity = 3, note = "Puerto Rican reggaeton and Latin trap of the same period." },
+]

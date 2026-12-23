@@ -5,4 +5,26 @@ spotify = "5FKchcZpQOkqFvXBj1aCvb"
 begin = "1986"
 origin = "Kelowna"
 
-tags = ["ca"]
+tags = ["brostep", "dubstep", "riddim-dubstep", "drum-and-bass", "ca"]
+
+tops = [
+  "X Rated",
+  "Throwin’ Elbows",
+  "Shadowflame",
+  "Robo Kitty",
+  "Bring the Madness",
+  "Night Shine",
+  "Rumble",
+  "Codename X",
+  "Sleepless",
+  "Swagga",
+]
+
+links = [
+  { to = "datsik", type = "scene", proximity = 5, note = "Datsik is a fellow Kelowna heavy-dubstep producer who collaborated often with Excision." },
+  { to = "downlink", type = "scene", proximity = 4, note = "A Canadian heavy-bass producer and frequent collaborator." },
+  { to = "zomboy", type = "similar", proximity = 4, note = "Aggressive, festival-ready brostep." },
+  { to = "virtual-riot", type = "similar", proximity = 4, note = "Heavy, sound-design-driven bass music." },
+  { to = "subtronics", type = "similar", proximity = 4, note = "A leading figure of the next generation of heavy riddim and brostep." },
+  { to = "skrillex", type = "similar", proximity = 3, note = "Brought brostep to the mainstream in the same era." },
+]

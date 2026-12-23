@@ -5,4 +5,26 @@ spotify = "2NGRETzxjeN4b9o3OGY6Yn"
 begin = "1948"
 origin = "Muğla"
 
-tags = ["tr"]
+tags = ["anatolian-rock", "turkish-folk", "ozgun-muzik", "psychedelic-rock", "tr"]
+
+tops = [
+  "İnce İnce",
+  "Yuh Yuh",
+  "Gesi Bağları",
+  "Nasırlı Eller",
+  "Yaz Gazeteci Yaz",
+  "İnce Memed",
+  "Adaletin Bu Mu Dünya",
+  "Dostum Dostum",
+  "Mapushanelere Güneş Doğmuyor",
+  "Ayağında Kundura",
+]
+
+links = [
+  { to = "cem-karaca", type = "scene", proximity = 5, note = "A fellow politically engaged leader of the 1970s Turkish Anatolian rock scene." },
+  { to = "erkin-koray", type = "scene", proximity = 4, note = "Turkish psychedelic and Anatolian rock pioneer from the same era." },
+  { to = "mogollar", type = "scene", proximity = 4, note = "Fused Anatolian folk with rock during the same 1970s scene." },
+  { to = "baris-manco", type = "scene", proximity = 4, note = "A major figure of Anatolian rock in the same period." },
+  { to = "ruhi-su", type = "influence", proximity = 4, note = "Leftist folk singer and saz player whose protest folk tradition she carried on." },
+  { to = "fikret-kizilok", type = "similar", proximity = 3, note = "Another protest-minded Turkish folk-rock singer-songwriter." },
+]

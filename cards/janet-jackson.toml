@@ -5,8 +5,27 @@ spotify = "4qwGe91Bz9K2T8jXTZ815W"
 begin = "1966"
 origin = "Gary"
 
-tags = ["us"]
+tags = ["contemporary-r-and-b", "dance-pop", "new-jack-swing", "pop", "us"]
 
 links = [
   { to = "michael-jackson", type = "family" },
+  { to = "paula-abdul", type = "similar", proximity = 4, note = "Late-80s dance-pop built around big choreography; Abdul was once Janet's choreographer." },
+  { to = "bobby-brown", type = "similar", proximity = 4, note = "New jack swing hits from the same era." },
+  { to = "aaliyah", type = "influence", proximity = 4, note = "Her smooth, beat-driven R&B grew out of Janet's style." },
+  { to = "madonna", type = "similar", proximity = 3, note = "Rival female dance-pop superstar of the 80s and 90s." },
+  { to = "whitney-houston", type = "similar", proximity = 3, note = "Leading female R&B and pop star of the same years." },
+  { to = "ciara", type = "influence", proximity = 3, note = "Later R&B and dance artist with a clear debt to Janet's music and dancing." },
+]
+
+tops = [
+  "That’s the Way Love Goes",
+  "Rhythm Nation",
+  "Nasty",
+  "Together Again",
+  "Miss You Much",
+  "Control",
+  "What Have You Done for Me Lately",
+  "Again",
+  "Escapade",
+  "Got ’til It’s Gone",
 ]

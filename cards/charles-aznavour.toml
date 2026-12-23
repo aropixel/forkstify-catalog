@@ -6,4 +6,26 @@ begin = "1924"
 end = "2018"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "chanson-a-texte", "ballad", "fr"]
+
+tops = [
+  "La Bohème",
+  "Hier encore",
+  "La mamma",
+  "Emmenez‐moi",
+  "Je m’voyais déjà",
+  "Comme ils disent",
+  "Les Comédiens",
+  "Que c’est triste Venise",
+  "For me… formidable",
+  "She",
+]
+
+links = [
+  { to = "jacques-brel", type = "similar", proximity = 5, note = "Fellow giant of dramatic, theatrical French chanson in the 1950s–60s." },
+  { to = "gilbert-becaud", type = "scene", proximity = 5, note = "Parisian music-hall star of the same era, and a friend and rival." },
+  { to = "edith-piaf", type = "influence", proximity = 4, note = "Took him on tour, sang his songs and helped launch his career." },
+  { to = "charles-trenet", type = "influence", proximity = 4, note = "The singer-songwriter model for the generation of French chanson that came after him." },
+  { to = "leo-ferre", type = "scene", proximity = 3, note = "Postwar Paris chanson writer-singer of the same generation." },
+  { to = "georges-brassens", type = "scene", proximity = 3, note = "Another pillar of 1950s–60s French chanson à texte." },
+]

@@ -6,4 +6,26 @@ begin = "1996"
 end = "2003"
 origin = "Cleveland"
 
-tags = ["us", "90s"]
+tags = ["slowcore", "alternative-country", "indie-folk", "singer-songwriter", "us", "90s"]
+
+tops = [
+  "Farewell Transmission",
+  "Hold On Magnolia",
+  "Didn’t It Rain",
+  "Blue Chicago Moon",
+  "Lioness",
+  "John Henry Split My Heart",
+  "Just Be Simple",
+  "Being in Love",
+  "The Black Crow",
+  "Ring the Bell",
+]
+
+links = [
+  { to = "smog", type = "similar", proximity = 4, note = "Spare, sad songwriting from the 90s Drag City/Secretly Canadian circle." },
+  { to = "bonnie-prince-billy", type = "similar", proximity = 4, note = "Stark, haunted Americana from the same indie-folk era." },
+  { to = "low", type = "similar", proximity = 4, note = "Slow, minimal, devotional slowcore." },
+  { to = "neil-young", type = "influence", proximity = 4, note = "Crazy Horse-style rock clearly shaped the Magnolia Electric Co. sound." },
+  { to = "red-house-painters", type = "similar", proximity = 3, note = "Long, melancholy slowcore ballads." },
+  { to = "my-morning-jacket", type = "scene", proximity = 3, note = "Shared a split EP and a reverb-heavy American indie sound." },
+]

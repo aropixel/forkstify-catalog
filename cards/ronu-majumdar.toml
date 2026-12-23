@@ -4,4 +4,22 @@ mbid = "ade7c988-0cbf-4d78-9472-76d001086195"
 spotify = "2BtkOvKNQUqyBvK5pnSx3P"
 begin = "1963"
 
-tags = ["in"]
+tags = ["hindustani-classical", "world-fusion", "new-age", "in"]
+
+tops = [
+  "Hollow Bamboo",
+  "Raga Miyan Ki Malhar: Alap & Jor",
+  "Rag Jog : Alap-Jor",
+  "Raga:Yaman (Aalap, Jor & Jhala)",
+  "Remembering Kabir (Raga Khamaj)",
+  "Raga Rageshree - Alap, Jod & Jhala",
+  "Vaishnav Jan To",
+  "Himalayan Foothills",
+]
+
+links = [
+  { to = "hariprasad-chaurasia", type = "similar", proximity = 5, note = "The leading Hindustani bansuri master of the same tradition." },
+  { to = "rakesh-chaurasia", type = "similar", proximity = 4, note = "Bansuri player of the next generation who works in both classical and fusion." },
+  { to = "pannalal-ghosh", type = "influence", proximity = 4, note = "Pioneer who brought the bansuri into Hindustani classical concert music." },
+  { to = "vishwa-mohan-bhatt", type = "scene", proximity = 3, note = "Hindustani instrumentalist who also crossed over into Western collaborations." },
+]

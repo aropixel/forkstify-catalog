@@ -6,4 +6,22 @@ begin = "1925"
 end = "2000"
 origin = "Portland"
 
-tags = ["us"]
+tags = ["folk", "old-time", "contemporary-folk", "us"]
+
+tops = [
+  "Portland Town",
+  "Roll on Buddy",
+  "The Rock",
+  "Plains of the Buffalo",
+  "Movin’ On",
+  "Ramblin’ Boy",
+  "Cigarettes & Whiskey",
+  "San Francisco Bay Blues",
+]
+
+links = [
+  { to = "woody-guthrie", type = "influence", proximity = 4, note = "Shaped Adams's rambling, talking-folk style and repertoire." },
+  { to = "donovan", type = "influence", proximity = 4, note = "Donovan was influenced by and befriended the banjo player, writing \"Epistle to Derroll\" for him." },
+  { to = "cisco-houston", type = "similar", proximity = 3, note = "Guthrie-circle American folk singer with a similar repertoire." },
+  { to = "pete-seeger", type = "similar", proximity = 3, note = "Banjo-led American folk revival." },
+]

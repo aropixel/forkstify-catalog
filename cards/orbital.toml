@@ -5,4 +5,26 @@ spotify = "3csPCeXsj2wezyvkRFzvmV"
 begin = "1989"
 origin = "Sevenoaks"
 
-tags = ["uk", "80s"]
+tags = ["techno", "electronic", "idm", "ambient-techno", "uk", "80s"]
+
+tops = [
+  "Chime",
+  "Halcyon + On + On",
+  "Belfast",
+  "The Box",
+  "Satan",
+  "Style",
+  "Impact (The Earth Is Burning)",
+  "Lush 3‒1",
+  "The Girl With the Sun in Her Head",
+  "One Perfect Sunrise",
+]
+
+links = [
+  { to = "underworld", type = "similar", proximity = 5, note = "Melodic, festival-sized British techno from the same 90s generation." },
+  { to = "leftfield", type = "similar", proximity = 5, note = "Pioneers of British progressive house and live electronic shows." },
+  { to = "the-future-sound-of-london", type = "similar", proximity = 4, note = "Atmospheric, cinematic UK electronica from the early-90s rave aftermath." },
+  { to = "the-orb", type = "scene", proximity = 4, note = "Leaders of the same early-90s UK ambient-techno movement." },
+  { to = "the-chemical-brothers", type = "similar", proximity = 4, note = "British electronic duo that brought rave sounds to big stages." },
+  { to = "kraftwerk", type = "influence", proximity = 4, note = "Kraftwerk's melodic machine music is at the root of Orbital's sound." },
+]

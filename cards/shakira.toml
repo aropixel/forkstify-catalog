@@ -5,4 +5,27 @@ spotify = "0EmeFodog0BfCgMzAIvKQp"
 begin = "1977"
 origin = "Barranquilla"
 
-tags = ["co"]
+tags = ["latin-pop", "pop-rock", "dance-pop", "reggaeton", "co"]
+
+tops = [
+  "Hips Don't Lie",
+  "Whenever, Wherever",
+  "La tortura",
+  "Ojos así",
+  "She Wolf",
+  "Underneath Your Clothes",
+  "Chantaje",
+  "La bicicleta",
+  "Loca",
+  "TQG",
+]
+
+links = [
+  { to = "thalia", type = "similar", proximity = 4, note = "Fellow Latin pop superstar who also crossed over to English-language pop." },
+  { to = "jennifer-lopez", type = "similar", proximity = 4, note = "Latin-rooted dance-pop star with bilingual crossover hits." },
+  { to = "gloria-estefan", type = "influence", proximity = 3, note = "Opened the way for Latin pop crossover in the English-language market." },
+  { to = "karol-g", type = "similar", proximity = 4, note = "Colombian Latin pop and urbano star; the two recorded the hit TQG together." },
+  { to = "juanes", type = "scene", proximity = 3, note = "Colombian pop-rock star from the same wave of Latin music going global." },
+  { to = "carlos-vives", type = "scene", proximity = 3, note = "Colombian artist who blends Caribbean coastal folk with pop; partner on La bicicleta." },
+  { to = "alanis-morissette", type = "influence", proximity = 3, note = "Her raw pop-rock shaped Shakira's late-90s rock-leaning albums." },
+]

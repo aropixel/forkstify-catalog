@@ -6,4 +6,25 @@ begin = "1943"
 end = "2011"
 origin = "Glasgow"
 
-tags = ["uk"]
+tags = ["folk", "contemporary-folk", "british-folk-rock", "singer-songwriter", "uk"]
+
+tops = [
+  "Needle of Death",
+  "Blackwaterside",
+  "Angie",
+  "Strolling Down the Highway",
+  "Running, Running From Home",
+  "It Don’t Bother Me",
+  "Jack Orion",
+  "Rosemary Lane",
+  "Poison",
+  "The Black Swan",
+]
+
+links = [
+  { to = "davy-graham", type = "influence", proximity = 5, note = "The guitarist whose 'Angie' and open-tuning style Jansch built on." },
+  { to = "martin-carthy", type = "scene", proximity = 4, note = "Leading guitarist of the 1960s British folk revival on the London club circuit." },
+  { to = "roy-harper", type = "scene", proximity = 4, note = "A fellow Soho folk-club singer-songwriter of the 1960s." },
+  { to = "nick-drake", type = "influence", proximity = 4, note = "His fingerpicked folk owes a lot to Jansch." },
+  { to = "richard-thompson", type = "similar", proximity = 3, note = "A British folk-rock guitarist rooted in traditional song." },
+]

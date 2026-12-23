@@ -5,4 +5,23 @@ spotify = "1eoyu9uAivE7Jwak40J1MW"
 begin = "1999"
 origin = "Orsay"
 
-tags = ["fr"]
+tags = ["dance-pop", "electropop", "pop", "fr"]
+
+tops = [
+  "Roi",
+  "Je danse encore",
+  "Fais beleck",
+  "Jaloux",
+  "Il ou Elle",
+  "Tom",
+  "Monarchie absolue",
+  "Flash",
+  "Iconic",
+]
+
+links = [
+  { to = "conchita-wurst", type = "similar", proximity = 3, note = "Flamboyant, gender-fluid Eurovision pop icon whom Hassani openly admires." },
+  { to = "eddy-de-pretto", type = "scene", proximity = 3, note = "Openly queer French pop voice of the same late-2010s generation." },
+  { to = "hoshi", type = "scene", proximity = 3, note = "Young French pop singer of the same era with outspoken queer themes." },
+  { to = "lady-gaga", type = "influence", proximity = 3, note = "Theatrical, camp dance-pop that shaped his look and sound." },
+]

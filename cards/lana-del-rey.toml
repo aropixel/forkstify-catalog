@@ -5,4 +5,26 @@ spotify = "00FQb4jTyendYWaN8pK0wa"
 begin = "1985"
 origin = "Manhattan"
 
-tags = ["us"]
+tags = ["baroque-pop", "dream-pop", "art-pop", "alternative-pop", "us"]
+
+tops = [
+  "Video Games",
+  "Summertime Sadness",
+  "Born to Die",
+  "Young & Beautiful",
+  "Blue Jeans",
+  "West Coast",
+  "Ride",
+  "Brooklyn Baby",
+  "Norman fucking Rockwell",
+  "A&W",
+]
+
+links = [
+  { to = "ethel-cain", type = "similar", proximity = 4, note = "Slow, cinematic Americana-tinged pop full of dark Southern Gothic imagery." },
+  { to = "weyes-blood", type = "similar", proximity = 4, note = "Lush, '70s-style soft-rock balladry with melancholy, nostalgic songwriting." },
+  { to = "mazzy-star", type = "influence", proximity = 4, note = "Hazy, languid dream pop that shaped her drowsy vocal style." },
+  { to = "julee-cruise", type = "similar", proximity = 3, note = "Ethereal, Lynchian torch-song dream pop." },
+  { to = "nancy-sinatra", type = "influence", proximity = 3, note = "'60s pop glamour and noir mood she often draws on." },
+  { to = "lorde", type = "similar", proximity = 3, note = "Moody, introspective alt-pop, also produced with Jack Antonoff." },
+]

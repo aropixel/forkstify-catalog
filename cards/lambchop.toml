@@ -5,4 +5,26 @@ spotify = "2Lhs0asnFQiLuntn3s8p78"
 begin = "1986"
 origin = "Nashville"
 
-tags = ["us", "80s"]
+tags = ["alternative-country", "chamber-pop", "americana", "slowcore", "us", "80s"]
+
+tops = [
+  "Up with People",
+  "Your Fucking Sunny Day",
+  "The Man Who Loved Beer",
+  "Is a Woman",
+  "The Daily Growl",
+  "Give Me Your Love (Love Song)",
+  "The Hustle",
+  "Theöne",
+  "My Blue Wave",
+  "Grumpus",
+]
+
+links = [
+  { to = "silver-jews", type = "similar", proximity = 4, note = "Wry, literate, country-tinged indie from Nashville circles." },
+  { to = "vic-chesnutt", type = "similar", proximity = 4, note = "Kindred Southern songwriter who made a record with Lambchop backing him." },
+  { to = "tindersticks", type = "similar", proximity = 4, note = "Lush, orchestral, crooned melancholy." },
+  { to = "bonnie-prince-billy", type = "similar", proximity = 4, note = "Hushed, idiosyncratic alt-country." },
+  { to = "calexico", type = "similar", proximity = 3, note = "Expansive Americana with a large band." },
+  { to = "smog", type = "similar", proximity = 3, note = "Deadpan baritone storytelling." },
+]

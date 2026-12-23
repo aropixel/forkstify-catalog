@@ -5,8 +5,26 @@ spotify = "2BGRfQgtzikz1pzAD0kaEn"
 begin = "1954"
 origin = "Paddington"
 
-tags = ["uk"]
+tags = ["new-wave", "pub-rock", "power-pop", "singer-songwriter", "uk"]
 
 links = [
   { to = "diana-krall", type = "family" },
+  { to = "graham-parker", type = "similar", proximity = 5, note = "Angry, literate British pub-rock songwriter of the same 1977 wave." },
+  { to = "joe-jackson", type = "similar", proximity = 4, note = "Sharp British new wave songwriter who also moved through many styles." },
+  { to = "squeeze", type = "similar", proximity = 4, note = "Witty, melodic British new wave pop; Costello produced their album East Side Story." },
+  { to = "ian-dury-and-the-blockheads", type = "scene", proximity = 3, note = "Stiff Records stablemates from the London pub-rock and new wave scene." },
+  { to = "bob-dylan", type = "influence", proximity = 3, note = "A major model for Costello's wordy, biting songwriting." },
+]
+
+tops = [
+  "Alison",
+  "Watching the Detectives",
+  "Pump It Up",
+  "Oliver’s Army",
+  "(I Don’t Want to Go to) Chelsea",
+  "Radio Radio",
+  "Everyday I Write the Book",
+  "Veronica",
+  "ShipBuilding",
+  "Accidents Will Happen",
 ]

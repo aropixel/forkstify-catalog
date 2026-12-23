@@ -5,4 +5,27 @@ spotify = "6i6WlGzQtXtz7GcC5H5st5"
 begin = "1972"
 origin = "Stockport"
 
-tags = ["uk", "70s"]
+tags = ["art-rock", "soft-rock", "pop-rock", "art-pop", "uk", "70s"]
+
+tops = [
+  "I’m Not in Love",
+  "Dreadlock Holiday",
+  "Rubber Bullets",
+  "The Things We Do for Love",
+  "The Wall Street Shuffle",
+  "I'm Mandy Fly Me",
+  "Art for Arts Sake",
+  "Donna",
+  "Life Is a Minestrone",
+  "Good Morning Judge",
+]
+
+links = [
+  { to = "supertramp", type = "similar", proximity = 4, note = "Clever, studio-polished 70s British pop-rock with art-rock ambitions." },
+  { to = "electric-light-orchestra", type = "similar", proximity = 4, note = "Northern English studio wizards blending Beatlesque pop with grand production." },
+  { to = "sparks", type = "similar", proximity = 4, note = "Witty, pastiche-heavy art pop full of ironic lyrics." },
+  { to = "queen", type = "similar", proximity = 3, note = "Mid-70s British art pop with elaborate multi-tracked vocals." },
+  { to = "the-alan-parsons-project", type = "similar", proximity = 3, note = "Sophisticated, studio-built 70s British soft and art rock." },
+  { to = "steely-dan", type = "similar", proximity = 3, note = "Wry lyrics and meticulous studio craft in the same era." },
+  { to = "the-beatles", type = "influence", proximity = 4, note = "Their eclectic, melodic songcraft is 10cc's main blueprint." },
+]

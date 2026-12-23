@@ -5,8 +5,27 @@ spotify = "1vrCjYU0zXNXvLobueUTvQ"
 begin = "2007"
 origin = "Bordeaux"
 
-tags = ["fr", "2000s"]
+tags = ["stoner-rock", "heavy-psych", "psychedelic-rock", "doom-metal", "fr", "2000s"]
 
 links = [
   { to = "julien-pras", type = "member", note = "member (…–…)" },
+  { to = "elder", type = "similar", proximity = 4, note = "Melodic, spacey, riff-heavy stoner psych." },
+  { to = "colour-haze", type = "similar", proximity = 4, note = "European heavy psych with long fuzzy jams and gentle vocals." },
+  { to = "sleep", type = "influence", proximity = 4, note = "Slow, heavy fuzz riffs at the root of their sound." },
+  { to = "year-of-no-light", type = "scene", proximity = 4, note = "Bordeaux heavy band they released a split EP with." },
+  { to = "dead-meadow", type = "similar", proximity = 4, note = "Dreamy high vocals over heavy psychedelic fuzz." },
+  { to = "all-them-witches", type = "similar", proximity = 3, note = "Modern psych-heavy rock from the same festival circuit." },
+]
+
+tops = [
+  "Strong Reflection",
+  "Curse",
+  "Way to Rome",
+  "Hovering Satellites",
+  "Seen a Ghost",
+  "Apex III",
+  "Join the Race",
+  "Maps of Inferno",
+  "The Light Beyond",
+  "Collector",
 ]

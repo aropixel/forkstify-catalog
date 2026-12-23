@@ -5,4 +5,22 @@ spotify = "3CJBgqTSc09NYMKs7qCPwR"
 begin = "1982"
 origin = "Praha"
 
-tags = ["cz", "80s"]
+tags = ["punk-rock", "punk", "cz", "80s"]
+
+tops = [
+  "Cigára",
+  "Známka punku",
+  "Hrom do police",
+  "Kozy",
+  "Prasátko",
+  "Jednou jsme to posrali",
+  "Domovnice",
+  "Lokotraktor",
+]
+
+links = [
+  { to = "tri-sestry", type = "scene", proximity = 5, note = "Fellow pillars of Czech pub-punk, with the same humorous, beer-soaked style." },
+  { to = "plexis", type = "scene", proximity = 4, note = "Founding band of the Prague punk scene of the 1980s." },
+  { to = "hrdinove-nove-fronty", type = "scene", proximity = 3, note = "Czech punk band of the same generation." },
+  { to = "e-e", type = "scene", proximity = 3, note = "Czech punk band from the same underground era." },
+]

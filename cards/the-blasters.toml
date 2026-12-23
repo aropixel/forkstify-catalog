@@ -5,4 +5,26 @@ spotify = "5dr7fkIRO4K14g7U8SCue5"
 begin = "1979"
 origin = "Downey"
 
-tags = ["us", "70s"]
+tags = ["roots-rock", "rockabilly", "cowpunk", "americana", "us", "70s"]
+
+tops = [
+  "Marie Marie",
+  "American Music",
+  "So Long Baby Goodbye",
+  "Border Radio",
+  "Long White Cadillac",
+  "Dark Night",
+  "Red Rose",
+  "Trouble Bound",
+  "Colored Lights",
+  "Barefoot Rock",
+]
+
+links = [
+  { to = "x", type = "scene", proximity = 5, note = "Shared the early-80s Los Angeles punk and roots scene." },
+  { to = "los-lobos", type = "scene", proximity = 5, note = "East LA roots-rock contemporaries and frequent bill-mates." },
+  { to = "the-fabulous-thunderbirds", type = "similar", proximity = 4, note = "Tough, blues-based American roots rock." },
+  { to = "stray-cats", type = "similar", proximity = 4, note = "Rockabilly revival of the same era." },
+  { to = "dwight-yoakam", type = "scene", proximity = 4, note = "Came out of the same LA roots and cowpunk circuit." },
+  { to = "gun-club", type = "scene", proximity = 3, note = "LA band mixing punk with blues and American roots music." },
+]

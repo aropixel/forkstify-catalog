@@ -5,4 +5,26 @@ spotify = "4ZP3CHz28XWVLGiaVVWuLj"
 begin = "1995"
 origin = "Fresnes"
 
-tags = ["fr", "90s"]
+tags = ["reggae", "chanson-francaise", "folk", "acoustic-rock", "fr", "90s"]
+
+tops = [
+  "L’Hymne de nos campagnes",
+  "Serre-moi",
+  "Désolé pour hier soir",
+  "Pompafric",
+  "Toi et moi",
+  "Ce que l’on s’aime",
+  "La Main Verte",
+  "Ladilafé",
+  "Yakamonéyé",
+  "J’ai rien prévu pour demain",
+]
+
+links = [
+  { to = "sinsemilia", type = "similar", proximity = 4, note = "French reggae band from the same era with a similar mix of committed lyrics and festive songs." },
+  { to = "les-ogres-de-barback", type = "scene", proximity = 4, note = "Part of the same French alternative acoustic scene of the late 1990s and 2000s." },
+  { to = "danakil", type = "similar", proximity = 3, note = "French reggae band with socially engaged lyrics." },
+  { to = "massilia-sound-system", type = "influence", proximity = 3, note = "Pioneers of French-language festive reggae who opened the way for bands like Tryo." },
+  { to = "babylon-circus", type = "scene", proximity = 3, note = "Festive, engaged French ska and reggae band of the same generation." },
+  { to = "zebda", type = "scene", proximity = 3, note = "Politically engaged French band that mixed chanson with world rhythms, from the same era." },
+]

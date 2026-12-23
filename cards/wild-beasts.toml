@@ -6,4 +6,25 @@ begin = "2002"
 end = "2018"
 origin = "Kendal"
 
-tags = ["uk", "2000s"]
+tags = ["art-pop", "indie-rock", "art-rock", "uk", "2000s"]
+
+tops = [
+  "Hooting & Howling",
+  "All the King’s Men",
+  "The Devil's Crayon",
+  "Albatross",
+  "Wanderlust",
+  "Mecca",
+  "We Still Got the Taste Dancin’ on Our Tongues",
+  "Bed of Nails",
+  "Big Cat",
+  "Reach a Bit Further",
+]
+
+links = [
+  { to = "the-associates", type = "influence", proximity = 4, note = "Billy Mackenzie's theatrical falsetto echoes in Hayden Thorpe's voice." },
+  { to = "everything-everything", type = "similar", proximity = 3, note = "Northern English art-rock with falsetto and odd angles." },
+  { to = "kate-bush", type = "influence", proximity = 3, note = "Theatrical, sensual art pop that they often cited." },
+  { to = "dutch-uncles", type = "scene", proximity = 3, note = "Northern English art-pop contemporaries." },
+  { to = "antony-and-the-johnsons", type = "similar", proximity = 3, note = "Ornate, androgynous vocal art pop." },
+]

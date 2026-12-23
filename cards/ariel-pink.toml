@@ -5,4 +5,26 @@ spotify = "5H0YoDsPDi9fObFmJtTjfN"
 begin = "1978"
 origin = "Los Angeles"
 
-tags = ["us"]
+tags = ["hypnagogic-pop", "lo-fi", "psychedelic-pop", "chillwave", "us"]
+
+tops = [
+  "Round and Round",
+  "Only In My Dreams",
+  "For Kate I Wait",
+  "Baby",
+  "Can’t Hear My Eyes",
+  "Another Weekend",
+  "Hang On to Life",
+  "Beverly Kills (Freaks With Golden Heirs)",
+  "Life in L.A.",
+  "Gettin: High in the Morning",
+]
+
+links = [
+  { to = "r-stevie-moore", type = "influence", proximity = 5, note = "Home-recording pop pioneer and direct mentor and collaborator." },
+  { to = "john-maus", type = "scene", proximity = 5, note = "Longtime friend and bandmate in the same LA lo-fi synth-pop orbit." },
+  { to = "gary-war", type = "similar", proximity = 4, note = "Murky, hazy lo-fi psych pop from the same hypnagogic wave." },
+  { to = "geneva-jacuzzi", type = "scene", proximity = 4, note = "LA lo-fi weirdo-pop peer and collaborator." },
+  { to = "todd-rundgren", type = "influence", proximity = 3, note = "Studio-obsessed soft-rock and pop eclecticism he channels." },
+  { to = "connan-mockasin", type = "similar", proximity = 3, note = "Woozy, eccentric psychedelic soft pop." },
+]

@@ -5,4 +5,25 @@ spotify = "4bthk9UfsYUYdcFyqxmSUU"
 begin = "1981"
 origin = "Bath"
 
-tags = ["uk", "80s"]
+tags = ["synth-pop", "new-wave", "pop-rock", "art-pop", "uk", "80s"]
+
+tops = [
+  "Everybody Wants to Rule the World",
+  "Shout",
+  "Mad World",
+  "Sowing the Seeds of Love",
+  "Pale Shelter",
+  "Woman in Chains",
+  "Change",
+  "Break It Down Again",
+  "Advice for the Young at Heart",
+]
+
+links = [
+  { to = "simple-minds", type = "similar", proximity = 4, note = "Big, atmospheric British new wave of the mid-80s." },
+  { to = "talk-talk", type = "similar", proximity = 4, note = "Synth-pop band that moved toward ambitious art pop." },
+  { to = "orchestral-manoeuvres-in-the-dark", type = "similar", proximity = 4, note = "Melancholic, melodic British synth-pop." },
+  { to = "duran-duran", type = "scene", proximity = 3, note = "Fellow stars of the 80s British new wave wave." },
+  { to = "peter-gabriel", type = "influence", proximity = 3, note = "Primal-therapy themes and art-rock ambition shaped their writing." },
+  { to = "depeche-mode", type = "similar", proximity = 3, note = "Dark, introspective synth-pop of the same era." },
+]

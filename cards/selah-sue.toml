@@ -5,4 +5,25 @@ spotify = "5Oc4knEQaid8K7AFqO5lHu"
 begin = "1989"
 origin = "Leuven"
 
-tags = ["be"]
+tags = ["neo-soul", "soul", "reggae", "pop", "be"]
+
+tops = [
+  "Raggamuffin",
+  "This World",
+  "Crazy Vibes",
+  "Alone",
+  "Together",
+  "Explanations",
+  "Black Part Love",
+  "Reason",
+  "Fyah Fyah",
+  "Hurray",
+]
+
+links = [
+  { to = "ms-lauryn-hill", type = "influence", proximity = 4, note = "Her mix of soul, reggae and rap shaped Selah Sue's style." },
+  { to = "erykah-badu", type = "influence", proximity = 4, note = "Neo soul model for her phrasing." },
+  { to = "ay", type = "similar", proximity = 4, note = "Acoustic soul with reggae touches, also big in France and Belgium." },
+  { to = "amy-winehouse", type = "similar", proximity = 3, note = "European retro-soul singer of the same era." },
+  { to = "milow", type = "scene", proximity = 3, note = "Belgian singer-songwriter of the same period." },
+]

@@ -5,4 +5,26 @@ spotify = "49DW3KvkyjHO35mK1JnSyS"
 begin = "1983"
 origin = "London"
 
-tags = ["uk", "80s"]
+tags = ["hard-rock", "gothic-rock", "post-punk", "heavy-metal", "uk", "80s"]
+
+tops = [
+  "She Sells Sanctuary",
+  "Fire Woman",
+  "Love Removal Machine",
+  "Rain",
+  "Lil’ Devil",
+  "Edie (Ciao Baby)",
+  "Wild Flower",
+  "Sweet Soul Sister",
+  "Spiritwalker",
+  "Revolution",
+]
+
+links = [
+  { to = "the-mission", type = "similar", proximity = 4, note = "British goth rock that moved toward big, anthemic hard rock, like The Cult." },
+  { to = "the-sisters-of-mercy", type = "scene", proximity = 4, note = "Leading bands of the mid-80s UK gothic rock scene." },
+  { to = "the-doors", type = "influence", proximity = 4, note = "Ian Astbury's shamanic, Morrison-style frontman persona; he later sang with The Doors of the 21st Century." },
+  { to = "led-zeppelin", type = "influence", proximity = 4, note = "Big riffs and mystical swagger at the heart of The Cult's hard rock period." },
+  { to = "ac-dc", type = "influence", proximity = 3, note = "The stripped-down riff rock of Electric owes a lot to AC/DC." },
+  { to = "guns-n-roses", type = "similar", proximity = 3, note = "Late-80s hard rock with a bluesy swagger; the two bands shared musicians and toured together." },
+]

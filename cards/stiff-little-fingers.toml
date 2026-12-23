@@ -5,4 +5,25 @@ spotify = "2bt3I0VkmYuPvP57sxokab"
 begin = "1977"
 origin = "Belfast"
 
-tags = ["uk", "70s"]
+tags = ["punk-rock", "punk", "uk", "70s"]
+
+tops = [
+  "Alternative Ulster",
+  "Suspect Device",
+  "Wasted Life",
+  "Gotta Gettaway",
+  "Nobody’s Hero",
+  "At the Edge",
+  "Tin Soldiers",
+  "Barbed Wire Love",
+  "Straw Dogs",
+  "Johnny Was",
+]
+
+links = [
+  { to = "the-clash", type = "similar", proximity = 5, note = "Politically charged punk with reggae leanings; SLF's big model." },
+  { to = "the-undertones", type = "scene", proximity = 4, note = "Fellow Northern Irish punk band from the late '70s." },
+  { to = "the-ruts", type = "similar", proximity = 4, note = "British punk of the same era mixing punk and reggae." },
+  { to = "rudi", type = "scene", proximity = 3, note = "Belfast punk contemporaries from the Good Vibrations scene." },
+  { to = "buzzcocks", type = "similar", proximity = 3, note = "First-wave UK punk with strong melodic hooks." },
+]

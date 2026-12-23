@@ -5,4 +5,26 @@ spotify = "5vIOGcdmx1eIkq3ZtuS12U"
 begin = "1990"
 origin = "Moseley"
 
-tags = ["uk", "90s"]
+tags = ["britpop", "mod-revival", "alternative-rock", "madchester", "uk", "90s"]
+
+tops = [
+  "The Riverboat Song",
+  "The Day We Caught the Train",
+  "Hundred Mile High City",
+  "Travellers Tune",
+  "Better Day",
+  "The Circle",
+  "You've Got It Bad",
+  "Profit in Peace",
+  "So Low",
+  "Sway",
+]
+
+links = [
+  { to = "paul-weller", type = "influence", proximity = 5, note = "Mentor and champion; his 90s mod-rock sound and theirs grew up side by side." },
+  { to = "cast", type = "similar", proximity = 4, note = "60s-rooted Britpop guitar band from the same mid-90s wave." },
+  { to = "oasis", type = "scene", proximity = 4, note = "Britpop peers; OCS toured with them in 1996 and Noel Gallagher backed them." },
+  { to = "small-faces", type = "influence", proximity = 4, note = "Classic mod R&B is at the root of the Moseley Shoals sound." },
+  { to = "the-charlatans", type = "similar", proximity = 3, note = "Organ-heavy, retro British guitar rock that went from baggy to Britpop." },
+  { to = "the-stone-roses", type = "similar", proximity = 3, note = "Their early baggy singles came out of the Stone Roses' wake." },
+]

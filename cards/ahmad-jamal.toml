@@ -6,4 +6,26 @@ begin = "1930"
 end = "2023"
 origin = "Pittsburgh"
 
-tags = ["us"]
+tags = ["cool-jazz", "post-bop", "jazz", "us"]
+
+tops = [
+  "Poinciana",
+  "Ahmad’s Blues",
+  "Autumn Leaves",
+  "But Not for Me",
+  "Billy Boy",
+  "Pavanne",
+  "New Rhumba",
+  "Darn That Dream",
+  "The Surrey With the Fringe on Top",
+  "Swahililand",
+]
+
+links = [
+  { to = "red-garland", type = "similar", proximity = 4, note = "Bluesy, light-touch piano trio playing in the same era, with Jamal's arrangements in mind." },
+  { to = "miles-davis", type = "influence", proximity = 4, note = "Davis openly took Jamal's use of space and his repertoire (\"New Rhumba\", \"Ahmad's Blues\") for his 1950s quintet." },
+  { to = "erroll-garner", type = "scene", proximity = 4, note = "Also a Pittsburgh pianist, and just as orchestral, melodic and popular." },
+  { to = "bill-evans", type = "similar", proximity = 3, note = "Shared the idea of the trio as a conversation between three players, built on harmony and space." },
+  { to = "ramsey-lewis", type = "similar", proximity = 3, note = "Chicago piano trio leader with a soulful, accessible sound that crossed over to a wide audience." },
+  { to = "keith-jarrett", type = "influence", proximity = 3, note = "Jarrett has named Jamal as a lasting influence on his trio work." },
+]

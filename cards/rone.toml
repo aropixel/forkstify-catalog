@@ -5,4 +5,26 @@ spotify = "3Dw9w3jnmr58ocgxiwITcq"
 begin = "1980"
 origin = "Boulogne-Billancourt"
 
-tags = ["fr"]
+tags = ["electronica", "idm", "downtempo", "ambient-techno", "fr"]
+
+tops = [
+  "Bye Bye Macadam",
+  "Parade",
+  "Let’s Go",
+  "Bora Vocal",
+  "Apache",
+  "Mirapolis",
+  "Room With a View",
+  "Breathe In",
+  "Spanish Breakfast",
+  "Ghosts",
+]
+
+links = [
+  { to = "jon-hopkins", type = "similar", proximity = 4, note = "Emotional, melodic electronica that runs from ambient to the dancefloor." },
+  { to = "apparat", type = "similar", proximity = 4, note = "Melancholic, cinematic electronica with an IDM touch." },
+  { to = "christian-loffler", type = "similar", proximity = 3, note = "Dreamy, melodic electronic music in the same vein." },
+  { to = "superpoze", type = "scene", proximity = 3, note = "French melodic electronic scene; he also remixed Rone." },
+  { to = "bonobo", type = "similar", proximity = 3, note = "Organic, lush downtempo and electronica." },
+  { to = "clark", type = "similar", proximity = 3, note = "Textured IDM; he remixed \"Let’s Go\"." },
+]

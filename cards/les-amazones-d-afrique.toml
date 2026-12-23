@@ -5,8 +5,25 @@ spotify = "6dHMq5KZ8ScqdzsCKGagdo"
 begin = "2015"
 origin = "Bamako"
 
-tags = ["2010s"]
+tags = ["world-fusion", "wassoulou", "afro-funk", "afrobeat", "2010s"]
 
 links = [
   { to = "angelique-kidjo", type = "collab" },
+  { to = "oumou-sangare", type = "similar", proximity = 4, note = "Wassoulou star singing about women's rights, like the collective's core message." },
+  { to = "fatoumata-diawara", type = "similar", proximity = 4, note = "Modern Malian singer mixing Wassoulou roots with funk and electronic production." },
+  { to = "rokia-traore", type = "scene", proximity = 3, note = "Malian female singer bringing Mande tradition into contemporary arrangements." },
+  { to = "amadou-and-mariam", type = "scene", proximity = 3, note = "Bamako-based Afro-pop crossover from the same scene." },
+  { to = "songhoy-blues", type = "scene", proximity = 3, note = "Malian band from the same era, also produced for the international world-music market." },
+]
+
+tops = [
+  "I Play the Kora (feat. Rokia Koné, Mamani Keita, Nneka, Kandia Kouyaté, Mariam Doumbia)",
+  "Dombolo (feat. Angélique Kidjo)",
+  "Doona (feat. Mamani Keita)",
+  "Love",
+  "Heavy",
+  "Smile",
+  "Queens",
+  "Musow Danse (Women’s Dance)",
+  "Mansa Soyari (feat. Rokia Koné)",
 ]

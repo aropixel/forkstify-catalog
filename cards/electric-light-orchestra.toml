@@ -6,8 +6,26 @@ begin = "1970"
 end = "2025"
 origin = "Birmingham"
 
-tags = ["uk", "70s"]
+tags = ["symphonic-rock", "art-rock", "pop-rock", "progressive-rock", "uk", "70s"]
 
 links = [
   { to = "jeff-lynne", type = "member", note = "member (1970–1986)" },
+  { to = "the-beatles", type = "influence", proximity = 5, note = "ELO set out to continue the orchestral pop of the late Beatles." },
+  { to = "supertramp", type = "similar", proximity = 4, note = "Polished 70s art-pop with strong hooks." },
+  { to = "10cc", type = "similar", proximity = 4, note = "Clever, studio-crafted 70s British art pop." },
+  { to = "the-alan-parsons-project", type = "similar", proximity = 4, note = "Lush, studio-heavy symphonic pop rock." },
+  { to = "queen", type = "similar", proximity = 3, note = "Layered, grandiose British rock from the same era." },
+]
+
+tops = [
+  "Mr. Blue Sky",
+  "Livin’ Thing",
+  "Telephone Line",
+  "Evil Woman",
+  "Don't Bring Me Down",
+  "Strange Magic",
+  "Turn to Stone",
+  "Sweet Talkin’ Woman",
+  "Hold On Tight",
+  "10538 Overture",
 ]

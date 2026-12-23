@@ -5,4 +5,26 @@ spotify = "53RkHTcl0SJZjpzqogkBf4"
 begin = "1980"
 origin = "London"
 
-tags = ["uk", "80s"]
+tags = ["new-wave", "synth-pop", "pop-rock", "uk", "80s"]
+
+tops = [
+  "One Thing Leads to Another",
+  "Saved by Zero",
+  "Red Skies",
+  "Stand or Fall",
+  "Are We Ourselves?",
+  "Secret Separation",
+  "Deeper & Deeper",
+  "How Much Is Enough?",
+  "Driven Out",
+  "Less Cities, More Moving People",
+]
+
+links = [
+  { to = "tears-for-fears", type = "similar", proximity = 4, note = "Brooding, polished early-80s British new wave with big US success." },
+  { to = "talk-talk", type = "similar", proximity = 4, note = "Atmospheric synth-backed British new wave of the same years." },
+  { to = "simple-minds", type = "similar", proximity = 3, note = "Moody, anthemic new wave turned arena-friendly." },
+  { to = "the-police", type = "similar", proximity = 3, note = "Echoing, textural guitar over tight new wave rhythms." },
+  { to = "ultravox", type = "similar", proximity = 3, note = "Cool, dramatic synth-and-guitar new wave." },
+  { to = "a-flock-of-seagulls", type = "scene", proximity = 3, note = "British new wave band riding the same MTV wave in America." },
+]

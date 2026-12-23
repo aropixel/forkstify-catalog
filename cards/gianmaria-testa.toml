@@ -6,4 +6,25 @@ begin = "1958"
 end = "2016"
 origin = "Cavallermaggiore"
 
-tags = ["it"]
+tags = ["canzone-d-autore", "folk", "singer-songwriter", "it"]
+
+tops = [
+  "Le traiettorie delle mongolfiere",
+  "Città lunga",
+  "Gli amanti di Roma",
+  "Il viaggio",
+  "Come le onde del mare",
+  "Lampo",
+  "Seminatori di grano",
+  "Ritals",
+  "Miniera",
+  "Biancaluna",
+]
+
+links = [
+  { to = "paolo-conte", type = "similar", proximity = 4, note = "Piedmontese cantautore with the same understated, jazz-tinged style." },
+  { to = "vinicio-capossela", type = "similar", proximity = 3, note = "Italian songwriter with a similar poetic, folk and jazz palette." },
+  { to = "fabrizio-de-andre", type = "influence", proximity = 3, note = "The standard for literary Italian songwriting that Testa's work follows." },
+  { to = "leo-ferre", type = "influence", proximity = 3, note = "Testa made a whole tribute album to him, F. à Léo." },
+  { to = "ivano-fossati", type = "similar", proximity = 3, note = "Fellow refined, poetic cantautore." },
+]

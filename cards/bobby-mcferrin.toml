@@ -5,4 +5,26 @@ spotify = "2FjkZT851ez950cyPjeYid"
 begin = "1950"
 origin = "Manhattan"
 
-tags = ["us"]
+tags = ["vocal-jazz", "jazz", "us"]
+
+tops = [
+  "Don’t Worry, Be Happy",
+  "Good Lovin’",
+  "Thinkin’ About Your Body",
+  "Drive",
+  "Hush Little Baby",
+  "Flight of the Bumblebee",
+  "Another Night in Tunisia",
+  "Blackbird (Live)",
+  "Sweet in the Mornin'",
+  "Ave Maria",
+]
+
+links = [
+  { to = "al-jarreau", type = "similar", proximity = 4, note = "Jazz singer famous for virtuosic vocal acrobatics and pop crossover." },
+  { to = "the-manhattan-transfer", type = "similar", proximity = 4, note = "Vocal jazz group; he joined them on Another Night in Tunisia." },
+  { to = "jon-hendricks", type = "influence", proximity = 4, note = "Vocalese pioneer who shaped his instrument-like singing; both appear on Another Night in Tunisia." },
+  { to = "take-6", type = "similar", proximity = 3, note = "A cappella jazz and gospel vocal group." },
+  { to = "chick-corea", type = "scene", proximity = 3, note = "Jazz pianist he recorded and toured with in duo." },
+  { to = "yo-yo-ma", type = "scene", proximity = 3, note = "Cellist he made the classical crossover album Hush with." },
+]

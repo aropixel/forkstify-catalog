@@ -5,10 +5,27 @@ spotify = "71Ur25Abq58vksqJINpGdx"
 begin = "1955"
 end = "1970"
 
-tags = ["us", "50s"]
+tags = ["hard-bop", "post-bop", "modal-jazz", "us", "50s"]
 
 links = [
   { to = "herbie-hancock", type = "member", note = "member (1963–1972)" },
   { to = "miles-davis", type = "member", note = "member (…–…)" },
   { to = "john-coltrane", type = "member", note = "member (1955–1961)" },
+  { to = "art-blakey-and-the-jazz-messengers", type = "similar", proximity = 4, note = "The other defining hard bop small group of the era." },
+  { to = "john-coltrane-quartet", type = "similar", proximity = 4, note = "Coltrane's own group, carrying the modal ideas further." },
+  { to = "clifford-brown-and-max-roach", type = "similar", proximity = 4, note = "A defining mid-1950s hard bop quintet." },
+  { to = "cannonball-adderley-quintet", type = "similar", proximity = 3, note = "Hard bop quintet led by a Kind of Blue alumnus." },
+]
+
+tops = [
+  "My Funny Valentine",
+  "'round About Midnight",
+  "If I Were a Bell",
+  "Footprints",
+  "Oleo",
+  "Bye Bye Blackbird",
+  "It Never Entered My Mind",
+  "Freedom Jazz Dance",
+  "Dolores",
+  "Surrey With the Fringe on Top",
 ]

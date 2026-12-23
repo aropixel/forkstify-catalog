@@ -5,4 +5,26 @@ spotify = "6bGcpvHbRHg8s0wiNyIZK1"
 begin = "1995"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["britpop", "psychedelic-rock", "raga-rock", "uk", "90s"]
+
+tops = [
+  "Govinda",
+  "Hush",
+  "Tattva",
+  "Hey Dude",
+  "Grateful When You're Dead",
+  "Sound of Drums",
+  "Mystical Machine Gun",
+  "Shower Your Love",
+  "303",
+  "Into the Deep",
+]
+
+links = [
+  { to = "the-beatles", type = "influence", proximity = 4, note = "The Beatles' Indian-tinged psychedelia from the Revolver era is the band's main template." },
+  { to = "ocean-colour-scene", type = "scene", proximity = 4, note = "Retro, 60s-rooted British guitar rock from the same mid-90s wave." },
+  { to = "the-verve", type = "scene", proximity = 3, note = "Psychedelic-leaning Britpop of the same years." },
+  { to = "cornershop", type = "similar", proximity = 3, note = "Another 90s British band blending Indian music with indie rock." },
+  { to = "oasis", type = "scene", proximity = 3, note = "Leaders of the Britpop wave Kula Shaker came out of." },
+  { to = "deep-purple", type = "influence", proximity = 3, note = "Their organ-driven late-60s rock, including 'Hush', shaped the band's sound." },
+]

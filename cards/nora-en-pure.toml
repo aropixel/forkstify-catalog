@@ -5,4 +5,24 @@ spotify = "24DO0PijjITGIEWsO8XaPs"
 begin = "1990"
 origin = "Johannesburg"
 
-tags = ["ch"]
+tags = ["deep-house", "melodic-house", "organic-house", "progressive-house", "ch"]
+
+tops = [
+  "Come With Me",
+  "Lake Arrowhead",
+  "Diving With Whales (extended mix)",
+  "Polynesia",
+  "Sphinx (original mix)",
+  "Uruguay (original mix)",
+  "Tears In Your Eyes",
+  "Trailblazer",
+  "You Make Me Float",
+  "Birthright",
+]
+
+links = [
+  { to = "lane-8", type = "similar", proximity = 4, note = "Melodic, emotional deep house with the same kind of club appeal." },
+  { to = "ben-bohmer", type = "similar", proximity = 4, note = "Organic melodic house built on lush, nature-inspired sounds." },
+  { to = "yotto", type = "similar", proximity = 4, note = "Melodic progressive/deep house from the same festival circuit." },
+  { to = "klingande", type = "similar", proximity = 3, note = "Melodic deep house built on acoustic instruments, from the same mid-2010s wave." },
+]

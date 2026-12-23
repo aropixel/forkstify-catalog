@@ -5,4 +5,21 @@ spotify = "0w8MI4otAzgRlwQ5hDeCEt"
 begin = "1965"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "fr"]
+
+tops = [
+  "Tout c'qui nous sépare",
+  "Natalie Wood",
+  "Oh ! Tous les soirs",
+  "Comme sur une balançoire",
+  "Tard dans la nuit",
+  "As-tu déjà oublié ?",
+  "Cette fille n'est pas pour toi",
+  "À peine 21",
+]
+
+links = [
+  { to = "elsa", type = "scene", proximity = 3, note = "Another young French pop singer of the late 80s and early 90s." },
+  { to = "etienne-daho", type = "similar", proximity = 3, note = "Refined, melancholy French pop of the same era." },
+  { to = "vanessa-paradis", type = "scene", proximity = 3, note = "A fellow French female pop singer who broke through in the late 80s." },
+]

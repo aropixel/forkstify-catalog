@@ -5,4 +5,23 @@ spotify = "1m24736Bdew1oQVxTePOCo"
 begin = "1981"
 origin = "Nassau"
 
-tags = ["us", "80s"]
+tags = ["new-wave", "dance-rock", "electro-funk", "art-pop", "us", "80s"]
+
+tops = [
+  "Genius of Love",
+  "Wordy Rappinghood",
+  "The Man With the 4‐Way Hips",
+  "Under The Boardwalk",
+  "Pleasure of Love",
+  "L’Éléphant",
+  "Suboceana",
+  "Don’t Say No",
+  "You Sexy Thing",
+]
+
+links = [
+  { to = "esg", type = "similar", proximity = 4, note = "Minimal, funky dance-punk grooves from New York at the start of the 80s." },
+  { to = "liquid-liquid", type = "scene", proximity = 4, note = "New York post-punk funk band of the same early-80s downtown scene." },
+  { to = "the-b-52s", type = "similar", proximity = 4, note = "Playful, danceable new wave with quirky vocals." },
+  { to = "grace-jones", type = "scene", proximity = 3, note = "Recorded at Compass Point in Nassau at the same time, working with the same circle of musicians." },
+]

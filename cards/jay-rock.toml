@@ -5,4 +5,26 @@ spotify = "28ExwzUQsvgJooOI0X1mr3"
 begin = "1986"
 origin = "Watts, Los Angeles"
 
-tags = ["us"]
+tags = ["west-coast-hip-hop", "gangsta-rap", "hip-hop", "conscious-hip-hop", "us"]
+
+tops = [
+  "King's Dead",
+  "WIN",
+  "Money Trees Deuce",
+  "Hood Gone Love It",
+  "Vice City",
+  "Redemption",
+  "Wanna Ride",
+  "OSOM",
+  "Tap Out",
+  "90059",
+]
+
+links = [
+  { to = "kendrick-lamar", type = "scene", proximity = 5, note = "Fellow Black Hippy member from Compton and a frequent collaborator on TDE." },
+  { to = "schoolboy-q", type = "scene", proximity = 5, note = "Black Hippy bandmate who also makes hard-edged LA street rap." },
+  { to = "ab-soul", type = "scene", proximity = 4, note = "The fourth Black Hippy member and another core TDE artist." },
+  { to = "isaiah-rashad", type = "scene", proximity = 3, note = "Labelmate on TDE in the same era." },
+  { to = "nipsey-hussle", type = "similar", proximity = 4, note = "South LA street rapper with the same grounded West Coast gangsta storytelling." },
+  { to = "the-game", type = "similar", proximity = 3, note = "Rapper from Compton and Watts whose sound sits between gangsta rap and lyrical rap." },
+]

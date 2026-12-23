@@ -5,4 +5,25 @@ spotify = "4LEiUm1SRbFMgfqnQTwUbQ"
 begin = "2006"
 origin = "Eau Claire"
 
-tags = ["us", "2000s"]
+tags = ["indie-folk", "folktronica", "chamber-folk", "art-pop", "us", "2000s"]
+
+tops = [
+  "Skinny Love",
+  "Holocene",
+  "Flume",
+  "re: stacks",
+  "Blood Bank",
+  "Towers",
+  "Calgary",
+  "Perth",
+  "22 (OVER S∞∞N)",
+  "Hey, Ma",
+]
+
+links = [
+  { to = "sufjan-stevens", type = "similar", proximity = 4, note = "Hushed, layered indie folk that drifts into electronic art pop." },
+  { to = "iron-and-wine", type = "similar", proximity = 4, note = "Whispered, intimate bearded indie folk from the same era." },
+  { to = "fleet-foxes", type = "similar", proximity = 4, note = "Harmony-rich, pastoral late-2000s indie folk." },
+  { to = "james-blake", type = "similar", proximity = 4, note = "Processed falsetto and sparse electronics, and a frequent collaborator." },
+  { to = "phoebe-bridgers", type = "similar", proximity = 3, note = "Melancholy indie folk singer-songwriter in the same orbit." },
+]

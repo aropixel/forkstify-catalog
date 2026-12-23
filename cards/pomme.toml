@@ -5,4 +5,25 @@ spotify = "6e3pZKXUxrPfnUPJ960Hd9"
 begin = "1996"
 origin = "Décines-Charpieu"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "indie-folk", "folk-pop", "singer-songwriter", "fr"]
+
+tops = [
+  "Ma Meilleure Ennemie",
+  "anxiété",
+  "je sais pas danser",
+  "les séquoias",
+  "grandiose",
+  "J’suis pas dupe",
+  "On brûlera",
+  "tombeau",
+  "jardin",
+  "Nelly",
+]
+
+links = [
+  { to = "safia-nolin", type = "similar", proximity = 4, note = "Quebec folk songwriter with the same fragile, intimate francophone songs; a close collaborator." },
+  { to = "clara-luciani", type = "scene", proximity = 3, note = "Part of the same wave of young French women singer-songwriters." },
+  { to = "phoebe-bridgers", type = "similar", proximity = 3, note = "Melancholy, hushed indie folk of the same generation." },
+  { to = "barbara", type = "influence", proximity = 3, note = "Classic chanson singer Pomme often names as a model." },
+  { to = "juliette-armanet", type = "scene", proximity = 3, note = "Same generation of French chanson revival, both Victoires de la Musique winners." },
+]

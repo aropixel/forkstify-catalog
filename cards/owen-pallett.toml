@@ -5,8 +5,26 @@ spotify = "77Rj6PHmQJFb8nbSH62y68"
 begin = "1979"
 origin = "Mississauga"
 
-tags = ["ca"]
+tags = ["chamber-pop", "art-pop", "baroque-pop", "contemporary-classical", "ca"]
 
 links = [
   { to = "arcade-fire", type = "member", note = "member (2004–2005)" },
+  { to = "andrew-bird", type = "similar", proximity = 5, note = "Violinist and songwriter who builds songs from looped violin." },
+  { to = "patrick-wolf", type = "similar", proximity = 4, note = "Theatrical, violin-led baroque art pop." },
+  { to = "sufjan-stevens", type = "similar", proximity = 4, note = "Ornate orchestral indie pop built on concept albums." },
+  { to = "the-hidden-cameras", type = "scene", proximity = 3, note = "Toronto chamber pop collective Pallett played violin with." },
+  { to = "beirut", type = "similar", proximity = 3, note = "Brass and string-laden chamber pop; Pallett has worked with them." },
+]
+
+tops = [
+  "This Lamb Sells Condos",
+  "Lewis Takes Action",
+  "The Great Elsewhere",
+  "Many Lives → 49 MP",
+  "Midnight Directives",
+  "Song Song Song",
+  "Tryst With Mephistopheles",
+  "The Riverbed",
+  "Keep the Dog Quiet",
+  "This Is the Dream of Win & Regine",
 ]

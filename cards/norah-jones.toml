@@ -5,8 +5,26 @@ spotify = "2Kx7MNY7cI1ENniW7vT30N"
 begin = "1979"
 origin = "Bedford–Stuyvesant"
 
-tags = ["us"]
+tags = ["vocal-jazz", "jazz-pop", "singer-songwriter", "alternative-country", "us"]
 
 links = [
   { to = "ravi-shankar", type = "family" },
+  { to = "madeleine-peyroux", type = "similar", proximity = 4, note = "Hushed, intimate jazz-pop vocals from the same 2000s wave." },
+  { to = "diana-krall", type = "similar", proximity = 4, note = "Singer-pianist with soft jazz vocals and wide crossover success." },
+  { to = "melody-gardot", type = "similar", proximity = 4, note = "Smoky, understated jazz-pop singer-songwriter." },
+  { to = "jesse-harris", type = "similar", proximity = 4, note = "Songwriter of “Don’t Know Why” and her early guitarist, with the same gentle folk-jazz feel." },
+  { to = "corinne-bailey-rae", type = "similar", proximity = 3, note = "Warm, jazzy soul-pop singer-songwriter often heard next to her." },
+]
+
+tops = [
+  "Don’t Know Why",
+  "Come Away With Me",
+  "Sunrise",
+  "Turn Me On",
+  "Feelin' the Same Way",
+  "The Nearness of You",
+  "Those Sweet Words",
+  "Thinking About You",
+  "Chasing Pirates",
+  "Happy Pills",
 ]

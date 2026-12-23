@@ -5,8 +5,27 @@ spotify = "6xTk3EK5T9UzudENVvu9YB"
 begin = "1991"
 origin = "Albany"
 
-tags = ["90s"]
+tags = ["punk-rock", "ska-punk", "street-punk", "90s"]
 
 links = [
   { to = "the-offspring", type = "collab" },
+  { to = "the-clash", type = "influence", proximity = 5, note = "Their main model: punk mixed with reggae and ska, plus political street lyrics." },
+  { to = "green-day", type = "scene", proximity = 4, note = "Came out of the same Gilman Street scene in the East Bay." },
+  { to = "dropkick-murphys", type = "similar", proximity = 4, note = "Working-class street punk with sing-along choruses, from the same era." },
+  { to = "social-distortion", type = "similar", proximity = 3, note = "Californian punk rooted in older rock'n'roll and street culture." },
+  { to = "the-specials", type = "influence", proximity = 3, note = "2 Tone ska shaped their ska punk side." },
+  { to = "bad-religion", type = "scene", proximity = 3, note = "Epitaph labelmates who were central to the 90s punk revival." },
+]
+
+tops = [
+  "Ruby Soho",
+  "Time Bomb",
+  "Roots Radicals",
+  "Salvation",
+  "Fall Back Down",
+  "Olympia WA.",
+  "Journey to the End of the East Bay",
+  "Radio",
+  "Bloodclot",
+  "Maxwell Murder",
 ]

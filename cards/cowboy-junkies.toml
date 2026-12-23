@@ -5,4 +5,26 @@ spotify = "3CYSRCHfilgR8DSbkCMp5j"
 begin = "1985"
 origin = "Toronto"
 
-tags = ["ca", "80s"]
+tags = ["alternative-country", "slowcore", "folk-rock", "dream-pop", "ca", "80s"]
+
+tops = [
+  "Sweet Jane",
+  "Misguided Angel",
+  "Blue Moon Revisited (Song for Elvis)",
+  "Sun Comes Up, It’s Tuesday Morning",
+  "’Cause Cheap Is How I Feel",
+  "A Common Disaster",
+  "Southern Rain",
+  "Anniversary Song",
+  "Mining for Gold",
+  "Walking After Midnight",
+]
+
+links = [
+  { to = "mazzy-star", type = "similar", proximity = 5, note = "Hushed female vocals over slow, hazy, country-tinged songs." },
+  { to = "low", type = "similar", proximity = 4, note = "Slowcore band with the same quiet tempos and spare sound." },
+  { to = "the-velvet-underground", type = "influence", proximity = 4, note = "Their slowed-down Sweet Jane defined the band, which owes much to the Velvets' minimalism." },
+  { to = "townes-van-zandt", type = "influence", proximity = 4, note = "A songwriting hero they toured with and covered often." },
+  { to = "neil-young", type = "influence", proximity = 3, note = "Often covered (Powderfinger, Helpless); a model for their folk-rock side." },
+  { to = "lambchop", type = "similar", proximity = 3, note = "Slow, quiet, atmospheric alt-country." },
+]

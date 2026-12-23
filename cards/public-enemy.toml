@@ -5,4 +5,26 @@ spotify = "6Mo9PoU6svvhgEum7wh2Nd"
 begin = "1985"
 origin = "Nassau County"
 
-tags = ["us", "80s"]
+tags = ["political-hip-hop", "hardcore-hip-hop", "east-coast-hip-hop", "conscious-hip-hop", "us", "80s"]
+
+tops = [
+  "Fight the Power",
+  "Bring the Noise",
+  "Don’t Believe the Hype",
+  "911 Is a Joke",
+  "Rebel Without a Pause",
+  "Black Steel in the Hour of Chaos",
+  "Welcome to the Terrordome",
+  "Night of the Living Baseheads",
+  "Shut Em Down",
+  "He Got Game",
+]
+
+links = [
+  { to = "boogie-down-productions", type = "similar", proximity = 5, note = "Militant, conscious New York rap of the late '80s." },
+  { to = "ice-cube", type = "similar", proximity = 4, note = "His political solo work, AmeriKKKa's Most Wanted, was produced with the Bomb Squad." },
+  { to = "run-d-m-c", type = "influence", proximity = 4, note = "The hard-hitting Def Jam-era hip hop that came just before Public Enemy." },
+  { to = "eric-b-and-rakim", type = "scene", proximity = 4, note = "Long Island rap stars of the same golden age." },
+  { to = "paris", type = "similar", proximity = 4, note = "Openly political, Black nationalist rap in Public Enemy's mould." },
+  { to = "rage-against-the-machine", type = "influence", proximity = 3, note = "Political rap-rock deeply shaped by Public Enemy, later joining Chuck D in Prophets of Rage." },
+]

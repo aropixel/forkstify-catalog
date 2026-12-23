@@ -6,4 +6,23 @@ begin = "1994"
 end = "2009"
 origin = "Bordeaux"
 
-tags = ["fr", "90s"]
+tags = ["dub", "roots-reggae", "fr", "90s"]
+
+tops = [
+  "Dub Fever",
+  "Need More Love",
+  "Dirty Babylon",
+  "The bird, the frog, and the dub",
+  "Asia dub",
+  "Sitar Man Rock",
+  "Truths and Rights",
+  "Warmonger Men",
+]
+
+links = [
+  { to = "brain-damage", type = "scene", proximity = 4, note = "A fellow French dub band from the same era, playing dub with live instruments." },
+  { to = "high-tone", type = "scene", proximity = 4, note = "Belongs to the same 1990s–2000s French dub wave." },
+  { to = "zenzile", type = "scene", proximity = 4, note = "A French live dub band from the same generation." },
+  { to = "kaly-live-dub", type = "scene", proximity = 4, note = "Another French band in the same scene, playing roots-steppa dub live." },
+  { to = "king-tubby", type = "influence", proximity = 3, note = "A founding dub influence; the band named a track 'Tubby's' after him." },
+]

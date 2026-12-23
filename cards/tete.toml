@@ -5,4 +5,23 @@ spotify = "0eykNIBJy8E8Cyd00Y5fqx"
 begin = "1975"
 origin = "Dakar"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "singer-songwriter", "folk-pop", "fr"]
+
+tops = [
+  "À la faveur de l’automne",
+  "L’air de rien",
+  "L’Or de nos vies",
+  "Chanter qu’on les aime",
+  "Le premier clair de l'aube",
+  "La bande son de ta vie",
+  "Les Matins de peu",
+  "L'envie et le dédain",
+  "Comment te dire",
+]
+
+links = [
+  { to = "thomas-fersen", type = "similar", proximity = 3, note = "A storytelling acoustic French singer-songwriter." },
+  { to = "benabar", type = "scene", proximity = 3, note = "Part of the same 2000s nouvelle chanson française wave." },
+  { to = "vincent-delerm", type = "scene", proximity = 3, note = "Another witty, wordy nouvelle chanson writer of the 2000s." },
+  { to = "ben-harper", type = "influence", proximity = 3, note = "Tété's acoustic folk-soul guitar style takes after him." },
+]

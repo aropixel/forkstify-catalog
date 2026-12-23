@@ -5,4 +5,26 @@ spotify = "0vn7UBvSQECKJm2817Yf1P"
 begin = "1948"
 origin = "Boston"
 
-tags = ["us"]
+tags = ["singer-songwriter", "soft-rock", "folk-rock", "contemporary-folk", "us"]
+
+tops = [
+  "Fire and Rain",
+  "Carolina in My Mind",
+  "Sweet Baby James",
+  "You've Got a Friend",
+  "Country Road",
+  "How Sweet It Is (to Be Loved by You)",
+  "Shower the People",
+  "Your Smiling Face",
+  "Don't Let Me Be Lonely Tonight",
+  "Mexico",
+]
+
+links = [
+  { to = "carole-king", type = "similar", proximity = 5, note = "Close collaborator and the other pillar of the early-70s confessional singer-songwriter sound." },
+  { to = "jackson-browne", type = "similar", proximity = 5, note = "Introspective Californian singer-songwriter soft rock of the same era." },
+  { to = "joni-mitchell", type = "scene", proximity = 4, note = "Part of the same early-70s singer-songwriter circle; she sang on his records." },
+  { to = "cat-stevens", type = "similar", proximity = 4, note = "Gentle acoustic singer-songwriter hits from the same years." },
+  { to = "paul-simon", type = "similar", proximity = 4, note = "Literate, melodic acoustic songwriting with a soft rock polish." },
+  { to = "gordon-lightfoot", type = "similar", proximity = 3, note = "Warm baritone folk-rock storytelling." },
+]

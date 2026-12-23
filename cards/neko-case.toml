@@ -5,4 +5,25 @@ spotify = "4Cedjq5BQL3MhapRvDpFED"
 begin = "1970"
 origin = "Alexandria"
 
-tags = ["us"]
+tags = ["alternative-country", "indie-rock", "americana", "singer-songwriter", "us"]
+
+tops = [
+  "Hold On, Hold On",
+  "This Tornado Loves You",
+  "People Got A Lotta Nerve",
+  "Star Witness",
+  "Deep Red Bells",
+  "Maybe Sparrow",
+  "I Wish I Was the Moon",
+  "Man",
+  "Margaret vs. Pauline",
+  "Things That Scare Me",
+]
+
+links = [
+  { to = "jenny-lewis", type = "similar", proximity = 4, note = "Indie singer-songwriter who also draws on classic country." },
+  { to = "kathleen-edwards", type = "similar", proximity = 4, note = "Alt-country singer-songwriter with the same roots-rock edge." },
+  { to = "lucinda-williams", type = "similar", proximity = 4, note = "Literate, gritty Americana songwriting." },
+  { to = "patsy-cline", type = "influence", proximity = 4, note = "Her big, reverb-heavy torch singing grew out of Cline's style." },
+  { to = "calexico", type = "similar", proximity = 3, note = "Twangy, cinematic indie Americana. They have played on her records." },
+]

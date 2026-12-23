@@ -6,4 +6,26 @@ begin = "1968"
 end = "1980"
 origin = "London"
 
-tags = ["uk", "60s"]
+tags = ["hard-rock", "blues-rock", "heavy-metal", "folk-rock", "uk", "60s"]
+
+tops = [
+  "Stairway to Heaven",
+  "Whole Lotta Love",
+  "Kashmir",
+  "Black Dog",
+  "Immigrant Song",
+  "Rock and Roll",
+  "When the Levee Breaks",
+  "Since I’ve Been Loving You",
+  "Ramble On",
+  "Good Times Bad Times",
+]
+
+links = [
+  { to = "deep-purple", type = "similar", proximity = 5, note = "British hard rock pioneers from the same years." },
+  { to = "black-sabbath", type = "similar", proximity = 4, note = "Fellow founders of heavy metal, also from the Midlands." },
+  { to = "cream", type = "influence", proximity = 4, note = "Their heavy, improvised blues rock paved the way for Zeppelin." },
+  { to = "the-jimi-hendrix-experience", type = "influence", proximity = 4, note = "Their loud, blues-based guitar rock was a direct precursor." },
+  { to = "free", type = "similar", proximity = 3, note = "British blues-based hard rock of the same era." },
+  { to = "willie-dixon", type = "influence", proximity = 4, note = "Chicago blues songwriter they covered and borrowed from." },
+]

@@ -5,4 +5,25 @@ spotify = "1HCdPZB0ypEcpDo4T55sMi"
 begin = "1981"
 origin = "San Francisco"
 
-tags = []
+tags = ["garage-rock-revival", "blues-rock", "garage-punk", "indie-rock"]
+
+tops = [
+  "Dead Wrong",
+  "Build. Destroy. Rebuild.",
+  "Loved One",
+  "You Rascal You",
+  "Can’t Win ’Em All",
+  "Family",
+  "Penny",
+  "Paralyzed",
+  "Moonlight",
+  "Come Alive",
+]
+
+links = [
+  { to = "the-black-keys", type = "similar", proximity = 4, note = "Same stripped-down, fuzzed-out blues-garage sound; Dan Auerbach produced Head in the Dirt." },
+  { to = "the-white-stripes", type = "influence", proximity = 4, note = "Raw two-piece-style garage blues revival that shaped his early records." },
+  { to = "ty-segall", type = "similar", proximity = 3, note = "California garage rock of the same era, loud and lo-fi." },
+  { to = "black-lips", type = "similar", proximity = 3, note = "Scrappy, retro garage punk with a rock'n'roll swagger." },
+  { to = "nick-waterhouse", type = "scene", proximity = 3, note = "Fellow retro-minded Los Angeles act on the Innovative Leisure label." },
+]

@@ -5,4 +5,28 @@ spotify = "2ye2Wgw4gimLv2eAKyk1NB"
 begin = "1981"
 origin = "Los Angeles"
 
-tags = ["us", "80s"]
+tags = ["thrash-metal", "heavy-metal", "hard-rock", "us", "80s"]
+
+tops = [
+  "Enter Sandman",
+  "Master of Puppets",
+  "Nothing Else Matters",
+  "One",
+  "The Unforgiven",
+  "Fade to Black",
+  "For Whom the Bell Tolls",
+  "Seek & Destroy",
+  "Sad but True",
+  "Battery",
+]
+
+links = [
+  { to = "megadeth", type = "similar", proximity = 5, note = "One of the Big Four of thrash, founded by ex-Metallica guitarist Dave Mustaine." },
+  { to = "slayer", type = "similar", proximity = 5, note = "Another Big Four thrash band from 1980s California." },
+  { to = "anthrax", type = "similar", proximity = 4, note = "Big Four thrash band from the same era." },
+  { to = "exodus", type = "scene", proximity = 4, note = "Bay Area thrash pioneers and Kirk Hammett's former band." },
+  { to = "testament", type = "scene", proximity = 4, note = "Core band of the Bay Area thrash scene." },
+  { to = "diamond-head", type = "influence", proximity = 4, note = "NWOBHM band Metallica covered heavily, including \"Am I Evil?\"." },
+  { to = "motorhead", type = "influence", proximity = 4, note = "Speed and aggression that shaped early Metallica." },
+  { to = "iron-maiden", type = "influence", proximity = 3, note = "Their NWOBHM twin-guitar style fed into Metallica's sound." },
+]

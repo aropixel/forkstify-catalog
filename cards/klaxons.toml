@@ -6,4 +6,26 @@ begin = "2005"
 end = "2015"
 origin = "New Cross"
 
-tags = ["uk", "2000s"]
+tags = ["new-rave", "indie-rock", "dance-punk", "alternative-dance", "uk", "2000s"]
+
+tops = [
+  "Golden Skans",
+  "Atlantis to Interzone",
+  "Gravity's Rainbow",
+  "It’s Not Over Yet",
+  "Magick",
+  "As Above, So Below",
+  "Two Receivers",
+  "Echoes",
+  "Totem on the Timeline",
+  "There Is No Other Time",
+]
+
+links = [
+  { to = "new-young-pony-club", type = "scene", proximity = 4, note = "London new rave peers of 2006–07." },
+  { to = "hadouken", type = "scene", proximity = 4, note = "Same new rave wave mixing indie and rave." },
+  { to = "shitdisco", type = "scene", proximity = 4, note = "Dance-punk band from the new rave moment." },
+  { to = "late-of-the-pier", type = "similar", proximity = 4, note = "Strange, synth-heavy UK indie dance of the same era." },
+  { to = "friendly-fires", type = "similar", proximity = 4, note = "British indie band with dance-floor rhythms." },
+  { to = "bloc-party", type = "scene", proximity = 3, note = "London indie with dance-punk energy, same years." },
+]

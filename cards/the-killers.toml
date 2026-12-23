@@ -5,4 +5,26 @@ spotify = "0C0XlULifJtAgn6ZNCW2eu"
 begin = "2001"
 origin = "Las Vegas"
 
-tags = ["us", "2000s"]
+tags = ["alternative-rock", "post-punk-revival", "new-wave", "heartland-rock", "us", "2000s"]
+
+tops = [
+  "Mr Brightside",
+  "Somebody Told Me",
+  "When You Were Young",
+  "Human",
+  "All These Things That I’ve Done",
+  "Read My Mind",
+  "Smile Like You Mean It",
+  "Spaceman",
+  "Runaways",
+  "A Dustland Fairytale",
+]
+
+links = [
+  { to = "bruce-springsteen", type = "influence", proximity = 4, note = "Source of the big heartland-rock sound on Sam's Town and later albums." },
+  { to = "new-order", type = "influence", proximity = 4, note = "Their synth-driven rock is all over Hot Fuss." },
+  { to = "franz-ferdinand", type = "similar", proximity = 4, note = "Dance-friendly post-punk revival band from the same 2004 wave." },
+  { to = "duran-duran", type = "influence", proximity = 3, note = "Glossy new-wave hooks and synths." },
+  { to = "kings-of-leon", type = "similar", proximity = 3, note = "American arena indie rock from the same period." },
+  { to = "editors", type = "similar", proximity = 3, note = "Big-sounding post-punk revival rock." },
+]

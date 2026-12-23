@@ -5,4 +5,25 @@ spotify = "4kYSro6naA4h99UJvo89HB"
 begin = "1992"
 origin = "The Bronx"
 
-tags = ["us"]
+tags = ["hip-hop", "trap", "pop-rap", "east-coast-hip-hop", "us"]
+
+tops = [
+  "Bodak Yellow (Money Moves)",
+  "I Like It",
+  "WAP",
+  "Up",
+  "Girls Like You",
+  "Taki Taki",
+  "Be Careful",
+  "Money",
+  "Press",
+  "Bartier Cardi",
+]
+
+links = [
+  { to = "megan-thee-stallion", type = "similar", proximity = 5, note = "Her partner on WAP, with the same brash, explicit female rap." },
+  { to = "nicki-minaj", type = "similar", proximity = 4, note = "New York female rap star whose path Cardi followed and rivaled." },
+  { to = "city-girls", type = "similar", proximity = 4, note = "The same raunchy, bold trap from female rappers." },
+  { to = "glorilla", type = "similar", proximity = 4, note = "A punchy, confident female rapper who collaborates with Cardi." },
+  { to = "latto", type = "similar", proximity = 3, note = "Female trap-pop rap from the same era." },
+]

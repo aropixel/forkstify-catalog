@@ -5,4 +5,25 @@ spotify = "4PtVXWSOmF4Tox1jj6ctSq"
 begin = "1997"
 origin = "Monterrey"
 
-tags = ["mx", "90s"]
+tags = ["alternative-rock", "latin-rock", "electronica", "alternative-hip-hop", "mx", "90s"]
+
+tops = [
+  "Niño bomba",
+  "Mr. P. Mosh",
+  "Monster Truck",
+  "Afroman",
+  "Human Disco Ball",
+  "Peligroso pop",
+  "Te lo juro por Madonna (Si ’ombe ’ta güeno)",
+  "Nalguita",
+  "Aquamosh",
+]
+
+links = [
+  { to = "control-machete", type = "scene", proximity = 4, note = "Part of the late-90s Monterrey 'Avanzada Regia' wave." },
+  { to = "kinky", type = "scene", proximity = 4, note = "Monterrey electronic-rock band of the same scene." },
+  { to = "zurdok", type = "scene", proximity = 3, note = "Monterrey alternative rock of the same era." },
+  { to = "beck", type = "similar", proximity = 4, note = "Genre-collage mix of rock, hip hop and lounge." },
+  { to = "cafe-tacvba", type = "similar", proximity = 3, note = "Eclectic, playful Mexican alternative rock." },
+  { to = "molotov", type = "similar", proximity = 3, note = "Bilingual Mexican rap-rock of the late 90s." },
+]

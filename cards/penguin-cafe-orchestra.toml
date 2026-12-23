@@ -5,4 +5,25 @@ spotify = "6rAZ6OYwAXqykSlPxqGy8E"
 begin = "1973"
 end = "1997"
 
-tags = ["uk", "70s"]
+tags = ["post-minimalism", "chamber-folk", "modern-classical", "uk", "70s"]
+
+tops = [
+  "Music for a Found Harmonium",
+  "Perpetuum Mobile",
+  "Telephone and Rubber Band",
+  "Air à Danser",
+  "Salty Bean Fumble",
+  "Bean Fields",
+  "Paul's Dance",
+  "Dirt",
+  "Zopf: Giles Farnaby's Dream",
+  "Air",
+]
+
+links = [
+  { to = "michael-nyman", type = "scene", proximity = 4, note = "British minimalist of the same era with a similarly rhythmic, accessible chamber sound." },
+  { to = "gavin-bryars", type = "scene", proximity = 4, note = "Also part of the 1970s British experimental scene, and also released on Eno's Obscure label." },
+  { to = "brian-eno", type = "influence", proximity = 3, note = "Released their debut album on his Obscure label." },
+  { to = "yann-tiersen", type = "similar", proximity = 3, note = "Whimsical acoustic minimalism built on toy-like instruments and folk tunes." },
+  { to = "rachel-s", type = "similar", proximity = 3, note = "Chamber ensemble that also sits between minimalism and folk." },
+]

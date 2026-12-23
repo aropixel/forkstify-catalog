@@ -6,4 +6,26 @@ begin = "1996"
 end = "2025"
 origin = "Ajax"
 
-tags = ["ca", "90s"]
+tags = ["pop-punk", "skate-punk", "punk-rock", "alternative-metal", "ca", "90s"]
+
+tops = [
+  "Fat Lip",
+  "In Too Deep",
+  "Still Waiting",
+  "The Hell Song",
+  "Pieces",
+  "Over My Head (Better Off Dead)",
+  "Motivation",
+  "We're All To Blame",
+  "Walking Disaster",
+  "Landmines",
+]
+
+links = [
+  { to = "blink-182", type = "similar", proximity = 5, note = "Bratty, hooky pop punk from the same turn-of-the-millennium wave." },
+  { to = "simple-plan", type = "scene", proximity = 4, note = "Fellow Canadian pop punk band of the early 2000s." },
+  { to = "good-charlotte", type = "similar", proximity = 4, note = "Mainstream pop punk from the same era with the same audience." },
+  { to = "new-found-glory", type = "similar", proximity = 4, note = "Pop punk of the same generation." },
+  { to = "the-offspring", type = "influence", proximity = 4, note = "Fast, metal-tinged skate punk that shaped Sum 41's sound." },
+  { to = "billy-talent", type = "scene", proximity = 3, note = "Ontario punk-rock band from the same 2000s Canadian scene." },
+]

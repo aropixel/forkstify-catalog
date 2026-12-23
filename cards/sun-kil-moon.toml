@@ -5,4 +5,26 @@ spotify = "4G0XDEk7RbA4BBCTs917U9"
 begin = "2002"
 origin = "San Francisco"
 
-tags = ["us", "2000s"]
+tags = ["slowcore", "indie-folk", "singer-songwriter", "spoken-word", "us", "2000s"]
+
+tops = [
+  "Carry Me Ohio",
+  "Glenn Tipton",
+  "Salvador Sanchez",
+  "Duk Koo Kim",
+  "Carissa",
+  "I Can’t Live Without My Mother’s Love",
+  "Ben’s My Friend",
+  "Micheline",
+  "Heron Blue",
+  "Moorestown",
+]
+
+links = [
+  { to = "bill-callahan", type = "similar", proximity = 4, note = "Deadpan, literary baritone songwriting in slow, spare settings." },
+  { to = "low", type = "similar", proximity = 4, note = "Founding slowcore band: hushed, slow and melancholy." },
+  { to = "songs-ohia", type = "similar", proximity = 4, note = "Bleak, slow, deeply personal American songwriting." },
+  { to = "neil-young", type = "influence", proximity = 4, note = "Long, mournful guitar epics like those on Ghosts of the Great Highway owe a lot to him." },
+  { to = "bonnie-prince-billy", type = "similar", proximity = 3, note = "Intimate, folk-based indie songwriting." },
+  { to = "nick-drake", type = "influence", proximity = 3, note = "Fingerpicked nylon-string melancholy." },
+]

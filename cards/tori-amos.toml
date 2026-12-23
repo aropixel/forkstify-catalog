@@ -5,4 +5,27 @@ spotify = "1KsASRNugxU85T0u6zSg32"
 begin = "1963"
 origin = "Newton"
 
-tags = ["us"]
+tags = ["singer-songwriter", "piano-rock", "alternative-rock", "art-pop", "us"]
+
+tops = [
+  "Silent All These Years",
+  "Cornflake Girl",
+  "Winter",
+  "Crucify",
+  "China",
+  "Me and a Gun",
+  "Precious Things",
+  "Professional Widow",
+  "Spark",
+  "a sorta fairytale",
+]
+
+links = [
+  { to = "kate-bush", type = "influence", proximity = 5, note = "The clearest model for her theatrical, piano-led art pop." },
+  { to = "fiona-apple", type = "similar", proximity = 4, note = "A piano-playing singer-songwriter writing raw, confessional songs." },
+  { to = "pj-harvey", type = "scene", proximity = 4, note = "Part of the same wave of intense female alternative artists in the 1990s." },
+  { to = "bjork", type = "similar", proximity = 3, note = "An adventurous, idiosyncratic female art-pop voice from the same 1990s generation." },
+  { to = "joni-mitchell", type = "influence", proximity = 3, note = "A founding figure of the introspective, harmonically rich singer-songwriter tradition." },
+  { to = "regina-spektor", type = "similar", proximity = 3, note = "A piano singer-songwriter with quirky, story-driven songs, often compared to Amos." },
+  { to = "sarah-mclachlan", type = "scene", proximity = 3, note = "A 1990s female singer-songwriter with piano-based alternative pop." },
+]

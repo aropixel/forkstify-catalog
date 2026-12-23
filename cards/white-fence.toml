@@ -3,4 +3,25 @@ name = "White Fence"
 mbid = "68548de4-c045-426a-9745-b52a8a22d2d2"
 spotify = "5gH9MJvoI7pN9bohESzYaA"
 
-tags = ["us"]
+tags = ["psychedelic-rock", "garage-psych", "neo-psychedelia", "lo-fi", "us"]
+
+tops = [
+  "Harness",
+  "Lizards First",
+  "Baxter Corner",
+  "Like That",
+  "Chairs in the Dark",
+  "Swagger Vets And Double Moon",
+  "Anger! Who Keeps You Under?",
+  "Growing Faith",
+  "Time",
+  "Pink Gorilla",
+]
+
+links = [
+  { to = "ty-segall", type = "similar", proximity = 5, note = "Fellow California garage-psych songwriter and close collaborator." },
+  { to = "osees", type = "scene", proximity = 4, note = "Same West Coast garage-psych revival scene of the early 2010s." },
+  { to = "syd-barrett", type = "influence", proximity = 4, note = "Presley's wobbly, whimsical lo-fi psych owes a lot to Barrett." },
+  { to = "the-kinks", type = "influence", proximity = 3, note = "Sixties British pop melodies run through White Fence's songs." },
+  { to = "jacco-gardner", type = "similar", proximity = 3, note = "Another baroque, sixties-minded psych-pop revivalist." },
+]

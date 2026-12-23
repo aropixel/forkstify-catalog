@@ -5,4 +5,26 @@ spotify = "0C8ZW7ezQVs4URX5aX7Kqx"
 begin = "1992"
 origin = "Grand Prairie"
 
-tags = ["us"]
+tags = ["pop", "dance-pop", "electropop", "teen-pop", "us"]
+
+tops = [
+  "Lose You To Love Me",
+  "Good for You",
+  "Come & Get It",
+  "Love You Like a Love Song",
+  "Same Old Love",
+  "Hands to Myself",
+  "Bad Liar",
+  "Wolves",
+  "It Ain’t Me",
+  "Who Says",
+]
+
+links = [
+  { to = "demi-lovato", type = "similar", proximity = 5, note = "Also came up through Disney and moved into mainstream pop." },
+  { to = "miley-cyrus", type = "similar", proximity = 4, note = "Another Disney star who became a pop star." },
+  { to = "ariana-grande", type = "similar", proximity = 4, note = "Child-TV actor turned chart pop singer from the same generation." },
+  { to = "sabrina-carpenter", type = "similar", proximity = 4, note = "Disney Channel actor turned pop singer." },
+  { to = "taylor-swift", type = "similar", proximity = 3, note = "A close friend making mainstream confessional pop in the same era." },
+  { to = "camila-cabello", type = "similar", proximity = 3, note = "Latin-American pop singer moving between English and Spanish pop." },
+]

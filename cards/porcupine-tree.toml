@@ -5,4 +5,26 @@ spotify = "5NXHXK6hOCotCF8lvGM1I0"
 begin = "1987"
 origin = "Hemel Hempstead"
 
-tags = ["uk", "80s"]
+tags = ["progressive-rock", "progressive-metal", "psychedelic-rock", "space-rock", "uk", "80s"]
+
+tops = [
+  "Trains",
+  "Blackest Eyes",
+  "Lazarus",
+  "Arriving Somewhere but Not Here",
+  "Anesthetize",
+  "Fear of a Blank Planet",
+  "The Sound of Muzak",
+  "Shallow",
+  "Time Flies",
+  "Stars Die",
+]
+
+links = [
+  { to = "riverside", type = "similar", proximity = 5, note = "Modern prog that mixes melancholy and metal in a way modelled closely on Porcupine Tree." },
+  { to = "opeth", type = "similar", proximity = 4, note = "Progressive metal tied closely to Porcupine Tree; Steven Wilson produced Opeth's records." },
+  { to = "anathema", type = "similar", proximity = 4, note = "British atmospheric prog rock with the same melancholy feel." },
+  { to = "the-pineapple-thief", type = "similar", proximity = 4, note = "British melodic prog rock in the same vein, now with Gavin Harrison on drums." },
+  { to = "pink-floyd", type = "influence", proximity = 4, note = "Their space-rock and psychedelic sound shaped Porcupine Tree's early work." },
+  { to = "katatonia", type = "similar", proximity = 3, note = "Dark, melodic prog-metal that shares the same moody atmosphere." },
+]

@@ -5,4 +5,26 @@ spotify = "7LuYiSXiWs86rwWJjEEgB9"
 begin = "1988"
 origin = "Seattle"
 
-tags = ["us", "80s"]
+tags = ["grunge", "garage-punk", "alternative-rock", "punk-blues", "us", "80s"]
+
+tops = [
+  "Touch Me I'm Sick",
+  "Suck You Dry",
+  "In ’n’ Out of Grace",
+  "Here Comes Sickness",
+  "Good Enough",
+  "Let It Slide",
+  "Sweet Young Thing Ain't Sweet No More",
+  "You Got It (Keep It Outta My Face)",
+  "Into the Drink",
+  "Generation Genocide",
+]
+
+links = [
+  { to = "the-stooges", type = "influence", proximity = 5, note = "Their raw, fuzzed-out garage punk is Mudhoney's core blueprint." },
+  { to = "nirvana", type = "scene", proximity = 4, note = "Sub Pop labelmates at the heart of the Seattle grunge scene." },
+  { to = "tad", type = "scene", proximity = 4, note = "Heavy, sludgy Sub Pop grunge of the same years." },
+  { to = "soundgarden", type = "scene", proximity = 3, note = "Early Seattle grunge pioneers." },
+  { to = "sonic-youth", type = "similar", proximity = 3, note = "Noisy allies who shared a split single and tours with them." },
+  { to = "blue-cheer", type = "influence", proximity = 3, note = "Proto-grunge fuzz they openly admired." },
+]

@@ -5,4 +5,23 @@ spotify = "1lO13Grp3I1AsIbcACRWvv"
 begin = "1993"
 origin = "Kapellen"
 
-tags = ["be", "90s"]
+tags = ["alternative-rock", "pop-rock", "indie-rock", "be", "90s"]
+
+tops = [
+  "Not an Addict",
+  "I Smoke a Lot",
+  "Everything for Free",
+  "Believe",
+  "Almost Happy",
+  "Cocoon Crash",
+  "A Sound That Only You Can Hear",
+  "Mr Freeze",
+  "Echo Mountain",
+  "Busy",
+]
+
+links = [
+  { to = "the-cranberries", type = "similar", proximity = 4, note = "Mid-90s alternative rock led by a distinctive female voice, with a similar mix of soft and loud." },
+  { to = "hooverphonic", type = "scene", proximity = 3, note = "Belgian band from the same era that also broke through internationally." },
+  { to = "deus", type = "scene", proximity = 3, note = "Leading figures of the 90s Belgian (Antwerp-area) rock scene." },
+]

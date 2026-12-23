@@ -5,4 +5,25 @@ spotify = "3Zi9cVUyWeAFjxEHn3bCqZ"
 begin = "1944"
 origin = "Sofia"
 
-tags = ["fr"]
+tags = ["ye-ye", "chanson-francaise", "pop", "fr"]
+
+tops = [
+  "La Plus Belle pour aller danser",
+  "La Maritza",
+  "Comme un garçon",
+  "Irrésistiblement",
+  "Tous mes copains",
+  "Nicolas",
+  "Qu'est-ce qui fait pleurer les blondes ?",
+  "Le Loco Motion",
+  "Il y a deux filles en moi",
+  "Si je chante",
+]
+
+links = [
+  { to = "francoise-hardy", type = "scene", proximity = 5, note = "Both were leading female stars of 1960s French yé-yé." },
+  { to = "sheila", type = "similar", proximity = 5, note = "Another yé-yé idol who later moved into disco-era variété, as Vartan did." },
+  { to = "france-gall", type = "scene", proximity = 4, note = "Yé-yé star of the same years." },
+  { to = "claude-francois", type = "scene", proximity = 4, note = "A fellow 'Salut les copains' idol who also adapted US hits into French." },
+  { to = "eddy-mitchell", type = "scene", proximity = 3, note = "French rock and roll from the same early-60s generation." },
+]

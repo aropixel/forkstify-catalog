@@ -5,4 +5,24 @@ spotify = "4VuZOySa9AIegZZzNIjPLC"
 begin = "1970"
 origin = "Amiens"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "fr"]
+
+tops = [
+  "Adrienne",
+  "Avril 4000",
+  "Non merci",
+  "Mes épaules",
+  "Ma crise",
+  "Un homme",
+  "Embrasse ma femme",
+  "Le grand amour",
+  "Les cent prochaines années",
+]
+
+links = [
+  { to = "vincent-delerm", type = "similar", proximity = 4, note = "Soft, piano-led, wry French chanson of the 2000s." },
+  { to = "mathieu-boogaerts", type = "similar", proximity = 4, note = "Minimal, quirky and tender nouvelle chanson." },
+  { to = "florent-marchet", type = "similar", proximity = 4, note = "Delicate, story-driven French pop songwriting." },
+  { to = "bertrand-belin", type = "scene", proximity = 3, note = "A fellow figure of the same French nouvelle chanson scene." },
+  { to = "jp-nataf", type = "scene", proximity = 3, note = "Understated French pop from the same circle." },
+]

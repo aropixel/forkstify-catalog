@@ -5,4 +5,26 @@ spotify = "62k5LKMhymqlDNo2DWOvvv"
 begin = "1982"
 origin = "Hamburg"
 
-tags = ["de"]
+tags = ["electro-house", "techno", "electroclash", "acid-house", "de"]
+
+tops = [
+  "& Down",
+  "Oh!",
+  "Jeffer",
+  "Starter",
+  "XTC",
+  "Lava Lava",
+  "Don't Believe the Hype",
+  "Ich R U",
+  "What You Want",
+  "Overthrow",
+]
+
+links = [
+  { to = "justice", type = "similar", proximity = 5, note = "Distorted, rock-edged French electro of the same late-2000s wave." },
+  { to = "digitalism", type = "scene", proximity = 4, note = "German electro-house duo from Hamburg's same era and sound." },
+  { to = "erol-alkan", type = "similar", proximity = 4, note = "A fellow DJ-producer of the gritty electro and remix scene." },
+  { to = "mr-oizo", type = "similar", proximity = 4, note = "Raw, offbeat filtered electro; the two worked together in Handbraekes." },
+  { to = "sebastian", type = "similar", proximity = 4, note = "Aggressive, compressed Ed Banger electro close to Boys Noize's sound." },
+  { to = "crookers", type = "similar", proximity = 3, note = "Blog-house era electro remixers with the same banging energy." },
+]

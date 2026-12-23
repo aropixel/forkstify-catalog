@@ -6,4 +6,26 @@ begin = "1992"
 end = "2024"
 origin = "Chicago"
 
-tags = ["us", "90s"]
+tags = ["noise-rock", "math-rock", "post-hardcore", "us", "90s"]
+
+tops = [
+  "The End of Radio",
+  "Prayer to God",
+  "Wingwalker",
+  "My Black Ass",
+  "Squirrel Song",
+  "Dude Incredible",
+  "Crow",
+  "Canaveral",
+  "Steady as She Goes",
+  "Doris",
+]
+
+links = [
+  { to = "big-black", type = "influence", proximity = 5, note = "Steve Albini's earlier band, whose abrasive guitar sound Shellac built on." },
+  { to = "the-jesus-lizard", type = "similar", proximity = 4, note = "Bass-heavy, abrasive Touch and Go noise rock from the same Chicago circle." },
+  { to = "rapeman", type = "similar", proximity = 4, note = "Albini's band between Big Black and Shellac, with the same harsh minimalism." },
+  { to = "uzeda", type = "similar", proximity = 4, note = "Angular noise rock recorded by Albini, closely related in sound." },
+  { to = "slint", type = "similar", proximity = 3, note = "Precise, angular guitar rock from the same 1990s US underground." },
+  { to = "mission-of-burma", type = "influence", proximity = 3, note = "Post-punk forebears of the taut, wiry trio approach." },
+]

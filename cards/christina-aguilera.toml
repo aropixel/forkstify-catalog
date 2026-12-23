@@ -5,4 +5,26 @@ spotify = "1l7ZsJRRS8wlW3WfJfPfNS"
 begin = "1980"
 origin = "Staten Island"
 
-tags = ["us"]
+tags = ["dance-pop", "pop", "contemporary-r-and-b", "latin-pop", "us"]
+
+tops = [
+  "Genie in a Bottle",
+  "Beautiful",
+  "Dirrty",
+  "Fighter",
+  "What a Girl Wants",
+  "Come on Over (All I Want Is You)",
+  "Ain't No Other Man",
+  "Hurt",
+  "Candyman",
+  "I Turn to You",
+]
+
+links = [
+  { to = "britney-spears", type = "similar", proximity = 5, note = "Fellow Mickey Mouse Club alumna and late-'90s teen-pop rival." },
+  { to = "mariah-carey", type = "similar", proximity = 4, note = "Melismatic pop/R&B diva who shaped her vocal style." },
+  { to = "p-nk", type = "similar", proximity = 3, note = "Pop peer of the same era; they shared 'Lady Marmalade'." },
+  { to = "jessica-simpson", type = "similar", proximity = 3, note = "Big-voiced teen-pop singer of the same wave." },
+  { to = "mandy-moore", type = "similar", proximity = 3, note = "Turn-of-the-century teen-pop contemporary." },
+  { to = "etta-james", type = "influence", proximity = 3, note = "Her soul belting was a model, and an inspiration for 'Back to Basics'." },
+]

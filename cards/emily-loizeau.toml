@@ -5,4 +5,23 @@ spotify = "7iz1puzdJivBhh6akJYp09"
 begin = "1975"
 origin = "Neuilly-sur-Seine"
 
-tags = []
+tags = ["chanson-francaise", "singer-songwriter", "indie-folk"]
+
+tops = [
+  "L'autre bout du monde",
+  "Je ne sais pas choisir",
+  "Pays sauvage",
+  "London Town",
+  "Jasseron",
+  "Sister",
+  "La folie en tête",
+  "Mona",
+  "Le poids de l'existence",
+]
+
+links = [
+  { to = "jeanne-cherhal", type = "scene", proximity = 4, note = "Piano-led French chanson songwriter of the same 2000s wave." },
+  { to = "camille", type = "scene", proximity = 3, note = "Adventurous French singer of the same generation." },
+  { to = "keren-ann", type = "similar", proximity = 3, note = "Bilingual French and English folk-tinged songwriting." },
+  { to = "lhasa-de-sela", type = "similar", proximity = 3, note = "Folk-rooted songs in several languages, sung in a dark, intimate voice." },
+]

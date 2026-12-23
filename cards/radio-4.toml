@@ -5,4 +5,24 @@ spotify = "2oWyxHNcxMcrvNIHMX2apR"
 begin = "1999"
 origin = "Brooklyn"
 
-tags = ["us", "90s"]
+tags = ["dance-punk-revival", "post-punk-revival", "dance-punk", "us", "90s"]
+
+tops = [
+  "Dance to the Underground",
+  "Struggle",
+  "Party Crashers",
+  "Eyes Wide Open",
+  "Absolute Affirmation",
+  "Enemies Like This",
+  "Start a Fire",
+  "State of Alert",
+  "Save Your City",
+]
+
+links = [
+  { to = "the-rapture", type = "scene", proximity = 5, note = "New York dance-punk band of the same years, also produced by DFA." },
+  { to = "lcd-soundsystem", type = "scene", proximity = 4, note = "DFA's James Murphy co-produced Gotham! during the same New York dance-punk wave." },
+  { to = "gang-of-four", type = "influence", proximity = 4, note = "Their angular, political funk-punk is the template for Radio 4's sound." },
+  { to = "esg", type = "influence", proximity = 3, note = "Early-'80s New York funk-punk that the band drew on." },
+  { to = "the-clash", type = "influence", proximity = 3, note = "Radio 4 took the Clash's mix of politics and dub into their own music." },
+]

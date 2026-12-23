@@ -5,4 +5,27 @@ spotify = "3eqjTLE0HfPfh78zjh6TqT"
 begin = "1949"
 origin = "Long Branch"
 
-tags = ["us"]
+tags = ["heartland-rock", "rock", "singer-songwriter", "roots-rock", "us"]
+
+tops = [
+  "Born to Run",
+  "Thunder Road",
+  "Born in the U.S.A.",
+  "Dancing in the Dark",
+  "Badlands",
+  "The River",
+  "Hungry Heart",
+  "Atlantic City",
+  "Streets of Philadelphia",
+  "Jungleland",
+]
+
+links = [
+  { to = "tom-petty-and-the-heartbreakers", type = "similar", proximity = 4, note = "Fellow American heartland rock stalwarts." },
+  { to = "john-mellencamp", type = "similar", proximity = 4, note = "Working-class heartland rock storytelling." },
+  { to = "bob-seger", type = "similar", proximity = 4, note = "Blue-collar American rock anthems of the same era." },
+  { to = "southside-johnny-and-the-asbury-jukes", type = "scene", proximity = 4, note = "Asbury Park, New Jersey bar-band scene peers." },
+  { to = "bob-dylan", type = "influence", proximity = 4, note = "Major lyrical influence, especially on his early albums." },
+  { to = "roy-orbison", type = "influence", proximity = 3, note = "Operatic rock ballad sound that shaped Born to Run." },
+  { to = "the-gaslight-anthem", type = "influence", proximity = 3, note = "New Jersey band openly built on his sound." },
+]

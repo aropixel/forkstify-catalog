@@ -5,4 +5,25 @@ spotify = "54BZLczVMsW9sPSIcUst1a"
 begin = "1995"
 origin = "Repentigny"
 
-tags = ["90s"]
+tags = ["neo-trad", "folk-rock", "chanson-quebecoise", "country-rock", "90s"]
+
+tops = [
+  "Les étoiles filantes",
+  "Toune d’automne",
+  "Plus rien",
+  "L’Amérique pleure",
+  "Ti-cul",
+  "Marcel Galarneau",
+  "En berne",
+  "Awikatchikaën",
+  "Les routes du bonheur",
+  "Droit devant",
+]
+
+links = [
+  { to = "mes-aieux", type = "similar", proximity = 5, note = "Quebec néo-trad band mixing folk tradition with satirical lyrics." },
+  { to = "les-colocs", type = "similar", proximity = 4, note = "Festive Quebec band with socially aware songs." },
+  { to = "la-bottine-souriante", type = "influence", proximity = 4, note = "Quebec trad reels that shaped the Cowboys' folk side." },
+  { to = "plume-latraverse", type = "influence", proximity = 3, note = "Colloquial, satirical Québécois songwriting the band draws on." },
+  { to = "les-trois-accords", type = "scene", proximity = 3, note = "Quebec rock band of the 2000s known for humorous lyrics in joual." },
+]

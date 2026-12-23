@@ -6,4 +6,26 @@ begin = "1975"
 end = "1987"
 origin = "Westminster"
 
-tags = ["uk", "70s"]
+tags = ["progressive-rock", "art-rock", "soft-rock", "pop-rock", "uk", "70s"]
+
+tops = [
+  "Eye in the Sky",
+  "Games People Play",
+  "Time",
+  "Sirius",
+  "Don’t Answer Me",
+  "Old and Wise",
+  "I Wouldn’t Want to Be Like You",
+  "Lucifer",
+  "The Raven",
+  "Prime Time",
+]
+
+links = [
+  { to = "pink-floyd", type = "influence", proximity = 4, note = "Alan Parsons engineered The Dark Side of the Moon, and the Project's polished concept-album sound grew out of it." },
+  { to = "supertramp", type = "similar", proximity = 4, note = "British art rock from the same years that also became radio-friendly soft rock." },
+  { to = "10cc", type = "similar", proximity = 4, note = "Studio-perfectionist British pop-prog of the same era." },
+  { to = "electric-light-orchestra", type = "similar", proximity = 3, note = "Orchestral, studio-crafted British pop rock of the late 70s." },
+  { to = "camel", type = "similar", proximity = 3, note = "Melodic, mostly instrumental British prog." },
+  { to = "barclay-james-harvest", type = "similar", proximity = 3, note = "Lush, symphonic and melodic British progressive rock." },
+]

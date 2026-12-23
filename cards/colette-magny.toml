@@ -6,4 +6,25 @@ begin = "1926"
 end = "1997"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-a-texte", "blues", "vocal-jazz", "avant-garde", "fr"]
+
+tops = [
+  "Mélocoton",
+  "Frappe ton cœur",
+  "Co-opération",
+  "Choisis ton opium",
+  "Feu et Rythme",
+  "Vietnam 67",
+  "Répression",
+  "Saint James Infirmary",
+  "Strange Fruit",
+  "Nobody Knows You When You’re Down and Out",
+]
+
+links = [
+  { to = "catherine-ribeiro", type = "similar", proximity = 4, note = "Another radical, politically committed French singer who pushed chanson toward experimental music." },
+  { to = "brigitte-fontaine", type = "scene", proximity = 3, note = "Part of the same Parisian avant-garde chanson scene of the late 1960s and 1970s." },
+  { to = "francesca-solleville", type = "scene", proximity = 3, note = "A fellow singer of engaged, left-wing French chanson from the same era." },
+  { to = "bessie-smith", type = "influence", proximity = 4, note = "Magny built her blues repertoire on Bessie Smith's songs and vocal style." },
+  { to = "billie-holiday", type = "influence", proximity = 3, note = "A jazz vocal model whose songs, such as Strange Fruit, Magny sang." },
+]

@@ -4,4 +4,26 @@ mbid = "a181595e-5b84-4439-a5f4-f548ddfb64df"
 spotify = "6NrkINd80slV25wkBu9mEB"
 origin = "Blacksburg"
 
-tags = ["us"]
+tags = ["dream-pop", "indie-pop", "jangle-pop", "synth-pop", "us"]
+
+tops = [
+  "Chinatown",
+  "Live in Dreams",
+  "Summer Holiday",
+  "Shadow",
+  "Paradise",
+  "Nowhere",
+  "Golden Haze",
+  "To Know You",
+  "Partners in Motion",
+  "Only Heather",
+]
+
+links = [
+  { to = "craft-spells", type = "similar", proximity = 5, note = "Same early-2010s 80s-inspired bedroom dream pop." },
+  { to = "beach-house", type = "similar", proximity = 4, note = "Hazy, reverb-heavy American dream pop." },
+  { to = "diiv", type = "scene", proximity = 4, note = "Captured Tracks label mates with jangly dreamy guitars." },
+  { to = "the-drums", type = "scene", proximity = 4, note = "US indie pop revival of 80s jangle in the same years." },
+  { to = "cocteau-twins", type = "influence", proximity = 4, note = "Ethereal guitar textures behind Wild Nothing's sound." },
+  { to = "the-cure", type = "influence", proximity = 4, note = "Melancholy 80s guitar pop shapes Tatum's songs." },
+]

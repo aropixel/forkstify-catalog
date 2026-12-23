@@ -6,4 +6,26 @@ begin = "1948"
 end = "2012"
 origin = "Boston"
 
-tags = ["us"]
+tags = ["disco", "euro-disco", "hi-nrg", "dance-pop", "us"]
+
+tops = [
+  "I Feel Love",
+  "Hot Stuff",
+  "Bad Girls",
+  "Last Dance",
+  "Love to Love You Baby",
+  "She Works Hard for the Money",
+  "MacArthur Park",
+  "On the Radio",
+  "No More Tears (Enough Is Enough)",
+  "This Time I Know It’s for Real",
+]
+
+links = [
+  { to = "gloria-gaynor", type = "similar", proximity = 4, note = "A fellow diva of 1970s disco anthems." },
+  { to = "sylvester", type = "similar", proximity = 4, note = "Soaring disco and hi-NRG vocals rooted in gospel." },
+  { to = "diana-ross", type = "similar", proximity = 3, note = "A soul star who moved into the disco era with big dancefloor hits." },
+  { to = "chic", type = "scene", proximity = 3, note = "Leaders of the late-1970s American disco boom." },
+  { to = "grace-jones", type = "similar", proximity = 3, note = "Disco diva with a European electronic edge." },
+  { to = "thelma-houston", type = "scene", proximity = 3, note = "A disco-era soul singer from the same late-1970s American scene." },
+]

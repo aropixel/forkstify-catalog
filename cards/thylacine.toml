@@ -5,4 +5,26 @@ spotify = "5If5Tdg66Q5X3L57G7A6Pn"
 begin = "1992"
 origin = "Angers"
 
-tags = ["fr"]
+tags = ["electronica", "downtempo", "melodic-house", "fr"]
+
+tops = [
+  "Train",
+  "Purmamarca",
+  "Poly",
+  "Versailles",
+  "1978",
+  "Murga",
+  "Night Train",
+  "Sal y Tierra",
+  "Distance",
+  "Condor",
+]
+
+links = [
+  { to = "fakear", type = "similar", proximity = 4, note = "French electronica producer making melodic, travel-inspired music with world samples." },
+  { to = "worakls", type = "similar", proximity = 4, note = "French melodic electronic music with strings and classical touches." },
+  { to = "rone", type = "similar", proximity = 4, note = "French melodic electronica that leans cinematic and orchestral." },
+  { to = "superpoze", type = "scene", proximity = 3, note = "Part of the same 2010s wave of French downtempo electronica." },
+  { to = "bonobo", type = "influence", proximity = 3, note = "Model for downtempo electronica built on organic, worldly samples." },
+  { to = "ben-bohmer", type = "similar", proximity = 3, note = "Emotional, melodic electronic music for the same audience." },
+]

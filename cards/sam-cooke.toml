@@ -6,4 +6,26 @@ begin = "1931"
 end = "1964"
 origin = "Clarksdale"
 
-tags = ["us"]
+tags = ["soul", "r-and-b", "gospel", "traditional-pop", "us"]
+
+tops = [
+  "A Change Is Gonna Come",
+  "You Send Me",
+  "Wonderful World",
+  "Bring It On Home to Me",
+  "Chain Gang",
+  "Twistin’ the Night Away",
+  "Cupid",
+  "Another Saturday Night",
+  "Having a Party",
+  "Only Sixteen",
+]
+
+links = [
+  { to = "otis-redding", type = "influence", proximity = 4, note = "Otis idolised Cooke and covered several of his songs." },
+  { to = "jackie-wilson", type = "similar", proximity = 4, note = "Fellow gospel-trained crooner who helped bring R&B into pop at the same time." },
+  { to = "ray-charles", type = "similar", proximity = 4, note = "Co-founder of soul, blending gospel and secular R&B in the same years." },
+  { to = "bobby-womack", type = "influence", proximity = 4, note = "Cooke's protégé, signed with The Valentinos to Cooke's SAR label." },
+  { to = "lou-rawls", type = "scene", proximity = 3, note = "Former gospel colleague who sang backup on Bring It On Home to Me." },
+  { to = "al-green", type = "influence", proximity = 3, note = "His smooth, gospel-rooted soul crooning comes straight from Cooke." },
+]

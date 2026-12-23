@@ -5,4 +5,27 @@ spotify = "3WggbHDpj4rPKbL97zG5MQ"
 begin = "1990"
 origin = "Chicago"
 
-tags = ["us", "90s"]
+tags = ["post-rock", "experimental-rock", "krautrock", "jazz-fusion", "us", "90s"]
+
+tops = [
+  "Djed",
+  "TNT",
+  "Glass Museum",
+  "Seneca",
+  "Gamera",
+  "Ten-Day Interval",
+  "Swung From the Gutters",
+  "Salt the Skies",
+  "Prepare Your Coffin",
+  "In Sarah, Mencken, Christ, and Beethoven There Were Women and Men",
+]
+
+links = [
+  { to = "the-sea-and-cake", type = "scene", proximity = 4, note = "A Chicago band from the same circle, sharing John McEntire." },
+  { to = "gastr-del-sol", type = "scene", proximity = 4, note = "Part of the same 1990s Chicago experimental and post-rock scene, linked to Bundy K. Brown and Jim O'Rourke." },
+  { to = "stereolab", type = "similar", proximity = 4, note = "Krautrock-inspired, motorik experimental pop; McEntire produced their records." },
+  { to = "slint", type = "similar", proximity = 3, note = "Founders of 1990s post-rock, and David Pajo played in both bands." },
+  { to = "isotope-217", type = "scene", proximity = 4, note = "A Chicago jazz-rock offshoot with an overlapping lineup." },
+  { to = "chicago-underground-duo", type = "scene", proximity = 3, note = "Part of the same Chicago jazz and experimental cross-pollination." },
+  { to = "can", type = "influence", proximity = 3, note = "Krautrock groove and studio editing are central to Tortoise's sound." },
+]

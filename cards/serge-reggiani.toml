@@ -6,4 +6,26 @@ begin = "1922"
 end = "2004"
 origin = "Reggio Emilia"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "chanson-a-texte", "fr"]
+
+tops = [
+  "Les loups sont entrés dans Paris",
+  "Il suffirait de presque rien",
+  "Le Petit Garçon",
+  "Sarah",
+  "Ma solitude",
+  "Ma liberté",
+  "L’Italien",
+  "Votre fille a 20 ans",
+  "Le Déserteur",
+  "Ma fille",
+]
+
+links = [
+  { to = "georges-moustaki", type = "influence", proximity = 5, note = "Wrote many of his signature songs, including Sarah, Ma solitude and Ma liberté." },
+  { to = "yves-montand", type = "similar", proximity = 4, note = "Another Italian-born actor-singer who interpreted songs by the great French writers." },
+  { to = "jean-ferrat", type = "scene", proximity = 4, note = "Part of the same generation of literary, socially engaged French chanson." },
+  { to = "leo-ferre", type = "similar", proximity = 4, note = "Poetic chanson that also set the work of poets to music." },
+  { to = "jacques-brel", type = "scene", proximity = 3, note = "A pillar of the same golden age of chanson à texte." },
+  { to = "boris-vian", type = "influence", proximity = 4, note = "His first records were devoted entirely to Vian's songs." },
+]

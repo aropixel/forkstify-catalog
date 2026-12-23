@@ -5,4 +5,26 @@ spotify = "3X0tJzVYoWlfjLYI0Ridsw"
 begin = "1959"
 origin = "Santa Monica"
 
-tags = ["us"]
+tags = ["singer-songwriter", "contemporary-folk", "folk-pop", "art-pop", "us"]
+
+tops = [
+  "Luka",
+  "Tom's Diner",
+  "Marlene on the Wall",
+  "Left of Center",
+  "Small Blue Thing",
+  "The Queen and the Soldier",
+  "Blood Makes Noise",
+  "Solitude Standing",
+  "In Liverpool",
+  "Caramel",
+]
+
+links = [
+  { to = "tracy-chapman", type = "similar", proximity = 4, note = "Late-80s wave of introspective acoustic singer-songwriters who reached the charts." },
+  { to = "shawn-colvin", type = "scene", proximity = 4, note = "Came up alongside her in New York's Greenwich Village Fast Folk scene." },
+  { to = "joni-mitchell", type = "influence", proximity = 3, note = "A key model for her literate, guitar-based songwriting." },
+  { to = "leonard-cohen", type = "influence", proximity = 4, note = "She often names him as a major influence on her spare, poetic style." },
+  { to = "lou-reed", type = "influence", proximity = 3, note = "Shaped her cool, observational New York storytelling." },
+  { to = "aimee-mann", type = "similar", proximity = 3, note = "Wry, literate pop-folk songwriting from the same generation." },
+]

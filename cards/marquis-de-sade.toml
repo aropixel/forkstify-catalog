@@ -6,4 +6,24 @@ begin = "1977"
 end = "1981"
 origin = "Rennes"
 
-tags = ["fr", "70s"]
+tags = ["post-punk", "coldwave", "new-wave", "fr", "70s"]
+
+tops = [
+  "Conrad Veidt",
+  "Set in Motion Memories",
+  "Rue de Siam / Submarines and Icebergs",
+  "Wanda’s Loving Boy",
+  "Henry",
+  "Air-Tight Cell",
+  "Japanese Spy",
+  "Walls",
+  "Final Fog",
+]
+
+links = [
+  { to = "joy-division", type = "similar", proximity = 4, note = "Tense, cold, dramatic post-punk of the same years." },
+  { to = "magazine", type = "similar", proximity = 4, note = "Angular, theatrical post-punk with art-rock ambition." },
+  { to = "etienne-daho", type = "scene", proximity = 4, note = "Rennes scene; Frank Darcel produced his first album." },
+  { to = "taxi-girl", type = "scene", proximity = 3, note = "Leading French new wave band of the same era." },
+  { to = "kas-product", type = "scene", proximity = 3, note = "Fellow early-80s French coldwave." },
+]

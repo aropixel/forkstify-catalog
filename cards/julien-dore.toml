@@ -5,4 +5,25 @@ spotify = "6jStlKLflTMUN6BajxrNlj"
 begin = "1982"
 origin = "Alès"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "indie-pop", "electropop", "fr"]
+
+tops = [
+  "Paris-Seychelles",
+  "Coco Câline",
+  "Le Lac",
+  "Chou wasabi",
+  "Moi… Lolita",
+  "Kiss Me Forever",
+  "Barracuda II",
+  "La Fièvre",
+  "Les Limites",
+  "Pourvu qu’elles soient douces",
+]
+
+links = [
+  { to = "philippe-katerine", type = "similar", proximity = 4, note = "Quirky, offbeat and tender French pop." },
+  { to = "benjamin-biolay", type = "scene", proximity = 4, note = "A key figure of today's French pop chanson." },
+  { to = "juliette-armanet", type = "similar", proximity = 4, note = "Romantic French pop with a retro touch, inspired by variété." },
+  { to = "christophe", type = "influence", proximity = 4, note = "A dandy, dreamy French pop crooner Doré openly admires." },
+  { to = "vianney", type = "scene", proximity = 3, note = "A popular French singer-songwriter of the same period." },
+]

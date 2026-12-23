@@ -5,4 +5,26 @@ spotify = "7wjeXCtRND2ZdKfMJFu6JC"
 begin = "1996"
 origin = "Hénin-Beaumont"
 
-tags = ["fr"]
+tags = ["pop", "chanson-francaise", "dance-pop", "electropop", "fr"]
+
+tops = [
+  "Jour 1",
+  "Avenir",
+  "Maman",
+  "Jeune (j’ai envie)",
+  "On était beau",
+  "Donne-moi ton coeur",
+  "Si t’étais là",
+  "La Fille",
+  "Secret",
+  "Je vole",
+]
+
+links = [
+  { to = "indila", type = "similar", proximity = 4, note = "French female pop singers of the 2010s with emotional radio ballads." },
+  { to = "kendji-girac", type = "scene", proximity = 3, note = "Fellow The Voice France alumnus who became a mainstream pop star around the same time." },
+  { to = "vitaa", type = "similar", proximity = 3, note = "Mainstream French pop with heartfelt lyrics." },
+  { to = "zaz", type = "similar", proximity = 3, note = "French female voices of 2010s chart chanson-pop." },
+  { to = "angele", type = "similar", proximity = 3, note = "Young francophone pop singer with electropop production." },
+  { to = "clara-luciani", type = "similar", proximity = 3, note = "Contemporary French female pop with chanson roots." },
+]

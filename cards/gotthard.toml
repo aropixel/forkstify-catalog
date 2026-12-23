@@ -5,4 +5,26 @@ spotify = "4DwhNqibDIsxIamSxWb7tQ"
 begin = "1992"
 origin = "Lugano"
 
-tags = ["ch", "90s"]
+tags = ["hard-rock", "heavy-metal", "aor", "ch", "90s"]
+
+tops = [
+  "One Life, One Soul",
+  "Lift U Up",
+  "Heaven",
+  "Anytime, Anywhere",
+  "Mountain Mama",
+  "Hush",
+  "Homerun",
+  "Sister Moon",
+  "Janie's Not Alone",
+  "The Call",
+]
+
+links = [
+  { to = "krokus", type = "scene", proximity = 4, note = "Swiss hard rock leaders; Krokus's Chris von Rohr produced early Gotthard." },
+  { to = "shakra", type = "scene", proximity = 4, note = "Swiss melodic hard rock band of the same generation." },
+  { to = "whitesnake", type = "influence", proximity = 4, note = "Bluesy melodic hard rock with power ballads, a clear model." },
+  { to = "deep-purple", type = "influence", proximity = 3, note = "Classic hard rock roots; Gotthard covered \"Hush\"." },
+  { to = "pink-cream-69", type = "similar", proximity = 3, note = "European melodic hard rock of the 90s." },
+  { to = "bon-jovi", type = "similar", proximity = 3, note = "Big-chorus melodic rock and ballads." },
+]

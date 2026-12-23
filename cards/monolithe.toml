@@ -5,4 +5,26 @@ spotify = "2f06QU4K4aCmsbV3CfqG9m"
 begin = "2001"
 origin = "Paris"
 
-tags = ["fr", "2000s"]
+tags = ["funeral-doom-metal", "doom-metal", "death-doom-metal", "progressive-metal", "fr", "2000s"]
+
+tops = [
+  "Monolithe I",
+  "Monolithe II",
+  "Monolithe III",
+  "Monolithe IV",
+  "Synoecist",
+  "TMA-0",
+  "Delta Scuti",
+  "Okta Khora (Part 1)",
+  "Sputnik-1",
+  "Soyuz",
+]
+
+links = [
+  { to = "esoteric", type = "similar", proximity = 4, note = "Long, cosmic and crushing funeral doom with a psychedelic, spacey side." },
+  { to = "ahab", type = "similar", proximity = 4, note = "Concept-driven funeral doom with an epic, narrative scope." },
+  { to = "shape-of-despair", type = "similar", proximity = 4, note = "Slow, keyboard-heavy and atmospheric funeral doom." },
+  { to = "skepticism", type = "influence", proximity = 4, note = "Founders of the monolithic, organ-laden funeral doom sound Monolithe grew from." },
+  { to = "mournful-congregation", type = "similar", proximity = 3, note = "Melodic, very long-form funeral doom from the same 2000s generation." },
+  { to = "evoken", type = "similar", proximity = 3, note = "Massive, dense funeral and death-doom." },
+]

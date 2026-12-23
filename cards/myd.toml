@@ -5,8 +5,26 @@ spotify = "3QFiymmbJlVBPpnrOatEAk"
 begin = "1987"
 origin = "Lille"
 
-tags = ["fr"]
+tags = ["french-house", "nu-disco", "electropop", "fr"]
 
 links = [
   { to = "trei-degete", type = "member", note = "member (…–…)" },
+  { to = "breakbot", type = "similar", proximity = 4, note = "Sunny, funky Ed Banger nu disco." },
+  { to = "justice", type = "scene", proximity = 4, note = "Ed Banger labelmates and French electro peers." },
+  { to = "boston-bun", type = "similar", proximity = 4, note = "Playful French house of the Ed Banger orbit." },
+  { to = "mr-oizo", type = "scene", proximity = 3, note = "Quirky Ed Banger electronic music with a sense of humor." },
+  { to = "busy-p", type = "scene", proximity = 3, note = "Ed Banger's founder and part of the same French scene." },
+]
+
+tops = [
+  "Moving Men",
+  "The Sun",
+  "Loverini",
+  "Together We Stand",
+  "Muchas",
+  "No Bullshit",
+  "Let You Speak",
+  "Born a Loser",
+  "Song for You",
+  "So High",
 ]

@@ -5,4 +5,26 @@ spotify = "5tth2a3v0sWwV1C7bApBdX"
 begin = "1974"
 origin = "Bedford–Stuyvesant"
 
-tags = ["us"]
+tags = ["east-coast-hip-hop", "hardcore-hip-hop", "gangsta-rap", "pop-rap", "us"]
+
+tops = [
+  "Crush on You",
+  "Not Tonight",
+  "No Time",
+  "Queen Bitch",
+  "How Many Licks?",
+  "Magic Stick",
+  "The Jump Off",
+  "Lighters Up",
+  "Big Momma Thang",
+  "Lady Marmalade (edit)",
+]
+
+links = [
+  { to = "foxy-brown", type = "similar", proximity = 5, note = "Her rival and peer in explicit, glamorous 1990s New York rap." },
+  { to = "trina", type = "similar", proximity = 4, note = "Another raunchy, bold female rapper from the same era." },
+  { to = "nicki-minaj", type = "influence", proximity = 4, note = "Heavily shaped by Lil' Kim's persona and style." },
+  { to = "missy-elliott", type = "scene", proximity = 3, note = "Another leading female rapper of late-1990s hip hop." },
+  { to = "eve", type = "similar", proximity = 3, note = "East Coast female rapper of the same generation." },
+  { to = "remy-ma", type = "similar", proximity = 3, note = "New York female rapper in the same hardcore line." },
+]

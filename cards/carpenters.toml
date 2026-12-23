@@ -6,4 +6,26 @@ begin = "1968"
 end = "1983"
 origin = "Downey"
 
-tags = ["us", "60s"]
+tags = ["soft-rock", "easy-listening", "pop", "sunshine-pop", "us", "60s"]
+
+tops = [
+  "(They Long to Be) Close to You",
+  "We’ve Only Just Begun",
+  "Top of the World",
+  "Yesterday Once More",
+  "Superstar",
+  "Rainy Days and Mondays",
+  "Hurting Each Other",
+  "Goodbye to Love",
+  "For All We Know",
+  "Please Mr. Postman",
+]
+
+links = [
+  { to = "bread", type = "similar", proximity = 4, note = "Gentle early-70s American soft-rock ballads." },
+  { to = "burt-bacharach", type = "influence", proximity = 4, note = "Their breakthrough was a Bacharach song, and his arranging style shaped their sound." },
+  { to = "anne-murray", type = "similar", proximity = 3, note = "A warm contralto singing soft pop ballads in the same era." },
+  { to = "captain-and-tennille", type = "similar", proximity = 3, note = "A wholesome 70s husband-and-wife soft-pop duo." },
+  { to = "the-5th-dimension", type = "similar", proximity = 3, note = "Polished, harmony-rich adult-contemporary pop of the same period." },
+  { to = "dionne-warwick", type = "similar", proximity = 3, note = "Bacharach-style pop ballads with similar refinement." },
+]

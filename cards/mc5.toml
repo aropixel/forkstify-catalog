@@ -6,4 +6,25 @@ begin = "1964"
 end = "1972"
 origin = "Detroit"
 
-tags = ["us", "60s"]
+tags = ["proto-punk", "garage-rock", "hard-rock", "psychedelic-rock", "us", "60s"]
+
+tops = [
+  "Kick Out the Jams",
+  "Looking at You",
+  "Rocket Reducer No. 62 (Rama Lama Fa Fa Fa)",
+  "Ramblin' Rose",
+  "Shakin' Street",
+  "Sister Anne",
+  "Black to Comm",
+  "Motor City Is Burning",
+  "Tonight",
+  "High School",
+]
+
+links = [
+  { to = "the-stooges", type = "scene", proximity = 5, note = "Michigan's other loud proto-punk band of the same years, and they played the same shows." },
+  { to = "the-up", type = "scene", proximity = 4, note = "Ann Arbor sister band from the same White Panther circle." },
+  { to = "radio-birdman", type = "influence", proximity = 4, note = "Australian punk band built squarely on the MC5 and Stooges sound." },
+  { to = "the-hellacopters", type = "influence", proximity = 4, note = "High-energy Scandinavian rock that openly worships the MC5." },
+  { to = "blue-cheer", type = "similar", proximity = 3, note = "Late-60s heavy, overdriven proto-punk and proto-metal." },
+]

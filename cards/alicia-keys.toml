@@ -5,8 +5,27 @@ spotify = "3DiDSECUqqY1AuBP8qtaIa"
 begin = "1981"
 origin = "Manhattan"
 
-tags = ["us"]
+tags = ["contemporary-r-and-b", "neo-soul", "soul", "r-and-b", "us"]
 
 links = [
   { to = "swizz-beatz", type = "family" },
+  { to = "john-legend", type = "similar", proximity = 5, note = "Piano-led modern soul singer-songwriter of the same generation." },
+  { to = "ms-lauryn-hill", type = "influence", proximity = 4, note = "Her hip hop soul blend paved the way for Keys's debut." },
+  { to = "jill-scott", type = "similar", proximity = 4, note = "Neo soul from the same early-2000s wave." },
+  { to = "india-arie", type = "similar", proximity = 4, note = "Uplifting, organic neo soul that broke through in 2001, the same year as Keys." },
+  { to = "mary-j-blige", type = "similar", proximity = 3, note = "New York R&B and soul powerhouse with a gospel-rooted voice." },
+  { to = "erykah-badu", type = "similar", proximity = 3, note = "A key neo soul figure Keys's music grows out of." },
+]
+
+tops = [
+  "Fallin'",
+  "If I Ain’t Got You",
+  "No One",
+  "Girl on Fire",
+  "You Don’t Know My Name",
+  "A Woman's Worth",
+  "Superwoman",
+  "Like You’ll Never See Me Again",
+  "Un-Thinkable (I'm Ready)",
+  "Diary",
 ]

@@ -6,4 +6,25 @@ begin = "1956"
 end = "2022"
 origin = "Creston"
 
-tags = ["us"]
+tags = ["dream-pop", "ethereal-wave", "ambient-pop", "art-pop", "us"]
+
+tops = [
+  "Falling",
+  "Rockin’ Back Inside My Heart",
+  "The World Spins",
+  "Into the Night",
+  "Floating",
+  "Mysteries of Love",
+  "I Float Alone",
+  "Questions in a World of Blue",
+  "She Would Die for Love",
+  "If I Survive (original)",
+]
+
+links = [
+  { to = "cocteau-twins", type = "similar", proximity = 4, note = "Ethereal, reverb-soaked female vocals in a dreamy setting." },
+  { to = "this-mortal-coil", type = "similar", proximity = 4, note = "Slow, otherworldly late-1980s dream-pop atmospheres." },
+  { to = "mazzy-star", type = "similar", proximity = 4, note = "Hushed, languid vocals over slow, haunting music." },
+  { to = "chromatics", type = "influence", proximity = 4, note = "Their noir dream pop draws on the Twin Peaks sound she defined; they also appeared in Twin Peaks: The Return." },
+  { to = "beach-house", type = "influence", proximity = 3, note = "Modern dream pop that owes a debt to her floating, Lynchian style." },
+]

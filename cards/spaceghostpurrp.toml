@@ -5,4 +5,21 @@ spotify = "6yR6M6V6I7GhhYf6A7Wif9"
 begin = "1991"
 origin = "Miami"
 
-tags = ["us"]
+tags = ["phonk", "memphis-rap", "cloud-rap", "southern-hip-hop", "us"]
+
+tops = [
+  "Mystikal Maze",
+  "Suck a Dick for 2011",
+  "Bringing the Phonk",
+  "The Black God",
+  "Get Yah Head Bust",
+  "Osiris of the East",
+  "Been Fweago",
+]
+
+links = [
+  { to = "three-6-mafia", type = "influence", proximity = 5, note = "Dark Memphis tapes are the core of his phonk sound." },
+  { to = "lil-ugly-mane", type = "similar", proximity = 4, note = "Lo-fi, Memphis-inspired underground rap of the early 2010s." },
+  { to = "dj-spanish-fly", type = "influence", proximity = 3, note = "Memphis tape pioneer he drew on heavily." },
+  { to = "a-ap-rocky", type = "similar", proximity = 3, note = "Collaborator, whose early hazy sound grew out of the same wave." },
+]

@@ -6,4 +6,26 @@ begin = "1985"
 end = "2011"
 origin = "Ciudad de México"
 
-tags = ["mx", "80s"]
+tags = ["latin-rock", "ska", "latin", "mx", "80s"]
+
+tops = [
+  "Pachuco",
+  "Kumbala",
+  "Solín",
+  "Morenaza",
+  "Un poco de sangre",
+  "Apañón",
+  "Mojado",
+  "Toño",
+  "Don Palabras",
+  "El cocodrilo",
+]
+
+links = [
+  { to = "cafe-tacvba", type = "scene", proximity = 5, note = "Mexico City rock en español leaders who also blend in Mexican folk." },
+  { to = "los-fabulosos-cadillacs", type = "similar", proximity = 4, note = "Latin ska-rock mixed with Latin rhythms." },
+  { to = "panteon-rococo", type = "influence", proximity = 4, note = "Mexican ska band that grew out of Maldita's example." },
+  { to = "caifanes", type = "scene", proximity = 4, note = "Part of the same late-1980s Mexico City rock wave." },
+  { to = "tijuana-no", type = "similar", proximity = 3, note = "Political Mexican ska-punk from the same years." },
+  { to = "mano-negra", type = "similar", proximity = 3, note = "Mestizo mix of ska, punk and Latin music." },
+]

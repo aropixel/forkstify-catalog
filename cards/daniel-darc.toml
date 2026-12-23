@@ -6,8 +6,25 @@ begin = "1959"
 end = "2013"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "art-rock", "new-wave", "singer-songwriter", "fr"]
 
 links = [
   { to = "taxi-girl", type = "member", note = "member (1978–1986)" },
+  { to = "alain-bashung", type = "similar", proximity = 4, note = "Dark, literary French rock with a haunted voice." },
+  { to = "etienne-daho", type = "scene", proximity = 4, note = "A fellow figure of 1980s French new wave pop." },
+  { to = "jacno", type = "scene", proximity = 3, note = "Part of the same Paris new wave scene of the early 1980s." },
+  { to = "christophe", type = "similar", proximity = 3, note = "A cult, melancholy French singer with a dandy aura." },
+  { to = "lou-reed", type = "influence", proximity = 3, note = "Darc's spoken-sung, street-poet rock style owes a lot to him." },
+]
+
+tops = [
+  "Le Seul Garçon sur Terre",
+  "Sous influence divine",
+  "J'irai au paradis",
+  "La pluie qui tombe",
+  "Pars sans te retourner",
+  "C'est moi le printemps",
+  "Rouge Rose",
+  "Seras-tu encore là ?",
+  "La Seule Fille sur Terre",
 ]

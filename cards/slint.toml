@@ -6,4 +6,25 @@ begin = "1986"
 end = "1992"
 origin = "Louisville"
 
-tags = ["us", "80s"]
+tags = ["post-rock", "math-rock", "post-hardcore", "us", "80s"]
+
+tops = [
+  "Good Morning, Captain",
+  "Breadcrumb Trail",
+  "Washer",
+  "Nosferatu Man",
+  "Don, Aman",
+  "For Dinner…",
+  "Glenn",
+  "Rhoda",
+  "Ron",
+]
+
+links = [
+  { to = "rodan", type = "scene", proximity = 5, note = "Louisville band of the early 90s with the same tense, quiet/loud post-hardcore." },
+  { to = "june-of-44", type = "similar", proximity = 4, note = "Angular math rock with spoken vocals, straight out of the Slint mold." },
+  { to = "tortoise", type = "similar", proximity = 4, note = "Founding post-rock band; David Pajo later played with them." },
+  { to = "mogwai", type = "influence", proximity = 4, note = "Scottish post-rock band openly shaped by Spiderland." },
+  { to = "bastro", type = "similar", proximity = 3, note = "Noisy, angular post-hardcore from the same late-80s circle." },
+  { to = "codeine", type = "similar", proximity = 3, note = "Slow, sparse, brooding early-90s indie rock." },
+]

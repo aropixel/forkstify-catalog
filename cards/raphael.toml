@@ -5,4 +5,25 @@ spotify = "1NPnXlXdEfr5ZxhEDsFevM"
 begin = "1975"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop-rock", "folk-rock", "fr"]
+
+tops = [
+  "Caravane",
+  "Et dans 150 ans",
+  "Ne partons pas fâchés",
+  "Sur la route",
+  "Le Vent de l’hiver",
+  "Schengen",
+  "Chanson pour Patrick Dewaere",
+  "Somnambule",
+  "Une journée particulière",
+  "Hôtel de l’univers",
+]
+
+links = [
+  { to = "jean-louis-aubert", type = "similar", proximity = 4, note = "French rock songwriter who sings with him on \"Sur la route\"." },
+  { to = "benjamin-biolay", type = "scene", proximity = 4, note = "Leading name in 2000s French chanson, from the same generation." },
+  { to = "alain-bashung", type = "influence", proximity = 3, note = "Poetic French rock songwriter Raphaël has openly admired." },
+  { to = "vincent-delerm", type = "scene", proximity = 3, note = "Part of the same early-2000s nouvelle chanson wave." },
+  { to = "benabar", type = "scene", proximity = 3, note = "A big name in 2000s French chanson, from the same years." },
+]

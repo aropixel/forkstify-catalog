@@ -5,4 +5,26 @@ spotify = "3r94PF71LWRI5K6wqclNjQ"
 begin = "1987"
 end = "1994"
 
-tags = ["80s"]
+tags = ["shoegaze", "dream-pop", "neo-psychedelia", "80s"]
+
+tops = [
+  "Pearl",
+  "Falling Down",
+  "Mesmerise",
+  "She’s a Vision",
+  "Something More",
+  "Autosleeper",
+  "We Are the Beautiful",
+  "Precious One",
+  "Breather",
+  "April",
+]
+
+links = [
+  { to = "slowdive", type = "scene", proximity = 5, note = "Shoegazers from the same Reading/Thames Valley scene, also on Dedicated-era UK labels." },
+  { to = "ride", type = "similar", proximity = 5, note = "Core early-90s British shoegaze band." },
+  { to = "lush", type = "similar", proximity = 4, note = "Ethereal guitar pop from the same 'scene that celebrates itself'." },
+  { to = "moose", type = "scene", proximity = 4, note = "Fellow London shoegaze band of the same years." },
+  { to = "pale-saints", type = "similar", proximity = 4, note = "Hazy dream-pop guitars from the same era." },
+  { to = "my-bloody-valentine", type = "influence", proximity = 4, note = "Their wall of guitar sound shaped the band." },
+]

@@ -6,9 +6,26 @@ begin = "1965"
 end = "1982"
 origin = "Lancaster"
 
-tags = ["us", "60s"]
+tags = ["experimental-rock", "avant-garde", "blues-rock", "psychedelic-rock", "us", "60s"]
 
 links = [
   { to = "captain-beefheart", type = "member", note = "member (…–…)" },
   { to = "ry-cooder", type = "member", note = "member (…–…)" },
+  { to = "howlin-wolf", type = "influence", proximity = 4, note = "The band's raw, distorted blues grows out of Wolf's Chicago sound." },
+  { to = "the-residents", type = "similar", proximity = 4, note = "A kindred American avant-rock act that pulled rock apart in the same spirit." },
+  { to = "pere-ubu", type = "influence", proximity = 4, note = "Their angular avant-garage rock comes directly from the Magic Band." },
+  { to = "tom-waits", type = "influence", proximity = 4, note = "Waits's clanking 1980s blues borrows the Magic Band's textures." },
+  { to = "devo", type = "influence", proximity = 3, note = "Devo named Beefheart's jerky, broken-up rhythms as a key model." },
+]
+
+tops = [
+  "Abba Zaba",
+  "Ella Guru",
+  "Big Eyed Beans From Venus",
+  "Electricity",
+  "Moonlight on Vermont",
+  "Frownland",
+  "Sure ’Nuff ’n Yes I Do",
+  "Zig Zag Wanderer",
+  "Ice Cream for Crow",
 ]

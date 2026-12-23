@@ -6,4 +6,26 @@ begin = "1908"
 end = "1997"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["gypsy-jazz", "swing", "jazz", "fr"]
+
+tops = [
+  "Minor Swing",
+  "Nuages",
+  "Djangology",
+  "Daphne",
+  "Tea For Two",
+  "Sweet Georgia Brown",
+  "Limehouse Blues",
+  "Honeysuckle Rose",
+  "Dinah",
+  "I Got Rhythm",
+]
+
+links = [
+  { to = "joe-venuti", type = "similar", proximity = 4, note = "The other founding father of swing jazz violin." },
+  { to = "stuff-smith", type = "similar", proximity = 4, note = "Swing-era jazz violinist; they recorded Violins No End together." },
+  { to = "svend-asmussen", type = "similar", proximity = 4, note = "European swing violinist from the same tradition." },
+  { to = "jean-luc-ponty", type = "influence", proximity = 4, note = "French jazz violinist who learned from Grappelli and recorded with him." },
+  { to = "didier-lockwood", type = "influence", proximity = 4, note = "Protégé who carried French jazz violin forward." },
+  { to = "eddie-south", type = "similar", proximity = 3, note = "Classically trained swing violinist who recorded with Grappelli and Reinhardt in Paris." },
+]

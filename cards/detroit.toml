@@ -4,4 +4,19 @@ mbid = "2c288190-2bb9-4205-9f34-ec4debdf54b4"
 spotify = "4t5BWOtBj0BZwYlntlKKDj"
 begin = "2012"
 
-tags = ["fr", "2010s"]
+tags = ["rock", "alternative-rock", "chanson-francaise", "fr", "2010s"]
+
+tops = [
+  "Droit dans le soleil",
+  "Horizon",
+  "Ma muse",
+  "Sa majesté",
+  "Le Creux de ta main",
+  "Null and Void",
+  "Glimmer in Your Eyes",
+  "Avec le temps",
+]
+
+links = [
+  { to = "alain-bashung", type = "similar", proximity = 3, note = "Dark, literary French rock built on poetic, brooding vocals." },
+]

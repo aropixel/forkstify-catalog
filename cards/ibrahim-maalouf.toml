@@ -5,4 +5,26 @@ spotify = "0NSO0g40h9CTj13hKPskeb"
 begin = "1980"
 origin = "Beyrouth"
 
-tags = ["fr"]
+tags = ["jazz-fusion", "world-fusion", "jazz", "contemporary-jazz", "fr"]
+
+tops = [
+  "Beirut",
+  "True Sorry",
+  "Red & Black Light",
+  "Will Soon Be a Woman",
+  "Illusions",
+  "Your Soul",
+  "Diaspora",
+  "Run the World (Girls)",
+  "Hashish",
+  "La Javanaise",
+]
+
+links = [
+  { to = "erik-truffaz", type = "similar", proximity = 4, note = "Trumpeter blending jazz with rock, electronics and world sounds." },
+  { to = "rabih-abou-khalil", type = "similar", proximity = 4, note = "Lebanese musician fusing Arabic maqam with jazz." },
+  { to = "dhafer-youssef", type = "similar", proximity = 4, note = "Arabic-jazz fusion with a strong melodic, spiritual feel." },
+  { to = "anouar-brahem", type = "similar", proximity = 3, note = "Arabic modal music meeting jazz." },
+  { to = "toufic-farroukh", type = "scene", proximity = 3, note = "Lebanese jazz musician working in France and mixing Arabic and jazz idioms." },
+  { to = "miles-davis", type = "influence", proximity = 3, note = "A key model for his fusion-era trumpet sound." },
+]

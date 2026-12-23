@@ -5,4 +5,24 @@ spotify = "4v28mnsnZ4N7YfTWlebKNM"
 begin = "2005"
 origin = "Versailles"
 
-tags = ["fr", "2000s"]
+tags = ["krautrock", "psychedelic-rock", "space-rock", "electronic", "fr", "2000s"]
+
+tops = [
+  "Colombe",
+  "Afghanistan",
+  "Baltimore",
+  "Allah Delon",
+  "Acid Taste",
+  "Bombay",
+  "Buenos Aires",
+  "Bamako",
+  "Amadeus",
+]
+
+links = [
+  { to = "zombie-zombie", type = "similar", proximity = 4, note = "French act playing krautrock and synth-driven psych at around the same time." },
+  { to = "neu", type = "influence", proximity = 4, note = "The motorik krautrock pulse that runs through Turzi's music." },
+  { to = "sebastien-tellier", type = "scene", proximity = 3, note = "Labelmate on Record Makers, from the same Versailles-area French scene." },
+  { to = "air", type = "scene", proximity = 3, note = "Versailles act linked to Record Makers, with a shared taste for vintage synths." },
+  { to = "silver-apples", type = "influence", proximity = 3, note = "Primitive electronic psych that shaped Turzi's hypnotic sound." },
+]

@@ -5,4 +5,25 @@ spotify = "0e04xgVBPU6mE2QkSHlufD"
 begin = "1961"
 origin = "Pierrefonds"
 
-tags = ["fr"]
+tags = ["synth-pop", "chanson-francaise", "dance-pop", "pop-rock", "fr"]
+
+tops = [
+  "Désenchantée",
+  "Libertine",
+  "Pourvu qu’elles soient douces",
+  "Sans contrefaçon",
+  "Maman a tort",
+  "Ainsi soit je…",
+  "XXL",
+  "California",
+  "L'Âme-stram-gram",
+  "Tristana",
+]
+
+links = [
+  { to = "alizee", type = "similar", proximity = 4, note = "Farmer and Boutonnat wrote and produced Alizée's early records in the same style." },
+  { to = "jeanne-mas", type = "scene", proximity = 4, note = "Another French synth-pop singer of the mid-1980s." },
+  { to = "indochine", type = "scene", proximity = 3, note = "A big French new wave act from the same years, with a similarly dark romantic look." },
+  { to = "etienne-daho", type = "scene", proximity = 3, note = "A key figure of 1980s French pop who worked with Farmer later on." },
+  { to = "kate-bush", type = "influence", proximity = 3, note = "Theatrical, literary art pop that Farmer's persona is often compared to." },
+]

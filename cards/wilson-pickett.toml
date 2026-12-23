@@ -6,4 +6,26 @@ begin = "1941"
 end = "2006"
 origin = "Prattville"
 
-tags = ["us"]
+tags = ["soul", "southern-soul", "r-and-b", "funk", "us"]
+
+tops = [
+  "In the Midnight Hour",
+  "Mustang Sally",
+  "Land of 1000 Dances",
+  "Funky Broadway",
+  "634-5789 (Soulsville, U.S.A.)",
+  "I Found a Love",
+  "Don’t Knock My Love, Part 1",
+  "Hey Jude",
+  "Get Me Back on Time, Engine Number 9, Part 1",
+  "Don’t Fight It",
+]
+
+links = [
+  { to = "otis-redding", type = "similar", proximity = 5, note = "A fellow pillar of 1960s Stax/Atlantic southern soul with the same raw, gospel-rooted shouting." },
+  { to = "sam-and-dave", type = "scene", proximity = 5, note = "Stax-era Memphis soul powerhouses working in the same studios and the same style." },
+  { to = "solomon-burke", type = "similar", proximity = 4, note = "Atlantic soul singer with the same gospel-fired delivery." },
+  { to = "eddie-floyd", type = "scene", proximity = 4, note = "Stax singer-songwriter who co-wrote with Pickett and came out of The Falcons." },
+  { to = "james-brown", type = "similar", proximity = 4, note = "A hard, screaming soul style that moved into funk, as Pickett's later records did." },
+  { to = "don-covay", type = "similar", proximity = 3, note = "Atlantic soul contemporary in the same gritty southern soul vein." },
+]

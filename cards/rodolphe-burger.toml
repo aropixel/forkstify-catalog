@@ -5,4 +5,23 @@ spotify = "4fq3pfupXeWu4sjcW6Bj6r"
 begin = "1957"
 origin = "Colmar"
 
-tags = ["fr"]
+tags = ["art-rock", "experimental-rock", "chanson-francaise", "fr"]
+
+tops = [
+  "Cheval-mouvement",
+  "Egal zéro",
+  "L'homme usé",
+  "Hôtel Robinson",
+  "Moonshiner",
+  "Psychopharmaka",
+  "Good",
+  "Billy the Kid",
+  "Pale Blue Eyes",
+]
+
+links = [
+  { to = "alain-bashung", type = "similar", proximity = 4, note = "Dark, literary French rock; the two artists worked together." },
+  { to = "the-velvet-underground", type = "influence", proximity = 4, note = "A core influence, to which he gave a whole tribute album." },
+  { to = "arno", type = "similar", proximity = 3, note = "Gravelly, offbeat French-language rock with blues roots." },
+  { to = "dominique-a", type = "scene", proximity = 3, note = "A leading figure of the same French art-rock scene." },
+]

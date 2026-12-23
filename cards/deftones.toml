@@ -5,4 +5,26 @@ spotify = "6Ghvu1VvMGScGpOUJBAHNH"
 begin = "1988"
 origin = "Sacramento"
 
-tags = ["us", "80s"]
+tags = ["alternative-metal", "nu-metal", "shoegaze", "post-metal", "us", "80s"]
+
+tops = [
+  "Change (In the House of Flies)",
+  "My Own Summer (Shove It)",
+  "Be Quiet and Drive (Far Away)",
+  "Digital Bath",
+  "Passenger",
+  "Minerva",
+  "Sextape",
+  "Diamond Eyes",
+  "Cherry Waves",
+  "Rosemary",
+]
+
+links = [
+  { to = "hum", type = "similar", proximity = 4, note = "Heavy, dreamy, shoegaze-tinged guitar rock that shares their sound." },
+  { to = "far", type = "scene", proximity = 4, note = "Sacramento band from the same 1990s scene with a similar emotional heaviness." },
+  { to = "korn", type = "scene", proximity = 3, note = "California nu metal peers of the 1990s." },
+  { to = "failure", type = "similar", proximity = 3, note = "Spacey, heavy alternative rock that shares their atmosphere." },
+  { to = "the-cure", type = "influence", proximity = 3, note = "Chino Moreno's admitted new wave and goth influence." },
+  { to = "cocteau-twins", type = "influence", proximity = 3, note = "Ethereal dream pop texture behind their dreamier side." },
+]

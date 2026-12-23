@@ -4,4 +4,12 @@ mbid = "e6207340-e26f-49dc-869f-3750804e8096"
 spotify = "1qBSTVOOFSTKWn3TQUtWqw"
 begin = "1971"
 
-tags = ["fr"]
+tags = ["hip-hop", "turntablism", "fr"]
+
+links = [
+  { to = "dee-nasty", type = "influence", proximity = 4, note = "Pioneering French hip hop DJ who came before the mixtape DJs of Cut Killer's generation." },
+  { to = "dj-abdel", type = "scene", proximity = 4, note = "Fellow Parisian hip hop DJ and mixtape and compilation maker." },
+  { to = "supreme-ntm", type = "scene", proximity = 4, note = "Central 1990s French rap group he worked closely with, including his famous NTM mix in La Haine." },
+  { to = "iam", type = "scene", proximity = 3, note = "A big name in the same 1990s French rap scene his mixtapes covered." },
+  { to = "dj-mehdi", type = "scene", proximity = 3, note = "Parisian hip hop DJ and producer of the same era." },
+]

@@ -5,4 +5,26 @@ spotify = "6waa8mKu91GjzD4NlONlNJ"
 begin = "1963"
 origin = "Lancashire"
 
-tags = ["uk", "60s"]
+tags = ["beat-music", "pop-rock", "psychedelic-pop", "merseybeat", "uk", "60s"]
+
+tops = [
+  "The Air That I Breathe",
+  "He Ain’t Heavy… He’s My Brother",
+  "Bus Stop",
+  "Long Cool Woman in a Black Dress",
+  "Carrie-Anne",
+  "Look Through Any Window",
+  "I’m Alive",
+  "Just One Look",
+  "On a Carousel",
+  "Stop! Stop! Stop!",
+]
+
+links = [
+  { to = "the-searchers", type = "scene", proximity = 4, note = "Northern English beat group with jangly harmony pop." },
+  { to = "herman-s-hermits", type = "scene", proximity = 4, note = "Manchester beat-pop hitmakers of the same years." },
+  { to = "the-zombies", type = "similar", proximity = 3, note = "Harmony-rich British Invasion pop that turned psychedelic." },
+  { to = "manfred-mann", type = "scene", proximity = 3, note = "British Invasion singles band of the mid-1960s." },
+  { to = "the-beatles", type = "influence", proximity = 3, note = "Northern beat and close vocal harmonies that shaped the Hollies." },
+  { to = "the-everly-brothers", type = "influence", proximity = 4, note = "Their close harmonies were the model for the Hollies' vocal sound." },
+]

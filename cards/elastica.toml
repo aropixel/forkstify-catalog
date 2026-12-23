@@ -6,4 +6,25 @@ begin = "1992"
 end = "2001"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["britpop", "indie-rock", "new-wave", "punk-rock", "uk", "90s"]
+
+tops = [
+  "Connection",
+  "Waking Up",
+  "Stutter",
+  "Line Up",
+  "Car Song",
+  "Vaseline",
+  "Mad Dog",
+  "Never Here",
+  "Annie",
+]
+
+links = [
+  { to = "wire", type = "influence", proximity = 5, note = "Their wiry post-punk was the main model; Connection borrows a Wire riff." },
+  { to = "the-stranglers", type = "influence", proximity = 4, note = "Waking Up famously echoes No More Heroes." },
+  { to = "sleeper", type = "similar", proximity = 4, note = "Female-fronted Britpop of the same years." },
+  { to = "echobelly", type = "similar", proximity = 4, note = "Punchy female-fronted Britpop." },
+  { to = "blur", type = "scene", proximity = 3, note = "Central to the same mid-90s London Britpop scene." },
+  { to = "suede", type = "scene", proximity = 3, note = "Part of the same early Britpop scene." },
+]

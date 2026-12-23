@@ -5,4 +5,26 @@ spotify = "3BVkDHWRvLJEyKdvhLbjsq"
 begin = "1982"
 origin = "Los Angeles"
 
-tags = ["us", "80s"]
+tags = ["heavy-metal", "glam-metal", "hard-rock", "us", "80s"]
+
+tops = [
+  "I Wanna Be Somebody",
+  "Animal (F**k Like a Beast)",
+  "Wild Child",
+  "Blind in Texas",
+  "Chainsaw Charlie (Murders in the New Morgue)",
+  "The Idol",
+  "L.O.V.E. Machine",
+  "The Headless Children",
+  "Forever Free",
+  "Hold On to My Heart",
+]
+
+links = [
+  { to = "twisted-sister", type = "similar", proximity = 4, note = "Shock-rock theatrics and anthemic 80s heavy metal." },
+  { to = "motley-crue", type = "scene", proximity = 4, note = "Same early-80s Los Angeles Sunset Strip metal scene." },
+  { to = "alice-cooper", type = "influence", proximity = 4, note = "Blackie Lawless took the gory shock-rock stagecraft from Alice Cooper." },
+  { to = "lizzy-borden", type = "similar", proximity = 4, note = "LA shock metal with horror staging." },
+  { to = "quiet-riot", type = "scene", proximity = 3, note = "LA metal peers who shared drummer Frankie Banali." },
+  { to = "ratt", type = "scene", proximity = 3, note = "Same LA glam-metal wave of the mid-80s." },
+]

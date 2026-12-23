@@ -4,4 +4,26 @@ mbid = "28c07254-aeae-42ad-beea-67f59c3c8baf"
 spotify = "4UETUdF77BfyJ7fEFVztr3"
 begin = "1976"
 
-tags = ["us", "70s"]
+tags = ["jangle-pop", "post-punk", "indie-rock", "art-punk", "us", "70s"]
+
+tops = [
+  "Fa Cé La",
+  "Raised Eyebrows",
+  "The Boy With the Perpetual Nervousness",
+  "Crazy Rhythms",
+  "Loveless Love",
+  "Let’s Go",
+  "Slipping (Into Something)",
+  "Higher Ground",
+  "Away",
+  "Deep Fascination",
+]
+
+links = [
+  { to = "the-velvet-underground", type = "influence", proximity = 5, note = "Their drone, hypnotic strumming and cool vocals come straight from the Velvets." },
+  { to = "yo-la-tengo", type = "similar", proximity = 4, note = "New Jersey indie band with the same quiet-loud strummed guitar drones." },
+  { to = "r-e-m", type = "influence", proximity = 4, note = "Early R.E.M.'s jangle owed a lot to Crazy Rhythms." },
+  { to = "television", type = "similar", proximity = 4, note = "Interlocking, nervy guitar lines out of the same late-70s NY area scene." },
+  { to = "talking-heads", type = "similar", proximity = 3, note = "Twitchy, rhythmic art-punk of the same era." },
+  { to = "galaxie-500", type = "similar", proximity = 3, note = "Velvets-derived drone and hushed vocals." },
+]

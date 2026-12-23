@@ -5,4 +5,26 @@ spotify = "2S5hlvw4CMtMGswFtfdK15"
 begin = "2013"
 origin = "Worthing"
 
-tags = ["uk", "2010s"]
+tags = ["hard-rock", "alternative-rock", "blues-rock", "garage-rock-revival", "uk", "2010s"]
+
+tops = [
+  "Out of the Black",
+  "Little Monster",
+  "Figure It Out",
+  "Come on Over",
+  "Ten Tonne Skeleton",
+  "Lights Out",
+  "Trouble’s Coming",
+  "Typhoons",
+  "I Only Lie When I Love You",
+  "Hook, Line & Sinker",
+]
+
+links = [
+  { to = "death-from-above-1979", type = "similar", proximity = 5, note = "Bass-and-drums duo with heavy fuzz riffs." },
+  { to = "queens-of-the-stone-age", type = "similar", proximity = 5, note = "Groovy, swaggering riff rock; they share producer-friend Josh Homme's orbit." },
+  { to = "the-white-stripes", type = "similar", proximity = 4, note = "Stripped-down duo playing big blues-rock riffs." },
+  { to = "the-black-keys", type = "similar", proximity = 4, note = "Bluesy garage-rock duo." },
+  { to = "arctic-monkeys", type = "scene", proximity = 3, note = "British rock of the same era; they championed Royal Blood early on." },
+  { to = "muse", type = "similar", proximity = 3, note = "Big, heavy British riff rock." },
+]

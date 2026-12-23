@@ -5,8 +5,26 @@ spotify = "07EcmJpfAday8xGkslfanE"
 begin = "1996"
 origin = "Corpus Christi"
 
-tags = ["us"]
+tags = ["alternative-hip-hop", "alternative-r-and-b", "indie-pop", "bedroom-pop", "us"]
 
 links = [
   { to = "brockhampton", type = "member", note = "member (…–…)" },
+  { to = "frank-ocean", type = "influence", proximity = 5, note = "Introspective, queer-themed alt-R&B that shaped Abstract's sound and themes." },
+  { to = "tyler-the-creator", type = "influence", proximity = 4, note = "DIY rap collective leader blending rap, pop and indie, Abstract's acknowledged model." },
+  { to = "ryan-beatty", type = "similar", proximity = 4, note = "Soft, confessional queer pop/R&B from the same circle." },
+  { to = "dominic-fike", type = "similar", proximity = 4, note = "Genre-blurring guitar pop and rap of the same generation." },
+  { to = "steve-lacy", type = "similar", proximity = 4, note = "Bedroom-produced indie funk and R&B with hip hop roots." },
+]
+
+tops = [
+  "Empty",
+  "Miserable America",
+  "Yellow",
+  "Peach",
+  "Georgia",
+  "Big Wheels",
+  "Joyride",
+  "Baby Boy",
+  "Seventeen",
+  "Tattoo",
 ]

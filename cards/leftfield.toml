@@ -5,4 +5,25 @@ spotify = "72hqBMsw7x5jnfxxwkii8L"
 begin = "1989"
 origin = "London"
 
-tags = ["uk", "80s"]
+tags = ["progressive-house", "breakbeat", "dub-techno", "electronic", "uk", "80s"]
+
+tops = [
+  "Open Up",
+  "Release the Pressure",
+  "Song of Life",
+  "Original",
+  "Afro‐Left",
+  "Phat Planet",
+  "Afrika Shox",
+  "Not Forgotten",
+  "Melt",
+  "Dusted",
+]
+
+links = [
+  { to = "underworld", type = "similar", proximity = 5, note = "Big 1990s British progressive electronic act with the same album-length approach." },
+  { to = "orbital", type = "similar", proximity = 5, note = "Fellow pioneers of 1990s British progressive dance albums." },
+  { to = "the-chemical-brothers", type = "scene", proximity = 4, note = "Part of the same 1990s UK electronic boom, crossing between big beat and rave." },
+  { to = "fluke", type = "similar", proximity = 4, note = "British progressive house with breakbeat and dub elements, like Leftfield." },
+  { to = "the-future-sound-of-london", type = "scene", proximity = 4, note = "Part of the same 1990s London electronic scene, mixing dub and ambient textures." },
+]

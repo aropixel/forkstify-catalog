@@ -5,4 +5,26 @@ spotify = "3FLS6y4AR3126l4D06V0ZD"
 begin = "1964"
 origin = "Boulogne-Billancourt"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop-rock", "pop", "electropop", "fr"]
+
+tops = [
+  "Zen",
+  "Je suis un homme",
+  "Rue de la Paix",
+  "Larsen",
+  "Un point c’est toi",
+  "Ça fait mal et ça fait rien",
+  "Tous des anges",
+  "Speed",
+  "Sucré‐salé",
+  "Les Contraires",
+]
+
+links = [
+  { to = "pascal-obispo", type = "similar", proximity = 4, note = "Close collaborator and a fellow star of 1990s–2000s French pop-rock." },
+  { to = "calogero", type = "similar", proximity = 4, note = "French pop-rock singer-songwriter in the same mainstream variété space." },
+  { to = "mylene-farmer", type = "scene", proximity = 3, note = "Major French female pop star of the same decades." },
+  { to = "jean-jacques-goldman", type = "scene", proximity = 3, note = "Pillar of the French pop-rock song tradition she belongs to." },
+  { to = "axel-bauer", type = "similar", proximity = 3, note = "French rock singer, her partner on the duet À ma place." },
+  { to = "vanessa-paradis", type = "scene", proximity = 3, note = "French female pop singer from the same 1990s generation." },
+]

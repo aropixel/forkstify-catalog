@@ -6,4 +6,27 @@ begin = "1990"
 end = "1995"
 origin = "San Diego"
 
-tags = ["us", "90s"]
+tags = ["post-hardcore", "math-rock", "noise-rock", "emo", "us", "90s"]
+
+tops = [
+  "Here Come the Rome Plows",
+  "Luau",
+  "Golden Brown",
+  "Super Unison",
+  "Do You Compute",
+  "Caress",
+  "Bullet Train to Vegas",
+  "Sinews",
+  "Human Interest",
+  "New Math",
+]
+
+links = [
+  { to = "hot-snakes", type = "similar", proximity = 5, note = "Same two songwriters, with the same jagged, wiry guitar attack." },
+  { to = "jawbox", type = "similar", proximity = 4, note = "Angular early-90s post-hardcore with dense, tense guitars." },
+  { to = "unwound", type = "similar", proximity = 4, note = "Noisy, dissonant 90s post-hardcore of the same generation." },
+  { to = "fugazi", type = "similar", proximity = 4, note = "Defining post-hardcore band of the same years and spirit." },
+  { to = "rocket-from-the-crypt", type = "scene", proximity = 4, note = "John Reis's other band, at the heart of the same San Diego scene." },
+  { to = "at-the-drive-in", type = "influence", proximity = 3, note = "Took Jehu's frantic, intricate post-hardcore into the 2000s." },
+  { to = "slint", type = "similar", proximity = 3, note = "Early-90s pioneers of math-leaning post-hardcore." },
+]

@@ -5,4 +5,26 @@ spotify = "7yk35uHNQclPXFGFoTU44w"
 begin = "1989"
 origin = "Los Angeles"
 
-tags = ["us", "80s"]
+tags = ["alternative-hip-hop", "jazz-rap", "west-coast-hip-hop", "us", "80s"]
+
+tops = [
+  "Passing Me By",
+  "Runnin'",
+  "Drop",
+  "Ya Mama",
+  "Otha Fish",
+  "She Said",
+  "Oh Shit",
+  "4 Better or 4 Worse",
+  "Return of the B‐Boy",
+  "Somethin' That Means Somethin'",
+]
+
+links = [
+  { to = "souls-of-mischief", type = "similar", proximity = 5, note = "Playful, jazzy West Coast alternative rap from the same early-90s period." },
+  { to = "freestyle-fellowship", type = "scene", proximity = 4, note = "Part of the same Los Angeles alternative hip hop scene around the Good Life Cafe." },
+  { to = "a-tribe-called-quest", type = "similar", proximity = 4, note = "Jazz-sampling, laid-back alternative hip hop." },
+  { to = "de-la-soul", type = "similar", proximity = 4, note = "Humorous, offbeat alternative rap." },
+  { to = "jurassic-5", type = "scene", proximity = 3, note = "LA crew in a similar old-school, group-harmony vein." },
+  { to = "j-dilla", type = "influence", proximity = 4, note = "Produced much of Labcabincalifornia, including Runnin' and Drop." },
+]

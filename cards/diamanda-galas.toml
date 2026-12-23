@@ -5,4 +5,26 @@ spotify = "42AURgCa94xz79E0fxE3Ay"
 begin = "1955"
 origin = "San Diego"
 
-tags = ["us"]
+tags = ["avant-garde", "experimental", "blues", "art-song", "us"]
+
+tops = [
+  "The Litanies of Satan",
+  "Wild Women With Steak-Knives (The Homicidal Love Song for Solo Scream)",
+  "Double-Barrel Prayer",
+  "Let My People Go",
+  "Gloomy Sunday",
+  "I Put a Spell on You",
+  "Do You Take This Man?",
+  "Insane Asylum",
+  "You Must Be Certain of the Devil",
+  "Swing Low, Sweet Chariot",
+]
+
+links = [
+  { to = "lingua-ignota", type = "influence", proximity = 4, note = "Extreme operatic vocals and harrowing themes that follow Galás's path." },
+  { to = "meredith-monk", type = "similar", proximity = 3, note = "Avant-garde extended-voice performance." },
+  { to = "joan-la-barbara", type = "similar", proximity = 3, note = "Experimental vocalist exploring the voice's extremes." },
+  { to = "lydia-lunch", type = "scene", proximity = 3, note = "Confrontational underground performer from the same 1980s US avant scene." },
+  { to = "jarboe", type = "similar", proximity = 3, note = "Dark, ritualistic female vocal performance." },
+  { to = "nina-simone", type = "influence", proximity = 3, note = "Her piano-and-voice blues interpretations echo Simone's intensity." },
+]

@@ -5,4 +5,25 @@ spotify = "2fBURuq7FrlH6z5F92mpOl"
 begin = "2004"
 origin = "Hamburg"
 
-tags = ["de", "2000s"]
+tags = ["electro-house", "dance-punk", "electroclash", "nu-disco", "de", "2000s"]
+
+tops = [
+  "Pogo",
+  "Zdarlight",
+  "Idealistic",
+  "Jupiter Room",
+  "2 Hearts",
+  "Circles",
+  "Blitz",
+  "Magnets",
+  "Encore",
+]
+
+links = [
+  { to = "justice", type = "similar", proximity = 5, note = "Defining distorted, rock-edged electro house of the 2007 blog-house era." },
+  { to = "boys-noize", type = "scene", proximity = 4, note = "German peer of the same mid-2000s electro wave." },
+  { to = "simian-mobile-disco", type = "similar", proximity = 4, note = "Indie-friendly electro house duo of the same period." },
+  { to = "daft-punk", type = "influence", proximity = 4, note = "French touch filter-disco that shaped their sound." },
+  { to = "soulwax", type = "similar", proximity = 3, note = "Rock-meets-dance remix culture of the 2000s." },
+  { to = "cut-copy", type = "similar", proximity = 3, note = "Kitsuné-associated synth dance-pop with indie vocals." },
+]

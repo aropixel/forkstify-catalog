@@ -5,4 +5,25 @@ spotify = "5DW7NxqQ2875JtjuV7KMn4"
 begin = "1979"
 origin = "Kinshasa"
 
-tags = ["fr"]
+tags = ["hip-hop", "conscious-hip-hop", "fr"]
+
+tops = [
+  "On se connaît",
+  "Dreamin’",
+  "Menace de mort",
+  "Les Disques de mon père",
+  "Espérance de vie",
+  "Irréversible",
+  "Entourage",
+  "Smile",
+  "À force de le dire",
+  "Rendons à Césaire",
+]
+
+links = [
+  { to = "medine", type = "similar", proximity = 5, note = "Lyrical, politically engaged French rap of the same era." },
+  { to = "kery-james", type = "similar", proximity = 4, note = "Thoughtful, socially conscious French rap with a focus on writing." },
+  { to = "oxmo-puccino", type = "similar", proximity = 4, note = "Poetic French rapper of African origin with a literary pen." },
+  { to = "disiz", type = "similar", proximity = 3, note = "Introspective French rap about identity and the banlieue." },
+  { to = "mc-solaar", type = "influence", proximity = 3, note = "Wordplay-driven French rap pioneer that Youssoupha refers to directly." },
+]

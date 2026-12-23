@@ -6,4 +6,24 @@ begin = "1990"
 end = "1999"
 origin = "Cambridge"
 
-tags = ["us", "90s"]
+tags = ["alternative-rock", "indie-rock", "jazz-rock", "blues-rock", "us", "90s"]
+
+tops = [
+  "Cure for Pain",
+  "Buena",
+  "Thursday",
+  "Honey White",
+  "Super Sex",
+  "Early to Bed",
+  "Candy",
+  "In Spite of Me",
+  "You Speak My Language",
+  "I'm Free Now",
+]
+
+links = [
+  { to = "soul-coughing", type = "similar", proximity = 3, note = "1990s alternative band mixing jazz, beat poetry and low-end grooves." },
+  { to = "tom-waits", type = "influence", proximity = 3, note = "Smoky, noir, bluesy late-night mood." },
+  { to = "mark-lanegan", type = "similar", proximity = 3, note = "Deep-voiced, dark and bluesy alternative rock." },
+  { to = "buffalo-tom", type = "scene", proximity = 3, note = "Part of the same early-1990s Boston alternative scene." },
+]

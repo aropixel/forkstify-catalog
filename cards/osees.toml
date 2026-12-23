@@ -5,4 +5,27 @@ spotify = "0Ynh5WKqwbdYqJUpVpfEGS"
 begin = "1997"
 origin = "San Francisco"
 
-tags = ["us", "90s"]
+tags = ["garage-rock", "psychedelic-rock", "garage-punk", "krautrock", "us", "90s"]
+
+tops = [
+  "The Dream",
+  "Carrion Crawler",
+  "Tidal Wave",
+  "Warm Slime",
+  "Block of Ice",
+  "I Need Seed",
+  "The Static God",
+  "Contraption / Soul Desert",
+  "Enemy Destruct",
+  "Meat Step Lively",
+]
+
+links = [
+  { to = "ty-segall", type = "scene", proximity = 5, note = "Same San Francisco garage-psych scene, with the same fuzzed-out, prolific approach." },
+  { to = "white-fence", type = "similar", proximity = 4, note = "Lo-fi Californian garage psych from the same circle of bands." },
+  { to = "king-gizzard-and-the-lizard-wizard", type = "similar", proximity = 4, note = "Hyperactive psych-garage band with two drummers, motorik grooves and heavy riffs." },
+  { to = "thee-mighty-feelers", type = "scene", proximity = 3, note = "Fellow San Francisco garage revival band of the late 2000s." },
+  { to = "jay-reatard", type = "scene", proximity = 3, note = "Shared a split release and the same late-2000s garage punk underground." },
+  { to = "can", type = "influence", proximity = 3, note = "Their motorik krautrock grooves shape Osees' long, repetitive jams." },
+  { to = "hawkwind", type = "influence", proximity = 3, note = "Space rock drive behind the band's later heavy psych records." },
+]

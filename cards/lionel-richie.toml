@@ -5,4 +5,26 @@ spotify = "3gMaNLQm7D9MornNILzdSl"
 begin = "1949"
 origin = "Tuskegee"
 
-tags = ["us"]
+tags = ["soul", "pop", "quiet-storm", "soft-rock", "us"]
+
+tops = [
+  "Hello",
+  "All Night Long (All Night)",
+  "Endless Love",
+  "Say You, Say Me",
+  "Truly",
+  "Stuck on You",
+  "Dancing on the Ceiling",
+  "Running With the Night",
+  "Penny Lover",
+  "My Love",
+]
+
+links = [
+  { to = "luther-vandross", type = "similar", proximity = 4, note = "Smooth 1980s R&B balladry for the pop charts." },
+  { to = "kenny-rogers", type = "similar", proximity = 4, note = "Crossover ballads; Richie wrote and produced his hit \"Lady\"." },
+  { to = "diana-ross", type = "similar", proximity = 4, note = "Motown pop-soul star and his \"Endless Love\" duet partner." },
+  { to = "stevie-wonder", type = "influence", proximity = 3, note = "Motown labelmate whose melodic soul shaped his songwriting." },
+  { to = "michael-jackson", type = "scene", proximity = 3, note = "Fellow Motown-bred 1980s pop-soul superstar; they co-wrote \"We Are the World\"." },
+  { to = "phil-collins", type = "similar", proximity = 3, note = "Big 1980s adult-contemporary ballads and hits." },
+]

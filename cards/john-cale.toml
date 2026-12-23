@@ -5,8 +5,26 @@ spotify = "5MWBg16f5UYiaSlyVhzlIW"
 begin = "1942"
 origin = "Garnant"
 
-tags = []
+tags = ["art-rock", "experimental-rock", "singer-songwriter", "avant-garde"]
 
 links = [
   { to = "the-velvet-underground", type = "member", note = "member (1965–1968)" },
+  { to = "scott-walker", type = "similar", proximity = 4, note = "Both make orchestral, brooding art-rock songs with a strong avant-garde streak." },
+  { to = "kevin-ayers", type = "scene", proximity = 4, note = "Ayers was a fellow 1970s art-rock eccentric who played the June 1, 1974 concert with Cale." },
+  { to = "robert-wyatt", type = "similar", proximity = 3, note = "Both are experimental songwriters who came out of the late-60s avant-rock world." },
+  { to = "david-bowie", type = "similar", proximity = 3, note = "Both make literate, shape-shifting art rock that draws on the Velvet Underground." },
+  { to = "tony-conrad", type = "influence", proximity = 3, note = "His minimalist drone work came out of the same 1960s New York avant-garde that shaped Cale." },
+]
+
+tops = [
+  "Paris 1919",
+  "Fear Is a Man's Best Friend",
+  "I Keep a Close Watch",
+  "Hallelujah",
+  "Gun",
+  "Buffalo Ballet",
+  "Dying on the Vine",
+  "Andalucia",
+  "Child’s Christmas in Wales",
+  "Chinese Envoy",
 ]

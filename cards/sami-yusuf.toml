@@ -5,4 +5,24 @@ spotify = "7GnedB795OhbMbojdC3bzj"
 begin = "1980"
 origin = "Tehran"
 
-tags = ["uk"]
+tags = ["nasheed", "islamic-religious-music", "world-fusion", "uk"]
+
+tops = [
+  "Al-Mu'Allim",
+  "Hasbi Rabbi",
+  "Asma Allah",
+  "My Ummah",
+  "Mother",
+  "You Came to Me (English)",
+  "Try Not to Cry",
+  "Healing",
+  "Supplication",
+  "Forever Palestine",
+]
+
+links = [
+  { to = "maher-zain", type = "similar", proximity = 5, note = "The other leading modern English-language Islamic pop/nasheed singer." },
+  { to = "mesut-kurtis", type = "similar", proximity = 4, note = "Multilingual nasheed singer from the same Awakening-era movement." },
+  { to = "harris-j", type = "similar", proximity = 4, note = "British Islamic pop singer in the same inspirational vein." },
+  { to = "raef", type = "similar", proximity = 3, note = "Western Muslim singer-songwriter making devotional pop." },
+]

@@ -5,4 +5,26 @@ spotify = "3Isy6kedDrgPYoTS1dazA9"
 begin = "1973"
 origin = "Kingston"
 
-tags = ["jm"]
+tags = ["dancehall", "reggae-pop", "ragga", "ragga-hip-hop", "jm"]
+
+tops = [
+  "Get Busy",
+  "Temperature",
+  "Gimme the Light",
+  "Like Glue",
+  "I’m Still in Love With You",
+  "We Be Burnin’",
+  "Give It Up to Me",
+  "No Lie",
+  "Got 2 Luv U",
+  "Never Gonna Be the Same",
+]
+
+links = [
+  { to = "shaggy", type = "similar", proximity = 5, note = "The other big Jamaican dancehall-pop crossover star." },
+  { to = "beenie-man", type = "scene", proximity = 4, note = "A leading dancehall deejay of the same Kingston era." },
+  { to = "elephant-man", type = "scene", proximity = 4, note = "Contemporary of Sean Paul in Kingston dancehall, with crossover hits in the 2000s." },
+  { to = "mr-vegas", type = "scene", proximity = 4, note = "Kingston dancehall hitmaker of the same era." },
+  { to = "busy-signal", type = "similar", proximity = 3, note = "Dancehall deejay with a melodic, pop-friendly style." },
+  { to = "bounty-killer", type = "scene", proximity = 3, note = "A senior figure in the dancehall scene Sean Paul came up in." },
+]

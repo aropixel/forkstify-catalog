@@ -5,4 +5,26 @@ spotify = "1r4hJ1h58CWwUQe3MxPuau"
 begin = "1994"
 origin = "Medellín"
 
-tags = ["co"]
+tags = ["reggaeton", "latin-pop", "trap-latino", "co"]
+
+tops = [
+  "Felices los 4",
+  "Hawái",
+  "Borró cassette",
+  "Mala mía",
+  "Corazón",
+  "El préstamo",
+  "Cuatro Babys",
+  "Chantaje",
+  "ADMV",
+  "Sobrio",
+]
+
+links = [
+  { to = "j-balvin", type = "scene", proximity = 5, note = "Fellow Medellín reggaeton star who took Colombian urbano global in the same years." },
+  { to = "karol-g", type = "scene", proximity = 4, note = "Medellín reggaeton and latin pop star from the same generation." },
+  { to = "ozuna", type = "similar", proximity = 4, note = "Romantic reggaeton crooner from the same late-2010s wave." },
+  { to = "nicky-jam", type = "similar", proximity = 4, note = "Pop-leaning romantic reggaeton tied closely to the Medellín scene." },
+  { to = "sebastian-yatra", type = "scene", proximity = 3, note = "Colombian latin pop singer who crosses into reggaeton." },
+  { to = "bad-bunny", type = "similar", proximity = 3, note = "Leading figure of the same reggaeton and Latin trap boom." },
+]

@@ -5,8 +5,26 @@ spotify = "1NCrHXp9R3ogv8ezWWHFNs"
 begin = "1955"
 origin = "Nantua"
 
-tags = ["fr"]
+tags = ["pop-rock", "chanson-francaise", "rock", "fr"]
 
 links = [
   { to = "telephone", type = "member", note = "member (…–…)" },
+  { to = "louis-bertignac", type = "similar", proximity = 4, note = "His Téléphone partner, who also went on to a French pop-rock solo career." },
+  { to = "indochine", type = "scene", proximity = 3, note = "Major French rock acts from the same 1980s generation." },
+  { to = "noir-desir", type = "influence", proximity = 3, note = "French rock that grew up in the wake of Téléphone." },
+  { to = "alain-bashung", type = "scene", proximity = 3, note = "Fellow French rock songwriter from the same era." },
+  { to = "jacques-higelin", type = "similar", proximity = 3, note = "Poetic French rock with a chanson streak." },
+]
+
+tops = [
+  "Les Plages",
+  "Voilà c'est fini",
+  "Le jour se lève encore",
+  "Alter Ego",
+  "Juste une illusion",
+  "Temps à nouveau / À l'eau",
+  "Toi que l'on n'Homme pas",
+  "Sur la route",
+  "Puisses tu",
+  "Plâtre et ciment",
 ]

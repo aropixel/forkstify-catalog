@@ -5,4 +5,26 @@ spotify = "7CajNmpbOovFoOoasH2HaY"
 begin = "1984"
 origin = "Dumfries"
 
-tags = []
+tags = ["edm", "electro-house", "dance-pop", "electropop"]
+
+tops = [
+  "Feel So Close",
+  "Summer",
+  "This Is What You Came For",
+  "How Deep Is Your Love",
+  "One Kiss",
+  "We Found Love",
+  "Acceptable in the 80's",
+  "Sweet Nothing",
+  "I’m Not Alone",
+  "Slide",
+]
+
+links = [
+  { to = "david-guetta", type = "similar", proximity = 5, note = "Fellow superstar DJ-producer making EDM pop hits with big guest vocalists." },
+  { to = "avicii", type = "similar", proximity = 4, note = "Defined the same early-2010s festival EDM-pop crossover." },
+  { to = "swedish-house-mafia", type = "similar", proximity = 4, note = "Big-room progressive house from the same EDM boom." },
+  { to = "disciples", type = "similar", proximity = 3, note = "UK house act he collaborated with on the radio-house sound of How Deep Is Your Love." },
+  { to = "kygo", type = "similar", proximity = 3, note = "Chart-topping producer making melodic dance-pop with featured vocalists." },
+  { to = "daft-punk", type = "influence", proximity = 3, note = "French-house and disco influence heard on I Created Disco and Love Regenerator." },
+]

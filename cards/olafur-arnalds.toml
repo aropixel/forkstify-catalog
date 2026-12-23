@@ -5,4 +5,27 @@ spotify = "7E3BRXV9ZbCt5lQTCXMTia"
 begin = "1986"
 origin = "Mosfellsbær"
 
-tags = ["is"]
+tags = ["post-classical", "modern-classical", "ambient", "is"]
+
+tops = [
+  "Near Light",
+  "saman",
+  "re:member",
+  "Only the Winds",
+  "Ljósið",
+  "Þú ert sólin",
+  "Happiness Does Not Wait",
+  "Lag fyrir Ömmu",
+  "Old Skin",
+  "unfold",
+]
+
+links = [
+  { to = "nils-frahm", type = "similar", proximity = 5, note = "Piano-and-electronics post-classical; frequent collaborator." },
+  { to = "johann-johannsson", type = "similar", proximity = 4, note = "Icelandic modern classical and film composer." },
+  { to = "max-richter", type = "similar", proximity = 4, note = "Leading figure of melancholic post-classical music." },
+  { to = "hania-rani", type = "similar", proximity = 4, note = "Intimate piano post-classical with electronic touches." },
+  { to = "dustin-o-halloran", type = "similar", proximity = 4, note = "Minimal piano and strings, same contemporary classical family." },
+  { to = "a-winged-victory-for-the-sullen", type = "similar", proximity = 4, note = "Ambient strings and piano, same quiet orchestral world." },
+  { to = "sigur-ros", type = "scene", proximity = 3, note = "Icelandic atmospheric music; he toured with them early on." },
+]

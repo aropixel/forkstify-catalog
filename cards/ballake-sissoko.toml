@@ -5,4 +5,25 @@ spotify = "0OQeMFqoRD5clB0cPYVbxY"
 begin = "1968"
 origin = "Bamako"
 
-tags = ["ml"]
+tags = ["griot", "world-fusion", "ml"]
+
+tops = [
+  "Chamber Music",
+  "Houdesti",
+  "Oscarine",
+  "Histoire de Molly",
+  "Asa Branca",
+  "Musique de nuit",
+  "Tomora",
+  "Kalanso",
+  "Nan Sira Madi",
+  "Badjourou",
+]
+
+links = [
+  { to = "seckou-keita", type = "similar", proximity = 4, note = "A kora virtuoso who also takes the instrument into chamber and cross-cultural duets." },
+  { to = "mamadou-diabate", type = "similar", proximity = 4, note = "A Malian kora master from the same griot lineage and the same instrumental tradition." },
+  { to = "sona-jobarteh", type = "similar", proximity = 3, note = "A modern kora player from a griot family." },
+  { to = "kasse-mady-diabate", type = "scene", proximity = 3, note = "A great Malian griot singer of the Bamako scene that Sissoko honours." },
+  { to = "ali-farka-toure", type = "scene", proximity = 3, note = "A leading Malian acoustic master of the same era, and part of the same international Malian sound." },
+]

@@ -5,4 +5,26 @@ spotify = "0g9vAlRPK9Gt3FKCekk4TW"
 begin = "1987"
 origin = "Los Angeles"
 
-tags = ["us"]
+tags = ["conscious-hip-hop", "west-coast-hip-hop", "alternative-hip-hop", "hip-hop", "us"]
+
+tops = [
+  "Terrorist Threats",
+  "ILLuminate",
+  "Black Lip Bastard (remix)",
+  "Pineal Gland",
+  "Track Two",
+  "Bohemian Grove",
+  "Moscato",
+  "Huey Knew",
+  "Do Better",
+  "Hollandaise",
+]
+
+links = [
+  { to = "kendrick-lamar", type = "scene", proximity = 5, note = "Fellow Black Hippy member and frequent collaborator from TDE's Los Angeles circle." },
+  { to = "schoolboy-q", type = "scene", proximity = 4, note = "Black Hippy bandmate who came up on Top Dawg Entertainment at the same time." },
+  { to = "jay-rock", type = "scene", proximity = 4, note = "Black Hippy bandmate and TDE labelmate from Watts." },
+  { to = "isaiah-rashad", type = "scene", proximity = 3, note = "Later TDE signee working in a similar introspective, lyrical vein." },
+  { to = "danny-brown", type = "similar", proximity = 3, note = "Offbeat, wordy rapper of the same early-2010s era who appears on 'Terrorist Threats'." },
+  { to = "joey-bada", type = "similar", proximity = 3, note = "Conscious, lyrics-first rapper of the same generation." },
+]

@@ -5,4 +5,25 @@ spotify = "4wyNyxs74Ux8UIDopNjIai"
 begin = "1994"
 origin = "London"
 
-tags = ["uk"]
+tags = ["indie-rock", "post-punk", "art-rock", "trip-hop", "uk"]
+
+tops = [
+  "Easy Easy",
+  "Out Getting Ribs",
+  "Baby Blue",
+  "Czech One",
+  "Dum Surfer",
+  "Rock Bottom",
+  "Biscuit Town",
+  "A Lizard State",
+  "Cellular",
+  "Seaforth",
+]
+
+links = [
+  { to = "mount-kimbie", type = "scene", proximity = 4, note = "London collaborators with the same murky, jazz-tinged post-dubstep mood." },
+  { to = "puma-blue", type = "similar", proximity = 4, note = "South London crooner mixing jazz, lo-fi and nocturnal guitar in a similar way." },
+  { to = "jamie-isaac", type = "scene", proximity = 4, note = "Schoolmate and South London peer making smoky jazz-inflected bedroom songs." },
+  { to = "earl-sweatshirt", type = "similar", proximity = 3, note = "Friend and kindred spirit in bleak, introspective, off-kilter sound." },
+  { to = "joe-strummer", type = "influence", proximity = 3, note = "Punk-poet attitude and London grit Marshall often cites." },
+]

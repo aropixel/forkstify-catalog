@@ -6,4 +6,26 @@ begin = "2001"
 end = "2022"
 origin = "Philadelphia"
 
-tags = ["us", "2000s"]
+tags = ["post-hardcore", "indie-rock", "experimental-rock", "indie-folk", "us", "2000s"]
+
+tops = [
+  "January 1979",
+  "In a Sweater Poorly Knit",
+  "Nice and Blue",
+  "Carousels",
+  "Torches Together",
+  "The Fox, the Crow and the Cookie",
+  "Messes of Men",
+  "Bullet to Binary",
+  "Red Cow",
+  "Every Thought a Thought of You",
+]
+
+links = [
+  { to = "la-dispute", type = "similar", proximity = 4, note = "Spoken-word, literary post-hardcore with the same raw intensity." },
+  { to = "neutral-milk-hotel", type = "influence", proximity = 4, note = "Their later folk-leaning albums have the same strange, spiritual indie-folk feel." },
+  { to = "brand-new", type = "similar", proximity = 4, note = "Emotional 2000s post-hardcore that grew more and more experimental." },
+  { to = "pedro-the-lion", type = "similar", proximity = 3, note = "Indie rock on themes of faith, with an introspective, literary voice." },
+  { to = "thursday", type = "scene", proximity = 3, note = "East Coast post-hardcore of the same early-2000s wave." },
+  { to = "norma-jean", type = "scene", proximity = 3, note = "Tooth & Nail labelmates; the two bands shared a split EP." },
+]

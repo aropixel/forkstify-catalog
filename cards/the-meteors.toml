@@ -5,4 +5,26 @@ spotify = "7a2sloQlmdKSmj3fwMMpg9"
 begin = "1980"
 origin = "London"
 
-tags = ["uk", "80s"]
+tags = ["psychobilly", "rockabilly", "punk-rock", "uk", "80s"]
+
+tops = [
+  "Radioactive Kid",
+  "Wreckin' Crew",
+  "Mutant Rock",
+  "Voodoo Rhythm",
+  "Fire, Fire",
+  "Graveyard Stomp",
+  "In Heaven",
+  "Maniac Rockers From Hell",
+  "Johnny Remember Me",
+  "Bad Moon Rising",
+]
+
+links = [
+  { to = "the-cramps", type = "influence", proximity = 4, note = "The horror-themed rockabilly punk that psychobilly grew out of." },
+  { to = "demented-are-go", type = "similar", proximity = 5, note = "Wild, horror-themed UK psychobilly from the 1980s." },
+  { to = "guana-batz", type = "scene", proximity = 4, note = "Key band of the 1980s UK psychobilly scene." },
+  { to = "king-kurt", type = "scene", proximity = 4, note = "Chaotic London psychobilly band of the same era." },
+  { to = "batmobile", type = "similar", proximity = 4, note = "Long-running 1980s psychobilly trio." },
+  { to = "frenzy", type = "similar", proximity = 4, note = "UK psychobilly band from the same wave." },
+]

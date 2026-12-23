@@ -6,8 +6,27 @@ begin = "1966"
 end = "1997"
 origin = "Anaheim"
 
-tags = ["us"]
+tags = ["alternative-rock", "singer-songwriter", "art-rock", "folk-rock", "us"]
 
 links = [
   { to = "tim-buckley", type = "family" },
+  { to = "radiohead", type = "influence", proximity = 4, note = "His falsetto and Grace famously influenced Thom Yorke." },
+  { to = "led-zeppelin", type = "influence", proximity = 4, note = "A big influence on his dramatic hard-rock side and his voice." },
+  { to = "muse", type = "influence", proximity = 3, note = "Matt Bellamy has named Buckley as a major influence on his singing." },
+  { to = "nusrat-fateh-ali-khan", type = "influence", proximity = 3, note = "A key vocal influence he covered and praised." },
+  { to = "rufus-wainwright", type = "similar", proximity = 3, note = "Lyrical male singer-songwriter of the same 90s era." },
+  { to = "elliott-smith", type = "scene", proximity = 3, note = "Intimate 90s American singer-songwriter, also mourned too early." },
+]
+
+tops = [
+  "Hallelujah",
+  "Grace",
+  "Last Goodbye",
+  "Lover, You Should’ve Come Over",
+  "Mojo Pin",
+  "So Real",
+  "Dream Brother",
+  "Lilac Wine",
+  "Eternal Life",
+  "Everybody Here Wants You",
 ]

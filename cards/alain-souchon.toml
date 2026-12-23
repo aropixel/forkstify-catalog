@@ -5,4 +5,26 @@ spotify = "5LVp2pGNzmOQqXzziBBR5x"
 begin = "1944"
 origin = "Casablanca"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "fr"]
+
+tops = [
+  "Foule sentimentale",
+  "Allo maman bobo",
+  "J'ai dix ans",
+  "Ultra Moderne Solitude",
+  "Sous les jupes des filles",
+  "Ballade de Jim",
+  "Le baiser",
+  "S’asseoir par terre",
+  "C'est déjà ça",
+  "Rame",
+]
+
+links = [
+  { to = "maxime-le-forestier", type = "similar", proximity = 4, note = "Gentle, literate French songwriting from the same generation." },
+  { to = "francis-cabrel", type = "similar", proximity = 4, note = "A major French singer-songwriter with the same tender, melodic chanson." },
+  { to = "renaud", type = "scene", proximity = 3, note = "A pillar of the same late-1970s French chanson scene." },
+  { to = "michel-jonasz", type = "scene", proximity = 3, note = "A contemporary French singer-songwriter, and the subject of Souchon's song Jonasz." },
+  { to = "jean-jacques-goldman", type = "scene", proximity = 3, note = "A major French pop songwriter of the 1980s." },
+  { to = "benabar", type = "influence", proximity = 3, note = "Follows Souchon's wry, everyday-life chanson." },
+]

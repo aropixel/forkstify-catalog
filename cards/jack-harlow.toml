@@ -5,4 +5,24 @@ spotify = "2LIk90788K0zvyj2JJVwkJ"
 begin = "1998"
 origin = "Louisville"
 
-tags = ["us"]
+tags = ["hip-hop", "pop-rap", "us"]
+
+tops = [
+  "WHATS POPPIN",
+  "First Class",
+  "INDUSTRY BABY",
+  "Tyler Herro",
+  "Nail Tech",
+  "Churchill Downs",
+  "Dua Lipa",
+  "SUNDOWN",
+  "Already Best Friends",
+]
+
+links = [
+  { to = "drake", type = "influence", proximity = 4, note = "Harlow's smooth, melodic, self-aware rap comes straight out of Drake's style, and the two collaborated on Churchill Downs." },
+  { to = "mac-miller", type = "similar", proximity = 4, note = "Both are charismatic white rappers who mix laid-back flows with pop crossover appeal." },
+  { to = "lil-nas-x", type = "similar", proximity = 3, note = "Pop-rap hitmaker of the same era; the two made the chart-topper INDUSTRY BABY together." },
+  { to = "dababy", type = "similar", proximity = 3, note = "Featured on the WHATS POPPIN remix and part of the same early-2020s rap wave." },
+  { to = "big-sean", type = "similar", proximity = 3, note = "Shares the playful, punchline-heavy and radio-friendly approach." },
+]

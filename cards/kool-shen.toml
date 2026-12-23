@@ -5,8 +5,24 @@ spotify = "6oc3ElPTqRlMxSWCuZPi3x"
 begin = "1966"
 origin = "Saint-Denis"
 
-tags = ["fr"]
+tags = ["hip-hop", "hardcore-hip-hop", "east-coast-hip-hop", "fr"]
 
 links = [
   { to = "supreme-ntm", type = "member", note = "member (…–…)" },
+  { to = "iam", type = "scene", proximity = 4, note = "The other giant of '90s French rap, NTM's counterpart." },
+  { to = "rohff", type = "similar", proximity = 3, note = "Hard-edged French rap from the Paris suburbs." },
+  { to = "ministere-amer", type = "scene", proximity = 3, note = "Same '90s Paris-suburb rap scene." },
+  { to = "busta-flex", type = "scene", proximity = 3, note = "Rapper from the same Paris-suburb scene." },
+  { to = "oxmo-puccino", type = "scene", proximity = 3, note = "Paris rap peer from the same generation." },
+]
+
+tops = [
+  "Two Shouts IV My People",
+  "Un ange dans le ciel",
+  "Le retour du babtou",
+  "Qui suis-je ?",
+  "L'avenir est à nous",
+  "Dernier round",
+  "C'est mal barré",
+  "Jusqu'au bout",
 ]

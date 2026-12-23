@@ -5,4 +5,26 @@ spotify = "3qm84nBOXUEQ2vnTfUTTFC"
 begin = "1985"
 origin = "Los Angeles"
 
-tags = ["us", "80s"]
+tags = ["hard-rock", "heavy-metal", "glam-metal", "sleaze-rock", "us", "80s"]
+
+tops = [
+  "Sweet Child o’ Mine",
+  "Welcome to the Jungle",
+  "Paradise City",
+  "November Rain",
+  "Patience",
+  "Don’t Cry",
+  "You Could Be Mine",
+  "Civil War",
+  "Knockin’ on Heaven’s Door",
+  "Estranged",
+]
+
+links = [
+  { to = "aerosmith", type = "influence", proximity = 5, note = "Bluesy, swaggering hard rock that GN'R modelled itself on." },
+  { to = "hanoi-rocks", type = "influence", proximity = 4, note = "Glam-punk sleaze rock that Axl and the band openly loved." },
+  { to = "skid-row", type = "similar", proximity = 4, note = "Late-80s hard rock with the same street attitude and power ballads." },
+  { to = "motley-crue", type = "scene", proximity = 4, note = "Leaders of the 80s Sunset Strip hard rock scene." },
+  { to = "l-a-guns", type = "scene", proximity = 4, note = "Sunset Strip sleaze rock band that shares GN'R's roots and members." },
+  { to = "ac-dc", type = "influence", proximity = 3, note = "Riff-driven hard rock that GN'R covered live and Axl later fronted." },
+]

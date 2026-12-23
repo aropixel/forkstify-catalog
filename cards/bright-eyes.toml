@@ -5,4 +5,25 @@ spotify = "5o206eFLx38glA2bb4zqIU"
 begin = "1995"
 origin = "Omaha"
 
-tags = ["us", "90s"]
+tags = ["indie-folk", "indie-rock", "emo", "singer-songwriter", "us", "90s"]
+
+tops = [
+  "First Day of My Life",
+  "Lua",
+  "Bowl of Oranges",
+  "Lover I Don’t Have to Love",
+  "Road to Joy",
+  "Four Winds",
+  "At the Bottom of Everything",
+  "Land Locked Blues",
+  "Take It Easy (Love Nothing)",
+  "We Are Nowhere and It’s Now",
+]
+
+links = [
+  { to = "cursive", type = "scene", proximity = 4, note = "Omaha and Saddle Creek label peers." },
+  { to = "neutral-milk-hotel", type = "similar", proximity = 4, note = "Raw, emotional indie folk with a cracked voice." },
+  { to = "elliott-smith", type = "similar", proximity = 4, note = "Confessional, intimate indie songwriting." },
+  { to = "the-faint", type = "scene", proximity = 3, note = "Saddle Creek labelmates from Omaha." },
+  { to = "rilo-kiley", type = "scene", proximity = 3, note = "2000s Saddle Creek-associated indie with close personal ties." },
+]

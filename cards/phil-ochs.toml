@@ -6,4 +6,27 @@ begin = "1940"
 end = "1976"
 origin = "Texas"
 
-tags = ["us"]
+tags = ["contemporary-folk", "singer-songwriter", "folk", "chamber-folk", "us"]
+
+tops = [
+  "I Ain’t Marching Anymore",
+  "Draft Dodger Rag",
+  "Outside of a Small Circle of Friends",
+  "Here’s to the State of Mississippi",
+  "Power and the Glory",
+  "The Crucifixion",
+  "Pleasures of the Harbor",
+  "The War Is Over",
+  "Chords of Fame",
+  "Flower Lady",
+]
+
+links = [
+  { to = "bob-dylan", type = "scene", proximity = 5, note = "Rival and peer in the early-1960s Greenwich Village topical-song scene." },
+  { to = "tom-paxton", type = "scene", proximity = 5, note = "A Village folk singer writing the same kind of satirical topical songs." },
+  { to = "pete-seeger", type = "influence", proximity = 4, note = "The elder of the protest-folk movement Ochs belonged to." },
+  { to = "woody-guthrie", type = "influence", proximity = 4, note = "Ochs' model as a singing journalist of the left." },
+  { to = "joan-baez", type = "scene", proximity = 4, note = "Protest-folk peer who made his There but for Fortune a hit." },
+  { to = "eric-andersen", type = "scene", proximity = 3, note = "A fellow Village singer-songwriter of the mid-1960s folk boom." },
+  { to = "buffy-sainte-marie", type = "scene", proximity = 3, note = "A protest songwriter from the same Greenwich Village and Newport folk circuit." },
+]

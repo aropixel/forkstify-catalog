@@ -6,4 +6,26 @@ begin = "1979"
 end = "1991"
 origin = "Minneapolis"
 
-tags = ["us", "70s"]
+tags = ["alternative-rock", "punk-rock", "power-pop", "us", "70s"]
+
+tops = [
+  "Alex Chilton",
+  "Bastards of Young",
+  "Can’t Hardly Wait",
+  "Left of the Dial",
+  "I Will Dare",
+  "Unsatisfied",
+  "Here Comes a Regular",
+  "Swingin Party",
+  "Answering Machine",
+  "Kiss Me on the Bus",
+]
+
+links = [
+  { to = "husker-du", type = "scene", proximity = 5, note = "Rival Minneapolis punk band of the early 1980s that also moved from hardcore to melodic rock." },
+  { to = "soul-asylum", type = "scene", proximity = 4, note = "Ragged Minneapolis bar-band punk from the same Twin/Tone era." },
+  { to = "big-star", type = "influence", proximity = 4, note = "Alex Chilton's power pop strongly shaped the band, which named a song after him." },
+  { to = "the-hold-steady", type = "influence", proximity = 4, note = "Minneapolis-bred bar-band rock that openly takes after the Replacements." },
+  { to = "uncle-tupelo", type = "similar", proximity = 3, note = "Heartfelt punk-rooted American rock with a rough edge." },
+  { to = "goo-goo-dolls", type = "influence", proximity = 3, note = "Their early records copied the Replacements' sloppy punk-pop." },
+]

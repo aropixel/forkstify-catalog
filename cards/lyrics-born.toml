@@ -5,4 +5,26 @@ spotify = "3X3DHASP1G1waqVoEDWMHr"
 begin = "1972"
 origin = "Tokyo"
 
-tags = ["us"]
+tags = ["alternative-hip-hop", "underground-hip-hop", "funk", "abstract-hip-hop", "us"]
+
+tops = [
+  "Callin' Out",
+  "Do That There",
+  "I Changed My Mind",
+  "Bad Dreams",
+  "I'm Just Raw",
+  "Pack Up",
+  "Hello",
+  "I Like It, I Love It",
+  "Lies X 3",
+  "The Last Trumpet",
+]
+
+links = [
+  { to = "blackalicious", type = "scene", proximity = 5, note = "Bay Area crew from the Quannum/Solesides family with the same playful, funky underground rap." },
+  { to = "dj-shadow", type = "scene", proximity = 4, note = "Co-founder of the Solesides/Quannum label in Davis and the Bay Area." },
+  { to = "gift-of-gab", type = "scene", proximity = 4, note = "Quannum labelmate and a frequent collaborator." },
+  { to = "lifesavas", type = "scene", proximity = 3, note = "Group signed to Quannum Projects." },
+  { to = "del-the-funky-homosapien", type = "similar", proximity = 3, note = "Funky, quirky Bay Area alternative rap." },
+  { to = "jurassic-5", type = "similar", proximity = 3, note = "Old-school-styled, funk-based alternative hip hop from the same era." },
+]

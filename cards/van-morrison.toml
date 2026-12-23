@@ -5,4 +5,27 @@ spotify = "44NX2ffIYHr6D4n7RaZF7A"
 begin = "1945"
 origin = "Belfast"
 
-tags = []
+tags = ["singer-songwriter", "blue-eyed-soul", "folk-rock", "r-and-b"]
+
+tops = [
+  "Brown Eyed Girl",
+  "Moondance",
+  "Into the Mystic",
+  "Crazy Love",
+  "Have I Told You Lately",
+  "Tupelo Honey",
+  "Wild Night",
+  "Madame George",
+  "Domino",
+  "And It Stoned Me",
+]
+
+links = [
+  { to = "tim-buckley", type = "similar", proximity = 4, note = "Improvised folk-jazz song cycles close in spirit to Astral Weeks." },
+  { to = "the-band", type = "similar", proximity = 4, note = "Roots rock steeped in soul from the same Woodstock years; Morrison sang with them in The Last Waltz." },
+  { to = "ray-charles", type = "influence", proximity = 4, note = "A key soul and R&B model for Morrison's singing." },
+  { to = "bob-dylan", type = "similar", proximity = 3, note = "Fellow poetic singer-songwriter who worked on the line between folk and rock." },
+  { to = "john-lee-hooker", type = "influence", proximity = 3, note = "A blues hero of Morrison's who later recorded with him." },
+  { to = "dexys-midnight-runners", type = "influence", proximity = 3, note = "Their Celtic soul took direct inspiration from Morrison and covered Jackie Wilson Said." },
+  { to = "bruce-springsteen", type = "influence", proximity = 3, note = "His early records drew openly on Morrison's sprawling soul-rock." },
+]

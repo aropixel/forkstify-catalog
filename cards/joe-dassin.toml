@@ -6,4 +6,26 @@ begin = "1938"
 end = "1980"
 origin = "Brooklyn"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "easy-listening", "fr"]
+
+tops = [
+  "L’Été indien",
+  "Les Champs-Élysées",
+  "Et si tu n'existais pas",
+  "Salut les amoureux",
+  "À toi",
+  "Le Jardin du Luxembourg",
+  "Siffler sur la colline",
+  "Ça va pas changer le monde",
+  "Dans les yeux d'Émilie",
+  "Le Petit Pain au chocolat",
+]
+
+links = [
+  { to = "claude-francois", type = "scene", proximity = 4, note = "French pop star of the same 1970s scene, often singing French versions of English-language hits." },
+  { to = "gerard-lenorman", type = "similar", proximity = 4, note = "Gentle melodic 1970s French variety pop with a romantic, nostalgic tone." },
+  { to = "hugues-aufray", type = "similar", proximity = 4, note = "French singer who also adapted American folk songs, much as Dassin did." },
+  { to = "michel-sardou", type = "scene", proximity = 3, note = "Major French variety singer of the same era." },
+  { to = "mike-brant", type = "scene", proximity = 3, note = "Romantic variety star in 1970s France." },
+  { to = "michel-delpech", type = "similar", proximity = 4, note = "Warm, nostalgic, folk-tinged French pop of the 1970s." },
+]

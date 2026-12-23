@@ -5,4 +5,26 @@ spotify = "2h3ooJn8m8X8cL2g1BZ1Rd"
 begin = "2019"
 origin = "Leeds"
 
-tags = ["2010s"]
+tags = ["post-punk-revival", "post-punk", "indie-rock", "dance-punk", "2010s"]
+
+tops = [
+  "The Overload",
+  "Dark Days",
+  "Payday",
+  "Rich",
+  "100% Endurance",
+  "Dream Job",
+  "We Make Hits",
+  "The Trapper’s Pelts",
+  "Fixer Upper",
+  "Peanuts",
+]
+
+links = [
+  { to = "sleaford-mods", type = "similar", proximity = 4, note = "Sharp, talked-over British social satire on top of tight grooves." },
+  { to = "dry-cleaning", type = "similar", proximity = 4, note = "Spoken-word vocals over angular post-punk." },
+  { to = "the-fall", type = "influence", proximity = 4, note = "Mark E. Smith's ranting northern post-punk is a clear model." },
+  { to = "shame", type = "scene", proximity = 4, note = "Part of the same UK post-punk revival wave." },
+  { to = "fontaines-d-c", type = "scene", proximity = 3, note = "Wordy post-punk revival from the same years." },
+  { to = "squid", type = "scene", proximity = 3, note = "Jittery British post-punk with talk-singing from the same era." },
+]

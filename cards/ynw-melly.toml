@@ -4,4 +4,25 @@ mbid = "59d6cea7-3771-4ce6-8c02-395ac5ba927a"
 spotify = "1cNDP5yjU5vjeR8qMf4grg"
 begin = "1999"
 
-tags = ["us"]
+tags = ["trap", "southern-hip-hop", "emo-rap", "us"]
+
+tops = [
+  "Murder on My Mind",
+  "Suicidal",
+  "772 Love",
+  "223’s",
+  "Melly the Menace",
+  "Freddy Krueger",
+  "Mind of Melvin",
+  "Slums",
+  "Thugged Out",
+  "Pieces",
+]
+
+links = [
+  { to = "kodak-black", type = "scene", proximity = 4, note = "South Florida rapper whose melodic street rap is close kin." },
+  { to = "nba-youngboy", type = "similar", proximity = 4, note = "Emotional, sung street rap from the same generation." },
+  { to = "rod-wave", type = "scene", proximity = 4, note = "Florida singer-rapper of painful melodic trap; he guests on 'Know That'." },
+  { to = "xxxtentacion", type = "scene", proximity = 3, note = "South Florida emo-rap wave of the late 2010s." },
+  { to = "juice-wrld", type = "similar", proximity = 3, note = "Melodic emo rap about love and pain; he featured on the 'Suicidal' remix." },
+]

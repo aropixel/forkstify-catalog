@@ -5,4 +5,24 @@ spotify = "1QoLQ2Kjcjuw6c5J0YotK6"
 begin = "1975"
 end = "2006"
 
-tags = ["cz", "70s"]
+tags = ["new-wave", "art-rock", "rock", "jazz-rock", "cz", "70s"]
+
+tops = [
+  "Pražákům je hej",
+  "Komu se nelení - tomu se ženění",
+  "Hrabě X",
+  "Straka v hrsti",
+  "Snaživec",
+  "Chvastoun",
+  "Tango Ropotámo",
+  "Nekonečnej mejdan",
+  "Ach jó, jak já jsem línej",
+  "Tatrman",
+]
+
+links = [
+  { to = "frank-zappa", type = "influence", proximity = 4, note = "Zappa's ironic, virtuosic rock shaped the band; he played with Kocáb and Pavlíček in Prague in 1991." },
+  { to = "stromboli", type = "similar", proximity = 4, note = "Michal Pavlíček's 1980s band, with the same guitar-led Czech art rock." },
+  { to = "the-plastic-people-of-the-universe", type = "scene", proximity = 3, note = "Fellow Czechoslovak rock band persecuted by the communist regime." },
+  { to = "garaz", type = "scene", proximity = 3, note = "Part of the same 1980s Prague new wave and alternative rock scene." },
+]

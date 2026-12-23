@@ -5,4 +5,27 @@ spotify = "1687IqXRdWmbRshgn194tT"
 begin = "2005"
 origin = "Boston"
 
-tags = ["us", "2000s"]
+tags = ["stoner-rock", "progressive-rock", "psychedelic-rock", "stoner-metal", "us", "2000s"]
+
+tops = [
+  "Compendium",
+  "Sanctuary",
+  "Lore",
+  "Dead Roots Stirring",
+  "The Falling Veil",
+  "Gemini",
+  "Halcyon",
+  "Omens",
+  "Blind",
+  "Staving Off Truth",
+]
+
+links = [
+  { to = "colour-haze", type = "similar", proximity = 4, note = "Long, warm, jam-heavy psychedelic stoner rock." },
+  { to = "king-buffalo", type = "similar", proximity = 4, note = "Modern American psych and stoner rock that leans toward prog." },
+  { to = "sleep", type = "influence", proximity = 4, note = "Elder's early heavy riffing comes straight out of Sleep's stoner doom." },
+  { to = "kyuss", type = "influence", proximity = 3, note = "Desert-rock roots of the fuzz-driven sound." },
+  { to = "mastodon", type = "similar", proximity = 3, note = "Heavy riffing with progressive structures and melodic vocals." },
+  { to = "all-them-witches", type = "similar", proximity = 3, note = "Current heavy psych rock with room for long jams." },
+  { to = "earthless", type = "similar", proximity = 3, note = "Long instrumental heavy-psych journeys." },
+]

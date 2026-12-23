@@ -6,4 +6,26 @@ begin = "1948"
 end = "1974"
 origin = "Yangon"
 
-tags = ["uk"]
+tags = ["chamber-folk", "singer-songwriter", "contemporary-folk", "british-folk-rock", "uk"]
+
+tops = [
+  "Pink Moon",
+  "River Man",
+  "Northern Sky",
+  "Time Has Told Me",
+  "Place to Be",
+  "Things Behind the Sun",
+  "’Cello Song",
+  "Hazey Jane II",
+  "From the Morning",
+  "Fruit Tree",
+]
+
+links = [
+  { to = "john-martyn", type = "scene", proximity = 5, note = "Island Records labelmate and friend with the same introspective British folk guitar style." },
+  { to = "tim-buckley", type = "similar", proximity = 4, note = "Late-60s poetic folk singer-songwriter with jazz-tinged, melancholy songs." },
+  { to = "bert-jansch", type = "influence", proximity = 4, note = "His folk guitar picking shaped Drake's open-tuned playing." },
+  { to = "vashti-bunyan", type = "scene", proximity = 4, note = "Fragile, pastoral English folk produced by Joe Boyd, overlooked at the time and rediscovered later." },
+  { to = "elliott-smith", type = "influence", proximity = 4, note = "Hushed, double-tracked confessional songwriting directly indebted to Drake." },
+  { to = "jose-gonzalez", type = "influence", proximity = 4, note = "Spare nylon-guitar songs that clearly descend from Pink Moon." },
+]

@@ -5,4 +5,25 @@ spotify = "7IdPmzvB3PugXieZE9vS4S"
 begin = "2011"
 origin = "Dublin"
 
-tags = ["ie", "2010s"]
+tags = ["noise-rock", "post-punk", "experimental-rock", "industrial-rock", "ie", "2010s"]
+
+tops = [
+  "Lawman",
+  "Paul",
+  "Why They Hide Their Bodies Under My Garage",
+  "Pears for Lunch",
+  "Shoulderblades",
+  "Going Norway",
+  "Backwash",
+  "Eight Fivers",
+  "The Gum",
+  "Almost Soon",
+]
+
+links = [
+  { to = "metz", type = "similar", proximity = 4, note = "Same abrasive, high-volume noise rock." },
+  { to = "the-jesus-lizard", type = "influence", proximity = 4, note = "Unhinged noise-rock vocals and pounding rhythms are a clear ancestor." },
+  { to = "big-black", type = "influence", proximity = 4, note = "Pioneered the mechanical, industrial-tinged noise that Gilla Band builds on." },
+  { to = "fontaines-d-c", type = "scene", proximity = 3, note = "Part of the same Dublin post-punk wave." },
+  { to = "blawan", type = "influence", proximity = 3, note = "His techno inspired their sound, and they covered his track." },
+]

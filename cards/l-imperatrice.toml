@@ -5,4 +5,23 @@ spotify = "4PwlsrN0t5mLN0C827cbEU"
 begin = "2012"
 origin = "Paris"
 
-tags = ["fr", "2010s"]
+tags = ["nu-disco", "synth-funk", "indie-pop", "electropop", "fr", "2010s"]
+
+tops = [
+  "Vanille fraise",
+  "Agitations tropicales",
+  "Sonate pacifique",
+  "Erreur 404",
+  "Là-haut",
+  "Fou",
+  "Peur des filles",
+  "Matahari",
+  "Me da igual",
+]
+
+links = [
+  { to = "parcels", type = "similar", proximity = 5, note = "Also play polished disco-funk pop with live instruments." },
+  { to = "breakbot", type = "similar", proximity = 4, note = "Makes French disco-funk with a touch of nostalgia." },
+  { to = "polo-and-pan", type = "scene", proximity = 4, note = "Part of the same airy Parisian electro-pop scene of the 2010s." },
+  { to = "daft-punk", type = "influence", proximity = 3, note = "French touch disco-house was a basic influence on them." },
+]

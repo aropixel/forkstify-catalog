@@ -5,4 +5,26 @@ spotify = "57SwyhpoLIstmkEY8bePzy"
 begin = "1974"
 origin = "Vancouver"
 
-tags = []
+tags = ["turntablism", "abstract-hip-hop", "instrumental-hip-hop", "downtempo"]
+
+tops = [
+  "Drunk Trumpet",
+  "Basin Street Blues",
+  "Fender Bender",
+  "Nerdball",
+  "Like Irregular Chickens",
+  "Emperors Main Course",
+  "Skanky Panky",
+  "Space Cadet",
+  "Strut Hear",
+  "Roboshuffle",
+]
+
+links = [
+  { to = "dj-shadow", type = "similar", proximity = 4, note = "Sample-collage instrumental hip hop built entirely from vinyl." },
+  { to = "cut-chemist", type = "similar", proximity = 4, note = "A fellow turntablist who makes playful, crate-digging records." },
+  { to = "dj-q-bert", type = "similar", proximity = 4, note = "Scratch virtuoso from the same turntablism wave." },
+  { to = "amon-tobin", type = "scene", proximity = 3, note = "Montreal-based labelmate on Ninja Tune, also into sample-heavy cinematic beats." },
+  { to = "coldcut", type = "scene", proximity = 3, note = "Ninja Tune founders, who signed him and share his cut-and-paste humour." },
+  { to = "dan-the-automator", type = "similar", proximity = 3, note = "Frequent collaborator in leftfield, cinematic hip hop." },
+]

@@ -5,4 +5,23 @@ spotify = "1njdH9zjRnlM561mWqEocW"
 begin = "1983"
 origin = "Iglesias"
 
-tags = ["it"]
+tags = ["experimental", "art-pop", "canzone-d-autore", "electronic", "it"]
+
+tops = [
+  "Stormi",
+  "Tanca",
+  "Buio",
+  "Mandria",
+  "Carne",
+  "Summer on a spiaggia affollata",
+  "Il corpo del reato",
+  "Hiver",
+  "Novembre",
+  "Paesaggio",
+]
+
+links = [
+  { to = "daniela-pes", type = "similar", proximity = 4, note = "A Sardinian artist making the same kind of experimental art song; he produced her album 'Spira'." },
+  { to = "verdena", type = "scene", proximity = 3, note = "Italian alternative peers; the two released a split EP in 2016." },
+  { to = "franco-battiato", type = "influence", proximity = 3, note = "A forerunner of the experimental Italian songwriting he builds on." },
+]

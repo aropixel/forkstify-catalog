@@ -5,4 +5,26 @@ spotify = "6GI52t8N5F02MxU0g5U69P"
 begin = "1966"
 origin = "San Francisco"
 
-tags = ["us", "60s"]
+tags = ["latin-rock", "psychedelic-rock", "jazz-fusion", "blues-rock", "us", "60s"]
+
+tops = [
+  "Black Magic Woman / Gypsy Queen",
+  "Oye como va",
+  "Smooth",
+  "Samba pa ti",
+  "Evil Ways",
+  "Maria Maria",
+  "Soul Sacrifice",
+  "Europa (Earth’s Cry Heaven’s Smile)",
+  "Jingo",
+  "Corazón espinado",
+]
+
+links = [
+  { to = "malo", type = "similar", proximity = 5, note = "San Francisco Latin rock band led by Carlos's brother Jorge Santana." },
+  { to = "azteca", type = "similar", proximity = 4, note = "Bay Area Latin rock/jazz ensemble with ex-Santana players." },
+  { to = "war", type = "similar", proximity = 4, note = "West Coast funk-rock with heavy Latin rhythms in the same years." },
+  { to = "tito-puente", type = "influence", proximity = 4, note = "Latin percussion master whose Oye como va became a Santana signature." },
+  { to = "sly-and-the-family-stone", type = "scene", proximity = 3, note = "Same late-60s San Francisco scene and Woodstock bill." },
+  { to = "mahavishnu-orchestra", type = "similar", proximity = 3, note = "Spiritual jazz-rock fusion like Caravanserai; McLaughlin later collaborated with Carlos." },
+]

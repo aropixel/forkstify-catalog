@@ -5,4 +5,24 @@ spotify = "0nwTtqff9SoWoTnTFeZ7YA"
 begin = "2017"
 origin = "London"
 
-tags = ["2010s"]
+tags = ["post-rock", "experimental-rock", "chamber-folk", "slowcore", "2010s"]
+
+tops = [
+  "Dark blue",
+  "Good morning (red)",
+  "IWR",
+  "Skydiving onto the library roof",
+  "Total euphoria",
+  "Tell me I never knew that",
+  "Natural death",
+  "Song two",
+  "Engine (eavesdropping)",
+]
+
+links = [
+  { to = "black-country-new-road", type = "scene", proximity = 5, note = "Part of the same London experimental scene, with ensemble rock that leans toward chamber music." },
+  { to = "black-midi", type = "scene", proximity = 3, note = "Another band from the same late-2010s Windmill Brixton scene." },
+  { to = "talk-talk", type = "influence", proximity = 4, note = "Spacious, patient late Talk Talk is a clear ancestor of caroline's sound." },
+  { to = "slint", type = "influence", proximity = 3, note = "Quiet-loud post-rock built from repeating guitar figures." },
+  { to = "bark-psychosis", type = "similar", proximity = 3, note = "Hushed, textural British post-rock." },
+]

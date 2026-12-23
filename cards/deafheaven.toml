@@ -5,4 +5,27 @@ spotify = "4XpPveeg7RuYS3CgLo75t9"
 begin = "2010"
 origin = "San Francisco"
 
-tags = ["us", "2010s"]
+tags = ["blackgaze", "post-metal", "shoegaze", "atmospheric-black-metal", "us", "2010s"]
+
+tops = [
+  "Dream House",
+  "Sunbather",
+  "Brought to the Water",
+  "Honeycomb",
+  "Canary Yellow",
+  "Great Mass of Color",
+  "The Pecan Tree",
+  "Vertigo",
+  "Come Back",
+  "Magnolia",
+]
+
+links = [
+  { to = "alcest", type = "influence", proximity = 5, note = "Pioneered the blend of black metal and shoegaze that Deafheaven took further." },
+  { to = "lantlos", type = "similar", proximity = 4, note = "Atmospheric blackgaze that leans into post-rock dreaminess." },
+  { to = "envy", type = "similar", proximity = 4, note = "Screamed vocals over soaring post-rock crescendos." },
+  { to = "oathbreaker", type = "similar", proximity = 4, note = "Mix of post-hardcore, black metal and haunting melody." },
+  { to = "liturgy", type = "similar", proximity = 4, note = "A US black metal band from the same era that also breaks the genre's rules." },
+  { to = "ghost-bath", type = "similar", proximity = 3, note = "Melodic, depressive blackgaze in Sunbather's mold." },
+  { to = "bosse-de-nage", type = "scene", proximity = 3, note = "Bay Area post-black metal peers who shared a split single with Deafheaven." },
+]

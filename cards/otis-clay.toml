@@ -6,4 +6,26 @@ begin = "1942"
 end = "2016"
 origin = "Waxhaw"
 
-tags = ["us"]
+tags = ["southern-soul", "soul", "chicago-soul", "gospel", "us"]
+
+tops = [
+  "Trying to Live My Life Without You",
+  "That’s How It Is (When You're in Love)",
+  "The Only Way Is Up",
+  "A Lasting Love",
+  "I Can't Take It",
+  "Precious, Precious",
+  "If I Could Reach Out (And Help Somebody)",
+  "I Die a Little Each Day",
+  "A Nickel and a Nail",
+  "You Don't Miss Your Water",
+]
+
+links = [
+  { to = "o-v-wright", type = "similar", proximity = 5, note = "Gospel-raised, deep southern soul singer on Hi Records; Clay recorded a whole tribute album to him." },
+  { to = "syl-johnson", type = "scene", proximity = 4, note = "Chicago soul singer who also recorded for Hi Records in Memphis." },
+  { to = "al-green", type = "scene", proximity = 4, note = "Defined the Hi Records Memphis sound that Clay shared." },
+  { to = "ann-peebles", type = "scene", proximity = 4, note = "Hi Records labelmate with the same Willie Mitchell production." },
+  { to = "tyrone-davis", type = "scene", proximity = 3, note = "Chicago soul singer of the same era." },
+  { to = "willie-clayton", type = "similar", proximity = 3, note = "Also a Chicago-based deep soul and blues singer." },
+]

@@ -5,4 +5,28 @@ spotify = "5cM1PvItlR21WUyBnsdMcn"
 begin = "1978"
 origin = "Houston"
 
-tags = ["us"]
+tags = ["jazz", "neo-soul", "jazz-rap", "contemporary-jazz", "us"]
+
+tops = [
+  "Afro Blue",
+  "Black Radio",
+  "Ah Yeah",
+  "J Dillalude",
+  "Let It Ride",
+  "Calls",
+  "Cherish the Day",
+  "Smells Like Teen Spirit",
+  "Better Than I Imagined",
+  "Maiden Voyage / Everything in Its Right Place",
+]
+
+links = [
+  { to = "terrace-martin", type = "similar", proximity = 5, note = "A frequent partner who blends jazz, hip hop and R&B in the same way." },
+  { to = "derrick-hodge", type = "scene", proximity = 4, note = "Bassist in the Robert Glasper Experiment and part of the same jazz/R&B circle." },
+  { to = "kamasi-washington", type = "similar", proximity = 4, note = "A leading figure of the jazz revival that leans toward hip hop." },
+  { to = "thundercat", type = "similar", proximity = 4, note = "Jazz-funk and neo soul with deep hip hop ties." },
+  { to = "christian-scott-atunde-adjuah", type = "similar", proximity = 4, note = "A modern jazz trumpeter who crosses into hip hop, and a fellow R+R=NOW member." },
+  { to = "j-dilla", type = "influence", proximity = 5, note = "Glasper's rhythmic feel is built on Dilla, whom he honours in the Dillalude pieces." },
+  { to = "herbie-hancock", type = "influence", proximity = 4, note = "A key model for Glasper's piano playing and for crossing between jazz and funk." },
+  { to = "erykah-badu", type = "scene", proximity = 4, note = "A neo soul figure who works with him often, including on Black Radio." },
+]

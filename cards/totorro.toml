@@ -5,4 +5,21 @@ spotify = "470SGea4tIbGLTpKcYJfLx"
 begin = "2008"
 origin = "Rennes"
 
-tags = ["fr", "2000s"]
+tags = ["math-rock", "post-rock", "indie-rock", "fr", "2000s"]
+
+tops = [
+  "Home Alone",
+  "John Baltor",
+  "Chevalier Bulltoe",
+  "Tonton Alain Michel",
+  "Come to Mexico",
+  "Festivalbini",
+]
+
+links = [
+  { to = "toe", type = "similar", proximity = 4, note = "Melodic, upbeat instrumental math rock with bright, tapped guitars." },
+  { to = "chon", type = "similar", proximity = 4, note = "Sunny, technical instrumental math rock." },
+  { to = "mutiny-on-the-bounty", type = "similar", proximity = 3, note = "A European instrumental math rock band of the same generation." },
+  { to = "ttng", type = "similar", proximity = 3, note = "Playful, twinkly math rock." },
+  { to = "don-caballero", type = "influence", proximity = 3, note = "Pioneers of the instrumental math rock that bands like Totorro build on." },
+]

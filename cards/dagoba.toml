@@ -5,4 +5,25 @@ spotify = "1iZlQG09PwkMVMumsvgFj4"
 begin = "1997"
 origin = "Marseille"
 
-tags = ["fr", "90s"]
+tags = ["groove-metal", "industrial-metal", "alternative-metal", "fr", "90s"]
+
+tops = [
+  "The White Guy (Suicide)",
+  "It's All About Time",
+  "The Man You're Not",
+  "Face the Colossus",
+  "The Things Within",
+  "Black Smokers (752° Farenheit)",
+  "The Realm Black",
+  "The Sunset Curse",
+  "Inner Sun",
+  "The Hunt",
+]
+
+links = [
+  { to = "gojira", type = "scene", proximity = 4, note = "Leading French heavy metal band of the same generation." },
+  { to = "mnemic", type = "similar", proximity = 4, note = "Modern groove metal with industrial edges and melodic choruses." },
+  { to = "fear-factory", type = "influence", proximity = 4, note = "Their mechanical riffs and clean/harsh vocal mix shaped Dagoba." },
+  { to = "machine-head", type = "influence", proximity = 3, note = "A groove metal model for Dagoba's heavy, chugging riffs." },
+  { to = "sybreed", type = "similar", proximity = 3, note = "European industrial groove metal from the same era." },
+]

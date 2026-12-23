@@ -5,4 +5,26 @@ spotify = "0fSuChlRe8ZYtVFYDoG87U"
 begin = "1997"
 origin = "Saint-Étienne"
 
-tags = ["fr", "90s"]
+tags = ["reggae", "roots-reggae", "dancehall", "world-fusion", "fr", "90s"]
+
+tops = [
+  "Rude Boy",
+  "Hakimniktou",
+  "Triste Époque",
+  "L'Échiquier",
+  "Murderer",
+  "Tout ce qu’ils veulent",
+  "Day After Day",
+  "Better Run",
+  "No Doubt",
+  "Chaâbi",
+]
+
+links = [
+  { to = "danakil", type = "similar", proximity = 4, note = "Leading French roots reggae band of the same generation." },
+  { to = "sinsemilia", type = "scene", proximity = 4, note = "Pillar of the French reggae scene, also from the Rhône-Alpes region." },
+  { to = "broussai", type = "similar", proximity = 4, note = "French roots reggae band with conscious lyrics." },
+  { to = "raggasonic", type = "similar", proximity = 3, note = "French ragga with sung and toasted vocals." },
+  { to = "tiken-jah-fakoly", type = "similar", proximity = 3, note = "Conscious French-language reggae with African roots." },
+  { to = "massilia-sound-system", type = "scene", proximity = 3, note = "Pioneers of French reggae-ragga." },
+]

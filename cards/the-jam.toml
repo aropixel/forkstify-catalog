@@ -6,4 +6,26 @@ begin = "1976"
 end = "1982"
 origin = "Woking"
 
-tags = ["uk", "70s"]
+tags = ["mod-revival", "punk-rock", "new-wave", "power-pop", "uk", "70s"]
+
+tops = [
+  "Town Called Malice",
+  "Going Underground",
+  "That’s Entertainment",
+  "The Eton Rifles",
+  "Down in the Tube Station at Midnight",
+  "In the City",
+  "Start!",
+  "Beat Surrender",
+  "The Bitterest Pill (I Ever Had to Swallow)",
+  "English Rose",
+]
+
+links = [
+  { to = "the-who", type = "influence", proximity = 5, note = "Weller modelled the Jam's early mod sound and look on the Who." },
+  { to = "the-kinks", type = "influence", proximity = 4, note = "Ray Davies-style English story songs. The Jam covered David Watts." },
+  { to = "secret-affair", type = "scene", proximity = 4, note = "Part of the late-70s British mod revival the Jam led." },
+  { to = "the-chords", type = "scene", proximity = 4, note = "Mod revival band from the same years." },
+  { to = "purple-hearts", type = "scene", proximity = 3, note = "Mod revival band in the same wave." },
+  { to = "buzzcocks", type = "scene", proximity = 3, note = "British punk band making sharp, catchy singles in the same years." },
+]

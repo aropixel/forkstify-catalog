@@ -5,4 +5,26 @@ spotify = "6TIYQ3jFPwQSRmorSezPxX"
 begin = "1990"
 origin = "Houston"
 
-tags = ["us"]
+tags = ["pop-punk", "hip-hop", "pop-rock", "emo-rap", "us"]
+
+tops = [
+  "I Think I’m OKAY",
+  "Bloody Valentine",
+  "Wild Boy",
+  "my ex’s best friend",
+  "forget me too",
+  "Bad Things",
+  "concert for aliens",
+  "emo girl",
+  "At My Best",
+  "RAP DEVIL",
+]
+
+links = [
+  { to = "yungblud", type = "similar", proximity = 4, note = "Pop-punk revival with a rap-rock attitude, and a frequent collaborator." },
+  { to = "jxdn", type = "similar", proximity = 4, note = "Part of the same Travis Barker-led pop-punk revival around 2020." },
+  { to = "travis-barker", type = "influence", proximity = 4, note = "Produced and drummed on mgk's pop-punk albums." },
+  { to = "blink-182", type = "influence", proximity = 4, note = "The model for his turn to pop punk." },
+  { to = "kid-cudi", type = "influence", proximity = 4, note = "A fellow Cleveland artist and mgk's acknowledged hero, with the same melodic, moody rap." },
+  { to = "avril-lavigne", type = "scene", proximity = 3, note = "Joined the same pop-punk comeback, also with Travis Barker." },
+]

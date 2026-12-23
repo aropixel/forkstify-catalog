@@ -6,4 +6,26 @@ begin = "1964"
 end = "2009"
 origin = "Jacksonville"
 
-tags = ["us"]
+tags = ["singer-songwriter", "alternative-folk", "alternative-country", "indie-folk", "us"]
+
+tops = [
+  "Isadora Duncan",
+  "Florida",
+  "Flirted With You All My Life",
+  "Sponge",
+  "Stupid Preoccupations",
+  "Free of Hope",
+  "Gravity of the Situation",
+  "Supernatural",
+  "West of Rome",
+  "Coward",
+]
+
+links = [
+  { to = "sparklehorse", type = "similar", proximity = 4, note = "Both make fragile, broken-down Southern songs that are odd and full of heart." },
+  { to = "daniel-johnston", type = "similar", proximity = 4, note = "Both are raw, idiosyncratic songwriters with plain-spoken, wounded lyrics." },
+  { to = "bonnie-prince-billy", type = "similar", proximity = 4, note = "Both make sparse, literate Southern Gothic folk." },
+  { to = "smog", type = "similar", proximity = 3, note = "Both write deadpan, dark, literate lo-fi songs." },
+  { to = "r-e-m", type = "scene", proximity = 4, note = "Both came out of the Athens, Georgia scene; Michael Stipe championed him." },
+  { to = "songs-ohia", type = "similar", proximity = 3, note = "Both make bleak, intimate American folk-rock." },
+]

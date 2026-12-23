@@ -5,4 +5,27 @@ spotify = "6H1RjVyNruCmrBEWRbD0VZ"
 begin = "1977"
 origin = "Sheffield"
 
-tags = ["uk", "70s"]
+tags = ["hard-rock", "glam-metal", "arena-rock", "nwobhm", "uk", "70s"]
+
+tops = [
+  "Pour Some Sugar on Me",
+  "Photograph",
+  "Hysteria",
+  "Love Bites",
+  "Armageddon It",
+  "Rock of Ages",
+  "Animal",
+  "Foolin’",
+  "Bringin’ On the Heartbreak",
+  "Let’s Get Rocked",
+]
+
+links = [
+  { to = "bon-jovi", type = "similar", proximity = 5, note = "Polished 1980s arena rock with huge pop hooks." },
+  { to = "whitesnake", type = "similar", proximity = 4, note = "British hard rock that became a glossy MTV-era arena act." },
+  { to = "motley-crue", type = "similar", proximity = 4, note = "Leading 1980s glam metal band." },
+  { to = "scorpions", type = "similar", proximity = 4, note = "Melodic hard rock with big arena ballads." },
+  { to = "europe", type = "similar", proximity = 3, note = "Keyboard-sheen melodic hard rock of the 1980s." },
+  { to = "iron-maiden", type = "scene", proximity = 3, note = "Both came out of the New Wave of British Heavy Metal." },
+  { to = "thin-lizzy", type = "influence", proximity = 3, note = "Twin-guitar melodic hard rock that shaped Leppard's early sound." },
+]

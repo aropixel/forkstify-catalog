@@ -5,4 +5,26 @@ spotify = "6S0GHTqz5sxK5f9HtLXn9q"
 begin = "1994"
 origin = "Madison"
 
-tags = ["us", "90s"]
+tags = ["alternative-rock", "electronic-rock", "trip-hop", "pop-rock", "us", "90s"]
+
+tops = [
+  "Stupid Girl",
+  "Only Happy When It Rains",
+  "Push It",
+  "I Think I’m Paranoid",
+  "Queer",
+  "#1 Crush",
+  "Special",
+  "The World Is Not Enough",
+  "Milk",
+  "Cherry Lips (Go Baby Go!)",
+]
+
+links = [
+  { to = "curve", type = "similar", proximity = 4, note = "Female-fronted mix of guitar noise and electronic beats." },
+  { to = "hole", type = "scene", proximity = 3, note = "Female-fronted 90s US alternative rock contemporaries." },
+  { to = "no-doubt", type = "scene", proximity = 3, note = "90s alternative rock acts led by charismatic women singers." },
+  { to = "nine-inch-nails", type = "similar", proximity = 3, note = "90s rock that relied on studio production and industrial textures." },
+  { to = "republica", type = "similar", proximity = 3, note = "Mid-90s female-fronted rock crossed with dance music." },
+  { to = "placebo", type = "scene", proximity = 3, note = "Late-90s alternative rock with a glam, androgynous edge." },
+]

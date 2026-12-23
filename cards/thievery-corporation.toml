@@ -5,4 +5,26 @@ spotify = "25KNo5GDS6ZpLkjasaecA3"
 begin = "1995"
 origin = "Washington, D.C."
 
-tags = ["us", "90s"]
+tags = ["downtempo", "trip-hop", "dub", "lounge", "us", "90s"]
+
+tops = [
+  "Lebanese Blonde",
+  "The Richest Man in Babylon",
+  "Until the Morning",
+  "Focus on Sight",
+  "The Heart's a Lonely Hunter",
+  "Warning Shots",
+  "Sol Tapado",
+  "Le Monde",
+  "Amerimacka",
+  "Shadows of Ourselves",
+]
+
+links = [
+  { to = "kruder-and-dorfmeister", type = "similar", proximity = 5, note = "The other leading late-90s duo of dubby, lounge-y downtempo." },
+  { to = "nightmares-on-wax", type = "similar", proximity = 4, note = "Laid-back downtempo with heavy reggae and dub influence." },
+  { to = "gotan-project", type = "similar", proximity = 3, note = "Lounge electronica blended with world music styles." },
+  { to = "st-germain", type = "similar", proximity = 3, note = "Jazzy, worldly downtempo from the same chill-out era." },
+  { to = "zero-7", type = "similar", proximity = 3, note = "Smooth, lush downtempo with guest vocalists." },
+  { to = "federico-aubele", type = "scene", proximity = 3, note = "Signed to their ESL label; makes a similar Latin-flavored downtempo." },
+]

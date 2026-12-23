@@ -5,4 +5,26 @@ spotify = "1yxSLGMDHlW21z4YXirZDS"
 begin = "1995"
 origin = "Los Angeles"
 
-tags = ["us", "90s"]
+tags = ["pop-rap", "dance-pop", "hip-hop", "electropop", "us", "90s"]
+
+tops = [
+  "I Gotta Feeling",
+  "Where Is the Love?",
+  "Boom Boom Pow",
+  "Let’s Get It Started",
+  "My Humps",
+  "Pump It",
+  "Hey Mama",
+  "Meet Me Halfway",
+  "The Time (Dirty Bit)",
+  "Don’t Phunk With My Heart",
+]
+
+links = [
+  { to = "lmfao", type = "similar", proximity = 4, note = "Electro-pop party rap of the same late-2000s club era." },
+  { to = "pitbull", type = "similar", proximity = 3, note = "Club-oriented pop rap mixing Latin and dance elements." },
+  { to = "flo-rida", type = "similar", proximity = 3, note = "Dance-pop rap hits of the same era." },
+  { to = "david-guetta", type = "similar", proximity = 3, note = "EDM-pop producer who worked with them on I Gotta Feeling and remixes." },
+  { to = "jurassic-5", type = "scene", proximity = 3, note = "Los Angeles alternative hip hop of the late 1990s, like the group's early records." },
+  { to = "the-pharcyde", type = "scene", proximity = 3, note = "Playful LA alternative rap that set the scene for their early work." },
+]

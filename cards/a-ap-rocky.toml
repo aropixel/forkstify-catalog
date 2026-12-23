@@ -5,4 +5,26 @@ spotify = "13ubrt8QOOCPljQ2FL1Kca"
 begin = "1988"
 origin = "Harlem"
 
-tags = ["us"]
+tags = ["cloud-rap", "east-coast-hip-hop", "trap", "hip-hop", "us"]
+
+tops = [
+  "Peso",
+  "Goldie",
+  "Fuckin’ Problems",
+  "Wild for the Night",
+  "L$D",
+  "Everyday",
+  "Praise the Lord (Da Shine)",
+  "Purple Swag",
+  "Fashion Killa",
+  "Sundress",
+]
+
+links = [
+  { to = "travis-scott", type = "similar", proximity = 4, note = "Atmospheric, fashion-forward trap from the same generation." },
+  { to = "tyler-the-creator", type = "similar", proximity = 3, note = "Frequent collaborator, fellow 2010s rapper with a strong visual identity." },
+  { to = "spaceghostpurrp", type = "influence", proximity = 4, note = "Hazy, Southern-leaning sound that shaped Rocky's early mixtape." },
+  { to = "playboi-carti", type = "influence", proximity = 3, note = "Younger rapper shaped by Rocky's style and AWGE circle." },
+  { to = "ugk", type = "influence", proximity = 3, note = "Houston chopped-and-screwed and Southern rap he often cites." },
+  { to = "kid-cudi", type = "similar", proximity = 3, note = "Psychedelic, melodic rap close to Rocky's experimental side." },
+]

@@ -5,4 +5,25 @@ spotify = "3jQ8hpdQo3TCEnb5gmOtH5"
 begin = "1974"
 origin = "London"
 
-tags = ["uk"]
+tags = ["electro-house", "electroclash", "techno", "electronic", "uk"]
+
+tops = [
+  "Waves",
+  "Death Suite",
+  "A Sydney Jook",
+  "Roland Rat",
+  "Avalanche (Terminal Velocity)",
+  "Spectrum",
+  "Silver Echoes",
+  "Automatic",
+  "Bang",
+  "Brain Storm",
+]
+
+links = [
+  { to = "boys-noize", type = "similar", proximity = 5, note = "Shares the same harsh, rock-leaning electro sound, and the two have recorded together." },
+  { to = "soulwax", type = "similar", proximity = 4, note = "Leaders of the 2000s mash-up and electro-rock remix scene alongside Alkan." },
+  { to = "justice", type = "similar", proximity = 4, note = "Distorted, rock-edged electro from the same blog-house era." },
+  { to = "daniel-avery", type = "scene", proximity = 4, note = "Psychedelic techno from London, released on Alkan's Phantasy label." },
+  { to = "ivan-smagghe", type = "similar", proximity = 3, note = "A DJ in the same dark, psychedelic electronic circuit." },
+]

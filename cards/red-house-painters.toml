@@ -6,4 +6,27 @@ begin = "1989"
 end = "2001"
 origin = "San Francisco"
 
-tags = ["us", "80s"]
+tags = ["slowcore", "indie-rock", "dream-pop", "indie-folk", "us", "80s"]
+
+tops = [
+  "Katy Song",
+  "Grace Cathedral Park",
+  "Medicine Bottle",
+  "Down Colorful Hill",
+  "24",
+  "Mistress",
+  "Summer Dress",
+  "Have You Forgotten",
+  "Japanese to English",
+  "Make Like Paper",
+]
+
+links = [
+  { to = "low", type = "similar", proximity = 5, note = "Fellow 90s slowcore pioneers with the same hushed, glacial melancholy." },
+  { to = "codeine", type = "similar", proximity = 4, note = "Slow, sparse, sorrowful early-90s slowcore." },
+  { to = "american-music-club", type = "scene", proximity = 4, note = "San Francisco sad-song band whose Mark Eitzel championed them." },
+  { to = "galaxie-500", type = "similar", proximity = 4, note = "Dreamy, slow guitar music that paved the way for slowcore." },
+  { to = "idaho", type = "similar", proximity = 4, note = "Contemporaries playing the same languid, downcast slowcore." },
+  { to = "nick-drake", type = "influence", proximity = 3, note = "Intimate, melancholy songwriting that shaped Kozelek's style." },
+  { to = "neil-young", type = "influence", proximity = 3, note = "Long, moody guitar songs that Kozelek openly loves." },
+]

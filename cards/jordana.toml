@@ -5,4 +5,24 @@ spotify = "5Bw9kFNhy019e4IBCJZlzw"
 begin = "2000"
 origin = "Washington, D.C."
 
-tags = []
+tags = ["bedroom-pop", "indie-pop", "alternative-pop"]
+
+tops = [
+  "Catch My Drift",
+  "Pressure Point",
+  "Divine",
+  "I Guess This Is Life",
+  "Lo on the Hi Way",
+  "Jump the Turnstile",
+  "Better in the Dark",
+  "Raver Girl",
+  "We Get By",
+  "Like a Dog",
+]
+
+links = [
+  { to = "tv-girl", type = "similar", proximity = 5, note = "Her collaborators on Summer's Over; they share a breezy, sample-tinged indie pop." },
+  { to = "clairo", type = "similar", proximity = 4, note = "A peer of the same generation of DIY bedroom pop singer-songwriters." },
+  { to = "beabadoobee", type = "similar", proximity = 3, note = "Young indie pop with nostalgic 1990s/2000s touches." },
+  { to = "faye-webster", type = "similar", proximity = 3, note = "Laid-back, diaristic indie pop by a young songwriter." },
+]

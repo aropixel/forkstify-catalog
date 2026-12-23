@@ -4,4 +4,22 @@ mbid = "7ac725c0-099e-485a-82d7-a56e583b6a2f"
 spotify = "1JV4iC1UhplRE8RFr8Q9n9"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["french-house", "nu-disco", "synth-pop", "fr"]
+
+tops = [
+  "Garde-le pour toi",
+  "Toi et moi",
+  "Hémisphère",
+  "Recto verso",
+  "La Ballade de Jim",
+  "Parfait Tirage",
+  "Sur une chanson en français",
+  "Instantané",
+]
+
+links = [
+  { to = "l-imperatrice", type = "scene", proximity = 4, note = "Parisian band mixing French-language pop and disco in the same era." },
+  { to = "polo-and-pan", type = "scene", proximity = 3, note = "Paris duo making dreamy, French-sung electronic pop." },
+  { to = "metronomy", type = "similar", proximity = 3, note = "Similar melancholic synth-pop; remixed \"Recto verso\"." },
+  { to = "bon-voyage-organisation", type = "scene", proximity = 3, note = "Parisian disco-pop act of the same 2010s wave." },
+]

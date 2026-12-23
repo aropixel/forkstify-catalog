@@ -5,4 +5,28 @@ spotify = "50co4Is1HCEo8bhOyUWKpn"
 begin = "1991"
 origin = "Atlanta"
 
-tags = ["us"]
+tags = ["trap", "southern-hip-hop", "hip-hop", "us"]
+
+tops = [
+  "Stoner",
+  "Danny Glover",
+  "Lifestyle",
+  "Best Friend",
+  "Hot",
+  "Pick Up the Phone",
+  "The London",
+  "Anybody",
+  "Bad Bad Bad",
+  "Tick Tock",
+]
+
+links = [
+  { to = "gunna", type = "similar", proximity = 5, note = "His YSL protégé, whose melodic flow comes straight from Thug's style." },
+  { to = "lil-keed", type = "similar", proximity = 4, note = "YSL rapper with a high, elastic melodic delivery like Thug's." },
+  { to = "future", type = "scene", proximity = 4, note = "Atlanta trap pioneer and frequent collaborator." },
+  { to = "lil-baby", type = "scene", proximity = 4, note = "Atlanta trap star from the same circle." },
+  { to = "gucci-mane", type = "influence", proximity = 4, note = "His Atlanta mentor; Thug signed to Gucci's 1017 early on." },
+  { to = "lil-wayne", type = "influence", proximity = 4, note = "His idol, whose loose, odd vocal style shaped Thug's." },
+  { to = "playboi-carti", type = "influence", proximity = 3, note = "Atlanta rapper whose experimental vocal approach Thug helped make possible." },
+  { to = "travis-scott", type = "similar", proximity = 3, note = "Frequent collaborator on psychedelic, melodic trap." },
+]

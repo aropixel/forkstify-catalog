@@ -5,4 +5,25 @@ spotify = "5GtMEZEeFFsuHY8ad4kOxv"
 begin = "1963"
 origin = "Paddington"
 
-tags = ["uk"]
+tags = ["soul", "pop", "contemporary-r-and-b", "house", "uk"]
+
+tops = [
+  "Kiss From a Rose",
+  "Crazy",
+  "Killer",
+  "Prayer for the Dying",
+  "Love's Divine",
+  "Don’t Cry",
+  "Future Love Paradise",
+  "Newborn Friend",
+  "Amazing",
+  "Fly Like an Eagle (radio edit)",
+]
+
+links = [
+  { to = "terence-trent-d-arby", type = "similar", proximity = 4, note = "Both made soulful, rock-tinged pop in late-80s/90s Britain." },
+  { to = "lenny-kravitz", type = "similar", proximity = 3, note = "Both blend soul, rock and pop around a big voice." },
+  { to = "soul-ii-soul", type = "scene", proximity = 3, note = "Same London soul and club scene, and Nellee Hooper worked with both." },
+  { to = "sade", type = "similar", proximity = 3, note = "Polished British adult soul." },
+  { to = "simply-red", type = "similar", proximity = 3, note = "Smooth British pop-soul from the same era." },
+]

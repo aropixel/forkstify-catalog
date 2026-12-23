@@ -5,4 +5,26 @@ spotify = "0hCNtLu0JehylgoiP8L4Gh"
 begin = "1982"
 origin = "Saint James"
 
-tags = ["us"]
+tags = ["hip-hop", "pop-rap", "dance-pop", "trap", "us"]
+
+tops = [
+  "Super Bass",
+  "Starships",
+  "Anaconda",
+  "Moment 4 Life",
+  "Chun‐Li",
+  "Super Freaky Girl",
+  "Your Love",
+  "Beez in the Trap",
+  "Pound the Alarm",
+  "Bang Bang",
+]
+
+links = [
+  { to = "cardi-b", type = "similar", proximity = 5, note = "Brash, flamboyant New York female rapper and chart rival." },
+  { to = "lil-kim", type = "influence", proximity = 4, note = "Sexually assertive, glamorous female rap persona that Minaj built on." },
+  { to = "megan-thee-stallion", type = "similar", proximity = 4, note = "Leading female rapper of the next wave, with similarly explicit, confident pop rap." },
+  { to = "doja-cat", type = "similar", proximity = 4, note = "Switches between rap and dance-pop with the same playful characters." },
+  { to = "lil-wayne", type = "scene", proximity = 4, note = "Young Money boss and her mentor, often featured on her songs." },
+  { to = "drake", type = "scene", proximity = 4, note = "Young Money labelmate who rose with her around 2010." },
+]

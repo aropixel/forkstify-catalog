@@ -5,4 +5,25 @@ spotify = "540vIaP2JwjQb9dm3aArA4"
 begin = "1986"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["edm", "trap-edm", "moombahton", "dance-pop", "fr"]
+
+tops = [
+  "Lean On",
+  "Turn Down for What",
+  "Taki Taki",
+  "Let Me Love You",
+  "Middle",
+  "Get Low",
+  "Propaganda",
+  "Magenta Riddim",
+  "Loco Contigo",
+  "Disco Maghreb",
+]
+
+links = [
+  { to = "major-lazer", type = "similar", proximity = 5, note = "Global bass-pop hits; Lean On partners." },
+  { to = "diplo", type = "similar", proximity = 4, note = "Festival trap and moombahton crossover." },
+  { to = "tchami", type = "scene", proximity = 4, note = "Paris producer of the same Pardon My French crew." },
+  { to = "dillon-francis", type = "similar", proximity = 4, note = "Moombahton and festival trap peer." },
+  { to = "mercer", type = "scene", proximity = 3, note = "French bass producer in his circle." },
+]

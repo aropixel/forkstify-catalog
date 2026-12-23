@@ -5,4 +5,24 @@ spotify = "3O3qPC1hmSp7442HYefx5w"
 begin = "1988"
 origin = "Antwerp"
 
-tags = ["be", "80s"]
+tags = ["electro-industrial", "acid-house", "new-beat", "industrial-rock", "be", "80s"]
+
+tops = [
+  "I Sit on Acid",
+  "Take Control",
+  "Rough Sex",
+  "I Must Increase My Bust",
+  "The Crablouse",
+  "Rubber Doll",
+  "Pussy",
+  "Do What You Wanna Do",
+  "Out Comes the Evil",
+  "Let's Get High",
+]
+
+links = [
+  { to = "my-life-with-the-thrill-kill-kult", type = "similar", proximity = 4, note = "Sleazy, sex-obsessed dance-industrial with camp humour." },
+  { to = "kmfdm", type = "similar", proximity = 4, note = "Club-friendly industrial with heavy guitars and samples; they toured the same circuit." },
+  { to = "front-242", type = "scene", proximity = 3, note = "A fellow Belgian electronic body music act from the same Belgian dance-industrial scene." },
+  { to = "thunderdome", type = "scene", proximity = 3, note = "Came out of the late-80s Belgian new beat and acid boom, as Lords of Acid did." },
+]

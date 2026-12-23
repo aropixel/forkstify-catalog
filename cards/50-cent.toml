@@ -5,4 +5,25 @@ spotify = "3q7HBObVc0L8jNeTe5Gofh"
 begin = "1975"
 origin = "South Jamaica"
 
-tags = ["us"]
+tags = ["gangsta-rap", "east-coast-hip-hop", "hardcore-hip-hop", "hip-hop", "us"]
+
+tops = [
+  "In da Club",
+  "21 Questions",
+  "Many Men (Wish Death)",
+  "P.I.M.P.",
+  "Candy Shop",
+  "Just a Lil Bit",
+  "Wanksta",
+  "Disco Inferno",
+  "Ayo Technology",
+  "I Get Money",
+]
+
+links = [
+  { to = "the-game", type = "similar", proximity = 4, note = "Gangsta rap from the same Aftermath/G-Unit era, often working with 50." },
+  { to = "mobb-deep", type = "scene", proximity = 4, note = "Queens hardcore rap that later joined G-Unit Records." },
+  { to = "dmx", type = "similar", proximity = 3, note = "Hard-hitting New York gangsta rap that topped the charts." },
+  { to = "jadakiss", type = "similar", proximity = 3, note = "New York street rap of the same 2000s era." },
+  { to = "ja-rule", type = "scene", proximity = 3, note = "Queens rapper and famous rival in the early 2000s." },
+]

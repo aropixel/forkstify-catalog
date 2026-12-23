@@ -5,4 +5,26 @@ spotify = "484sZUYmnRXN84zmk3GY1n"
 begin = "1973"
 origin = "Saint-Germain-en-Laye"
 
-tags = ["fr"]
+tags = ["nu-jazz", "deep-house", "acid-jazz", "french-house", "fr"]
+
+tops = [
+  "Rose rouge",
+  "So Flute",
+  "Sure Thing",
+  "Alabama Blues",
+  "Montego Bay Spleen",
+  "Deep in It",
+  "Real Blues",
+  "Pont des Arts",
+  "Easy to Remember…",
+  "Land of…",
+]
+
+links = [
+  { to = "jazzanova", type = "similar", proximity = 4, note = "Jazz-house and nu jazz of the same era." },
+  { to = "thievery-corporation", type = "similar", proximity = 4, note = "Lounge-friendly mix of jazz, dub and downtempo." },
+  { to = "laurent-garnier", type = "scene", proximity = 4, note = "Leading figure of F Communications, the label that released St Germain." },
+  { to = "nightmares-on-wax", type = "similar", proximity = 3, note = "Soulful, jazzy downtempo and house grooves." },
+  { to = "kruder-and-dorfmeister", type = "similar", proximity = 3, note = "90s European downtempo mixing jazz and dub." },
+  { to = "gotan-project", type = "scene", proximity = 3, note = "Parisian electro-acoustic fusion in a similar lounge vein." },
+]

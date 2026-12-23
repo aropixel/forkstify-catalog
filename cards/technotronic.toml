@@ -6,4 +6,22 @@ begin = "1988"
 end = "2000"
 origin = "Aalst"
 
-tags = ["be", "80s"]
+tags = ["hip-house", "eurodance", "house", "new-beat", "be", "80s"]
+
+tops = [
+  "Pump Up the Jam",
+  "Get Up (Before the Night Is Over)",
+  "This Beat Is Technotronic",
+  "Rockin' Over the Beat",
+  "Move This",
+  "Move That Body",
+  "Megamix (radio version)",
+]
+
+links = [
+  { to = "snap", type = "similar", proximity = 5, note = "European rap-over-house dance hits of 1990." },
+  { to = "black-box", type = "similar", proximity = 4, note = "Contemporary European house-pop chart act." },
+  { to = "2-unlimited", type = "scene", proximity = 4, note = "Belgian rap-and-diva eurodance that followed their template." },
+  { to = "c-c-music-factory", type = "similar", proximity = 4, note = "Rap verses over pumping house beats, early 90s." },
+  { to = "lords-of-acid", type = "scene", proximity = 3, note = "Belgian new beat scene of the late 80s." },
+]

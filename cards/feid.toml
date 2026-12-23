@@ -5,4 +5,26 @@ spotify = "2LRoIwlKmHjgvigdNGBHNo"
 begin = "1992"
 origin = "Medellín"
 
-tags = ["co"]
+tags = ["reggaeton", "trap-latino", "latin-pop", "co"]
+
+tops = [
+  "Normal",
+  "LUNA",
+  "Feliz cumpleaños Ferxxo",
+  "Si te la encuentras por ahí",
+  "PORFA",
+  "CLASSY 101",
+  "Ferxxo 100",
+  "BUBALU",
+  "Prohibidox",
+  "SORRY 4 THAT MUCH",
+]
+
+links = [
+  { to = "ryan-castro", type = "scene", proximity = 5, note = "Medellín reggaetonero of the same generation who often works with Feid." },
+  { to = "blessd", type = "scene", proximity = 4, note = "Part of the same Medellín reggaeton wave." },
+  { to = "j-balvin", type = "influence", proximity = 4, note = "Medellín star who opened the way for paisa reggaeton and worked with Feid." },
+  { to = "karol-g", type = "scene", proximity = 4, note = "Medellín reggaeton star and frequent collaborator." },
+  { to = "maluma", type = "scene", proximity = 3, note = "Another Medellín star of melodic reggaeton." },
+  { to = "bad-bunny", type = "similar", proximity = 3, note = "Top artist of the same trap and reggaeton generation." },
+]

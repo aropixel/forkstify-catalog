@@ -6,4 +6,25 @@ begin = "1976"
 end = "1984"
 origin = "Bearsden"
 
-tags = ["uk", "70s"]
+tags = ["post-punk", "jangle-pop", "indie-pop", "new-wave", "uk", "70s"]
+
+tops = [
+  "Rip It Up",
+  "Falling and Laughing",
+  "Blue Boy",
+  "Simply Thrilled Honey",
+  "What Presence?!",
+  "Flesh of My Flesh",
+  "Consolation Prize",
+  "Felicity",
+  "L.O.V.E.... Love",
+]
+
+links = [
+  { to = "josef-k", type = "scene", proximity = 5, note = "Fellow Postcard Records band from the early-80s Scottish post-punk scene." },
+  { to = "aztec-camera", type = "scene", proximity = 5, note = "Postcard labelmates who also played bright, jangly Scottish pop." },
+  { to = "the-go-betweens", type = "similar", proximity = 4, note = "Literate jangle pop; they briefly recorded for Postcard too." },
+  { to = "the-smiths", type = "influence", proximity = 4, note = "Orange Juice's jangly guitars and wit opened the way for 80s British indie." },
+  { to = "franz-ferdinand", type = "influence", proximity = 4, note = "Glasgow band that openly modelled its arch, danceable guitar pop on Orange Juice." },
+  { to = "belle-and-sebastian", type = "influence", proximity = 3, note = "Later Glasgow indie-pop band that comes out of the Postcard lineage." },
+]

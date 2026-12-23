@@ -5,4 +5,26 @@ spotify = "0Y4inQK6OespitzD6ijMwb"
 begin = "1982"
 origin = "Gary"
 
-tags = ["us"]
+tags = ["gangsta-rap", "hardcore-hip-hop", "underground-hip-hop", "hip-hop", "us"]
+
+tops = [
+  "Thuggin’",
+  "Harold’s",
+  "Shame",
+  "Deeper",
+  "Crime Pays",
+  "Palmolive",
+  "Scottie Beam",
+  "Robes",
+  "Real",
+  "Bandana",
+]
+
+links = [
+  { to = "boldy-james", type = "similar", proximity = 4, note = "Street rap from the Midwest over producer-driven, sample-based beats." },
+  { to = "benny-the-butcher", type = "similar", proximity = 4, note = "Gritty, detailed coke rap over soulful loops." },
+  { to = "roc-marciano", type = "similar", proximity = 4, note = "Sample-heavy street rap without drums, the same lane as Alfredo." },
+  { to = "pusha-t", type = "similar", proximity = 4, note = "Coke rap built on precise, menacing verses." },
+  { to = "scarface", type = "influence", proximity = 4, note = "A Southern gangsta rap storyteller whom Gibbs often names as an influence." },
+  { to = "ugk", type = "influence", proximity = 3, note = "Their Southern gangsta rap shaped his flow and themes." },
+]

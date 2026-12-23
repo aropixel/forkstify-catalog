@@ -5,4 +5,26 @@ spotify = "6XyY86QOPPrYVGvF9ch6wz"
 begin = "1996"
 origin = "Agoura Hills"
 
-tags = ["us", "90s"]
+tags = ["nu-metal", "alternative-rock", "alternative-metal", "rap-rock", "us", "90s"]
+
+tops = [
+  "In the End",
+  "Numb",
+  "Faint",
+  "Crawling",
+  "Breaking the Habit",
+  "What I've Done",
+  "Somewhere I Belong",
+  "One Step Closer",
+  "Papercut",
+  "The Emptiness Machine",
+]
+
+links = [
+  { to = "limp-bizkit", type = "similar", proximity = 4, note = "Nu metal that mixes rap verses with heavy guitars, from the same era." },
+  { to = "papa-roach", type = "similar", proximity = 4, note = "Rap-rock to post-grunge crossover from the same wave." },
+  { to = "korn", type = "influence", proximity = 4, note = "Nu metal pioneers that shaped Hybrid Theory." },
+  { to = "breaking-benjamin", type = "similar", proximity = 3, note = "Melodic, emotional 2000s alternative metal." },
+  { to = "evanescence", type = "similar", proximity = 3, note = "Dark, polished alternative metal that topped the charts in the same years." },
+  { to = "hoobastank", type = "scene", proximity = 3, note = "Came out of the same early-2000s Southern California alt-rock scene." },
+]

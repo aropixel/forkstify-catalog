@@ -5,4 +5,26 @@ spotify = "1J3SQiv951KEbTdyDHFWVQ"
 begin = "1992"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["worldbeat", "world-fusion", "dub", "breakbeat", "uk", "90s"]
+
+tops = [
+  "Temple Head",
+  "International Times",
+  "Shimmer",
+  "Lookee Here",
+  "Earth Tribe",
+  "Taal Zaman",
+  "Protean",
+  "Boss Tabla (Full Length mix)",
+  "Dancehall Operator",
+  "Slowfinger",
+]
+
+links = [
+  { to = "fun-da-mental", type = "scene", proximity = 4, note = "Part of the same 1990s British Asian Nation Records scene that blended global sounds with beats." },
+  { to = "asian-dub-foundation", type = "similar", proximity = 4, note = "London act fusing South Asian sounds with dub and breakbeat." },
+  { to = "loop-guru", type = "similar", proximity = 4, note = "1990s UK global-dance fusion built on world samples and grooves." },
+  { to = "banco-de-gaia", type = "similar", proximity = 3, note = "Ethno-electronic, dub-leaning dance music from the same era." },
+  { to = "dreadzone", type = "similar", proximity = 3, note = "Dub-heavy UK dance music with a world flavour; also remixed 'Lookee Here'." },
+  { to = "joi", type = "scene", proximity = 3, note = "Asian Underground act from the same London scene." },
+]

@@ -6,4 +6,25 @@ begin = "1994"
 end = "2019"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["hip-hop", "cloud-rap", "alternative-hip-hop", "boom-bap", "fr"]
+
+tops = [
+  "Là-bas",
+  "Daruma",
+  "Kamehouse",
+  "444 nuits",
+  "Cheddar",
+  "Sundance",
+  "Benji",
+  "Trajectoire",
+  "Ibiki",
+  "Millionaire",
+]
+
+links = [
+  { to = "alpha-wann", type = "similar", proximity = 4, note = "A fellow Parisian rapper with a technical, laid-back style from the same underground circle." },
+  { to = "doums", type = "scene", proximity = 4, note = "A close collaborator from the same Paris rap crew." },
+  { to = "di-meh", type = "similar", proximity = 3, note = "Francophone rap with atmospheric, cloud-leaning production from the same generation." },
+  { to = "lomepal", type = "scene", proximity = 3, note = "Came up in the same mid-2010s Paris independent rap scene." },
+  { to = "nekfeu", type = "scene", proximity = 3, note = "Part of the same extended Paris rap circle around L'Entourage." },
+]

@@ -5,4 +5,25 @@ spotify = "7wJ9NwdRWtN92NunmXuwBk"
 begin = "1977"
 origin = "Meols"
 
-tags = ["uk", "70s"]
+tags = ["synth-pop", "new-wave", "electronic", "art-pop", "uk", "70s"]
+
+tops = [
+  "Enola Gay",
+  "Electricity",
+  "Souvenir",
+  "Joan of Arc",
+  "Maid of Orleans (The Waltz Joan of Arc)",
+  "If You Leave",
+  "Locomotion",
+  "Messages",
+  "Tesla Girls",
+  "Sailing on the Seven Seas",
+]
+
+links = [
+  { to = "the-human-league", type = "similar", proximity = 5, note = "Fellow pioneers of early British synth-pop from northern England." },
+  { to = "kraftwerk", type = "influence", proximity = 5, note = "OMD say Kraftwerk were their founding inspiration." },
+  { to = "ultravox", type = "similar", proximity = 4, note = "Romantic, melodic British synth-pop of the early 80s." },
+  { to = "depeche-mode", type = "similar", proximity = 4, note = "Core British synth-pop band of the same era." },
+  { to = "dalek-i-love-you", type = "scene", proximity = 3, note = "Late-70s Merseyside electronic band; McCluskey was briefly a member." },
+]

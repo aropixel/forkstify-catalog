@@ -5,4 +5,27 @@ spotify = "6ZFv3wQwwWPiVDWhv0mjQK"
 begin = "1963"
 origin = "Kingston"
 
-tags = ["jm", "60s"]
+tags = ["reggae", "ska", "rocksteady", "roots-reggae", "jm", "60s"]
+
+tops = [
+  "Pressure Drop",
+  "54-46, That's My Number",
+  "Monkey Man",
+  "Funky Kingston",
+  "Sweet and Dandy",
+  "Do the Reggae",
+  "Reggae Got Soul",
+  "Time Tough",
+  "Bam-Bam",
+  "Never Grow Old",
+]
+
+links = [
+  { to = "desmond-dekker", type = "similar", proximity = 5, note = "Another Jamaican star of ska and rocksteady who broke internationally at the same time." },
+  { to = "bob-marley-and-the-wailers", type = "scene", proximity = 4, note = "Came up alongside them in Kingston, moving from ska through rocksteady to roots reggae." },
+  { to = "jimmy-cliff", type = "scene", proximity = 4, note = "Both appeared on the soundtrack of The Harder They Come and were among the first to take reggae abroad." },
+  { to = "justin-hinds-and-the-dominoes", type = "similar", proximity = 4, note = "A gospel-tinged Jamaican vocal group from the ska and rocksteady years." },
+  { to = "prince-buster", type = "scene", proximity = 4, note = "A pioneer of 1960s Kingston ska who produced the Maytals early on." },
+  { to = "the-skatalites", type = "scene", proximity = 3, note = "The house band of Kingston's ska era, playing behind many vocal groups of the time." },
+  { to = "the-specials", type = "influence", proximity = 3, note = "The 2 tone revival drew directly on the Maytals' ska, and Monkey Man was one of the songs it covered." },
+]

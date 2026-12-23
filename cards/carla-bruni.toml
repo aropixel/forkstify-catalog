@@ -5,4 +5,26 @@ spotify = "1HVwzNriKEjaeE06okqSpx"
 begin = "1967"
 origin = "Torino"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "folk-pop", "singer-songwriter", "fr"]
+
+tops = [
+  "Quelqu’un m’a dit",
+  "Raphaël",
+  "Le plus beau du quartier",
+  "Tout le monde",
+  "L’excessive",
+  "J'arrive à toi",
+  "Chez Keith et Anita",
+  "Those Dancing Days Are Gone",
+  "Le toi du moi",
+  "Quelque chose",
+]
+
+links = [
+  { to = "keren-ann", type = "similar", proximity = 4, note = "Hushed acoustic French songwriting from the same early-2000s wave." },
+  { to = "benjamin-biolay", type = "scene", proximity = 4, note = "A central figure of the 2000s nouvelle chanson scene that Bruni belonged to." },
+  { to = "francoise-hardy", type = "influence", proximity = 4, note = "Bruni's breathy, intimate guitar chanson descends directly from Hardy." },
+  { to = "coralie-clement", type = "similar", proximity = 4, note = "Whispered, minimal French folk-pop from the same period." },
+  { to = "jane-birkin", type = "similar", proximity = 3, note = "A fragile, breathy voice and a model-turned-singer path in French song." },
+  { to = "vanessa-paradis", type = "similar", proximity = 3, note = "Soft-voiced French pop-chanson with a similarly intimate style." },
+]

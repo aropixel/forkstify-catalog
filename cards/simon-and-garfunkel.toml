@@ -6,8 +6,26 @@ begin = "1963"
 end = "1970"
 origin = "Kew Gardens Hills"
 
-tags = ["us", "60s"]
+tags = ["folk-rock", "folk-pop", "folk", "soft-rock", "us", "60s"]
 
 links = [
   { to = "paul-simon", type = "member", note = "member (…–…)" },
+  { to = "the-everly-brothers", type = "influence", proximity = 4, note = "Their close duo harmonies were the model for Simon & Garfunkel's sound." },
+  { to = "bob-dylan", type = "scene", proximity = 4, note = "Leading figure of the same 60s Greenwich Village folk-to-folk-rock scene." },
+  { to = "crosby-stills-and-nash", type = "similar", proximity = 4, note = "Harmony-centered acoustic folk rock from the late 60s." },
+  { to = "the-byrds", type = "similar", proximity = 3, note = "Folk rock pioneers of the same mid-60s moment." },
+  { to = "the-mamas-and-the-papas", type = "similar", proximity = 3, note = "Vocal-harmony folk pop from the same years." },
+]
+
+tops = [
+  "The Sound of Silence",
+  "Mrs. Robinson",
+  "Bridge Over Troubled Water",
+  "The Boxer",
+  "Scarborough Fair / Canticle",
+  "Cecilia",
+  "Homeward Bound",
+  "America",
+  "I Am a Rock",
+  "A Hazy Shade of Winter",
 ]

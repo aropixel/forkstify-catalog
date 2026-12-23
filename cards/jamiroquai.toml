@@ -5,4 +5,26 @@ spotify = "6J7biCazzYhU3gM9j1wfid"
 begin = "1992"
 origin = "Ealing"
 
-tags = ["uk", "90s"]
+tags = ["acid-jazz", "funk", "jazz-funk", "disco", "uk", "90s"]
+
+tops = [
+  "Virtual Insanity",
+  "Cosmic Girl",
+  "Canned Heat",
+  "Space Cowboy",
+  "Alright",
+  "Deeper Underground",
+  "Little L",
+  "Too Young to Die",
+  "Love Foolosophy",
+  "Blow Your Mind",
+]
+
+links = [
+  { to = "the-brand-new-heavies", type = "scene", proximity = 5, note = "Fellow London acid jazz band of the early 90s." },
+  { to = "incognito", type = "scene", proximity = 4, note = "British acid jazz and jazz-funk on the same scene." },
+  { to = "galliano", type = "scene", proximity = 4, note = "Acid Jazz label stablemates in early-90s London." },
+  { to = "stevie-wonder", type = "influence", proximity = 4, note = "Jay Kay's vocal style and the band's 70s funk sound draw heavily on him." },
+  { to = "roy-ayers", type = "influence", proximity = 3, note = "His jazz-funk grooves are a root of the acid jazz sound." },
+  { to = "earth-wind-and-fire", type = "influence", proximity = 3, note = "Horn-driven cosmic disco-funk that the band echoes." },
+]

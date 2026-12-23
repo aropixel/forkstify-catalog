@@ -5,4 +5,24 @@ spotify = "7jgnJBnpZTiGnCF2Wvka2Z"
 begin = "1975"
 origin = "Carpentras"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "folk-pop", "fr"]
+
+tops = [
+  "On s’attache",
+  "Il est où le bonheur",
+  "Belle demoiselle",
+  "Dingue, dingue, dingue",
+  "Mon p'tit gars",
+  "Ça fait mal",
+  "Je me lâche",
+  "Tombé sous le charme",
+  "Charly",
+  "Pourquoi c'est beau...",
+]
+
+links = [
+  { to = "vianney", type = "similar", proximity = 3, note = "Warm, acoustic French pop songwriting with a mainstream reach." },
+  { to = "kendji-girac", type = "similar", proximity = 3, note = "Sunny, guitar-led French pop for a wide audience." },
+  { to = "calogero", type = "scene", proximity = 3, note = "Both are fixtures of French pop variety from the 2000s on." },
+  { to = "benabar", type = "similar", proximity = 3, note = "Upbeat chanson about everyday life." },
+]

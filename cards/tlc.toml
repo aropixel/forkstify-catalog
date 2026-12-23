@@ -5,4 +5,26 @@ spotify = "0TImkz4nPqjegtVSMZnMRq"
 begin = "1991"
 origin = "Atlanta"
 
-tags = ["us", "90s"]
+tags = ["contemporary-r-and-b", "new-jack-swing", "hip-hop-soul", "pop-rap", "us", "90s"]
+
+tops = [
+  "Waterfalls",
+  "No Scrubs",
+  "Creep",
+  "Unpretty",
+  "Red Light Special",
+  "Ain't 2 Proud 2 Beg",
+  "Baby-Baby-Baby",
+  "Diggin' on You",
+  "What About Your Friends",
+  "Girl Talk",
+]
+
+links = [
+  { to = "destinys-child", type = "similar", proximity = 5, note = "Late-90s R&B girl group with the same sassy, hit-making formula." },
+  { to = "en-vogue", type = "similar", proximity = 4, note = "90s R&B vocal girl group of the same era." },
+  { to = "swv", type = "similar", proximity = 4, note = "New jack swing and hip hop soul girl trio of the early 90s." },
+  { to = "salt-n-pepa", type = "similar", proximity = 4, note = "Female group blending rap and pop-R&B with frank, empowering lyrics." },
+  { to = "xscape", type = "scene", proximity = 4, note = "Atlanta R&B girl group from the same 90s LaFace/So So Def scene." },
+  { to = "outkast", type = "scene", proximity = 3, note = "Atlanta peers who shared the producers Organized Noize, the team behind \"Waterfalls\"." },
+]

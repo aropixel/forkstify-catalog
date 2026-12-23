@@ -5,8 +5,26 @@ spotify = "4pejUc4iciQfgdX6OKulQn"
 begin = "1996"
 origin = "Palm Desert"
 
-tags = ["us", "90s"]
+tags = ["stoner-rock", "alternative-rock", "hard-rock", "desert-rock", "us", "90s"]
 
 links = [
   { to = "mark-lanegan", type = "member", note = "member (2001–2005)" },
+  { to = "masters-of-reality", type = "influence", proximity = 4, note = "Chris Goss's desert rock band and early mentor/producer to the band." },
+  { to = "fu-manchu", type = "scene", proximity = 3, note = "Fuzz-heavy Californian stoner rock from the same years." },
+  { to = "arctic-monkeys", type = "influence", proximity = 3, note = "Josh Homme produced \"Humbug\", which pulled them toward a darker sound." },
+  { to = "melvins", type = "influence", proximity = 3, note = "Heavy, sludgy riffs that shaped Homme's playing." },
+  { to = "royal-blood", type = "similar", proximity = 3, note = "Groovy, heavy riff rock in the same vein." },
+]
+
+tops = [
+  "No One Knows",
+  "Go With the Flow",
+  "Little Sister",
+  "Make It Wit Chu",
+  "Feel Good Hit of the Summer",
+  "The Lost Art of Keeping a Secret",
+  "In My Head",
+  "Sick, Sick, Sick",
+  "My God Is the Sun",
+  "I Sat by the Ocean",
 ]

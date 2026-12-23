@@ -5,4 +5,26 @@ spotify = "1LhK7wn59Hq6GNN4sUS3ih"
 begin = "2002"
 origin = "Providence"
 
-tags = ["us", "2000s"]
+tags = ["noise-rock", "mathcore", "grindcore", "post-punk", "us", "2000s"]
+
+tops = [
+  "The Reason They Hate Me",
+  "Satan in the Wait",
+  "The Flammable Man",
+  "City Song",
+  "Long Road, No Turns",
+  "The Dead Singer",
+  "Our Queens (One Is Many, Many Are One)",
+  "Less Sex",
+  "The Theatre Goer",
+  "The First Supper",
+]
+
+links = [
+  { to = "the-jesus-lizard", type = "similar", proximity = 4, note = "Sleazy, menacing noise rock with a deranged frontman." },
+  { to = "swans", type = "influence", proximity = 4, note = "Repetitive, crushing dread that shaped You Won't Get What You Want." },
+  { to = "the-locust", type = "similar", proximity = 4, note = "Spastic micro-grind like Daughters' early records." },
+  { to = "arab-on-radar", type = "scene", proximity = 4, note = "Providence's skronky no-wave noise scene." },
+  { to = "lightning-bolt", type = "scene", proximity = 3, note = "Same Providence noise underground." },
+  { to = "converge", type = "similar", proximity = 3, note = "Chaotic metallic hardcore kin to their mathcore roots." },
+]

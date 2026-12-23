@@ -5,4 +5,25 @@ spotify = "3jc496ljiyrS3ECrD7QiqL"
 begin = "1978"
 origin = "Arles"
 
-tags = ["fr", "70s"]
+tags = ["rumba-flamenca", "rumba-catalana", "flamenco-pop", "latin-pop", "fr", "70s"]
+
+tops = [
+  "Bamboleo",
+  "Djobi, djoba",
+  "Volare",
+  "Baila Me",
+  "Inspiration",
+  "Un amor",
+  "Bem, bem, Maria",
+  "Pida Me La",
+  "Hotel California",
+  "A mi manera (Comme d’habitude)",
+]
+
+links = [
+  { to = "chico-and-the-gypsies", type = "similar", proximity = 5, note = "Gitan rumba group from the same Camargue family circle." },
+  { to = "peret", type = "influence", proximity = 4, note = "Father of rumba catalana, the style the Gipsy Kings carried worldwide." },
+  { to = "los-manolos", type = "similar", proximity = 4, note = "Catalan rumba group with the same festive, pop-flamenco sound." },
+  { to = "ketama", type = "similar", proximity = 3, note = "Spanish flamenco-pop fusion band of the same era." },
+  { to = "kendji-girac", type = "influence", proximity = 3, note = "French gitan pop singer who grew up on their rumba guitar style." },
+]

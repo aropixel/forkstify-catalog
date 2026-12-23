@@ -6,4 +6,27 @@ begin = "1972"
 end = "2019"
 origin = "Pasadena"
 
-tags = ["us", "70s"]
+tags = ["hard-rock", "heavy-metal", "glam-metal", "arena-rock", "us", "70s"]
+
+tops = [
+  "Jump",
+  "Panama",
+  "Runnin’ With the Devil",
+  "Eruption",
+  "Ain’t Talkin’ ’Bout Love",
+  "Hot for Teacher",
+  "Why Can't This Be Love",
+  "Dance the Night Away",
+  "You Really Got Me",
+  "Unchained",
+]
+
+links = [
+  { to = "montrose", type = "similar", proximity = 4, note = "California hard rock band produced by Ted Templeman, with Sammy Hagar on vocals." },
+  { to = "motley-crue", type = "scene", proximity = 4, note = "Big Los Angeles hard rock and glam metal acts of the 1980s." },
+  { to = "def-leppard", type = "similar", proximity = 4, note = "Hard rock that topped the charts in the 1980s, with big hooks and anthems built for arenas." },
+  { to = "aerosmith", type = "similar", proximity = 4, note = "American hard rock with a swagger rooted in the blues." },
+  { to = "extreme", type = "influence", proximity = 4, note = "Nuno Bettencourt's virtuoso funk-metal guitar owes a lot to Eddie Van Halen; Gary Cherone later sang in Van Halen." },
+  { to = "kiss", type = "similar", proximity = 3, note = "Arena hard rock built on big, showy live shows." },
+  { to = "dokken", type = "scene", proximity = 3, note = "LA metal band that came up in Van Halen's wake, with a guitar hero of its own." },
+]

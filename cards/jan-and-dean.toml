@@ -6,4 +6,25 @@ begin = "1958"
 end = "2004"
 origin = "Los Angeles"
 
-tags = ["us", "50s"]
+tags = ["surf", "vocal-surf", "hot-rod-music", "rock-and-roll", "us", "50s"]
+
+tops = [
+  "Surf City",
+  "Dead Man’s Curve",
+  "The Little Old Lady From Pasadena",
+  "Drag City",
+  "Ride the Wild Surf",
+  "Baby Talk",
+  "Honolulu Lulu",
+  "Heart and Soul",
+  "The New Girl in School",
+  "Sidewalk Surfin’",
+]
+
+links = [
+  { to = "the-beach-boys", type = "similar", proximity = 5, note = "Defining vocal surf and hot rod sound; Brian Wilson co-wrote Surf City." },
+  { to = "the-rip-chords", type = "similar", proximity = 4, note = "Hot rod vocal pop of the same LA scene." },
+  { to = "the-hondells", type = "scene", proximity = 4, note = "Car and surf studio group from mid-60s Los Angeles." },
+  { to = "bruce-and-terry", type = "scene", proximity = 4, note = "LA surf vocal duo of the same moment." },
+  { to = "the-fantastic-baggys", type = "scene", proximity = 3, note = "Studio vocal surf act also tied to the Jan & Dean circle." },
+]

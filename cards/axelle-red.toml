@@ -5,4 +5,25 @@ spotify = "3gX7V7VCwOBz90t62hQHMw"
 begin = "1968"
 origin = "Hasselt"
 
-tags = ["be"]
+tags = ["chanson-francaise", "pop-soul", "pop", "be"]
+
+tops = [
+  "Sensualité",
+  "Je t’attends",
+  "Le monde tourne mal",
+  "Parce que c’est toi",
+  "Ma prière",
+  "À tâtons",
+  "Rester femme",
+  "Manhattan‐Kaboul",
+  "Elle danse seule",
+  "J’ai jamais dit",
+]
+
+links = [
+  { to = "liane-foly", type = "similar", proximity = 4, note = "French-language pop with a strong soul and jazz feel." },
+  { to = "patricia-kaas", type = "similar", proximity = 3, note = "1990s French chanson-pop stars with smoky voices." },
+  { to = "maurane", type = "scene", proximity = 3, note = "Belgian singer working in French-language soul-tinged chanson." },
+  { to = "lara-fabian", type = "scene", proximity = 3, note = "Belgian francophone pop diva from the same era." },
+  { to = "zazie", type = "similar", proximity = 3, note = "1990s French pop singer-songwriter." },
+]

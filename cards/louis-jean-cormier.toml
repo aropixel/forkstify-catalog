@@ -5,4 +5,25 @@ spotify = "6ZsvBr9pLJY16NqVRKO88G"
 begin = "1980"
 origin = "Sept-Îles"
 
-tags = []
+tags = ["chanson-quebecoise", "indie-rock", "folk-rock", "indie-folk"]
+
+tops = [
+  "Tout le monde en même temps",
+  "St-Michel",
+  "Un refrain trop long",
+  "J'haïs les Happy Ends",
+  "Si tu reviens",
+  "Le jour où elle m'a dit je pars",
+  "Faire semblant",
+  "Croire en rien",
+  "L’ironie du sort",
+]
+
+links = [
+  { to = "pierre-lapointe", type = "scene", proximity = 4, note = "Leading Québec singer-songwriter of the same generation." },
+  { to = "daniel-belanger", type = "similar", proximity = 4, note = "Québec pop-rock songwriter with similar melodic chanson." },
+  { to = "ariane-moffatt", type = "scene", proximity = 3, note = "Montréal singer-songwriter from the same 2000s–2010s scene." },
+  { to = "philippe-b", type = "scene", proximity = 3, note = "Québec indie-folk songwriter from the same scene." },
+  { to = "avec-pas-d-casque", type = "scene", proximity = 3, note = "Québec indie folk of the same era." },
+  { to = "jean-leloup", type = "influence", proximity = 3, note = "Québec rock-chanson figure from the generation before." },
+]

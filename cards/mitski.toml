@@ -5,4 +5,26 @@ spotify = "2uYWxilOVlUdk4oV9DvwqK"
 begin = "1990"
 origin = "Mie"
 
-tags = ["us"]
+tags = ["indie-rock", "art-pop", "indie-pop", "alternative-rock", "us"]
+
+tops = [
+  "Your Best American Girl",
+  "Nobody",
+  "My Love Mine All Mine",
+  "Washing Machine Heart",
+  "first love / late spring",
+  "Francis Forever",
+  "Two Slow Dancers",
+  "I Bet on Losing Dogs",
+  "Working for the Knife",
+  "Townie",
+]
+
+links = [
+  { to = "japanese-breakfast", type = "similar", proximity = 5, note = "Asian-American indie rock and art pop from the same 2010s wave." },
+  { to = "phoebe-bridgers", type = "similar", proximity = 4, note = "Emotionally raw indie songwriting from the same generation." },
+  { to = "snail-mail", type = "similar", proximity = 4, note = "Confessional guitar indie rock." },
+  { to = "soccer-mommy", type = "similar", proximity = 4, note = "Intimate, heartbroken indie rock." },
+  { to = "angel-olsen", type = "similar", proximity = 4, note = "Dramatic indie songwriting that moves between rock and lush pop." },
+  { to = "lucy-dacus", type = "similar", proximity = 3, note = "Introspective indie rock singer-songwriter." },
+]

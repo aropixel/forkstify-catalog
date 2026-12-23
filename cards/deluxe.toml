@@ -5,4 +5,24 @@ spotify = "4EePV5BljRSXJnYww4d5Qa"
 begin = "2007"
 origin = "Aix-en-Provence"
 
-tags = ["fr", "2000s"]
+tags = ["funk", "electro-funk", "hip-hop", "nu-disco", "fr", "2000s"]
+
+tops = [
+  "Pony",
+  "Polishing Peanuts",
+  "Daniel",
+  "Baby That's You",
+  "Pretty Flaws",
+  "Egoraphobia",
+  "Boys & Girl",
+  "Moustache Gracias",
+  "Superman",
+  "Mr Chicken",
+]
+
+links = [
+  { to = "chinese-man", type = "scene", proximity = 4, note = "Aix-en-Provence groove collective whose label first released Deluxe." },
+  { to = "caravan-palace", type = "similar", proximity = 3, note = "Festive French electro-swing and funk band with a big live show." },
+  { to = "parov-stelar", type = "similar", proximity = 3, note = "Brass-heavy, danceable retro groove music." },
+  { to = "wax-tailor", type = "similar", proximity = 3, note = "French sample-based hip hop and funk production." },
+]

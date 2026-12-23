@@ -5,4 +5,26 @@ spotify = "0z4gvV4rjIZ9wHck67ucSV"
 begin = "1973"
 origin = "St. Louis"
 
-tags = ["sn"]
+tags = ["contemporary-r-and-b", "hip-hop", "pop-rap", "dance-pop", "sn"]
+
+tops = [
+  "Lonely",
+  "Locked Up",
+  "Smack That",
+  "I Wanna Love You",
+  "Don’t Matter",
+  "Right Now (Na Na Na)",
+  "Sorry, Blame It on Me",
+  "Beautiful",
+  "I’m So Paid",
+  "Sexy Bitch",
+]
+
+links = [
+  { to = "t-pain", type = "similar", proximity = 5, note = "Hook-heavy, sung R&B and rap from the late 2000s, and an early signing to Akon's Konvict label." },
+  { to = "sean-kingston", type = "similar", proximity = 4, note = "Sing-song pop-rap with Caribbean touches from the same years." },
+  { to = "ne-yo", type = "similar", proximity = 3, note = "Pop-leaning R&B hitmaker of the mid-2000s." },
+  { to = "chris-brown", type = "similar", proximity = 3, note = "Club-friendly R&B and pop crossover from the same period." },
+  { to = "flo-rida", type = "similar", proximity = 3, note = "Rap-pop chart hits that moved toward EDM." },
+  { to = "pitbull", type = "similar", proximity = 3, note = "Party anthems in the dance-pop crossover era." },
+]

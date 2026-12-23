@@ -5,4 +5,23 @@ spotify = "5fegFJAeq9eItFZf8oPIin"
 begin = "1987"
 origin = "Bristol"
 
-tags = ["uk", "80s"]
+tags = ["trip-hop", "dub", "drum-and-bass", "downtempo", "uk", "80s"]
+
+tops = [
+  "Anyone...",
+  "Walk On...",
+  "Bass Is Maternal",
+  "B Line Fi Blo",
+  "Same",
+  "Seeds",
+  "Down in Rwanda",
+]
+
+links = [
+  { to = "massive-attack", type = "scene", proximity = 4, note = "Bristol sound-system peers who shaped the trip hop sound with them." },
+  { to = "the-wild-bunch", type = "scene", proximity = 4, note = "The Bristol collective that came out of the same 80s scene." },
+  { to = "tricky", type = "scene", proximity = 3, note = "Dark Bristol trip hop from the same circle." },
+  { to = "portishead", type = "scene", proximity = 3, note = "Bristol trip hop of the 90s." },
+  { to = "roni-size", type = "influence", proximity = 4, note = "Bristol drum and bass that grew out of Smith & Mighty's breakbeat and bass experiments." },
+  { to = "kruder-and-dorfmeister", type = "similar", proximity = 3, note = "Dubby downtempo of the same kind and era." },
+]

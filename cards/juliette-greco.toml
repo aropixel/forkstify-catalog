@@ -6,4 +6,27 @@ begin = "1927"
 end = "2020"
 origin = "Montpellier"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "chanson-a-texte", "cabaret", "fr"]
+
+tops = [
+  "Déshabillez-moi",
+  "Je hais les dimanches",
+  "Sous le ciel de Paris",
+  "Si tu t’imagines",
+  "Jolie Môme",
+  "La Javanaise",
+  "Les Feuilles mortes",
+  "Il n’y a plus d’après",
+  "La Rue des Blancs‐Manteaux",
+  "Un petit poisson, un petit oiseau",
+]
+
+links = [
+  { to = "barbara", type = "similar", proximity = 4, note = "Another great lady of postwar Left Bank chanson." },
+  { to = "leo-ferre", type = "scene", proximity = 4, note = "Saint-Germain chanson figure who wrote 'Jolie Môme' and other songs for her." },
+  { to = "boris-vian", type = "scene", proximity = 4, note = "Belonged to the same Saint-Germain-des-Prés circle and wrote songs for her." },
+  { to = "serge-gainsbourg", type = "scene", proximity = 4, note = "Wrote 'La Javanaise' and an entire EP for her." },
+  { to = "jacques-brel", type = "similar", proximity = 4, note = "A giant of chanson à texte; she recorded whole albums of his songs." },
+  { to = "edith-piaf", type = "similar", proximity = 3, note = "Iconic postwar Paris chanson singer; both sang 'Sous le ciel de Paris'." },
+  { to = "mouloudji", type = "scene", proximity = 3, note = "Another singer from Saint-Germain-des-Prés cabarets of the same era." },
+]

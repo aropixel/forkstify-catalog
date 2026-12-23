@@ -5,4 +5,27 @@ spotify = "2h93pZq0e7k5yf4dywlkpM"
 begin = "1987"
 origin = "Long Beach"
 
-tags = ["us"]
+tags = ["alternative-r-and-b", "contemporary-r-and-b", "neo-soul", "art-pop", "us"]
+
+tops = [
+  "Thinkin Bout You",
+  "Novacane",
+  "Pyramids",
+  "Nikes",
+  "Ivy",
+  "Pink + White",
+  "Self Control",
+  "Nights",
+  "White Ferrari",
+  "Super Rich Kids",
+]
+
+links = [
+  { to = "the-weeknd", type = "similar", proximity = 4, note = "Both took R&B into moody, atmospheric alternative territory at the same moment, starting from mixtapes." },
+  { to = "miguel", type = "similar", proximity = 4, note = "Experimental, sensual alternative R&B from the same generation." },
+  { to = "solange", type = "similar", proximity = 4, note = "Art-minded, minimalist R&B albums from the same era." },
+  { to = "sza", type = "similar", proximity = 4, note = "Introspective alternative R&B songwriting in the line of Ocean's work." },
+  { to = "blood-orange", type = "similar", proximity = 4, note = "Intimate, genre-blurring R&B and art pop." },
+  { to = "james-blake", type = "similar", proximity = 3, note = "Sparse, emotional electronic soul; he contributed to Blonde." },
+  { to = "tyler-the-creator", type = "scene", proximity = 4, note = "Odd Future bandmate from LA who has worked with him a lot." },
+]

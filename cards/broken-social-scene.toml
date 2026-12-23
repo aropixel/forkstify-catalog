@@ -5,4 +5,26 @@ spotify = "7lOJ7WXyopaxri0dbOiZkd"
 begin = "1999"
 origin = "Toronto"
 
-tags = ["ca", "90s"]
+tags = ["indie-rock", "post-rock", "art-rock", "baroque-pop", "ca", "90s"]
+
+tops = [
+  "Anthems for a Seventeen Year-Old Girl",
+  "Cause = Time",
+  "KC Accidental",
+  "Almost Crimes",
+  "7/4 (Shoreline)",
+  "Fire Eye’d Boy",
+  "Lover’s Spit",
+  "Stars and Sons",
+  "Ibi Dreams of Pavement (A Better Day)",
+  "World Sick",
+]
+
+links = [
+  { to = "arcade-fire", type = "similar", proximity = 4, note = "Big, communal Canadian indie rock collectives of the 2000s." },
+  { to = "stars", type = "scene", proximity = 4, note = "Toronto/Montreal Arts & Crafts-era peers sharing members." },
+  { to = "metric", type = "scene", proximity = 4, note = "Toronto indie band whose singer was part of the collective." },
+  { to = "do-make-say-think", type = "scene", proximity = 4, note = "Toronto post-rock band from the same circle, sharing textures and members." },
+  { to = "the-new-pornographers", type = "similar", proximity = 3, note = "Another Canadian indie supergroup-style collective." },
+  { to = "pavement", type = "influence", proximity = 3, note = "Slacker indie rock touchstone, nodded to in their song titles." },
+]

@@ -5,4 +5,25 @@ spotify = "4wPKtZH8mW0PdLeWPneweb"
 begin = "1996"
 origin = "Detroit"
 
-tags = ["us", "90s"]
+tags = ["garage-rock", "garage-punk", "garage-rock-revival", "soul", "us", "90s"]
+
+tops = [
+  "Chains of Love",
+  "Underdog",
+  "Ode to a Black Man",
+  "Candy Ass",
+  "Kung Fu",
+  "Headlights On",
+  "Motor City Baby",
+  "Ever Lovin’ Man",
+  "Leopardman at C & A",
+  "Sharevari (original Dirtbombs version)",
+]
+
+links = [
+  { to = "the-detroit-cobras", type = "scene", proximity = 5, note = "Detroit garage bands built on soul and R&B covers." },
+  { to = "the-white-stripes", type = "scene", proximity = 4, note = "Detroit garage rock revival of the late 90s and 2000s." },
+  { to = "reigning-sound", type = "similar", proximity = 4, note = "Garage rock with a strong soul edge." },
+  { to = "oblivians", type = "similar", proximity = 4, note = "Raw 90s garage punk." },
+  { to = "the-von-bondies", type = "scene", proximity = 3, note = "Detroit garage rock revival bands of the same era." },
+]

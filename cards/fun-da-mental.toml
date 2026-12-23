@@ -5,4 +5,25 @@ spotify = "5v48LkuBPQL61UYkUJ6Lub"
 begin = "1991"
 origin = "Bradford"
 
-tags = ["uk", "90s"]
+tags = ["political-hip-hop", "world-fusion", "breakbeat", "industrial-hip-hop", "uk", "90s"]
+
+tops = [
+  "Mother India",
+  "Seize the Time",
+  "Dog-Tribe",
+  "Gold Burger",
+  "English Breakfast",
+  "Ja Sha Taan (full version)",
+  "GodDevil",
+  "Wandering Soul",
+  "Tagai Soul",
+]
+
+links = [
+  { to = "asian-dub-foundation", type = "scene", proximity = 5, note = "Militant British Asian beats mixing hip hop, dub and South Asian sounds." },
+  { to = "transglobal-underground", type = "scene", proximity = 4, note = "Same 1990s Nation Records world-fusion dance scene." },
+  { to = "public-enemy", type = "influence", proximity = 4, note = "A model for their confrontational political hip hop." },
+  { to = "state-of-bengal", type = "scene", proximity = 3, note = "Part of the 1990s Asian Underground movement." },
+  { to = "talvin-singh", type = "scene", proximity = 3, note = "Mixed tabla and electronics in the same Asian Underground scene." },
+  { to = "cornershop", type = "scene", proximity = 3, note = "British Asian band from the same era mixing South Asian music with Western pop." },
+]

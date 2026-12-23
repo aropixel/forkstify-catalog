@@ -5,4 +5,27 @@ spotify = "7gP3bB2nilZXLfPHJhMdvc"
 begin = "2009"
 origin = "Los Angeles"
 
-tags = ["us", "2000s"]
+tags = ["indie-pop", "indietronica", "alternative-dance", "synth-pop", "us", "2000s"]
+
+tops = [
+  "Pumped Up Kicks",
+  "Helena Beat",
+  "Houdini",
+  "Don’t Stop (Color on the Walls)",
+  "Call It What You Want",
+  "Coming of Age",
+  "Sit Next to Me",
+  "Best Friend",
+  "Lost in Space",
+  "Pseudologia Fantastica",
+]
+
+links = [
+  { to = "mgmt", type = "similar", proximity = 5, note = "Psychedelic, synth-driven indie pop from the same era." },
+  { to = "passion-pit", type = "similar", proximity = 5, note = "Falsetto-led electro indie pop with dark lyrics under bright hooks." },
+  { to = "empire-of-the-sun", type = "similar", proximity = 4, note = "Glossy, danceable electro-pop." },
+  { to = "two-door-cinema-club", type = "similar", proximity = 4, note = "Upbeat dance-leaning indie of the early 2010s." },
+  { to = "young-the-giant", type = "scene", proximity = 4, note = "Southern California indie breakout of 2010–2011." },
+  { to = "grouplove", type = "scene", proximity = 4, note = "LA indie pop peers of the same moment." },
+  { to = "phoenix", type = "similar", proximity = 3, note = "Polished synth-tinged indie pop." },
+]

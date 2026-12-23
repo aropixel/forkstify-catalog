@@ -5,4 +5,25 @@ spotify = "6Gujb3D3UJuIBtTCCK2Hnv"
 begin = "2006"
 origin = "London"
 
-tags = ["2000s"]
+tags = ["jazz-funk", "psychedelic", "ethio-jazz", "spiritual-jazz", "2000s"]
+
+tops = [
+  "Distant Star",
+  "Before I Die",
+  "Joyride",
+  "A World of Masks",
+  "Sirius B",
+  "Phantom of the Panther",
+  "Addis Black Widow",
+  "Jaiyede Afro",
+  "Space Time Girl",
+  "Mulatu",
+]
+
+links = [
+  { to = "karl-hector-and-the-malcouns", type = "similar", proximity = 5, note = "Psych-funk with African and cosmic jazz touches, also on Now-Again/Stones Throw." },
+  { to = "sun-ra", type = "influence", proximity = 4, note = "Cosmic free-jazz explorations echoed throughout their records." },
+  { to = "yesterday-s-new-quintet", type = "similar", proximity = 4, note = "Madlib's beat-minded jazz-funk project from the same crate-digging world." },
+  { to = "embryo", type = "influence", proximity = 3, note = "Krautrock-jazz fusion travelling through world music, like the Heliocentrics." },
+  { to = "dj-shadow", type = "scene", proximity = 3, note = "They served as his live band; both come from breakbeat crate-digging culture." },
+]

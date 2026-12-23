@@ -6,4 +6,26 @@ begin = "1923"
 end = "1968"
 origin = "Indianapolis"
 
-tags = ["us"]
+tags = ["hard-bop", "soul-jazz", "jazz", "crossover-jazz", "us"]
+
+tops = [
+  "Four on Six",
+  "West Coast Blues",
+  "Bumpin' on Sunset",
+  "D-Natural Blues",
+  "Road Song",
+  "Twisted Blues",
+  "Goin' Out of My Head",
+  "Windy",
+  "California Dreamin'",
+  "A Day in the Life",
+]
+
+links = [
+  { to = "grant-green", type = "similar", proximity = 5, note = "A fellow soul-jazz and hard-bop guitarist of the same era." },
+  { to = "kenny-burrell", type = "similar", proximity = 5, note = "A bluesy hard-bop guitar contemporary." },
+  { to = "george-benson", type = "influence", proximity = 5, note = "Benson built his octaves and his crossover path directly on Wes." },
+  { to = "jimmy-smith", type = "similar", proximity = 4, note = "His organ-jazz partner on The Dynamic Duo albums." },
+  { to = "pat-martino", type = "influence", proximity = 4, note = "A later guitarist strongly shaped by Wes's lines." },
+  { to = "charlie-christian", type = "influence", proximity = 4, note = "His main early model on electric guitar." },
+]

@@ -6,4 +6,26 @@ begin = "1939"
 end = "1980"
 origin = "Lenow"
 
-tags = ["us"]
+tags = ["southern-soul", "deep-soul", "soul-blues", "gospel", "us"]
+
+tops = [
+  "That's How Strong My Love Is",
+  "Nickel and a Nail",
+  "Ace of Spades",
+  "Eight Men and Four Women",
+  "You're Gonna Make Me Cry",
+  "I'd Rather Be Blind, Cripple, and Crazy",
+  "Into Something (Can't Shake Loose)",
+  "Heartaches-Heartaches",
+  "Motherless Child",
+  "Blowin' in the Wind",
+]
+
+links = [
+  { to = "otis-clay", type = "similar", proximity = 5, note = "Fellow gritty gospel-rooted deep soul singer on Hi Records in the 1970s." },
+  { to = "james-carr", type = "similar", proximity = 5, note = "Memphis deep soul singer with the same raw, anguished gospel style." },
+  { to = "bobby-blue-bland", type = "similar", proximity = 4, note = "Duke/Peacock labelmate whose blues-soul ballads sit right next to Wright's." },
+  { to = "otis-redding", type = "similar", proximity = 4, note = "Southern soul giant who made a famous cover of Wright's 'That's How Strong My Love Is'." },
+  { to = "al-green", type = "scene", proximity = 4, note = "Hi Records and Willie Mitchell's Memphis sound in the 1970s." },
+  { to = "syl-johnson", type = "scene", proximity = 3, note = "Hi Records labelmate cutting tough soul-blues at the same time." },
+]
