@@ -5,4 +5,22 @@ spotify = "2JzpIUoj6kZ8r11iE46yq7"
 begin = "1963"
 origin = "Bastia"
 
-tags = ["fr"]
+tags = ["art-pop", "lounge", "space-age-pop", "chamber-pop", "fr"]
+
+tops = [
+  "This Summer Night",
+  "Bardot's Dance",
+  "Munich Expo",
+  "Ma rencontre",
+  "Gris métal",
+  "Aux Cyclades électronique",
+  "OK Skorpios",
+]
+
+links = [
+  { to = "serge-gainsbourg", type = "influence", proximity = 4, note = "The model for his ironic, orchestrated French pop." },
+  { to = "jean-claude-vannier", type = "influence", proximity = 4, note = "Lush arrangements in the 'Melody Nelson' style are central to Burgalat's sound." },
+  { to = "air", type = "scene", proximity = 4, note = "Retro-futurist French pop of the same late-1990s Paris moment." },
+  { to = "stereolab", type = "similar", proximity = 3, note = "Analog synths and lounge-pop arrangements." },
+  { to = "sebastien-tellier", type = "scene", proximity = 3, note = "A Parisian dandy-pop artist from the same circle." },
+]

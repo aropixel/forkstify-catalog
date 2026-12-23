@@ -6,4 +6,26 @@ begin = "1894"
 end = "1937"
 origin = "Chattanooga"
 
-tags = ["us"]
+tags = ["classic-blues", "vaudeville-blues", "jazz-blues", "us"]
+
+tops = [
+  "Nobody Knows You When You're Down and Out",
+  "Down Hearted Blues",
+  "St. Louis Blues",
+  "Back-Water Blues",
+  "Empty Bed Blues (Part 1)",
+  "Gimme a Pigfoot and a Bottle of Beer",
+  "Need a Little Sugar in My Bowl",
+  "Young Woman's Blues",
+  "Careless Love Blues",
+  "Me and My Gin",
+]
+
+links = [
+  { to = "ma-rainey", type = "influence", proximity = 5, note = "The 'Mother of the Blues', Bessie Smith's mentor and model." },
+  { to = "ida-cox", type = "similar", proximity = 4, note = "A fellow 1920s classic blues queen of the vaudeville stage." },
+  { to = "alberta-hunter", type = "similar", proximity = 4, note = "A classic blues singer whose 'Down Hearted Blues' became Smith's first hit." },
+  { to = "clara-smith", type = "similar", proximity = 4, note = "A Columbia classic blues singer of the same years who sometimes recorded with her." },
+  { to = "billie-holiday", type = "influence", proximity = 4, note = "Named Bessie Smith as a main influence on her singing." },
+  { to = "mamie-smith", type = "scene", proximity = 3, note = "Her 1920 hit started the classic blues recording boom." },
+]
