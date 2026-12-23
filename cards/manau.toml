@@ -4,4 +4,22 @@ mbid = "b4f41f07-4927-4787-b688-4f1b170e09e6"
 spotify = "6k68jYvlUy3CXOwhG1NDBL"
 begin = "1998"
 
-tags = ["fr", "90s"]
+tags = ["hip-hop", "celtic", "folk-pop", "fr", "90s"]
+
+tops = [
+  "La Tribu de Dana",
+  "Mais qui est la belette ?",
+  "Panique celtique",
+  "L'avenir est un long passé",
+  "La Confession",
+  "Fest Noz de Paname",
+  "Le Chant des druides",
+  "Tout le monde… (… a besoin de tout le monde)",
+  "On peut tous rêver",
+]
+
+links = [
+  { to = "alan-stivell", type = "influence", proximity = 4, note = "La Tribu de Dana is built on his recording of Tri Martolod, and his Breton Celtic revival shaped Manau's sound." },
+  { to = "tri-yann", type = "similar", proximity = 3, note = "Breton folk group whose Celtic folk-pop Manau drew on." },
+  { to = "matmatah", type = "scene", proximity = 3, note = "Late-1990s Breton-tinged French chart act from the same period." },
+]
