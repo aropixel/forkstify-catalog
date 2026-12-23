@@ -5,4 +5,25 @@ spotify = "7qjoG7bwhAjSd7nJTcjgAk"
 begin = "1964"
 origin = "Fairbanks"
 
-tags = ["ar"]
+tags = ["singer-songwriter", "latin", "world-fusion", "cumbia", "ar"]
+
+tops = [
+  "Sur o no sur",
+  "Desde que te perdí",
+  "Daisy",
+  "Down With My Baby",
+  "Anoche soñé contigo",
+  "La procesión",
+  "McGuevara's o CheDonald's",
+  "Cumbiera intelectual",
+  "Logo",
+  "Guacamole",
+]
+
+links = [
+  { to = "jorge-drexler", type = "similar", proximity = 5, note = "Witty, cosmopolitan Río de la Plata songwriter mixing folk forms with pop." },
+  { to = "andres-calamaro", type = "scene", proximity = 3, note = "Major Argentine songwriter of the same Buenos Aires scene." },
+  { to = "manu-chao", type = "similar", proximity = 3, note = "Multilingual, genre-hopping Latin songs with playful wordplay." },
+  { to = "natalia-lafourcade", type = "similar", proximity = 3, note = "Contemporary songwriting revisiting Latin American traditional rhythms." },
+  { to = "fito-paez", type = "scene", proximity = 3, note = "Argentine singer-songwriter tradition he belongs to." },
+]
