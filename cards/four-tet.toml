@@ -5,4 +5,28 @@ spotify = "7Eu1txygG6nJttLHbZdQOh"
 begin = "1977"
 origin = "Putney"
 
-tags = ["uk"]
+tags = ["folktronica", "electronica", "idm", "house", "uk"]
+
+tops = [
+  "Angel Echoes",
+  "Love Cry",
+  "She Moves She",
+  "My Angel Rocks Back and Forth",
+  "Smile Around the Face",
+  "Sing",
+  "Baby",
+  "Teenage Birdsong",
+  "Two Thousand and Seventeen",
+  "Parallel Jalebi",
+]
+
+links = [
+  { to = "caribou", type = "similar", proximity = 5, note = "Close friend and peer making warm, sample-rich electronica that leans toward the dancefloor." },
+  { to = "floating-points", type = "similar", proximity = 4, note = "London producer blending jazz, ambient textures and club music in the same spirit." },
+  { to = "jon-hopkins", type = "similar", proximity = 4, note = "British electronica that moves from delicate ambient passages to euphoric house." },
+  { to = "burial", type = "similar", proximity = 4, note = "Frequent collaborator with a shared taste for melancholic, garage-tinged London electronics." },
+  { to = "bonobo", type = "similar", proximity = 4, note = "Organic, downtempo British electronica built from acoustic samples." },
+  { to = "jamie-xx", type = "similar", proximity = 4, note = "London producer of emotive, sample-based house in the same era." },
+  { to = "boards-of-canada", type = "influence", proximity = 3, note = "Their hazy, nostalgic IDM shaped early folktronica." },
+  { to = "kieran-hebden-and-steve-reid", type = "similar", proximity = 3, note = "Hebden's improvised duo with drummer Steve Reid, rooted in free jazz." },
+]

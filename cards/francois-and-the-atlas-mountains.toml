@@ -5,4 +5,24 @@ spotify = "1mHTS3stAYCszPZ2PRa8QU"
 begin = "2005"
 origin = "Bristol"
 
-tags = ["2000s"]
+tags = ["indie-pop", "chanson-francaise", "art-pop", "2000s"]
+
+tops = [
+  "Les Plus Beaux",
+  "Piscine",
+  "La Vérité",
+  "Bois",
+  "Be Water (Je suis de l'eau)",
+  "City Kiss",
+  "The Way to the Forest",
+  "Grand dérèglement",
+  "Coucou",
+  "Royan",
+]
+
+links = [
+  { to = "bertrand-belin", type = "similar", proximity = 4, note = "Literate, minimalist French indie chanson from the same generation." },
+  { to = "flavien-berger", type = "similar", proximity = 3, note = "Dreamy, offbeat French-language pop that crosses electronic and chanson." },
+  { to = "etienne-daho", type = "influence", proximity = 3, note = "Elegant French pop that underlies the band's chanson side." },
+  { to = "camera-obscura", type = "scene", proximity = 3, note = "Scottish indie-pop circle François Marry toured with before the band took off." },
+]
