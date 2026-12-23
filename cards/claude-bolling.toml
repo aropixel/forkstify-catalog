@@ -6,4 +6,22 @@ begin = "1930"
 end = "2020"
 origin = "Cannes"
 
-tags = ["fr"]
+tags = ["jazz", "crossover-jazz", "big-band", "ragtime", "fr"]
+
+tops = [
+  "Suite for Flute and Jazz Piano Trio: Baroque and Blue",
+  "Suite for Flute and Jazz Piano Trio: Irlandaise",
+  "Suite for Flute and Jazz Piano Trio: Sentimentale",
+  "Borsalino",
+  "Lucky Luke Theme",
+  "Jazz Party",
+  "Suite for Flute and Jazz Piano Trio: Veloce",
+  "Galop Dalton",
+]
+
+links = [
+  { to = "duke-ellington", type = "influence", proximity = 5, note = "His lifelong model; Bolling recorded several Ellington tribute albums." },
+  { to = "jacques-loussier", type = "similar", proximity = 4, note = "French pianist who also blended baroque/classical with jazz trio." },
+  { to = "michel-legrand", type = "scene", proximity = 4, note = "French jazz pianist and film composer of the same generation." },
+  { to = "vladimir-cosma", type = "scene", proximity = 3, note = "Fellow composer of 1970s-80s French film scores." },
+]

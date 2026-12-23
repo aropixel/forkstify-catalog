@@ -5,4 +5,23 @@ spotify = "51OKtNtm24ALAjAHBMiFng"
 begin = "1971"
 origin = "Stockton-on-Tees"
 
-tags = ["be"]
+tags = ["techno", "belgian-techno", "acid-techno", "big-beat", "be"]
+
+tops = [
+  "Camargue",
+  "Horsepower (original mix)",
+  "Sugar Is Sweeter",
+  "The Prophet",
+  "Nightbreed",
+  "Neural Paradox",
+  "It Ain't Gonna Be Me",
+  "Starship Universe",
+]
+
+links = [
+  { to = "joey-beltram", type = "scene", proximity = 4, note = "Fellow R&S Records techno pioneer of the early 1990s." },
+  { to = "frank-de-wulf", type = "scene", proximity = 4, note = "Belgian R&S/new beat techno scene where Bolland started out." },
+  { to = "speedy-j", type = "similar", proximity = 3, note = "Early-1990s Benelux techno with a similar hard, melodic edge." },
+  { to = "dave-angel", type = "similar", proximity = 3, note = "British techno producer from the same era and circuit." },
+  { to = "ken-ishii", type = "scene", proximity = 3, note = "R&S Records labelmate in 1990s techno." },
+]
