@@ -6,4 +6,26 @@ begin = "1958"
 end = "2018"
 origin = "Sig"
 
-tags = ["fr"]
+tags = ["rai", "world-fusion", "algerian-chaabi", "alternative-rock", "fr"]
+
+tops = [
+  "Ya rayah",
+  "Voilà,voilà",
+  "Barra Barra",
+  "Rock El Casbah",
+  "Ida",
+  "Ecoute-moi camarade",
+  "Bonjour",
+  "Habina",
+  "Garab",
+  "Kelma",
+]
+
+links = [
+  { to = "khaled", type = "similar", proximity = 4, note = "Algerian raï star who shared the 1, 2, 3 Soleils stage with Taha." },
+  { to = "faudel", type = "scene", proximity = 4, note = "French-Algerian raï singer, the third member of 1, 2, 3 Soleils." },
+  { to = "the-clash", type = "influence", proximity = 4, note = "A key punk influence on Taha, who covered Rock the Casbah as Rock El Casbah." },
+  { to = "orchestre-national-de-barbes", type = "scene", proximity = 4, note = "Paris band of the same era mixing North African music with rock." },
+  { to = "gnawa-diffusion", type = "similar", proximity = 3, note = "Algerian band mixing traditional North African music with rock and reggae." },
+  { to = "natacha-atlas", type = "similar", proximity = 3, note = "Mixed Arabic song with electronic music in the same years." },
+]

@@ -6,4 +6,25 @@ begin = "1926"
 end = "2005"
 origin = "Harmontown"
 
-tags = ["us"]
+tags = ["hill-country-blues", "electric-blues", "punk-blues", "delta-blues", "us"]
+
+tops = [
+  "Goin' Down South",
+  "Snake Drive",
+  "Poor Black Mattie",
+  "Shake 'em on Down",
+  "Jumper on the Line",
+  "It’s Bad You Know",
+  "Wish I Was in Heaven Sitting Down",
+  "Long Haired Doney",
+  "See My Jumper",
+]
+
+links = [
+  { to = "junior-kimbrough", type = "scene", proximity = 5, note = "North Mississippi hill country bluesman who also recorded for Fat Possum, built on hypnotic one-chord grooves." },
+  { to = "mississippi-fred-mcdowell", type = "influence", proximity = 5, note = "Burnside learned his hill country style from his neighbour McDowell." },
+  { to = "t-model-ford", type = "scene", proximity = 4, note = "Rough Mississippi bluesman who also recorded for Fat Possum." },
+  { to = "the-jon-spencer-blues-explosion", type = "similar", proximity = 4, note = "Made the punk-blues album A Ass Pocket of Whiskey with him." },
+  { to = "north-mississippi-allstars", type = "influence", proximity = 4, note = "Hill country revival band that grew up playing his music." },
+  { to = "the-black-keys", type = "influence", proximity = 3, note = "Garage-blues duo heavily shaped by his records, which they have covered." },
+]
