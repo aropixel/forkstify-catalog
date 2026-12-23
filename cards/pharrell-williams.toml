@@ -5,8 +5,28 @@ spotify = "2RdwBSPQiwcmiDo9kixcl8"
 begin = "1973"
 origin = "Virginia Beach"
 
-tags = ["us"]
+tags = ["pop", "r-and-b", "hip-hop", "funk", "us"]
 
 links = [
   { to = "n-e-r-d", type = "member", note = "member (…–…)" },
+  { to = "justin-timberlake", type = "similar", proximity = 4, note = "Falsetto-led pop-R&B and a frequent Neptunes collaborator." },
+  { to = "timbaland", type = "scene", proximity = 4, note = "A Virginia Beach peer who also shaped the sound of 2000s hip hop and R&B production." },
+  { to = "missy-elliott", type = "scene", proximity = 3, note = "Part of the same Virginia scene of hip hop innovators." },
+  { to = "clipse", type = "scene", proximity = 3, note = "A Virginia rap duo whose sound was built on Neptunes beats." },
+  { to = "robin-thicke", type = "similar", proximity = 3, note = "Retro-funk, falsetto pop-soul, and Pharrell's partner on Blurred Lines." },
+  { to = "daft-punk", type = "similar", proximity = 3, note = "Partners on Get Lucky, sharing a disco-funk revival sound." },
+  { to = "tyler-the-creator", type = "influence", proximity = 3, note = "Openly cites Pharrell and N.E.R.D as his main influence." },
+]
+
+tops = [
+  "Happy",
+  "Frontin’",
+  "Can I Have It Like That?",
+  "Number One",
+  "Marilyn Monroe",
+  "Come Get It Bae",
+  "Freedom",
+  "Gust of Wind",
+  "Angel",
+  "That Girl",
 ]

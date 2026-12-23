@@ -5,8 +5,27 @@ spotify = "4lxfqrEsLX6N1N4OCSkILp"
 begin = "1951"
 origin = "Hounslow"
 
-tags = ["uk"]
+tags = ["soft-rock", "pop-rock", "sophisti-pop", "art-rock", "uk"]
 
 links = [
   { to = "genesis", type = "member", note = "member (2006–2022)" },
+  { to = "peter-gabriel", type = "similar", proximity = 4, note = "Ex-Genesis bandmate who also had art-rock-rooted solo pop success in the 1980s." },
+  { to = "mike-the-mechanics", type = "similar", proximity = 4, note = "Genesis guitarist Mike Rutherford's polished 1980s soft-rock side project." },
+  { to = "sting", type = "scene", proximity = 3, note = "Fellow British star of sophisticated, adult-oriented 1980s pop." },
+  { to = "steve-winwood", type = "similar", proximity = 3, note = "A British rock veteran who moved into slick, soulful 1980s adult pop." },
+  { to = "daryl-hall-and-john-oates", type = "similar", proximity = 3, note = "Blue-eyed soul and soft rock that dominated the same 1980s charts." },
+  { to = "don-henley", type = "similar", proximity = 3, note = "Drummer-turned-singer with a moody, synth-tinged run of 1980s solo hits." },
+]
+
+tops = [
+  "In the Air Tonight",
+  "Another Day in Paradise",
+  "Against All Odds (Take a Look at Me Now)",
+  "Sussudio",
+  "Easy Lover",
+  "One More Night",
+  "You Can’t Hurry Love",
+  "Two Hearts",
+  "I Wish It Would Rain Down",
+  "You'll Be in My Heart",
 ]
