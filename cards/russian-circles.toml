@@ -5,4 +5,25 @@ spotify = "0AZ3VR0YbFcS0Kgei7L2QF"
 begin = "2004"
 origin = "Chicago"
 
-tags = ["us", "2000s"]
+tags = ["post-metal", "post-rock", "instrumental-rock", "us", "2000s"]
+
+tops = [
+  "Harper Lewis",
+  "Death Rides a Horse",
+  "Youngblood",
+  "Mlàdek",
+  "Station",
+  "Carpe",
+  "Afrika",
+  "Vorel",
+  "309",
+  "Geneva",
+]
+
+links = [
+  { to = "pelican", type = "similar", proximity = 5, note = "Chicago instrumental post-metal from the same scene and era." },
+  { to = "isis", type = "similar", proximity = 4, note = "Heavy, cyclical post-metal crescendos." },
+  { to = "red-sparowes", type = "similar", proximity = 4, note = "Instrumental post-rock/post-metal with big layered guitars." },
+  { to = "mogwai", type = "influence", proximity = 3, note = "Quiet/loud instrumental post-rock blueprint." },
+  { to = "this-will-destroy-you", type = "similar", proximity = 3, note = "Cinematic instrumental post-rock peers." },
+]

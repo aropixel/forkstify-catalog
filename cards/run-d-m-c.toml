@@ -6,4 +6,25 @@ begin = "1982"
 end = "2002"
 origin = "Hollis"
 
-tags = ["us", "80s"]
+tags = ["hip-hop", "old-school-hip-hop", "east-coast-hip-hop", "rap-rock", "us", "80s"]
+
+tops = [
+  "Walk This Way",
+  "It's Like That",
+  "My Adidas",
+  "It’s Tricky",
+  "Peter Piper",
+  "Sucker M.C.'s (Krush-Groove 1)",
+  "Rock Box",
+  "King of Rock",
+  "Christmas in Hollis",
+  "Down With the King",
+]
+
+links = [
+  { to = "beastie-boys", type = "scene", proximity = 4, note = "Def Jam stablemates who mixed rap and hard rock in the mid-80s." },
+  { to = "ll-cool-j", type = "scene", proximity = 4, note = "Queens/Def Jam contemporary of the hard-beat, new-school era." },
+  { to = "whodini", type = "scene", proximity = 4, note = "Fellow 80s New York rap group on the same tours and label." },
+  { to = "kurtis-blow", type = "influence", proximity = 4, note = "Run started out as his DJ, the 'Son of Kurtis Blow'." },
+  { to = "public-enemy", type = "influence", proximity = 3, note = "Took Run-D.M.C.'s hard, stripped-down rock-edged template further." },
+]

@@ -5,4 +5,26 @@ spotify = "5nPOO9iTcrs9k6yFffPxjH"
 begin = "1998"
 origin = "Tromsø"
 
-tags = ["no", "90s"]
+tags = ["electronic", "downtempo", "synth-pop", "electropop", "no", "90s"]
+
+tops = [
+  "Eple",
+  "Remind Me",
+  "Poor Leno",
+  "What Else Is There?",
+  "Only This Moment",
+  "The Girl and the Robot",
+  "Do It Again",
+  "Happy Up Here",
+  "So Easy",
+  "Monument",
+]
+
+links = [
+  { to = "air", type = "similar", proximity = 4, note = "Melodic, vintage-synth downtempo with a pop sensibility, same early-2000s wave." },
+  { to = "robyn", type = "similar", proximity = 4, note = "Scandinavian electropop partner on 'The Girl and the Robot' and the 'Do It Again' EP." },
+  { to = "bjorn-torske", type = "influence", proximity = 4, note = "Tromsø/Bergen house elder who shaped their sound and remixed 'Eple'." },
+  { to = "lindstrom", type = "scene", proximity = 3, note = "Part of the same Norwegian electronic and space-disco scene." },
+  { to = "the-knife", type = "similar", proximity = 3, note = "Dark Nordic synth-pop; Karin Dreijer sang 'What Else Is There?'." },
+  { to = "kings-of-convenience", type = "scene", proximity = 3, note = "Bergen Wave contemporaries; Erlend Øye sang on 'Poor Leno'." },
+]
