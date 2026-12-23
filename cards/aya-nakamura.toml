@@ -5,4 +5,24 @@ spotify = "7IlRNXHjoOCgEAWN5qYksg"
 begin = "1995"
 origin = "Bamako"
 
-tags = ["fr"]
+tags = ["afrobeats", "zouk", "r-and-b", "pop", "fr"]
+
+tops = [
+  "Djadja",
+  "Copines",
+  "Pookie",
+  "Comportement",
+  "Jolie nana",
+  "Doudou",
+  "Bobo",
+  "Le Passé",
+  "Hypé",
+  "Baby",
+]
+
+links = [
+  { to = "dadju", type = "similar", proximity = 4, note = "French afro-pop and R&B built around melodic love songs." },
+  { to = "tiakola", type = "similar", proximity = 4, note = "Afro-influenced French melodic urban pop." },
+  { to = "niska", type = "scene", proximity = 3, note = "Paris-area afro-trap and urban pop from the same years." },
+  { to = "mhd", type = "scene", proximity = 3, note = "Pioneer of French afro trap, the scene Aya came up in." },
+]
