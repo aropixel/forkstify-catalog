@@ -6,4 +6,26 @@ begin = "1968"
 end = "2000"
 origin = "Los Angeles"
 
-tags = ["us", "60s"]
+tags = ["country-rock", "cosmic-country", "country", "us", "60s"]
+
+tops = [
+  "Sin City",
+  "Christine's Tune",
+  "Hot Burrito #1",
+  "Hot Burrito #2",
+  "Wild Horses",
+  "Juanita",
+  "Older Guys",
+  "High Fashion Queen",
+  "Do Right Woman",
+  "Dark End of the Street",
+]
+
+links = [
+  { to = "the-byrds", type = "similar", proximity = 5, note = "Sweetheart of the Rodeo-era Byrds started the same country-rock sound, with members in common." },
+  { to = "poco", type = "scene", proximity = 4, note = "Fellow late-60s Los Angeles country-rock pioneers." },
+  { to = "eagles", type = "influence", proximity = 4, note = "Took the Burritos' LA country rock into the mainstream; Bernie Leadon played in both." },
+  { to = "dillard-and-clark", type = "scene", proximity = 3, note = "LA country rock of the same years, from an ex-Byrd." },
+  { to = "buck-owens", type = "influence", proximity = 3, note = "The Bakersfield honky-tonk sound underpins their country side." },
+  { to = "commander-cody-and-his-lost-planet-airmen", type = "similar", proximity = 3, note = "Hippie-era honky-tonk and country rock." },
+]
