@@ -4,4 +4,26 @@ mbid = "d1bc5be1-f552-4e2e-95ae-da8d6a4d3c17"
 spotify = "6XgIk9Y6qy6JCMZVime6DQ"
 origin = "London"
 
-tags = ["uk"]
+tags = ["punk-rock", "grime", "rap-rock", "hardcore-punk", "uk"]
+
+tops = [
+  "We Live Here",
+  "Northern Line",
+  "Pretty Songs",
+  "He’s a Man",
+  "Wicked & Bad",
+  "Take That",
+  "GDP",
+  "Hunger Games",
+  "Ring the Alarm",
+  "Dream Big",
+]
+
+links = [
+  { to = "idles", type = "scene", proximity = 4, note = "British punk band of the same years with a confrontational, political edge." },
+  { to = "soft-play", type = "similar", proximity = 4, note = "Hard-hitting British punk duo with a similar stripped-down sound." },
+  { to = "kneecap", type = "similar", proximity = 3, note = "Rap act from the British Isles whose politics are just as outspoken and provocative." },
+  { to = "slowthai", type = "scene", proximity = 3, note = "UK rapper who mixes grime with punk energy." },
+  { to = "bad-brains", type = "influence", proximity = 4, note = "Pioneering Black hardcore punk band that shaped their sound." },
+  { to = "rage-against-the-machine", type = "influence", proximity = 3, note = "Model for blending rap delivery with heavy guitar and protest lyrics." },
+]
