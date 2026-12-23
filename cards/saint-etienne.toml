@@ -5,4 +5,26 @@ spotify = "1N2FgBLehaq77UEdJhCt7f"
 begin = "1990"
 origin = "Croydon"
 
-tags = ["uk", "90s"]
+tags = ["indie-pop", "alternative-dance", "synth-pop", "house", "uk", "90s"]
+
+tops = [
+  "Only Love Can Break Your Heart",
+  "Nothing Can Stop Us",
+  "Avenue",
+  "You're in a Bad Way",
+  "Hobart Paving",
+  "Sylvie",
+  "Join Our Club",
+  "Like a Motorway",
+  "Pale Movie",
+  "Kiss and Make Up",
+]
+
+links = [
+  { to = "pet-shop-boys", type = "similar", proximity = 4, note = "Clever, wistful British electronic pop with a love of pop history." },
+  { to = "dubstar", type = "similar", proximity = 4, note = "1990s British synth-pop with melancholy female vocals." },
+  { to = "stereolab", type = "scene", proximity = 3, note = "Retro-minded, sixties-loving 1990s British indie." },
+  { to = "everything-but-the-girl", type = "similar", proximity = 3, note = "British indie pop that turned toward house and club music." },
+  { to = "dusty-springfield", type = "influence", proximity = 3, note = "Sixties British pop that shaped their sound and Sarah Cracknell's singing." },
+  { to = "broadcast", type = "similar", proximity = 3, note = "Retro-futurist British pop that also leans on sixties sounds." },
+]

@@ -5,4 +5,26 @@ spotify = "0VVnWF3KNaa5O7ESohKhAx"
 begin = "1949"
 origin = "Koulikoro"
 
-tags = ["ml"]
+tags = ["worldbeat", "griot", "ml"]
+
+tops = [
+  "Madan",
+  "Yamore",
+  "Africa",
+  "Mandjou",
+  "Soro (Afriki)",
+  "Nou Pas Bouger",
+  "Tekere",
+  "Folon",
+  "Moussolou",
+  "Ana Na Ming",
+]
+
+links = [
+  { to = "youssou-n-dour", type = "similar", proximity = 4, note = "Great West African voice who brought regional pop to a world audience." },
+  { to = "mory-kante", type = "scene", proximity = 4, note = "Manding singer who was also in the Rail Band and made electric Mande pop." },
+  { to = "oumou-sangare", type = "scene", proximity = 4, note = "One of Mali's leading singers, from the same global Malian scene." },
+  { to = "ali-farka-toure", type = "scene", proximity = 3, note = "Fellow Malian giant of the world music boom." },
+  { to = "habib-koite", type = "similar", proximity = 3, note = "Malian singer-guitarist blending Manding tradition with modern pop." },
+  { to = "toumani-diabate", type = "scene", proximity = 3, note = "Malian kora master who worked in the same circles." },
+]

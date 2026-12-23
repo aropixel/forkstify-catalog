@@ -5,4 +5,26 @@ spotify = "74KM79TiuVKeVCqs8QtB0B"
 begin = "1999"
 origin = "Bucks County"
 
-tags = ["us"]
+tags = ["pop", "dance-pop", "teen-pop", "pop-rock", "us"]
+
+tops = [
+  "Espresso",
+  "Please Please Please",
+  "Taste",
+  "Feather",
+  "Nonsense",
+  "Bed Chem",
+  "Manchild",
+  "Thumbs",
+  "because i liked a boy",
+  "Juno",
+]
+
+links = [
+  { to = "olivia-rodrigo", type = "similar", proximity = 4, note = "Ex-Disney star turned leading pop singer-songwriter of the same era." },
+  { to = "chappell-roan", type = "similar", proximity = 4, note = "Campy, witty 2020s pop with a theatrical persona." },
+  { to = "ariana-grande", type = "similar", proximity = 4, note = "Sweet-voiced, playful mainstream pop; Sabrina opened her tour." },
+  { to = "taylor-swift", type = "influence", proximity = 3, note = "Confessional pop songwriting; Sabrina opened the Eras Tour." },
+  { to = "tate-mcrae", type = "similar", proximity = 3, note = "Contemporary young pop star with a similar audience." },
+  { to = "selena-gomez", type = "similar", proximity = 3, note = "Similar path from Disney Channel actor to pop singer." },
+]
