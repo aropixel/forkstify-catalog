@@ -5,4 +5,23 @@ spotify = "6q8cNe6Wif1WvM97vcFD8O"
 begin = "2004"
 origin = "Paris"
 
-tags = ["fr", "2000s"]
+tags = ["electropop", "indie-pop", "alternative-pop", "fr", "2000s"]
+
+tops = [
+  "U-Turn (Lili)",
+  "Blouson noir",
+  "Le Tunnel d’or",
+  "Seeds of Gold",
+  "Onassis",
+  "Ride On",
+  "Lost Highway",
+  "Rise",
+  "Little Love",
+  "Mister K",
+]
+
+links = [
+  { to = "woodkid", type = "similar", proximity = 3, note = "French artist making brooding, cinematic English-language pop." },
+  { to = "the-d", type = "scene", proximity = 3, note = "Parisian duo singing in English in the same 2000s–2010s indie-pop wave." },
+  { to = "london-grammar", type = "similar", proximity = 3, note = "Moody, atmospheric electropop." },
+]

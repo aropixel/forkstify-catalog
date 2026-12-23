@@ -5,4 +5,23 @@ spotify = "6ErV6lPlwldDFGzb26sKua"
 begin = "2002"
 origin = "Albuquerque"
 
-tags = ["us", "2000s"]
+tags = ["world-fusion", "avant-folk", "klezmer", "us", "2000s"]
+
+tops = [
+  "Foni tu argile",
+  "Romceasca",
+  "Gadje Sirba",
+  "God Bless the Ottoman Empire",
+  "The Way the Wind Blows",
+  "Cervantine",
+  "Oporto",
+  "Zozobra",
+  "Ihabibi",
+]
+
+links = [
+  { to = "beirut", type = "similar", proximity = 5, note = "Balkan brass and Eastern European folk filtered through American indie; Zach Condon played with them." },
+  { to = "taraf-de-haidouks", type = "influence", proximity = 4, note = "Romani lăutari music like theirs is a direct source for the duo's sound." },
+  { to = "fanfare-ciocarlia", type = "influence", proximity = 4, note = "Romanian Romani brass is a core part of their repertoire." },
+  { to = "devotchka", type = "similar", proximity = 3, note = "American band mixing Eastern European and Romani folk into indie music." },
+]

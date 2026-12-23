@@ -6,4 +6,27 @@ begin = "1985"
 end = "2017"
 origin = "St. Albans"
 
-tags = ["us", "80s"]
+tags = ["jazz-rap", "east-coast-hip-hop", "conscious-hip-hop", "alternative-hip-hop", "us", "80s"]
+
+tops = [
+  "Can I Kick It?",
+  "Scenario",
+  "Electric Relaxation",
+  "Check the Rhime",
+  "Award Tour",
+  "Bonita Applebum",
+  "Jazz (We’ve Got)",
+  "Buggin' Out",
+  "I Left My Wallet in El Segundo",
+  "We the People…",
+]
+
+links = [
+  { to = "de-la-soul", type = "scene", proximity = 5, note = "Fellow Native Tongues pioneers of playful, jazzy alternative rap." },
+  { to = "jungle-brothers", type = "scene", proximity = 5, note = "Core members of the Native Tongues collective alongside Tribe." },
+  { to = "black-sheep", type = "scene", proximity = 4, note = "Native Tongues affiliates with similar laid-back, witty rap." },
+  { to = "pete-rock-and-c-l-smooth", type = "similar", proximity = 4, note = "Jazz-sampling early-90s East Coast boom bap." },
+  { to = "the-pharcyde", type = "similar", proximity = 4, note = "West Coast counterparts in jazzy, alternative 90s hip hop." },
+  { to = "gang-starr", type = "similar", proximity = 4, note = "Jazz-rooted New York hip hop of the same era." },
+  { to = "slum-village", type = "influence", proximity = 4, note = "J Dilla's group carried Tribe's sound forward and worked with them in The Ummah." },
+]
