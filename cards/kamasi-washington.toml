@@ -5,4 +5,27 @@ spotify = "6HQYnRM4OzToCYPpVBInuU"
 begin = "1981"
 origin = "Los Angeles"
 
-tags = ["us"]
+tags = ["spiritual-jazz", "jazz-fusion", "contemporary-jazz", "us"]
+
+tops = [
+  "Change of the Guard",
+  "The Rhythm Changes",
+  "Truth",
+  "Street Fighter Mas",
+  "Fists of Fury",
+  "Re Run Home",
+  "Askim",
+  "The Garden Path",
+  "Malcolm's Theme",
+  "Get Lit",
+]
+
+links = [
+  { to = "thundercat", type = "scene", proximity = 5, note = "Fellow West Coast Get Down member from the same LA scene; they play on each other's records." },
+  { to = "pharoah-sanders", type = "influence", proximity = 5, note = "Kamasi's big, spiritual tenor sound comes straight out of Sanders' cosmic jazz." },
+  { to = "john-coltrane", type = "influence", proximity = 4, note = "Coltrane's modal, spiritual period is the root of Kamasi's epic style." },
+  { to = "terrace-martin", type = "scene", proximity = 4, note = "LA jazz and hip hop crossover peer; both worked on Kendrick Lamar's To Pimp a Butterfly." },
+  { to = "miles-mosley", type = "scene", proximity = 4, note = "Bassist in the West Coast Get Down and a regular in Kamasi's band." },
+  { to = "shabaka-hutchings", type = "similar", proximity = 3, note = "Saxophonist leading the same new wave of spiritual jazz, on the London side." },
+  { to = "flying-lotus", type = "scene", proximity = 3, note = "Kamasi played on his Brainfeeder records; same LA cosmic-jazz scene." },
+]
