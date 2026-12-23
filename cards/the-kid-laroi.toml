@@ -5,4 +5,25 @@ spotify = "2tIP7SsRs7vjIcLrU85W8J"
 begin = "2003"
 origin = "Waterloo"
 
-tags = ["au"]
+tags = ["pop-rap", "emo-rap", "pop", "trap", "au"]
+
+tops = [
+  "STAY",
+  "WITHOUT YOU",
+  "SO DONE",
+  "Thousand Miles",
+  "LOVE AGAIN",
+  "GO",
+  "TOO MUCH",
+  "Diva",
+  "GIRLS",
+  "Addison Rae",
+]
+
+links = [
+  { to = "juice-wrld", type = "influence", proximity = 5, note = "His mentor and collaborator, the main model for his melodic emo rap." },
+  { to = "justin-bieber", type = "similar", proximity = 4, note = "Teen-idol pop singer who partnered with him on 'STAY'." },
+  { to = "iann-dior", type = "similar", proximity = 4, note = "Melodic pop-rap with emo and pop-punk touches." },
+  { to = "24kgoldn", type = "similar", proximity = 3, note = "Young pop-rap hitmaker from the same era." },
+  { to = "lil-mosey", type = "similar", proximity = 3, note = "Young melodic rapper with a similar youthful sound." },
+]

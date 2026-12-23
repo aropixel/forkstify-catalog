@@ -5,4 +5,26 @@ spotify = "1GLtl8uqKmnyCWxHmw9tL4"
 begin = "2004"
 origin = "Brighton"
 
-tags = ["uk", "2000s"]
+tags = ["indie-rock", "indie-pop", "post-britpop", "uk", "2000s"]
+
+tops = [
+  "Naïve",
+  "She Moves in Her Own Way",
+  "Ooh La",
+  "Always Where I Need to Be",
+  "Seaside",
+  "Shine On",
+  "Sofa Song",
+  "Junk of the Heart (Happy)",
+  "Do You Wanna",
+  "Bad Habit",
+]
+
+links = [
+  { to = "the-wombats", type = "similar", proximity = 4, note = "Catchy British indie pop-rock from the same mid-2000s wave." },
+  { to = "razorlight", type = "scene", proximity = 4, note = "Mid-2000s UK indie rock with a similar melodic approach." },
+  { to = "arctic-monkeys", type = "scene", proximity = 3, note = "Broke through in the same 2006 British indie boom." },
+  { to = "the-fratellis", type = "scene", proximity = 3, note = "Upbeat British indie rock from the same years." },
+  { to = "the-libertines", type = "influence", proximity = 3, note = "Shaped the scrappy, melodic British indie sound the band came out of." },
+  { to = "two-door-cinema-club", type = "similar", proximity = 3, note = "Bright, catchy guitar indie pop." },
+]
