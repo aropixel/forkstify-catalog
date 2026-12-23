@@ -5,4 +5,19 @@ spotify = "55Pp4Ns5VfTSFsBraW7MQy"
 begin = "1975"
 origin = "Chicago"
 
-tags = []
+tags = ["west-coast-hip-hop", "pop-rap"]
+
+tops = [
+  "I Wish",
+  "Top of the Stairs",
+  "Superman",
+  "Never Crossed My Mind",
+  "Come Back to Me",
+  "Waitin' for You",
+]
+
+links = [
+  { to = "coolio", type = "scene", proximity = 4, note = "Mid-90s LA rap with crossover pop hits." },
+  { to = "the-pharcyde", type = "similar", proximity = 4, note = "Playful, self-deprecating LA rap with jazzy beats." },
+  { to = "young-mc", type = "similar", proximity = 3, note = "Light, humorous radio-friendly rap storytelling." },
+]

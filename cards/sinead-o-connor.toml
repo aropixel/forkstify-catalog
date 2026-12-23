@@ -6,4 +6,26 @@ begin = "1966"
 end = "2023"
 origin = "Glenageary"
 
-tags = ["ie"]
+tags = ["alternative-rock", "singer-songwriter", "art-pop", "irish-folk", "ie"]
+
+tops = [
+  "Nothing Compares 2 U",
+  "Mandinka",
+  "Troy",
+  "The Emperor’s New Clothes",
+  "I Am Stretched on Your Grave",
+  "Jump in the River",
+  "The Last Day of Our Acquaintance",
+  "Black Boys on Mopeds",
+  "Fire on Babylon",
+  "Thank You for Hearing Me",
+]
+
+links = [
+  { to = "kate-bush", type = "similar", proximity = 4, note = "Uncompromising, theatrical female art-pop voice of the same era." },
+  { to = "pj-harvey", type = "similar", proximity = 4, note = "Raw, confrontational female singer-songwriter rock." },
+  { to = "tori-amos", type = "similar", proximity = 4, note = "Intense, confessional female songwriting with spiritual themes." },
+  { to = "bjork", type = "similar", proximity = 3, note = "Fiercely singular female voice from the same late-80s alternative wave." },
+  { to = "the-cranberries", type = "scene", proximity = 3, note = "Irish alternative rock with a distinctive Irish female voice." },
+  { to = "u2", type = "scene", proximity = 3, note = "Irish rock scene of the 80s; The Edge worked with her on 'Heroine'." },
+]
