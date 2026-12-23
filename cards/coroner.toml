@@ -5,4 +5,26 @@ spotify = "7lfdXL6PuTM5iWJNvI7PPV"
 begin = "1983"
 origin = "Zurich"
 
-tags = ["ch", "80s"]
+tags = ["technical-thrash-metal", "thrash-metal", "progressive-metal", "ch", "80s"]
+
+tops = [
+  "Masked Jackal",
+  "Divine Step (Conspectu Mortis)",
+  "Die by My Hand",
+  "Semtex Revolution",
+  "Metamorphosis",
+  "Grin (Nails Hurt)",
+  "Reborn Through Hate",
+  "Last Entertainment",
+  "Son of Lilith",
+  "Read My Scars",
+]
+
+links = [
+  { to = "celtic-frost", type = "scene", proximity = 4, note = "Swiss metal pioneers; Coroner's members started as their road crew, and Tom G. Warrior sang on the early Coroner demo." },
+  { to = "mekong-delta", type = "similar", proximity = 4, note = "European technical thrash with classical-influenced, complex arrangements." },
+  { to = "watchtower", type = "similar", proximity = 4, note = "Thrash from the same era with very technical, progressive playing." },
+  { to = "voivod", type = "similar", proximity = 4, note = "Cerebral, dissonant thrash that went progressive." },
+  { to = "sieges-even", type = "similar", proximity = 3, note = "Late-80s European technical thrash that turned progressive." },
+  { to = "atheist", type = "similar", proximity = 3, note = "Technical, jazz-tinged extreme metal from the same years." },
+]
