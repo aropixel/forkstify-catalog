@@ -5,4 +5,24 @@ spotify = "29q1axQPERERxUzqufXMqB"
 begin = "2008"
 origin = "Los Angeles"
 
-tags = ["2000s"]
+tags = ["garage-punk", "garage-rock-revival", "punk-rock", "garage-rock", "2000s"]
+
+tops = [
+  "Badillac",
+  "Offer",
+  "River",
+  "Snakedog",
+  "Sick Shit",
+  "Alive",
+  "Money On It",
+  "Night of the Living Dummy",
+  "Better Find Out",
+]
+
+links = [
+  { to = "fidlar", type = "similar", proximity = 5, note = "LA garage punk of the same years about partying, drinking and burning out." },
+  { to = "wavves", type = "similar", proximity = 4, note = "Fuzzy, slacker surf-garage punk with pop hooks." },
+  { to = "bass-drum-of-death", type = "similar", proximity = 4, note = "Loud, lo-fi garage rock with snotty vocals." },
+  { to = "ty-segall", type = "scene", proximity = 4, note = "Leading figure of the California garage revival they belonged to." },
+  { to = "black-lips", type = "influence", proximity = 3, note = "The trashy, rowdy garage punk template they built on." },
+]
