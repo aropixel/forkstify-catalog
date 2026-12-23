@@ -5,4 +5,26 @@ spotify = "3VNITwohbvU5Wuy5PC6dsI"
 begin = "1964"
 origin = "Jersey City"
 
-tags = ["us", "60s"]
+tags = ["funk", "disco", "r-and-b", "jazz-funk", "us", "60s"]
+
+tops = [
+  "Celebration",
+  "Get Down on It",
+  "Ladies Night",
+  "Jungle Boogie",
+  "Summer Madness",
+  "Hollywood Swinging",
+  "Cherish",
+  "Joanna",
+  "Too Hot",
+  "Fresh",
+]
+
+links = [
+  { to = "earth-wind-and-fire", type = "similar", proximity = 5, note = "Horn-driven funk and soul bands that crossed over to disco and pop." },
+  { to = "commodores", type = "similar", proximity = 4, note = "Funk band that turned into a ballad and pop hit machine." },
+  { to = "ohio-players", type = "similar", proximity = 4, note = "1970s horn-driven funk." },
+  { to = "chic", type = "similar", proximity = 4, note = "Defining disco-funk dance grooves." },
+  { to = "parliament", type = "similar", proximity = 3, note = "Leading 1970s funk collective." },
+  { to = "the-gap-band", type = "similar", proximity = 3, note = "Funk band that became a dance-floor hit maker in the early '80s." },
+]

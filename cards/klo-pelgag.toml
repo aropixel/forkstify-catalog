@@ -5,4 +5,24 @@ spotify = "7vYe47XsRmlUuaA9ZSC9fi"
 begin = "1990"
 origin = "Sainte-Anne-des-Monts"
 
-tags = []
+tags = ["art-pop", "chamber-pop", "chanson-quebecoise", "baroque-pop"]
+
+tops = [
+  "Les corbeaux",
+  "Rayon X",
+  "Le dermatologue",
+  "La fièvre des fleurs",
+  "Tunnel",
+  "Rémora",
+  "J’aurai les cheveux longs",
+  "Umami",
+  "Für Élise",
+  "Libre",
+]
+
+links = [
+  { to = "pierre-lapointe", type = "similar", proximity = 4, note = "Theatrical, orchestrated Québec chanson with a surreal streak." },
+  { to = "philippe-brach", type = "scene", proximity = 4, note = "Same 2010s Québec scene of eccentric, poetic songwriters." },
+  { to = "hubert-lenoir", type = "scene", proximity = 3, note = "Québec contemporary with flamboyant, genre-bending art pop." },
+  { to = "kate-bush", type = "influence", proximity = 3, note = "Often cited as a touchstone for her whimsical, dramatic art pop." },
+]

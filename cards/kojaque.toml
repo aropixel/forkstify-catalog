@@ -3,4 +3,25 @@ name = "Kojaque"
 mbid = "f1b7101e-c968-4843-ad08-9ef5b846c915"
 spotify = "3ZHJIsD3uMwwjXlSpDzPtY"
 
-tags = []
+tags = ["alternative-hip-hop", "jazz-rap", "hip-hop"]
+
+tops = [
+  "Eviction Notice",
+  "Love and Braggadocio",
+  "Flu Shot",
+  "WiFicode",
+  "Date Night",
+  "Town’s Dead",
+  "Bubby's Cream",
+  "Wickid Tongues",
+  "Black Sheep, Pt. I",
+  "Sunday Roast",
+]
+
+links = [
+  { to = "rejjie-snow", type = "scene", proximity = 4, note = "Dublin rapper with jazzy, laid-back alternative hip hop." },
+  { to = "loyle-carner", type = "similar", proximity = 4, note = "Introspective, jazz-tinged storytelling rap." },
+  { to = "king-krule", type = "similar", proximity = 3, note = "Moody blend of jazz, rap and indie, sung in a strong local accent." },
+  { to = "denise-chaila", type = "scene", proximity = 3, note = "Part of the same Irish hip hop wave." },
+  { to = "kneecap", type = "scene", proximity = 3, note = "Irish rap from the same period, playing on local identity." },
+]
