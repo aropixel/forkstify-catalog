@@ -5,4 +5,27 @@ spotify = "165ZgPlLkK7bf5bDoFc6Sb"
 begin = "1994"
 origin = "Jacksonville"
 
-tags = ["us", "90s"]
+tags = ["nu-metal", "rap-metal", "rap-rock", "us", "90s"]
+
+tops = [
+  "Break Stuff",
+  "Nookie",
+  "Rollin’ (Air Raid Vehicle)",
+  "My Way",
+  "Re-Arranged",
+  "Behind Blue Eyes",
+  "Faith",
+  "Take a Look Around",
+  "My Generation",
+  "Boiler",
+]
+
+links = [
+  { to = "korn", type = "similar", proximity = 5, note = "Foundational nu metal band that took Limp Bizkit on tour early on." },
+  { to = "papa-roach", type = "similar", proximity = 4, note = "Rap-metal from the same turn-of-the-millennium peak." },
+  { to = "linkin-park", type = "similar", proximity = 4, note = "Mixes rap and metal for a mainstream nu metal audience." },
+  { to = "rage-against-the-machine", type = "influence", proximity = 4, note = "Pioneers of the rap-metal sound the band built on." },
+  { to = "deftones", type = "scene", proximity = 3, note = "Part of the same late-90s nu metal wave." },
+  { to = "p-o-d", type = "similar", proximity = 3, note = "Rap-metal crossover from the same years." },
+  { to = "staind", type = "scene", proximity = 3, note = "Fred Durst discovered them, and they shared the Flip/Interscope nu metal circle." },
+]

@@ -5,4 +5,25 @@ spotify = "13saZpZnCDWOI9D4IJhp1f"
 begin = "1985"
 origin = "Hammersmith"
 
-tags = ["uk"]
+tags = ["pop", "electropop", "alternative-pop", "dance-pop", "uk"]
+
+tops = [
+  "Smile",
+  "The Fear",
+  "LDN",
+  "Not Fair",
+  "Fuck You",
+  "22",
+  "Alfie",
+  "Hard Out Here",
+  "Somewhere Only We Know",
+  "Who’d Have Known",
+]
+
+links = [
+  { to = "kate-nash", type = "similar", proximity = 5, note = "Witty, London-accented pop that rose through MySpace in the same years." },
+  { to = "amy-winehouse", type = "scene", proximity = 3, note = "Mid-2000s London star working in the same Mark Ronson-produced world." },
+  { to = "the-streets", type = "influence", proximity = 3, note = "Talky, everyday London storytelling that Allen's style draws on." },
+  { to = "lady-sovereign", type = "scene", proximity = 3, note = "Cheeky London pop-rap from the same moment." },
+  { to = "marina-and-the-diamonds", type = "similar", proximity = 3, note = "Sardonic British female pop of the late 2000s." },
+]
