@@ -5,4 +5,26 @@ spotify = "5dM7jA0PXh0Ozz8LT2YOCB"
 begin = "1947"
 origin = "St. Louis"
 
-tags = ["us"]
+tags = ["southern-soul", "soul", "deep-soul", "r-and-b", "us"]
+
+tops = [
+  "I Can’t Stand the Rain",
+  "I Pity the Fool",
+  "Part Time Love",
+  "I’m Gonna Tear Your Playhouse Down",
+  "Somebody’s on Your Case",
+  "I Feel Like Breaking Up Somebody’s Home Tonight",
+  "(You Keep Me) Hangin’ On",
+  "Walk Away",
+  "99 Pounds",
+  "Give Me Some Credit",
+]
+
+links = [
+  { to = "al-green", type = "scene", proximity = 5, note = "A Hi Records labelmate with the same Willie Mitchell Memphis sound." },
+  { to = "syl-johnson", type = "scene", proximity = 4, note = "Another Hi Records soul singer of the 1970s." },
+  { to = "o-v-wright", type = "scene", proximity = 4, note = "Deep Memphis soul from the Hi studio circle." },
+  { to = "otis-clay", type = "scene", proximity = 4, note = "Another gritty Hi Records soul singer." },
+  { to = "denise-lasalle", type = "similar", proximity = 4, note = "A tough-voiced Southern soul woman singing about cheating and pride." },
+  { to = "candi-staton", type = "similar", proximity = 4, note = "A 1970s Southern soul singer with the same raw, churchy edge." },
+]
