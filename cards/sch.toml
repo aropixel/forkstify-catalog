@@ -5,4 +5,25 @@ spotify = "2kXKa3aAFngGz2P4GjG5w2"
 begin = "1993"
 origin = "Marseille"
 
-tags = ["fr"]
+tags = ["trap", "gangsta-rap", "hip-hop", "cloud-rap", "fr"]
+
+tops = [
+  "Otto",
+  "Bande organisée",
+  "Anarchie",
+  "Mode Akimbo",
+  "Cannelloni",
+  "Je la connais",
+  "Le code",
+  "Gibraltar",
+  "Himalaya",
+  "Mannschaft",
+]
+
+links = [
+  { to = "jul", type = "scene", proximity = 5, note = "A fellow Marseille rapper; they are frequent collaborators and co-leaders of the 13'Organisé project." },
+  { to = "booba", type = "influence", proximity = 4, note = "His dark, luxurious gangsta rap is a model for SCH's style." },
+  { to = "pnl", type = "similar", proximity = 4, note = "They share the same moody, cinematic, autotuned street rap of the late 2010s." },
+  { to = "kofs", type = "scene", proximity = 4, note = "Another Marseille street rapper of the same generation." },
+  { to = "ninho", type = "similar", proximity = 3, note = "A leading French trap peer with similar chart-topping street rap." },
+]

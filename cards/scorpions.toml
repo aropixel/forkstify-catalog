@@ -5,4 +5,26 @@ spotify = "27T030eWyCQRmDyuvr1kxY"
 begin = "1965"
 origin = "Hannover"
 
-tags = ["de", "60s"]
+tags = ["hard-rock", "heavy-metal", "glam-metal", "arena-rock", "de", "60s"]
+
+tops = [
+  "Wind of Change",
+  "Still Loving You",
+  "Rock You Like a Hurricane",
+  "Send Me an Angel",
+  "No One Like You",
+  "Big City Nights",
+  "Holiday",
+  "The Zoo",
+  "Always Somewhere",
+  "Blackout",
+]
+
+links = [
+  { to = "ufo", type = "similar", proximity = 4, note = "Melodic 1970s hard rock, linked through Michael Schenker." },
+  { to = "accept", type = "scene", proximity = 4, note = "The other big German heavy metal band of the 1980s." },
+  { to = "def-leppard", type = "similar", proximity = 4, note = "Polished 1980s arena hard rock with big power ballads." },
+  { to = "whitesnake", type = "similar", proximity = 4, note = "1980s hard rock built on riffs and power ballads." },
+  { to = "michael-schenker-group", type = "similar", proximity = 3, note = "Rudolf Schenker's brother Michael leads this melodic hard rock band." },
+  { to = "judas-priest", type = "similar", proximity = 3, note = "A peer in the classic 1970s–80s heavy metal circuit." },
+]

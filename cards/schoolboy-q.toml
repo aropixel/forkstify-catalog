@@ -5,4 +5,26 @@ spotify = "5IcR3N7QB1j6KBL8eImZ8m"
 begin = "1986"
 origin = "Wiesbaden"
 
-tags = []
+tags = ["west-coast-hip-hop", "gangsta-rap", "hip-hop"]
+
+tops = [
+  "Collard Greens",
+  "Man of the Year",
+  "THat Part",
+  "Hands on the Wheel",
+  "Studio",
+  "Hell of a Night",
+  "CHopstix",
+  "Numb Numb Juice",
+  "Yay Yay",
+  "Break tHe Bank",
+]
+
+links = [
+  { to = "kendrick-lamar", type = "scene", proximity = 5, note = "A fellow Black Hippy and TDE member from Los Angeles, and a frequent collaborator." },
+  { to = "ab-soul", type = "scene", proximity = 5, note = "A fellow Black Hippy member on TDE." },
+  { to = "jay-rock", type = "scene", proximity = 5, note = "A fellow Black Hippy member and Los Angeles gangsta rapper." },
+  { to = "isaiah-rashad", type = "scene", proximity = 4, note = "A TDE labelmate with a similar hazy rap sound." },
+  { to = "vince-staples", type = "similar", proximity = 4, note = "A Los Angeles rapper with similarly gritty, gang-rooted West Coast rap." },
+  { to = "yg", type = "similar", proximity = 3, note = "Both rap about Los Angeles gang life in the 2010s." },
+]

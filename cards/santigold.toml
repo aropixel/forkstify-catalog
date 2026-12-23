@@ -5,4 +5,25 @@ spotify = "6Jrxnp0JgqmeUX1veU591p"
 begin = "1976"
 origin = "Philadelphia"
 
-tags = ["us"]
+tags = ["alternative-pop", "electropop", "new-wave", "dancehall", "us"]
+
+tops = [
+  "L.E.S. Artistes",
+  "Creator",
+  "Disparate Youth",
+  "Lights Out",
+  "Shove It",
+  "Say Aha",
+  "Big Mouth",
+  "Unstoppable",
+  "You’ll Find a Way",
+  "Starstruck",
+]
+
+links = [
+  { to = "m-i-a", type = "similar", proximity = 5, note = "Same late-2000s mix of punk attitude, electro, dancehall and global bass, and the two often toured together." },
+  { to = "major-lazer", type = "scene", proximity = 4, note = "They share the Diplo/Switch dancehall-electro circle and collaborated often." },
+  { to = "diplo", type = "scene", proximity = 4, note = "He produced and remixed her early work in the same 2008 hipster-bass scene." },
+  { to = "yeah-yeah-yeahs", type = "similar", proximity = 3, note = "Both are art-punk-tinged New York acts with a dance edge, and Karen O appeared on her debut." },
+  { to = "grace-jones", type = "influence", proximity = 3, note = "Her mix of new wave, reggae and art-pop persona is a model for Santigold's." },
+]
