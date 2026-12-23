@@ -6,4 +6,26 @@ begin = "1979"
 end = "2016"
 origin = "Boston"
 
-tags = ["us", "70s"]
+tags = ["post-punk", "art-punk", "noise-rock", "indie-rock", "us", "70s"]
+
+tops = [
+  "Academy Fight Song",
+  "That's When I Reach for My Revolver",
+  "Trem Two",
+  "Max Ernst",
+  "This Is Not a Photograph",
+  "Fame and Fortune",
+  "Secrets",
+  "Outlaw",
+  "Red",
+  "2wice",
+]
+
+links = [
+  { to = "wire", type = "similar", proximity = 5, note = "Angular, cerebral post-punk with art-school leanings." },
+  { to = "husker-du", type = "scene", proximity = 4, note = "Noisy, melodic early-80s US underground punk." },
+  { to = "gang-of-four", type = "similar", proximity = 4, note = "Jagged, political post-punk guitar." },
+  { to = "pere-ubu", type = "similar", proximity = 4, note = "Experimental American post-punk that used tape and noise." },
+  { to = "sonic-youth", type = "similar", proximity = 4, note = "Noise-driven art rock from the same underground lineage." },
+  { to = "moby", type = "influence", proximity = 3, note = "Moby covered \"That's When I Reach for My Revolver\"." },
+]

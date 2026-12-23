@@ -5,4 +5,26 @@ spotify = "3OsRAKCvk37zwYcnzRf5XF"
 begin = "1965"
 origin = "Harlem"
 
-tags = ["us"]
+tags = ["electronica", "techno", "downtempo", "ambient", "us"]
+
+tops = [
+  "Porcelain",
+  "Natural Blues",
+  "Why Does My Heart Feel So Bad?",
+  "Go",
+  "Extreme Ways",
+  "We Are All Made of Stars",
+  "Lift Me Up",
+  "Feeling So Real",
+  "Honey",
+  "Bodyrock",
+]
+
+links = [
+  { to = "fatboy-slim", type = "similar", proximity = 4, note = "Sample-heavy, crossover electronica of the late 90s." },
+  { to = "the-chemical-brothers", type = "similar", proximity = 4, note = "Big-beat-era electronic acts who reached the mainstream." },
+  { to = "orbital", type = "similar", proximity = 4, note = "Melodic rave techno that drifts toward ambient." },
+  { to = "underworld", type = "similar", proximity = 4, note = "Emotional techno and electronica of the 90s." },
+  { to = "the-prodigy", type = "similar", proximity = 3, note = "Rave-born electronic act that went on to arenas." },
+  { to = "leftfield", type = "similar", proximity = 3, note = "90s progressive house and electronica." },
+]
