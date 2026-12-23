@@ -5,4 +5,26 @@ spotify = "1TUNPwZWJyhaNZpLZzhOUj"
 begin = "1969"
 origin = "München"
 
-tags = ["de", "60s"]
+tags = ["krautrock", "psychedelic-rock", "progressive-rock", "space-rock", "de", "60s"]
+
+tops = [
+  "Archangel’s Thunderbird",
+  "Kanaan",
+  "Phallus Dei",
+  "Eye-Shaking King",
+  "Surrounded by the Stars",
+  "Wolf City",
+  "Deutsch Nepal",
+  "Soap Shop Rock: Burning Sister",
+  "She Came Through the Chimney",
+  "Dehypnotized Toothpaste",
+]
+
+links = [
+  { to = "can", type = "scene", proximity = 4, note = "Fellow pioneer of late-60s/early-70s German krautrock." },
+  { to = "guru-guru", type = "similar", proximity = 4, note = "Heavy, freaked-out German psychedelic jamming." },
+  { to = "embryo", type = "scene", proximity = 4, note = "Munich krautrock collective of the same era." },
+  { to = "popol-vuh", type = "scene", proximity = 4, note = "Munich contemporaries with shared personnel." },
+  { to = "ash-ra-tempel", type = "similar", proximity = 4, note = "Cosmic, improvised German psych rock." },
+  { to = "hawkwind", type = "similar", proximity = 3, note = "Driving space rock; shared bassist Dave Anderson." },
+]
