@@ -5,4 +5,25 @@ spotify = "4RVnAU35WRWra6OZ3CbbMA"
 begin = "1968"
 origin = "Melbourne"
 
-tags = ["au"]
+tags = ["dance-pop", "synth-pop", "disco", "pop", "au"]
+
+tops = [
+  "Can’t Get You Out of My Head",
+  "Spinning Around",
+  "I Should Be So Lucky",
+  "The Loco-Motion",
+  "Better the Devil You Know",
+  "Confide in Me",
+  "Love at First Sight",
+  "All the Lovers",
+  "Padam Padam",
+  "Where the Wild Roses Grow",
+]
+
+links = [
+  { to = "sophie-ellis-bextor", type = "similar", proximity = 5, note = "Also makes glossy disco-flavoured dance-pop." },
+  { to = "madonna", type = "similar", proximity = 4, note = "A fellow dance-pop icon who keeps reinventing her sound." },
+  { to = "dua-lipa", type = "similar", proximity = 4, note = "Plays in the same modern disco-pop field." },
+  { to = "rick-astley", type = "scene", proximity = 4, note = "A labelmate from the Stock Aitken Waterman hit factory of the late 1980s." },
+  { to = "jason-donovan", type = "scene", proximity = 4, note = "A Neighbours co-star and SAW pop singer; they sang 'Especially for You' together." },
+]
