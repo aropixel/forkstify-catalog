@@ -6,4 +6,21 @@ begin = "1937"
 end = "2018"
 origin = "Rajasthan"
 
-tags = ["in"]
+tags = ["hindustani-classical", "indian-classical", "in"]
+
+tops = [
+  "Ahir-Bhairav",
+  "Nat-Bhairav – Ek Tala",
+  "Piloo – Teen Tala",
+  "Bhoop – Jhap Tala",
+  "Des – Dadra Tala",
+  "Pahadi – Kehrawa Tala",
+  "Raga Bageswari, Jugalbandi",
+]
+
+links = [
+  { to = "shivkumar-sharma", type = "similar", proximity = 5, note = "Santoor player and co-leader of the landmark album Call of the Valley." },
+  { to = "hariprasad-chaurasia", type = "similar", proximity = 5, note = "Bansuri flautist and the third member of Call of the Valley." },
+  { to = "vishwa-mohan-bhatt", type = "influence", proximity = 4, note = "He followed Kabra in bringing slide guitar into Hindustani classical music." },
+  { to = "debashish-bhattacharya", type = "influence", proximity = 3, note = "A later Hindustani slide guitarist who built on Kabra's pioneering work." },
+]

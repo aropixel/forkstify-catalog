@@ -5,4 +5,27 @@ spotify = "26dSoYclwsYLMAKD3tpOr4"
 begin = "1981"
 origin = "McComb"
 
-tags = ["us"]
+tags = ["dance-pop", "teen-pop", "pop", "electropop", "us"]
+
+tops = [
+  "…Baby One More Time",
+  "Toxic",
+  "Oops!…I Did It Again",
+  "Gimme More",
+  "Womanizer",
+  "Circus",
+  "Everytime",
+  "Sometimes",
+  "I’m a Slave 4 U",
+  "Till the World Ends",
+]
+
+links = [
+  { to = "christina-aguilera", type = "similar", proximity = 5, note = "Fellow Mickey Mouse Club alumna and her late-1990s teen-pop rival." },
+  { to = "justin-timberlake", type = "scene", proximity = 4, note = "Came up with her from the Mickey Mouse Club into turn-of-the-millennium pop." },
+  { to = "nsync", type = "scene", proximity = 4, note = "Same Jive Records teen-pop wave, with shared Max Martin-era production." },
+  { to = "madonna", type = "influence", proximity = 4, note = "Her main model for provocative dance-pop; they sang together on Me Against the Music." },
+  { to = "jessica-simpson", type = "similar", proximity = 3, note = "Another late-1990s teen-pop singer." },
+  { to = "mandy-moore", type = "similar", proximity = 3, note = "Teen pop from the same years, built in the same mould." },
+  { to = "lady-gaga", type = "similar", proximity = 3, note = "Electro dance-pop of the late 2000s that follows on from Blackout and Circus." },
+]
