@@ -5,4 +5,25 @@ spotify = "6nVcHLIgY5pE2YCl8ubca1"
 begin = "1993"
 origin = "Las Piedras"
 
-tags = ["pr"]
+tags = ["reggaeton", "trap-latino", "pr"]
+
+tops = [
+  "DÁKITI",
+  "No me conoce (remix)",
+  "Sensual Bebé",
+  "Christian Dior",
+  "Ley seca",
+  "Se supone",
+  "Medusa",
+  "Kobe en LA",
+  "En mi cuarto",
+  "Deséame suerte",
+]
+
+links = [
+  { to = "bad-bunny", type = "similar", proximity = 5, note = "A frequent collaborator (DÁKITI, No me conoce remix) making the same modern Puerto Rican reggaeton." },
+  { to = "myke-towers", type = "similar", proximity = 4, note = "A peer from the same generation of Puerto Rican reggaeton and Latin trap." },
+  { to = "rauw-alejandro", type = "similar", proximity = 4, note = "Melodic modern reggaeton from the same Puerto Rican wave." },
+  { to = "anuel-aa", type = "scene", proximity = 3, note = "A pillar of the Puerto Rican Latin trap scene he came out of." },
+  { to = "eladio-carrion", type = "similar", proximity = 3, note = "Puerto Rican Latin trap and reggaeton from the same era." },
+]
