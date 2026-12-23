@@ -5,4 +5,26 @@ spotify = "2iUVQjheBnvOt8vaBrxXJz"
 begin = "1977"
 origin = "Concord"
 
-tags = ["us"]
+tags = ["indie-folk", "indie-rock", "singer-songwriter", "alternative-folk", "us"]
+
+tops = [
+  "County Line",
+  "Dreams-Come-True-Girl",
+  "You Saved My Life",
+  "Bum Bum Bum",
+  "Opposite House",
+  "Big Wheel",
+  "Sacred Heart",
+  "Lionkiller Got Married",
+  "Prima Donna",
+  "Brighter!",
+]
+
+links = [
+  { to = "bill-callahan", type = "similar", proximity = 4, note = "Dry, literary American songwriting with a wry, mysterious tone." },
+  { to = "bonnie-prince-billy", type = "similar", proximity = 4, note = "Cryptic, timeless folk songcraft from an indie background." },
+  { to = "kurt-vile", type = "similar", proximity = 3, note = "Drifting, guitar-led American indie songwriting." },
+  { to = "steve-gunn", type = "similar", proximity = 3, note = "Indie folk-rock songwriting with long, loose guitar playing." },
+  { to = "destroyer", type = "similar", proximity = 3, note = "A wordy, oblique indie singer-songwriter." },
+  { to = "bob-dylan", type = "influence", proximity = 3, note = "The shape-shifting American songbook McCombs keeps drawing on." },
+]

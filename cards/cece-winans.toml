@@ -5,4 +5,26 @@ spotify = "3qfrrrSO7utFdJkM2tvMRb"
 begin = "1964"
 origin = "Detroit"
 
-tags = ["us"]
+tags = ["contemporary-gospel", "urban-contemporary-gospel", "contemporary-christian", "praise-and-worship", "us"]
+
+tops = [
+  "Alabaster Box",
+  "Believe For It",
+  "Count on Me",
+  "Holy Forever",
+  "Mercy Said No",
+  "Never Lost",
+  "Purified",
+  "Comforter",
+  "He's Always There",
+  "Alone in His Presence",
+]
+
+links = [
+  { to = "yolanda-adams", type = "similar", proximity = 5, note = "Leading female voice of polished contemporary gospel." },
+  { to = "kirk-franklin", type = "scene", proximity = 4, note = "A mainstay of '90s–2000s urban contemporary gospel." },
+  { to = "marvin-sapp", type = "similar", proximity = 4, note = "Soulful contemporary gospel ballads and worship." },
+  { to = "tasha-cobbs-leonard", type = "similar", proximity = 4, note = "Gospel worship leader in the same modern praise-and-worship vein." },
+  { to = "fred-hammond", type = "scene", proximity = 3, note = "Detroit contemporary gospel figure." },
+  { to = "whitney-houston", type = "similar", proximity = 3, note = "Gospel-rooted R&B voice. They sang \"Count on Me\" together." },
+]

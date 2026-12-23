@@ -5,4 +5,25 @@ spotify = "07PdYoE4jVRF6Ut40GgVSP"
 begin = "1996"
 origin = "Santa Catarina"
 
-tags = ["mx", "90s"]
+tags = ["hardcore-hip-hop", "gangsta-rap", "hip-hop", "mx", "90s"]
+
+tops = [
+  "Todas Mueren Por Mí",
+  "Perros",
+  "El Hornazo",
+  "Asesino de Acesinos",
+  "La Pelotona",
+  "Mi chiquita",
+  "Blah, blah, blah...",
+  "Cheka Wey",
+  "Si te vienen a contar",
+  "Volar Volar",
+]
+
+links = [
+  { to = "control-machete", type = "scene", proximity = 4, note = "The other pioneering Monterrey rap crew, a generation earlier." },
+  { to = "psycho-realm", type = "similar", proximity = 4, note = "Hard Spanish-language street rap, and they collaborated with Cartel." },
+  { to = "akwid", type = "similar", proximity = 3, note = "Mexican rap with a street edge from the same era." },
+  { to = "kinto-sol", type = "similar", proximity = 3, note = "Rough, crude Mexican-American gangsta rap." },
+  { to = "millonario", type = "scene", proximity = 3, note = "Monterrey rapper who often worked with Babo." },
+]
