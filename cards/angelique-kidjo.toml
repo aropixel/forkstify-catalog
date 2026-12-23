@@ -5,8 +5,27 @@ spotify = "51qUDJb5AtQX6jIL4VJx6M"
 begin = "1960"
 origin = "Cotonou"
 
-tags = []
+tags = ["worldbeat", "world-fusion", "afro-funk"]
 
 links = [
   { to = "les-amazones-d-afrique", type = "collab" },
+  { to = "youssou-n-dour", type = "similar", proximity = 4, note = "West African superstar of global worldbeat fusion." },
+  { to = "miriam-makeba", type = "influence", proximity = 4, note = "Her role model, whom she honoured on Malaïka and other songs." },
+  { to = "salif-keita", type = "similar", proximity = 4, note = "West African voice blending tradition with Western pop production." },
+  { to = "oumou-sangare", type = "similar", proximity = 3, note = "West African female star singing about women's rights." },
+  { to = "fela-kuti", type = "influence", proximity = 3, note = "Afrobeat roots behind her funk grooves." },
+  { to = "fatoumata-diawara", type = "similar", proximity = 3, note = "Younger West African singer with similar global fusion." },
+]
+
+tops = [
+  "Agolo",
+  "Batonga",
+  "Wombo Lombo",
+  "Malaïka",
+  "Adouma",
+  "Tumba",
+  "Shango",
+  "Pearls",
+  "Afrika",
+  "Once in a Lifetime",
 ]

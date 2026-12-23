@@ -5,4 +5,26 @@ spotify = "6mKqFxGMS5TGDZI3XkT5Rt"
 begin = "1987"
 origin = "St. Louis"
 
-tags = ["us"]
+tags = ["indie-folk", "indie-rock", "singer-songwriter", "chamber-pop", "us"]
+
+tops = [
+  "Shut Up Kiss Me",
+  "Unfucktheworld",
+  "Forgiven/Forgotten",
+  "Hi‐Five",
+  "Windows",
+  "Sister",
+  "All Mirrors",
+  "Intern",
+  "Lark",
+  "Big Time",
+]
+
+links = [
+  { to = "sharon-van-etten", type = "similar", proximity = 5, note = "Intense indie singer-songwriter of the same generation; the two have duetted." },
+  { to = "waxahatchee", type = "similar", proximity = 4, note = "Confessional indie rock with country roots." },
+  { to = "mitski", type = "similar", proximity = 4, note = "Emotionally raw indie songwriting, from lo-fi to grand arrangements." },
+  { to = "weyes-blood", type = "similar", proximity = 4, note = "Retro, orchestral, torch-song-like indie pop." },
+  { to = "cat-power", type = "influence", proximity = 4, note = "Haunting voice and stripped-down indie folk she grew out of." },
+  { to = "bonnie-prince-billy", type = "influence", proximity = 4, note = "Gothic Americana mentor she toured and recorded with." },
+]

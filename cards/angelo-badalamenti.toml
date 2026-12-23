@@ -6,4 +6,24 @@ begin = "1937"
 end = "2022"
 origin = "Brooklyn"
 
-tags = ["us"]
+tags = ["dark-jazz", "cinematic-classical", "dream-pop", "orchestral", "us"]
+
+tops = [
+  "Twin Peaks Theme",
+  "Laura Palmer’s Theme",
+  "Falling",
+  "Mysteries of Love",
+  "Audrey’s Dance",
+  "Dance of the Dream Man",
+  "Theme From Twin Peaks: Fire Walk With Me",
+  "The Pink Room",
+  "Sycamore Trees",
+  "Mulholland Drive",
+]
+
+links = [
+  { to = "henry-mancini", type = "influence", proximity = 3, note = "Moody, jazzy film themes Badalamenti followed on from." },
+  { to = "ennio-morricone", type = "similar", proximity = 3, note = "Highly recognisable, atmospheric film scoring." },
+  { to = "bohren-and-der-club-of-gore", type = "influence", proximity = 4, note = "Their slow dark jazz grew out of the Twin Peaks sound." },
+  { to = "danny-elfman", type = "similar", proximity = 3, note = "Dreamlike, uncanny film scores of the same era." },
+]
