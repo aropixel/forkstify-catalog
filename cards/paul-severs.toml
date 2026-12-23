@@ -6,4 +6,26 @@ begin = "1948"
 end = "2019"
 origin = "Beersel"
 
-tags = ["be"]
+tags = ["schlager", "levenslied", "pop", "be"]
+
+tops = [
+  "Ik ben verliefd op jou",
+  "Geen wonder dat ik ween",
+  "Vaarwel en tot weerziens",
+  "Ik heb rozen voor je mee",
+  "Dansen in de discotheek",
+  "Ieder mens",
+  "Lief",
+  "Zeg ’ns meisje",
+  "Blauwe nacht",
+  "Hey Baby",
+]
+
+links = [
+  { to = "will-tura", type = "scene", proximity = 5, note = "Another great Flemish crooner of the same era who sang romantic Dutch-language songs." },
+  { to = "willy-sommers", type = "scene", proximity = 4, note = "Flemish schlager star who came up at the same time and had a similar sentimental pop repertoire." },
+  { to = "luc-steeno", type = "similar", proximity = 4, note = "Flemish schlager singer with the same romantic, singalong style." },
+  { to = "bart-kaell", type = "similar", proximity = 4, note = "Flemish schlager singer from the same tradition of romantic Dutch-language pop." },
+  { to = "johnny-white", type = "scene", proximity = 3, note = "A peer on the 1960s–70s Flemish light-music scene." },
+  { to = "eddy-wally", type = "scene", proximity = 3, note = "A fellow Flemish schlager singer of the same generation." },
+]
