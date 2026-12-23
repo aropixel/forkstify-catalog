@@ -6,8 +6,25 @@ begin = "1981"
 end = "1991"
 origin = "London"
 
-tags = ["uk", "80s"]
+tags = ["art-rock", "synth-pop", "post-rock", "new-wave", "uk", "80s"]
 
 links = [
   { to = "mark-hollis", type = "member", note = "member (1981–1991)" },
+  { to = "japan", type = "similar", proximity = 4, note = "British art-pop band that also moved from synth-pop to sparse, atmospheric music." },
+  { to = "bark-psychosis", type = "influence", proximity = 4, note = "Built directly on Spirit of Eden and Laughing Stock, and helped define post-rock." },
+  { to = "the-blue-nile", type = "similar", proximity = 4, note = "Slow, spacious, soulful 1980s art-pop with a similar melancholy." },
+  { to = "slint", type = "influence", proximity = 3, note = "Early post-rock band that shared Talk Talk's late-period dynamics and silences." },
+]
+
+tops = [
+  "It’s My Life",
+  "Such a Shame",
+  "Life's What You Make It",
+  "Living in Another World",
+  "Talk Talk",
+  "Today",
+  "I Believe in You",
+  "Ascension Day",
+  "New Grass",
+  "Dum Dum Girl",
 ]
