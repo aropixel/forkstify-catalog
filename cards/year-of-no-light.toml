@@ -5,4 +5,27 @@ spotify = "1jBkXf5NwyxgbUw9fWxAOE"
 begin = "2001"
 origin = "Bordeaux"
 
-tags = ["fr", "2000s"]
+tags = ["post-metal", "atmospheric-sludge-metal", "drone-metal", "post-rock", "fr", "2000s"]
+
+tops = [
+  "Perséphone (Enna)",
+  "Hiérophante",
+  "Abbesse",
+  "Tocsin",
+  "Géhenne",
+  "Stella Rectrix",
+  "Réalgar",
+  "Alètheia",
+  "Les Mains de l'empereur",
+  "Par économie pendant la crise on éteint la lumière au bout du tunnel",
+]
+
+links = [
+  { to = "rosetta", type = "similar", proximity = 4, note = "Atmospheric post-metal; the two bands shared a split." },
+  { to = "cult-of-luna", type = "similar", proximity = 4, note = "Slow, heavy post-metal built on layered, cinematic swells." },
+  { to = "isis", type = "influence", proximity = 4, note = "Isis helped define the post-metal sound the band builds on." },
+  { to = "neurosis", type = "influence", proximity = 4, note = "Neurosis is the founding blueprint for heavy, ritual-like post-metal." },
+  { to = "amenra", type = "similar", proximity = 4, note = "European post-metal with the same crushing, ceremonial weight." },
+  { to = "russian-circles", type = "similar", proximity = 3, note = "Heavy instrumental post-rock and post-metal." },
+  { to = "mars-red-sky", type = "scene", proximity = 3, note = "Bordeaux heavy-rock scene; the two bands shared a split." },
+]
