@@ -5,4 +5,26 @@ spotify = "0cTSCsVx04SSht9V6cpKN0"
 begin = "1939"
 origin = "Chicago"
 
-tags = ["us"]
+tags = ["gospel", "soul", "r-and-b", "americana", "us"]
+
+tops = [
+  "You Are Not Alone",
+  "Have a Little Faith",
+  "Love’s Sweet Sensation",
+  "Melody Cool",
+  "We'll Never Turn Back",
+  "Down in Mississippi",
+  "If All I Was Was Black",
+  "Little Bit",
+  "We Get By",
+  "Wrote a Song for Everyone",
+]
+
+links = [
+  { to = "aretha-franklin", type = "similar", proximity = 4, note = "A fellow giant of church-rooted soul singing." },
+  { to = "mahalia-jackson", type = "influence", proximity = 4, note = "Gospel matriarch and family friend who shaped Mavis's voice." },
+  { to = "bettye-lavette", type = "similar", proximity = 4, note = "Veteran soul singer whose late-career revival took the same roots-leaning path." },
+  { to = "candi-staton", type = "similar", proximity = 3, note = "Southern soul and gospel singer working between the sacred and the secular." },
+  { to = "sharon-jones-and-the-dap-kings", type = "similar", proximity = 3, note = "Soul revival rooted in gospel fervor." },
+  { to = "ben-harper", type = "similar", proximity = 3, note = "Roots and gospel-tinged songwriter who wrote for her and toured with her." },
+]

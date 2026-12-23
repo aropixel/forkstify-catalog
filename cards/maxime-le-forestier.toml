@@ -5,4 +5,26 @@ spotify = "63daU3zd0ubMpG5sgOorgC"
 begin = "1949"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "singer-songwriter", "folk", "fr"]
+
+tops = [
+  "San Francisco",
+  "Né quelque part",
+  "Mon frère",
+  "Comme un arbre",
+  "Ambalaba",
+  "Passer ma route",
+  "Éducation sentimentale",
+  "Les Jours meilleurs",
+  "Fontenay-aux-Roses",
+  "Parachutiste",
+]
+
+links = [
+  { to = "georges-brassens", type = "influence", proximity = 5, note = "His mentor and model; Le Forestier recorded whole albums of his songs." },
+  { to = "graeme-allwright", type = "similar", proximity = 4, note = "French folk singer-songwriter of the same guitar-led 70s folk wave." },
+  { to = "alain-souchon", type = "scene", proximity = 3, note = "Gentle-voiced French songwriter of the same generation." },
+  { to = "yves-simon", type = "scene", proximity = 3, note = "Poetic 70s French singer-songwriter with a folk sensibility." },
+  { to = "francis-cabrel", type = "similar", proximity = 3, note = "Acoustic French chanson with a folk lean." },
+  { to = "hugues-aufray", type = "similar", proximity = 3, note = "French folk chanson with guitar." },
+]

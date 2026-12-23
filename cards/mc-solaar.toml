@@ -5,4 +5,26 @@ spotify = "3nU8TSIICYDbUqRpJISTRE"
 begin = "1969"
 origin = "Dakar"
 
-tags = ["fr"]
+tags = ["hip-hop", "jazz-rap", "conscious-hip-hop", "fr"]
+
+tops = [
+  "Bouge de là",
+  "Caroline",
+  "Nouveau Western",
+  "Obsolète",
+  "Victime de la mode",
+  "La Belle et le Bad Boy",
+  "Solaar pleure",
+  "Qui sème le vent récolte le tempo",
+  "Paradisiaque",
+  "Hasta la vista",
+]
+
+links = [
+  { to = "iam", type = "scene", proximity = 4, note = "The other foundational French rap act of the early 90s." },
+  { to = "oxmo-puccino", type = "similar", proximity = 4, note = "Literary, wordplay-driven French rapper in the same lineage." },
+  { to = "guru", type = "influence", proximity = 4, note = "Jazzmatazz-era jazz rap; they collaborated on several tracks." },
+  { to = "alliance-ethnik", type = "scene", proximity = 3, note = "Laid-back, funky early-90s French rap." },
+  { to = "menelik", type = "scene", proximity = 3, note = "Smooth, radio-friendly French rap of the same era." },
+  { to = "a-tribe-called-quest", type = "influence", proximity = 3, note = "Jazz-sampling rap that shaped his early sound." },
+]
