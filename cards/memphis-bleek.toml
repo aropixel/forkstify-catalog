@@ -5,4 +5,24 @@ spotify = "4jWzNq3sdzSpqn7BnzvIKn"
 begin = "1978"
 origin = "Brooklyn"
 
-tags = ["us"]
+tags = ["east-coast-hip-hop", "hardcore-hip-hop", "gangsta-rap", "us"]
+
+tops = [
+  "Is That Your Chick (The Lost Verses)",
+  "What You Think of That",
+  "Round Here",
+  "Like That",
+  "Infatuated",
+  "Do My…",
+  "My Mind Right (remix)",
+  "Murda 4 Life",
+  "Everything Is a Go",
+  "Dear Summer",
+]
+
+links = [
+  { to = "beanie-sigel", type = "scene", proximity = 4, note = "A fellow Roc-A-Fella rapper of the early 2000s." },
+  { to = "freeway", type = "scene", proximity = 4, note = "Roc-A-Fella labelmate with the same gritty street rap." },
+  { to = "young-gunz", type = "scene", proximity = 3, note = "Roc-A-Fella street-rap duo from the same era." },
+  { to = "cam-ron", type = "scene", proximity = 3, note = "New York street rap; Dipset was briefly under the Roc-A-Fella banner." },
+]

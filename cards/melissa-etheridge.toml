@@ -5,4 +5,27 @@ spotify = "01Ppu7N8uYJI8SAONo2YZA"
 begin = "1961"
 origin = "Leavenworth"
 
-tags = ["us"]
+tags = ["heartland-rock", "rock", "singer-songwriter", "pop-rock", "us"]
+
+tops = [
+  "Come to My Window",
+  "I'm the Only One",
+  "Bring Me Some Water",
+  "Like the Way I Do",
+  "I Want to Come Over",
+  "If I Wanted To",
+  "Ain’t It Heavy",
+  "Similar Features",
+  "Angels Would Fall",
+  "Nowhere to Go",
+]
+
+links = [
+  { to = "bruce-springsteen", type = "influence", proximity = 4, note = "Her raspy, anthemic heartland rock draws directly on Springsteen." },
+  { to = "bonnie-raitt", type = "similar", proximity = 4, note = "A bluesy American rock singer-songwriter with a guitar and a big voice." },
+  { to = "sheryl-crow", type = "similar", proximity = 4, note = "1990s American roots-rock singer-songwriter with radio hits." },
+  { to = "janis-joplin", type = "influence", proximity = 4, note = "Her raw, bluesy vocal style comes from Joplin." },
+  { to = "pat-benatar", type = "similar", proximity = 3, note = "A powerful female voice fronting mainstream American rock." },
+  { to = "john-mellencamp", type = "similar", proximity = 3, note = "Fellow Midwestern heartland rocker." },
+  { to = "indigo-girls", type = "similar", proximity = 3, note = "Openly gay women making passionate acoustic-based rock in the same era." },
+]

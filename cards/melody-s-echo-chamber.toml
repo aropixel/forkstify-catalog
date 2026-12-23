@@ -4,4 +4,26 @@ mbid = "a1bcf3fd-dcf9-4437-b4f4-d8a6ab837396"
 spotify = "1S0vL284jxZYKtZQ2jsQ2X"
 begin = "2012"
 
-tags = ["fr", "2010s"]
+tags = ["dream-pop", "neo-psychedelia", "psychedelic-pop", "indie-pop", "fr", "2010s"]
+
+tops = [
+  "I Follow You",
+  "Crystallized",
+  "Some Time Alone, Alone",
+  "Desert Horse",
+  "Breathe In, Breathe Out",
+  "Endless Shore",
+  "Bisou Magique",
+  "Cross My Heart",
+  "Quand vas tu rentrer?",
+  "Pêcheuse de lune",
+]
+
+links = [
+  { to = "tame-impala", type = "similar", proximity = 5, note = "Kevin Parker produced her debut, and the two share the same phased, fuzzy psych-pop sound." },
+  { to = "stereolab", type = "influence", proximity = 4, note = "Retro-futurist French-accented pop with motorik grooves." },
+  { to = "broadcast", type = "similar", proximity = 4, note = "Dreamy, psychedelic female-voiced pop with a vintage feel." },
+  { to = "pond", type = "similar", proximity = 4, note = "Comes from the same Perth psych-pop circle as Tame Impala." },
+  { to = "dungen", type = "similar", proximity = 4, note = "Swedish psych rock; members played on and co-produced Bon voyage." },
+  { to = "beach-house", type = "similar", proximity = 3, note = "Hazy, reverb-soaked dream pop." },
+]

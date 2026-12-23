@@ -6,4 +6,26 @@ begin = "1979"
 end = "1985"
 origin = "Melbourne"
 
-tags = ["au", "70s"]
+tags = ["new-wave", "pop-rock", "reggae-pop", "au", "70s"]
+
+tops = [
+  "Down Under",
+  "Who Can It Be Now?",
+  "Overkill",
+  "It's A Mistake",
+  "Dr. Heckyll & Mr. Jive",
+  "Be Good Johnny",
+  "Everything I Need",
+  "Touching the Untouchables",
+  "Underground",
+  "Catch a Star",
+]
+
+links = [
+  { to = "the-police", type = "similar", proximity = 5, note = "Reggae-tinged new wave with a reedy lead voice; they were constantly compared." },
+  { to = "split-enz", type = "scene", proximity = 4, note = "Quirky new-wave pop from the same Australasian scene." },
+  { to = "icehouse", type = "scene", proximity = 3, note = "Australian new wave hitmakers of the early 1980s." },
+  { to = "inxs", type = "scene", proximity = 3, note = "Australian rock that broke internationally at the same time." },
+  { to = "midnight-oil", type = "scene", proximity = 3, note = "Fellow early-80s Australian rock exports." },
+  { to = "mental-as-anything", type = "scene", proximity = 3, note = "Witty Australian new-wave pop of the same era." },
+]
