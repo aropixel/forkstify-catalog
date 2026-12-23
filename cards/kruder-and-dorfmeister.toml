@@ -5,4 +5,25 @@ spotify = "39ywlwtGw8RTGobakgb11L"
 begin = "1993"
 origin = "Wien"
 
-tags = ["at", "90s"]
+tags = ["downtempo", "trip-hop", "dub", "acid-jazz", "at", "90s"]
+
+tops = [
+  "High Noon",
+  "Deep Shit, Parts 1 & 2",
+  "Original Bedroom Rockers",
+  "Definition",
+  "Johnson",
+  "Black Baby",
+  "Sleazy Rider",
+  "Shakatakadoodub",
+  "Swallowed the Moon",
+]
+
+links = [
+  { to = "thievery-corporation", type = "similar", proximity = 5, note = "Washington's equivalent of the Vienna sound: dubby, lounge-y, sample-based downtempo." },
+  { to = "nightmares-on-wax", type = "similar", proximity = 4, note = "Warm, jazzy, laid-back downtempo of the same era." },
+  { to = "waldeck", type = "scene", proximity = 4, note = "Part of the same Vienna downtempo scene of the late 1990s." },
+  { to = "rodney-hunter", type = "scene", proximity = 3, note = "A Viennese producer from the G-Stone circle who made jazzy downtempo." },
+  { to = "massive-attack", type = "influence", proximity = 3, note = "Bristol trip hop shaped the slow, bass-heavy K&D aesthetic." },
+  { to = "bonobo", type = "similar", proximity = 3, note = "Later downtempo that grew from the same chilled breakbeat template." },
+]

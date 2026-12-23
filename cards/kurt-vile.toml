@@ -5,8 +5,27 @@ spotify = "5gspAQIAH8nJUrMYgXjCJ2"
 begin = "1980"
 origin = "Lansdowne"
 
-tags = ["us"]
+tags = ["indie-rock", "lo-fi", "singer-songwriter", "psychedelic-folk", "us"]
 
 links = [
   { to = "the-war-on-drugs", type = "member", note = "member (2005–2009)" },
+  { to = "courtney-barnett", type = "similar", proximity = 4, note = "Laid-back, wry guitar songwriting; the two made the joint album Lotta Sea Lice." },
+  { to = "j-mascis", type = "similar", proximity = 4, note = "Hazy, drawling guitar rock; a friend and collaborator." },
+  { to = "steve-gunn", type = "similar", proximity = 4, note = "Fingerpicked, drifting guitar songs; a former member of the Violators." },
+  { to = "neil-young", type = "influence", proximity = 4, note = "Neil Young's ragged guitar-and-voice songwriting is a key model for Vile." },
+  { to = "tom-petty", type = "influence", proximity = 3, note = "Classic American heartland songcraft Vile openly honours." },
+  { to = "bruce-springsteen", type = "influence", proximity = 3, note = "Vile covered 'Downbound Train' and draws on Springsteen's heartland rock." },
+]
+
+tops = [
+  "Pretty Pimpin",
+  "Wakin on a Pretty Day",
+  "Baby’s Arms",
+  "Jesus Fever",
+  "Freak Train",
+  "KV Crimes",
+  "Never Run Away",
+  "Loading Zones",
+  "Bassackwards",
+  "Goldtone",
 ]
