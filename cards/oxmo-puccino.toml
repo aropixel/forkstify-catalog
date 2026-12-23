@@ -5,4 +5,26 @@ spotify = "44bvfFf9VeGwVjK0QDqQ7O"
 begin = "1974"
 origin = "Ségou"
 
-tags = ["fr"]
+tags = ["hip-hop", "conscious-hip-hop", "jazz-rap", "chanson-francaise", "fr"]
+
+tops = [
+  "Mama Lova",
+  "L’Enfant seul",
+  "Le jour où tu partiras",
+  "Ghettos du monde",
+  "Avoir des potes",
+  "On danse pas",
+  "Black Desperado",
+  "Toucher l’horizon",
+  "J'ai mal au mic",
+  "Pam-Pa-Nam",
+]
+
+links = [
+  { to = "mc-solaar", type = "similar", proximity = 4, note = "Poetic, wordplay-driven French rap that also crosses into chanson." },
+  { to = "iam", type = "scene", proximity = 4, note = "Pillars of the classic late-90s French rap era." },
+  { to = "booba", type = "scene", proximity = 3, note = "Came up alongside him in the Parisian Time Bomb collective." },
+  { to = "kery-james", type = "similar", proximity = 4, note = "Introspective, socially conscious French rap with literary lyrics." },
+  { to = "abd-al-malik", type = "similar", proximity = 4, note = "Rap that blends spoken word, jazz and chanson." },
+  { to = "arsenik", type = "scene", proximity = 3, note = "Classic late-90s Paris rap scene, including the dark storytelling of that era." },
+]
