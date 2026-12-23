@@ -6,8 +6,25 @@ begin = "1955"
 end = "2019"
 origin = "Tottenham"
 
-tags = ["uk"]
+tags = ["post-rock", "chamber-folk", "art-rock", "avant-folk", "uk"]
 
 links = [
   { to = "talk-talk", type = "member", note = "member (1981–1991)" },
+  { to = "bark-psychosis", type = "similar", proximity = 4, note = "Hushed, spacious post-rock built on the template of late Talk Talk." },
+  { to = "david-sylvian", type = "similar", proximity = 4, note = "Another 80s art-pop singer who went into sparse, improvised, jazz-tinged ambient song." },
+  { to = "o-rang", type = "similar", proximity = 3, note = "Experimental project of his Talk Talk bandmates, from the same exploratory world." },
+  { to = "robert-wyatt", type = "similar", proximity = 3, note = "Fragile, intimate English avant-song with jazz textures." },
+  { to = "scott-walker", type = "similar", proximity = 3, note = "A pop singer who turned to austere, radical late work." },
+  { to = "miles-davis", type = "influence", proximity = 3, note = "Modal records like In a Silent Way and Sketches of Spain shaped his minimal, spacious arrangements." },
+]
+
+tops = [
+  "The Colour of Spring",
+  "A Life (1895 – 1915)",
+  "Westward Bound",
+  "The Daily Planet",
+  "Inside Looking Out",
+  "The Gift",
+  "A New Jerusalem",
+  "Watershed",
 ]
