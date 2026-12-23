@@ -6,4 +6,25 @@ begin = "1945"
 end = "2020"
 origin = "Juvisy-sur-Orge"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "ye-ye", "art-pop", "fr"]
+
+tops = [
+  "Aline",
+  "Les Mots bleus",
+  "Les Marionnettes",
+  "Succès fou",
+  "Les Paradis perdus",
+  "La Dolce Vita",
+  "Le Beau Bizarre",
+  "Señorita",
+  "J'ai entendu la mer",
+  "Main dans la main",
+]
+
+links = [
+  { to = "alain-bashung", type = "similar", proximity = 4, note = "A fellow maverick of French chanson who moved toward dark, sophisticated rock." },
+  { to = "michel-polnareff", type = "scene", proximity = 4, note = "Both were 1960s and 70s French pop stars with ornate, romantic melodies." },
+  { to = "alain-chamfort", type = "similar", proximity = 3, note = "Elegant, melancholy French pop crooning." },
+  { to = "jacques-dutronc", type = "scene", proximity = 3, note = "Came out of the same mid-60s yé-yé generation." },
+  { to = "christine-and-the-queens", type = "influence", proximity = 3, note = "Cites him as a model and reworked 'Les Paradis perdus'." },
+]
