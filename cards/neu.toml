@@ -6,4 +6,25 @@ begin = "1971"
 end = "1975"
 origin = "Düsseldorf"
 
-tags = ["de", "70s"]
+tags = ["krautrock", "experimental-rock", "proto-punk", "ambient", "de", "70s"]
+
+tops = [
+  "Hallogallo",
+  "Für immer (forever)",
+  "Negativland",
+  "Isi",
+  "Hero",
+  "After Eight",
+  "Seeland",
+  "Super",
+  "Weissensee",
+  "Leb’ wohl",
+]
+
+links = [
+  { to = "cluster", type = "similar", proximity = 4, note = "Minimal, hypnotic krautrock of the same era, and Michael Rother's partners in Harmonia." },
+  { to = "can", type = "scene", proximity = 4, note = "A pillar of early-70s German krautrock built on repetitive grooves." },
+  { to = "stereolab", type = "influence", proximity = 4, note = "Built much of their sound on Neu!'s motorik beat." },
+  { to = "faust", type = "scene", proximity = 3, note = "Experimental German rock from the same period." },
+  { to = "david-bowie", type = "influence", proximity = 3, note = "Cited Neu! as an influence on his Berlin-era records." },
+]

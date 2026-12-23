@@ -6,4 +6,25 @@ begin = "1982"
 end = "1993"
 origin = "Rennes"
 
-tags = ["fr", "80s"]
+tags = ["pop-rock", "new-wave", "synth-pop", "rock", "fr", "80s"]
+
+tops = [
+  "J'ai vu",
+  "L'Amour à la plage",
+  "Tchiki boum",
+  "Pendant que les champs brûlent",
+  "Quand la ville dort",
+  "Soleil d'hiver",
+  "Assez !",
+  "Je dois m'en aller",
+  "Flammes de l'enfer",
+  "La vie est peut‐être belle",
+]
+
+links = [
+  { to = "les-rita-mitsouko", type = "similar", proximity = 4, note = "A French mixed-gender duo with a similarly bold 80s pop-rock style." },
+  { to = "etienne-daho", type = "scene", proximity = 4, note = "Leading figure of the same 1980s Rennes pop scene." },
+  { to = "indochine", type = "scene", proximity = 3, note = "French 80s new wave and pop rock hitmakers." },
+  { to = "elli-et-jacno", type = "similar", proximity = 3, note = "French synth-pop duo with a female singer and a male multi-instrumentalist." },
+  { to = "marquis-de-sade", type = "scene", proximity = 3, note = "Key band of the Rennes rock scene that shaped the local sound." },
+]
