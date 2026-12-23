@@ -5,4 +5,26 @@ spotify = "1BTmMBPzv3zEO3f6ilFoct"
 begin = "1994"
 origin = "Marseille"
 
-tags = ["fr", "90s"]
+tags = ["hardcore-hip-hop", "hip-hop", "conscious-hip-hop", "fr", "90s"]
+
+tops = [
+  "Bad Boys de Marseille",
+  "La Furie et la Foi",
+  "Sans rémission",
+  "Art de rue",
+  "Mystère et suspense",
+  "Cherche pas à comprendre",
+  "Haute tension",
+  "Dans la légende",
+  "Les Ennemis (El Aâdyene)",
+  "Aux absents",
+]
+
+links = [
+  { to = "iam", type = "scene", proximity = 5, note = "Marseille rap elders who launched FF." },
+  { to = "psy-4-de-la-rime", type = "scene", proximity = 4, note = "Next-generation Marseille rap crew." },
+  { to = "113", type = "similar", proximity = 4, note = "Late-90s French street rap from the projects." },
+  { to = "lunatic", type = "similar", proximity = 3, note = "Raw, dark late-90s French hardcore rap." },
+  { to = "ideal-j", type = "similar", proximity = 3, note = "Hardcore French rap of the same golden era." },
+  { to = "sniper", type = "similar", proximity = 3, note = "Socially engaged French group rap of the 2000s." },
+]

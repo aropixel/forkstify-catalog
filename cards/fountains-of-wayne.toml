@@ -6,4 +6,27 @@ begin = "1996"
 end = "2013"
 origin = "New York"
 
-tags = ["us", "90s"]
+tags = ["power-pop", "alternative-rock", "pop-rock", "us", "90s"]
+
+tops = [
+  "Stacy's Mom",
+  "Radiation Vibe",
+  "Hackensack",
+  "Denise",
+  "Red Dragon Tattoo",
+  "Sink to the Bottom",
+  "Mexican Wine",
+  "Someone to Love",
+  "Utopia Parkway",
+  "Valley Winter Song",
+]
+
+links = [
+  { to = "weezer", type = "similar", proximity = 4, note = "Hook-heavy, guitar-driven 90s power pop." },
+  { to = "teenage-fanclub", type = "similar", proximity = 4, note = "Melodic, harmony-rich guitar pop." },
+  { to = "matthew-sweet", type = "similar", proximity = 4, note = "90s American power pop craftsmanship." },
+  { to = "the-posies", type = "similar", proximity = 4, note = "Beatlesque 90s power pop." },
+  { to = "jellyfish", type = "similar", proximity = 4, note = "Ornate, witty power pop." },
+  { to = "the-cars", type = "influence", proximity = 4, note = "Stacy's Mom openly echoes their new-wave pop." },
+  { to = "cheap-trick", type = "influence", proximity = 3, note = "Classic power pop template." },
+]

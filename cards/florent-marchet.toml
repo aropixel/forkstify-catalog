@@ -5,4 +5,26 @@ spotify = "7mtYUdtyZpEfyFX1pRkYvG"
 begin = "1975"
 origin = "Bourges"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "chamber-pop", "art-pop", "fr"]
+
+tops = [
+  "Levallois",
+  "Rio Baril",
+  "Courchevel",
+  "Benjamin",
+  "Notre jeunesse",
+  "Tous pareils",
+  "Le Terrain de sport",
+  "France 3",
+  "Narbonne plage",
+  "Bambi Galaxy",
+]
+
+links = [
+  { to = "dominique-a", type = "similar", proximity = 4, note = "French art-chanson with literary, melancholic songwriting." },
+  { to = "albin-de-la-simone", type = "scene", proximity = 4, note = "Same 2000s nouvelle chanson scene, refined arrangements and wry lyrics." },
+  { to = "bertrand-belin", type = "scene", proximity = 4, note = "Peer of the French literary chanson generation." },
+  { to = "arnaud-fleurent-didier", type = "similar", proximity = 4, note = "Orchestral French pop chronicling middle-class France." },
+  { to = "vincent-delerm", type = "scene", proximity = 3, note = "Nouvelle chanson peer with observational, ironic lyrics." },
+  { to = "benjamin-biolay", type = "similar", proximity = 3, note = "Orchestrated, melancholic French pop." },
+]
