@@ -5,4 +5,26 @@ spotify = "78OKNrjc3BvniYTqvpOp6P"
 begin = "1989"
 origin = "Phoenix"
 
-tags = ["us"]
+tags = ["dark-wave", "art-pop", "gothic", "industrial", "us"]
+
+tops = [
+  "Night",
+  "Vessel",
+  "Sea Talk",
+  "Seekir",
+  "I Can’t Stand",
+  "Hikikomori",
+  "Run Me Out",
+  "Dangerous Days",
+  "Exhumed",
+  "Lost",
+]
+
+links = [
+  { to = "chelsea-wolfe", type = "similar", proximity = 5, note = "Same generation of dark, gothic art-pop singers with big, haunting vocals." },
+  { to = "austra", type = "similar", proximity = 4, note = "Operatic vocals over dark electronic synth-pop from the same early-2010s wave." },
+  { to = "fever-ray", type = "similar", proximity = 4, note = "Brooding, ritualistic electronic pop with a dark atmosphere." },
+  { to = "lingua-ignota", type = "similar", proximity = 4, note = "Classically trained voice turned toward heavy, industrial, cathartic music." },
+  { to = "siouxsie-and-the-banshees", type = "influence", proximity = 4, note = "Post-punk gothic forebears of her dark wave sound." },
+  { to = "diamanda-galas", type = "influence", proximity = 4, note = "Operatic avant-garde vocals that shaped her intense delivery." },
+]
