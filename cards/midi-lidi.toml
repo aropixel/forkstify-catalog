@@ -4,4 +4,8 @@ mbid = "79212d52-10fe-46e5-992f-2156a51f51ff"
 spotify = "3VhIkkxDekiXF9OuVhWRdD"
 begin = "2006"
 
-tags = ["cz", "2000s"]
+tags = ["electropop", "synth-pop", "indietronica", "cz", "2000s"]
+
+links = [
+  { to = "tata-bojs", type = "scene", proximity = 3, note = "Prague band mixing indie pop and electronics, from the same Czech scene." },
+]

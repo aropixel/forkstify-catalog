@@ -5,4 +5,26 @@ spotify = "7aKldvGENbL4bj8TCWHuhT"
 begin = "1944"
 origin = "Nérac"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "baroque-pop", "pop-rock", "pop", "fr"]
+
+tops = [
+  "La Poupée qui fait non",
+  "Love Me, Please Love Me",
+  "Âme câline",
+  "Le Bal des Laze",
+  "Tous les bateaux, tous les oiseaux",
+  "On ira tous au paradis",
+  "Holidays",
+  "Lettre à France",
+  "Qui a tué grand’ maman ?",
+  "Goodbye Marylou",
+]
+
+links = [
+  { to = "william-sheller", type = "similar", proximity = 4, note = "Classically trained French songwriter writing baroque, orchestral pop." },
+  { to = "christophe", type = "scene", proximity = 4, note = "Romantic, offbeat French pop star who emerged in the same mid-60s wave." },
+  { to = "jacques-dutronc", type = "scene", proximity = 4, note = "Leading figure of the mid-60s French pop and beat scene." },
+  { to = "michel-berger", type = "similar", proximity = 3, note = "Piano-based, melodically ambitious French pop." },
+  { to = "serge-gainsbourg", type = "scene", proximity = 3, note = "Studio-minded French pop innovator from the same era." },
+  { to = "daniel-balavoine", type = "influence", proximity = 3, note = "His high-voiced, rock-leaning French pop owes a debt to Polnareff." },
+]
