@@ -5,4 +5,23 @@ spotify = "5hREZP0zTQbTLkZ2M8RS4v"
 begin = "2014"
 origin = "Meaux"
 
-tags = ["fr", "2010s"]
+tags = ["cloud-rap", "trap", "hip-hop", "fr", "2010s"]
+
+tops = [
+  "Ciroc",
+  "Drôle de mentalité",
+  "Pour la moula",
+  "Spleen",
+  "Million",
+  "J'fais mes affaires",
+  "Carré d'as",
+  "Féfé Lambo",
+  "Mailler",
+  "Block 16",
+]
+
+links = [
+  { to = "pnl", type = "similar", proximity = 4, note = "Duo of rapper brothers from the Paris suburbs making melancholic, Auto-Tuned street rap." },
+  { to = "ninho", type = "scene", proximity = 3, note = "Melodic street rap from the same Île-de-France generation." },
+  { to = "sch", type = "similar", proximity = 3, note = "Dark, melodic French street trap." },
+]

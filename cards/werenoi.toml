@@ -6,4 +6,24 @@ begin = "1994"
 end = "2025"
 origin = "Melun"
 
-tags = ["fr"]
+tags = ["trap", "hip-hop", "drill", "fr"]
+
+tops = [
+  "Chemin d'or",
+  "Laboratoire",
+  "Solitaire",
+  "Pyramide",
+  "Location",
+  "3 singes",
+  "Piano",
+  "Diamant Noir",
+  "All eyes on me",
+  "Selfie",
+]
+
+links = [
+  { to = "ninho", type = "similar", proximity = 4, note = "Steady, melodic street trap from the Paris region that sells in huge numbers." },
+  { to = "sdm", type = "similar", proximity = 4, note = "Plain-spoken, cold street rap from the Île-de-France suburbs." },
+  { to = "gazo", type = "scene", proximity = 3, note = "French drill and trap star of the same years." },
+  { to = "leto", type = "similar", proximity = 3, note = "Paris street trap with a similar dark, efficient style." },
+]
