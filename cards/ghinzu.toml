@@ -5,4 +5,25 @@ spotify = "5Wgfp4AXTUcniRynos3K4Q"
 begin = "1999"
 origin = "Brussels"
 
-tags = ["be", "90s"]
+tags = ["alternative-rock", "art-rock", "indie-rock", "glam-rock", "be", "90s"]
+
+tops = [
+  "Do You Read Me?",
+  "Cold Love",
+  "Blow",
+  "Mine",
+  "Mirror Mirror",
+  "The Dragster‐Wave",
+  "’til You Faint",
+  "High Voltage Queen (The Reign Of)",
+  "Take It Easy",
+  "Cockpit Inferno",
+]
+
+links = [
+  { to = "deus", type = "scene", proximity = 4, note = "Belgian art-rock leaders whose eclectic, theatrical approach Ghinzu shares." },
+  { to = "millionaire", type = "similar", proximity = 4, note = "Belgian band with the same heavy, glammy, riff-driven rock." },
+  { to = "girls-in-hawaii", type = "scene", proximity = 3, note = "Came up in the same French-speaking Belgian indie rock scene of the 2000s." },
+  { to = "queens-of-the-stone-age", type = "similar", proximity = 3, note = "Similar mix of sleazy, hypnotic riffs and swagger." },
+  { to = "muse", type = "similar", proximity = 3, note = "Shares the bombastic, piano-led, dramatic rock style." },
+]
