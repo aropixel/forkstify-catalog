@@ -5,4 +5,26 @@ spotify = "2DlGxzQSjYe5N6G9nkYghR"
 begin = "1969"
 origin = "The Bronx"
 
-tags = ["us"]
+tags = ["dance-pop", "latin-pop", "contemporary-r-and-b", "pop", "us"]
+
+tops = [
+  "On the Floor",
+  "Jenny From the Block",
+  "Love Don't Cost a Thing",
+  "Let’s Get Loud",
+  "Get Right",
+  "I’m Real",
+  "Play",
+  "Ain’t It Funny",
+  "All I Have",
+  "Dance Again",
+]
+
+links = [
+  { to = "shakira", type = "similar", proximity = 4, note = "Latin-pop crossover superstar with a bilingual dance-pop catalogue." },
+  { to = "mariah-carey", type = "similar", proximity = 4, note = "Pop/R&B diva who also used hip hop remixes." },
+  { to = "thalia", type = "similar", proximity = 3, note = "Latin pop star moving between English and Spanish." },
+  { to = "pitbull", type = "similar", proximity = 3, note = "Frequent collaborator in Latin-flavoured club pop." },
+  { to = "beyonce", type = "similar", proximity = 3, note = "2000s R&B-pop diva of the same era." },
+  { to = "ricky-martin", type = "scene", proximity = 3, note = "Part of the 1999 Latin-pop crossover boom with her." },
+]

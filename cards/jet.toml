@@ -5,4 +5,26 @@ spotify = "5ypxebeHEIXjMtJb17uJlI"
 begin = "2001"
 origin = "Melbourne"
 
-tags = ["au", "2000s"]
+tags = ["garage-rock-revival", "hard-rock", "rock-and-roll", "indie-rock", "au", "2000s"]
+
+tops = [
+  "Are You Gonna Be My Girl",
+  "Look What You’ve Done",
+  "Cold Hard Bitch",
+  "Rollover D.J.",
+  "Put Your Money Where Your Mouth Is",
+  "Shine On",
+  "She's a Genius",
+  "Get Me Outta Here",
+  "Rip It Up",
+  "Get What You Need",
+]
+
+links = [
+  { to = "the-vines", type = "scene", proximity = 4, note = "Australian bands that broke out together in the early-2000s garage rock revival." },
+  { to = "wolfmother", type = "scene", proximity = 4, note = "Australian retro hard rock of the same decade." },
+  { to = "the-datsuns", type = "similar", proximity = 4, note = "Antipodean retro garage/hard rock of the same moment." },
+  { to = "the-hives", type = "similar", proximity = 4, note = "High-energy garage rock revival." },
+  { to = "ac-dc", type = "influence", proximity = 4, note = "Big riffs and boogie rock straight out of the Aussie hard rock tradition." },
+  { to = "the-strokes", type = "scene", proximity = 3, note = "Leading band of the early-2000s rock revival." },
+]
