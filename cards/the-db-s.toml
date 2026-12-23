@@ -5,4 +5,25 @@ spotify = "1CYmYyxlWBVY80Kvq5lTDg"
 begin = "1978"
 origin = "New York"
 
-tags = ["us", "70s"]
+tags = ["power-pop", "jangle-pop", "new-wave", "us", "70s"]
+
+tops = [
+  "Black and White",
+  "Amplifier",
+  "Big Brown Eyes",
+  "Neverland",
+  "Judy",
+  "Love Is for Lovers",
+  "Living a Lie",
+  "Ask for Jill",
+  "Dynamite",
+  "I Lie",
+]
+
+links = [
+  { to = "big-star", type = "influence", proximity = 5, note = "Southern power pop that shaped the dB's songwriting." },
+  { to = "let-s-active", type = "scene", proximity = 4, note = "North Carolina jangle pop from Mitch Easter, who played with Stamey before the dB's." },
+  { to = "r-e-m", type = "scene", proximity = 4, note = "Early-80s Southern jangle pop circle; Peter Holsapple later toured with R.E.M." },
+  { to = "the-bongos", type = "scene", proximity = 4, note = "Jangly power pop from the same Hoboken/New York scene." },
+  { to = "marshall-crenshaw", type = "similar", proximity = 3, note = "Classic early-80s American power pop." },
+]
