@@ -5,4 +5,25 @@ spotify = "2NqgE99Ll5vOTvmbN7O2R6"
 begin = "2009"
 origin = "Sydney"
 
-tags = ["au", "2000s"]
+tags = ["indie-folk", "folk-rock", "indie-rock", "au", "2000s"]
+
+tops = [
+  "Feeding Line",
+  "Southern Sun",
+  "Harlequin Dream",
+  "Part Time Believer",
+  "Walk The Wire",
+  "Limit of Love",
+  "Golden Jubilee",
+  "Big Man",
+  "Hold Your Nerve",
+  "Three Headed Woman",
+]
+
+links = [
+  { to = "the-paper-kites", type = "scene", proximity = 4, note = "Australian indie folk from the same period with a similarly gentle, harmony-led sound." },
+  { to = "angus-and-julia-stone", type = "scene", proximity = 4, note = "Australian folk-pop from the same era and Sydney scene." },
+  { to = "mumford-and-sons", type = "similar", proximity = 4, note = "Stomping, harmony-rich folk rock; Boy & Bear supported them early on." },
+  { to = "fleet-foxes", type = "similar", proximity = 4, note = "Lush vocal harmonies and pastoral indie folk." },
+  { to = "bear-s-den", type = "similar", proximity = 3, note = "Melancholy indie folk rock with a similar warm sound." },
+]

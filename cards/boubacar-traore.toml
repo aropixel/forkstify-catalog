@@ -5,4 +5,24 @@ spotify = "63Bilw49Uv4s2wnovytDVU"
 begin = "1942"
 origin = "Kayes"
 
-tags = ["ml"]
+tags = ["african-blues", "desert-blues", "ml"]
+
+tops = [
+  "Mali Twist",
+  "Kar Kar madison",
+  "Kayes-Ba",
+  "Mariama",
+  "Je chanterai pour toi",
+  "Duna ma yelema",
+  "Sa Golo",
+  "Adieu Pierrette",
+  "Kanou",
+  "Les enfants de Pierrette",
+]
+
+links = [
+  { to = "ali-farka-toure", type = "similar", proximity = 4, note = "The other great Malian blues guitarist, with the same spare acoustic sound." },
+  { to = "afel-bocoum", type = "similar", proximity = 3, note = "Malian acoustic guitar blues in a similar style." },
+  { to = "lobi-traore", type = "scene", proximity = 3, note = "Malian guitarist known for Bamako blues." },
+  { to = "habib-koite", type = "scene", proximity = 3, note = "Malian guitarist-singer from the Kayes region, playing a related acoustic style." },
+]

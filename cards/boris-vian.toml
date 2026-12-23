@@ -6,4 +6,27 @@ begin = "1920"
 end = "1959"
 origin = "Ville-d'Avray"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "chanson-a-texte", "cabaret", "jazz", "fr"]
+
+tops = [
+  "Le Déserteur",
+  "J'suis snob",
+  "La Java des bombes atomiques",
+  "Complainte du progrès",
+  "Fais-moi mal Johnny",
+  "On n'est pas là pour se faire engueuler",
+  "Je bois",
+  "Les joyeux bouchers",
+  "Le petit commerce",
+  "Je voudrais pas crever",
+]
+
+links = [
+  { to = "henri-salvador", type = "scene", proximity = 5, note = "Close collaborator; together they wrote the first French rock'n'roll parodies." },
+  { to = "serge-gainsbourg", type = "influence", proximity = 4, note = "Gainsbourg said seeing Vian on stage made him start writing chansons." },
+  { to = "mouloudji", type = "scene", proximity = 4, note = "Saint-Germain-des-Prés singer who made “Le Déserteur” famous and recorded an album of Vian songs." },
+  { to = "magali-noel", type = "scene", proximity = 4, note = "Sang Vian's rock parodies, including “Fais-moi mal Johnny”." },
+  { to = "juliette-greco", type = "scene", proximity = 4, note = "Muse of the same postwar Saint-Germain-des-Prés cellar and cabaret scene." },
+  { to = "georges-brassens", type = "similar", proximity = 3, note = "Satirical, anti-establishment chanson à texte from the same era." },
+  { to = "serge-reggiani", type = "scene", proximity = 3, note = "Leading interpreter who recorded a whole album of Vian songs." },
+]
