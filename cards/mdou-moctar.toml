@@ -5,4 +5,26 @@ spotify = "48dgx7iGqLQ3E5KO3pzd94"
 begin = "1986"
 origin = "Agadez"
 
-tags = ["ne"]
+tags = ["desert-blues", "psychedelic-rock", "ne"]
+
+tops = [
+  "Afrique Victime",
+  "Chismiten",
+  "Tahoultine",
+  "Anar",
+  "Ibitlan",
+  "Funeral for Justice",
+  "Imouhar",
+  "Takoba",
+  "Tala Tannam",
+  "Asdikte Akal",
+]
+
+links = [
+  { to = "bombino", type = "similar", proximity = 5, note = "Fellow guitarist from Agadez playing electric Tuareg rock." },
+  { to = "tinariwen", type = "similar", proximity = 5, note = "The founding band of Tuareg guitar music (assouf)." },
+  { to = "abdallah-oumbadougou", type = "influence", proximity = 4, note = "Pioneer of Tuareg guitar in Agadez who shaped Mdou's generation." },
+  { to = "etran-de-l-air", type = "scene", proximity = 4, note = "Agadez wedding-guitar band from the same scene." },
+  { to = "les-filles-de-illighadad", type = "scene", proximity = 4, note = "Nigerien Tuareg guitar group, also released on Sahel Sounds." },
+  { to = "group-doueh", type = "similar", proximity = 3, note = "Raw, psychedelic Saharan electric guitar." },
+]

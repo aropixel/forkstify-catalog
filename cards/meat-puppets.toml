@@ -5,4 +5,26 @@ spotify = "2h9yQhKyqOMex3QFMVeq7F"
 begin = "1980"
 origin = "Phoenix"
 
-tags = ["80s"]
+tags = ["alternative-rock", "cowpunk", "psychedelic-rock", "hardcore-punk", "80s"]
+
+tops = [
+  "Lake of Fire",
+  "Backwater",
+  "Plateau",
+  "Oh, Me",
+  "Up on the Sun",
+  "We’re Here",
+  "Split Myself in Two",
+  "Aurora Borealis",
+  "Whirlpool",
+  "Comin’ Down / Lake of Fire",
+]
+
+links = [
+  { to = "minutemen", type = "scene", proximity = 4, note = "SST labelmates mixing punk with unusual influences." },
+  { to = "husker-du", type = "scene", proximity = 4, note = "SST hardcore band that moved toward melodic alternative rock, as they did." },
+  { to = "nirvana", type = "influence", proximity = 4, note = "Covered three songs from Meat Puppets II on MTV Unplugged, with the Kirkwoods playing along." },
+  { to = "dinosaur-jr", type = "similar", proximity = 4, note = "Loose, twangy, psychedelic alternative rock from the 80s underground." },
+  { to = "grateful-dead", type = "influence", proximity = 3, note = "Their jammy, country-psych side clearly shaped the Puppets after their hardcore start." },
+  { to = "black-flag", type = "scene", proximity = 3, note = "SST hardcore scene they came out of." },
+]
