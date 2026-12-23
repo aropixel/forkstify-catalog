@@ -5,4 +5,25 @@ spotify = "2UwqpfQtNuhBwviIC0f2ie"
 begin = "1992"
 origin = "Kinshasa"
 
-tags = ["be"]
+tags = ["hip-hop", "trap", "pop-rap", "be"]
+
+tops = [
+  "Macarena",
+  "BruxellesVie",
+  "Mosaïque solitaire",
+  "Feu de bois",
+  "Julien",
+  "Dieu ne ment jamais",
+  "Kietu",
+  "Smog",
+  "911",
+  "Débrouillard",
+]
+
+links = [
+  { to = "booba", type = "influence", proximity = 5, note = "His mentor, who signed him to the 92i label; dark, punchline-heavy trap." },
+  { to = "hamza", type = "scene", proximity = 4, note = "A key figure, with Damso, of the Brussels rap wave of the late 2010s." },
+  { to = "pnl", type = "similar", proximity = 4, note = "Moody, introspective French cloud trap of the same era." },
+  { to = "shay", type = "scene", proximity = 3, note = "Belgian-Congolese rapper and labelmate at 92i." },
+  { to = "ninho", type = "similar", proximity = 3, note = "A big French-language trap star of the same generation." },
+]

@@ -6,4 +6,24 @@ begin = "1952"
 end = "1986"
 origin = "Alençon"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop-rock", "synth-pop", "fr"]
+
+tops = [
+  "Le Chanteur",
+  "Je ne suis pas un héros",
+  "Sauver l’amour",
+  "L’Aziza",
+  "S.O.S. d’un terrien en détresse",
+  "Mon fils ma bataille",
+  "Tous les cris les S.O.S.",
+  "Vivre ou survivre",
+  "Aimer est plus fort que d’être aimé",
+  "Lucie",
+]
+
+links = [
+  { to = "michel-berger", type = "similar", proximity = 4, note = "Wrote Starmania, in which Balavoine sang the role of Johnny Rockfort." },
+  { to = "jean-jacques-goldman", type = "similar", proximity = 4, note = "Committed French pop-rock songwriter of the same era." },
+  { to = "france-gall", type = "scene", proximity = 3, note = "Starmania colleague and friend; part of the same 1980s French pop scene." },
+  { to = "michel-sardou", type = "scene", proximity = 3, note = "Another big French variety star of the late 1970s and 1980s." },
+]
