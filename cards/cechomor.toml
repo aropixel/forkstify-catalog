@@ -5,4 +5,24 @@ spotify = "4t5PCFoC3L9nCUNrc7dKPm"
 begin = "1988"
 origin = "Praha"
 
-tags = ["cz", "80s"]
+tags = ["folk-rock", "folk", "cz", "80s"]
+
+tops = [
+  "Proměny",
+  "Mezi horami",
+  "Velické zvony",
+  "Žádba",
+  "Slunéčko",
+  "Hruška",
+  "Větříček",
+  "Kámen a kříž",
+  "Tři lodě",
+  "Andělové",
+]
+
+links = [
+  { to = "hradistan", type = "similar", proximity = 4, note = "Moravian folk songs in modern arrangements, a Czech folk-revival peer." },
+  { to = "fleret", type = "similar", proximity = 4, note = "Wallachian folk tunes played as rock with fiddles, very close in spirit." },
+  { to = "druha-trava", type = "scene", proximity = 3, note = "Leading Czech acoustic folk/bluegrass band of the same era." },
+  { to = "iva-bittova", type = "similar", proximity = 3, note = "Reworks Moravian folk material with violin and voice." },
+]

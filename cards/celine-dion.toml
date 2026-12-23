@@ -5,4 +5,25 @@ spotify = "4S9EykWXhStSc15wEx8QFK"
 begin = "1968"
 origin = "Charlemagne"
 
-tags = ["ca"]
+tags = ["pop", "ballad", "chanson-francaise", "soft-rock", "ca"]
+
+tops = [
+  "My Heart Will Go On",
+  "Because You Loved Me",
+  "It’s All Coming Back to Me Now",
+  "The Power of Love",
+  "Pour que tu m’aimes encore",
+  "All by Myself",
+  "That’s the Way It Is",
+  "Beauty and the Beast",
+  "I’m Alive",
+  "A New Day Has Come",
+]
+
+links = [
+  { to = "whitney-houston", type = "similar", proximity = 5, note = "The other defining power-ballad diva of the 1990s." },
+  { to = "mariah-carey", type = "similar", proximity = 5, note = "Big-voiced 90s ballad star of the same charts." },
+  { to = "lara-fabian", type = "similar", proximity = 4, note = "French-language and English power ballads in the same vein." },
+  { to = "barbra-streisand", type = "influence", proximity = 4, note = "Her model of the grand pop vocalist; they also sang a duet, Tell Him." },
+  { to = "ginette-reno", type = "influence", proximity = 3, note = "Quebec vocal idol who shaped the young Céline." },
+]

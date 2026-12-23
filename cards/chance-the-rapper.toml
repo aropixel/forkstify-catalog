@@ -5,4 +5,25 @@ spotify = "1anyVhU62p31KFi8MEzkbf"
 begin = "1993"
 origin = "Chicago"
 
-tags = ["us"]
+tags = ["conscious-hip-hop", "alternative-hip-hop", "jazz-rap", "us"]
+
+tops = [
+  "Juice",
+  "Angels",
+  "Acid Rain",
+  "Paranoia",
+  "Cross Roads",
+  "Smoke Again",
+  "No Better Blues",
+  "I’m the One",
+  "Hot Shower",
+  "Do You Remember",
+]
+
+links = [
+  { to = "noname", type = "scene", proximity = 5, note = "Chicago poet-rapper from the same circle, who guests on his mixtapes." },
+  { to = "vic-mensa", type = "scene", proximity = 4, note = "Fellow member of the Chicago Savemoney crew." },
+  { to = "saba", type = "scene", proximity = 4, note = "Jazzy, soulful Chicago rap from the same West Side scene." },
+  { to = "kanye-west", type = "influence", proximity = 4, note = "His Chicago hero; his soul-sample and gospel style shaped Chance." },
+  { to = "mick-jenkins", type = "scene", proximity = 3, note = "Thoughtful jazz-tinged Chicago rap of the same generation." },
+]
