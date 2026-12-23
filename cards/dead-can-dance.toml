@@ -5,4 +5,27 @@ spotify = "6sq7prp0tj9Abn89khmfja"
 begin = "1981"
 origin = "Melbourne"
 
-tags = ["au", "80s"]
+tags = ["ethereal-wave", "neoclassical-dark-wave", "world-fusion", "dark-wave", "au", "80s"]
+
+tops = [
+  "The Host of Seraphim",
+  "Cantara",
+  "Yulunga (Spirit Dance)",
+  "Song of Sophia",
+  "The Carnival Is Over",
+  "Saltarello",
+  "Black Sun",
+  "Persephone (The Gathering of Flowers)",
+  "In Power We Entrust the Love Advocated",
+  "Severance",
+]
+
+links = [
+  { to = "cocteau-twins", type = "scene", proximity = 4, note = "Fellow pillars of the 4AD ethereal sound of the 1980s." },
+  { to = "this-mortal-coil", type = "scene", proximity = 4, note = "4AD collective that shared the label's dreamy, gothic atmosphere and featured Lisa Gerrard." },
+  { to = "arcana", type = "similar", proximity = 4, note = "Neoclassical dark wave built on the same medieval, ritual grandeur." },
+  { to = "irfan", type = "similar", proximity = 4, note = "Blends ancient Balkan and Middle Eastern sounds with ethereal vocals much as DCD did." },
+  { to = "faith-and-the-muse", type = "similar", proximity = 4, note = "Ethereal gothic duo drawing on Celtic and medieval sources." },
+  { to = "black-tape-for-a-blue-girl", type = "similar", proximity = 3, note = "Slow, atmospheric ethereal darkwave in a similar vein." },
+  { to = "qntal", type = "similar", proximity = 3, note = "Mixes medieval songs with dark wave textures." },
+]
