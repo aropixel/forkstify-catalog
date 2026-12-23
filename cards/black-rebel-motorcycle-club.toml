@@ -5,4 +5,25 @@ spotify = "1tpXaFf2F55E7kVJON4j4G"
 begin = "1998"
 origin = "San Francisco"
 
-tags = ["us", "90s"]
+tags = ["garage-rock-revival", "neo-psychedelia", "shoegaze", "blues-rock", "us", "90s"]
+
+tops = [
+  "Whatever Happened to My Rock ’n’ Roll (Punk Song)",
+  "Spread Your Love",
+  "Love Burns",
+  "Red Eyes and Tears",
+  "Stop",
+  "Ain't No Easy Way",
+  "Beat the Devil’s Tattoo",
+  "Weapon of Choice",
+  "Berlin",
+  "Six Barrel Shotgun",
+]
+
+links = [
+  { to = "the-jesus-and-mary-chain", type = "influence", proximity = 5, note = "Their main model: cool, leather-clad, feedback-soaked rock." },
+  { to = "the-brian-jonestown-massacre", type = "similar", proximity = 4, note = "Retro psychedelic rock from San Francisco; Peter Hayes played in it." },
+  { to = "the-black-angels", type = "similar", proximity = 4, note = "Dark, droning psych rock with fuzz guitars." },
+  { to = "the-raveonettes", type = "similar", proximity = 4, note = "Noir garage rock covered in Mary Chain-style noise." },
+  { to = "the-kills", type = "scene", proximity = 3, note = "Moody, bluesy rock from the same early-2000s garage revival." },
+]

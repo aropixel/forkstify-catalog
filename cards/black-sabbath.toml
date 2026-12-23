@@ -6,8 +6,27 @@ begin = "1968"
 end = "2025"
 origin = "Birmingham"
 
-tags = ["uk", "60s"]
+tags = ["heavy-metal", "doom-metal", "hard-rock", "uk", "60s"]
 
 links = [
   { to = "ozzy-osbourne", type = "member", note = "member (1997–…)" },
+  { to = "led-zeppelin", type = "scene", proximity = 4, note = "The other pillar of heavy British rock around 1970, with Midlands roots." },
+  { to = "deep-purple", type = "scene", proximity = 4, note = "Part of the same early-70s British hard rock trio." },
+  { to = "judas-priest", type = "scene", proximity = 4, note = "Birmingham heavy metal from the same years." },
+  { to = "pentagram", type = "influence", proximity = 4, note = "Early American doom built on Sabbath's riffs." },
+  { to = "saint-vitus", type = "influence", proximity = 4, note = "Classic doom metal band named after a Sabbath song." },
+  { to = "dio", type = "similar", proximity = 4, note = "Ronnie James Dio's band, carrying on the Heaven and Hell sound." },
+]
+
+tops = [
+  "Paranoid",
+  "Iron Man",
+  "War Pigs",
+  "N.I.B.",
+  "Black Sabbath",
+  "Children of the Grave",
+  "Sweet Leaf",
+  "Heaven and Hell",
+  "Sabbath Bloody Sabbath",
+  "Neon Knights",
 ]

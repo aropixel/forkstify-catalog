@@ -6,4 +6,25 @@ begin = "2017"
 end = "2024"
 origin = "Croydon"
 
-tags = ["2010s"]
+tags = ["experimental-rock", "math-rock", "post-punk", "avant-prog", "2010s"]
+
+tops = [
+  "bmbmbm",
+  "Ducter",
+  "Near DT, MI",
+  "John L",
+  "Slow",
+  "Chondromalacia Patella",
+  "Welcome to Hell",
+  "Sugar/Tzu",
+  "953",
+  "Speedway",
+]
+
+links = [
+  { to = "black-country-new-road", type = "scene", proximity = 5, note = "Came out of the same Windmill Brixton scene and recorded improv sessions with them." },
+  { to = "squid", type = "scene", proximity = 4, note = "Another band from the late-2010s London post-punk wave around the Windmill." },
+  { to = "battles", type = "similar", proximity = 4, note = "Precise, frantic math rock built on a virtuoso drummer." },
+  { to = "king-crimson", type = "influence", proximity = 4, note = "A big prog influence; they covered “21st Century Schizoid Man”." },
+  { to = "lightning-bolt", type = "similar", proximity = 3, note = "Chaotic noise rock driven by manic drumming." },
+]
