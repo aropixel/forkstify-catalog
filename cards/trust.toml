@@ -5,4 +5,25 @@ spotify = "7AvEVZeIPTqRE7y4QFk09A"
 begin = "1977"
 origin = "Paris"
 
-tags = ["fr", "70s"]
+tags = ["hard-rock", "heavy-metal", "fr", "70s"]
+
+tops = [
+  "Antisocial",
+  "L’Élite",
+  "Fatalité",
+  "Les Templiers",
+  "Ton dernier acte",
+  "Préfabriqués",
+  "Marche ou crève",
+  "Idéal",
+  "Police‐Milice",
+  "Instinct de Mort",
+]
+
+links = [
+  { to = "ac-dc", type = "influence", proximity = 4, note = "A key model for Trust's riff-driven hard rock; Bon Scott was a friend of the band." },
+  { to = "telephone", type = "scene", proximity = 4, note = "The other major French rock band of the late 1970s and early 1980s." },
+  { to = "ocean", type = "scene", proximity = 3, note = "Early French-language hard rock from the same time." },
+  { to = "satan-jokers", type = "scene", proximity = 3, note = "Part of the French heavy metal wave of the early 1980s." },
+  { to = "anthrax", type = "influence", proximity = 3, note = "Their cover of 'Antisocial' made Trust known to metal fans outside France." },
+]
