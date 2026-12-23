@@ -5,4 +5,26 @@ spotify = "4oV5EVJ0XFWsJKoOvdRPvl"
 begin = "1983"
 origin = "Dayton"
 
-tags = ["us", "80s"]
+tags = ["lo-fi", "indie-rock", "power-pop", "alternative-rock", "us", "80s"]
+
+tops = [
+  "I Am a Scientist",
+  "Game of Pricks",
+  "Glad Girls",
+  "Hold on Hope",
+  "My Valuable Hunting Knife",
+  "Teenage FBI",
+  "Everywhere With Helicopter",
+  "Bulldog Skin",
+  "Cut-Out Witch",
+  "Chasing Heather Crazy",
+]
+
+links = [
+  { to = "pavement", type = "similar", proximity = 5, note = "Defining 90s lo-fi indie rock peers with the same fractured, hooky songs." },
+  { to = "sebadoh", type = "similar", proximity = 4, note = "Pioneers of 90s home-recorded lo-fi indie rock." },
+  { to = "superchunk", type = "scene", proximity = 3, note = "90s indie rock peers who shared a split EP with GBV." },
+  { to = "the-who", type = "influence", proximity = 4, note = "British Invasion rock that Pollard reveres and that shapes GBV's anthems." },
+  { to = "wire", type = "influence", proximity = 4, note = "Short, oblique post-punk fragments that echo through GBV's song sketches." },
+  { to = "r-e-m", type = "influence", proximity = 3, note = "Jangly, cryptic American indie rock that came before GBV." },
+]
