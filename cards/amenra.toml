@@ -5,4 +5,26 @@ spotify = "0N1jE1EIrhZjvQSfuLupUu"
 begin = "1999"
 origin = "Kortrijk"
 
-tags = ["be", "90s"]
+tags = ["atmospheric-sludge-metal", "post-metal", "sludge-metal", "doom-metal", "be", "90s"]
+
+tops = [
+  "Razoreater",
+  "Diaken",
+  "A Solitary Reign",
+  "Terziele",
+  "Boden",
+  "Children of the Eye",
+  "De Dodenakker",
+  "Silver Needle. Golden Nail",
+  "Ritual.",
+  "Plus près de toi (Closer to You)",
+]
+
+links = [
+  { to = "neurosis", type = "influence", proximity = 5, note = "The blueprint for Amenra's slow, cathartic, ritual heaviness." },
+  { to = "cult-of-luna", type = "similar", proximity = 4, note = "Monumental post-metal built on crushing crescendos." },
+  { to = "isis", type = "similar", proximity = 4, note = "Atmospheric sludge with long quiet-to-heavy builds." },
+  { to = "oathbreaker", type = "scene", proximity = 4, note = "Fellow Church of Ra band from the same Flemish scene." },
+  { to = "wiegedood", type = "scene", proximity = 4, note = "Church of Ra collective band sharing members with Oathbreaker." },
+  { to = "the-black-heart-rebellion", type = "scene", proximity = 3, note = "Kortrijk-area band in the Church of Ra circle." },
+]

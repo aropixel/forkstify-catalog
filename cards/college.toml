@@ -5,4 +5,25 @@ spotify = "11TlWPqyDFLHGccTFQhcc6"
 begin = "1979"
 origin = "Nantes"
 
-tags = ["fr"]
+tags = ["synthwave", "outrun", "dreamwave", "electronic", "fr"]
+
+tops = [
+  "A Real Hero",
+  "Teenage Color",
+  "Save the Day",
+  "Fantasy Park",
+  "The Energy Story",
+  "She Never Came Back",
+  "Desire",
+  "Secret Diary",
+  "Answers",
+]
+
+links = [
+  { to = "electric-youth", type = "similar", proximity = 5, note = "They made A Real Hero with College and share its dreamy, retro synth sound." },
+  { to = "kavinsky", type = "similar", proximity = 4, note = "A French outrun pioneer who also appears on the Drive soundtrack." },
+  { to = "anoraak", type = "scene", proximity = 5, note = "A fellow Nantes artist in the Valerie collective, making nostalgic 80s synth-pop." },
+  { to = "minitel-rose", type = "scene", proximity = 4, note = "A Nantes synth band from the same Valerie scene." },
+  { to = "maethelvin", type = "scene", proximity = 4, note = "Another Valerie collective producer of retro synth music." },
+  { to = "russ-chimes", type = "similar", proximity = 3, note = "A blog-era retro-synth producer who remixed College." },
+]

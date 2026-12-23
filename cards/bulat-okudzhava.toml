@@ -6,4 +6,21 @@ begin = "1924"
 end = "1997"
 origin = "Moscow"
 
-tags = ["ru"]
+tags = ["avtorskaya-pesnya", "singer-songwriter", "russian-romance", "ru"]
+
+tops = [
+  "Полночный Троллейбус",
+  "Песенка Об Арбате",
+  "Молитва Франсуа Вийона",
+  "Бумажный Солдат",
+  "Грузинская Песня",
+  "Мы За Ценой Не Постоим",
+  "До Свидания, Мальчики",
+  "Союз Друзей (Старинная Студенческая Песня)",
+  "Ваше Величество, Женщина",
+  "Песенка О Моцарте",
+]
+
+links = [
+  { to = "georges-brassens", type = "similar", proximity = 3, note = "Poet with a guitar, often called Okudzhava's French counterpart." },
+]

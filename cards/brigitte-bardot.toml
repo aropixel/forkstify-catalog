@@ -6,4 +6,26 @@ begin = "1934"
 end = "2025"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "ye-ye", "pop", "fr"]
+
+tops = [
+  "La Madrague",
+  "Harley Davidson",
+  "Bonnie and Clyde",
+  "Comic Strip",
+  "Contact",
+  "Je t’aime moi non plus",
+  "Moi je joue",
+  "Sidonie",
+  "Tu veux ou tu veux pas (Nem vem que nas tem)",
+  "L’Appareil à sous",
+]
+
+links = [
+  { to = "serge-gainsbourg", type = "influence", proximity = 5, note = "He wrote and sang her most famous late-1960s songs, including Harley Davidson and Bonnie and Clyde." },
+  { to = "jane-birkin", type = "similar", proximity = 4, note = "Another actress-singer and Gainsbourg muse with the same breathy, sensual French pop." },
+  { to = "france-gall", type = "scene", proximity = 4, note = "A 1960s Paris yé-yé star who also sang Gainsbourg songs." },
+  { to = "francoise-hardy", type = "scene", proximity = 4, note = "Iconic French pop of the same era, part of the same film and fashion world." },
+  { to = "jeanne-moreau", type = "similar", proximity = 3, note = "A French film star who sang chanson; she was Bardot's co-star in Viva Maria !" },
+  { to = "sylvie-vartan", type = "scene", proximity = 3, note = "A fellow 1960s French yé-yé pop icon." },
+]

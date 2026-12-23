@@ -5,4 +5,26 @@ spotify = "2GHclqNVjqGuiE5mA7BEoc"
 begin = "1972"
 origin = "Chicago"
 
-tags = ["us"]
+tags = ["conscious-hip-hop", "jazz-rap", "alternative-hip-hop", "east-coast-hip-hop", "us"]
+
+tops = [
+  "I Used to Love H.E.R.",
+  "The Light",
+  "Go!",
+  "Testify",
+  "The Food",
+  "Come Close",
+  "Love of My Life (An Ode to Hip Hop) (radio edit)",
+  "Resurrection",
+  "The People",
+]
+
+links = [
+  { to = "talib-kweli", type = "similar", proximity = 5, note = "A fellow conscious rapper and frequent collaborator." },
+  { to = "yasiin-bey", type = "similar", proximity = 5, note = "A fellow Soulquarian whose soulful, conscious lyrics are close to Common's." },
+  { to = "the-roots", type = "similar", proximity = 4, note = "Live-band, jazz-soaked hip hop from the same Soulquarians circle." },
+  { to = "j-dilla", type = "influence", proximity = 5, note = "Produced much of Like Water for Chocolate and shaped Common's sound." },
+  { to = "kanye-west", type = "scene", proximity = 4, note = "A fellow Chicago artist who produced and signed Common for Be." },
+  { to = "a-tribe-called-quest", type = "influence", proximity = 4, note = "The model for jazz-inflected, thoughtful hip hop." },
+  { to = "lupe-fiasco", type = "scene", proximity = 3, note = "A Chicago rapper from the next generation with a conscious, lyrical approach." },
+]

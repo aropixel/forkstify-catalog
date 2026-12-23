@@ -6,4 +6,27 @@ begin = "1915"
 end = "1959"
 origin = "Philadelphia"
 
-tags = ["us"]
+tags = ["vocal-jazz", "swing", "jazz-blues", "classic-jazz", "us"]
+
+tops = [
+  "Strange Fruit",
+  "God Bless the Child",
+  "Gloomy Sunday",
+  "All of Me",
+  "Lover Man (Oh, Where Can You Be?)",
+  "Good Morning Heartache",
+  "Don’t Explain",
+  "I'll Be Seeing You",
+  "Fine and Mellow",
+  "I'm a Fool to Want You",
+]
+
+links = [
+  { to = "lester-young", type = "scene", proximity = 4, note = "Tenor saxophonist and her closest musical partner on her classic 1930s sides." },
+  { to = "ella-fitzgerald", type = "similar", proximity = 4, note = "Fellow giant of swing-era vocal jazz." },
+  { to = "sarah-vaughan", type = "similar", proximity = 4, note = "Major jazz vocalist interpreting the same standards." },
+  { to = "bessie-smith", type = "influence", proximity = 4, note = "Classic blues singer Holiday named as a formative influence." },
+  { to = "louis-armstrong", type = "influence", proximity = 4, note = "His phrasing shaped her behind-the-beat style." },
+  { to = "nina-simone", type = "influence", proximity = 4, note = "Carried on her emotional jazz singing and protest songs, \"Strange Fruit\" among them." },
+  { to = "dinah-washington", type = "similar", proximity = 3, note = "Jazz and blues singer of the next generation in the same tradition." },
+]

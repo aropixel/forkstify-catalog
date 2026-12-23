@@ -5,4 +5,24 @@ spotify = "5SE2sfwTpxL2vXRdG6H5PM"
 begin = "1952"
 origin = "Vitry-sur-Seine"
 
-tags = ["fr"]
+tags = ["disco", "euro-disco", "space-disco", "fr"]
+
+tops = [
+  "Supernature",
+  "Love in C Minor",
+  "Give Me Love",
+  "Cerrone’s Paradise",
+  "Rocket in the Pocket",
+  "Look for Love",
+  "Je Suis Music",
+  "Black Is Black",
+  "Call Me Tonight",
+  "Experience",
+]
+
+links = [
+  { to = "giorgio-moroder", type = "similar", proximity = 5, note = "The other architect of 70s Euro disco built on long synth-driven tracks." },
+  { to = "alec-r-costandinos", type = "similar", proximity = 4, note = "French producer of side-long orchestral disco suites from the same years." },
+  { to = "space", type = "scene", proximity = 4, note = "French space-disco act from the same late-70s scene." },
+  { to = "daft-punk", type = "influence", proximity = 3, note = "French house drew openly on Cerrone's disco." },
+]

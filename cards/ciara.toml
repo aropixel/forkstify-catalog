@@ -5,4 +5,25 @@ spotify = "2NdeV5rLm47xAvogXrYhJX"
 begin = "1985"
 origin = "Austin"
 
-tags = []
+tags = ["contemporary-r-and-b", "dance-pop", "crunk", "hip-hop"]
+
+tops = [
+  "Goodies",
+  "1, 2 Step",
+  "Oh",
+  "Get Up",
+  "Like a Boy",
+  "Promise",
+  "Love Sex Magic",
+  "Ride",
+  "Body Party",
+  "Level Up",
+]
+
+links = [
+  { to = "aaliyah", type = "influence", proximity = 4, note = "Ciara's dance-driven R&B follows directly from Aaliyah's style." },
+  { to = "janet-jackson", type = "influence", proximity = 4, note = "Choreography-heavy R&B pop that Ciara openly models herself on." },
+  { to = "cassie", type = "similar", proximity = 4, note = "Mid-2000s sleek, beat-driven female R&B." },
+  { to = "keri-hilson", type = "similar", proximity = 4, note = "Atlanta R&B singer of the same era and club-R&B sound." },
+  { to = "rihanna", type = "similar", proximity = 3, note = "Rival R&B-pop dance hitmaker of the late 2000s." },
+]

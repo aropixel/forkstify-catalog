@@ -5,4 +5,26 @@ spotify = "37r3ZUhErh0QPJENMsAPBG"
 begin = "1943"
 origin = "Comiso"
 
-tags = ["be"]
+tags = ["chanson-francaise", "ballad", "europop", "be"]
+
+tops = [
+  "Tombe la neige",
+  "Vous permettez, monsieur ?",
+  "Inch’ Allah",
+  "Les Filles du bord de mer",
+  "La Nuit",
+  "Une mèche de cheveux",
+  "Mes mains sur tes hanches",
+  "Sans toi mamie",
+  "J'avais Oublié Que Les Roses Sont Roses",
+  "Le Néon",
+]
+
+links = [
+  { to = "enrico-macias", type = "similar", proximity = 4, note = "A Mediterranean-born crooner of 1960s sentimental French chanson, popular well beyond France like Adamo." },
+  { to = "herve-vilard", type = "similar", proximity = 4, note = "A romantic 1960s French ballad singer with the same yé-yé-era audience." },
+  { to = "christophe", type = "scene", proximity = 3, note = "A fellow 1960s French-language crooner of tender love songs." },
+  { to = "jacques-brel", type = "scene", proximity = 3, note = "The other giant Belgian voice of French chanson in the same decade." },
+  { to = "gilbert-becaud", type = "similar", proximity = 3, note = "A melodic French chanson star who also built a big international audience." },
+  { to = "joe-dassin", type = "similar", proximity = 3, note = "Warm, accessible French pop chanson, also recorded in several languages." },
+]

@@ -6,4 +6,25 @@ begin = "1994"
 end = "2018"
 origin = "El Paso"
 
-tags = ["us", "90s"]
+tags = ["post-hardcore", "art-punk", "emo", "us", "90s"]
+
+tops = [
+  "One Armed Scissor",
+  "Invalid Litter Dept.",
+  "Pattern Against User",
+  "Arcarsenal",
+  "Rolodex Propaganda",
+  "Sleepwalk Capsules",
+  "Enfilade",
+  "Napoleon Solo",
+  "Metronome Arthritis",
+  "Quarantined",
+]
+
+links = [
+  { to = "refused", type = "similar", proximity = 5, note = "Explosive, experimental post-hardcore from the same turn of the millennium." },
+  { to = "glassjaw", type = "similar", proximity = 4, note = "Volatile, inventive post-hardcore from the same era." },
+  { to = "fugazi", type = "influence", proximity = 4, note = "Fugazi's angular, intense post-hardcore shaped their sound." },
+  { to = "drive-like-jehu", type = "influence", proximity = 4, note = "Jagged, frantic guitar post-hardcore that was a direct ancestor." },
+  { to = "thursday", type = "similar", proximity = 3, note = "Emotional post-hardcore that rose in the same wave." },
+]

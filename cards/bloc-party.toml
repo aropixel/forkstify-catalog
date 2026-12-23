@@ -5,4 +5,26 @@ spotify = "3MM8mtgFzaEJsqbjZBSsHJ"
 begin = "1999"
 origin = "Reading"
 
-tags = ["uk", "90s"]
+tags = ["post-punk-revival", "indie-rock", "dance-punk", "art-punk", "uk", "90s"]
+
+tops = [
+  "Banquet",
+  "Helicopter",
+  "This Modern Love",
+  "So Here We Are",
+  "Like Eating Glass",
+  "The Prayer",
+  "Flux",
+  "Mercury",
+  "Hunting for Witches",
+  "Two More Years",
+]
+
+links = [
+  { to = "franz-ferdinand", type = "scene", proximity = 5, note = "Leading the same mid-2000s British post-punk revival." },
+  { to = "the-futureheads", type = "scene", proximity = 4, note = "Angular British post-punk revival from the same years." },
+  { to = "maximo-park", type = "scene", proximity = 4, note = "Same wave of jerky, literate British indie." },
+  { to = "foals", type = "similar", proximity = 4, note = "Intricate, danceable guitar indie that follows Bloc Party's lead." },
+  { to = "interpol", type = "similar", proximity = 4, note = "Dark, sharp post-punk revival from across the Atlantic." },
+  { to = "gang-of-four", type = "influence", proximity = 4, note = "Their wiry guitars and funk rhythms are a template for Silent Alarm." },
+]

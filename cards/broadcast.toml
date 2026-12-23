@@ -5,4 +5,26 @@ spotify = "0WtTGUjbur1R1cNzBvbsMU"
 begin = "1995"
 origin = "Birmingham"
 
-tags = ["90s"]
+tags = ["psychedelic-pop", "hauntology", "dream-pop", "electronic", "90s"]
+
+tops = [
+  "Pendulum",
+  "Come On Let’s Go",
+  "Tears in the Typing Pool",
+  "Papercuts",
+  "Echo's Answer",
+  "America’s Boy",
+  "Black Cat",
+  "Valerie",
+  "Tender Buttons",
+  "Long Was the Year",
+]
+
+links = [
+  { to = "stereolab", type = "similar", proximity = 5, note = "Retro-futurist pop with vintage synths and 1960s psychedelic touches, from the same Warp-era indie world." },
+  { to = "the-focus-group", type = "similar", proximity = 5, note = "Julian House's Ghost Box hauntology project; they made Witch Cults together." },
+  { to = "the-united-states-of-america", type = "influence", proximity = 4, note = "Late-1960s electronic psych pop that is a direct model for their sound." },
+  { to = "silver-apples", type = "influence", proximity = 3, note = "Primitive-oscillator psychedelia that shaped their electronics." },
+  { to = "white-noise", type = "influence", proximity = 3, note = "Radiophonic electronic psychedelia from 1960s Britain." },
+  { to = "pram", type = "scene", proximity = 3, note = "Birmingham contemporaries making eerie, retro-tinged experimental pop." },
+]

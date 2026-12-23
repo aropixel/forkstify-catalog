@@ -5,4 +5,25 @@ spotify = "6g8Jqb5JMfv92eB2r0awTN"
 begin = "1995"
 origin = "Falkirk"
 
-tags = ["uk", "90s"]
+tags = ["slowcore", "indie-rock", "post-rock", "uk", "90s"]
+
+tops = [
+  "The First Big Weekend",
+  "The Shy Retirer",
+  "Here We Go",
+  "The Clearing",
+  "Packs of Three",
+  "Love Detective",
+  "Cherubs",
+  "Speed‐Date",
+  "The Turning of Our Bones",
+  "Fable of the Urban Fox",
+]
+
+links = [
+  { to = "mogwai", type = "scene", proximity = 4, note = "Contemporary Scottish post-rock; the two bands are close friends and have collaborated." },
+  { to = "the-delgados", type = "scene", proximity = 4, note = "Glasgow band behind Chemikal Underground, Arab Strap's label." },
+  { to = "smog", type = "similar", proximity = 4, note = "Bleak, deadpan, confessional lo-fi slowcore." },
+  { to = "belle-and-sebastian", type = "scene", proximity = 3, note = "Scottish indie of the same years; Stuart Murdoch had ties to the early Arab Strap." },
+  { to = "the-twilight-sad", type = "influence", proximity = 3, note = "A later Scottish band in their bleak, heavily accented lineage." },
+]

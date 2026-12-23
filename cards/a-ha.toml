@@ -5,4 +5,25 @@ spotify = "2jzc5TC5TVFLXQlBNiIUzE"
 begin = "1983"
 origin = "Oslo"
 
-tags = ["no", "80s"]
+tags = ["synth-pop", "new-wave", "pop-rock", "no", "80s"]
+
+tops = [
+  "Take On Me",
+  "The Sun Always Shines on T.V.",
+  "Hunting High and Low",
+  "The Living Daylights",
+  "Stay on These Roads",
+  "I've Been Losing You",
+  "Crying in the Rain",
+  "Cry Wolf",
+  "Summer Moved On",
+  "Manhattan Skyline",
+]
+
+links = [
+  { to = "duran-duran", type = "similar", proximity = 4, note = "Glossy 80s new wave pop with big melodies and MTV-era videos." },
+  { to = "tears-for-fears", type = "similar", proximity = 4, note = "Melancholic, ambitious mid-80s synth-pop." },
+  { to = "depeche-mode", type = "similar", proximity = 3, note = "Moody synth-driven pop from the same era." },
+  { to = "spandau-ballet", type = "similar", proximity = 3, note = "Romantic, falsetto-tinged 80s new wave pop." },
+  { to = "pet-shop-boys", type = "similar", proximity = 3, note = "Melodic, wistful synth-pop that lasted well past the 80s." },
+]

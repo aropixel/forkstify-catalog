@@ -5,4 +5,25 @@ spotify = "20YtJDRaSzJREUlVvNfYB3"
 begin = "1946"
 origin = "Saint-Étienne"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "chanson-a-texte", "world-fusion", "reggae", "fr"]
+
+tops = [
+  "On the Road Again",
+  "Noir et blanc",
+  "Les mains d'or",
+  "Stand the Ghetto",
+  "Pigalle la blanche",
+  "Idées noires",
+  "Traffic",
+  "O Gringo",
+  "Melody Tempo Harmony",
+  "Saint-Étienne",
+]
+
+links = [
+  { to = "hubert-felix-thiefaine", type = "similar", proximity = 4, note = "Rock-leaning French writer-singer of the same generation, with dark, literary lyrics." },
+  { to = "leo-ferre", type = "influence", proximity = 4, note = "Anarchist poet-songwriter Lavilliers names as a key influence." },
+  { to = "jacques-higelin", type = "scene", proximity = 3, note = "A free-spirited figure of 1970s–80s French rock-chanson, like Lavilliers." },
+  { to = "renaud", type = "scene", proximity = 3, note = "A protest songwriter of the same era who also sang about working-class life." },
+  { to = "alain-bashung", type = "scene", proximity = 3, note = "A great French rock-chanson artist of the 1980s." },
+]

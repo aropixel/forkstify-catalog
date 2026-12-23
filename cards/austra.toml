@@ -5,4 +5,26 @@ spotify = "1o43SzzuLoyOxqThmp7s0g"
 begin = "2009"
 origin = "Toronto"
 
-tags = ["ca", "2000s"]
+tags = ["synth-pop", "dark-wave", "electropop", "art-pop", "ca", "2000s"]
+
+tops = [
+  "Beat and the Pulse",
+  "Lose It",
+  "Spellwork",
+  "Home",
+  "Painful Like",
+  "Utopia",
+  "Future Politics",
+  "I’m a Monster",
+  "Risk It",
+  "Darken Her Horse",
+]
+
+links = [
+  { to = "zola-jesus", type = "similar", proximity = 4, note = "Operatic, classically trained voice over dark, gothic synth-pop." },
+  { to = "fever-ray", type = "similar", proximity = 4, note = "Cold, uncanny electronic pop with a queer, theatrical edge." },
+  { to = "the-knife", type = "influence", proximity = 4, note = "A key model for Austra's dark Nordic-style synth-pop." },
+  { to = "tr-st", type = "scene", proximity = 4, note = "Toronto darkwave project tied to Austra's early lineup." },
+  { to = "purity-ring", type = "similar", proximity = 3, note = "Canadian electropop built on ethereal female vocals." },
+  { to = "light-asylum", type = "similar", proximity = 3, note = "Powerful vocals over darkwave and synth-pop beats from the same era." },
+]

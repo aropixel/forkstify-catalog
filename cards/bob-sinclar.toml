@@ -5,4 +5,26 @@ spotify = "5YFS41yoX0YuFY39fq21oN"
 begin = "1969"
 origin = "Douarnenez"
 
-tags = ["fr"]
+tags = ["french-house", "house", "dance-pop", "disco", "fr"]
+
+tops = [
+  "Love Generation",
+  "World, Hold On",
+  "I Feel for You",
+  "Rock This Party (Everybody Dance Now) (radio edit)",
+  "Kiss My Eyes",
+  "Gym Tonic (Thomas Bangalter mix)",
+  "Sound of Freedom",
+  "The Beat Goes On",
+  "Lala Song",
+  "Darlin",
+]
+
+links = [
+  { to = "martin-solveig", type = "similar", proximity = 5, note = "French DJ-producer with the same mix of filtered disco-house and sunny pop-dance hits." },
+  { to = "david-guetta", type = "scene", proximity = 4, note = "Fellow Parisian club DJ who went to the international charts in the same years; he remixed World, Hold On." },
+  { to = "cassius", type = "scene", proximity = 4, note = "Key act of the late-1990s French touch, the same disco-sampling house scene." },
+  { to = "thomas-bangalter", type = "scene", proximity = 4, note = "French touch figure who co-produced Gym Tonic with him." },
+  { to = "daft-punk", type = "scene", proximity = 3, note = "Leaders of the French house wave that his early records belong to." },
+  { to = "mousse-t", type = "similar", proximity = 3, note = "Funky, disco-flavoured house aimed at the charts, and he remixed The Beat Goes On." },
+]

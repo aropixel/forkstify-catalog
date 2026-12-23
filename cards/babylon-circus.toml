@@ -4,4 +4,22 @@ mbid = "84788caa-d859-4814-bf18-cbfbe277ce73"
 spotify = "3crfLODQuodxW8R8iLqkPH"
 begin = "1995"
 
-tags = ["fr", "90s"]
+tags = ["ska", "ska-punk", "chanson-francaise", "gypsy-punk", "fr", "90s"]
+
+tops = [
+  "J'aurais bien voulu",
+  "Marions-nous au soleil",
+  "Dances of Resistance",
+  "La Cité des gones",
+  "Musical Terrorism Act",
+  "Le Passé dans l’rétro",
+  "Never Stop",
+  "Il pleut des bombes",
+]
+
+links = [
+  { to = "la-ruda-salska", type = "similar", proximity = 4, note = "French festive ska with brass, from the same era." },
+  { to = "mano-negra", type = "influence", proximity = 4, note = "Pioneered the bilingual, ska-punk-chanson mix that Babylon Circus builds on." },
+  { to = "les-ogres-de-barback", type = "scene", proximity = 3, note = "Part of the same French festive alternative scene with circus and travelling-show flavours." },
+  { to = "sergent-garcia", type = "scene", proximity = 3, note = "French festive scene band mixing ska, reggae and Latin rhythms." },
+]

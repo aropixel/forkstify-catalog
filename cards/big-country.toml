@@ -5,4 +5,25 @@ spotify = "1h8YIw9HLr6E8gdXVDRbVJ"
 begin = "1981"
 origin = "Dunfermline"
 
-tags = ["uk", "80s"]
+tags = ["celtic-rock", "new-wave", "alternative-rock", "uk", "80s"]
+
+tops = [
+  "In a Big Country",
+  "Fields of Fire",
+  "Chance",
+  "Wonderland",
+  "Look Away",
+  "East of Eden",
+  "Where the Rose Is Sown",
+  "Harvest Home",
+  "The Teacher",
+  "King of Emotion",
+]
+
+links = [
+  { to = "the-alarm", type = "similar", proximity = 5, note = "Anthemic, folk-tinged 1980s Celtic-fringe rock in the same mould." },
+  { to = "u2", type = "similar", proximity = 4, note = "Big, chiming guitar anthems of the early 1980s." },
+  { to = "simple-minds", type = "scene", proximity = 4, note = "Scottish stadium rock contemporaries of the 1980s." },
+  { to = "the-waterboys", type = "similar", proximity = 3, note = "'Big music' with Celtic folk roots from the same era." },
+  { to = "runrig", type = "scene", proximity = 3, note = "Scottish rock band blending Celtic folk and rock." },
+]

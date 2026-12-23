@@ -5,8 +5,27 @@ spotify = "7MSUfLeTdDEoZiJPDSBXgi"
 begin = "1948"
 origin = "Woodbridge"
 
-tags = ["uk"]
+tags = ["ambient", "art-rock", "experimental", "electronic", "uk"]
 
 links = [
   { to = "roxy-music", type = "member", note = "member (1971–1973)" },
+  { to = "harold-budd", type = "similar", proximity = 5, note = "Ambient piano partner on The Plateaux of Mirror and The Pearl." },
+  { to = "cluster", type = "similar", proximity = 4, note = "Krautrock-ambient duo he recorded two albums with." },
+  { to = "jon-hassell", type = "similar", proximity = 4, note = "Co-creator of the 'Fourth World' sound." },
+  { to = "laraaji", type = "similar", proximity = 4, note = "Released in his Ambient series (Day of Radiance)." },
+  { to = "daniel-lanois", type = "similar", proximity = 4, note = "Longtime production and ambient collaborator (Apollo)." },
+  { to = "david-bowie", type = "influence", proximity = 4, note = "Eno shaped Bowie's Berlin trilogy." },
+]
+
+tops = [
+  "Baby’s on Fire",
+  "Here Come the Warm Jets",
+  "Needles in the Camel’s Eye",
+  "An Ending (Ascent)",
+  "1/1",
+  "Discreet Music",
+  "St. Elmo’s Fire",
+  "The Big Ship",
+  "By This River",
+  "Deep Blue Day",
 ]

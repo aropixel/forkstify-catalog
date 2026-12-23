@@ -6,8 +6,25 @@ begin = "1966"
 end = "1968"
 origin = "Los Angeles"
 
-tags = ["us", "60s"]
+tags = ["folk-rock", "psychedelic-rock", "country-rock", "rock", "us", "60s"]
 
 links = [
   { to = "neil-young", type = "member", note = "member (1966–1968)" },
+  { to = "the-byrds", type = "scene", proximity = 5, note = "Los Angeles folk rock of the mid-1960s, with jangling guitars and close harmonies." },
+  { to = "moby-grape", type = "similar", proximity = 4, note = "Three-guitar band mixing folk, country and psychedelia in 1967." },
+  { to = "love", type = "scene", proximity = 4, note = "Sunset Strip contemporaries playing baroque-tinged folk rock." },
+  { to = "the-flying-burrito-brothers", type = "similar", proximity = 3, note = "Carried the country rock that Buffalo Springfield hinted at further down the road." },
+]
+
+tops = [
+  "For What It's Worth (Stop, Hey What's That Sound)",
+  "Mr. Soul",
+  "Bluebird",
+  "Rock and Roll Woman",
+  "Expecting to Fly",
+  "Broken Arrow",
+  "On the Way Home",
+  "Kind Woman",
+  "I Am a Child",
+  "Nowadays Clancy Can’t Even Sing",
 ]

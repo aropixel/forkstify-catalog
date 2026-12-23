@@ -5,8 +5,26 @@ spotify = "7yeFMUrYTY5cAZx0GKXnti"
 begin = "1989"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["hip-hop", "boom-bap", "trap", "fr"]
 
 links = [
   { to = "1995", type = "member", note = "member (…–…)" },
+  { to = "freeze-corleone", type = "similar", proximity = 4, note = "Dense, technical, reference-heavy French lyricism." },
+  { to = "jazzy-bazz", type = "scene", proximity = 4, note = "A Parisian lyricist from the same L'Entourage circle." },
+  { to = "hugo-tsr", type = "similar", proximity = 4, note = "Underground Paris rap focused on rhymes and technique." },
+  { to = "infinit", type = "similar", proximity = 3, note = "A technical rapper in the same post-boom-bap scene with an ear for trap." },
+  { to = "nepal", type = "scene", proximity = 3, note = "A fellow 1995/L'Entourage-adjacent Parisian rapper and producer." },
+]
+
+tops = [
+  "Alph Lauren",
+  "Pistolet Rose 2 (A COLORS SHOW)",
+  "Phoenix",
+  "LANGAGE CRYPTÉ",
+  "STUPÉFIANT ET NOIR",
+  "Paire de Prada",
+  "ÇA VA ENSEMBLE",
+  "Mannequin",
+  "apdl",
+  "Les Pensées de Phaal",
 ]

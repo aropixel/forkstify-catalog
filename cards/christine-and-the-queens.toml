@@ -5,4 +5,26 @@ spotify = "04vj3iPUiVh5melWr0w3xT"
 begin = "1988"
 origin = "Nantes"
 
-tags = ["fr"]
+tags = ["synth-pop", "electropop", "art-pop", "chanson-francaise", "fr"]
+
+tops = [
+  "Christine",
+  "Saint Claude",
+  "Tilted",
+  "Girlfriend",
+  "iT",
+  "Doesn’t matter (voleur de soleil)",
+  "Comme si",
+  "People, I've been sad",
+  "Damn, dis-moi",
+  "Paradis perdus",
+]
+
+links = [
+  { to = "robyn", type = "similar", proximity = 4, note = "Emotional, danceable synth-pop by a singular auteur figure." },
+  { to = "stromae", type = "similar", proximity = 4, note = "French-language electronic pop with theatrical staging and dance, from the same years." },
+  { to = "perfume-genius", type = "similar", proximity = 3, note = "Queer art pop that is both intimate and theatrical, with body-centred performance." },
+  { to = "juliette-armanet", type = "scene", proximity = 3, note = "Part of the same new wave of French pop in the 2010s and 2020s." },
+  { to = "michael-jackson", type = "influence", proximity = 3, note = "A stated influence on the dancing and the pop-funk sound of Chris." },
+  { to = "christophe", type = "influence", proximity = 3, note = "Their 'Paradis perdus' reworks his song, and they cite him as a model." },
+]

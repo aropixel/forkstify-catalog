@@ -5,4 +5,26 @@ spotify = "1bwUhKRmEkOZ1wuTnV9XjC"
 begin = "2009"
 origin = "Brooklyn"
 
-tags = ["us", "2000s"]
+tags = ["jangle-pop", "indie-rock", "dream-pop", "post-punk-revival", "us", "2000s"]
+
+tops = [
+  "Daydream",
+  "Sleep Apnea",
+  "Clash the Truth",
+  "Generational Synthetic",
+  "Careless",
+  "This Year",
+  "Down the Line",
+  "Youth",
+  "Shallow",
+  "Sleeping on My Own",
+]
+
+links = [
+  { to = "wild-nothing", type = "similar", proximity = 5, note = "Hazy Captured Tracks jangle pop of the same years." },
+  { to = "craft-spells", type = "similar", proximity = 4, note = "Reverb-heavy Captured Tracks indie pop." },
+  { to = "real-estate", type = "similar", proximity = 4, note = "Laid-back jangly guitar pop from the same scene." },
+  { to = "mac-demarco", type = "scene", proximity = 3, note = "Relaxed lo-fi guitar pop from the same 2010s Brooklyn indie scene." },
+  { to = "the-drums", type = "scene", proximity = 3, note = "Brooklyn indie pop that looked back to C86 and post-punk." },
+  { to = "the-wake", type = "influence", proximity = 3, note = "An influence on their post-punk side; they released a tribute single." },
+]

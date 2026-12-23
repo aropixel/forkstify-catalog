@@ -5,4 +5,25 @@ spotify = "3NqV2DJoAWsjl787bWaHW7"
 begin = "2016"
 origin = "Melbourne"
 
-tags = ["au", "2010s"]
+tags = ["punk-rock", "pub-rock", "garage-punk", "au", "2010s"]
+
+tops = [
+  "Some Mutts (Can’t Be Muzzled)",
+  "Hertz",
+  "Guided by Angels",
+  "Security",
+  "Got You",
+  "Cup of Destiny",
+  "Chewing Gum",
+  "U Should Not Be Doing That",
+  "Knifey",
+  "Gacked on Anger",
+]
+
+links = [
+  { to = "the-chats", type = "scene", proximity = 5, note = "Fellow Australian pub-punk bands with a larrikin, sharpie-flavoured attitude." },
+  { to = "cosmic-psychos", type = "influence", proximity = 4, note = "Melbourne's beer-soaked punk forebears whose sound the Sniffers draw on directly." },
+  { to = "rose-tattoo", type = "influence", proximity = 4, note = "The Oz pub-rock swagger at the heart of their sound." },
+  { to = "viagra-boys", type = "similar", proximity = 3, note = "Rowdy, humorous post-punk from the same late-2010s wave." },
+  { to = "ac-dc", type = "influence", proximity = 3, note = "The classic Australian hard-rock riffing behind their pub-rock side." },
+]

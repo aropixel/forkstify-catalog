@@ -5,4 +5,26 @@ spotify = "2REBTTpaYkYQGA0ZTw3NJk"
 begin = "1988"
 origin = "Orléans"
 
-tags = ["fr", "80s"]
+tags = ["punk-rock", "skate-punk", "melodic-hardcore", "dub", "fr", "80s"]
+
+tops = [
+  "Hey You",
+  "Rain",
+  "Wise Guy",
+  "Super Modern World",
+  "Making Plans for Nigel",
+  "Bad Time for Humankind",
+  "Le Petit Train",
+  "Opposite",
+  "Babylon's Burning",
+  "Police in Helicopters",
+]
+
+links = [
+  { to = "seven-hate", type = "scene", proximity = 4, note = "Fellow 1990s French melodic skate-punk band." },
+  { to = "uncommonmenfrommars", type = "scene", proximity = 4, note = "French skate punk in the same fast, melodic vein." },
+  { to = "tagada-jones", type = "scene", proximity = 3, note = "Long-running French punk band of the same circuit." },
+  { to = "pennywise", type = "similar", proximity = 4, note = "Californian melodic hardcore that Burning Heads' sound draws from." },
+  { to = "nofx", type = "similar", proximity = 3, note = "Fast, melodic 90s punk rock on the same wavelength." },
+  { to = "adolescents", type = "influence", proximity = 3, note = "Californian punk pioneers they shared a split EP with." },
+]

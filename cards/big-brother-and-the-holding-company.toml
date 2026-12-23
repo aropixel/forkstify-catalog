@@ -5,8 +5,26 @@ spotify = "4J69yWrKwWJgjv3DKTZcGo"
 begin = "1965"
 origin = "San Francisco"
 
-tags = ["us", "60s"]
+tags = ["psychedelic-rock", "acid-rock", "blues-rock", "us", "60s"]
 
 links = [
   { to = "janis-joplin", type = "member", note = "member (1966–1968)" },
+  { to = "jefferson-airplane", type = "scene", proximity = 5, note = "Fellow pillar of the 1960s San Francisco psychedelic ballroom scene." },
+  { to = "quicksilver-messenger-service", type = "scene", proximity = 4, note = "Bay Area acid-rock band from the same Fillmore/Avalon circuit." },
+  { to = "grateful-dead", type = "scene", proximity = 4, note = "San Francisco peers who shared bills and the Haight-Ashbury scene." },
+  { to = "country-joe-and-the-fish", type = "scene", proximity = 4, note = "Bay Area psychedelic contemporaries who also played Monterey Pop." },
+  { to = "big-mama-thornton", type = "influence", proximity = 3, note = "Her 'Ball and Chain' became the band's signature reworking." },
+]
+
+tops = [
+  "Piece of My Heart",
+  "Ball and Chain",
+  "Summertime",
+  "Down On Me",
+  "Combination of the Two",
+  "Coo Coo",
+  "Turtle Blues",
+  "Women Is Losers",
+  "Bye, Bye Baby",
+  "I Need a Man to Love",
 ]

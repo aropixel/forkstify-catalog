@@ -5,4 +5,26 @@ spotify = "7qkq2G92f2yMJVejh6NBEJ"
 begin = "1983"
 origin = "Rotterdam"
 
-tags = ["nl", "80s"]
+tags = ["psychobilly", "neo-rockabilly", "rockabilly", "nl", "80s"]
+
+tops = [
+  "Bambooland",
+  "Shoot Shoot",
+  "Transsylvanian Express",
+  "Gorilla Beat",
+  "Bat Attack",
+  "Scum of the Neighbourhood",
+  "Amazons From Outer Space",
+  "Ice Rock",
+  "Hammering",
+  "Ace of Spades",
+]
+
+links = [
+  { to = "the-meteors", type = "influence", proximity = 5, note = "The band that invented psychobilly and the template Batmobile followed." },
+  { to = "demented-are-go", type = "similar", proximity = 4, note = "Wild 1980s psychobilly from the same European circuit." },
+  { to = "guana-batz", type = "similar", proximity = 4, note = "Rockabilly-leaning psychobilly of the same mid-80s wave." },
+  { to = "frenzy", type = "similar", proximity = 4, note = "Melodic psychobilly peers from the 1980s." },
+  { to = "nekromantix", type = "similar", proximity = 4, note = "Leading continental European psychobilly band." },
+  { to = "mad-sin", type = "similar", proximity = 3, note = "European psychobilly with a punk edge." },
+]

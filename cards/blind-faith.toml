@@ -6,8 +6,22 @@ begin = "1968"
 end = "1969"
 origin = "Ripley"
 
-tags = ["uk", "60s"]
+tags = ["blues-rock", "rock", "psychedelic-rock", "uk", "60s"]
 
 links = [
   { to = "eric-clapton", type = "member", note = "member (1968–1969)" },
+  { to = "cream", type = "similar", proximity = 5, note = "Clapton and Baker's previous power trio, the same heavy blues rock." },
+  { to = "traffic", type = "similar", proximity = 5, note = "Winwood's band, whose soulful, jammy rock shapes half the album." },
+  { to = "derek-and-the-dominos", type = "similar", proximity = 4, note = "Clapton's next band, carrying on the same late-60s blues rock." },
+  { to = "delaney-and-bonnie-and-friends", type = "scene", proximity = 4, note = "Opened Blind Faith's 1969 US tour, and Clapton joined them after it." },
+  { to = "ginger-baker-s-air-force", type = "similar", proximity = 3, note = "Baker and Grech's big jazz-rock band, formed when Blind Faith fell apart." },
+]
+
+tops = [
+  "Can’t Find My Way Home",
+  "Presence of the Lord",
+  "Well All Right",
+  "Sea of Joy",
+  "Had to Cry Today",
+  "Do What You Like",
 ]

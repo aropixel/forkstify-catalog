@@ -5,4 +5,25 @@ spotify = "0ADS8B9CUYtbFLvjT99Ktw"
 begin = "1969"
 origin = "Yvelines"
 
-tags = ["fr"]
+tags = ["french-house", "house", "electro", "electro-house", "fr"]
+
+tops = [
+  "The Child",
+  "Party People",
+  "Time",
+  "Brain Leech",
+  "Aurora",
+  "The Game",
+  "Gordini Mix",
+  "Hello Inc.",
+  "Belmondo",
+]
+
+links = [
+  { to = "etienne-de-crecy", type = "similar", proximity = 5, note = "Close French touch collaborator with the same filtered-house sound." },
+  { to = "cassius", type = "scene", proximity = 4, note = "Leading figures of 1990s Parisian French house." },
+  { to = "daft-punk", type = "scene", proximity = 4, note = "The defining French touch act from the same era." },
+  { to = "demon", type = "scene", proximity = 4, note = "French touch producer who remixed The Child." },
+  { to = "dj-falcon", type = "scene", proximity = 3, note = "French house producer from the same circle who remixed Hello Inc." },
+  { to = "mr-oizo", type = "scene", proximity = 3, note = "French electro peer who also remixed his work." },
+]

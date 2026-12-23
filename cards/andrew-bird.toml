@@ -5,4 +5,25 @@ spotify = "4uSftVc3FPWe6RJuMZNEe9"
 begin = "1973"
 origin = "Lake Forest"
 
-tags = ["us"]
+tags = ["indie-folk", "chamber-pop", "indie-rock", "singer-songwriter", "us"]
+
+tops = [
+  "Fake Palindromes",
+  "Tables and Chairs",
+  "Sovay",
+  "Imitosis",
+  "Heretics",
+  "Fitz and the Dizzyspells",
+  "Pulaski",
+  "Eyeoneye",
+  "A Nervous Tic Motion of the Head to the Left",
+  "Lusitania",
+]
+
+links = [
+  { to = "owen-pallett", type = "similar", proximity = 5, note = "A violinist who builds chamber-pop songs from looped strings." },
+  { to = "sufjan-stevens", type = "similar", proximity = 4, note = "Ornate, literate indie folk and chamber pop from the same 2000s wave." },
+  { to = "patrick-watson", type = "similar", proximity = 3, note = "Whimsical, cinematic chamber pop." },
+  { to = "iron-and-wine", type = "similar", proximity = 3, note = "Gentle, literate indie folk." },
+  { to = "calexico", type = "similar", proximity = 3, note = "Rootsy, cinematic indie folk with a lot of instrumental colour." },
+]

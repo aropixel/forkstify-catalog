@@ -5,4 +5,24 @@ spotify = "2XkCa3HcntokIgOP5N3QO7"
 begin = "1992"
 origin = "Toulon"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "alternative-pop", "fr"]
+
+tops = [
+  "Non non non (Écouter Barbara)",
+  "Moi c’est",
+  "Calamity Jane",
+  "Facile",
+  "Dhaouw",
+  "Gangster",
+  "Je ne t’ai jamais aimé",
+  "Dans la peau (edit radio)",
+  "Marine",
+  "Ma sœur",
+]
+
+links = [
+  { to = "juliette-armanet", type = "scene", proximity = 3, note = "French pop singer from the same generation of the new chanson." },
+  { to = "clara-luciani", type = "scene", proximity = 3, note = "French pop artist from the same era, bridging chanson and pop." },
+  { to = "christine-and-the-queens", type = "scene", proximity = 3, note = "Leading French art-pop artist of the 2010s with a similar mix of chanson and electronics." },
+  { to = "zaz", type = "similar", proximity = 3, note = "Retro-flavoured chanson pop like Camélia Jordana's early records." },
+]

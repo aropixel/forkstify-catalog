@@ -6,4 +6,24 @@ begin = "2014"
 end = "2019"
 origin = "Rennes"
 
-tags = ["fr", "2010s"]
+tags = ["pop-rap", "cloud-rap", "alternative-hip-hop", "fr", "2010s"]
+
+tops = [
+  "Cache-Cache",
+  "Enfants terribles",
+  "Pierre, feuille, papier, ciseaux",
+  "Château de sable",
+  "Borderline",
+  "Talkie-walkie",
+  "Été triste",
+  "Mode avion",
+  "Adieu bientôt",
+  "Marion",
+]
+
+links = [
+  { to = "lorenzo", type = "scene", proximity = 3, note = "Part of the same wave of young French rap from the mid-2010s that mixed humour with internet culture." },
+  { to = "lomepal", type = "similar", proximity = 3, note = "Melancholy, pop-leaning French rap from the same period." },
+  { to = "romeo-elvis", type = "similar", proximity = 3, note = "A fellow French-language rapper with a pop sound and an adolescent, offbeat tone." },
+  { to = "orelsan", type = "influence", proximity = 3, note = "A forerunner of self-mocking, suburban-youth French rap." },
+]

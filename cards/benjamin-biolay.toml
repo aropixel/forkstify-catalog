@@ -5,4 +5,24 @@ spotify = "26Kq9bSJsElA93PflKEB1A"
 begin = "1973"
 origin = "Villefranche-sur-Saône"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "art-pop", "chamber-pop", "pop-rock", "fr"]
+
+tops = [
+  "La Superbe",
+  "Padam",
+  "Comme une voiture volée",
+  "Ton héritage",
+  "Les Cerfs‐volants",
+  "Profite",
+  "Qu’est ce que ça peut faire ?",
+  "Parc fermé",
+  "Négatif",
+]
+
+links = [
+  { to = "serge-gainsbourg", type = "influence", proximity = 5, note = "Lush string arrangements, spoken-sung delivery and decadent French pop." },
+  { to = "alain-bashung", type = "similar", proximity = 4, note = "Dark, literary French rock-chanson." },
+  { to = "etienne-daho", type = "similar", proximity = 4, note = "Elegant, melancholy French pop." },
+  { to = "keren-ann", type = "similar", proximity = 4, note = "Longtime collaborator in hushed, refined French pop." },
+  { to = "vincent-delerm", type = "scene", proximity = 3, note = "Both came out of the 2000s new French chanson wave." },
+]

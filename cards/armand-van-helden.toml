@@ -5,4 +5,26 @@ spotify = "3cQA9WH8liZfeja1DxcDYE"
 begin = "1970"
 origin = "Boston"
 
-tags = []
+tags = ["house", "speed-garage", "ghetto-house", "electro-house"]
+
+tops = [
+  "You Don’t Know Me",
+  "My My My",
+  "The Funk Phenomena",
+  "Flowerz",
+  "Koochy",
+  "Witch Doktor",
+  "Ultrafunkula",
+  "Hear My Name",
+  "Into Your Eyes",
+  "Psychic Bounty Killaz",
+]
+
+links = [
+  { to = "todd-terry", type = "influence", proximity = 4, note = "Sample-heavy New York house that shaped his production style." },
+  { to = "masters-at-work", type = "scene", proximity = 4, note = "Pillars of 90s New York house and remix culture." },
+  { to = "erick-morillo", type = "scene", proximity = 4, note = "Strictly Rhythm-era US house producer of the same generation." },
+  { to = "dj-sneak", type = "similar", proximity = 4, note = "Filtered, funky ghetto-tinged house of the late 90s." },
+  { to = "basement-jaxx", type = "similar", proximity = 3, note = "Genre-mashing, bass-heavy house with pop crossover hits." },
+  { to = "roger-sanchez", type = "scene", proximity = 3, note = "New York house DJ-producer with chart crossover at the same time." },
+]

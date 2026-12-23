@@ -6,4 +6,26 @@ begin = "1990"
 end = "2020"
 origin = "Liverpool"
 
-tags = ["uk", "90s"]
+tags = ["death-doom-metal", "gothic-metal", "progressive-rock", "alternative-rock", "uk", "90s"]
+
+tops = [
+  "Fragile Dreams",
+  "Untouchable, Part 1",
+  "Untouchable, Part 2",
+  "Deep",
+  "Flying",
+  "Anathema",
+  "Dreaming Light",
+  "A Natural Disaster",
+  "Sleepless",
+  "Springfield",
+]
+
+links = [
+  { to = "my-dying-bride", type = "scene", proximity = 5, note = "Part of the early-90s British death-doom trio on Peaceville, alongside Paradise Lost." },
+  { to = "paradise-lost", type = "scene", proximity = 5, note = "Peaceville death-doom pioneers who also moved toward gothic rock later on." },
+  { to = "katatonia", type = "similar", proximity = 5, note = "Took the same path from doom metal to melancholic atmospheric rock." },
+  { to = "porcupine-tree", type = "similar", proximity = 4, note = "Shares their later sound of emotional, atmospheric progressive rock." },
+  { to = "pink-floyd", type = "influence", proximity = 4, note = "A big influence on their later atmospheric style; they have also covered Pink Floyd songs." },
+  { to = "opeth", type = "similar", proximity = 3, note = "Another band that moved from extreme metal to melancholic progressive music." },
+]

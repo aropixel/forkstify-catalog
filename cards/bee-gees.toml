@@ -6,4 +6,25 @@ begin = "1958"
 end = "2003"
 origin = "Redcliffe"
 
-tags = ["uk", "50s"]
+tags = ["disco", "soft-rock", "baroque-pop", "pop", "uk", "50s"]
+
+tops = [
+  "Stayin’ Alive",
+  "How Deep Is Your Love",
+  "Night Fever",
+  "Massachusetts",
+  "To Love Somebody",
+  "Jive Talkin’",
+  "You Should Be Dancing",
+  "Tragedy",
+  "Too Much Heaven",
+  "How Can You Mend a Broken Heart",
+]
+
+links = [
+  { to = "the-beatles", type = "influence", proximity = 4, note = "Their 1960s baroque pop was steeped in Beatles harmony and songcraft." },
+  { to = "abba", type = "similar", proximity = 4, note = "Harmony-driven pop that moved into disco in the 1970s." },
+  { to = "kc-and-the-sunshine-band", type = "scene", proximity = 3, note = "Disco hitmakers of the same mid-1970s Miami scene." },
+  { to = "chic", type = "similar", proximity = 3, note = "Defining late-1970s disco hit machine." },
+  { to = "the-hollies", type = "similar", proximity = 3, note = "1960s British harmony pop with lush vocal blends." },
+]

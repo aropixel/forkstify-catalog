@@ -5,4 +5,25 @@ spotify = "0d5ZwMtCer8dQdOPAgWhe7"
 begin = "2000"
 origin = "Bagnols-sur-Cèze"
 
-tags = ["fr", "2000s"]
+tags = ["blackgaze", "shoegaze", "post-metal", "post-rock", "fr", "2000s"]
+
+tops = [
+  "Souvenirs d’un autre monde",
+  "Percées de lumière",
+  "Autre temps",
+  "Là où naissent les couleurs nouvelles",
+  "Opale",
+  "Kodama",
+  "Protection",
+  "Sapphire",
+  "Le Secret",
+  "L’Envol",
+]
+
+links = [
+  { to = "les-discrets", type = "similar", proximity = 5, note = "Dreamy French blackgaze-folk from the same circle; they shared a split EP." },
+  { to = "deafheaven", type = "similar", proximity = 4, note = "Leading blackgaze band that took black metal and shoegaze in the direction Alcest pioneered." },
+  { to = "slowdive", type = "influence", proximity = 4, note = "Classic shoegaze whose ethereal wall of sound shaped Alcest's style." },
+  { to = "agalloch", type = "similar", proximity = 3, note = "Atmospheric, melancholic metal blending post-rock and folk." },
+  { to = "year-of-no-light", type = "scene", proximity = 3, note = "French post-metal contemporaries in the same atmospheric scene." },
+]

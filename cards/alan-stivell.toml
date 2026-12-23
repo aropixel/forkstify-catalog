@@ -5,4 +5,26 @@ spotify = "5qEhKFhIXtSGi9Gw449LKX"
 begin = "1944"
 origin = "Riom"
 
-tags = ["fr"]
+tags = ["celtic", "celtic-rock", "folk-rock", "celtic-new-age", "fr"]
+
+tops = [
+  "Tri martolod",
+  "Suite sudarmoricaine",
+  "Brian Boru",
+  "Pop-Plinn",
+  "Son ar chistr",
+  "The Wind of Keltia",
+  "Ys",
+  "Kimiad",
+  "Gwerz maro pontkalleg - barzaz breiz",
+  "Je suis né au milieu de la mer",
+]
+
+links = [
+  { to = "tri-yann", type = "scene", proximity = 4, note = "Leaders of the same 1970s Breton folk revival." },
+  { to = "gilles-servat", type = "scene", proximity = 4, note = "A Breton singer of the same cultural and political revival." },
+  { to = "malicorne", type = "similar", proximity = 3, note = "French folk rock that came out of the same revival." },
+  { to = "the-chieftains", type = "similar", proximity = 3, note = "Irish traditional musicians who also brought Celtic music worldwide." },
+  { to = "clannad", type = "similar", proximity = 3, note = "Celtic music mixed with folk and new-age textures." },
+  { to = "denez-prigent", type = "influence", proximity = 3, note = "A later Breton artist who continues Stivell's mix of tradition and modern sounds." },
+]

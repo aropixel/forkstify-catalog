@@ -5,4 +5,26 @@ spotify = "26T3LtbuGT1Fu9m0eRq5X3"
 begin = "2006"
 origin = "Bowling Green"
 
-tags = ["us", "2000s"]
+tags = ["garage-rock-revival", "alternative-rock", "indie-rock", "psychedelic-rock", "us", "2000s"]
+
+tops = [
+  "Ain't No Rest for the Wicked",
+  "Cigarette Daydreams",
+  "Come a Little Closer",
+  "Trouble",
+  "Shake Me Down",
+  "Back Against the Wall",
+  "Mess Around",
+  "Ready to Let Go",
+  "Spiderhead",
+  "Neon Pill",
+]
+
+links = [
+  { to = "the-black-keys", type = "similar", proximity = 4, note = "Bluesy garage rock; Dan Auerbach produced Tell Me I'm Pretty." },
+  { to = "arctic-monkeys", type = "similar", proximity = 4, note = "Garage-revival guitar rock with a sneering frontman, from the same generation." },
+  { to = "the-strokes", type = "similar", proximity = 3, note = "Wiry, catchy garage rock revival." },
+  { to = "kings-of-leon", type = "similar", proximity = 3, note = "Southern US garage rock bands built around brothers." },
+  { to = "portugal-the-man", type = "similar", proximity = 3, note = "Alternative rock with a psychedelic edge that made it onto rock radio in the 2010s." },
+  { to = "pixies", type = "influence", proximity = 4, note = "Their loud-quiet alternative rock clearly shaped Cage the Elephant's early records." },
+]

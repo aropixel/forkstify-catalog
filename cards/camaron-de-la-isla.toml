@@ -6,4 +6,26 @@ begin = "1950"
 end = "1992"
 origin = "San Fernando"
 
-tags = ["es"]
+tags = ["flamenco", "nuevo-flamenco", "buleria", "es"]
+
+tops = [
+  "La leyenda del tiempo",
+  "Volando voy",
+  "Como el agua (Tangos)",
+  "Soy gitano (tangos)",
+  "Nana del caballo grande",
+  "Bahía de Cádiz",
+  "Potro de rabia y miel (bulerías)",
+  "Barrio de Santa María (Alegrías)",
+  "Al verte las flores lloran (Bulerías)",
+  "Viviré",
+]
+
+links = [
+  { to = "paco-de-lucia", type = "similar", proximity = 5, note = "His key guitar partner on the classic albums; together they reshaped flamenco." },
+  { to = "tomatito", type = "similar", proximity = 5, note = "His guitarist from the late 1970s on, closely tied to his later sound." },
+  { to = "enrique-morente", type = "similar", proximity = 4, note = "The other great cantaor who pushed flamenco singing into new territory." },
+  { to = "duquende", type = "influence", proximity = 4, note = "Gitano cantaor whose voice and style come straight from Camarón." },
+  { to = "jose-merce", type = "scene", proximity = 3, note = "Cantaor from Jerez in the same generation and Andalusian Gitano tradition." },
+  { to = "antonio-mairena", type = "influence", proximity = 3, note = "Traditional cante master whose repertoire shaped young Camarón." },
+]

@@ -6,4 +6,25 @@ begin = "1954"
 end = "2011"
 origin = "Lestre"
 
-tags = ["fr"]
+tags = ["chanson-a-texte", "chanson-francaise", "fr"]
+
+tops = [
+  "Il pleut sur la mer",
+  "Mec",
+  "Donne‐moi de mes nouvelles",
+  "Où vont les chevaux quand ils dorment",
+  "Une valse pour rien",
+  "Le Temps de finir la bouteille",
+  "Y'a rien qui s'passe",
+  "Arrose les fleurs",
+  "Nu",
+  "S.D.F",
+]
+
+links = [
+  { to = "romain-didier", type = "similar", proximity = 4, note = "A close collaborator and composer of many of his songs, including the symphonic project." },
+  { to = "jacques-brel", type = "influence", proximity = 4, note = "Leprest's intense, poetic stage chanson comes straight from Brel's tradition." },
+  { to = "jehan", type = "scene", proximity = 4, note = "A chanson singer who championed and recorded Leprest's songs." },
+  { to = "leo-ferre", type = "influence", proximity = 3, note = "Anarchist, poetry-driven chanson in the same vein as Leprest." },
+  { to = "juliette", type = "similar", proximity = 3, note = "Literary, theatrical chanson; she took part in the 'Chez Leprest' tributes." },
+]

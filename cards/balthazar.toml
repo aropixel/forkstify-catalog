@@ -5,4 +5,23 @@ spotify = "4oMBP1OWXtmxyDhAj2aRyQ"
 begin = "2004"
 origin = "Kortrijk"
 
-tags = ["be", "2000s"]
+tags = ["indie-rock", "indie-pop", "art-rock", "be", "2000s"]
+
+tops = [
+  "Fever",
+  "I'll Stay Here",
+  "The Oldest of Sisters",
+  "Do Not Claim Them Anymore",
+  "Bunker",
+  "Then What",
+  "Changes",
+  "Entertainment",
+  "Losers",
+  "Blood Like Wine",
+]
+
+links = [
+  { to = "deus", type = "influence", proximity = 4, note = "The founding band of Belgian art-leaning indie rock, which Balthazar follows." },
+  { to = "girls-in-hawaii", type = "similar", proximity = 4, note = "Melodic, melancholy Belgian indie rock from the same generation." },
+  { to = "tamino", type = "scene", proximity = 3, note = "Part of the same 2010s Belgian indie scene, with a moody, crooning style." },
+]

@@ -6,4 +6,26 @@ begin = "1930"
 end = "1997"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "chanson-a-texte", "fr"]
+
+tops = [
+  "L’Aigle noir \"dédié à Laurence\"",
+  "Göttingen",
+  "Dis, quand reviendras-tu ?",
+  "Nantes",
+  "Le Mal de vivre",
+  "Ma plus belle histoire d’amour",
+  "La Dame brune",
+  "Une petite cantate",
+  "Pierre",
+  "Perlimpinpin",
+]
+
+links = [
+  { to = "jacques-brel", type = "similar", proximity = 5, note = "A giant of the same Left Bank chanson; she recorded a whole album of his songs." },
+  { to = "georges-brassens", type = "similar", proximity = 4, note = "A fellow great of 1950s–60s chanson à texte whom she also covered on record." },
+  { to = "leo-ferre", type = "similar", proximity = 4, note = "A poetic singer-songwriter of the same cabaret generation." },
+  { to = "juliette-greco", type = "scene", proximity = 4, note = "A Paris Rive Gauche singer of the same era." },
+  { to = "anne-sylvestre", type = "scene", proximity = 4, note = "A female author-performer who rose from the same Paris cabaret circuit." },
+  { to = "georges-moustaki", type = "scene", proximity = 3, note = "A chanson songwriter and her duet partner on La Dame brune." },
+]

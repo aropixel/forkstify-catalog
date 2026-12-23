@@ -5,4 +5,27 @@ spotify = "2R21vXR83lH98kGeO99Y66"
 begin = "1992"
 origin = "Carolina"
 
-tags = ["pr"]
+tags = ["trap-latino", "reggaeton", "pr"]
+
+tops = [
+  "China",
+  "Secreto",
+  "Sola",
+  "Quiere beber",
+  "Bebé",
+  "Ayer",
+  "Amanece",
+  "Adictiva",
+  "Adicto",
+  "Súbelo",
+]
+
+links = [
+  { to = "bad-bunny", type = "scene", proximity = 5, note = "Bad Bunny and Anuel AA led the Puerto Rican Latin trap boom together." },
+  { to = "ozuna", type = "scene", proximity = 4, note = "A Puerto Rican urbano star and frequent collaborator, as on 'Bebé'." },
+  { to = "arcangel", type = "similar", proximity = 4, note = "A street-minded Puerto Rican reggaeton and trap veteran who often works with Anuel." },
+  { to = "nengo-flow", type = "similar", proximity = 4, note = "A gritty Puerto Rican trap and reggaeton artist on the same circuit." },
+  { to = "bryant-myers", type = "scene", proximity = 4, note = "A key voice of the first Puerto Rican trap wave." },
+  { to = "farruko", type = "scene", proximity = 4, note = "A Puerto Rican urbano artist from the same trap era who worked with Anuel." },
+  { to = "daddy-yankee", type = "influence", proximity = 4, note = "A reggaeton pioneer who shaped Anuel and features on 'China' and 'Adictiva'." },
+]

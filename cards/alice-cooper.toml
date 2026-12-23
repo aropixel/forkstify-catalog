@@ -5,4 +5,26 @@ spotify = "3EhbVgyfGd7HkpsagwL9GS"
 begin = "1948"
 origin = "Detroit"
 
-tags = ["us"]
+tags = ["hard-rock", "heavy-metal", "glam-rock", "glam-metal", "us"]
+
+tops = [
+  "Welcome to My Nightmare",
+  "Only Women Bleed",
+  "Poison",
+  "I’m Eighteen",
+  "Billion Dollar Babies",
+  "He’s Back (The Man Behind the Mask)",
+  "Feed My Frankenstein",
+  "Hey Stoopid",
+  "Bed of Nails",
+  "How You Gonna See Me Now",
+]
+
+links = [
+  { to = "kiss", type = "similar", proximity = 4, note = "Theatrical 1970s hard rock built around makeup and stage spectacle." },
+  { to = "rob-zombie", type = "influence", proximity = 4, note = "Horror-themed shock rock that comes straight out of Cooper's theatre." },
+  { to = "marilyn-manson", type = "influence", proximity = 4, note = "Took Cooper's shock-rock persona and brought it to industrial metal." },
+  { to = "twisted-sister", type = "influence", proximity = 3, note = "Glam metal showmanship modelled on Alice Cooper." },
+  { to = "w-a-s-p", type = "influence", proximity = 3, note = "Shocking stage shows and anthemic 1980s metal in the Cooper mould." },
+  { to = "the-stooges", type = "scene", proximity = 3, note = "Part of the same Detroit hard rock scene around 1970." },
+]

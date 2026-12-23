@@ -5,4 +5,25 @@ spotify = "5KCph1z3jaSwhtwPzoYp6i"
 begin = "1989"
 origin = "Los Angeles"
 
-tags = ["us", "80s"]
+tags = ["rap-metal", "thrash-metal", "heavy-metal", "crossover-thrash", "us", "80s"]
+
+tops = [
+  "Cop Killer",
+  "Body Count's in the House",
+  "There Goes the Neighborhood",
+  "Born Dead",
+  "No Lives Matter",
+  "Black Hoodie",
+  "Bowels of the Devil",
+  "Talk Shit, Get Shot",
+  "Carnivore",
+  "Manslaughter",
+]
+
+links = [
+  { to = "suicidal-tendencies", type = "similar", proximity = 4, note = "LA crossover of thrash and hardcore, with a street and gang outlook." },
+  { to = "biohazard", type = "similar", proximity = 4, note = "Hardcore-metal riffs with hip hop attitude and urban themes." },
+  { to = "slayer", type = "influence", proximity = 4, note = "Body Count's thrash riffing comes straight from Slayer, whom they have covered." },
+  { to = "rage-against-the-machine", type = "similar", proximity = 3, note = "Political rap-meets-metal from early-90s Los Angeles." },
+  { to = "anthrax", type = "similar", proximity = 3, note = "Thrash band that pioneered the rap-metal crossover." },
+]

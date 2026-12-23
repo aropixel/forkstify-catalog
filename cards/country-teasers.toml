@@ -5,4 +5,23 @@ spotify = "0SAeXDSWQw1qRmwTKh9uoU"
 begin = "1993"
 origin = "Edinburgh"
 
-tags = ["uk", "90s"]
+tags = ["post-punk", "alternative-country", "lo-fi", "noise-rock", "uk", "90s"]
+
+tops = [
+  "Anytime, Cowboy",
+  "Some Hole",
+  "Black Change",
+  "Number 1 Man",
+  "Golden Apples",
+  "Spiderman in the Flesh",
+  "Women & Children First",
+  "Thank You God for Making Me an Angel",
+  "Panty Shots",
+  "Stand by Your Man",
+]
+
+links = [
+  { to = "the-fall", type = "influence", proximity = 5, note = "Ben Wallers' sneering, repetitive post-punk owes a lot to Mark E. Smith's Fall." },
+  { to = "pussy-galore", type = "similar", proximity = 3, note = "Abrasive, trashy, provocative lo-fi rock that takes roots music apart." },
+  { to = "royal-trux", type = "similar", proximity = 3, note = "Shambolic lo-fi deconstruction of American rock and country forms." },
+]

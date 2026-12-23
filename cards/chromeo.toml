@@ -5,4 +5,25 @@ spotify = "2mV8aJphiSHYJf43DxL7Gt"
 begin = "2001"
 origin = "Montréal"
 
-tags = ["ca", "2000s"]
+tags = ["electro-funk", "synth-funk", "nu-disco", "boogie", "ca", "2000s"]
+
+tops = [
+  "Needy Girl",
+  "Tenderoni",
+  "Fancy Footwork",
+  "Bonafied Lovin' (Tough Guys)",
+  "Jealous (I Ain’t With It)",
+  "Night by Night",
+  "Hot Mess",
+  "Don't Turn the Lights On",
+  "Momma's Boy",
+  "Come Alive",
+]
+
+links = [
+  { to = "breakbot", type = "similar", proximity = 4, note = "Retro 80s boogie and electro-funk with a modern French-touch shine." },
+  { to = "zapp", type = "influence", proximity = 4, note = "Talk-box electro-funk is the core of Chromeo's sound." },
+  { to = "daft-punk", type = "similar", proximity = 3, note = "Filtered, vocoder-heavy funk revival for the dance floor." },
+  { to = "hall-and-oates", type = "influence", proximity = 3, note = "A smooth 80s pop-soul model they openly admire." },
+  { to = "mayer-hawthorne", type = "similar", proximity = 3, note = "Retro soul-funk revival with a wink." },
+]

@@ -6,4 +6,26 @@ begin = "1929"
 end = "2004"
 origin = "Toulouse"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "vocal-jazz", "jazz", "fr"]
+
+tops = [
+  "Ô Toulouse",
+  "Nougayork",
+  "Cécile, ma fille",
+  "Armstrong",
+  "Le Jazz et la Java",
+  "Tu verras",
+  "Il faut tourner la page",
+  "Bidonville (Berimbau)",
+  "Le Cinéma",
+  "Je suis sous…",
+]
+
+links = [
+  { to = "henri-salvador", type = "similar", proximity = 4, note = "Another French singer who blended chanson with jazz and Brazilian rhythms." },
+  { to = "bernard-lavilliers", type = "similar", proximity = 4, note = "Poetic French chanson soaked in Brazilian music and world rhythms." },
+  { to = "serge-gainsbourg", type = "scene", proximity = 3, note = "Jazz-leaning chanson writer from the same 1960s Paris scene." },
+  { to = "charles-trenet", type = "influence", proximity = 4, note = "His swinging, playful chanson style was a model for Nougaro's rhythmic wordplay." },
+  { to = "maurane", type = "influence", proximity = 3, note = "A jazz-chanson singer who openly followed Nougaro and recorded an album of his songs." },
+  { to = "jacques-higelin", type = "similar", proximity = 3, note = "An exuberant, theatrical French singer-poet with a love of jazz." },
+]

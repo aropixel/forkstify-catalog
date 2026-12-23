@@ -5,4 +5,25 @@ spotify = "2yDodJUwXfdHzg4crwslUp"
 begin = "2008"
 origin = "Los Angeles"
 
-tags = ["us", "2000s"]
+tags = ["garage-rock-revival", "psychedelic-rock", "surf-rock", "jangle-pop", "us", "2000s"]
+
+tops = [
+  "Catamaran",
+  "Tell Me (What's on Your Mind)",
+  "Don’t You Forget It",
+  "Busman's Holiday",
+  "Had It All",
+  "Worship the Sun",
+  "Famous Phone Figure",
+  "No Voodoo",
+  "Sacred Sands",
+  "Long Journey",
+]
+
+links = [
+  { to = "the-growlers", type = "similar", proximity = 5, note = "Southern California 'beach goth' bands with a laid-back retro garage-psych sound." },
+  { to = "mystic-braves", type = "scene", proximity = 4, note = "A Los Angeles revival band with the same 60s jangle and reverb." },
+  { to = "tijuana-panthers", type = "scene", proximity = 4, note = "Southern California surf-tinged garage pop from the same era." },
+  { to = "the-byrds", type = "influence", proximity = 4, note = "The jangling 12-string folk rock sound Allah-Las draw on directly." },
+  { to = "love", type = "influence", proximity = 4, note = "Classic 60s Los Angeles psych-pop that shaped their sound." },
+]

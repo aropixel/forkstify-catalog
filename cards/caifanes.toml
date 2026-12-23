@@ -5,4 +5,26 @@ spotify = "1GImnM7WYVp95431ypofy9"
 begin = "1987"
 origin = "Ciudad de México"
 
-tags = ["mx", "80s"]
+tags = ["latin-rock", "alternative-rock", "gothic-rock", "new-wave", "mx", "80s"]
+
+tops = [
+  "La negra Tomasa",
+  "Afuera",
+  "Viento",
+  "No dejes que...",
+  "Nubes",
+  "Aviéntame",
+  "La Celula Que Explota",
+  "Mátenme porque me muero",
+  "Nunca me voy a transformar en ti",
+  "Detras De Ti",
+]
+
+links = [
+  { to = "cafe-tacvba", type = "scene", proximity = 4, note = "Leading bands of Mexican rock en tu idioma in the late 1980s and 1990s." },
+  { to = "maldita-vecindad-y-los-hijos-del-quinto-patio", type = "scene", proximity = 4, note = "Came out of the same Mexico City rock scene around 1988." },
+  { to = "soda-stereo", type = "similar", proximity = 4, note = "New-wave-flavoured Latin American rock with a dark, romantic side." },
+  { to = "heroes-del-silencio", type = "similar", proximity = 4, note = "Brooding, mystical Spanish-language rock from the same years." },
+  { to = "the-cure", type = "influence", proximity = 4, note = "Early Caifanes borrowed The Cure's goth look and sound." },
+  { to = "santa-sabina", type = "scene", proximity = 3, note = "Dark, gothic-leaning Mexican rock of the same era." },
+]

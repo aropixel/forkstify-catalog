@@ -5,4 +5,24 @@ spotify = "0ujtf16xyDe6upgQpNNSWo"
 begin = "1974"
 origin = "Besançon"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "musical", "chamber-pop", "fr"]
+
+tops = [
+  "Au Départ",
+  "Grands soirs",
+  "Avant la haine",
+  "Brooklyn Bridge",
+  "As‐tu déjà aimé ?",
+  "Je n’aime que toi",
+  "Couper les virages",
+  "Après moi le déluge",
+  "Pourquoi battait mon cœur",
+]
+
+links = [
+  { to = "vincent-delerm", type = "similar", proximity = 4, note = "Literary, melancholic new French chanson of the same generation." },
+  { to = "benjamin-biolay", type = "similar", proximity = 4, note = "Orchestral, romantic modern chanson." },
+  { to = "michel-legrand", type = "influence", proximity = 4, note = "The Demy-Legrand sung film tradition directly inspires his film musicals." },
+  { to = "etienne-daho", type = "similar", proximity = 3, note = "Elegant, melancholic French pop." },
+  { to = "barbara", type = "influence", proximity = 3, note = "Intimate piano chanson about love and loss." },
+]

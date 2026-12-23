@@ -5,4 +5,25 @@ spotify = "6xoAWsIOZxJVPpo7Qvqaqv"
 begin = "1969"
 origin = "Thiais"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "fr"]
+
+tops = [
+  "L’Effet papillon",
+  "Le Dîner",
+  "Je suis de celles",
+  "Le Zoo de Vincennes",
+  "Les Râteaux",
+  "Dis‐lui oui",
+  "L’Or de nos vies",
+  "Maritie et Gilbert Carpentier",
+  "Quatre murs et un toit",
+  "Feu de joie",
+]
+
+links = [
+  { to = "vincent-delerm", type = "scene", proximity = 5, note = "Part of the same 2000s 'nouvelle chanson française' wave of wry, everyday-life songs." },
+  { to = "renaud", type = "influence", proximity = 4, note = "Funny, sharply observed story songs that Bénabar builds on." },
+  { to = "thomas-fersen", type = "similar", proximity = 4, note = "Whimsical, storytelling French chanson." },
+  { to = "sanseverino", type = "scene", proximity = 3, note = "From the same playful new chanson scene of the 2000s." },
+  { to = "cali", type = "scene", proximity = 3, note = "From the same generation of French chanson singers." },
+]

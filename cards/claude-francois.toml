@@ -6,4 +6,25 @@ begin = "1939"
 end = "1978"
 origin = "Al Ismā‘īlīyah"
 
-tags = ["fr"]
+tags = ["ye-ye", "chanson-francaise", "disco", "pop", "fr"]
+
+tops = [
+  "Comme d’habitude",
+  "Alexandrie Alexandra",
+  "Le Lundi au soleil",
+  "Belles ! Belles ! Belles !",
+  "Cette année-là",
+  "Magnolias for ever",
+  "Le téléphone pleure",
+  "Si j'avais un marteau",
+  "Chanson populaire",
+  "Le Mal Aimé",
+]
+
+links = [
+  { to = "johnny-hallyday", type = "scene", proximity = 4, note = "Fellow French star of the yé-yé generation, also known for adapting US hits." },
+  { to = "joe-dassin", type = "scene", proximity = 4, note = "Big French variety-pop hitmaker of the 1970s." },
+  { to = "mike-brant", type = "similar", proximity = 4, note = "1970s French variety pop with big emotional ballads." },
+  { to = "sheila", type = "scene", proximity = 4, note = "Yé-yé idol who also moved into disco." },
+  { to = "c-jerome", type = "similar", proximity = 3, note = "1970s French dance-variety pop in Cloclo's style." },
+]

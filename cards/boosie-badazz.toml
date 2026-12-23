@@ -5,4 +5,26 @@ spotify = "6z7xFFHxYkE9t8bwIF0Bvg"
 begin = "1982"
 origin = "Baton Rouge"
 
-tags = ["us"]
+tags = ["southern-hip-hop", "gangsta-rap", "dirty-south", "us"]
+
+tops = [
+  "Set It Off",
+  "Wipe Me Down",
+  "Zoom",
+  "Independent",
+  "Better Believe It",
+  "Bad Bitch",
+  "Smoking on Purple",
+  "Goin’ Thru Some Thangs",
+  "Wonder Why Your Child So Bad",
+  "Do It Big",
+]
+
+links = [
+  { to = "webbie", type = "scene", proximity = 5, note = "Baton Rouge partner on Trill Entertainment; they made many tracks and records together." },
+  { to = "kevin-gates", type = "scene", proximity = 4, note = "Baton Rouge rapper who came up after Boosie with the same raw, emotional street rap." },
+  { to = "foxx", type = "scene", proximity = 4, note = "Trill Entertainment labelmate, the lead artist on “Wipe Me Down”." },
+  { to = "ugk", type = "influence", proximity = 4, note = "Southern gangsta rap pioneers whose country-rap style shaped Boosie's sound." },
+  { to = "mo3", type = "similar", proximity = 3, note = "Dallas street rapper and close collaborator on Badazz MO3." },
+  { to = "young-bleed", type = "scene", proximity = 3, note = "An earlier Baton Rouge gangsta rapper from the same local scene." },
+]

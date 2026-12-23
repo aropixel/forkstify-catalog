@@ -6,4 +6,26 @@ begin = "1909"
 end = "1986"
 origin = "Chicago"
 
-tags = ["us"]
+tags = ["swing", "big-band", "jazz", "us"]
+
+tops = [
+  "Sing, Sing, Sing",
+  "Let's Dance",
+  "Stompin' at the Savoy",
+  "Don't Be That Way",
+  "King Porter Stomp",
+  "Moonglow",
+  "And the Angels Sing",
+  "Bugle Call Rag",
+  "Jersey Bounce",
+  "Why Don’t You Do Right",
+]
+
+links = [
+  { to = "artie-shaw", type = "similar", proximity = 5, note = "The other great clarinettist-bandleader of the swing era, and Goodman's main rival." },
+  { to = "count-basie", type = "scene", proximity = 4, note = "A leading big band of the same swing years, whose tunes Goodman often played." },
+  { to = "glenn-miller", type = "similar", proximity = 4, note = "Another hugely popular swing big band of the late 1930s." },
+  { to = "tommy-dorsey", type = "similar", proximity = 4, note = "A big swing dance band from the same period." },
+  { to = "chick-webb", type = "scene", proximity = 3, note = "Savoy Ballroom bandleader; their famous 1938 band battle sums up the era." },
+  { to = "jimmie-noone", type = "influence", proximity = 3, note = "Chicago clarinettist whose style shaped the young Goodman." },
+]

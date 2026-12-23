@@ -5,4 +5,24 @@ spotify = "1G0YV9WooUBjrwDq0Q7EFK"
 begin = "1994"
 origin = "Montréal"
 
-tags = []
+tags = ["alternative-pop", "pop", "alternative-r-and-b"]
+
+tops = [
+  "Big Boy",
+  "Main Girl",
+  "Dirty Dirty",
+  "Like It Doesn't Hurt",
+  "Passive Aggressive",
+  "Meaningless",
+  "Faufile",
+  "Confetti",
+  "Feel Good",
+  "Sun Goes Down (Buddy)",
+]
+
+links = [
+  { to = "lana-del-rey", type = "similar", proximity = 4, note = "Sultry, melancholy vocal pop with a retro shade." },
+  { to = "lorde", type = "similar", proximity = 3, note = "Minimal, moody alternative pop led by a distinctive female voice." },
+  { to = "cour-de-pirate", type = "scene", proximity = 3, note = "Montreal singer-songwriter who moves between French and English pop." },
+  { to = "amy-winehouse", type = "influence", proximity = 3, note = "A soul-tinged vocal model; Cardin has covered Back to Black." },
+]

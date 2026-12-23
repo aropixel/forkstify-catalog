@@ -5,4 +5,26 @@ spotify = "37PL04N8kBWWW69jdrMMWT"
 begin = "2016"
 origin = "Amsterdam"
 
-tags = ["nl", "2010s"]
+tags = ["anatolian-rock", "psychedelic-rock", "turkish-folk", "psychedelic-pop", "nl", "2010s"]
+
+tops = [
+  "Goca Dünya",
+  "Tatlı Dile Güler Yüze",
+  "Cemalım",
+  "Halkalı Şeker",
+  "Kırşehir'in Gülleri",
+  "Yüce Dağ Başında",
+  "Süpürgesi Yoncadan",
+  "Ordunun Dereleri",
+  "Leyla",
+  "Badi Sabah Olmadan",
+]
+
+links = [
+  { to = "derya-yildirim-and-grup-simsek", type = "similar", proximity = 5, note = "A European band reworking Turkish folk as psychedelic rock." },
+  { to = "erkin-koray", type = "influence", proximity = 4, note = "A pioneer of the 70s Anatolian rock they revive." },
+  { to = "selda-bagcan", type = "influence", proximity = 4, note = "Her psych-folk recordings of Turkish folk songs are a key model." },
+  { to = "baris-manco", type = "influence", proximity = 4, note = "Classic Anatolian rock that fused folk and rock." },
+  { to = "gaye-su-akyol", type = "similar", proximity = 4, note = "A modern psychedelic take on Anatolian rock." },
+  { to = "khruangbin", type = "similar", proximity = 3, note = "Groovy, psych-tinged reworkings of non-Western 60s and 70s music." },
+]

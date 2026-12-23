@@ -5,4 +5,25 @@ spotify = "08F3Y3SctIlsOEmKd6dnH8"
 begin = "1948"
 origin = "Marylebone"
 
-tags = ["uk"]
+tags = ["folk-rock", "singer-songwriter", "soft-rock", "folk-pop", "uk"]
+
+tops = [
+  "Wild World",
+  "Father and Son",
+  "Peace Train",
+  "Moonshadow",
+  "Morning Has Broken",
+  "Lady D'Arbanville",
+  "Matthew and Son",
+  "The First Cut Is the Deepest",
+  "Oh Very Young",
+  "Where Do the Children Play?",
+]
+
+links = [
+  { to = "james-taylor", type = "similar", proximity = 4, note = "Gentle, confessional early-'70s acoustic singer-songwriter." },
+  { to = "nick-drake", type = "similar", proximity = 4, note = "British acoustic folk songwriting from the same years." },
+  { to = "donovan", type = "scene", proximity = 4, note = "London folk-pop with a spiritual leaning, from the '60s and '70s." },
+  { to = "simon-and-garfunkel", type = "similar", proximity = 3, note = "Melodic, reflective folk pop." },
+  { to = "carole-king", type = "similar", proximity = 3, note = "Piano and acoustic songwriting from the early-'70s singer-songwriter boom." },
+]

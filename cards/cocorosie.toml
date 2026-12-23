@@ -5,4 +5,25 @@ spotify = "05fo024EFotg9songSENOZ"
 begin = "2003"
 origin = "Paris"
 
-tags = ["us", "2000s"]
+tags = ["freak-folk", "indietronica", "avant-folk", "experimental-hip-hop", "us", "2000s"]
+
+tops = [
+  "Beautiful Boyz",
+  "By Your Side",
+  "Terrible Angels",
+  "Rainbowarriors",
+  "Lemonade",
+  "Good Friday",
+  "Jesus ♥’s Me",
+  "Noah’s Ark",
+  "Werewolf",
+  "Gravediggress",
+]
+
+links = [
+  { to = "antony-and-the-johnsons", type = "similar", proximity = 4, note = "Ghostly, gender-blurring art folk; Anohni sang on several CocoRosie tracks." },
+  { to = "devendra-banhart", type = "scene", proximity = 4, note = "A leading figure of the mid-2000s freak folk wave they belonged to." },
+  { to = "joanna-newsom", type = "scene", proximity = 3, note = "Strange, childlike voice in the same freak folk generation." },
+  { to = "bjork", type = "influence", proximity = 3, note = "Mixing electronic beats with eccentric vocals paved the way for their sound." },
+  { to = "bat-for-lashes", type = "similar", proximity = 3, note = "Mystical, theatrical female art pop drawing on folk." },
+]

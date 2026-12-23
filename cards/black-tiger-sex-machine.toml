@@ -5,4 +5,25 @@ spotify = "0o9qzOHuHkGZ3xMFKpMFkC"
 begin = "2009"
 origin = "Montréal"
 
-tags = ["ca", "2000s"]
+tags = ["dubstep", "electro-house", "midtempo-bass", "brostep", "ca", "2000s"]
+
+tops = [
+  "Zombie",
+  "Religion",
+  "Lions",
+  "Cheatcode",
+  "Numbers",
+  "Rezorecta",
+  "Madness",
+  "Leaders",
+  "Punks",
+  "Die a God",
+]
+
+links = [
+  { to = "excision", type = "similar", proximity = 4, note = "Heavy Canadian bass music with big live shows." },
+  { to = "sullivan-king", type = "similar", proximity = 4, note = "Metal-tinged dubstep; he remixed “Armada”." },
+  { to = "kai-wachi", type = "similar", proximity = 4, note = "Dark Canadian bass producer who remixed them often." },
+  { to = "zomboy", type = "similar", proximity = 3, note = "Aggressive, horror-themed dubstep and electro." },
+  { to = "rezz", type = "similar", proximity = 3, note = "Dark, hypnotic Canadian midtempo bass." },
+]

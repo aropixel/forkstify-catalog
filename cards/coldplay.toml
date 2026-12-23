@@ -5,4 +5,26 @@ spotify = "4gzpq5DPGxSnKTe4SA8HAU"
 begin = "1996"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["pop-rock", "alternative-rock", "post-britpop", "pop", "uk", "90s"]
+
+tops = [
+  "Yellow",
+  "The Scientist",
+  "Clocks",
+  "Fix You",
+  "Viva la vida",
+  "Paradise",
+  "A Sky Full of Stars",
+  "In My Place",
+  "Speed of Sound",
+  "Something Just Like This",
+]
+
+links = [
+  { to = "keane", type = "similar", proximity = 5, note = "Piano-led, emotive British pop rock from the same post-Britpop wave." },
+  { to = "travis", type = "influence", proximity = 4, note = "Their melancholic guitar pop paved the way for early Coldplay." },
+  { to = "snow-patrol", type = "similar", proximity = 4, note = "Big, earnest anthemic rock from the 2000s British Isles." },
+  { to = "u2", type = "influence", proximity = 4, note = "A model for Coldplay's stadium-sized, uplifting anthems." },
+  { to = "radiohead", type = "influence", proximity = 3, note = "The atmospheric, falsetto-led rock of The Bends shaped early Coldplay." },
+  { to = "onerepublic", type = "similar", proximity = 3, note = "American piano pop rock in a very Coldplay-like vein." },
+]

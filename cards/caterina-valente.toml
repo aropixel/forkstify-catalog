@@ -6,4 +6,25 @@ begin = "1931"
 end = "2024"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["schlager", "traditional-pop", "vocal-jazz", "latin-pop", "fr"]
+
+tops = [
+  "Ganz Paris träumt von der Liebe",
+  "Malaguena",
+  "The Breeze and I (Andalucia)",
+  "Komm ein bisschen mit nach Italien",
+  "Steig in das Traumboot der Liebe",
+  "Es geht besser, besser, besser",
+  "Sing, Baby, sing",
+  "Spiel noch einmal für mich, Habanero",
+  "Bonjour Kathrin",
+  "Tipitipitipso",
+]
+
+links = [
+  { to = "peter-alexander", type = "scene", proximity = 4, note = "Star of the 1950s German-language schlager and film-musical scene." },
+  { to = "vico-torriani", type = "scene", proximity = 3, note = "Multilingual 1950s schlager and variety-show star." },
+  { to = "bibi-johns", type = "scene", proximity = 3, note = "A foreign-born singer who was a star of postwar German schlager." },
+  { to = "connie-francis", type = "similar", proximity = 3, note = "Multilingual pop singer who also recorded in German." },
+  { to = "mina", type = "similar", proximity = 3, note = "Versatile, technically brilliant Continental pop and jazz singer." },
+]

@@ -6,4 +6,25 @@ begin = "1934"
 end = "2020"
 origin = "Lyon"
 
-tags = ["fr"]
+tags = ["chanson-a-texte", "chanson-francaise", "children-s-music", "fr"]
+
+tops = [
+  "Une sorcière comme les autres",
+  "Les Gens qui doutent",
+  "Porteuse d’eau",
+  "Maryvonne",
+  "Lazare et Cécile",
+  "Mon mari est parti",
+  "Non, tu n’as pas de nom",
+  "Frangines",
+  "La Femme du vent",
+  "Les Punaises",
+]
+
+links = [
+  { to = "barbara", type = "similar", proximity = 5, note = "A woman singer-songwriter from the Left Bank cabarets of the same era." },
+  { to = "georges-brassens", type = "scene", proximity = 4, note = "A master of the literary chanson from the same Paris cabaret scene." },
+  { to = "francesca-solleville", type = "scene", proximity = 4, note = "A committed chanson singer from the same generation and the same circles." },
+  { to = "jean-ferrat", type = "scene", proximity = 3, note = "A politically engaged chanson à texte writer of the 1960s and '70s." },
+  { to = "juliette", type = "influence", proximity = 4, note = "A later witty, feminist chanson writer who openly follows in Sylvestre's footsteps." },
+]

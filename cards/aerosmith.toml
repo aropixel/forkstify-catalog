@@ -5,4 +5,26 @@ spotify = "7Ey4PD4MYsKc5I2dolUwbH"
 begin = "1970"
 origin = "Boston"
 
-tags = ["us", "70s"]
+tags = ["hard-rock", "blues-rock", "arena-rock", "glam-metal", "us", "70s"]
+
+tops = [
+  "Dream On",
+  "Sweet Emotion",
+  "Walk This Way",
+  "I Don’t Want to Miss a Thing",
+  "Dude (Looks Like a Lady)",
+  "Crazy",
+  "Cryin'",
+  "Janie’s Got a Gun",
+  "Love in an Elevator",
+  "Livin' on the Edge",
+]
+
+links = [
+  { to = "led-zeppelin", type = "influence", proximity = 4, note = "Blues-based British hard rock that shaped Aerosmith's sound." },
+  { to = "the-rolling-stones", type = "influence", proximity = 4, note = "The Tyler/Perry duo was modeled on Jagger/Richards swagger." },
+  { to = "guns-n-roses", type = "influence", proximity = 4, note = "Bluesy, sleazy hard rock directly descended from Aerosmith." },
+  { to = "the-yardbirds", type = "influence", proximity = 3, note = "The source of Train Kept A Rollin' and their blues-rock roots." },
+  { to = "kiss", type = "scene", proximity = 3, note = "Fellow 1970s American arena hard rock giants." },
+  { to = "bon-jovi", type = "similar", proximity = 3, note = "Late-1980s arena rock and power ballads on the same radio stations." },
+]

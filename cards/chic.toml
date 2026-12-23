@@ -5,4 +5,26 @@ spotify = "0Xf8oDAJYd2D0k3NLI19OV"
 begin = "1976"
 origin = "New York"
 
-tags = ["us", "70s"]
+tags = ["disco", "funk", "r-and-b", "us", "70s"]
+
+tops = [
+  "Le Freak",
+  "Good Times",
+  "I Want Your Love",
+  "Everybody Dance",
+  "Dance, Dance, Dance (Yowsah, Yowsah, Yowsah)",
+  "My Forbidden Lover",
+  "My Feet Keep Dancing",
+  "Soup for One",
+  "Real People",
+  "Chic Cheer",
+]
+
+links = [
+  { to = "sister-sledge", type = "scene", proximity = 5, note = "New York disco act written and produced by Rodgers and Edwards." },
+  { to = "kool-and-the-gang", type = "similar", proximity = 3, note = "Danceable funk and disco hits of the same years." },
+  { to = "change", type = "similar", proximity = 4, note = "Sleek, guitar-and-bass-driven disco-funk in the Chic mould." },
+  { to = "earth-wind-and-fire", type = "similar", proximity = 3, note = "Polished late-'70s funk and disco." },
+  { to = "daft-punk", type = "influence", proximity = 4, note = "French house drew heavily on Chic's grooves; Nile Rodgers played on 'Get Lucky'." },
+  { to = "the-sugarhill-gang", type = "influence", proximity = 3, note = "'Rapper's Delight' was built on the 'Good Times' bass line." },
+]

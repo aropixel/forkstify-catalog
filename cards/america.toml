@@ -5,4 +5,26 @@ spotify = "35U9lQaRWSQISxQAB94Meo"
 begin = "1970"
 origin = "London"
 
-tags = ["us", "70s"]
+tags = ["soft-rock", "folk-rock", "pop-rock", "us", "70s"]
+
+tops = [
+  "A Horse With No Name",
+  "Ventura Highway",
+  "Sister Golden Hair",
+  "Tin Man",
+  "Lonely People",
+  "I Need You",
+  "Daisy Jane",
+  "You Can Do Magic",
+  "Sandman",
+  "Don’t Cross the River",
+]
+
+links = [
+  { to = "crosby-stills-and-nash", type = "similar", proximity = 5, note = "Acoustic guitars and close three-part harmonies in the same early-70s vein." },
+  { to = "eagles", type = "similar", proximity = 4, note = "Laid-back 70s California soft rock with harmonies." },
+  { to = "seals-and-crofts", type = "similar", proximity = 4, note = "Mellow, harmony-led 70s soft rock duo." },
+  { to = "bread", type = "similar", proximity = 4, note = "Gentle melodic soft rock hits from the same years." },
+  { to = "neil-young", type = "influence", proximity = 4, note = "A Horse With No Name was famously likened to his voice and style." },
+  { to = "loggins-and-messina", type = "similar", proximity = 3, note = "Folk-tinged 70s soft rock." },
+]

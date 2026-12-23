@@ -5,4 +5,26 @@ spotify = "4kwxTgCKMipBKhSnEstNKj"
 begin = "2000"
 origin = "Baltimore"
 
-tags = ["us", "2000s"]
+tags = ["neo-psychedelia", "experimental-rock", "freak-folk", "psychedelic-pop", "us", "2000s"]
+
+tops = [
+  "My Girls",
+  "Summertime Clothes",
+  "Brother Sport",
+  "Grass",
+  "Fireworks",
+  "Peacebone",
+  "Leaf House",
+  "The Purple Bottle",
+  "Banshee Beat",
+  "Who Could Win a Rabbit",
+]
+
+links = [
+  { to = "deerhunter", type = "similar", proximity = 4, note = "Hazy, experimental 2000s neo-psychedelic indie." },
+  { to = "black-dice", type = "scene", proximity = 4, note = "Same 2000s Brooklyn experimental scene and label circle." },
+  { to = "gang-gang-dance", type = "scene", proximity = 4, note = "Brooklyn tribal-psychedelic peers of the same era." },
+  { to = "the-beach-boys", type = "influence", proximity = 4, note = "Layered harmonies of Pet Sounds behind their vocals." },
+  { to = "the-flaming-lips", type = "similar", proximity = 3, note = "Joyful, sprawling psychedelic pop." },
+  { to = "dirty-projectors", type = "similar", proximity = 3, note = "Arty, vocally adventurous Brooklyn indie of the same period." },
+]

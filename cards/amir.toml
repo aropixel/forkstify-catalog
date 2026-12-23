@@ -5,4 +5,25 @@ spotify = "6rl53MP8HSoiugpqzA50Zh"
 begin = "1984"
 origin = "Paris"
 
-tags = []
+tags = ["pop", "dance-pop", "chanson-francaise"]
+
+tops = [
+  "J'ai cherché",
+  "On dirait",
+  "États d'amour",
+  "Au cœur de moi",
+  "Longtemps",
+  "Les Rues de ma peine",
+  "Comme Les Oiseaux",
+  "La Fête",
+  "5 minutes avec toi",
+  "Désenchantée",
+]
+
+links = [
+  { to = "kendji-girac", type = "scene", proximity = 4, note = "French TF1/The Voice pop star of the same years." },
+  { to = "slimane", type = "scene", proximity = 4, note = "French pop singer who also rose through The Voice and Eurovision." },
+  { to = "claudio-capeo", type = "scene", proximity = 4, note = "Mainstream French pop from the late 2010s." },
+  { to = "m-pokora", type = "similar", proximity = 3, note = "Upbeat French radio pop." },
+  { to = "vianney", type = "scene", proximity = 3, note = "French chart pop of the same generation." },
+]

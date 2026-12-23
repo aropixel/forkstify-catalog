@@ -5,8 +5,26 @@ spotify = "2oVrruuEI0Dr2I4NvLtQS0"
 begin = "1992"
 origin = "Martigues"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "indie-pop", "pop", "fr"]
 
 links = [
   { to = "la-femme", type = "member", note = "member (…–…)" },
+  { to = "juliette-armanet", type = "scene", proximity = 5, note = "French pop of the same years with 1970s variety-disco touches." },
+  { to = "francoise-hardy", type = "influence", proximity = 4, note = "A key influence on her melancholy, low-voiced chanson style." },
+  { to = "angele", type = "scene", proximity = 3, note = "Leading French-language pop singer of the same generation." },
+  { to = "flora-fishbach", type = "similar", proximity = 3, note = "Deep-voiced French pop with 1980s and chanson echoes." },
+  { to = "vendredi-sur-mer", type = "similar", proximity = 3, note = "Retro-tinged French-language pop with an elegant, disco feel." },
+]
+
+tops = [
+  "La Grenade",
+  "Le Reste",
+  "Respire encore",
+  "La Baie",
+  "Les Fleurs",
+  "Amour toujours",
+  "Tout pour moi",
+  "Pleure Clara, pleure",
+  "Courage",
+  "Sainte‐Victoire",
 ]

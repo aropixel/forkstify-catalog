@@ -6,4 +6,26 @@ begin = "1944"
 end = "2014"
 origin = "Cleveland"
 
-tags = ["us"]
+tags = ["soul", "southern-soul", "funk", "r-and-b", "us"]
+
+tops = [
+  "Across 110th Street",
+  "That's The Way I Feel About Cha",
+  "Harry Hippie",
+  "Lookin' for a Love",
+  "If You Think You're Lonely Now",
+  "Woman's Gotta Have It",
+  "I Can Understand It",
+  "California Dreamin’",
+  "It’s All Over Now",
+  "Please Forgive My Heart",
+]
+
+links = [
+  { to = "curtis-mayfield", type = "similar", proximity = 4, note = "Soul singer and guitarist who wrote socially aware songs and film soundtracks in the 1970s." },
+  { to = "al-green", type = "similar", proximity = 4, note = "Gritty, gospel-rooted 1970s soul." },
+  { to = "wilson-pickett", type = "scene", proximity = 4, note = "Southern soul star Womack wrote songs for and played guitar behind." },
+  { to = "marvin-gaye", type = "similar", proximity = 4, note = "Soul singer who turned to personal and social themes in the same era." },
+  { to = "bill-withers", type = "similar", proximity = 3, note = "Earthy, soulful singer-songwriter of the 1970s." },
+  { to = "otis-redding", type = "similar", proximity = 3, note = "Raw southern soul vocals in the same gospel-rooted tradition." },
+]

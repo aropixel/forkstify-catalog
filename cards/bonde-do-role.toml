@@ -5,4 +5,23 @@ spotify = "5hpyMM40Urjie6x8vcmvsL"
 begin = "2005"
 origin = "Curitiba"
 
-tags = ["br", "2000s"]
+tags = ["funk-carioca", "electro", "alternative-dance", "br", "2000s"]
+
+tops = [
+  "Solta o frango",
+  "Marina Gasolina",
+  "Office Boy",
+  "Kilo",
+  "Bondallica",
+  "Dança do Zumbi",
+  "James Bonde",
+  "Caminhao de Gas",
+]
+
+links = [
+  { to = "css", type = "scene", proximity = 4, note = "Brazilian electro-indie band that broke out internationally at the same moment." },
+  { to = "diplo", type = "influence", proximity = 4, note = "Brought baile funk to the indie world and signed the band to Mad Decent." },
+  { to = "bonde-do-tigrao", type = "influence", proximity = 4, note = "Carioca funk group whose style and name the band riffs on." },
+  { to = "m-i-a", type = "similar", proximity = 3, note = "Mid-2000s global bass pop mixing baile funk with electro and rap." },
+  { to = "deize-tigrona", type = "similar", proximity = 3, note = "Funk carioca MC who also crossed over to the indie-electro crowd." },
+]

@@ -5,4 +5,25 @@ spotify = "5TYxZTjIPqKM8K8NuP9woO"
 begin = "1990"
 origin = "Madrid"
 
-tags = ["es"]
+tags = ["latin-pop", "trap-latino", "flamenco-pop", "hip-hop", "es"]
+
+tops = [
+  "Mala mujer",
+  "Tú me dejaste de querer",
+  "Demasiadas Mujeres",
+  "Comerte Entera",
+  "Ingobernable",
+  "Los Tontos",
+  "Un veneno",
+  "Nominao",
+  "Antes de morirme",
+  "Párteme La Cara",
+]
+
+links = [
+  { to = "yung-beef", type = "scene", proximity = 4, note = "Spanish trap pioneer from the same 2010s scene." },
+  { to = "bad-gyal", type = "scene", proximity = 3, note = "Spanish urban-pop star of the same generation." },
+  { to = "kiko-veneno", type = "influence", proximity = 3, note = "Flamenco-pop songwriter whose tradition El Madrileño takes up, and a guest on Los Tontos." },
+  { to = "jorge-drexler", type = "similar", proximity = 3, note = "Collaborator on Nominao, exploring Latin American song with modern production." },
+  { to = "rels-b", type = "scene", proximity = 3, note = "Spanish urban artist who blends rap, R&B and Latin pop." },
+]

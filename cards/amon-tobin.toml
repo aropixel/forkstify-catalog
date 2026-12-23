@@ -5,4 +5,26 @@ spotify = "3mvkWMe6swnknwscwvGCHO"
 begin = "1972"
 origin = "Rio de Janeiro"
 
-tags = ["br"]
+tags = ["idm", "trip-hop", "drum-and-bass", "experimental-electronic", "br"]
+
+tops = [
+  "Four Ton Mantis",
+  "Verbal",
+  "Bloodstone",
+  "Slowly",
+  "Get Your Snack On",
+  "Chomp Samba",
+  "Easy Muffin",
+  "Kitchen Sink",
+  "Goto 10",
+  "Journeyman",
+]
+
+links = [
+  { to = "kid-koala", type = "scene", proximity = 4, note = "Ninja Tune labelmate, sample-collage turntablism." },
+  { to = "dj-shadow", type = "similar", proximity = 4, note = "Dense sample-based instrumental beat collages." },
+  { to = "squarepusher", type = "similar", proximity = 4, note = "Jazz-inflected, hyper-edited breakbeat electronics." },
+  { to = "coldcut", type = "scene", proximity = 3, note = "Ninja Tune founders, same cut-up sampling culture." },
+  { to = "venetian-snares", type = "similar", proximity = 3, note = "Complex chopped breaks and dark sound design." },
+  { to = "bonobo", type = "scene", proximity = 3, note = "Ninja Tune labelmate in downtempo electronica." },
+]

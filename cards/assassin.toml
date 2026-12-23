@@ -5,4 +5,25 @@ spotify = "5zbzDats0HBBPuir5QWKWm"
 begin = "1985"
 origin = "Paris"
 
-tags = ["fr", "80s"]
+tags = ["conscious-hip-hop", "political-hip-hop", "hardcore-hip-hop", "fr", "80s"]
+
+tops = [
+  "L’odyssée suit son cours",
+  "Shoota Babylone",
+  "L’État assassine",
+  "Écrire contre l’oubli",
+  "Esclave 2000",
+  "Touche d’espoir",
+  "Note mon nom sur ta liste !",
+  "Wake Up",
+  "Undaground Connexion (main mix)",
+  "Classik",
+]
+
+links = [
+  { to = "supreme-ntm", type = "scene", proximity = 5, note = "Founding acts of 1990s Paris rap who share roots in graffiti and the underground." },
+  { to = "iam", type = "scene", proximity = 4, note = "Pioneering French rap group with the same focus on history and politics." },
+  { to = "ministere-amer", type = "scene", proximity = 4, note = "Hardcore, politically engaged rap from the Paris region in the 1990s." },
+  { to = "la-rumeur", type = "similar", proximity = 4, note = "Uncompromising, militant French rap that is independent of the music industry." },
+  { to = "keny-arkana", type = "similar", proximity = 3, note = "French rapper who carries on the anti-system, consciousness-raising line." },
+]

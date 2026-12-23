@@ -5,4 +5,18 @@ spotify = "39wrfK41IeM0MnyUb7w3X3"
 begin = "2001"
 origin = "Rennes"
 
-tags = ["fr", "2000s"]
+tags = ["garage-rock", "soul", "funk", "fr", "2000s"]
+
+tops = [
+  "Les Cactus",
+  "L’Idole",
+  "Le Responsable",
+  "On nous cache tout, on nous dit rien",
+  "Monkey Bum Bum Boogie",
+  "Bikini Theme",
+  "Strong and Ready",
+]
+
+links = [
+  { to = "jacques-dutronc", type = "influence", proximity = 4, note = "They recorded a whole album of his 1960s songs." },
+]
