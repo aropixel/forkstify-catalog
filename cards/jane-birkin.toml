@@ -6,8 +6,25 @@ begin = "1946"
 end = "2023"
 origin = "Marylebone"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "ye-ye", "fr"]
 
 links = [
   { to = "charlotte-gainsbourg", type = "family" },
+  { to = "francoise-hardy", type = "similar", proximity = 4, note = "Soft-voiced French pop icon of the same generation." },
+  { to = "brigitte-bardot", type = "scene", proximity = 3, note = "Actress-singer who also sang Gainsbourg songs in late-60s Paris." },
+  { to = "france-gall", type = "scene", proximity = 3, note = "Another Gainsbourg interpreter in French pop." },
+  { to = "etienne-daho", type = "similar", proximity = 3, note = "Delicate French pop; he produced and worked with her." },
+]
+
+tops = [
+  "Je t’aime… moi non plus",
+  "Ex fan des sixties",
+  "Baby Alone in Babylone",
+  "Les Dessous chics",
+  "Fuir le bonheur de peur qu’il ne se sauve",
+  "Di doo dah",
+  "Quoi",
+  "L’Aquoiboniste",
+  "La Décadanse",
+  "Jane B.",
 ]
