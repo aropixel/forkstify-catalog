@@ -5,4 +5,21 @@ spotify = "2jZ78PLlC1PuYKQ2bVwRvz"
 begin = "2001"
 origin = "Bois-Colombes"
 
-tags = ["fr"]
+tags = ["rage", "trap", "plugg", "fr"]
+
+tops = [
+  "360TrickShot - A COLORS SHOW",
+  "Creeper",
+  "AMAR'E STOUDEMIRE32",
+  "727BOEING",
+  "CRASH BANDICOOT",
+  "INAZUMA11",
+  "JOLLY ROGER",
+  "LONGLIFE NICKY LARSON",
+]
+
+links = [
+  { to = "la-feve", type = "scene", proximity = 4, note = "Part of the same new wave of internet-born French rap with rage and plugg production." },
+  { to = "khali", type = "scene", proximity = 3, note = "A peer in the young French scene that blends rage and melodic trap." },
+  { to = "ken-carson", type = "influence", proximity = 3, note = "The American rage sound that Jolagreen23's distorted, high-energy beats come from." },
+]

@@ -4,4 +4,20 @@ mbid = "1ae4dcc7-a0d3-4ad6-9ba5-00e6c6ef0495"
 spotify = "3tTvSeZiFDP3CY5EdPGcR4"
 begin = "1996"
 
-tags = ["fr"]
+tags = ["drill", "trap", "fr"]
+
+tops = [
+  "SADIO RIYAD",
+  "Eurovision",
+  "PDP",
+  "Bagdad",
+  "Anthracite",
+  "CARTIER",
+  "NBA",
+  "4 Saisons",
+]
+
+links = [
+  { to = "freeze-corleone", type = "similar", proximity = 3, note = "Dense, dark drill-influenced Paris rap full of references." },
+  { to = "gazo", type = "scene", proximity = 3, note = "A leading figure of the French drill wave that ASHE 22 belongs to." },
+]
