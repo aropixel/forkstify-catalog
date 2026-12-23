@@ -5,4 +5,27 @@ spotify = "1WN9bXZmI41JB1tCmrSC3M"
 begin = "1942"
 origin = "Queens"
 
-tags = ["us"]
+tags = ["avant-garde", "contemporary-classical", "minimalism", "experimental", "us"]
+
+tops = [
+  "Dolmen Music: A. Overture and Men's Conclave / B. Wa-Ohs / C. Rain / D. Pine Tree Lullaby / E. Calls / F. Conclusion",
+  "Turtle Dreams",
+  "Gotham Lullaby",
+  "Do You Be?",
+  "Panda Chant II",
+  "Scared Song",
+  "Double Fiesta",
+  "Travelling",
+  "Songs From the Hill: Insect",
+  "Click Song #1",
+]
+
+links = [
+  { to = "joan-la-barbara", type = "similar", proximity = 5, note = "Fellow pioneer of extended vocal technique in American experimental music." },
+  { to = "laurie-anderson", type = "scene", proximity = 4, note = "Downtown New York performance artist and composer of the same era." },
+  { to = "philip-glass", type = "scene", proximity = 4, note = "New York minimalist working in music theatre at the same time." },
+  { to = "steve-reich", type = "scene", proximity = 3, note = "American minimalism built on repetition and patterns." },
+  { to = "pauline-oliveros", type = "similar", proximity = 3, note = "Experimental composer focused on voice, listening and ritual." },
+  { to = "bjork", type = "influence", proximity = 3, note = "Influenced by Monk's vocal language and covered \"Gotham Lullaby\"." },
+  { to = "diamanda-galas", type = "similar", proximity = 3, note = "Avant-garde vocalist pushing the voice beyond words." },
+]

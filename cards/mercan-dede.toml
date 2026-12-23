@@ -5,4 +5,25 @@ spotify = "1rwDpyhfCIGcutXf9kmLkY"
 begin = "1966"
 origin = "Bursa"
 
-tags = ["tr"]
+tags = ["world-fusion", "electronica", "downtempo", "turkish-folk", "tr"]
+
+tops = [
+  "Ab-ı Hayat",
+  "Nar-ı Ney",
+  "Journeys of a Dervish",
+  "Dream of Lover",
+  "Gülname",
+  "Semaname",
+  "Breath",
+  "Yol Geçen Hanı",
+  "Kapadokya",
+]
+
+links = [
+  { to = "burhan-ocal", type = "similar", proximity = 4, note = "Turkish percussionist who also mixes Anatolian and Sufi music with electronics." },
+  { to = "niyaz", type = "similar", proximity = 4, note = "Sufi poetry and Middle Eastern melodies set to electronic beats." },
+  { to = "kudsi-erguner", type = "influence", proximity = 3, note = "A master of the ney and the Mevlevi tradition that Dede's music draws on." },
+  { to = "omar-faruk-tekbilek", type = "similar", proximity = 3, note = "Turkish ney player playing Sufi-tinged world fusion for Western audiences." },
+  { to = "baba-zula", type = "scene", proximity = 3, note = "Istanbul band of the same era blending Turkish tradition with dub and electronics." },
+  { to = "transglobal-underground", type = "similar", proximity = 3, note = "Global dance music fusing Eastern sounds with electronic production." },
+]

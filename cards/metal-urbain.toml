@@ -5,4 +5,23 @@ spotify = "01BFjzKJQLgIZFhLHH4MNp"
 begin = "1976"
 origin = "Paris"
 
-tags = ["fr", "70s"]
+tags = ["punk-rock", "electropunk", "post-punk", "fr", "70s"]
+
+tops = [
+  "Panik",
+  "Paris maquis",
+  "Hysterie connective",
+  "Lady Coca Cola",
+  "Clé de contact",
+  "Pas poubelle",
+  "Ultraviolence",
+  "Snuff Movie",
+]
+
+links = [
+  { to = "suicide", type = "similar", proximity = 4, note = "Early mix of punk aggression and primitive electronics." },
+  { to = "big-black", type = "influence", proximity = 4, note = "Steve Albini named Métal Urbain's drum-machine punk as a key influence." },
+  { to = "berurier-noir", type = "influence", proximity = 4, note = "French drum-machine punk that followed in their footsteps." },
+  { to = "asphalt-jungle", type = "scene", proximity = 3, note = "Part of the first Paris punk wave of 1977." },
+  { to = "stinky-toys", type = "scene", proximity = 3, note = "Another band of the first Paris punk scene." },
+]
