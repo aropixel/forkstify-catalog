@@ -5,4 +5,25 @@ spotify = "7iUhmKPNkkPPS6FCQxqtNq"
 begin = "1991"
 origin = "Memphis"
 
-tags = ["us", "90s"]
+tags = ["memphis-rap", "southern-hip-hop", "dirty-south", "gangsta-rap", "us", "90s"]
+
+tops = [
+  "Space Age Pimpin’",
+  "Comin’ Out Hard",
+  "Listen to the Lyrics",
+  "Mr. Big",
+  "Pimps",
+  "Break ’em Off",
+  "You Don’t Want Drama",
+  "Forever",
+  "Top of the World",
+  "Ridin’ High",
+]
+
+links = [
+  { to = "ugk", type = "similar", proximity = 5, note = "Southern rap duo with the same slow, soulful pimp-rap style." },
+  { to = "three-6-mafia", type = "scene", proximity = 4, note = "Fellow pioneers of 90s Memphis rap." },
+  { to = "outkast", type = "similar", proximity = 3, note = "Southern duo that defined 90s Dirty South rap." },
+  { to = "scarface", type = "similar", proximity = 3, note = "Gritty Southern gangsta rap from the same era." },
+  { to = "project-pat", type = "scene", proximity = 3, note = "Memphis street rapper of the same scene." },
+]
