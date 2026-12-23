@@ -5,4 +5,26 @@ spotify = "14UQmxJzeKtmgYzJ1sEJdi"
 begin = "1993"
 origin = "Memphis"
 
-tags = ["us", "90s"]
+tags = ["garage-punk", "punk-blues", "garage-rock-revival", "us", "90s"]
+
+tops = [
+  "Strong Come On",
+  "Viet Nam War Blues",
+  "Motorcycle Leather Boy",
+  "Bum a Ride",
+  "Blew My Cool",
+  "Live the Life",
+  "Never Change",
+  "Call the Police",
+  "Mad Lover",
+  "Ride That Train",
+]
+
+links = [
+  { to = "the-gories", type = "influence", proximity = 5, note = "Detroit's primitive bass-less garage-blues trio was a direct model for the Oblivians." },
+  { to = "jay-reatard", type = "scene", proximity = 4, note = "Memphis garage punk on Goner Records, the label Eric Friedl started." },
+  { to = "the-mummies", type = "similar", proximity = 4, note = "Fellow 90s lo-fi 'budget rock' garage punk." },
+  { to = "thee-headcoats", type = "similar", proximity = 3, note = "Billy Childish's raw trashy garage rock, from the same 90s underground." },
+  { to = "the-jon-spencer-blues-explosion", type = "similar", proximity = 3, note = "90s scuzzy punk-blues revival." },
+  { to = "the-cramps", type = "influence", proximity = 3, note = "Trashy rockabilly-punk primitivism the Oblivians grew out of." },
+]
