@@ -5,4 +5,24 @@ spotify = "0JHvODQe3KnriRMPuZPNL6"
 begin = "2009"
 origin = "Athens"
 
-tags = ["2000s"]
+tags = ["post-punk", "noise-rock", "gothic-rock", "2000s"]
+
+tops = [
+  "Serafina",
+  "José Tries to Leave",
+  "Heat Lightning",
+  "Monument",
+  "Sing Me to the Street",
+  "Miracle",
+  "Death Croons",
+  "Ben & Lily",
+  "Feelin’ Like a Funeral",
+]
+
+links = [
+  { to = "nick-cave-and-the-bad-seeds", type = "influence", proximity = 4, note = "A key source of their dark, theatrical, Southern-gothic storytelling." },
+  { to = "the-birthday-party", type = "influence", proximity = 4, note = "A model for their abrasive, menacing post-punk." },
+  { to = "protomartyr", type = "similar", proximity = 4, note = "Brooding, literary American post-punk with a baritone narrator." },
+  { to = "iceage", type = "similar", proximity = 4, note = "Noisy post-punk that turned toward a dark, romantic swagger, as Bambara did." },
+  { to = "the-murder-capital", type = "similar", proximity = 3, note = "Intense, dark post-punk from the same revival era." },
+]
