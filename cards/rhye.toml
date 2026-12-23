@@ -5,4 +5,25 @@ spotify = "2AcUPzkVWo81vumdzeLLRN"
 begin = "2010"
 origin = "Toronto"
 
-tags = ["us", "2010s"]
+tags = ["alternative-r-and-b", "downtempo", "sophisti-pop", "us", "2010s"]
+
+tops = [
+  "Open",
+  "The Fall",
+  "Last Dance",
+  "3 Days",
+  "Hunger",
+  "Woman",
+  "Taste",
+  "Please",
+  "Song for You",
+  "Black Rain",
+]
+
+links = [
+  { to = "sade", type = "influence", proximity = 4, note = "Rhye's hushed, sensual soul-pop draws heavily on Sade." },
+  { to = "quadron", type = "similar", proximity = 4, note = "Robin Hannibal's other duo, in the same silky downtempo soul." },
+  { to = "jessie-ware", type = "similar", proximity = 3, note = "Elegant, minimal 2010s R&B-pop with a similar mood." },
+  { to = "the-xx", type = "similar", proximity = 3, note = "Sparse, intimate, late-night pop from the same period." },
+  { to = "how-to-dress-well", type = "similar", proximity = 3, note = "Falsetto-led, intimate alternative R&B of the early 2010s." },
+]

@@ -5,8 +5,26 @@ spotify = "1ZsnHGOLYFg8CAHQQBc1ut"
 begin = "1967"
 origin = "Sheffield"
 
-tags = ["uk"]
+tags = ["singer-songwriter", "traditional-pop", "indie-rock", "rockabilly", "uk"]
 
 links = [
   { to = "pulp", type = "member", note = "member (…–…)" },
+  { to = "roy-orbison", type = "influence", proximity = 4, note = "Hawley's lush, heartbroken crooning comes straight from Orbison." },
+  { to = "scott-walker", type = "influence", proximity = 4, note = "Orchestral, baritone balladry in the same lineage." },
+  { to = "lee-hazlewood", type = "influence", proximity = 3, note = "Twangy, cinematic country-pop baritone." },
+  { to = "jarvis-cocker", type = "scene", proximity = 3, note = "Sheffield peer and longtime collaborator." },
+  { to = "arctic-monkeys", type = "scene", proximity = 3, note = "Sheffield band that admires him and has shared bills with him." },
+]
+
+tops = [
+  "Coles Corner",
+  "Tonight the Streets Are Ours",
+  "The Ocean",
+  "Open Up Your Door",
+  "Standing at the Sky’s Edge",
+  "Just Like the Rain",
+  "Baby, You're My Light",
+  "Down in the Woods",
+  "Remorse Code",
+  "Heart of Oak",
 ]

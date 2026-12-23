@@ -5,4 +5,21 @@ spotify = "6pdcQa7by8IKuoVXvgknlI"
 begin = "1996"
 origin = "Rouen"
 
-tags = []
+tags = ["hip-hop", "alternative-hip-hop", "pop-rap", "trap"]
+
+tops = [
+  "Thank God",
+  "Brothers",
+  "Pesetas",
+  "Marijuana",
+  "Should I",
+  "Rilès (21)",
+  "Myself n the Sea",
+  "I Love It",
+  "Utopia",
+]
+
+links = [
+  { to = "j-cole", type = "influence", proximity = 3, note = "Introspective self-produced rap that Rilès openly emulates." },
+  { to = "kendrick-lamar", type = "influence", proximity = 3, note = "Wordy, conscious US rap that shaped his English-language flow." },
+]
