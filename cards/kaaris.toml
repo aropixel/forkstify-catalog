@@ -5,4 +5,26 @@ spotify = "1ntQKIMIgESKpKoNXVBvQg"
 begin = "1980"
 origin = "Abidjan"
 
-tags = ["fr"]
+tags = ["trap", "gangsta-rap", "hip-hop", "drill", "fr"]
+
+tops = [
+  "Zoo",
+  "Binks",
+  "Tchoin",
+  "Se-vrak",
+  "Dès le départ",
+  "Bizon",
+  "Comme Gucci Mane",
+  "Arrêt du cœur",
+  "Goulag",
+  "Diarabi",
+]
+
+links = [
+  { to = "booba", type = "influence", proximity = 5, note = "Booba launched Kaaris on the track \"Kalash\" and his dark, hard style shaped him before their famous feud." },
+  { to = "kalash-criminel", type = "scene", proximity = 4, note = "Hardcore street rap from the same town, Sevran." },
+  { to = "gradur", type = "similar", proximity = 4, note = "Gritty French trap in the same vein from the mid-2010s." },
+  { to = "niska", type = "similar", proximity = 4, note = "Rapper from the Paris suburbs riding the same French trap wave." },
+  { to = "lacrim", type = "similar", proximity = 4, note = "French gangsta rap from the same era, with the same violent street themes." },
+  { to = "gucci-mane", type = "influence", proximity = 3, note = "Atlanta trap pioneer whose sound Kaaris brought into French rap, and even named a song after." },
+]
