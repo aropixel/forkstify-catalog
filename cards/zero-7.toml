@@ -5,4 +5,27 @@ spotify = "14H7ag1wpQOsPPQJOD6Dqr"
 begin = "1997"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["downtempo", "chillout", "trip-hop", "electronica", "uk", "90s"]
+
+tops = [
+  "Destiny",
+  "In the Waiting Line",
+  "Somersault",
+  "Distractions",
+  "Home",
+  "I Have Seen",
+  "Simple Things",
+  "Futures",
+  "Throw It All Away",
+  "Polaris",
+]
+
+links = [
+  { to = "air", type = "similar", proximity = 5, note = "Lush, retro-tinged downtempo with soft vocals and analogue keyboards." },
+  { to = "morcheeba", type = "similar", proximity = 4, note = "British downtempo/trip hop with soulful female vocals." },
+  { to = "bonobo", type = "similar", proximity = 4, note = "British chillout electronica that blends organic instruments and beats." },
+  { to = "lemon-jelly", type = "scene", proximity = 4, note = "London chillout duo from the same early-2000s scene." },
+  { to = "thievery-corporation", type = "similar", proximity = 3, note = "Lounge-oriented downtempo with guest vocalists." },
+  { to = "kruder-and-dorfmeister", type = "similar", proximity = 3, note = "Downtempo pioneers; Dorfmeister remixed In the Waiting Line." },
+  { to = "groove-armada", type = "scene", proximity = 3, note = "British chillout and downtempo from the same era." },
+]
