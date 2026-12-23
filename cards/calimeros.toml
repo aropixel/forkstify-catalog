@@ -4,4 +4,25 @@ mbid = "0abf905d-a8f4-416e-adb8-581e8361e156"
 spotify = "1VW1tDj8L2Zd5NCdUtEfCh"
 begin = "1976"
 
-tags = ["ch", "70s"]
+tags = ["schlager", "ch", "70s"]
+
+tops = [
+  "Ein Sommer mit Angela",
+  "Du bist wie die Sterne so schön",
+  "Korsika",
+  "Da war diese Sommernacht",
+  "Es war damals im September",
+  "Spanische Nacht",
+  "Eine Träne wie ein Diamant",
+  "Schiff ahoi",
+  "Adieu mon amour",
+  "Teeny hab' ich sie genannt",
+]
+
+links = [
+  { to = "amigos", type = "similar", proximity = 4, note = "Long-running sentimental schlager group with the same disco-fox ballad sound." },
+  { to = "nockalm-quintett", type = "similar", proximity = 4, note = "Romantic schlager band aimed at the same audience across the German-speaking countries." },
+  { to = "die-flippers", type = "similar", proximity = 4, note = "The archetypal soft schlager band with holiday-romance songs, much like the Calimeros." },
+  { to = "kastelruther-spatzen", type = "similar", proximity = 3, note = "Popular schlager/volkstümliche band from the same circuit." },
+  { to = "die-paldauer", type = "similar", proximity = 3, note = "Veteran Austrian schlager band with the same kind of romantic repertoire." },
+]

@@ -5,4 +5,25 @@ spotify = "1JXB7XQ9hjLB5pnr1eowKR"
 begin = "1983"
 origin = "Redlands"
 
-tags = ["us", "80s"]
+tags = ["alternative-rock", "indie-rock", "folk-rock", "ska", "us", "80s"]
+
+tops = [
+  "Take the Skinheads Bowling",
+  "Pictures of Matchstick Men",
+  "Life Is Grand",
+  "Eye of Fatima, Part 1",
+  "Where the Hell Is Bill?",
+  "Good Guys & Bad Guys",
+  "Sweethearts",
+  "Oh No!",
+  "Border Ska",
+  "Wasted",
+]
+
+links = [
+  { to = "they-might-be-giants", type = "similar", proximity = 4, note = "Quirky, eclectic college-rock band with absurdist humour." },
+  { to = "violent-femmes", type = "similar", proximity = 4, note = "Folk-punk college-radio staple from the same mid-80s scene." },
+  { to = "meat-puppets", type = "scene", proximity = 3, note = "Mixed country, psych and punk on the 80s US indie circuit." },
+  { to = "the-dead-milkmen", type = "similar", proximity = 3, note = "Satirical 80s college-rock humour, similar to Take the Skinheads Bowling." },
+  { to = "ween", type = "similar", proximity = 3, note = "Genre-hopping irreverent indie rock with the same sense of humour." },
+]
