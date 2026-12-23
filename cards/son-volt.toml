@@ -5,4 +5,26 @@ spotify = "7AhDVqsNA5q46WKsRPXvoe"
 begin = "1994"
 origin = "St. Louis"
 
-tags = ["us", "90s"]
+tags = ["alternative-country", "americana", "roots-rock", "alternative-rock", "us", "90s"]
+
+tops = [
+  "Drown",
+  "Windfall",
+  "Tear Stained Eye",
+  "Route",
+  "Ten Second News",
+  "Driving the View",
+  "Back Into Your World",
+  "Afterglow 61",
+  "The Picture",
+  "Medication",
+]
+
+links = [
+  { to = "wilco", type = "similar", proximity = 5, note = "The other band born from the Uncle Tupelo split, a core alt-country act." },
+  { to = "the-jayhawks", type = "similar", proximity = 4, note = "Leading 90s alt-country band." },
+  { to = "whiskeytown", type = "similar", proximity = 4, note = "Alt-country contemporaries of the 90s." },
+  { to = "the-bottle-rockets", type = "scene", proximity = 4, note = "Missouri alt-country band from the same circle." },
+  { to = "drive-by-truckers", type = "similar", proximity = 3, note = "Southern roots rock with a political edge." },
+  { to = "neil-young", type = "influence", proximity = 3, note = "His mix of rough rock and country ballads shaped Farrar's songwriting." },
+]

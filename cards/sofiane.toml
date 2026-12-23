@@ -5,4 +5,25 @@ spotify = "6qFt3TjvxMt77YGsktWG8Z"
 begin = "1986"
 origin = "Saint-Denis"
 
-tags = ["fr"]
+tags = ["hip-hop", "gangsta-rap", "trap", "fr"]
+
+tops = [
+  "Toka",
+  "Mon p’tit loup",
+  "Pégase",
+  "Je fais la fête",
+  "Lundi",
+  "Arafricain",
+  "Longue vie",
+  "Loup garou",
+  "Sur le drapeau",
+  "Bandit Saleté",
+]
+
+links = [
+  { to = "kaaris", type = "scene", proximity = 4, note = "Hard street rap from Seine-Saint-Denis in the same era." },
+  { to = "seth-gueko", type = "similar", proximity = 3, note = "Colorful, slang-heavy French street rap." },
+  { to = "niska", type = "scene", proximity = 3, note = "Île-de-France trap star who often worked with him." },
+  { to = "sadek", type = "similar", proximity = 3, note = "Gritty Paris-suburb gangsta rap in the same vein." },
+  { to = "rohff", type = "influence", proximity = 3, note = "Earlier generation of hardcore banlieue rap that shaped his style." },
+]
