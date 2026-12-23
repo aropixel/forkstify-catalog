@@ -5,4 +5,24 @@ spotify = "7s4I6rDvTcdBDKElVbtsAN"
 begin = "1980"
 origin = "Agadez"
 
-tags = ["ne"]
+tags = ["desert-blues", "african-blues", "psychedelic-rock", "ne"]
+
+tops = [
+  "Amidinine",
+  "Azamane",
+  "Imuhar",
+  "Tar Hani",
+  "Akhar Zaman (This Moment)",
+  "Iyat Idounia Ayasahen",
+  "Imidiwan",
+  "Tazidert",
+]
+
+links = [
+  { to = "tinariwen", type = "similar", proximity = 5, note = "The founding band of Tuareg guitar music, which Bombino carries on." },
+  { to = "mdou-moctar", type = "similar", proximity = 5, note = "Fellow Agadez-region Tuareg guitar hero with a psychedelic rock edge." },
+  { to = "tamikrest", type = "similar", proximity = 4, note = "Younger-generation Tuareg desert rock band." },
+  { to = "etran-de-l-air", type = "scene", proximity = 4, note = "Agadez wedding band from the same Tuareg guitar scene." },
+  { to = "terakaft", type = "similar", proximity = 4, note = "Tuareg guitar band in the same assouf tradition." },
+  { to = "jimi-hendrix", type = "influence", proximity = 3, note = "Bombino's fluid, fuzzed lead playing owes a lot to Hendrix." },
+]

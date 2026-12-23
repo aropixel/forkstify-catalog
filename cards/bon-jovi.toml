@@ -5,4 +5,26 @@ spotify = "58lV9VcRSjABbAbfWS6skp"
 begin = "1983"
 origin = "Sayreville"
 
-tags = ["us", "80s"]
+tags = ["hard-rock", "glam-metal", "arena-rock", "pop-rock", "us", "80s"]
+
+tops = [
+  "Livin’ on a Prayer",
+  "You Give Love a Bad Name",
+  "Wanted Dead or Alive",
+  "It's My Life",
+  "Always",
+  "Bed of Roses",
+  "Runaway",
+  "Bad Medicine",
+  "Keep the Faith",
+  "I’ll Be There for You",
+]
+
+links = [
+  { to = "def-leppard", type = "similar", proximity = 4, note = "Polished, anthemic 80s hard rock with big pop hooks." },
+  { to = "bruce-springsteen", type = "influence", proximity = 4, note = "New Jersey heartland storytelling that shaped Jon Bon Jovi's songwriting." },
+  { to = "journey", type = "similar", proximity = 4, note = "Arena rock anthems and power ballads." },
+  { to = "skid-row", type = "scene", proximity = 4, note = "New Jersey hair metal band that came up in Bon Jovi's wake." },
+  { to = "poison", type = "similar", proximity = 3, note = "Late-80s glam metal hitmakers." },
+  { to = "europe", type = "similar", proximity = 3, note = "Keyboard-heavy 80s melodic hard rock." },
+]
