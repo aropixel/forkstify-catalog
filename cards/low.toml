@@ -6,4 +6,26 @@ begin = "1993"
 end = "2023"
 origin = "Duluth"
 
-tags = ["us", "90s"]
+tags = ["slowcore", "indie-rock", "dream-pop", "us", "90s"]
+
+tops = [
+  "Monkey",
+  "Words",
+  "Over the Ocean",
+  "Lullaby",
+  "Canada",
+  "Sunflower",
+  "Laser Beam",
+  "Dinosaur Act",
+  "Just Like Christmas",
+  "Plastic Cup",
+]
+
+links = [
+  { to = "codeine", type = "similar", proximity = 5, note = "Co-founders of slowcore's sparse, slow sound." },
+  { to = "galaxie-500", type = "influence", proximity = 4, note = "Hushed, slow indie rock that came before and shaped them." },
+  { to = "red-house-painters", type = "similar", proximity = 4, note = "Leading 1990s slowcore band." },
+  { to = "bedhead", type = "similar", proximity = 4, note = "Slow, minimal 1990s indie rock." },
+  { to = "idaho", type = "similar", proximity = 3, note = "Slowcore band from the same period." },
+  { to = "yo-la-tengo", type = "similar", proximity = 3, note = "Long-running indie band built around a married couple, with quiet, droning songs." },
+]

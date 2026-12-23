@@ -5,8 +5,27 @@ spotify = "4CAsSAU842glNKJX71ndA9"
 begin = "1994"
 origin = "Paris"
 
-tags = ["fr", "90s"]
+tags = ["folk-rock", "alternative-rock", "rock", "fr", "90s"]
 
 links = [
   { to = "gaetan-roussel", type = "member", note = "member (1994–…)" },
+  { to = "violent-femmes", type = "influence", proximity = 4, note = "A key influence; Gordon Gano produced their debut album." },
+  { to = "noir-desir", type = "scene", proximity = 4, note = "Major French rock band of the same 1990s scene." },
+  { to = "tetes-raides", type = "similar", proximity = 4, note = "French alternative rock with acoustic and violin textures." },
+  { to = "les-negresses-vertes", type = "similar", proximity = 3, note = "Acoustic, energetic French alternative rock." },
+  { to = "dionysos", type = "scene", proximity = 3, note = "French rock band of the late-1990s wave." },
+  { to = "tryo", type = "scene", proximity = 3, note = "Acoustic French rock that was popular in the same years." },
+]
+
+tops = [
+  "J't'emmène au vent",
+  "Ton invitation",
+  "Léa",
+  "Les nuits parisiennes",
+  "Savoir",
+  "Du nord au sud",
+  "La brune",
+  "Amours",
+  "Si l’on marchait jusqu’à demain",
+  "Anomalie",
 ]
