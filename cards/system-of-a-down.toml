@@ -5,4 +5,26 @@ spotify = "5eAWCfyUhZtHHtBdNk56l1"
 begin = "1995"
 origin = "Glendale"
 
-tags = ["us", "90s"]
+tags = ["alternative-metal", "nu-metal", "progressive-metal", "heavy-metal", "us", "90s"]
+
+tops = [
+  "Chop Suey!",
+  "Toxicity",
+  "Aerials",
+  "B.Y.O.B.",
+  "Lonely Day",
+  "Sugar",
+  "Hypnotize",
+  "Question!",
+  "Spiders",
+  "Prison Song",
+]
+
+links = [
+  { to = "mr-bungle", type = "similar", proximity = 4, note = "Both play zany, genre-jumping metal with abrupt shifts." },
+  { to = "faith-no-more", type = "influence", proximity = 4, note = "Their eclectic alt-metal shaped SOAD's sound." },
+  { to = "deftones", type = "scene", proximity = 4, note = "Leading Californian alt-metal band of the same era." },
+  { to = "korn", type = "scene", proximity = 3, note = "Late-90s Californian nu metal peer." },
+  { to = "slayer", type = "influence", proximity = 3, note = "Thrash riffing that runs through SOAD's heavier songs." },
+  { to = "dead-kennedys", type = "influence", proximity = 3, note = "Political punk that shaped their satire and speed." },
+]

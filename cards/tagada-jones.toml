@@ -5,4 +5,25 @@ spotify = "5bdYPMK2KCKXmWunHHiRN0"
 begin = "1993"
 origin = "Rennes"
 
-tags = ["fr", "90s"]
+tags = ["punk-rock", "hardcore-punk", "alternative-metal", "fr", "90s"]
+
+tops = [
+  "Mort aux cons",
+  "Je suis démocratie",
+  "Vendredi 13",
+  "Nous avons la rage",
+  "La peste et le choléra",
+  "Le Feu aux poudres",
+  "Pertes et fracas",
+  "Les Compteurs à zéro",
+  "Antisocial",
+]
+
+links = [
+  { to = "lofofora", type = "similar", proximity = 4, note = "Political French-language punk-metal from the same alternative scene." },
+  { to = "les-sheriff", type = "similar", proximity = 4, note = "Fast French punk rock from the 90s scene." },
+  { to = "parabellum", type = "influence", proximity = 4, note = "French alternative punk elders; Tagada Jones wrote a tribute song to them." },
+  { to = "berurier-noir", type = "influence", proximity = 4, note = "Founding French anarcho-punk band, also from Brittany's alternative scene." },
+  { to = "mass-hysteria", type = "scene", proximity = 3, note = "French metal peer with the same militant stance." },
+  { to = "ludwig-von-88", type = "influence", proximity = 3, note = "French alternative punk of the 80s." },
+]

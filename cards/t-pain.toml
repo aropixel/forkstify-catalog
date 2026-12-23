@@ -5,4 +5,25 @@ spotify = "3aQeKQSyrW4qWr35idm0cy"
 begin = "1985"
 origin = "Tallahassee"
 
-tags = ["us"]
+tags = ["contemporary-r-and-b", "southern-hip-hop", "pop-rap", "hip-hop", "us"]
+
+tops = [
+  "Buy U a Drank (Shawty Snappin’)",
+  "I’m N Luv (Wit a Stripper)",
+  "Bartender",
+  "I'm Sprung",
+  "Can’t Believe It",
+  "Low",
+  "I'm on a Boat",
+  "All I Do Is Win",
+  "Freeze",
+  "Up Down (Do This All Day)",
+]
+
+links = [
+  { to = "akon", type = "similar", proximity = 5, note = "Sung, melodic late-2000s hip hop R&B; frequent collaborator and early label boss." },
+  { to = "lil-wayne", type = "similar", proximity = 4, note = "Southern rap peer and frequent collaborator who also used Auto-Tune." },
+  { to = "kanye-west", type = "influence", proximity = 3, note = "T-Pain's Auto-Tune style shaped Kanye's album 808s & Heartbreak." },
+  { to = "future", type = "influence", proximity = 3, note = "Took T-Pain's Auto-Tune singing-rap further." },
+  { to = "flo-rida", type = "scene", proximity = 3, note = "Florida pop-rap hitmaker of the same era; they made Low together." },
+]
