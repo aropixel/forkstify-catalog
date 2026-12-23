@@ -6,4 +6,25 @@ begin = "1979"
 end = "1997"
 origin = "Grangemouth"
 
-tags = ["70s"]
+tags = ["dream-pop", "ethereal-wave", "shoegaze", "70s"]
+
+tops = [
+  "Heaven or Las Vegas",
+  "Lorelei",
+  "Pearly-Dewdrops’ Drops",
+  "Sugar Hiccup",
+  "Cherry-Coloured Funk",
+  "Iceblink Luck",
+  "Carolyn's Fingers",
+  "Aikea-Guinea",
+  "Persephone",
+  "Blind Dumb Deaf",
+]
+
+links = [
+  { to = "dead-can-dance", type = "scene", proximity = 4, note = "Fellow 4AD act defining the label's ethereal 1980s sound." },
+  { to = "slowdive", type = "influence", proximity = 4, note = "Shoegaze band shaped by Guthrie's wash of guitar and Fraser's floating voice." },
+  { to = "lush", type = "influence", proximity = 3, note = "Dreamy 4AD shoegaze heavily indebted to the Cocteaus; Guthrie produced their early work." },
+  { to = "beach-house", type = "influence", proximity = 4, note = "Modern dream pop built directly on their hazy, reverb-heavy template." },
+  { to = "siouxsie-and-the-banshees", type = "influence", proximity = 3, note = "A key early influence on the band's post-punk beginnings." },
+]

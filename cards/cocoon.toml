@@ -5,4 +5,24 @@ spotify = "15h5B5quwDm2C1rhbtvUPD"
 begin = "2006"
 origin = "Clermont-Ferrand"
 
-tags = ["fr", "2000s"]
+tags = ["indie-folk", "folk-pop", "fr", "2000s"]
+
+tops = [
+  "On My Way",
+  "Chupee",
+  "Comets",
+  "Hummingbird",
+  "Owls",
+  "Dee Doo",
+  "I Can’t Wait",
+  "Get Well Soon",
+  "Back To One",
+]
+
+links = [
+  { to = "angus-and-julia-stone", type = "similar", proximity = 4, note = "Gentle male-female indie folk harmonies, much like Cocoon's sound." },
+  { to = "moriarty", type = "scene", proximity = 4, note = "French bands singing English-language folk in the same late-2000s wave." },
+  { to = "herman-dune", type = "scene", proximity = 3, note = "French anti-folk/indie folk sung in English, the same scene." },
+  { to = "the-d", type = "scene", proximity = 3, note = "French duo with a female singer, singing English-language indie pop in the same years." },
+  { to = "lilly-wood-and-the-prick", type = "scene", proximity = 3, note = "French folk-pop duo singing in English, the same era." },
+]
