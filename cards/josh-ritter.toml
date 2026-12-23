@@ -5,4 +5,26 @@ spotify = "6igfLpd8s6DBBAuwebRUuo"
 begin = "1976"
 origin = "Moscow"
 
-tags = ["us"]
+tags = ["singer-songwriter", "americana", "contemporary-folk", "folk-rock", "us"]
+
+tops = [
+  "Kathleen",
+  "Girl in the War",
+  "Change of Time",
+  "The Curse",
+  "Snow Is Gone",
+  "Lantern",
+  "Wolves",
+  "Thin Blue Flame",
+  "Good Man",
+  "Joy To You Baby",
+]
+
+links = [
+  { to = "gregory-alan-isakov", type = "similar", proximity = 4, note = "Literate, gentle American folk songwriting in the same vein." },
+  { to = "ray-lamontagne", type = "similar", proximity = 3, note = "2000s American folk-rock singer-songwriter with a similar audience." },
+  { to = "iron-and-wine", type = "similar", proximity = 3, note = "Hushed, poetic indie folk from the same years." },
+  { to = "bob-dylan", type = "influence", proximity = 4, note = "Ritter's wordy, storytelling folk-rock style comes straight from Dylan." },
+  { to = "leonard-cohen", type = "influence", proximity = 3, note = "A major influence on his literary lyric writing." },
+  { to = "glen-hansard", type = "similar", proximity = 3, note = "Earnest folk-rock songwriter; both built big followings in Ireland." },
+]
