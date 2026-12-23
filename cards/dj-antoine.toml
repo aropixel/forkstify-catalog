@@ -5,4 +5,25 @@ spotify = "6yTYR09WCvsgdnurDW4WQo"
 begin = "1975"
 origin = "Sissach"
 
-tags = ["ch"]
+tags = ["electro-house", "dance-pop", "house", "ch"]
+
+tops = [
+  "Ma Chérie (DJ Antoine vs Mad Mark Radio Edit)",
+  "Welcome to St. Tropez (DJ Antoine vs Mad Mark radio edit)",
+  "Broadway (radio edit)",
+  "Bella vita (DJ Antoine vs Mad Mark 2K13 Radio Edit)",
+  "House Party (radio edit)",
+  "Light It Up (DJ Antoine Vs Mad Mark 2K14 Radio Edit)",
+  "Black Berry (Oh Oh Oh Oh) (radio edit)",
+  "I'm on You (DJ Antoine vs Mad Mark radio edit)",
+  "Holiday (DJ Antoine vs Mad Mark 2K15 radio edit)",
+  "Underneath (radio mix)",
+]
+
+links = [
+  { to = "remady", type = "scene", proximity = 4, note = "Swiss commercial house producer from the same scene who remixed his singles." },
+  { to = "mike-candys", type = "scene", proximity = 4, note = "Swiss chart house DJ from the same era with the same sound." },
+  { to = "bob-sinclar", type = "similar", proximity = 4, note = "Sunny, vocal-led commercial house for European charts." },
+  { to = "yves-larock", type = "scene", proximity = 3, note = "Another Swiss DJ with pan-European club hits." },
+  { to = "david-guetta", type = "similar", proximity = 3, note = "Pop-crossover electro house for the mainstream." },
+]

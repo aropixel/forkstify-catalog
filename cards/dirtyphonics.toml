@@ -5,4 +5,25 @@ spotify = "4zymhxzJ0UJc74tMHGyoWs"
 begin = "2004"
 origin = "Paris"
 
-tags = ["fr", "2000s"]
+tags = ["dubstep", "drum-and-bass", "electro-house", "bass-house", "fr", "2000s"]
+
+tops = [
+  "Walk in the Fire",
+  "Hanging on Me",
+  "Dirty",
+  "French Fuck",
+  "No Stopping Us",
+  "Vandals",
+  "Tarantino",
+  "Power Now",
+  "Vantablack",
+  "Bastille",
+]
+
+links = [
+  { to = "pendulum", type = "similar", proximity = 4, note = "Hard-hitting, rock-tinged drum and bass and dubstep for big stages." },
+  { to = "noisia", type = "similar", proximity = 4, note = "Heavy, technical European bass music from the same years." },
+  { to = "knife-party", type = "similar", proximity = 4, note = "Aggressive electro and dubstep hybrids for festivals." },
+  { to = "kill-the-noise", type = "similar", proximity = 3, note = "Bass music that moves between drum and bass, dubstep and electro." },
+  { to = "excision", type = "similar", proximity = 3, note = "Heavy festival dubstep in the same circuit." },
+]
