@@ -5,4 +5,25 @@ spotify = "4OV6uYSnHxSYkjDYuBVBUz"
 begin = "1989"
 origin = "Chelles"
 
-tags = ["fr"]
+tags = ["pop", "chanson-francaise", "fr"]
+
+tops = [
+  "Paname",
+  "Viens on s’aime",
+  "Adieu",
+  "Ça va ça vient",
+  "Je te le donne",
+  "Mon amour",
+  "Abîmée",
+  "Bella Ciao",
+  "XY",
+  "Des milliers de je t'aime",
+]
+
+links = [
+  { to = "vitaa", type = "similar", proximity = 5, note = "His duet partner on the VersuS albums, making the same emotional French pop." },
+  { to = "kendji-girac", type = "scene", proximity = 4, note = "Another French pop star who came out of The Voice in the mid-2010s." },
+  { to = "amir", type = "similar", proximity = 4, note = "Uplifting mainstream French pop with a strong voice." },
+  { to = "claudio-capeo", type = "similar", proximity = 4, note = "Heartfelt French variété pop of the same era." },
+  { to = "gims", type = "similar", proximity = 3, note = "French urban pop crossover; they collaborated on Bella Ciao." },
+]
