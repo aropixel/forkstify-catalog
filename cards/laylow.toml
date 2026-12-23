@@ -5,4 +5,25 @@ spotify = "0LnhY2fzptb0QEs5Q5gM7S"
 begin = "1993"
 origin = "Toulouse"
 
-tags = ["fr"]
+tags = ["hip-hop", "cloud-rap", "trap", "alternative-hip-hop", "fr"]
+
+tops = [
+  "MEGATRON",
+  "SPÉCIAL",
+  "STUNTMEN",
+  "DEHORS DANS LA NIGHT",
+  "LONGUE VIE...",
+  "...DE BÂTARD",
+  "PIRANHA BABY",
+  "Stars",
+  "WINDOW SHOPPER PART. 1",
+  "LOGICIEL TRISTE",
+]
+
+links = [
+  { to = "josman", type = "similar", proximity = 4, note = "Moody, melodic French rap from the same generation." },
+  { to = "hamza", type = "similar", proximity = 4, note = "Atmospheric, auto-tuned French-language trap." },
+  { to = "pnl", type = "similar", proximity = 3, note = "Melancholic, cinematic cloud rap in French." },
+  { to = "alpha-wann", type = "scene", proximity = 3, note = "A leading figure in the late-2010s French rap scene." },
+  { to = "damso", type = "similar", proximity = 3, note = "Dark, concept-driven French-language rap." },
+]

@@ -6,4 +6,26 @@ begin = "1927"
 end = "2005"
 origin = "La Habana"
 
-tags = ["jm"]
+tags = ["ska", "jamaican-ska", "skinhead-reggae", "rocksteady", "jm"]
+
+tops = [
+  "Boogie in My Bones",
+  "Little Sheila",
+  "Sally Brown",
+  "Jesse James",
+  "Woppi King",
+  "Fire",
+  "Scandal in a Brixton Market",
+  "Landlords & Tenants",
+  "Rudi Got Married",
+  "Pussy Price",
+]
+
+links = [
+  { to = "prince-buster", type = "similar", proximity = 4, note = "A fellow ska pioneer whose records were big in Britain." },
+  { to = "derrick-morgan", type = "similar", proximity = 4, note = "Early ska and skinhead reggae singer from the same period." },
+  { to = "desmond-dekker", type = "similar", proximity = 4, note = "A Jamaican singer whose ska and reggae hits did well in the UK." },
+  { to = "owen-gray", type = "scene", proximity = 3, note = "Also moved from Jamaican R&B into ska and worked in the UK." },
+  { to = "symarip", type = "scene", proximity = 3, note = "A London skinhead reggae act from the same late-'60s scene." },
+  { to = "bad-manners", type = "scene", proximity = 3, note = "A 2 Tone revival band from the scene where Aitken found new fans." },
+]
