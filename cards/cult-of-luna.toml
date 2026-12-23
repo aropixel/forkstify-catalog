@@ -5,4 +5,26 @@ spotify = "7E7fJJpdVgr1F3pfAfRtHe"
 begin = "1998"
 origin = "Umeå"
 
-tags = ["se", "90s"]
+tags = ["post-metal", "atmospheric-sludge-metal", "sludge-metal", "post-hardcore", "se", "90s"]
+
+tops = [
+  "In Awe Of",
+  "Ghost Trail",
+  "Finland",
+  "Owlwood",
+  "Vicarious Redemption",
+  "I: The Weapon",
+  "Passing Through",
+  "The Silent Man",
+  "Cold Burn",
+  "And With Her Came the Birds",
+]
+
+links = [
+  { to = "isis", type = "similar", proximity = 5, note = "Together they defined the slow-building, atmospheric post-metal sound." },
+  { to = "neurosis", type = "influence", proximity = 5, note = "The founding heavy, tribal post-metal band behind Cult of Luna's approach." },
+  { to = "amenra", type = "similar", proximity = 4, note = "European post-metal of the same crushing, ritualistic weight." },
+  { to = "the-ocean", type = "similar", proximity = 4, note = "Long-form European post-metal mixing atmosphere and sludge." },
+  { to = "russian-circles", type = "similar", proximity = 3, note = "Heavy, cinematic post-metal, though instrumental." },
+  { to = "breach", type = "influence", proximity = 3, note = "Swedish metallic hardcore pioneers whose sound fed Cult of Luna's early work." },
+]

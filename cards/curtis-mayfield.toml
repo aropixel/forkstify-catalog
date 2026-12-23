@@ -6,4 +6,26 @@ begin = "1942"
 end = "1999"
 origin = "Chicago"
 
-tags = ["us"]
+tags = ["soul", "funk", "chicago-soul", "psychedelic-soul", "us"]
+
+tops = [
+  "Move On Up",
+  "Superfly",
+  "Freddie’s Dead",
+  "Pusherman",
+  "(Don’t Worry) If There’s a Hell Below We’re All Going to Go",
+  "Give Me Your Love (Love Song)",
+  "Little Child Runnin’ Wild",
+  "We the People Who Are Darker Than Blue",
+  "Kung Fu",
+  "Back to the World",
+]
+
+links = [
+  { to = "marvin-gaye", type = "similar", proximity = 5, note = "Socially conscious, orchestrated soul from the same early-70s moment." },
+  { to = "isaac-hayes", type = "similar", proximity = 4, note = "A fellow pioneer of funky blaxploitation soundtracks, after Shaft and Superfly." },
+  { to = "donny-hathaway", type = "similar", proximity = 4, note = "A Chicago-linked soul auteur of the same era, with sophisticated arrangements." },
+  { to = "stevie-wonder", type = "similar", proximity = 4, note = "A self-directed 70s soul visionary with a political message." },
+  { to = "bobby-womack", type = "similar", proximity = 3, note = "Gritty 70s soul-funk songwriter who also scored a blaxploitation film." },
+  { to = "sly-and-the-family-stone", type = "influence", proximity = 3, note = "Their psychedelic funk fed into Mayfield's 70s sound." },
+]
