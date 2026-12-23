@@ -5,4 +5,20 @@ spotify = "3Nl5krgTVhE7EPc8Qv8ME7"
 begin = "1957"
 origin = "Saint Ann"
 
-tags = ["fr"]
+tags = ["dancehall", "deejay", "reggae", "fr"]
+
+tops = [
+  "Things Running Slow",
+  "Love Life",
+  "Black & White Ting",
+  "Welcome to Kingston",
+  "Music Dem Want",
+  "Chant Down Babylon",
+  "See Mi Yah",
+]
+
+links = [
+  { to = "josey-wales", type = "scene", proximity = 3, note = "A fellow Jamaican dancehall deejay of the early-1980s era." },
+  { to = "charlie-chaplin", type = "scene", proximity = 3, note = "A conscious dancehall deejay of the same era." },
+  { to = "brigadier-jerry", type = "scene", proximity = 3, note = "A cultural deejay from the same Jamaican generation." },
+]

@@ -5,8 +5,28 @@ spotify = "6hkch2KhRl0tywpeVK5xR5"
 begin = "1951"
 origin = "Natick"
 
-tags = ["us"]
+tags = ["proto-punk", "rock-and-roll", "singer-songwriter", "indie-pop", "us"]
 
 links = [
   { to = "the-modern-lovers", type = "member", note = "member (…–…)" },
+  { to = "the-velvet-underground", type = "influence", proximity = 5, note = "His key influence, which he honoured in a song named after the band." },
+  { to = "half-japanese", type = "similar", proximity = 4, note = "The same naive, childlike, sincere take on rock and roll." },
+  { to = "violent-femmes", type = "influence", proximity = 4, note = "Stripped-down acoustic rock in the same plainspoken spirit." },
+  { to = "talking-heads", type = "influence", proximity = 3, note = "Early Modern Lovers minimalism fed into their sound, and Jerry Harrison went on to join them." },
+  { to = "beat-happening", type = "influence", proximity = 4, note = "Indie pop pioneers who built on his innocent, minimal approach." },
+  { to = "daniel-johnston", type = "similar", proximity = 3, note = "Guileless, heartfelt songwriting with an outsider charm." },
+  { to = "the-feelies", type = "influence", proximity = 3, note = "Nervy proto-indie guitar rock that comes from the Modern Lovers lineage." },
+]
+
+tops = [
+  "Roadrunner (Once)",
+  "Egyptian Reggae",
+  "That Summer Feeling",
+  "I Was Dancing in the Lesbian Bar",
+  "Roller Coaster By The Sea",
+  "Abominable Snowman in the Market",
+  "Hey There Little Insect",
+  "Velvet Underground",
+  "New England",
+  "Affection",
 ]

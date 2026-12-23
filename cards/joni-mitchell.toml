@@ -5,4 +5,27 @@ spotify = "5hW4L92KnC6dX9t7tYM4Ve"
 begin = "1943"
 origin = "Fort Macleod"
 
-tags = ["ca"]
+tags = ["singer-songwriter", "contemporary-folk", "folk-rock", "jazz-pop", "ca"]
+
+tops = [
+  "Big Yellow Taxi",
+  "Both Sides, Now",
+  "A Case of You",
+  "River",
+  "Help Me",
+  "Woodstock",
+  "The Circle Game",
+  "Free Man in Paris",
+  "California",
+  "Coyote",
+]
+
+links = [
+  { to = "leonard-cohen", type = "similar", proximity = 4, note = "A fellow Canadian poet-songwriter of the folk era." },
+  { to = "carole-king", type = "similar", proximity = 4, note = "A defining confessional singer-songwriter of the early-1970s canon." },
+  { to = "james-taylor", type = "scene", proximity = 4, note = "A Laurel Canyon peer and collaborator in the 1970s singer-songwriter boom." },
+  { to = "crosby-stills-and-nash", type = "scene", proximity = 4, note = "Laurel Canyon companions who made 'Woodstock' a hit." },
+  { to = "neil-young", type = "scene", proximity = 4, note = "A Canadian folk-rock contemporary from the same circle." },
+  { to = "laura-nyro", type = "similar", proximity = 3, note = "A female songwriter blending folk, jazz and pop sophistication." },
+  { to = "judy-collins", type = "scene", proximity = 3, note = "Folk revival singer whose recording of 'Both Sides, Now' made it famous." },
+]
