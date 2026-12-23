@@ -6,4 +6,27 @@ begin = "1915"
 end = "1998"
 origin = "Hoboken"
 
-tags = ["us"]
+tags = ["traditional-pop", "vocal-jazz", "big-band", "swing", "us"]
+
+tops = [
+  "My Way",
+  "Strangers in the Night",
+  "Theme From New York, New York",
+  "I've Got You Under My Skin",
+  "Come Fly With Me",
+  "The Way You Look Tonight",
+  "Somethin' Stupid",
+  "Summer Wind",
+  "The Lady Is a Tramp",
+  "Witchcraft",
+]
+
+links = [
+  { to = "dean-martin", type = "similar", proximity = 5, note = "Fellow Rat Pack crooner singing the same standards." },
+  { to = "tony-bennett", type = "similar", proximity = 5, note = "A great interpreter of the American songbook from the same school." },
+  { to = "bing-crosby", type = "influence", proximity = 4, note = "The crooner whose style shaped the young Sinatra." },
+  { to = "nat-king-cole", type = "similar", proximity = 4, note = "A classic pop-jazz vocalist on Capitol in the same era." },
+  { to = "sammy-davis-jr", type = "scene", proximity = 4, note = "Rat Pack partner and Reprise labelmate." },
+  { to = "ella-fitzgerald", type = "similar", proximity = 3, note = "Great Songbook interpreter who often shared the stage with him." },
+  { to = "perry-como", type = "similar", proximity = 3, note = "Mid-century crooner and rival in popularity." },
+]
