@@ -5,4 +5,26 @@ spotify = "3JsMj0DEzyWc0VDlHuy9Bx"
 begin = "1969"
 origin = "London"
 
-tags = ["uk", "60s"]
+tags = ["progressive-rock", "art-rock", "soft-rock", "pop-rock", "uk", "60s"]
+
+tops = [
+  "The Logical Song",
+  "Goodbye Stranger",
+  "Breakfast in America",
+  "Give a Little Bit",
+  "Dreamer",
+  "Take the Long Way Home",
+  "It’s Raining Again",
+  "Bloody Well Right",
+  "School",
+  "Crime of the Century",
+]
+
+links = [
+  { to = "10cc", type = "similar", proximity = 4, note = "Clever, polished British art pop of the '70s." },
+  { to = "the-alan-parsons-project", type = "similar", proximity = 4, note = "Radio-friendly British progressive pop." },
+  { to = "electric-light-orchestra", type = "similar", proximity = 3, note = "Big-production art rock with pop hits." },
+  { to = "genesis", type = "similar", proximity = 3, note = "Prog band that moved toward pop in the same era." },
+  { to = "pink-floyd", type = "similar", proximity = 3, note = "Concept-album art rock from '70s Britain." },
+  { to = "steely-dan", type = "similar", proximity = 3, note = "Polished, jazzy soft rock with sharp lyrics." },
+]
