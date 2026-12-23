@@ -5,4 +5,26 @@ spotify = "4WOIfFwyvx22jM0eg2fpKv"
 begin = "2000"
 origin = "Monterrey"
 
-tags = ["mx", "2000s"]
+tags = ["avanzada", "electronic-rock", "latin-rock", "electronica", "mx", "2000s"]
+
+tops = [
+  "Más",
+  "Cornman",
+  "Mirando de lado",
+  "Soun Tha mi primer amor",
+  "Sol (Batucada)",
+  "Ejercicio #16",
+  "Presidente",
+  "¿A dónde van los muertos?",
+  "Mexican Radio",
+  "Hasta quemarnos",
+]
+
+links = [
+  { to = "plastilina-mosh", type = "scene", proximity = 5, note = "Monterrey avanzada regia band with the same playful electronic-rock mix." },
+  { to = "control-machete", type = "scene", proximity = 4, note = "Pillar of the same late-90s Monterrey scene." },
+  { to = "zurdok", type = "scene", proximity = 4, note = "Fellow Monterrey avanzada regia rock band of that era." },
+  { to = "titan", type = "similar", proximity = 4, note = "Mexican electronic band blending dance beats with Latin flavor." },
+  { to = "nortec-collective", type = "similar", proximity = 4, note = "Mexican fusion of electronica with regional music." },
+  { to = "cafe-tacvba", type = "similar", proximity = 3, note = "Eclectic Mexican rock mixing folk roots and electronics." },
+]

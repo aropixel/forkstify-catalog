@@ -3,4 +3,23 @@ name = "Kinto Sol"
 mbid = "19623865-4908-4f2e-82e4-613d2dba9c41"
 spotify = "0nOyxRsVicKeiBbB6zdIMu"
 
-tags = []
+tags = ["chicano-rap", "hip-hop", "latin"]
+
+tops = [
+  "Hecho En Mexico",
+  "Raza Es Raza",
+  "Los Hijos Del Maiz",
+  "La Sangre Nunca Muere",
+  "Que Risa Me Da",
+  "Ella Se Fue",
+  "Mi Pasado",
+  "El Capitan",
+]
+
+links = [
+  { to = "akwid", type = "similar", proximity = 5, note = "Mexican-born brothers rapping in Spanish in the US with regional Mexican pride." },
+  { to = "jae-p", type = "similar", proximity = 4, note = "Spanish-language Mexican-American rap of the same era." },
+  { to = "cartel-de-santa", type = "similar", proximity = 4, note = "Hard-edged Mexican Spanish-language rap." },
+  { to = "control-machete", type = "influence", proximity = 3, note = "Pioneers of rap in Mexican Spanish." },
+  { to = "lil-rob", type = "similar", proximity = 3, note = "Chicano rap with barrio themes." },
+]
