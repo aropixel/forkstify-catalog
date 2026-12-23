@@ -5,4 +5,26 @@ spotify = "09FUvSbZ07BWPmu8POjHNN"
 begin = "1989"
 origin = "Paris"
 
-tags = ["fr", "80s"]
+tags = ["rapcore", "alternative-metal", "nu-metal", "hardcore-punk", "fr", "80s"]
+
+tops = [
+  "Holiday in France",
+  "L'Œuf",
+  "Baise ta vie",
+  "Le Trou du con",
+  "Justice pour tous",
+  "Les Meutes",
+  "La Bête",
+  "Macho Blues",
+  "Charisman",
+  "Le Fond et la Forme",
+]
+
+links = [
+  { to = "mass-hysteria", type = "scene", proximity = 5, note = "Pillars of 1990s French fusion metal next to Lofofora." },
+  { to = "no-one-is-innocent", type = "scene", proximity = 4, note = "Politically charged French rap-metal of the same era." },
+  { to = "silmarils", type = "scene", proximity = 4, note = "French crossover rap-metal from the mid-1990s." },
+  { to = "watcha", type = "scene", proximity = 4, note = "Part of the same French fusion and neo-metal scene." },
+  { to = "pleymo", type = "similar", proximity = 3, note = "Later French nu metal that followed in Lofofora's wake." },
+  { to = "rage-against-the-machine", type = "influence", proximity = 4, note = "Funk-metal riffs plus militant lyrics, a key model." },
+]

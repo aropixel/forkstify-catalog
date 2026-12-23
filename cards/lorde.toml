@@ -5,4 +5,26 @@ spotify = "163tK9Wjr9P9DmM0AVK7lm"
 begin = "1996"
 origin = "Takapuna"
 
-tags = ["nz"]
+tags = ["art-pop", "electropop", "alternative-pop", "indie-pop", "nz"]
+
+tops = [
+  "Royals",
+  "Team",
+  "Green Light",
+  "Tennis Court",
+  "Liability",
+  "Ribs",
+  "Perfect Places",
+  "Buzzcut Season",
+  "Solar Power",
+  "What Was That",
+]
+
+links = [
+  { to = "lana-del-rey", type = "similar", proximity = 4, note = "Moody, cinematic alt-pop from the same 2010s wave." },
+  { to = "billie-eilish", type = "influence", proximity = 4, note = "Minimal, whispery teen alt-pop that came after Pure Heroine." },
+  { to = "bleachers", type = "similar", proximity = 3, note = "Jack Antonoff's project, with the same synth-pop sound as Melodrama." },
+  { to = "taylor-swift", type = "similar", proximity = 3, note = "Confessional pop shaped by the same Antonoff collaborations." },
+  { to = "charli-xcx", type = "similar", proximity = 3, note = "Left-of-center electropop that grew up alongside hers." },
+  { to = "kimbra", type = "scene", proximity = 3, note = "New Zealand art-pop of the early 2010s." },
+]

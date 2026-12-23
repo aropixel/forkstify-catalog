@@ -5,4 +5,26 @@ spotify = "1Yfe3ONJlioHys7jwHdfVm"
 begin = "1991"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["hip-hop", "pop-rap", "alternative-hip-hop", "fr"]
+
+tops = [
+  "Yeux disent",
+  "Trop beau",
+  "Tout lâcher (Colors Session)",
+  "1000°C",
+  "Pommade",
+  "Ray Liotta",
+  "Mômes",
+  "Évidemment",
+  "Ne me ramène pas",
+  "Auburn",
+]
+
+links = [
+  { to = "romeo-elvis", type = "similar", proximity = 5, note = "Melodic, introspective francophone rap; they recorded 1000°C together." },
+  { to = "nekfeu", type = "scene", proximity = 4, note = "Parisian rapper of the same generation with a pop-leaning, introspective style." },
+  { to = "orelsan", type = "similar", proximity = 4, note = "Self-deprecating, emotional pop-rap with wide crossover appeal." },
+  { to = "caballero-jeanjass", type = "similar", proximity = 3, note = "Francophone rap of the same mid-2010s wave." },
+  { to = "columbine", type = "similar", proximity = 3, note = "Melancholic, melodic French rap aimed at a young audience." },
+  { to = "vald", type = "scene", proximity = 3, note = "Offbeat French rap of the same generation." },
+]
