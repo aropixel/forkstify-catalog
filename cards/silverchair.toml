@@ -6,4 +6,26 @@ begin = "1992"
 end = "2011"
 origin = "Newcastle"
 
-tags = ["au", "90s"]
+tags = ["grunge", "post-grunge", "alternative-rock", "art-rock", "au", "90s"]
+
+tops = [
+  "Tomorrow",
+  "Freak",
+  "Ana's Song (Open Fire)",
+  "Straight Lines",
+  "The Greatest View",
+  "Pure Massacre",
+  "Israel’s Son",
+  "Miss You Love",
+  "Abuse Me",
+  "Without You",
+]
+
+links = [
+  { to = "pearl-jam", type = "influence", proximity = 4, note = "The early sound took a lot from Pearl Jam's heavy grunge." },
+  { to = "nirvana", type = "influence", proximity = 4, note = "Grunge model for the teenage band's first records." },
+  { to = "soundgarden", type = "similar", proximity = 4, note = "Heavy, sludgy grunge riffing close to Frogstomp and Freak Show." },
+  { to = "bush", type = "similar", proximity = 4, note = "Fellow mid-90s post-grunge hitmakers." },
+  { to = "powderfinger", type = "scene", proximity = 4, note = "Leading Australian alternative rock band of the same era." },
+  { to = "grinspoon", type = "scene", proximity = 3, note = "Australian post-grunge contemporaries." },
+]

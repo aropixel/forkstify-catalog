@@ -5,4 +5,22 @@ spotify = "27DUNSbKmWQsjfXFjCv3Q4"
 begin = "1970"
 origin = "Tours"
 
-tags = ["fr"]
+tags = ["funk", "chanson-francaise", "pop-rock", "fr"]
+
+tops = [
+  "Votre image",
+  "Tranquille",
+  "Le Fonk",
+  "À la ronde",
+  "Mon idole",
+  "L'épreuve du temps",
+  "Ensemble",
+  "Supernova Superstar",
+]
+
+links = [
+  { to = "m", type = "similar", proximity = 4, note = "French funk-pop singer-guitarist from the same 90s generation." },
+  { to = "prince", type = "influence", proximity = 4, note = "Model for Sinclair's falsetto-laced French funk." },
+  { to = "lenny-kravitz", type = "influence", proximity = 3, note = "Retro funk-rock sound he took a lot from." },
+  { to = "cassius", type = "scene", proximity = 3, note = "French touch duo with family and studio ties to him." },
+]

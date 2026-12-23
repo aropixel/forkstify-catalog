@@ -6,4 +6,26 @@ begin = "1947"
 end = "1978"
 origin = "Wimbledon"
 
-tags = ["uk"]
+tags = ["british-folk-rock", "singer-songwriter", "folk-rock", "folk", "uk"]
+
+tops = [
+  "Who Knows Where the Time Goes",
+  "Late November",
+  "John the Gun",
+  "The North Star Grassman and the Ravens",
+  "Solo",
+  "Listen, Listen",
+  "It'll Take a Long Time",
+  "Like an Old Fashioned Waltz",
+  "The Sea Captain",
+  "Next Time Around",
+]
+
+links = [
+  { to = "richard-thompson", type = "scene", proximity = 5, note = "Her Fairport bandmate, who played on her solo records; core of British folk rock." },
+  { to = "linda-thompson", type = "similar", proximity = 4, note = "Close friend and fellow English folk-rock singer with a similar voice." },
+  { to = "steeleye-span", type = "scene", proximity = 4, note = "Electric British folk rock band from the same early-70s scene." },
+  { to = "pentangle", type = "scene", proximity = 4, note = "Same London folk revival scene, mixing traditional songs with new writing." },
+  { to = "nick-drake", type = "scene", proximity = 3, note = "Same Joe Boyd/Island folk circle around 1970." },
+  { to = "joni-mitchell", type = "similar", proximity = 3, note = "Piano and guitar confessional songwriting of the same era." },
+]

@@ -5,4 +5,25 @@ spotify = "5OBmG7IuJhugloUxhtSAlw"
 begin = "1995"
 origin = "Pasadena"
 
-tags = ["us", "90s"]
+tags = ["power-pop", "alternative-rock", "indie-rock", "us", "90s"]
+
+tops = [
+  "Natalie Portman",
+  "Battlescars",
+  "Korobeiniki (Traditional Russian Folk Song)",
+  "Eponine",
+  "Rocks",
+  "Domino Effect",
+  "Your Name",
+  "Gameover",
+  "Restart",
+  "Flight of Yuri Gagarin",
+]
+
+links = [
+  { to = "weezer", type = "similar", proximity = 5, note = "Fuzzy, nerdy power pop with Moog synths; Ozma toured with them." },
+  { to = "the-rentals", type = "similar", proximity = 4, note = "Synth-laced Los Angeles power pop of the same lineage." },
+  { to = "nada-surf", type = "similar", proximity = 3, note = "Melodic, guitar-driven alt-rock with power pop hooks." },
+  { to = "fountains-of-wayne", type = "similar", proximity = 3, note = "Catchy, hook-heavy power pop from the same era." },
+  { to = "superdrag", type = "similar", proximity = 3, note = "Crunchy late-90s alt power pop." },
+]

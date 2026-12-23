@@ -5,4 +5,25 @@ spotify = "5gbwngeG3dwS4ARmtgud9C"
 begin = "2006"
 origin = "Baltimore"
 
-tags = ["us", "2000s"]
+tags = ["post-hardcore", "screamo", "emo", "indie-rock", "us", "2000s"]
+
+tops = [
+  "I’ll Get By",
+  "Hiding",
+  "Repine",
+  "April",
+  "Late Lives",
+  "Ripple Water Shine",
+  "Liquid Courage",
+  "Filial",
+  "Houses We Die In",
+  "895",
+]
+
+links = [
+  { to = "touche-amore", type = "scene", proximity = 5, note = "Shared a split EP with them and was a core band of the same 'emo revival' post-hardcore wave." },
+  { to = "la-dispute", type = "similar", proximity = 5, note = "The same intense, spoken-scream, confessional post-hardcore." },
+  { to = "the-saddest-landscape", type = "similar", proximity = 4, note = "Released a split with them and plays cathartic screamo." },
+  { to = "defeater", type = "scene", proximity = 4, note = "Toured the same melodic hardcore circuit at the same time." },
+  { to = "balance-and-composure", type = "similar", proximity = 3, note = "A similar move from post-hardcore toward moody, clean-sung emo rock." },
+]

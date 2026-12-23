@@ -5,4 +5,26 @@ spotify = "5xeBMeW0YzWIXSVzAxhM8O"
 begin = "1996"
 origin = "Athens"
 
-tags = ["us", "90s"]
+tags = ["indie-pop", "psychedelic-pop", "art-pop", "indietronica", "us", "90s"]
+
+tops = [
+  "The Past Is a Grotesque Animal",
+  "Wraith Pinned to the Mist and Other Games",
+  "Heimdalsgate Like a Promethean Curse",
+  "Gronlandic Edit",
+  "Id Engager",
+  "Suffer for Fashion",
+  "Disconnect the Dots",
+  "She's a Rejecter",
+  "A Sentence of Sorts in Kongsvinger",
+  "Coquet Coquette",
+]
+
+links = [
+  { to = "the-apples-in-stereo", type = "scene", proximity = 4, note = "Elephant 6 collective peers making 60s-inspired psych-pop." },
+  { to = "the-olivia-tremor-control", type = "scene", proximity = 4, note = "Athens, Georgia Elephant 6 psychedelia from the same late-90s scene." },
+  { to = "neutral-milk-hotel", type = "scene", proximity = 3, note = "Athens-based Elephant 6 contemporaries." },
+  { to = "prince", type = "influence", proximity = 4, note = "Kevin Barnes' later funk, falsetto and gender-play draws heavily on Prince." },
+  { to = "david-bowie", type = "influence", proximity = 4, note = "Glam theatricality and alter egos like Georgie Fruit come straight from Bowie." },
+  { to = "mgmt", type = "similar", proximity = 3, note = "Colorful, synthy, psychedelic indie pop from the late 2000s." },
+]

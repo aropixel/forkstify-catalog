@@ -4,4 +4,24 @@ mbid = "1adb15e4-222c-4ab4-b062-03370f2f5da9"
 spotify = "0oA0cg7ajEwV0EXKCAlQ63"
 begin = "2016"
 
-tags = ["fr", "2010s"]
+tags = ["indie-pop", "synth-pop", "dream-pop", "fr", "2010s"]
+
+tops = [
+  "Les bateaux",
+  "Hiéroglyphes",
+  "Feu rouge",
+  "Renaissance",
+  "Sensations",
+  "Désert",
+  "Monte Carlo",
+  "Les années lumière",
+  "Regarder la nuit",
+]
+
+links = [
+  { to = "l-imperatrice", type = "scene", proximity = 4, note = "French indie-pop act from the same scene; they also remixed Hiéroglyphes." },
+  { to = "voyou", type = "scene", proximity = 4, note = "French-language indie pop from the same late-2010s wave." },
+  { to = "videoclub", type = "similar", proximity = 3, note = "Dreamy French synth-pop sung in French." },
+  { to = "polo-and-pan", type = "scene", proximity = 3, note = "Summery French electro-pop of the same era." },
+  { to = "etienne-daho", type = "influence", proximity = 3, note = "A model for the airy, melancholic French pop that Pépite revives." },
+]

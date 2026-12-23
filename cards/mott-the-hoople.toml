@@ -6,4 +6,26 @@ begin = "1969"
 end = "1974"
 origin = "Hereford"
 
-tags = ["uk", "60s"]
+tags = ["glam-rock", "hard-rock", "rock-and-roll", "uk", "60s"]
+
+tops = [
+  "All the Young Dudes",
+  "All the Way From Memphis",
+  "Roll Away the Stone",
+  "Honaloochie Boogie",
+  "The Golden Age of Rock ’n’ Roll",
+  "Saturday Gigs",
+  "Ready for Love / After Lights",
+  "Violence",
+  "Foxy, Foxy",
+  "Ballad of Mott the Hoople (March 26, 1972 Zurich)",
+]
+
+links = [
+  { to = "david-bowie", type = "influence", proximity = 4, note = "Bowie wrote and produced All the Young Dudes, which saved the band's career." },
+  { to = "t-rex", type = "scene", proximity = 4, note = "Fellow figurehead of early-70s British glam rock." },
+  { to = "slade", type = "scene", proximity = 4, note = "Loud, terrace-friendly British glam of the same years." },
+  { to = "sweet", type = "scene", proximity = 3, note = "Hard-edged glam rock hitmakers of the same era." },
+  { to = "queen", type = "influence", proximity = 3, note = "Queen supported Mott on tour in 1973–74 and paid tribute to them in Now I'm Here." },
+  { to = "the-clash", type = "influence", proximity = 3, note = "Mick Jones was a devoted Mott fan, and Ian Hunter's producer Guy Stevens later produced London Calling." },
+]

@@ -5,8 +5,25 @@ spotify = "5wPoxI5si3eJsYYwyXV4Wi"
 begin = "2001"
 origin = "Virginia Beach"
 
-tags = ["us", "2000s"]
+tags = ["rap-rock", "alternative-hip-hop", "funk-rock", "us", "2000s"]
 
 links = [
   { to = "pharrell-williams", type = "member", note = "member (…–…)" },
+  { to = "outkast", type = "similar", proximity = 4, note = "Genre-crossing, funk-flavored hip hop from the same era." },
+  { to = "clipse", type = "scene", proximity = 4, note = "Also from Virginia Beach and produced by the Neptunes." },
+  { to = "gnarls-barkley", type = "similar", proximity = 3, note = "Another hip hop-rooted act mixing rock and soul." },
+  { to = "tyler-the-creator", type = "influence", proximity = 4, note = "Openly names N*E*R*D's \"In Search Of…\" as a major influence." },
+  { to = "kid-cudi", type = "influence", proximity = 3, note = "His rock-leaning alternative rap owes a debt to N*E*R*D." },
+]
+
+tops = [
+  "Lapdance",
+  "She Wants to Move",
+  "Provider",
+  "Everyone Nose (All the Girls Standing in the Line for the Bathroom)",
+  "Lemon",
+  "Maybe",
+  "Hypnotize U",
+  "Spaz",
+  "Things Are Getting Better",
 ]

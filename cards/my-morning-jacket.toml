@@ -5,4 +5,25 @@ spotify = "43O3c6wewpzPKwVaGEEtBM"
 begin = "1998"
 origin = "Louisville"
 
-tags = ["us", "90s"]
+tags = ["indie-rock", "southern-rock", "psychedelic-rock", "alternative-country", "us", "90s"]
+
+tops = [
+  "One Big Holiday",
+  "Off the Record",
+  "Golden",
+  "Wordless Chorus",
+  "Gideon",
+  "Mahgeetah",
+  "Touch Me I'm Going to Scream, Part 2",
+  "Dondante",
+  "I'm Amazed",
+  "Circuital",
+]
+
+links = [
+  { to = "band-of-horses", type = "similar", proximity = 4, note = "Reverb-soaked, Southern-tinged indie rock." },
+  { to = "neil-young", type = "influence", proximity = 4, note = "Long guitar jams and high, plaintive vocals." },
+  { to = "wilco", type = "similar", proximity = 4, note = "Americana-rooted rock that pushes into experimentation." },
+  { to = "drive-by-truckers", type = "similar", proximity = 3, note = "Southern rock revival of the 2000s." },
+  { to = "the-flaming-lips", type = "similar", proximity = 3, note = "Expansive, psychedelic American rock." },
+]

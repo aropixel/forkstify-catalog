@@ -5,4 +5,26 @@ spotify = "7DCnwoFMqGN6eZULdcLZeL"
 begin = "1965"
 origin = "San Francisco"
 
-tags = ["us", "60s"]
+tags = ["psychedelic-rock", "acid-rock", "blues-rock", "us", "60s"]
+
+tops = [
+  "Pride of Man",
+  "Fresh Air",
+  "Gold and Silver",
+  "The Fool",
+  "What About Me",
+  "Shady Grove",
+  "Edward, (The Mad Shirt Grinder)",
+  "Light Your Windows",
+  "Dino's Song",
+  "Just for Love, Part 1",
+]
+
+links = [
+  { to = "grateful-dead", type = "scene", proximity = 5, note = "Fellow San Francisco ballroom band built on long, improvised guitar jams." },
+  { to = "jefferson-airplane", type = "scene", proximity = 4, note = "A central band of the same 1960s San Francisco psychedelic scene." },
+  { to = "big-brother-and-the-holding-company", type = "scene", proximity = 4, note = "Played the same Fillmore and Avalon ballrooms in the late '60s." },
+  { to = "moby-grape", type = "scene", proximity = 4, note = "San Francisco band of the same era, also known for multi-guitar psychedelic rock." },
+  { to = "country-joe-and-the-fish", type = "scene", proximity = 3, note = "Part of the same Bay Area acid-rock wave." },
+  { to = "santana", type = "scene", proximity = 3, note = "Bay Area band of the same period, also built on long, open guitar improvisation." },
+]

@@ -5,4 +5,26 @@ spotify = "2rhFzFmezpnW82MNqEKVry"
 begin = "1996"
 origin = "Fort Lauderdale"
 
-tags = ["us"]
+tags = ["trap", "hardcore-hip-hop", "punk-rap", "us"]
+
+tops = [
+  "Catch Me Outside",
+  "Faucet Failure",
+  "Take a Step Back",
+  "Foot Fungus",
+  "Off The Wall!",
+  "Nuketown",
+  "Carbonated Water",
+  "Shibuya",
+  "Achoo",
+  "Burn the Hoods",
+]
+
+links = [
+  { to = "xxxtentacion", type = "similar", proximity = 5, note = "Closest collaborator; same South Florida SoundCloud rap wave." },
+  { to = "wifisfuneral", type = "scene", proximity = 4, note = "South Florida underground SoundCloud rap peer." },
+  { to = "denzel-curry", type = "scene", proximity = 4, note = "South Florida rapper with aggressive, rapid-fire flows." },
+  { to = "juice-wrld", type = "similar", proximity = 3, note = "Frequent collaborator and touring partner of the SoundCloud era." },
+  { to = "lil-pump", type = "scene", proximity = 3, note = "Same South Florida SoundCloud trap generation." },
+  { to = "busta-rhymes", type = "influence", proximity = 4, note = "Cartoonish, hyper-fast delivery he openly draws on." },
+]

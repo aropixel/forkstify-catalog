@@ -5,4 +5,26 @@ spotify = "4QkSD9TRUnMtI8Fq1jXJJe"
 begin = "1999"
 origin = "Baltimore"
 
-tags = ["us"]
+tags = ["indie-rock", "indie-pop", "alternative-rock", "us"]
+
+tops = [
+  "Pristine",
+  "Heat Wave",
+  "Valentine",
+  "Let’s Find an Out",
+  "Habit",
+  "Thinning",
+  "Speaking Terms",
+  "Ben Franklin",
+  "Glory",
+  "Dead End",
+]
+
+links = [
+  { to = "soccer-mommy", type = "similar", proximity = 5, note = "Guitar-led indie from the same young late-2010s wave." },
+  { to = "lucy-dacus", type = "similar", proximity = 4, note = "Confessional guitar indie rock of the same era." },
+  { to = "phoebe-bridgers", type = "similar", proximity = 4, note = "A leading voice of the same generation of confessional indie." },
+  { to = "julien-baker", type = "similar", proximity = 4, note = "Emotionally raw indie from a Matador labelmate." },
+  { to = "waxahatchee", type = "similar", proximity = 4, note = "Plainspoken indie rock songwriting." },
+  { to = "liz-phair", type = "influence", proximity = 3, note = "90s indie songwriting that shaped Jordan's style." },
+]

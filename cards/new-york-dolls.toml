@@ -6,4 +6,26 @@ begin = "1971"
 end = "2011"
 origin = "New York"
 
-tags = ["us", "70s"]
+tags = ["glam-rock", "proto-punk", "hard-rock", "punk-rock", "us", "70s"]
+
+tops = [
+  "Personality Crisis",
+  "Trash",
+  "Jet Boy",
+  "Looking for a Kiss",
+  "Frankenstein",
+  "Vietnamese Baby",
+  "Bad Girl",
+  "Who Are the Mystery Girls?",
+  "Stranded in the Jungle",
+  "Lonely Planet Boy",
+]
+
+links = [
+  { to = "the-stooges", type = "similar", proximity = 4, note = "Raw early-70s American rock that laid the groundwork for punk." },
+  { to = "hanoi-rocks", type = "similar", proximity = 4, note = "Trashy glam-punk modeled directly on the Dolls." },
+  { to = "ramones", type = "influence", proximity = 4, note = "The Dolls paved the way for the New York punk scene the Ramones led." },
+  { to = "sex-pistols", type = "influence", proximity = 4, note = "Malcolm McLaren carried the Dolls' attitude over to the Pistols." },
+  { to = "the-rolling-stones", type = "influence", proximity = 4, note = "Their swaggering R&B-based rock was the Dolls' main template." },
+  { to = "mc5", type = "similar", proximity = 3, note = "Loud, high-energy proto-punk from the same period." },
+]

@@ -5,4 +5,26 @@ spotify = "6gK1Uct5FEdaUWRWpU4Cl2"
 begin = "1999"
 origin = "Rouen"
 
-tags = ["fr"]
+tags = ["future-bass", "electronic", "chillwave", "downtempo", "fr"]
+
+tops = [
+  "Sunset Lover",
+  "Problems",
+  "Waterfall",
+  "Beam",
+  "You",
+  "Memories",
+  "Wide Awake",
+  "We Were Young",
+  "The End",
+  "Drivin Thru the Night",
+]
+
+links = [
+  { to = "odesza", type = "similar", proximity = 5, note = "Emotional, melodic electronica that mixes chopped vocals with organic sounds." },
+  { to = "fakear", type = "scene", proximity = 4, note = "Another French producer of the same era making warm, melodic downtempo electronica." },
+  { to = "jai-wolf", type = "similar", proximity = 4, note = "Bright, emotional future bass with a similar mood, and a remixer of Petit Biscuit." },
+  { to = "flume", type = "influence", proximity = 4, note = "Flume's chopped-vocal future bass helped shape Petit Biscuit's sound." },
+  { to = "madeon", type = "scene", proximity = 3, note = "A French producer who became an electronic wunderkind as a teenager, writing melodic pop-leaning tracks." },
+  { to = "porter-robinson", type = "similar", proximity = 3, note = "Wistful, melodic electronic music that sits between dance tracks and songs." },
+]

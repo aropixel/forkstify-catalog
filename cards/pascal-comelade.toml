@@ -5,4 +5,25 @@ spotify = "1S8bX9opXYLkPIp7WPhySa"
 begin = "1955"
 origin = "Montpellier"
 
-tags = ["fr"]
+tags = ["toypop", "minimalism", "experimental", "avant-folk", "fr"]
+
+tops = [
+  "Egyptian Reggae",
+  "The Skatalan Logicofobism",
+  "Sardana dels desemparats",
+  "96 Tears",
+  "Paint It Black",
+  "Bel canto",
+  "El pianista del antifaz",
+  "Un Samedi sur la Terre",
+  "Back to Schizo",
+  "Wyatt Ah Um",
+]
+
+links = [
+  { to = "pierre-bastien", type = "similar", proximity = 4, note = "French maker of small mechanical and toy-instrument music." },
+  { to = "penguin-cafe-orchestra", type = "similar", proximity = 4, note = "Light, playful chamber music that draws on folk." },
+  { to = "yann-tiersen", type = "influence", proximity = 4, note = "Tiersen's toy-piano miniatures owe a lot to Comelade." },
+  { to = "robert-wyatt", type = "influence", proximity = 3, note = "A long-time collaborator and an open influence." },
+  { to = "erik-satie", type = "influence", proximity = 3, note = "Minimal, ironic piano miniatures he often pays tribute to." },
+]

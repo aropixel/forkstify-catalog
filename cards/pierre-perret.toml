@@ -5,4 +5,25 @@ spotify = "3IZrUS6JZOX0mULDy0QPra"
 begin = "1934"
 origin = "Castelsarrasin"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "chanson-a-texte", "comedy", "fr"]
+
+tops = [
+  "Lily",
+  "Le Zizi (ou l’éducation sexuelle à l’école)",
+  "Les Jolies Colonies de vacances",
+  "Le Tord‐Boyaux",
+  "Mon p’tit loup",
+  "Blanche",
+  "La Cage aux oiseaux",
+  "Fillette, le bonheur c’est toujours pour demain",
+  "Mon petit amour",
+  "Les Postières",
+]
+
+links = [
+  { to = "georges-brassens", type = "influence", proximity = 5, note = "Brassens was his mentor and his main model for witty, earthy songs with words that matter." },
+  { to = "boby-lapointe", type = "similar", proximity = 4, note = "Humorous, wordplay-heavy French chanson from the same era." },
+  { to = "renaud", type = "similar", proximity = 4, note = "Uses slang in socially aware chanson that mixes humor and tenderness." },
+  { to = "bourvil", type = "similar", proximity = 3, note = "Popular comic French songs." },
+  { to = "henri-salvador", type = "similar", proximity = 3, note = "Light, humorous popular chanson that also produced children's favorites." },
+]

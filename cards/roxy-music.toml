@@ -5,8 +5,27 @@ spotify = "3fhOTtm0LBJ3Ojn4hIljLo"
 begin = "1971"
 origin = "London"
 
-tags = ["uk", "70s"]
+tags = ["art-rock", "glam-rock", "art-pop", "sophisti-pop", "uk", "70s"]
 
 links = [
   { to = "brian-eno", type = "member", note = "member (1971–1973)" },
+  { to = "david-bowie", type = "scene", proximity = 5, note = "Leading figure of British art-glam in the early 1970s, alongside Roxy." },
+  { to = "sparks", type = "similar", proximity = 4, note = "Theatrical, ironic art-glam pop." },
+  { to = "japan", type = "influence", proximity = 4, note = "Styled their elegant art pop on Ferry-era Roxy." },
+  { to = "duran-duran", type = "influence", proximity = 4, note = "New Romantics who openly took Roxy as their model." },
+  { to = "cockney-rebel", type = "similar", proximity = 3, note = "Arty, stylised British glam of the same years." },
+  { to = "abc", type = "influence", proximity = 3, note = "Polished sophisti-pop in Avalon-era Roxy's lineage." },
+]
+
+tops = [
+  "Virginia Plain",
+  "Love Is the Drug",
+  "More Than This",
+  "Avalon",
+  "Do the Strand",
+  "Street Life",
+  "Re‐Make/Re‐Model",
+  "In Every Dream Home a Heartache",
+  "Same Old Scene",
+  "Jealous Guy",
 ]

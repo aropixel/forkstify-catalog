@@ -6,4 +6,26 @@ begin = "1932"
 end = "2008"
 origin = "Johannesburg"
 
-tags = ["za"]
+tags = ["afro-jazz", "mbaqanga", "vocal-jazz", "worldbeat", "za"]
+
+tops = [
+  "Pata Pata",
+  "The Click Song",
+  "My Angel (Malaika)",
+  "Soweto Blues",
+  "Hurry, Mama, Hurry! (Khawuleza)",
+  "Mbube",
+  "Lakutshn Ilanga",
+  "A Luta Continua",
+  "Welela",
+  "Beware, Verwoerd! (Ndodemnyama)",
+]
+
+links = [
+  { to = "letta-mbulu", type = "similar", proximity = 5, note = "South African singer who also went into exile and blended township music with jazz." },
+  { to = "dorothy-masuka", type = "scene", proximity = 4, note = "Contemporary singer in the 1950s Johannesburg township jazz scene." },
+  { to = "abdullah-ibrahim", type = "scene", proximity = 3, note = "Fellow South African jazz exile from the anti-apartheid generation." },
+  { to = "angelique-kidjo", type = "influence", proximity = 4, note = "Names Makeba as a key influence and recorded tributes to her." },
+  { to = "brenda-fassie", type = "influence", proximity = 3, note = "Later South African pop star who followed in Makeba's footsteps." },
+  { to = "odetta", type = "similar", proximity = 3, note = "Folk and protest singer from the same 1960s US folk circuit." },
+]

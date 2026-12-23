@@ -5,4 +5,25 @@ spotify = "4skJp5OKvcc9eKokiuhi2s"
 begin = "2008"
 origin = "Perth"
 
-tags = ["au", "2000s"]
+tags = ["psychedelic-rock", "neo-psychedelia", "psychedelic-pop", "space-rock", "au", "2000s"]
+
+tops = [
+  "Xanman",
+  "Giant Tortoise",
+  "Sitting Up On Our Crane",
+  "Elvis' Flaming Star",
+  "30000 Megatons",
+  "Paint Me Silver",
+  "Daisy",
+  "Sixteen Days",
+  "Man It Feels Like Space Again",
+  "Fire in the Water",
+]
+
+links = [
+  { to = "mgmt", type = "similar", proximity = 4, note = "Playful, synth-drenched psychedelic pop; Andrew VanWyngarden remixed So Lo." },
+  { to = "king-gizzard-and-the-lizard-wizard", type = "scene", proximity = 4, note = "Leading Australian psych bands of the same era." },
+  { to = "the-flaming-lips", type = "influence", proximity = 4, note = "Big, colourful and strange psychedelia that shaped Pond's sound." },
+  { to = "unknown-mortal-orchestra", type = "similar", proximity = 3, note = "Lo-fi neo-psychedelic rock from the same wave." },
+  { to = "todd-rundgren", type = "influence", proximity = 3, note = "Maximal, studio-wizard psych pop the band openly admires." },
+]

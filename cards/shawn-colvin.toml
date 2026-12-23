@@ -5,4 +5,26 @@ spotify = "0K7VN4aHxHcEb7PqkfoIVA"
 begin = "1956"
 origin = "Vermillion"
 
-tags = ["us"]
+tags = ["singer-songwriter", "contemporary-folk", "folk-pop", "pop-rock", "us"]
+
+tops = [
+  "Sunny Came Home",
+  "Steady On",
+  "Diamond in the Rough",
+  "I Don't Know Why",
+  "Nothin' on Me",
+  "Get Out of This House",
+  "You and the Mona Lisa",
+  "Shotgun Down the Avalanche",
+  "Round of Blues",
+  "Polaroids",
+]
+
+links = [
+  { to = "mary-chapin-carpenter", type = "similar", proximity = 5, note = "Literate folk-pop singer-songwriter of the same era who has also performed with Colvin." },
+  { to = "suzanne-vega", type = "scene", proximity = 4, note = "Both came out of the late-80s New York folk scene and the Fast Folk circle." },
+  { to = "patty-griffin", type = "similar", proximity = 4, note = "Folk-rooted songwriter with a similar mix of Americana and pop." },
+  { to = "lucinda-williams", type = "similar", proximity = 3, note = "Roots-leaning singer-songwriter from the same generation." },
+  { to = "joni-mitchell", type = "influence", proximity = 3, note = "The model for Colvin's open-tuned acoustic guitar and confessional writing." },
+  { to = "indigo-girls", type = "similar", proximity = 3, note = "Acoustic folk-pop of the same era built on strong songwriting." },
+]

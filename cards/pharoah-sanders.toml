@@ -6,4 +6,27 @@ begin = "1940"
 end = "2022"
 origin = "Little Rock"
 
-tags = ["us"]
+tags = ["spiritual-jazz", "free-jazz", "avant-garde-jazz", "post-bop", "us"]
+
+tops = [
+  "The Creator Has a Master Plan",
+  "Astral Traveling",
+  "Thembi",
+  "You’ve Got to Have Freedom",
+  "Love Is Everywhere",
+  "Upper Egypt & Lower Egypt",
+  "Hum-Allah-Hum-Allah-Hum-Allah",
+  "Black Unity, Part I",
+  "Harvest Time",
+  "Colors",
+]
+
+links = [
+  { to = "john-coltrane", type = "influence", proximity = 5, note = "Sanders came up in Coltrane's late band and carried its spiritual free jazz forward." },
+  { to = "alice-coltrane", type = "similar", proximity = 5, note = "They recorded together, and both made devotional, modal spiritual jazz." },
+  { to = "albert-ayler", type = "similar", proximity = 4, note = "Fellow ecstatic, overblowing free-jazz tenor saxophonist of the 1960s." },
+  { to = "archie-shepp", type = "scene", proximity = 4, note = "Impulse!-label contemporary in Afrocentric, politically charged free jazz." },
+  { to = "leon-thomas", type = "similar", proximity = 4, note = "The yodeling vocalist on Karma and other Sanders records, with the same spiritual-jazz sound." },
+  { to = "lonnie-liston-smith", type = "similar", proximity = 3, note = "Sanders' former pianist, who carried his modal, cosmic sound into jazz-funk." },
+  { to = "kamasi-washington", type = "influence", proximity = 3, note = "A modern spiritual-jazz saxophonist who draws directly on Sanders' sound." },
+]

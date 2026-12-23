@@ -5,8 +5,26 @@ spotify = "2oofDquWt9tMCETKAHmhlG"
 begin = "1974"
 origin = "Saskatchewan"
 
-tags = ["ca"]
+tags = ["neo-soul", "jazz-funk", "funk", "alternative-hip-hop", "ca"]
 
 links = [
   { to = "puppetmastaz", type = "member", note = "member (…–…)" },
+  { to = "chilly-gonzales", type = "scene", proximity = 5, note = "A longtime collaborator from the same Canadian expat crowd in Berlin, with the same playful, musicianly approach." },
+  { to = "feist", type = "scene", proximity = 4, note = "A close collaborator from the same Canadian-in-Berlin circle." },
+  { to = "jamie-lidell", type = "similar", proximity = 4, note = "A collaborator who makes the same kind of homemade, eccentric soul and funk." },
+  { to = "peaches", type = "scene", proximity = 3, note = "Part of the same Toronto-to-Berlin crew in the early 2000s." },
+  { to = "miguel-atwood-ferguson", type = "scene", proximity = 3, note = "A Los Angeles collaborator working in the same lush, jazz-inflected soul." },
+]
+
+tops = [
+  "Catch a Moment in Time",
+  "Extended Vacation",
+  "Mickey Mouse Muthaf*... #s!!",
+  "Birds of a Feather",
+  "Head In The Clouds",
+  "Music Save Me (One More Time)",
+  "Weather Any Storm",
+  "When Paulie Gets Mad",
+  "Upbeat Thing",
+  "Fightin’ Away the Tears",
 ]

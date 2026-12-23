@@ -6,8 +6,27 @@ begin = "1968"
 end = "2004"
 origin = "Fort Greene"
 
-tags = ["us"]
+tags = ["east-coast-hip-hop", "hardcore-hip-hop", "hip-hop", "us"]
 
 links = [
   { to = "wu-tang-clan", type = "member", note = "member (1992–2004)" },
+  { to = "method-man", type = "scene", proximity = 4, note = "Wu-Tang bandmate with a similarly charismatic solo career." },
+  { to = "ghostface-killah", type = "scene", proximity = 4, note = "Wu-Tang bandmate with an eccentric, energetic style." },
+  { to = "raekwon", type = "scene", proximity = 4, note = "Wu-Tang bandmate, same 1990s New York sound." },
+  { to = "busta-rhymes", type = "similar", proximity = 4, note = "Wild, unpredictable delivery in 90s New York rap." },
+  { to = "redman", type = "similar", proximity = 4, note = "Raw, comic, off-the-wall East Coast rap." },
+  { to = "kool-keith", type = "similar", proximity = 3, note = "Another famously eccentric, unhinged New York MC." },
+]
+
+tops = [
+  "Shimmy Shimmy Ya",
+  "Brooklyn Zoo",
+  "Got Your Money",
+  "Baby C'mon",
+  "Raw Hide",
+  "Protect Ya Neck II the Zoo",
+  "Brooklyn Zoo II (Tiger Crane)",
+  "Dirty Dancin'",
+  "Recognize",
+  "Fix (LP version)",
 ]

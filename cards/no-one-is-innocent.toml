@@ -5,4 +5,24 @@ spotify = "3xYWXsDjB4Kfl6EY2hibO3"
 begin = "1994"
 origin = "Paris"
 
-tags = ["fr", "90s"]
+tags = ["rap-metal", "alternative-metal", "nu-metal", "fr", "90s"]
+
+tops = [
+  "La Peau",
+  "Nomenklatura",
+  "Silencio",
+  "Kids Are on the Run",
+  "Chile",
+  "Charlie",
+  "Forces du désordre",
+  "Le Feu",
+  "Gazoline",
+  "Johnny Rotten",
+]
+
+links = [
+  { to = "lofofora", type = "scene", proximity = 5, note = "Political French fusion-metal band from the same 1990s scene." },
+  { to = "mass-hysteria", type = "scene", proximity = 4, note = "French alternative/industrial metal band from the same era and circuit." },
+  { to = "rage-against-the-machine", type = "influence", proximity = 4, note = "The model for their politically charged rap-metal fusion." },
+  { to = "treponem-pal", type = "scene", proximity = 3, note = "Parisian industrial metal band of the same 1990s scene." },
+]

@@ -6,4 +6,27 @@ begin = "1924"
 end = "1990"
 origin = "Newark"
 
-tags = ["us"]
+tags = ["vocal-jazz", "bebop", "traditional-pop", "jazz", "us"]
+
+tops = [
+  "Lullaby of Birdland",
+  "Misty",
+  "Broken-Hearted Melody",
+  "Tenderly",
+  "Send in the Clowns",
+  "Lover Man",
+  "Whatever Lola Wants",
+  "Embraceable You",
+  "Body and Soul",
+  "Perdido",
+]
+
+links = [
+  { to = "ella-fitzgerald", type = "similar", proximity = 5, note = "With Vaughan, one of the two great virtuoso jazz singers of the era." },
+  { to = "carmen-mcrae", type = "similar", proximity = 5, note = "A bop-schooled jazz vocalist interpreting the same songbook." },
+  { to = "billie-holiday", type = "similar", proximity = 4, note = "A defining jazz vocalist of the standards repertoire." },
+  { to = "dinah-washington", type = "similar", proximity = 4, note = "A contemporary jazz and pop singer of the 1950s." },
+  { to = "betty-carter", type = "similar", proximity = 4, note = "A bebop-rooted singer known for adventurous phrasing." },
+  { to = "billy-eckstine", type = "scene", proximity = 4, note = "Her early bandleader and later duet partner in the bop vocal scene." },
+  { to = "dizzy-gillespie", type = "influence", proximity = 4, note = "Bebop's harmonic language, learned alongside him, shaped her singing." },
+]

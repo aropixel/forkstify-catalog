@@ -6,4 +6,26 @@ begin = "1943"
 end = "2019"
 origin = "Hamilton"
 
-tags = ["uk"]
+tags = ["baroque-pop", "art-pop", "avant-garde", "chamber-pop", "uk"]
+
+tops = [
+  "Montague Terrace (in Blue)",
+  "Jackie",
+  "The Seventh Seal",
+  "It’s Raining Today",
+  "Plastic Palace People",
+  "Boy Child",
+  "Joanna",
+  "The Old Man’s Back Again (Dedicated to the Neo‐Stalinist Regime)",
+  "Farmer in the City",
+  "Copenhagen",
+]
+
+links = [
+  { to = "jacques-brel", type = "influence", proximity = 5, note = "Walker's Brel translations shaped his first solo albums." },
+  { to = "david-bowie", type = "influence", proximity = 4, note = "Bowie was a long-time admirer, and Walker's crooning and art-rock ambition left a mark on him." },
+  { to = "marc-almond", type = "influence", proximity = 4, note = "Almond's dramatic Brel-style chanson-pop follows directly from Walker." },
+  { to = "the-divine-comedy", type = "influence", proximity = 4, note = "Neil Hannon's orchestral baroque pop is modelled on the Scott albums." },
+  { to = "sunn-o", type = "similar", proximity = 3, note = "Their dark, drone-heavy avant-garde sound matches late Walker, and they made Soused together." },
+  { to = "nick-cave-and-the-bad-seeds", type = "similar", proximity = 3, note = "Both write dark, literary baritone ballads." },
+]

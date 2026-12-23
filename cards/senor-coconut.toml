@@ -5,4 +5,23 @@ spotify = "6rATWMhuTXfhBqtB3IQRWd"
 begin = "1968"
 origin = "Frankfurt am Main"
 
-tags = ["de"]
+tags = ["electro-latino", "chachacha", "mambo", "lounge", "de"]
+
+tops = [
+  "Showroom Dummies",
+  "Trans Europe Express",
+  "Smoke on the Water",
+  "Tour de France",
+  "Autobahn",
+  "Behind the Mask",
+  "Riders on the Storm (Merengue)",
+  "Beat It (Merengue)",
+  "Sweet Dreams",
+]
+
+links = [
+  { to = "kraftwerk", type = "influence", proximity = 5, note = "El Baile Alemán is a full album of Kraftwerk songs redone as Latin dance music." },
+  { to = "yellow-magic-orchestra", type = "influence", proximity = 4, note = "Yellow Fever! reworks YMO's songbook." },
+  { to = "perez-prado", type = "influence", proximity = 4, note = "Classic mambo orchestra sound he mimics with electronics." },
+  { to = "nouvelle-vague", type = "similar", proximity = 4, note = "Recasts new-wave classics in a different genre, here bossa nova and lounge." },
+]

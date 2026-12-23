@@ -6,4 +6,26 @@ begin = "1974"
 end = "2010"
 origin = "Nishi-Azabu"
 
-tags = ["jp"]
+tags = ["jazz-rap", "instrumental-hip-hop", "lo-fi-hip-hop", "abstract-hip-hop", "jp"]
+
+tops = [
+  "aruarian dance",
+  "Feather",
+  "Luv (sic.), Pt. 3",
+  "Reflection Eternal",
+  "Lady Brown",
+  "battlecry",
+  "Modal Soul",
+  "Horn in the Middle",
+  "Spiritual State",
+  "Kiss Of Life",
+]
+
+links = [
+  { to = "uyama-hiroto", type = "scene", proximity = 5, note = "Hydeout Productions collaborator who shares his jazzy, soulful beat style." },
+  { to = "shing02", type = "similar", proximity = 5, note = "The rapper on the Luv(sic) series and “battlecry”, closely tied to his sound." },
+  { to = "fat-jon", type = "scene", proximity = 4, note = "Fellow producer on the Samurai Champloo soundtracks with mellow jazz-hop beats." },
+  { to = "j-dilla", type = "similar", proximity = 4, note = "Soulful, sample-based beat-making with a comparable cult following; the two were born and died on the same days." },
+  { to = "pete-rock", type = "influence", proximity = 3, note = "Jazzy boom-bap production that shaped his style." },
+  { to = "dj-okawari", type = "similar", proximity = 3, note = "Japanese piano-led jazz-hop producer working in his wake." },
+]

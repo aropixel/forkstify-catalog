@@ -6,4 +6,26 @@ begin = "1933"
 end = "2024"
 origin = "Chicago"
 
-tags = ["us"]
+tags = ["big-band", "jazz-funk", "soul-jazz", "r-and-b", "us"]
+
+tops = [
+  "Soul Bossa Nova",
+  "Killer Joe",
+  "Ironside",
+  "Razzamatazz",
+  "Stuff Like That",
+  "Body Heat",
+  "Walking in Space",
+  "Is It Love That We're Missin'?",
+  "The Secret Garden (Sweet Seduction Suite), Part I",
+  "Stockholm Sweetnin'",
+]
+
+links = [
+  { to = "count-basie", type = "influence", proximity = 4, note = "Jones arranged for Basie's band, and Basie's swing shaped his big-band writing." },
+  { to = "lalo-schifrin", type = "similar", proximity = 4, note = "Jazz arranger turned film and TV composer in the same Hollywood era." },
+  { to = "oliver-nelson", type = "similar", proximity = 4, note = "Jazz big-band arranger who also moved into film and TV scoring." },
+  { to = "henry-mancini", type = "similar", proximity = 3, note = "Jazz-tinged film and TV composer of the same era." },
+  { to = "benny-golson", type = "similar", proximity = 3, note = "Hard-bop composer and arranger whose tunes Jones recorded." },
+  { to = "herbie-hancock", type = "similar", proximity = 3, note = "Jazz musician who also crossed over into funk and R&B in the '70s." },
+]

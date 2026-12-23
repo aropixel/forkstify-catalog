@@ -6,4 +6,26 @@ begin = "1966"
 end = "1992"
 origin = "Wolverhampton"
 
-tags = ["uk", "60s"]
+tags = ["glam-rock", "hard-rock", "rock", "uk", "60s"]
+
+tops = [
+  "Cum On Feel the Noize",
+  "Merry Xmas Everybody",
+  "Mama Weer All Crazee Now",
+  "Coz I Luv You",
+  "Gudbuy T' Jane",
+  "Skweeze Me, Pleeze Me",
+  "Far Far Away",
+  "Take Me Home",
+  "My Oh My",
+  "Run Runaway",
+]
+
+links = [
+  { to = "the-sweet", type = "similar", proximity = 5, note = "Fellow loud, chart-topping British glam rock band of the early 70s." },
+  { to = "wizzard", type = "scene", proximity = 4, note = "Birmingham-area glam act and Slade's Christmas-single rival in 1973." },
+  { to = "mud", type = "scene", proximity = 4, note = "Stomping glam-pop hit-makers of the same British era." },
+  { to = "t-rex", type = "similar", proximity = 4, note = "Leaders of the early-70s British glam boom." },
+  { to = "quiet-riot", type = "influence", proximity = 4, note = "Had big US hits with covers of Cum On Feel the Noize and Mama Weer All Crazee Now." },
+  { to = "kiss", type = "influence", proximity = 3, note = "Took Slade's anthem-style crowd rock as a model." },
+]

@@ -5,8 +5,26 @@ spotify = "6DbJi8AcN5ANdtvJcwBSw8"
 begin = "1940"
 origin = "Dingle"
 
-tags = ["uk"]
+tags = ["pop-rock", "rock", "soft-rock", "country-rock", "uk"]
 
 links = [
   { to = "the-beatles", type = "member", note = "member (1962–1970)" },
+  { to = "george-harrison", type = "similar", proximity = 4, note = "Fellow ex-Beatle who co-wrote and produced several of Ringo's hits." },
+  { to = "harry-nilsson", type = "similar", proximity = 4, note = "Close friend and collaborator who made the same warm 1970s pop rock." },
+  { to = "paul-mccartney", type = "similar", proximity = 4, note = "Fellow ex-Beatle making melodic solo pop rock in the same period." },
+  { to = "john-lennon", type = "similar", proximity = 4, note = "Fellow ex-Beatle who wrote songs for Ringo's 1970s albums." },
+  { to = "badfinger", type = "similar", proximity = 3, note = "Apple Records pop rock with the same early-1970s sound." },
+]
+
+tops = [
+  "It Don't Come Easy",
+  "Photograph",
+  "Back Off Boogaloo",
+  "You're Sixteen",
+  "No No Song",
+  "Oh My My",
+  "Only You (and You Alone)",
+  "Goodnight Vienna",
+  "Wrack My Brain",
+  "Beaucoups of Blues",
 ]

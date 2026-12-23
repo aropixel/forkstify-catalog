@@ -5,4 +5,22 @@ spotify = "563fbLxFoPNypwvAbgNPhd"
 begin = "1964"
 origin = "Uppsala"
 
-tags = ["se"]
+tags = ["vocal-jazz", "pop", "singer-songwriter", "se"]
+
+tops = [
+  "Wander Where You Wander",
+  "Good Thing",
+  "I Do",
+  "Make Believe (Is Always for Tonight)",
+  "Pick Me Up Song (You Put Me Down)",
+  "Divine Justice",
+  "Tremble My Heart",
+  "Mitt nya liv",
+]
+
+links = [
+  { to = "lisa-ekdahl", type = "scene", proximity = 4, note = "Swedish singer moving between jazz and pop in the 1990s." },
+  { to = "viktoria-tolstoy", type = "scene", proximity = 3, note = "Swedish jazz vocalist of the same era." },
+  { to = "sophie-zelmani", type = "scene", proximity = 3, note = "Soft-spoken Swedish singer-songwriter of the 1990s." },
+  { to = "steely-dan", type = "influence", proximity = 3, note = "She recorded a whole album of their songs, Fire in the Hole." },
+]

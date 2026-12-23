@@ -5,8 +5,27 @@ spotify = "2CvCyf1gEVhI0mX6aFXmVI"
 begin = "1941"
 origin = "Newark"
 
-tags = ["us"]
+tags = ["singer-songwriter", "folk-rock", "pop-rock", "worldbeat", "us"]
 
 links = [
   { to = "simon-and-garfunkel", type = "member", note = "member (…–…)" },
+  { to = "james-taylor", type = "similar", proximity = 4, note = "Leading 1970s American singer-songwriter with a polished folk-pop sound." },
+  { to = "ladysmith-black-mambazo", type = "influence", proximity = 4, note = "South African isicathamiya choir at the heart of Graceland." },
+  { to = "randy-newman", type = "similar", proximity = 3, note = "Witty, literate American songwriter of the same generation." },
+  { to = "bob-dylan", type = "influence", proximity = 3, note = "Shaped the 1960s folk-rock songwriting Simon came out of." },
+  { to = "david-byrne", type = "similar", proximity = 3, note = "Like Simon, mixed art-pop with African and Latin rhythms." },
+  { to = "vampire-weekend", type = "influence", proximity = 3, note = "Their Afro-pop-tinged indie rock owes a lot to Graceland." },
+]
+
+tops = [
+  "You Can Call Me Al",
+  "50 Ways to Leave Your Lover",
+  "Graceland",
+  "Kodachrome",
+  "Me And Julio Down By The Schoolyard",
+  "Still Crazy After All These Years",
+  "Mother and Child Reunion",
+  "Slip Slidin’ Away",
+  "Diamonds on the Soles of Her Shoes",
+  "Late in the Evening",
 ]

@@ -5,4 +5,26 @@ spotify = "5kDp9RPBnmQzBLwVnVyVvz"
 begin = "2008"
 origin = "Ghent"
 
-tags = ["be", "2000s"]
+tags = ["blackgaze", "post-metal", "post-hardcore", "hardcore-punk", "be", "2000s"]
+
+tops = [
+  "10:56",
+  "Second Son of R.",
+  "Needles in Your Skin",
+  "Being Able to Feel Nothing",
+  "Immortals",
+  "Where I Live",
+  "Ease Me",
+  "No Rest for the Weary",
+  "Upheaval",
+  "Stay Here / Accroche-moi",
+]
+
+links = [
+  { to = "amenra", type = "scene", proximity = 5, note = "Core band of the Flemish Church of Ra collective that Oathbreaker came out of." },
+  { to = "deafheaven", type = "similar", proximity = 4, note = "Same blend of black metal blast beats, shoegaze haze and post-rock build-ups." },
+  { to = "converge", type = "influence", proximity = 4, note = "Their chaotic metallic hardcore shaped Oathbreaker's early records, which came out on Deathwish." },
+  { to = "chelsea-wolfe", type = "similar", proximity = 3, note = "Dark, heavy, ethereal female-fronted music; she also remixed 'Ease Me'." },
+  { to = "svalbard", type = "similar", proximity = 3, note = "Post-hardcore meets blackgaze with screamed and sung female vocals." },
+  { to = "alcest", type = "similar", proximity = 3, note = "Pioneers of the blackgaze sound Rheia drew on." },
+]

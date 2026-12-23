@@ -5,4 +5,26 @@ spotify = "4DBi4EYXgiqbkxvWUXUzMi"
 begin = "1998"
 origin = "Harrisonburg"
 
-tags = ["us", "90s"]
+tags = ["old-time", "americana", "bluegrass", "country", "us", "90s"]
+
+tops = [
+  "Wagon Wheel",
+  "Tell It to Me",
+  "Caroline",
+  "Methamphetamine",
+  "Carry Me Back to Virginia",
+  "I Hear Them All",
+  "Alabama High-Test",
+  "Take ’em Away",
+  "Down Home Girl",
+  "Cocaine Habit",
+]
+
+links = [
+  { to = "the-avett-brothers", type = "similar", proximity = 4, note = "Roots string band energy in modern Americana." },
+  { to = "carolina-chocolate-drops", type = "similar", proximity = 4, note = "Revival of old-time string band music." },
+  { to = "trampled-by-turtles", type = "similar", proximity = 4, note = "Fast, punky string band bluegrass." },
+  { to = "the-devil-makes-three", type = "similar", proximity = 4, note = "Rowdy acoustic old-time and ragtime-tinged Americana." },
+  { to = "gillian-welch", type = "similar", proximity = 3, note = "Old-time-rooted Americana from Nashville; co-wrote \"I Hear Them All\" with David Rawlings." },
+  { to = "bob-dylan", type = "influence", proximity = 3, note = "\"Wagon Wheel\" grew from an unfinished Dylan sketch." },
+]

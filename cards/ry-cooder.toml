@@ -5,8 +5,26 @@ spotify = "1CPwHx5lgVxv0rfcp7UXLx"
 begin = "1947"
 origin = "Los Angeles"
 
-tags = ["us"]
+tags = ["americana", "blues", "roots-rock", "world-fusion", "us"]
 
 links = [
   { to = "captain-beefheart-and-his-magic-band", type = "member", note = "member (…–…)" },
+  { to = "taj-mahal", type = "similar", proximity = 4, note = "Roots-blues revivalist and early bandmate exploring the same American traditions." },
+  { to = "david-lindley", type = "similar", proximity = 4, note = "Multi-instrumental slide and world-roots player and frequent collaborator." },
+  { to = "ali-farka-toure", type = "similar", proximity = 4, note = "Desert blues master he partnered with on 'Talking Timbuktu'." },
+  { to = "little-feat", type = "similar", proximity = 3, note = "LA slide-guitar roots rock of the 1970s." },
+  { to = "flaco-jimenez", type = "similar", proximity = 3, note = "Tex-Mex accordionist central to 'Chicken Skin Music'." },
+]
+
+tops = [
+  "Across the Borderline",
+  "Paris, Texas",
+  "Little Sister",
+  "Down in Hollywood",
+  "Get Rhythm",
+  "How Can a Poor Man Stand Such Times and Live?",
+  "Vigilante Man",
+  "Dark End of the Street",
+  "Jesus on the Mainline",
+  "Dark Was the Night",
 ]

@@ -5,4 +5,26 @@ spotify = "21E3waRsmPlU7jZsS13rcj"
 begin = "1979"
 origin = "Camden"
 
-tags = ["us"]
+tags = ["contemporary-r-and-b", "dance-pop", "pop", "us"]
+
+tops = [
+  "So Sick",
+  "Because of You",
+  "Miss Independent",
+  "Closer",
+  "Sexy Love",
+  "Let Me Love You (Until You Learn to Love Yourself)",
+  "Mad",
+  "Beautiful Monster",
+  "Hate That I Love You",
+  "Give Me Everything",
+]
+
+links = [
+  { to = "usher", type = "similar", proximity = 5, note = "Smooth 2000s R&B singer who also moved into dance-pop." },
+  { to = "chris-brown", type = "similar", proximity = 5, note = "R&B-pop star of the same era with the same club crossovers." },
+  { to = "mario", type = "similar", proximity = 4, note = "Romantic mid-2000s R&B. Ne-Yo co-wrote some of his songs." },
+  { to = "trey-songz", type = "similar", proximity = 4, note = "Late-2000s R&B singer working the same balladry." },
+  { to = "omarion", type = "similar", proximity = 4, note = "Pop-R&B singer from the same years." },
+  { to = "rihanna", type = "scene", proximity = 3, note = "Def Jam labelmate. He wrote 'Unfaithful' for her and sang with her on 'Hate That I Love You'." },
+]

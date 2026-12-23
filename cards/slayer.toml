@@ -5,4 +5,27 @@ spotify = "1IQ2e1buppatiN1bxUVkrk"
 begin = "1981"
 origin = "Huntington Park"
 
-tags = ["us", "80s"]
+tags = ["thrash-metal", "speed-metal", "heavy-metal", "us", "80s"]
+
+tops = [
+  "Angel of Death",
+  "Raining Blood",
+  "South of Heaven",
+  "Seasons in the Abyss",
+  "War Ensemble",
+  "Mandatory Suicide",
+  "Dead Skin Mask",
+  "Postmortem",
+  "Hell Awaits",
+  "Repentless",
+]
+
+links = [
+  { to = "kreator", type = "similar", proximity = 4, note = "Extreme thrash metal that is just as fast and aggressive." },
+  { to = "sepultura", type = "similar", proximity = 4, note = "Brutal thrash heavily shaped by Slayer." },
+  { to = "dark-angel", type = "similar", proximity = 4, note = "Very fast Los Angeles thrash from the mid-80s." },
+  { to = "megadeth", type = "scene", proximity = 4, note = "Fellow 'Big Four' thrash band from the LA scene." },
+  { to = "metallica", type = "scene", proximity = 3, note = "Fellow 'Big Four' band from early-80s LA thrash." },
+  { to = "exodus", type = "scene", proximity = 4, note = "Bay Area thrash pioneers whose guitarist Gary Holt later joined Slayer." },
+  { to = "venom", type = "influence", proximity = 4, note = "Satanic proto-extreme metal that shaped early Slayer." },
+]

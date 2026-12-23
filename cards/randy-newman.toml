@@ -5,4 +5,25 @@ spotify = "3HQyFCFFfJO3KKBlUfZsyW"
 begin = "1943"
 origin = "Los Angeles"
 
-tags = ["us"]
+tags = ["singer-songwriter", "piano-rock", "orchestral", "us"]
+
+tops = [
+  "You’ve Got a Friend in Me",
+  "Short People",
+  "I Love L.A.",
+  "Sail Away",
+  "Political Science",
+  "Louisiana 1927",
+  "You Can Leave Your Hat On",
+  "I Think It's Going to Rain Today",
+  "Mama Told Me Not to Come",
+  "Feels Like Home",
+]
+
+links = [
+  { to = "harry-nilsson", type = "similar", proximity = 4, note = "Witty LA songwriter who recorded a whole album of Newman's songs." },
+  { to = "van-dyke-parks", type = "scene", proximity = 4, note = "Arranger and partner in Warner's late-60s Americana-flavored LA scene." },
+  { to = "warren-zevon", type = "similar", proximity = 4, note = "Sardonic LA piano songwriter in a similar mold." },
+  { to = "tom-waits", type = "similar", proximity = 3, note = "Piano-based storyteller who writes character songs from the margins." },
+  { to = "lyle-lovett", type = "similar", proximity = 3, note = "Wry, ironic songwriter steeped in American roots styles." },
+]

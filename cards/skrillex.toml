@@ -5,4 +5,26 @@ spotify = "5he5w2lnU9x7JFhnwcekXX"
 begin = "1988"
 origin = "Los Angeles"
 
-tags = ["us"]
+tags = ["brostep", "dubstep", "edm", "electro-house", "us"]
+
+tops = [
+  "Scary Monsters and Nice Sprites",
+  "Bangarang",
+  "First of the Year (Equinox)",
+  "Kill EVERYBODY",
+  "Breakn’ a Sweat",
+  "Make It Bun Dem",
+  "Purple Lamborghini",
+  "Rumble",
+  "Ragga Bomb",
+  "Recess",
+]
+
+links = [
+  { to = "knife-party", type = "similar", proximity = 4, note = "Aggressive electro house and brostep of the early 2010s." },
+  { to = "excision", type = "similar", proximity = 4, note = "Heavy American-style brostep." },
+  { to = "datsik", type = "similar", proximity = 4, note = "Hard-hitting North American dubstep of the same wave." },
+  { to = "flux-pavilion", type = "similar", proximity = 4, note = "Big-drop dubstep that crossed over to the mainstream." },
+  { to = "rusko", type = "influence", proximity = 4, note = "Pioneered the brash, midrange-heavy dubstep sound Skrillex popularised." },
+  { to = "zedd", type = "scene", proximity = 3, note = "Early OWSLA electro house peer and remixer." },
+]

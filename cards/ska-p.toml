@@ -5,4 +5,26 @@ spotify = "2fiiGUBgPsIKDCE0bTthnl"
 begin = "1993"
 origin = "Madrid"
 
-tags = ["es", "90s"]
+tags = ["ska-punk", "ska", "punk-rock", "es", "90s"]
+
+tops = [
+  "Cannabis",
+  "El vals del obrero",
+  "Romero el madero",
+  "Paramilitar",
+  "Welcome to Hell",
+  "Mestizaje",
+  "Juan sin Tierra",
+  "Planeta Eskoria",
+  "Intifada",
+  "Crimen sollicitationis",
+]
+
+links = [
+  { to = "banda-bassotti", type = "similar", proximity = 4, note = "Militant leftist ska punk from southern Europe." },
+  { to = "skalariak", type = "similar", proximity = 4, note = "Spanish ska punk of the 90s with political lyrics." },
+  { to = "boikot", type = "scene", proximity = 4, note = "Madrid political punk scene of the same era." },
+  { to = "mano-negra", type = "influence", proximity = 4, note = "Pioneers of politicized, multilingual ska-punk mestizo rock." },
+  { to = "reincidentes", type = "scene", proximity = 3, note = "Combative Spanish punk rock of the 90s." },
+  { to = "kortatu", type = "influence", proximity = 3, note = "Basque radical rock that brought ska punk to Spain." },
+]

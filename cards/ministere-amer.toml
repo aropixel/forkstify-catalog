@@ -3,4 +3,26 @@ name = "Ministère AMER"
 mbid = "81e22786-abab-4d68-8414-2d90c2360361"
 spotify = "01vun3lwrSoQ478gOotOe6"
 
-tags = ["fr"]
+tags = ["hardcore-hip-hop", "gangsta-rap", "hip-hop", "fr"]
+
+tops = [
+  "Brigitte (femme de flic)",
+  "Pas venu en touriste",
+  "Nègres de la pègre",
+  "Damnés",
+  "Le Savoir",
+  "Plus vite que les balles",
+  "Traitres",
+  "Un été à la cité",
+  "Les Cloches du diable",
+  "S.O.S.",
+]
+
+links = [
+  { to = "supreme-ntm", type = "scene", proximity = 5, note = "The other hardcore Paris-suburb crew of early-90s French rap, same confrontational stance." },
+  { to = "assassin", type = "similar", proximity = 4, note = "Politically charged, militant early French hip hop." },
+  { to = "arsenik", type = "scene", proximity = 4, note = "Val-d'Oise rap crew from the same Secteur Ä collective." },
+  { to = "bisso-na-bisso", type = "scene", proximity = 4, note = "Secteur Ä project led by Passi, with shared Sarcelles roots." },
+  { to = "iam", type = "scene", proximity = 3, note = "Leading French rap group of the same golden era." },
+  { to = "ideal-j", type = "similar", proximity = 3, note = "Raw, street-focused 90s French hardcore rap." },
+]

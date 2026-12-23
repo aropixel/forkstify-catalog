@@ -5,4 +5,26 @@ spotify = "5gqhueRUZEa7VDnQt4HODp"
 begin = "1982"
 origin = "Hamburg"
 
-tags = ["de"]
+tags = ["modern-classical", "ambient", "minimalism", "electronic", "de"]
+
+tops = [
+  "Says",
+  "Ambre",
+  "Familiar",
+  "Hammers",
+  "Re",
+  "Over There, It's Raining",
+  "Sunson",
+  "My Friend the Forest",
+  "Unter",
+  "All Melody",
+]
+
+links = [
+  { to = "olafur-arnalds", type = "similar", proximity = 5, note = "Piano-and-electronics post-classical; he and Frahm recorded Trance Frendz together." },
+  { to = "max-richter", type = "similar", proximity = 4, note = "Leading figure of minimalist modern classical." },
+  { to = "johann-johannsson", type = "similar", proximity = 4, note = "Ambient, emotional post-classical writing for keys and electronics." },
+  { to = "hauschka", type = "similar", proximity = 4, note = "German pianist of the same scene, known for prepared piano." },
+  { to = "peter-broderick", type = "similar", proximity = 3, note = "Close collaborator in the same intimate neo-classical scene." },
+  { to = "steve-reich", type = "influence", proximity = 3, note = "Repetitive minimalist patterns behind Frahm's synth and piano pieces." },
+]

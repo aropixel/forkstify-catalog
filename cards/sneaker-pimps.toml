@@ -5,4 +5,27 @@ spotify = "1EJWNhiYbOyeUHbsS7Kp1P"
 begin = "1994"
 origin = "Hartlepool"
 
-tags = ["uk", "90s"]
+tags = ["trip-hop", "electronica", "alternative-rock", "uk", "90s"]
+
+tops = [
+  "6 Underground",
+  "Spin Spin Sugar",
+  "Post-Modern Sleaze",
+  "Tesko Suicide",
+  "Roll On",
+  "Low Place Like Home",
+  "Becoming X",
+  "Sick",
+  "Loretta Young Silks",
+  "Low Five (instrumental)",
+]
+
+links = [
+  { to = "portishead", type = "similar", proximity = 4, note = "Dark, cinematic British trip hop from the same mid-90s wave." },
+  { to = "massive-attack", type = "influence", proximity = 4, note = "The Bristol trip hop sound behind their debut." },
+  { to = "morcheeba", type = "similar", proximity = 4, note = "Female-fronted British trip hop with a pop edge in the same years." },
+  { to = "lamb", type = "similar", proximity = 4, note = "Moody electronic trip hop with a female singer, late 90s UK." },
+  { to = "hooverphonic", type = "similar", proximity = 4, note = "Cinematic trip hop pop with ethereal female vocals." },
+  { to = "mono", type = "similar", proximity = 3, note = "Pop-leaning 90s British trip hop with a female singer." },
+  { to = "garbage", type = "similar", proximity = 3, note = "Electronic-tinged alternative rock from the same era." },
+]

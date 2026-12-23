@@ -5,4 +5,25 @@ spotify = "0dlOr0VIysztGWvU1dpjmP"
 begin = "1975"
 origin = "Sydney"
 
-tags = ["au"]
+tags = ["pop-rock", "alternative-pop", "soft-rock", "au"]
+
+tops = [
+  "Torn",
+  "Big Mistake",
+  "Wishing I Was There",
+  "Smoke",
+  "That Day",
+  "Wrong Impression",
+  "Shiver",
+  "Counting Down the Days",
+  "Glorious",
+  "Beauty on the Fire",
+]
+
+links = [
+  { to = "alanis-morissette", type = "similar", proximity = 4, note = "Late-90s female alt-pop/rock singer-songwriter." },
+  { to = "meredith-brooks", type = "similar", proximity = 4, note = "Same 1997 wave of guitar-pop singer-songwriters." },
+  { to = "sheryl-crow", type = "similar", proximity = 3, note = "Radio-friendly female pop rock of the same era." },
+  { to = "dido", type = "similar", proximity = 3, note = "Melodic, introspective female pop of the late 90s and early 2000s." },
+  { to = "jewel", type = "similar", proximity = 3, note = "Late-90s acoustic-leaning female singer-songwriter pop." },
+]

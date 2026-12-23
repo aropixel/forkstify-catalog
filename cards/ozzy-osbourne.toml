@@ -6,8 +6,27 @@ begin = "1948"
 end = "2025"
 origin = "Aston"
 
-tags = ["uk"]
+tags = ["heavy-metal", "hard-rock", "glam-metal", "uk"]
 
 links = [
   { to = "black-sabbath", type = "member", note = "member (1997–…)" },
+  { to = "dio", type = "similar", proximity = 5, note = "Another former Black Sabbath singer whose solo band played the same 1980s heavy metal." },
+  { to = "judas-priest", type = "scene", proximity = 4, note = "Birmingham heavy metal peers from the same era and city." },
+  { to = "alice-cooper", type = "similar", proximity = 4, note = "Shock-rock showman with similar theatrical hard rock and metal." },
+  { to = "motorhead", type = "similar", proximity = 4, note = "British heavy metal peers; Lemmy co-wrote several of Ozzy's songs." },
+  { to = "rainbow", type = "similar", proximity = 4, note = "Guitar-driven 1980s heavy metal in the same vein." },
+  { to = "iron-maiden", type = "similar", proximity = 3, note = "British heavy metal heavyweights of the same 1980s wave." },
+]
+
+tops = [
+  "Crazy Train",
+  "Mr. Crowley",
+  "Bark at the Moon",
+  "No More Tears",
+  "Mama, I’m Coming Home",
+  "Shot in the Dark",
+  "Flying High Again",
+  "Over the Mountain",
+  "Suicide Solution",
+  "Dreamer",
 ]

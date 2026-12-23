@@ -5,4 +5,26 @@ spotify = "6XPs6CAjfdxIFrVVUFRrAS"
 begin = "1965"
 origin = "Bergerac"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop-rock", "pop", "fr"]
+
+tops = [
+  "Lucie",
+  "Tombé pour elle (L’île aux oiseaux)",
+  "Personne",
+  "Plus que tout au monde",
+  "Fan",
+  "Millésime",
+  "Les Meilleurs Ennemis",
+  "Assassine",
+  "Mourir demain",
+  "L’important c’est d’aimer",
+]
+
+links = [
+  { to = "calogero", type = "similar", proximity = 5, note = "French pop-rock singer-songwriter with big ballads in the same vein." },
+  { to = "florent-pagny", type = "scene", proximity = 4, note = "Major name in 1990s French pop, and Obispo wrote some of his hits." },
+  { to = "zazie", type = "scene", proximity = 4, note = "French pop star from the same era; they sang duets together." },
+  { to = "marc-lavoine", type = "similar", proximity = 4, note = "Romantic French pop ballads." },
+  { to = "patrick-fiori", type = "similar", proximity = 3, note = "Mainstream French pop singer of the same generation." },
+  { to = "michel-berger", type = "influence", proximity = 3, note = "The model for his piano-pop songwriting and musicals." },
+]

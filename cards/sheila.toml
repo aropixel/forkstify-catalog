@@ -5,4 +5,25 @@ spotify = "5fhRcv2KU96vbXqNE2FEdu"
 begin = "1945"
 origin = "Créteil"
 
-tags = ["fr"]
+tags = ["ye-ye", "disco", "europop", "chanson-francaise", "fr"]
+
+tops = [
+  "L’école est finie",
+  "Papa t’es plus dans l’coup",
+  "Le Sifflet des copains",
+  "Bang bang",
+  "Petite fille de français moyen",
+  "Les Rois mages \"Tweedle Dee Tweedle Dum\"",
+  "Les Gondoles à Venise",
+  "Love Me Baby",
+  "Singin’ in the Rain",
+  "Spacer",
+]
+
+links = [
+  { to = "sylvie-vartan", type = "scene", proximity = 5, note = "Fellow yé-yé idol of the same 1960s French pop wave." },
+  { to = "france-gall", type = "scene", proximity = 4, note = "Teen yé-yé star of the same era, later moving into broader pop." },
+  { to = "claude-francois", type = "scene", proximity = 4, note = "French pop star who adapted English-language hits and later went disco, just like Sheila." },
+  { to = "dalida", type = "similar", proximity = 4, note = "French pop star who also crossed over into late-1970s disco." },
+  { to = "chantal-goya", type = "scene", proximity = 3, note = "Another 1960s French yé-yé singer with the same light pop style." },
+]

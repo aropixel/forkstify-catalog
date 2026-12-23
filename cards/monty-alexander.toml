@@ -4,4 +4,26 @@ mbid = "7c1f9644-46dc-47fa-b4a7-a7a9cc8a2a8f"
 spotify = "30V1rKijENF5MFcGidInfh"
 begin = "1944"
 
-tags = ["jm"]
+tags = ["jazz", "post-bop", "reggae", "soul-jazz", "jm"]
+
+tops = [
+  "Jamento",
+  "Accompong",
+  "Montevideo",
+  "Sweet Georgia Brown",
+  "Sly Mongoose",
+  "Fungii Mama",
+  "No Woman No Cry",
+  "Three Little Birds",
+  "Renewal",
+  "Love Notes",
+]
+
+links = [
+  { to = "oscar-peterson", type = "influence", proximity = 5, note = "His main model for swinging, virtuosic trio piano." },
+  { to = "ernest-ranglin", type = "similar", proximity = 4, note = "Fellow Jamaican who blends jazz with mento, ska and reggae; a frequent partner." },
+  { to = "ahmad-jamal", type = "influence", proximity = 4, note = "Groove-centred, light-touch trio piano that shaped his style." },
+  { to = "gene-harris", type = "similar", proximity = 4, note = "Bluesy, soulful and highly accessible jazz trio piano." },
+  { to = "ray-brown", type = "similar", proximity = 3, note = "Bassist from the Peterson circle, a long-time trio partner." },
+  { to = "sly-and-robbie", type = "similar", proximity = 3, note = "Reggae rhythm section he joined for his jazz-meets-roots records." },
+]

@@ -5,4 +5,25 @@ spotify = "5dUI54FMDxPqaXbNs4kLpB"
 begin = "1964"
 origin = "Bari"
 
-tags = ["it"]
+tags = ["nu-jazz", "acid-jazz", "bossa-nova", "spiritual-jazz", "it"]
+
+tops = [
+  "Bossa per due",
+  "Arabesque",
+  "Jet Sounds",
+  "Missione a Bombay",
+  "Forma 2000",
+  "Il cerchio rosso",
+  "Other Directions",
+  "Kind of Sunshine",
+  "Rituals",
+  "Love From the Sun",
+]
+
+links = [
+  { to = "gerardo-frisina", type = "scene", proximity = 5, note = "Schema Records colleague mixing Latin jazz and bossa with club rhythms." },
+  { to = "thievery-corporation", type = "similar", proximity = 4, note = "Lounge, bossa and dub-tinged downtempo; they remixed and shared a single with him." },
+  { to = "the-five-corners-quintet", type = "similar", proximity = 4, note = "Retro hard bop and nu jazz that Conte produced and championed." },
+  { to = "jazzanova", type = "similar", proximity = 4, note = "European nu jazz collective at the meeting point of jazz, bossa and club culture." },
+  { to = "koop", type = "similar", proximity = 3, note = "Elegant, sample-based nu jazz with vintage cinematic flair." },
+]

@@ -5,4 +5,25 @@ spotify = "32UhRcgdXO6LdLhOpfIdxp"
 begin = "1977"
 origin = "Antananarivo"
 
-tags = ["fr"]
+tags = ["hardcore-hip-hop", "gangsta-rap", "hip-hop", "fr"]
+
+tops = [
+  "Qui est l'exemple ?",
+  "Le Son qui tue",
+  "TDSI",
+  "La Puissance",
+  "Rap info",
+  "Charisme",
+  "94",
+  "Testament",
+  "Dirty Hous' (Classic)",
+  "Dounia",
+]
+
+links = [
+  { to = "booba", type = "similar", proximity = 4, note = "A rival in hardcore French rap from the 2000s on." },
+  { to = "kery-james", type = "scene", proximity = 4, note = "A fellow Mafia K'1 Fry rapper from Orly and Vitry, in the Val-de-Marne." },
+  { to = "113", type = "scene", proximity = 4, note = "A Vitry-sur-Seine group from the Mafia K'1 Fry crew." },
+  { to = "la-fouine", type = "similar", proximity = 3, note = "Street rap from the same era, with a known feud between the two." },
+  { to = "sinik", type = "similar", proximity = 3, note = "Hardcore French rap of the 2000s." },
+]

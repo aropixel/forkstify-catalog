@@ -5,4 +5,26 @@ spotify = "6hN9F0iuULZYWXppob22Aj"
 begin = "1977"
 origin = "Glasgow"
 
-tags = ["uk", "70s"]
+tags = ["new-wave", "post-punk", "synth-pop", "arena-rock", "uk", "70s"]
+
+tops = [
+  "Don’t You (Forget About Me)",
+  "Alive and Kicking",
+  "Promised You a Miracle",
+  "Glittering Prize",
+  "Waterfront",
+  "Belfast Child",
+  "Sanctify Yourself",
+  "New Gold Dream (81‐82‐83‐84)",
+  "Someone Somewhere in Summertime",
+  "I Travel",
+]
+
+links = [
+  { to = "u2", type = "similar", proximity = 4, note = "Fellow 80s stadium post-punk band with big, earnest anthems." },
+  { to = "ultravox", type = "similar", proximity = 4, note = "Atmospheric synth-driven new wave shared with early Simple Minds." },
+  { to = "japan", type = "similar", proximity = 4, note = "Art-rock-leaning new wave close to the Empires and Dance era." },
+  { to = "roxy-music", type = "influence", proximity = 4, note = "A key influence on the band's stylish art-rock beginnings." },
+  { to = "echo-and-the-bunnymen", type = "scene", proximity = 3, note = "Contemporaries in British post-punk." },
+  { to = "big-country", type = "scene", proximity = 3, note = "Scottish anthemic rock band of the same era." },
+]

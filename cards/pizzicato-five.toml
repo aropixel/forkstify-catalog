@@ -6,4 +6,26 @@ begin = "1984"
 end = "2001"
 origin = "Tokyo"
 
-tags = ["jp", "80s"]
+tags = ["shibuya-kei", "j-pop", "lounge", "bossa-nova", "jp", "80s"]
+
+tops = [
+  "東京は夜の七時",
+  "Twiggy Twiggy/Twiggy vs. James Bond",
+  "Sweet Soul Revue",
+  "ベイビィ・ラヴ・チャイルド",
+  "Magic Carpet Ride",
+  "Mon Amour Tokyo",
+  "The Night Is Still Young",
+  "キャッチー",
+  "Porno 3003",
+  "Groovy Is My Name",
+]
+
+links = [
+  { to = "flipper-s-guitar", type = "scene", proximity = 5, note = "Co-founders of the Tokyo Shibuya-kei sound." },
+  { to = "cornelius", type = "scene", proximity = 4, note = "Leading Shibuya-kei artist of the same era." },
+  { to = "kahimi-karie", type = "scene", proximity = 4, note = "Shibuya-kei singer produced in the same circle, incl. by Konishi." },
+  { to = "fantastic-plastic-machine", type = "similar", proximity = 4, note = "Kitschy lounge-pop sampling in the Shibuya-kei vein." },
+  { to = "towa-tei", type = "similar", proximity = 4, note = "Retro-futurist dance pop; remixed the band." },
+  { to = "saint-etienne", type = "similar", proximity = 3, note = "Sixties-pop-meets-club sampling pop." },
+]

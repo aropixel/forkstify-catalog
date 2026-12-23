@@ -5,4 +5,24 @@ spotify = "4jSYHcSo85heWskYvAULio"
 begin = "1994"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["dream-pop", "alternative-country", "slowcore", "indie-folk", "uk", "90s"]
+
+tops = [
+  "Who Do You Love",
+  "Love Songs on the Radio",
+  "Some Kinda Angel",
+  "In Love With a View",
+  "Bluebird of Happiness",
+  "Breaking the Ice",
+  "Puzzles Like You",
+  "Tomorrow’s Taken",
+  "Return to Sender",
+  "Mercy",
+]
+
+links = [
+  { to = "red-house-painters", type = "similar", proximity = 4, note = "Slow, melancholy, country-tinged songs from the same 4AD orbit." },
+  { to = "low", type = "similar", proximity = 4, note = "Hushed slowcore with harmonies between male and female voices." },
+  { to = "mazzy-star", type = "similar", proximity = 4, note = "Dreamy, slow folk-rock with a country feel." },
+  { to = "cowboy-junkies", type = "similar", proximity = 3, note = "Quiet, slow-burning country-folk." },
+]

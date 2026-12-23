@@ -5,8 +5,27 @@ spotify = "0cQbJU1aAzvbEmTuljWLlF"
 begin = "1986"
 origin = "Anaheim"
 
-tags = ["us", "80s"]
+tags = ["ska-punk", "pop-rock", "alternative-rock", "new-wave", "us", "80s"]
 
 links = [
   { to = "gwen-stefani", type = "member", note = "member (1986–…)" },
+  { to = "sublime", type = "scene", proximity = 4, note = "Fellow 1990s Southern California ska-punk band with a big crossover breakthrough." },
+  { to = "reel-big-fish", type = "scene", proximity = 4, note = "Orange County third-wave ska band from the same scene and era." },
+  { to = "save-ferris", type = "similar", proximity = 4, note = "Orange County ska-pop band with a female singer, often compared to No Doubt." },
+  { to = "madness", type = "influence", proximity = 4, note = "The 2 Tone ska band that inspired No Doubt's early sound." },
+  { to = "the-selecter", type = "influence", proximity = 3, note = "2 Tone ska band with a female singer, a model for the early band." },
+  { to = "garbage", type = "similar", proximity = 3, note = "1990s alternative pop rock fronted by a charismatic female singer." },
+]
+
+tops = [
+  "Don’t Speak",
+  "Just a Girl",
+  "Spiderwebs",
+  "Hey Baby",
+  "Underneath It All",
+  "It’s My Life",
+  "Hella Good",
+  "Simple Kind of Life",
+  "Sunday Morning",
+  "Ex-Girlfriend",
 ]

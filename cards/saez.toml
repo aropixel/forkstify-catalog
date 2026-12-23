@@ -5,4 +5,25 @@ spotify = "2yQBgACksUJgNKh1JWPWPe"
 begin = "1977"
 origin = "Saint-Jean-de-Maurienne"
 
-tags = ["fr"]
+tags = ["alternative-rock", "chanson-a-texte", "rock", "fr"]
+
+tops = [
+  "Jeune et con",
+  "Sauver cette étoile",
+  "Jours étranges",
+  "Fils de France",
+  "Jeunesse lève‐toi",
+  "J’accuse",
+  "Pilule",
+  "Marie ou Marilyn",
+  "Les Échoués",
+  "Debbie",
+]
+
+links = [
+  { to = "noir-desir", type = "similar", proximity = 4, note = "Angry, poetic, political French rock with a similar intensity." },
+  { to = "miossec", type = "scene", proximity = 3, note = "Raw, dark French songwriting rock from the same era." },
+  { to = "louise-attaque", type = "scene", proximity = 3, note = "Part of the late-1990s French rock wave." },
+  { to = "leo-ferre", type = "influence", proximity = 3, note = "Anarchist, lyrical chanson whose rebellious spirit Saez carries on." },
+  { to = "mano-solo", type = "similar", proximity = 3, note = "Dark, very personal French rock-chanson about life on the margins." },
+]

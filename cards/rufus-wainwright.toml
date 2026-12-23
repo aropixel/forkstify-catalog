@@ -5,4 +5,25 @@ spotify = "2PfBzriIMRsCXPDtSy9vg8"
 begin = "1973"
 origin = "Rhinebeck"
 
-tags = []
+tags = ["baroque-pop", "singer-songwriter", "chamber-pop", "art-pop"]
+
+tops = [
+  "Going to a Town",
+  "Hallelujah",
+  "Oh What a World",
+  "Cigarettes and Chocolate Milk",
+  "April Fools",
+  "The One You Love",
+  "Poses",
+  "Foolish Love",
+  "Vibrate",
+  "Dinner at Eight",
+]
+
+links = [
+  { to = "jeff-buckley", type = "similar", proximity = 4, note = "Operatic, lush singer-songwriter of the same 1990s New York generation." },
+  { to = "antony-and-the-johnsons", type = "similar", proximity = 4, note = "Theatrical, chamber-pop torch songs from a queer New York artist." },
+  { to = "harry-nilsson", type = "influence", proximity = 4, note = "Ornate, tin-pan-alley-flavoured pop songwriting he builds on." },
+  { to = "van-dyke-parks", type = "influence", proximity = 3, note = "Baroque Americana arranger who worked on his debut album." },
+  { to = "sufjan-stevens", type = "similar", proximity = 3, note = "Orchestral, ambitious chamber-pop songwriting." },
+]

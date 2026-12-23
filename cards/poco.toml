@@ -5,4 +5,25 @@ spotify = "0fyqyjD7pbaVzbu94ylWQR"
 begin = "1968"
 origin = "Los Angeles"
 
-tags = ["us", "60s"]
+tags = ["country-rock", "soft-rock", "folk-rock", "us", "60s"]
+
+tops = [
+  "Crazy Love",
+  "Heart of the Night",
+  "Keep on Tryin'",
+  "Rose of Cimarron",
+  "Pickin’ Up the Pieces",
+  "A Good Feelin' to Know",
+  "Call It Love",
+  "Indian Summer",
+  "Legend",
+]
+
+links = [
+  { to = "eagles", type = "similar", proximity = 5, note = "LA country rock; shared Randy Meisner and Timothy B. Schmit." },
+  { to = "the-flying-burrito-brothers", type = "scene", proximity = 4, note = "Pioneering late-60s LA country rock." },
+  { to = "buffalo-springfield", type = "influence", proximity = 4, note = "Furay and Messina's previous band, whose country leanings Poco extended." },
+  { to = "loggins-and-messina", type = "similar", proximity = 4, note = "Jim Messina's follow-up soft country-rock duo." },
+  { to = "pure-prairie-league", type = "similar", proximity = 4, note = "70s harmony-laden country rock with steel guitar." },
+  { to = "the-byrds", type = "influence", proximity = 3, note = "Their country turn paved the way for Poco." },
+]

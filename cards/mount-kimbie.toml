@@ -5,4 +5,26 @@ spotify = "3NUtpWpGDoffm3RCGhSHtl"
 begin = "2008"
 origin = "London"
 
-tags = ["2000s"]
+tags = ["post-dubstep", "electronic", "indietronica", "idm", "2000s"]
+
+tops = [
+  "Maybes",
+  "Carbonated",
+  "Made to Stray",
+  "Blue Train Lines",
+  "You Took Your Time",
+  "Before I Move Off",
+  "Would Know",
+  "Marilyn",
+  "We Go Home Together",
+  "Four Years and One Day",
+]
+
+links = [
+  { to = "james-blake", type = "similar", proximity = 5, note = "A fellow pioneer of London post-dubstep who toured with them and remixed them." },
+  { to = "burial", type = "influence", proximity = 4, note = "His hazy, broken UK garage shaped their early sound." },
+  { to = "king-krule", type = "similar", proximity = 4, note = "Frequent vocal collaborator on their moody, guitar-tinged songs." },
+  { to = "darkstar", type = "scene", proximity = 4, note = "London post-dubstep peers who also moved toward song-based electronica." },
+  { to = "jamie-xx", type = "similar", proximity = 3, note = "Minimal, melancholic London electronic music of the same generation." },
+  { to = "four-tet", type = "similar", proximity = 3, note = "Organic, textured British electronica." },
+]

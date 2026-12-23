@@ -5,4 +5,26 @@ spotify = "2eh8cEKZk4VeruUrGq748D"
 begin = "1978"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["hip-hop", "gangsta-rap", "trap", "fr"]
+
+tops = [
+  "Rachid System",
+  "Clandestino",
+  "Chez toi c'est chez moi",
+  "Tonton Music Club (Follow the Boss)",
+  "Air Max",
+  "Cartel",
+  "Papel",
+  "Par tradition",
+  "Fratello",
+  "Rose rouge",
+]
+
+links = [
+  { to = "rohff", type = "scene", proximity = 4, note = "Fellow Mafia K'1 Fry rapper from the Val-de-Marne with a similar hard-edged street style." },
+  { to = "kery-james", type = "scene", proximity = 4, note = "Mafia K'1 Fry figurehead from the same Vitry/Orly scene." },
+  { to = "lacrim", type = "similar", proximity = 4, note = "Val-de-Marne street rap with Maghreb influences and a mafioso feel." },
+  { to = "sofiane", type = "similar", proximity = 3, note = "Paris-suburb street rap that also leans on Maghreb roots." },
+  { to = "booba", type = "scene", proximity = 3, note = "A major figure of the same generation of Paris-suburb rap who moved toward trap at the same time." },
+  { to = "ninho", type = "similar", proximity = 3, note = "Modern French trap. Featured on the hit \"Air Max\"." },
+]

@@ -6,4 +6,26 @@ begin = "1974"
 end = "1996"
 origin = "New York"
 
-tags = ["us", "70s"]
+tags = ["punk-rock", "punk", "pop-punk", "us", "70s"]
+
+tops = [
+  "Blitzkrieg Bop",
+  "I Wanna Be Sedated",
+  "Sheena Is a Punk Rocker",
+  "Rockaway Beach",
+  "Judy Is a Punk",
+  "I Wanna Be Your Boyfriend",
+  "Pet Sematary",
+  "Beat on the Brat",
+  "Teenage Lobotomy",
+  "Do You Remember Rock 'n' Roll Radio?",
+]
+
+links = [
+  { to = "dead-boys", type = "scene", proximity = 4, note = "CBGB punk band from the same moment, with the same raw speed." },
+  { to = "the-dictators", type = "similar", proximity = 4, note = "New York proto-punk with a similar cartoonish, buzzsaw style." },
+  { to = "blondie", type = "scene", proximity = 3, note = "Came up alongside them in the mid-70s CBGB scene." },
+  { to = "new-york-dolls", type = "influence", proximity = 4, note = "New York forerunners whose trashy rock'n'roll paved the way." },
+  { to = "the-stooges", type = "influence", proximity = 4, note = "Proto-punk forerunners of their stripped-down attack." },
+  { to = "sex-pistols", type = "influence", proximity = 3, note = "The Ramones' 1976 London shows galvanized the early UK punk bands." },
+]

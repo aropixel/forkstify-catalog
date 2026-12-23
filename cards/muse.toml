@@ -5,4 +5,25 @@ spotify = "12Chz98pHFMPJEknJQMWvI"
 begin = "1994"
 origin = "Teignmouth"
 
-tags = ["uk", "90s"]
+tags = ["alternative-rock", "progressive-rock", "art-rock", "space-rock", "uk", "90s"]
+
+tops = [
+  "Supermassive Black Hole",
+  "Hysteria",
+  "Plug In Baby",
+  "Uprising",
+  "Starlight",
+  "Knights of Cydonia",
+  "Time Is Running Out",
+  "Madness",
+  "New Born",
+  "Feeling Good",
+]
+
+links = [
+  { to = "radiohead", type = "influence", proximity = 4, note = "Early Muse was strongly shaped by Radiohead's falsetto-driven alt-rock." },
+  { to = "queen", type = "influence", proximity = 4, note = "Operatic, bombastic arena rock that Muse openly draws from." },
+  { to = "jeff-buckley", type = "influence", proximity = 3, note = "Bellamy's soaring falsetto owes a lot to Buckley." },
+  { to = "placebo", type = "similar", proximity = 3, note = "Dramatic, glammy British alt-rock trio of the same period." },
+  { to = "biffy-clyro", type = "similar", proximity = 3, note = "Big British stadium alt-rock trio with prog leanings." },
+]

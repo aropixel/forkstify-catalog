@@ -5,4 +5,24 @@ spotify = "5HlXA01kcjssYDT7EoqUJF"
 begin = "1994"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["alternative-rock", "alternative-metal", "hard-rock", "uk", "90s"]
+
+tops = [
+  "Weak",
+  "Hedonism (Just Because You Feel Good)",
+  "Secretly",
+  "Charlie Big Potato",
+  "Brazen (Weep)",
+  "Twisted (Everyday Hurts)",
+  "Lately",
+  "Selling Jesus",
+  "Charity",
+]
+
+links = [
+  { to = "garbage", type = "similar", proximity = 4, note = "Female-fronted 90s alternative rock that mixed heavy guitars with pop hooks." },
+  { to = "guano-apes", type = "similar", proximity = 4, note = "Female-fronted alt-metal with the same mix of loud and fragile, and big in continental Europe too." },
+  { to = "living-colour", type = "similar", proximity = 3, note = "Black-led hard rock with a political edge, mixing metal and funk." },
+  { to = "rage-against-the-machine", type = "similar", proximity = 3, note = "90s politically charged heavy alternative rock." },
+  { to = "placebo", type = "scene", proximity = 3, note = "Mid-90s London alternative rock that stood apart from Britpop." },
+]

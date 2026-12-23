@@ -6,4 +6,27 @@ begin = "1902"
 end = "1988"
 origin = "Lyon"
 
-tags = ["us"]
+tags = ["delta-blues", "country-blues", "acoustic-blues", "us"]
+
+tops = [
+  "Death Letter",
+  "Preachin' the Blues Part I",
+  "John the Revelator",
+  "Grinnin' in Your Face",
+  "My Black Mama Part I",
+  "Walking Blues",
+  "Pearline",
+  "Levee Camp Moan",
+  "Dry Spell Blues Part I",
+  "Empire State Express",
+]
+
+links = [
+  { to = "charley-patton", type = "influence", proximity = 5, note = "Delta blues pioneer who brought House to Paramount Records in 1930." },
+  { to = "robert-johnson", type = "influence", proximity = 5, note = "Learned directly from House's playing." },
+  { to = "willie-brown", type = "scene", proximity = 5, note = "Delta guitarist who often played alongside House." },
+  { to = "muddy-waters", type = "influence", proximity = 4, note = "Named House as his main early influence." },
+  { to = "skip-james", type = "similar", proximity = 4, note = "Pre-war Mississippi bluesman rediscovered in the same 60s revival." },
+  { to = "bukka-white", type = "similar", proximity = 4, note = "Percussive Mississippi bottleneck blues, also rediscovered in the 60s." },
+  { to = "mississippi-fred-mcdowell", type = "similar", proximity = 3, note = "Raw Mississippi slide blues." },
+]

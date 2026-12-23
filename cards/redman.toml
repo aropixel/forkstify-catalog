@@ -5,4 +5,27 @@ spotify = "4x9QVilLjClfIumi8lVkfB"
 begin = "1970"
 origin = "Newark"
 
-tags = ["us"]
+tags = ["east-coast-hip-hop", "hardcore-hip-hop", "hip-hop", "g-funk", "us"]
+
+tops = [
+  "How to Roll a Blunt",
+  "Time 4 Sum Aksion",
+  "Tonight’s da Night",
+  "Rockafella",
+  "Can’t Wait",
+  "Whateva Man",
+  "Pick It Up",
+  "I'll Bee Dat!",
+  "Da Goodness",
+  "Let’s Get Dirty (I Can’t Get in da Club)",
+]
+
+links = [
+  { to = "method-man", type = "similar", proximity = 5, note = "Longtime duo partner with the same weed-soaked, comic, hard-hitting rap." },
+  { to = "epmd", type = "influence", proximity = 5, note = "Erick Sermon's group, whose funk-heavy sound launched Redman." },
+  { to = "keith-murray", type = "similar", proximity = 4, note = "Def Squad partner with a similarly wild, funky delivery." },
+  { to = "das-efx", type = "similar", proximity = 4, note = "Hit Squad peers making the same playful, funk-driven early-90s rap." },
+  { to = "lords-of-the-underground", type = "scene", proximity = 3, note = "Newark-area 90s rap crew from the same scene." },
+  { to = "busta-rhymes", type = "similar", proximity = 3, note = "High-energy, wacky 90s East Coast rap persona." },
+  { to = "parliament", type = "influence", proximity = 4, note = "P-Funk samples and cartoonish funk run through his records." },
+]

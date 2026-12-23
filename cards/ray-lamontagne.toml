@@ -5,4 +5,26 @@ spotify = "6DoH7ywD5BcQvjloe9OcIj"
 begin = "1973"
 origin = "Nashua"
 
-tags = ["us"]
+tags = ["singer-songwriter", "folk-rock", "americana", "contemporary-folk", "us"]
+
+tops = [
+  "Trouble",
+  "Jolene",
+  "Shelter",
+  "Hold You in My Arms",
+  "You Are the Best Thing",
+  "Let It Be Me",
+  "Be Here Now",
+  "Beg Steal or Borrow",
+  "Such a Simple Thing",
+  "Three More Days",
+]
+
+links = [
+  { to = "amos-lee", type = "similar", proximity = 4, note = "Soulful American folk singer-songwriter who broke through in the mid-2000s, as LaMontagne did." },
+  { to = "damien-rice", type = "similar", proximity = 4, note = "Raw, intimate acoustic songs from the same years." },
+  { to = "gregory-alan-isakov", type = "similar", proximity = 3, note = "Hushed, rootsy singer-songwriter folk." },
+  { to = "iron-and-wine", type = "similar", proximity = 3, note = "Soft, mid-2000s American folk." },
+  { to = "van-morrison", type = "influence", proximity = 4, note = "His husky folk-soul style owes a lot to Van Morrison." },
+  { to = "otis-redding", type = "influence", proximity = 3, note = "LaMontagne has named Otis Redding's soul singing as a model for his own voice." },
+]

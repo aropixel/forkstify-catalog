@@ -5,4 +5,25 @@ spotify = "2HcwFjNelS49kFbfvMxQYw"
 begin = "1974"
 origin = "Stoke-on-Trent"
 
-tags = ["uk"]
+tags = ["pop", "pop-rock", "dance-pop", "swing", "uk"]
+
+tops = [
+  "Angels",
+  "Feel",
+  "Rock DJ",
+  "Let Me Entertain You",
+  "Millennium",
+  "She’s the One",
+  "Strong",
+  "No Regrets",
+  "Supreme",
+  "Come Undone",
+]
+
+links = [
+  { to = "george-michael", type = "similar", proximity = 4, note = "Another boy-band member who became a hugely popular British solo pop star." },
+  { to = "olly-murs", type = "similar", proximity = 3, note = "Cheeky British pop entertainer working in a similar style." },
+  { to = "kylie-minogue", type = "similar", proximity = 3, note = "Pop peer and duet partner on \"Kids\"." },
+  { to = "pet-shop-boys", type = "influence", proximity = 3, note = "Shaped the synth-pop of Rudebox, which they co-produced in part." },
+  { to = "oasis", type = "scene", proximity = 3, note = "Britpop-era peers who influenced his early solo rock sound." },
+]

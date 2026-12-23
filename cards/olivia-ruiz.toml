@@ -5,4 +5,26 @@ spotify = "12OSqKGORygb2C6H36qKuj"
 begin = "1980"
 origin = "Carcassonne"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop-rock", "pop", "fr"]
+
+tops = [
+  "J’traîne des pieds",
+  "La Femme chocolat",
+  "Elle panique",
+  "J'aime pas l'amour",
+  "My Lomo & Me (Je photographie des gens heureux)",
+  "Les Crêpes aux champignons",
+  "Paris (edit radio)",
+  "Le Calme et la Tempête",
+  "Mon p'tit chat",
+  "La Réplique",
+]
+
+links = [
+  { to = "zaz", type = "similar", proximity = 4, note = "Spirited, quirky modern French chanson." },
+  { to = "dionysos", type = "scene", proximity = 3, note = "Whimsical French rock; Mathias Malzieu wrote for and worked with her." },
+  { to = "juliette", type = "similar", proximity = 3, note = "Theatrical chanson; wrote songs for her first albums." },
+  { to = "camille", type = "similar", proximity = 3, note = "Inventive 2000s French female chanson." },
+  { to = "jeanne-cherhal", type = "scene", proximity = 3, note = "New French chanson wave of the 2000s." },
+  { to = "emily-loizeau", type = "similar", proximity = 3, note = "Folk-tinged, playful French chanson." },
+]

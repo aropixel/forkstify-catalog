@@ -5,4 +5,26 @@ spotify = "75WMfaHMMwtiMW8tfR92Pn"
 begin = "1995"
 origin = "Manchester"
 
-tags = ["uk", "90s"]
+tags = ["trip-hop", "downtempo", "hip-hop", "nu-jazz", "uk", "90s"]
+
+tops = [
+  "Spellbound",
+  "All I Ask",
+  "Swansong",
+  "It Ain’t Nothing Like",
+  "Get a Life",
+  "Not Just Anybody",
+  "Vai Viver A Vida",
+  "Now I Lay Me Down to Sleep",
+  "Hold Us Down",
+  "Divine Sounds",
+]
+
+links = [
+  { to = "aim", type = "scene", proximity = 4, note = "Fellow Grand Central Records artist making soulful downtempo hip hop from Manchester." },
+  { to = "mr-scruff", type = "scene", proximity = 4, note = "Manchester contemporary blending funk, soul and hip hop breaks." },
+  { to = "the-herbaliser", type = "similar", proximity = 4, note = "British instrumental hip hop and trip hop with live soul and funk touches." },
+  { to = "nightmares-on-wax", type = "similar", proximity = 4, note = "Northern English downtempo built on soul samples and hip hop beats." },
+  { to = "fila-brazillia", type = "similar", proximity = 3, note = "Northern English duo working the same late-90s downtempo seam." },
+  { to = "kruder-and-dorfmeister", type = "similar", proximity = 3, note = "Leading names in late-90s downtempo and trip hop." },
+]

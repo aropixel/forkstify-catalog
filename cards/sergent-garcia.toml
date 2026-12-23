@@ -4,4 +4,25 @@ mbid = "84f6391b-32be-4e06-bfa4-ad9d9cb9ce29"
 spotify = "6FaSJ1FXpb5QxKu77LPiZr"
 begin = "1964"
 
-tags = ["fr"]
+tags = ["salsa", "ragga", "reggae", "cumbia", "fr"]
+
+tops = [
+  "Amor pa'mi",
+  "Si yo llego, yo llego",
+  "Yo me voy pa’ la cumbia",
+  "Long Time",
+  "Medecine man",
+  "Que corra la voz",
+  "Mamaye",
+  "Oye mi bomba",
+  "Acabar mal",
+  "Adelita",
+]
+
+links = [
+  { to = "manu-chao", type = "similar", proximity = 5, note = "French-born artist with a festive, multilingual Latin-reggae mestizo sound." },
+  { to = "mano-negra", type = "scene", proximity = 4, note = "Pioneers of the French alternative Latin fusion scene he grew out of." },
+  { to = "raggasonic", type = "scene", proximity = 3, note = "Part of the same French ragga scene of the 1990s." },
+  { to = "ojos-de-brujo", type = "similar", proximity = 3, note = "A mestizo band mixing Latin roots with hip hop and reggae." },
+  { to = "orishas", type = "similar", proximity = 3, note = "Cuban music mixed with urban sounds, built around the same Afro-Cuban roots." },
+]

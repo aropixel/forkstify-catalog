@@ -5,8 +5,24 @@ spotify = "3pOuXiIo4Q1AYVRAH3mAcm"
 begin = "1966"
 origin = "Miramas"
 
-tags = ["fr"]
+tags = ["hip-hop", "conscious-hip-hop", "fr"]
 
 links = [
   { to = "iam", type = "member", note = "member (…–…)" },
+  { to = "akhenaton", type = "scene", proximity = 5, note = "His IAM bandmate, a Marseille MC whose solo work runs in parallel with his." },
+  { to = "fonky-family", type = "scene", proximity = 4, note = "Marseille rap crew from the same late-1990s Côté Obscur circle." },
+  { to = "chiens-de-paille", type = "scene", proximity = 4, note = "Southern French rap duo close to IAM and Akhenaton." },
+  { to = "supreme-ntm", type = "scene", proximity = 3, note = "The other giant of 1990s French rap." },
+  { to = "psy-4-de-la-rime", type = "scene", proximity = 3, note = "Next generation of Marseille rap that grew up in IAM's wake." },
+]
+
+tops = [
+  "Samuraï",
+  "Où je vis",
+  "J'lève mon verre",
+  "Rien n'est éternel",
+  "Les Miens",
+  "Lettre",
+  "Esprit anesthésié",
+  "Tous m'appellent Shu",
 ]

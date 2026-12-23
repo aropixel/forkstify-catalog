@@ -5,4 +5,26 @@ spotify = "7gjAu1qr5C2grXeQFFOGeh"
 begin = "2007"
 origin = "Cambridge"
 
-tags = ["us", "2000s"]
+tags = ["indietronica", "synth-pop", "electropop", "indie-pop", "us", "2000s"]
+
+tops = [
+  "Sleepyhead",
+  "Take a Walk",
+  "The Reeling",
+  "Little Secrets",
+  "Carried Away",
+  "Moth's Wings",
+  "I'll Be Alright",
+  "Constant Conversations",
+  "To Kingdom Come",
+  "Lifted Up (1985)",
+]
+
+links = [
+  { to = "mgmt", type = "similar", proximity = 5, note = "Late-2000s US indie-electronic pop with falsetto hooks." },
+  { to = "foster-the-people", type = "similar", proximity = 5, note = "Catchy, synth-led indie pop from the same years." },
+  { to = "empire-of-the-sun", type = "similar", proximity = 4, note = "Bright, euphoric synth-pop." },
+  { to = "miike-snow", type = "similar", proximity = 4, note = "Indie electropop with a polished, danceable sound." },
+  { to = "cut-copy", type = "similar", proximity = 4, note = "Dance-leaning indietronica from the same wave." },
+  { to = "phoenix", type = "similar", proximity = 3, note = "Sunny, synth-polished indie pop." },
+]

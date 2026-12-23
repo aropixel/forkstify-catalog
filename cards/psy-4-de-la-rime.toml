@@ -4,8 +4,26 @@ mbid = "6be76035-ed0f-4cba-9e7d-a37002814d6a"
 spotify = "2CLtDhw1uJe59E3P56JN6T"
 begin = "1995"
 
-tags = ["fr", "90s"]
+tags = ["hip-hop", "pop-rap", "conscious-hip-hop", "fr", "90s"]
 
 links = [
   { to = "soprano", type = "member", note = "member (…–…)" },
+  { to = "iam", type = "scene", proximity = 4, note = "The founding group of Marseille rap, the city's model for Psy 4." },
+  { to = "fonky-family", type = "scene", proximity = 4, note = "Marseille rap crew from the generation just before them." },
+  { to = "sniper", type = "similar", proximity = 4, note = "French rap group of the 2000s with the same mix of street tales and catchy hooks." },
+  { to = "keny-arkana", type = "scene", proximity = 3, note = "Marseille rapper from the same era with socially engaged lyrics." },
+  { to = "3eme-oil", type = "scene", proximity = 3, note = "Marseille rap group from the same Comorian-Marseille circle." },
+]
+
+tops = [
+  "Block Party",
+  "Le Son des bandits (feat. Saleem)",
+  "Jeunesse France",
+  "Rebelote",
+  "Les Cités d'or",
+  "Enfants de la lune",
+  "Le monde est...",
+  "Crise de nerfs",
+  "Afrikan Money",
+  "Visage de la honte",
 ]

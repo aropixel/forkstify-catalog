@@ -5,4 +5,26 @@ spotify = "15uNxh8omvRvH71kcdIe2r"
 begin = "1952"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "chanson-a-texte", "folk-rock", "fr"]
+
+tops = [
+  "Mistral gagnant",
+  "Laisse béton…",
+  "Dès que le vent soufflera",
+  "Morgane de toi",
+  "Hexagone",
+  "Marche à l'ombre",
+  "Mon beauf’",
+  "En cloque",
+  "Dans mon H.L.M.",
+  "Manhattan-Kaboul",
+]
+
+links = [
+  { to = "georges-brassens", type = "influence", proximity = 5, note = "His main model, to whom he gave a full tribute album." },
+  { to = "bernard-lavilliers", type = "scene", proximity = 4, note = "Contemporary politically engaged French chanson with a working-class edge." },
+  { to = "alain-souchon", type = "scene", proximity = 3, note = "Leading French chanson star of the same generation." },
+  { to = "jacques-higelin", type = "scene", proximity = 3, note = "1970s–80s Paris chanson-rock rebel of the same era." },
+  { to = "benabar", type = "influence", proximity = 3, note = "Later chanson singer who carries on Renaud's humorous, everyday storytelling." },
+  { to = "aristide-bruant", type = "influence", proximity = 3, note = "Parisian slang-filled chanson réaliste tradition Renaud follows." },
+]

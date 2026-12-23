@@ -5,4 +5,26 @@ spotify = "0eLbmh14uMx3VB0MPM1r4L"
 begin = "1978"
 origin = "Athens"
 
-tags = ["us", "70s"]
+tags = ["post-punk", "new-wave", "dance-punk", "us", "70s"]
+
+tops = [
+  "Cool",
+  "Crazy",
+  "Danger!!",
+  "Stop It",
+  "Beep",
+  "Feast on My Heart",
+  "Read a Book",
+  "K",
+  "M-Train",
+  "Yo-Yo",
+]
+
+links = [
+  { to = "the-b-52s", type = "scene", proximity = 4, note = "Fellow Athens, Georgia dance-rock band from the same years." },
+  { to = "r-e-m", type = "scene", proximity = 4, note = "Athens peers who championed Pylon and covered \"Crazy\"." },
+  { to = "gang-of-four", type = "similar", proximity = 4, note = "Angular, rhythm-driven post-punk built on bass and choppy guitar." },
+  { to = "delta-5", type = "similar", proximity = 4, note = "Minimal, danceable post-punk with a female voice out front." },
+  { to = "love-tractor", type = "scene", proximity = 3, note = "Athens new wave band from the same scene." },
+  { to = "esg", type = "similar", proximity = 3, note = "Stripped-down, bass-and-drums dance punk." },
+]

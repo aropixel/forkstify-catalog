@@ -5,4 +5,25 @@ spotify = "7bAIYB0KGbYXlGbIjyFAcI"
 begin = "1937"
 origin = "Asti"
 
-tags = ["it"]
+tags = ["canzone-d-autore", "jazz", "chanson-francaise", "it"]
+
+tops = [
+  "Via con me",
+  "Un Gelato Al Limon",
+  "Genova per noi",
+  "Bartali",
+  "Sotto le stelle del jazz",
+  "Diavolo rosso",
+  "Max",
+  "Onda su onda",
+  "La Topolino amaranto",
+  "Gli impermeabili",
+]
+
+links = [
+  { to = "vinicio-capossela", type = "influence", proximity = 4, note = "Italian songwriter clearly shaped by Conte's jazzy, cabaret-flavored style." },
+  { to = "fred-buscaglione", type = "influence", proximity = 4, note = "Swing-era Italian crooner whose ironic, jazzy world Conte carries on." },
+  { to = "enzo-jannacci", type = "scene", proximity = 3, note = "Italian cantautore who also worked with jazz and wry humor." },
+  { to = "gianmaria-testa", type = "similar", proximity = 3, note = "Piedmontese songwriter with similar understated, jazz-tinged songs." },
+  { to = "tom-waits", type = "similar", proximity = 3, note = "Gravel-voiced piano songwriter steeped in old jazz and nightclub imagery." },
+]

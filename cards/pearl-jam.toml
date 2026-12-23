@@ -5,8 +5,27 @@ spotify = "1w5Kfo2jwwIPruYS2UWh56"
 begin = "1990"
 origin = "Seattle"
 
-tags = ["us", "90s"]
+tags = ["grunge", "alternative-rock", "hard-rock", "us", "90s"]
 
 links = [
   { to = "eddie-vedder", type = "member", note = "member (1990–…)" },
+  { to = "soundgarden", type = "scene", proximity = 5, note = "Seattle grunge pillar; Matt Cameron drummed in both bands." },
+  { to = "alice-in-chains", type = "scene", proximity = 4, note = "One of the big four Seattle grunge bands of the early 1990s." },
+  { to = "nirvana", type = "scene", proximity = 4, note = "Seattle peers that defined grunge alongside them." },
+  { to = "stone-temple-pilots", type = "similar", proximity = 4, note = "1990s alternative rock with a similar heavy, baritone-led sound." },
+  { to = "neil-young", type = "influence", proximity = 4, note = "A major influence and frequent collaborator, notably on Mirror Ball." },
+  { to = "the-who", type = "influence", proximity = 3, note = "Eddie Vedder's formative band; Pearl Jam often cover them." },
+]
+
+tops = [
+  "Alive",
+  "Jeremy",
+  "Even Flow",
+  "Black",
+  "Daughter",
+  "Better Man",
+  "Elderly Woman Behind the Counter in a Small Town",
+  "Given to Fly",
+  "Just Breathe",
+  "Last Kiss",
 ]
