@@ -6,4 +6,22 @@ begin = "1911"
 end = "1960"
 origin = "Barisal"
 
-tags = ["in"]
+tags = ["hindustani-classical", "indian-classical", "in"]
+
+tops = [
+  "Raag Yaman",
+  "Raag Shri",
+  "Raag Marwa",
+  "Raga Darbari - Gat",
+  "Bhairavi Thumri",
+  "Raga Deepavali",
+  "Raga Todi",
+  "Bhatiali Dhun",
+]
+
+links = [
+  { to = "hariprasad-chaurasia", type = "influence", proximity = 4, note = "The leading bansuri player after him; built on Ghosh's work bringing the flute into classical music." },
+  { to = "ravi-shankar", type = "scene", proximity = 4, note = "Fellow disciple of Allauddin Khan in the Maihar gharana." },
+  { to = "ali-akbar-khan", type = "scene", proximity = 4, note = "Maihar gharana instrumentalist of the same generation." },
+  { to = "nityanand-haldipur", type = "influence", proximity = 3, note = "Bansuri player trained in Ghosh's lineage." },
+]
