@@ -6,4 +6,26 @@ begin = "1981"
 end = "2003"
 origin = "Middleton"
 
-tags = ["uk", "80s"]
+tags = ["post-punk", "neo-psychedelia", "dream-pop", "gothic-rock", "uk", "80s"]
+
+tops = [
+  "Swamp Thing",
+  "Second Skin",
+  "Up the Down Escalator",
+  "Don’t Fall",
+  "In Shreds",
+  "Tears",
+  "Soul in Isolation",
+  "A Person Isn't Safe Anywhere These Days",
+  "Monkeyland",
+  "Singing Rule Britannia (While the Walls Close in)",
+]
+
+links = [
+  { to = "the-sound", type = "similar", proximity = 5, note = "Underrated, atmospheric British post-punk with soaring, emotional vocals." },
+  { to = "echo-and-the-bunnymen", type = "similar", proximity = 4, note = "Northern English post-punk with psychedelic, shimmering guitars." },
+  { to = "the-comsat-angels", type = "similar", proximity = 4, note = "Brooding, spacious northern post-punk from the same years." },
+  { to = "joy-division", type = "scene", proximity = 3, note = "Greater Manchester post-punk that set the scene they came from." },
+  { to = "interpol", type = "influence", proximity = 4, note = "Their layered guitar atmospheres echo The Chameleons' sound." },
+  { to = "editors", type = "influence", proximity = 3, note = "2000s post-punk revival band in the Chameleons lineage." },
+]
