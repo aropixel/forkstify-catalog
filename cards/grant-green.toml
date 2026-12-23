@@ -6,4 +6,26 @@ begin = "1935"
 end = "1979"
 origin = "St. Louis"
 
-tags = ["us"]
+tags = ["hard-bop", "soul-jazz", "jazz-funk", "us"]
+
+tops = [
+  "Idle Moments",
+  "Jean de Fleur",
+  "Grantstand",
+  "No. 1 Green Street",
+  "Miss Ann's Tempo",
+  "Talkin' About J.C.",
+  "Ain’t It Funky Now",
+  "Django",
+  "The Windjammer",
+  "Cantaloupe Woman",
+]
+
+links = [
+  { to = "kenny-burrell", type = "similar", proximity = 5, note = "Bluesy, horn-like single-note hard bop guitar of the same era." },
+  { to = "wes-montgomery", type = "similar", proximity = 4, note = "Fellow giant of soul-jazz guitar in the 1960s." },
+  { to = "big-john-patton", type = "scene", proximity = 4, note = "Blue Note organist he recorded many soul-jazz sessions with." },
+  { to = "lou-donaldson", type = "scene", proximity = 4, note = "Blue Note saxophonist who brought him to New York and shared soul-jazz grooves." },
+  { to = "melvin-sparks", type = "similar", proximity = 4, note = "Another guitarist of funky organ-combo soul jazz." },
+  { to = "larry-young", type = "scene", proximity = 3, note = "Organist on several of his Blue Note dates." },
+]
