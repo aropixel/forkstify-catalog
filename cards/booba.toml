@@ -5,8 +5,27 @@ spotify = "58wXmynHaAWI5hwlPZP3qL"
 begin = "1976"
 origin = "Boulogne-Billancourt"
 
-tags = ["fr"]
+tags = ["hardcore-hip-hop", "gangsta-rap", "trap", "hip-hop", "fr"]
 
 links = [
   { to = "lunatic", type = "member", note = "member (1994–2003)" },
+  { to = "kaaris", type = "scene", proximity = 4, note = "A protégé turned rival from the same hard Île-de-France rap scene." },
+  { to = "rohff", type = "scene", proximity = 4, note = "A 2000s French street-rap heavyweight and longtime rival." },
+  { to = "lacrim", type = "similar", proximity = 4, note = "Gritty French gangsta rap." },
+  { to = "damso", type = "similar", proximity = 3, note = "Launched on his 92i label with a similarly dark style." },
+  { to = "sch", type = "influence", proximity = 3, note = "A French trap rapper shaped by Booba's style." },
+  { to = "niska", type = "scene", proximity = 3, note = "A French trap rapper from the same scene." },
+]
+
+tops = [
+  "Boulbi",
+  "DKR",
+  "Validée",
+  "Caramel",
+  "Destinée",
+  "Ma couleur",
+  "OKLM",
+  "Temps mort",
+  "Garde la pêche",
+  "Jauné",
 ]

@@ -5,4 +5,26 @@ spotify = "4KDyYWR7IpxZ7xrdYbKrqY"
 begin = "1949"
 origin = "Burbank"
 
-tags = ["us"]
+tags = ["blues-rock", "electric-blues", "roots-rock", "singer-songwriter", "us"]
+
+tops = [
+  "I Can’t Make You Love Me",
+  "Something To Talk About",
+  "Nick of Time",
+  "Angel From Montgomery",
+  "Thing Called Love",
+  "Love Sneakin’ Up on You",
+  "Have a Heart",
+  "Not the Only One",
+  "Love Me Like a Man",
+  "Runaway",
+]
+
+links = [
+  { to = "little-feat", type = "scene", proximity = 4, note = "1970s California roots rock that shares her slide-guitar boogie, with Lowell George as a close collaborator." },
+  { to = "john-hiatt", type = "similar", proximity = 4, note = "Roots-rock songwriter whose songs she made into hits." },
+  { to = "susan-tedeschi", type = "similar", proximity = 4, note = "A female blues-rock singer and guitarist in her mould." },
+  { to = "emmylou-harris", type = "scene", proximity = 3, note = "A fellow 1970s Americana singer who collaborated with her." },
+  { to = "linda-ronstadt", type = "scene", proximity = 3, note = "From the same 1970s Los Angeles singer scene." },
+  { to = "mississippi-fred-mcdowell", type = "influence", proximity = 3, note = "A country-blues mentor who shaped her slide playing." },
+]

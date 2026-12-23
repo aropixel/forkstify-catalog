@@ -5,4 +5,26 @@ spotify = "5spEJXLwD1sKUdC2bnOHPg"
 begin = "1993"
 origin = "Cleveland"
 
-tags = ["us", "90s"]
+tags = ["gangsta-rap", "hardcore-hip-hop", "horrorcore", "hip-hop", "us", "90s"]
+
+tops = [
+  "Tha Crossroads",
+  "1st of tha Month",
+  "Thuggish Ruggish Bone",
+  "Foe tha Love of $",
+  "East 1999",
+  "Days of Our Livez",
+  "Look Into My Eyes",
+  "If I Could Teach the World",
+  "Notorious Thugs",
+  "Resurrection (Paper, Paper)",
+]
+
+links = [
+  { to = "eazy-e", type = "influence", proximity = 4, note = "Signed them to Ruthless and backed their breakthrough." },
+  { to = "twista", type = "similar", proximity = 4, note = "A Midwest rapper with the same rapid-fire flow." },
+  { to = "do-or-die", type = "similar", proximity = 4, note = "Chicago trio with the same fast, sung Midwest flows." },
+  { to = "three-6-mafia", type = "similar", proximity = 3, note = "Mid-90s dark, occult-tinged hardcore rap crews." },
+  { to = "crucial-conflict", type = "similar", proximity = 3, note = "Midwest group using the same harmonised chopper flows." },
+  { to = "2pac", type = "similar", proximity = 3, note = "A thug-life contemporary who worked with them on \"Thug Luv\"." },
+]

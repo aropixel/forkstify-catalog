@@ -5,4 +5,26 @@ spotify = "0cmWgDlu9CwTgxPhf403hb"
 begin = "1976"
 origin = "Brighton"
 
-tags = ["uk"]
+tags = ["downtempo", "trip-hop", "electronica", "nu-jazz", "uk"]
+
+tops = [
+  "Kiara",
+  "Kerala",
+  "Cirrus",
+  "Black Sands",
+  "The Keeper",
+  "Days to Come",
+  "Ketto",
+  "Stay the Same",
+  "Flashlight",
+  "Eyesdown",
+]
+
+links = [
+  { to = "four-tet", type = "similar", proximity = 4, note = "Organic, melodic British electronica built from samples." },
+  { to = "nightmares-on-wax", type = "similar", proximity = 4, note = "Classic British downtempo with jazzy breaks." },
+  { to = "tycho", type = "similar", proximity = 4, note = "Lush, melodic instrumental downtempo." },
+  { to = "emancipator", type = "similar", proximity = 4, note = "Directly in the cinematic Bonobo vein." },
+  { to = "quantic", type = "scene", proximity = 3, note = "A 2000s UK downtempo and nu-jazz producer from the Brighton scene." },
+  { to = "floating-points", type = "similar", proximity = 3, note = "Jazz-informed British electronic music that crosses into dance." },
+]
