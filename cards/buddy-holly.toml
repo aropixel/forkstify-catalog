@@ -6,4 +6,27 @@ begin = "1936"
 end = "1959"
 origin = "Lubbock"
 
-tags = ["us"]
+tags = ["rock-and-roll", "rockabilly", "us"]
+
+tops = [
+  "That’ll Be the Day",
+  "Peggy Sue",
+  "Everyday",
+  "Not Fade Away",
+  "Rave On",
+  "Oh Boy",
+  "True Love Ways",
+  "Words of Love",
+  "Maybe Baby",
+  "It’s So Easy",
+]
+
+links = [
+  { to = "the-everly-brothers", type = "similar", proximity = 4, note = "Melodic late-50s rock and roll with close harmonies." },
+  { to = "eddie-cochran", type = "similar", proximity = 4, note = "Fellow 1950s rock and roll innovator who also died young." },
+  { to = "ritchie-valens", type = "scene", proximity = 4, note = "Rock and roll peer killed in the same plane crash." },
+  { to = "the-big-bopper", type = "scene", proximity = 3, note = "Texas rock and roll peer on the same fatal tour." },
+  { to = "elvis-presley", type = "influence", proximity = 4, note = "Seeing Elvis turned him toward rockabilly." },
+  { to = "roy-orbison", type = "scene", proximity = 3, note = "West Texas rock and roll of the same era." },
+  { to = "the-beatles", type = "influence", proximity = 4, note = "His songwriting and band setup strongly shaped them." },
+]

@@ -5,4 +5,24 @@ spotify = "5kjb55jtwPnbYXXDvP4x7R"
 begin = "1954"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["cinematic-classical", "orchestral", "contemporary-classical", "world-fusion", "fr"]
+
+tops = [
+  "Microcosmos",
+  "L’abeille et les fleurs",
+  "La métamorphose",
+  "Le combat des lucanes",
+  "Norbu",
+  "La Caravane",
+  "Monte Cristo",
+  "Les Raisons Du Cœur",
+  "Déjà Mort",
+  "Don Juan",
+]
+
+links = [
+  { to = "alexandre-desplat", type = "similar", proximity = 4, note = "Leading contemporary French film composer." },
+  { to = "armand-amar", type = "similar", proximity = 4, note = "French composer blending world voices into documentary and film scores." },
+  { to = "gabriel-yared", type = "similar", proximity = 3, note = "Major Paris-based film composer of the same generation." },
+  { to = "philippe-rombi", type = "similar", proximity = 3, note = "French orchestral film scores in a lyrical vein." },
+]
