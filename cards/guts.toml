@@ -5,4 +5,26 @@ spotify = "5mMkUZv8uUrlH0SHX89BeS"
 begin = "1971"
 origin = "Boulogne-Billancourt"
 
-tags = ["fr"]
+tags = ["instrumental-hip-hop", "abstract-hip-hop", "nu-jazz", "downtempo", "fr"]
+
+tops = [
+  "And the Living Is Easy!!!",
+  "I Love You \"It's So Hard to Say\"",
+  "Nightmare of Paris",
+  "Want It Back",
+  "Brand New Revolution",
+  "Open Wide",
+  "Paradise for All",
+  "Kenke Corner",
+  "Freedom",
+  "Come Closer",
+]
+
+links = [
+  { to = "wax-tailor", type = "similar", proximity = 4, note = "French producer of sample-based, soulful downtempo hip hop." },
+  { to = "dj-cam", type = "scene", proximity = 4, note = "Pioneer of French abstract hip hop from the same Paris scene." },
+  { to = "nujabes", type = "similar", proximity = 4, note = "Jazzy, warm instrumental hip hop beats." },
+  { to = "onra", type = "similar", proximity = 3, note = "French beatmaker making soul- and funk-sampling instrumental hip hop." },
+  { to = "bonobo", type = "similar", proximity = 3, note = "Organic, jazz- and world-tinged downtempo." },
+  { to = "voilaaa", type = "similar", proximity = 3, note = "French producer of Afro-Caribbean tropical grooves, like Guts' Kenke Corner era." },
+]

@@ -5,8 +5,25 @@ spotify = "4yiQZ8tQPux8cPriYMWUFP"
 begin = "1969"
 origin = "Fullerton"
 
-tags = ["us"]
+tags = ["pop", "dance-pop", "electropop", "new-wave", "us"]
 
 links = [
   { to = "no-doubt", type = "member", note = "member (1986–…)" },
+  { to = "madonna", type = "influence", proximity = 4, note = "Gwen's dance-pop, image-driven solo career owes a lot to Madonna." },
+  { to = "fergie", type = "similar", proximity = 4, note = "Mid-2000s brash, hip hop-tinged dance-pop." },
+  { to = "lady-gaga", type = "similar", proximity = 3, note = "Fashion-forward, theatrical electropop." },
+  { to = "katy-perry", type = "similar", proximity = 3, note = "Bright, playful mainstream pop." },
+  { to = "cyndi-lauper", type = "influence", proximity = 3, note = "Quirky new wave pop that shaped Stefani's style." },
+]
+
+tops = [
+  "Hollaback Girl",
+  "Rich Girl",
+  "What You Waiting For?",
+  "The Sweet Escape",
+  "Cool",
+  "Wind It Up",
+  "Luxurious",
+  "Let Me Blow Ya Mind",
+  "4 in the Morning",
 ]

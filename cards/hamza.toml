@@ -5,4 +5,26 @@ spotify = "5gs4Sm2WQUkcGeikMcVHbh"
 begin = "1994"
 origin = "Laeken"
 
-tags = ["be"]
+tags = ["trap", "cloud-rap", "trap-soul", "drill", "be"]
+
+tops = [
+  "Paradise",
+  "HS",
+  "Validé",
+  "Dale x Love Therapy",
+  "FADE UP",
+  "Sometimes",
+  "Meilleur",
+  "Henny me noie",
+  "Codéine 19",
+  "Nocif",
+]
+
+links = [
+  { to = "damso", type = "scene", proximity = 4, note = "Brussels rapper leading the same Belgian rap wave." },
+  { to = "sch", type = "similar", proximity = 4, note = "Melodic, Auto-Tuned French trap; frequent collaborator." },
+  { to = "laylow", type = "similar", proximity = 3, note = "Moody, R&B-tinged French trap." },
+  { to = "ninho", type = "similar", proximity = 3, note = "Mainstream melodic French trap." },
+  { to = "shay", type = "scene", proximity = 3, note = "Brussels rapper from the same scene." },
+  { to = "young-thug", type = "influence", proximity = 3, note = "Melodic, elastic flows that shaped Hamza's style." },
+]
