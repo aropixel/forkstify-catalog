@@ -5,4 +5,26 @@ spotify = "2ycnb8Er79LoH2AsR5ldjh"
 begin = "1981"
 origin = "Chelsea"
 
-tags = ["uk", "80s"]
+tags = ["synth-pop", "dance-pop", "electropop", "hi-nrg", "uk", "80s"]
+
+tops = [
+  "West End Girls",
+  "It’s a Sin",
+  "Always on My Mind",
+  "Being Boring",
+  "Go West",
+  "What Have I Done to Deserve This?",
+  "Opportunities (Let’s Make Lots of Money)",
+  "Rent",
+  "Heart",
+  "Left to My Own Devices",
+]
+
+links = [
+  { to = "erasure", type = "similar", proximity = 5, note = "British synth-pop duo with the same camp, hi-NRG pop sensibility." },
+  { to = "soft-cell", type = "similar", proximity = 4, note = "Witty, melancholy British synth duo that came before them." },
+  { to = "new-order", type = "similar", proximity = 4, note = "Club-minded British electronic pop of the same era." },
+  { to = "bronski-beat", type = "scene", proximity = 4, note = "Mid-80s British synth-pop with openly queer themes." },
+  { to = "depeche-mode", type = "similar", proximity = 3, note = "Leading British synth-pop act of the same decade." },
+  { to = "the-communards", type = "scene", proximity = 3, note = "Hi-NRG dance-pop from 80s London." },
+]

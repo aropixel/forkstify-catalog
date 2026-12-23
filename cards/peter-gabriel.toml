@@ -5,8 +5,27 @@ spotify = "7C4sUpWGlTy7IANjruj02I"
 begin = "1950"
 origin = "Cobham"
 
-tags = ["uk"]
+tags = ["art-rock", "art-pop", "progressive-rock", "worldbeat", "uk"]
 
 links = [
   { to = "genesis", type = "member", note = "member (1967–1975)" },
+  { to = "kate-bush", type = "similar", proximity = 5, note = "British art-pop with theatrical, experimental production." },
+  { to = "talking-heads", type = "similar", proximity = 4, note = "Art rock pulling in African rhythms around 1980." },
+  { to = "paul-simon", type = "similar", proximity = 4, note = "Mixed Western pop with African music in the mid-80s." },
+  { to = "brian-eno", type = "similar", proximity = 3, note = "Art-rock experimenter in studio texture and world sounds." },
+  { to = "sting", type = "similar", proximity = 3, note = "Sophisticated 80s solo pop with world and jazz touches." },
+  { to = "tears-for-fears", type = "influence", proximity = 3, note = "Drew on Gabriel's widescreen, introspective 80s art pop." },
+]
+
+tops = [
+  "Solsbury Hill",
+  "Sledgehammer",
+  "In Your Eyes",
+  "Don’t Give Up",
+  "Biko",
+  "Games Without Frontiers",
+  "Big Time",
+  "Shock the Monkey",
+  "Red Rain",
+  "Mercy Street",
 ]
