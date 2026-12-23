@@ -5,4 +5,26 @@ spotify = "09K1H1DgyIXHsMx2j7KTFX"
 begin = "2004"
 origin = "Twickenham"
 
-tags = ["uk", "2000s"]
+tags = ["indie-rock", "indie-pop", "art-rock", "uk", "2000s"]
+
+tops = [
+  "Two Doors Down",
+  "Young Love",
+  "Half in Love With Elizabeth",
+  "Alas Agnes",
+  "You Can't Fool Me Dennis",
+  "The Boy Who Ran Away",
+  "Zoo Time",
+  "Serotonin",
+  "Telomere",
+  "Someone Purer",
+]
+
+links = [
+  { to = "the-maccabees", type = "scene", proximity = 4, note = "Part of the same mid-2000s London indie scene." },
+  { to = "larrikin-love", type = "scene", proximity = 4, note = "Belongs to the same southwest London 'Thamesbeat' scene around Eel Pie Island." },
+  { to = "jamie-t", type = "scene", proximity = 3, note = "A southwest London contemporary who came up at the same time." },
+  { to = "noah-and-the-whale", type = "scene", proximity = 3, note = "Part of the same London nu-folk and indie circle; Laura Marling links both bands." },
+  { to = "laura-marling", type = "scene", proximity = 3, note = "She sings on \"Young Love\" and came from the same London scene." },
+  { to = "bombay-bicycle-club", type = "similar", proximity = 3, note = "Melodic British indie rock from the same period." },
+]

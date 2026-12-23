@@ -5,4 +5,26 @@ spotify = "7iK8PXO48WeuP03g8YR51W"
 begin = "1994"
 origin = "Río Piedras"
 
-tags = ["pr"]
+tags = ["reggaeton", "trap-latino", "pr"]
+
+tops = [
+  "LALA",
+  "Si se da",
+  "Bandido",
+  "Diosa",
+  "La playa",
+  "Girl",
+  "ADIVINO",
+  "Ulala",
+  "Pareja del año",
+]
+
+links = [
+  { to = "bad-bunny", type = "similar", proximity = 5, note = "The same generation of Puerto Rican reggaeton and Latin trap stars; they made \"Adivino\" together." },
+  { to = "jhayco", type = "similar", proximity = 5, note = "A Puerto Rican peer moving between trap and melodic reggaeton." },
+  { to = "anuel-aa", type = "scene", proximity = 4, note = "Comes from the same Puerto Rican Latin trap wave of the late 2010s." },
+  { to = "eladio-carrion", type = "similar", proximity = 4, note = "A Puerto Rican rapper with the same lyrical trap-and-reggaeton balance." },
+  { to = "rauw-alejandro", type = "scene", proximity = 4, note = "Belongs to the same new-school Puerto Rican urbano scene." },
+  { to = "arcangel", type = "influence", proximity = 3, note = "A veteran whose flow shaped the street-rap side of Towers's style." },
+  { to = "daddy-yankee", type = "influence", proximity = 3, note = "A reggaeton pioneer that Towers looks up to; they made \"Ulala\" together." },
+]
