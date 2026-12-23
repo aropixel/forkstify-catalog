@@ -6,4 +6,26 @@ begin = "1924"
 end = "1963"
 origin = "Tuscaloosa"
 
-tags = ["us"]
+tags = ["vocal-jazz", "r-and-b", "blues", "traditional-pop", "us"]
+
+tops = [
+  "What A Diff'rence A Day Makes",
+  "This Bitter Earth",
+  "Unforgettable",
+  "Mad About the Boy",
+  "Baby (You’ve Got What It Takes)",
+  "A Rockin’ Good Way (to Mess Around and Fall in Love)",
+  "Evil Gal Blues",
+  "September in the Rain",
+  "I Wanna Be Loved",
+  "Cry Me a River",
+]
+
+links = [
+  { to = "sarah-vaughan", type = "similar", proximity = 4, note = "Fellow great jazz voice of the Mercury/EmArcy era." },
+  { to = "billie-holiday", type = "influence", proximity = 4, note = "Major influence on her phrasing and repertoire." },
+  { to = "esther-phillips", type = "influence", proximity = 4, note = "Openly modelled her blues-jazz style on Dinah." },
+  { to = "ruth-brown", type = "scene", proximity = 4, note = "Leading female R&B singer of the same early-50s charts." },
+  { to = "bessie-smith", type = "influence", proximity = 3, note = "Blues root she paid tribute to on Dinah Sings Bessie Smith." },
+  { to = "nancy-wilson", type = "similar", proximity = 3, note = "Jazz-pop balladeer carrying on her crossover style." },
+]
