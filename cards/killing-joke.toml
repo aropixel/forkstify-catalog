@@ -5,4 +5,26 @@ spotify = "0Zy4ncr8h1jd7Nzr9946fD"
 begin = "1979"
 origin = "London"
 
-tags = ["uk", "70s"]
+tags = ["post-punk", "industrial-rock", "gothic-rock", "industrial-metal", "uk", "70s"]
+
+tops = [
+  "Love Like Blood",
+  "Eighties",
+  "Requiem",
+  "Wardance",
+  "The Wait",
+  "Pssyche",
+  "Empire Song",
+  "Follow the Leaders",
+  "Change",
+  "Millennium",
+]
+
+links = [
+  { to = "ministry", type = "influence", proximity = 4, note = "Took Killing Joke's pounding, tribal guitar sound in an industrial metal direction." },
+  { to = "godflesh", type = "influence", proximity = 4, note = "Heavy, mechanical riffing that grew directly out of Killing Joke." },
+  { to = "public-image-ltd", type = "similar", proximity = 4, note = "Dark, dub-inflected UK post-punk from the same years." },
+  { to = "nine-inch-nails", type = "influence", proximity = 3, note = "Industrial rock that owes a debt to them; Trent Reznor remixed Democracy." },
+  { to = "bauhaus", type = "scene", proximity = 3, note = "Shaped early-80s UK goth and post-punk alongside them." },
+  { to = "siouxsie-and-the-banshees", type = "scene", proximity = 3, note = "London post-punk peers with a dark, driving sound." },
+]

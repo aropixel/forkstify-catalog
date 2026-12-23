@@ -5,4 +5,25 @@ spotify = "5PPCkoOKabpGGhqrUwSikz"
 begin = "1972"
 origin = "Bedford Hills"
 
-tags = ["us"]
+tags = ["anti-folk", "indie-folk", "children-s-music", "us"]
+
+tops = [
+  "Loose Lips",
+  "Tire Swing",
+  "My Rollercoaster",
+  "So Nice So Smart",
+  "Viva la Persistence",
+  "I Like Giants",
+  "12/26",
+  "Sleep (So Far to Go)",
+  "Anthrax",
+  "My Mom",
+]
+
+links = [
+  { to = "adam-green", type = "scene", proximity = 5, note = "Her Moldy Peaches partner and a central figure of New York anti-folk." },
+  { to = "jeffrey-lewis", type = "scene", proximity = 4, note = "A New York anti-folk peer she has recorded with." },
+  { to = "daniel-johnston", type = "influence", proximity = 4, note = "Raw, childlike lo-fi songwriting she draws on." },
+  { to = "herman-dune", type = "scene", proximity = 3, note = "Frequent collaborators and touring partners in the anti-folk scene." },
+  { to = "regina-spektor", type = "scene", proximity = 3, note = "Also came out of the Sidewalk Cafe anti-folk scene." },
+]

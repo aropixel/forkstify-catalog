@@ -6,4 +6,26 @@ begin = "1968"
 end = "2021"
 origin = "London"
 
-tags = ["uk", "60s"]
+tags = ["progressive-rock", "art-rock", "experimental-rock", "jazz-rock", "uk", "60s"]
+
+tops = [
+  "21st Century Schizoid Man",
+  "Epitaph",
+  "I Talk to the Wind",
+  "Starless",
+  "Red",
+  "Larks’ Tongues in Aspic, Part Two",
+  "The Court of the Crimson King (including The Return of the Fire Witch and The Dance of the Puppets)",
+  "Elephant Talk",
+  "Frame by Frame",
+  "Moonchild (including The Dream and The Illusion)",
+]
+
+links = [
+  { to = "yes", type = "scene", proximity = 4, note = "A pillar of British progressive rock; Bill Bruford played in both bands." },
+  { to = "van-der-graaf-generator", type = "similar", proximity = 4, note = "Dark, intense early-70s UK prog." },
+  { to = "genesis", type = "scene", proximity = 4, note = "Classic British prog, inspired by the Crimson debut." },
+  { to = "gentle-giant", type = "similar", proximity = 3, note = "Complex, technically demanding British prog." },
+  { to = "tool", type = "influence", proximity = 4, note = "Openly shaped by 80s and 90s Crimson; the two bands toured together." },
+  { to = "pink-floyd", type = "scene", proximity = 3, note = "London art rock from the same era." },
+]
