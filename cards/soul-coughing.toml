@@ -6,4 +6,25 @@ begin = "1992"
 end = "2000"
 origin = "Brooklyn"
 
-tags = ["us", "90s"]
+tags = ["alternative-rock", "experimental-rock", "alternative-hip-hop", "acid-jazz", "us", "90s"]
+
+tops = [
+  "Super Bon Bon",
+  "Circles",
+  "Screenwriter's Blues",
+  "Soundtrack to Mary",
+  "Sugar Free Jazz",
+  "Rolling",
+  "Casiotone Nation",
+  "Down to This",
+  "True Dreams of Wichita",
+  "Is Chicago, Is Not Chicago",
+]
+
+links = [
+  { to = "morphine", type = "similar", proximity = 4, note = "Bass-led, jazzy, offbeat 90s alternative rock." },
+  { to = "cake", type = "similar", proximity = 3, note = "Deadpan vocals over a quirky, groove-based band." },
+  { to = "beck", type = "similar", proximity = 3, note = "Sample-heavy alt rock with hip hop in the mix." },
+  { to = "g-love-and-special-sauce", type = "similar", proximity = 3, note = "90s blend of hip hop delivery and live band grooves." },
+  { to = "cibo-matto", type = "scene", proximity = 3, note = "Same 90s downtown New York crossover scene." },
+]

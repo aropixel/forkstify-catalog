@@ -5,8 +5,26 @@ spotify = "2RJBv9wXbW6m539q9NOfW1"
 begin = "1979"
 origin = "Marseille"
 
-tags = ["fr"]
+tags = ["pop-rap", "hip-hop", "dance-pop", "fr"]
 
 links = [
   { to = "psy-4-de-la-rime", type = "member", note = "member (…–…)" },
+  { to = "black-m", type = "similar", proximity = 4, note = "French pop-rap built on big, radio-friendly choruses." },
+  { to = "gims", type = "similar", proximity = 4, note = "Rap that crossed over into mainstream French pop." },
+  { to = "jul", type = "scene", proximity = 3, note = "Marseille rapper with huge chart success at the same time." },
+  { to = "iam", type = "influence", proximity = 3, note = "Marseille's founding rap group, which shaped the city's scene." },
+  { to = "kery-james", type = "similar", proximity = 3, note = "Socially conscious French rap with an emotional edge." },
+]
+
+tops = [
+  "Cosmo",
+  "Fresh Prince",
+  "Mon Everest",
+  "Le Diable ne s'habille plus en Prada",
+  "En feu",
+  "Clown",
+  "À la vie à l'amour",
+  "Roule",
+  "Hiro",
+  "Victory",
 ]

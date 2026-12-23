@@ -6,4 +6,27 @@ begin = "1984"
 end = "2017"
 origin = "Seattle"
 
-tags = ["us", "80s"]
+tags = ["grunge", "alternative-metal", "hard-rock", "heavy-metal", "us", "80s"]
+
+tops = [
+  "Black Hole Sun",
+  "Spoonman",
+  "Fell on Black Days",
+  "Outshined",
+  "Rusty Cage",
+  "The Day I Tried to Live",
+  "Burden in My Hand",
+  "Blow Up the Outside World",
+  "Pretty Noose",
+  "Jesus Christ Pose",
+]
+
+links = [
+  { to = "alice-in-chains", type = "similar", proximity = 5, note = "Heavy, metallic Seattle grunge from the same era." },
+  { to = "nirvana", type = "scene", proximity = 4, note = "Leading band of the Seattle grunge scene." },
+  { to = "mudhoney", type = "scene", proximity = 4, note = "Sub Pop labelmates who helped found grunge." },
+  { to = "melvins", type = "influence", proximity = 4, note = "Their slow, sludgy heaviness shaped early Soundgarden." },
+  { to = "black-sabbath", type = "influence", proximity = 4, note = "Down-tuned Sabbath riffing runs through their sound." },
+  { to = "screaming-trees", type = "scene", proximity = 3, note = "Psychedelic-tinged grunge from the Pacific Northwest." },
+  { to = "led-zeppelin", type = "influence", proximity = 3, note = "Wailing vocals and heavy blues riffs." },
+]
