@@ -5,4 +5,23 @@ spotify = "0qG2Tf6fJaCuWKGz1IitKa"
 begin = "1995"
 origin = "Paris"
 
-tags = ["fr", "90s"]
+tags = ["folk", "americana", "blues", "indie-folk", "fr", "90s"]
+
+tops = [
+  "Jimmy",
+  "Private Lily",
+  "Lovelinesse",
+  "Animals Can't Laugh",
+  "Ginger Joe",
+  "Fire Day",
+  "Isabella",
+  "Long Live The (D) Evil",
+  "Enjoy The Silence",
+]
+
+links = [
+  { to = "mama-rosin", type = "similar", proximity = 4, note = "Swiss cajun and old-time band; the two bands made a joint EP." },
+  { to = "gillian-welch", type = "similar", proximity = 3, note = "Stripped-down, old-time Americana built on traditional ballads." },
+  { to = "tom-waits", type = "influence", proximity = 3, note = "Theatrical, ramshackle blues and folk storytelling." },
+  { to = "woody-guthrie", type = "influence", proximity = 3, note = "Source of the dust-bowl folk repertoire they covered, such as Pretty Boy Floyd." },
+]
