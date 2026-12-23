@@ -1,0 +1,207 @@
+format = 1
+
+[[release]]
+mbid = "e690f255-5379-4891-80eb-677e04c8b0c5"
+title = "The Ghetto"
+type = "single"
+date = "1969-10-29"
+tracks = [
+  { n = 1, title = "The Ghetto - Part 1", mbid = "9b4f9ea2-16b5-4457-a432-729205d05ba3" },
+  { n = 2, title = "The Ghetto - Part 2", mbid = "ad9a3039-3b02-41dc-85d7-b6aa744216d2" },
+]
+
+[[release]]
+mbid = "726cc401-7ef8-32bc-b482-fe8030d5283f"
+title = "Everything Is Everything"
+type = "album"
+date = "1970-07-01"
+spotify = "7k89fD1BB2xQCibsPtSYyh"
+tracks = [
+  { n = 1, title = "Voices Inside (Everything Is Everything)", mbid = "d0bd0796-4323-4cc9-943c-bc09289adafe" },
+  { n = 2, title = "Je Vous Aime (I Love You)", mbid = "a2e71a60-7e31-479e-868c-37e41d414ff2" },
+  { n = 3, title = "I Believe to My Soul", mbid = "9bb0b8dc-2dc6-4826-b66a-59ec81a75d10" },
+  { n = 4, title = "Misty", mbid = "138350d6-fc6a-40f4-9bd6-d262f4c8390d" },
+  { n = 5, title = "Sugar Lee", mbid = "ba75dc33-d787-4138-b5cc-06309dfaf39b" },
+  { n = 6, title = "Tryin' Times", mbid = "9dad8306-2d63-4614-84a1-12fdd899d429" },
+  { n = 7, title = "Thank You Master (For My Soul)", mbid = "e726b410-3dd5-444e-a6e9-cc6d3060e026" },
+  { n = 8, title = "The Ghetto", mbid = "853687a7-1b5d-4dd3-a05d-43f775840d86" },
+  { n = 9, title = "To Be Young, Gifted and Black", mbid = "d79ec20e-dbee-4e37-9281-017a6e2bd599" },
+]
+
+[[release]]
+mbid = "65ce208b-1cbc-361f-9056-809107bc3866"
+title = "This Christmas / Be There"
+type = "single"
+date = "1970-12-09"
+tracks = [
+  { n = 1, title = "This Christmas", mbid = "8dd19231-ff63-4cb1-8b76-1e1354c420f5" },
+  { n = 2, title = "Be There", mbid = "48f72ee6-82de-4357-936f-6dad0751d53e" },
+]
+
+[[release]]
+mbid = "c6085b1a-4fe8-3b80-91bf-aedd6e75ce87"
+title = "Donny Hathaway"
+type = "album"
+date = "1971"
+spotify = "4yzozr59813IAXnxhWUl7i"
+tracks = [
+  { n = 1, title = "Giving Up", mbid = "2d3b6463-cb37-4110-a621-e9417e5ebc03" },
+  { n = 2, title = "A Song for You", mbid = "333d90a8-96fb-4120-8bce-3b95828b4595" },
+  { n = 3, title = "Little Girl", mbid = "b83aed05-75f7-4d5d-906c-95eeb29eba6d" },
+  { n = 4, title = "He Ain't Heavy, He's My Brother", mbid = "a32752c7-b669-425c-b6fd-c33cf650bea7" },
+  { n = 5, title = "Magnificent Sanctuary Band", mbid = "65280e7a-a720-4df4-8bdc-f4362481eda8" },
+  { n = 6, title = "She Is My Lady", mbid = "294fa081-8733-4cfd-8917-62bf5cd3a95f" },
+  { n = 7, title = "I Believe in Music", mbid = "5c070c72-98c7-487a-b541-bacb9af29269" },
+  { n = 8, title = "Take a Love Song", mbid = "bf36336c-1c8c-4909-8321-c8a3dc5db213" },
+  { n = 9, title = "Put Your Hand in the Hand", mbid = "87834989-efdb-4b81-9dd9-27af9e09d821" },
+]
+
+[[release]]
+mbid = "181d0499-35a9-4b3b-82a9-5f8680c5af3c"
+title = "Come Back Charleston Blue"
+type = "album"
+date = "1972"
+tracks = [
+  { n = 1, title = "Main Theme", mbid = "7631e2c3-daeb-4937-8494-17b0758d5f69" },
+  { n = 2, title = "Basie", mbid = "033acc7a-0644-4024-9a4e-0dcca76cddc4" },
+  { n = 3, title = "String Segue", mbid = "126ff004-1b40-41ba-8cfc-b52547192b01" },
+  { n = 4, title = "Vegetable Wagon", mbid = "670dcd11-6e77-46ff-b72e-ab776a37f02d" },
+  { n = 5, title = "Harlem Dawn", mbid = "c3f8fe64-b01a-49ce-a256-7ec040acfa8e" },
+  { n = 6, title = "Scratchy Record", mbid = "7d71b11a-24de-4367-8c54-6fc26238b9e1" },
+  { n = 7, title = "Explosion", mbid = "44eee250-9cf7-4e37-be98-0207ec2ae065" },
+  { n = 8, title = "Hearse to the Graveyard", mbid = "c5acadb9-12ce-4fbc-8084-56d8156744e0" },
+  { n = 9, title = "Switch 'Charleston Blue'", mbid = "5f869fd1-dd08-4f5b-8116-7301b2d898c8" },
+  { n = 10, title = "Come Back Basie", mbid = "294e444a-5344-428a-b292-61875c5c42e7" },
+  { n = 11, title = "Detective's Goof", mbid = "25bc446d-d3a6-4dda-a8eb-6033eeac4f1b" },
+  { n = 12, title = "Gravedigger Jones & Coffin Ed's Funeral", mbid = "4e4bf92a-3183-4064-8ea0-a997a9899720" },
+  { n = 13, title = "String Segue", mbid = "1afd2eab-f428-4c4d-8bed-345698b5b284" },
+  { n = 14, title = "Little Ghetto Boy", mbid = "994f91fb-36bd-4261-aa70-e12c900cdd0e" },
+  { n = 15, title = "Hail to the Queen", mbid = "2c29746b-330d-4302-8d27-37a419209f8f" },
+  { n = 16, title = "Drag Queen Chase", mbid = "5c845995-5e70-4190-86d2-6e05945f3f6f" },
+  { n = 17, title = "Bossa Nova", mbid = "e75fc504-dac0-4eb5-8cd3-9273fcd482ca" },
+  { n = 18, title = "Tim's High", mbid = "7c614b31-f482-45da-8320-24e27589fd72" },
+  { n = 19, title = "Furniture Truck", mbid = "53630bed-ad05-4817-be0e-fac465228f89" },
+  { n = 20, title = "Liberation", mbid = "56dfff18-d16a-4746-a7e6-3ef87ccae749" },
+  { n = 21, title = "Come Back Charleston Blue", mbid = "aec2b096-f077-4de7-8040-c68dcaf59586" },
+  { n = 22, title = "Little Ghetto Boy (alternate mix Without Strings)", mbid = "e97e035b-4755-4bdf-b081-88640cea5b32" },
+  { n = 23, title = "Little Ghetto Boy (live at the Bitter End NYC 1971)", mbid = "5da54e3d-32e5-4d9c-a706-8a74ab9b7949" },
+]
+
+[[release]]
+mbid = "753a8c84-cc7e-35ce-a967-eb70c5a5146e"
+title = "Roberta Flack & Donny Hathaway"
+type = "album"
+date = "1972-05-06"
+tracks = [
+  { n = 1, title = "I (Who Have Nothing)", mbid = "b91a7741-3de1-47d7-ba38-5f0c6bafc49d" },
+  { n = 2, title = "You've Got a Friend", mbid = "c2ec8ee5-c7d2-417e-8ff6-8571abfe5e58" },
+  { n = 3, title = "Baby I Love You", mbid = "1f033bc7-5cd8-4705-9737-98b04f3220f4" },
+  { n = 4, title = "Be Real Black for Me", mbid = "167f4abf-2bfb-4b0f-853e-fe48de3ee8ca" },
+  { n = 5, title = "You've Lost That Loving Feeling", mbid = "e595e38e-a67a-4104-b0b7-7902ea8c5c3d" },
+  { n = 6, title = "For All We Know", mbid = "6d10f787-ba2d-46ad-b811-5a2998b1f40b" },
+  { n = 7, title = "Where Is the Love", mbid = "4be2d15e-2d7a-4af0-81d1-d05224d79df9" },
+  { n = 8, title = "When Love Has Grown", mbid = "d135598d-7cef-443f-946e-1cf1e41a5683" },
+  { n = 9, title = "Come Ye Disconsolate", mbid = "c217cf41-d676-4efc-846d-ffe04a4f53f4" },
+  { n = 10, title = "Mood", mbid = "b8b71bc5-1417-4d3c-9889-cb224a251836" },
+]
+
+[[release]]
+mbid = "39fa342a-9df4-37fc-8cbd-8f88a8b89eec"
+title = "Extension of a Man"
+type = "album"
+date = "1973-06-18"
+tracks = [
+  { n = 1, title = "I Love the Lord; He Heard Me Cry, Parts I & II", mbid = "281fd419-60b0-4c43-af65-eb1acaed6dfc" },
+  { n = 2, title = "Someday We'll All Be Free", mbid = "59aa5744-3512-4f31-878b-3e518319dffe" },
+  { n = 3, title = "Flying Easy", mbid = "b6ba29bd-3f72-46ab-a6f2-17338a364b50" },
+  { n = 4, title = "Valdez in the Country", mbid = "e5f1738d-761f-4103-9d09-c323cef5056c" },
+  { n = 5, title = "I Love You More Than You'll Ever Know", mbid = "976ad165-a1db-4e03-acc4-d8acf2c2f7c0" },
+  { n = 6, title = "Come Little Children", mbid = "42fa94a7-f46b-4a58-9053-afa25128f06d" },
+  { n = 7, title = "Love, Love, Love", mbid = "a64fd9e1-6547-4ab0-bf06-3add957c83b8" },
+  { n = 8, title = "The Slums", mbid = "8afbab48-5e02-4638-8d9c-0cdd8960418d" },
+  { n = 9, title = "Magdalena", mbid = "56b48158-6048-43c6-bc49-056655fdbd9f" },
+  { n = 10, title = "I Know It's You", mbid = "6e631b93-ab57-4f10-8492-2b541e24610e" },
+]
+
+[[release]]
+mbid = "c770977e-75be-3829-ae50-16137150deb2"
+title = "Back Together Again"
+type = "single"
+date = "1979"
+tracks = [
+  { n = 1, title = "Back Together Again", mbid = "45035880-20a4-44b2-864c-64420dc4ad30" },
+  { n = 2, title = "God Don't Like Ugly", mbid = "f187f25c-cb68-4269-aa3f-d2fb89e3fc7a" },
+]
+
+[[release]]
+mbid = "9819d7fe-08c1-3edb-a1ac-83f3d9ed93e3"
+title = "Roberta Flack featuring Donny Hathaway"
+type = "album"
+date = "1979"
+tracks = [
+  { n = 1, title = "Only Heaven Can Wait (for Love)", mbid = "98953d35-3cf3-41e9-89a6-18c5488c80ef" },
+  { n = 2, title = "God Don’t Like Ugly", mbid = "610637ef-f2bc-4d48-a765-6e3a42a43db7" },
+  { n = 3, title = "You Are My Heaven", mbid = "09c60f5a-d0b0-4746-b58b-1f858c9e7d20" },
+  { n = 4, title = "Disguises", mbid = "337d7977-d538-4736-a867-e049f539b4b7" },
+  { n = 5, title = "Don’t Make Me Wait Too Long", mbid = "fb9e4c76-002f-451a-b8fd-c5f8db15937b" },
+  { n = 6, title = "Back Together Again", mbid = "3067242c-0241-475d-94fd-ede7179e38fb" },
+  { n = 7, title = "Stay With Me", mbid = "eaf42a47-c804-42b3-b590-c238a1bcf6a7" },
+]
+
+[[release]]
+mbid = "0a0f0fed-c332-4f79-92d9-1e1a4e7c23b8"
+title = "The Closer I Get To You"
+type = "single"
+date = "1997"
+tracks = [
+  { n = 1, title = "The Closer I Get to You", mbid = "8b0db721-a7b5-46cf-a23b-c6f245754af6" },
+  { n = 2, title = "Love is the Healing", mbid = "cbae7ace-308f-40ad-b9ac-66af8c7e9eca" },
+]
+
+[[release]]
+mbid = "1561fc13-9837-416e-a3c3-d1df085248f4"
+title = "This Christmas"
+type = "single"
+date = "2019-11-29"
+spotify = "3bBMugmgG1UUMP8ez5V5Xj"
+tracks = [
+  { n = 1, title = "This Christmas", mbid = "241d9412-a658-4fb2-bccc-84afc306837c" },
+]
+
+[[release]]
+mbid = "3bae3295-2a3a-4537-bc6c-ae59afaf32e1"
+title = "All you have to do is call and I’ll be there"
+type = "ep"
+date = "2024-02-14"
+tracks = [
+  { n = 1, title = "You’ve Got a Friend", mbid = "6336445d-b33a-4feb-b119-6a8ece67b0ba" },
+  { n = 2, title = "Where Is the Love", mbid = "edee2210-faa8-4517-b9b8-9c9090d1cf36" },
+  { n = 3, title = "Killing Me Softly with His Song", mbid = "398afac7-a7f8-4ea9-b120-7ee46bb420e1" },
+  { n = 4, title = "A Song for You", mbid = "399d2894-eaf6-4000-9b0f-b29ffd042509" },
+  { n = 5, title = "For All We Know", mbid = "62a2d99e-8228-4877-ada0-6334cad6669b" },
+]
+
+[[release]]
+mbid = "65593916-a06d-404e-94c8-268f83d60f55"
+title = "A Song for You"
+type = "single"
+tracks = [
+  { n = 1, title = "A Song for You", mbid = "d37f8550-9a9b-4861-bffa-a8261f12199a" },
+]
+
+[[release]]
+mbid = "3f986176-498e-495f-8d43-423d4ea0171a"
+title = "Flashback With Donny Hathaway"
+type = "album"
+tracks = [
+  { n = 1, title = "Voices Inside (Everything Is Everything)", mbid = "f5337ca9-05c3-4d9c-89ab-a851d13413e4" },
+  { n = 2, title = "The Ghetto", mbid = "2d7ec437-2ef6-4658-b9b8-3ff451414edb" },
+  { n = 3, title = "To Be Young, Gifted and Black", mbid = "57d50b7b-01a7-4930-8053-cb8b7ba0a223" },
+  { n = 4, title = "Little Ghetto Boy", mbid = "066ef3ff-78a2-4452-85ed-76b9dfced1be" },
+  { n = 5, title = "A Song for You", mbid = "ea73da71-b597-4acd-a303-addba46d28e0" },
+  { n = 6, title = "Giving Up", mbid = "f3f8f7a3-8bef-4c88-ad9a-8649e6671729" },
+  { n = 7, title = "I Love You More Than You’ll Ever Know", mbid = "d939a708-b0bb-45de-8096-b4ddca4e5d6e" },
+  { n = 8, title = "Love, Love, Love", mbid = "b0693472-7b00-4c8c-a868-d0399b9def87" },
+  { n = 9, title = "Someday We’ll All Be Free", mbid = "cb9c28d7-c341-4fe6-a8f0-428f3ee0eb46" },
+  { n = 10, title = "You Were Meant for Me", mbid = "94743ba7-983c-4a8f-b79c-bc07de8ff25a" },
+]

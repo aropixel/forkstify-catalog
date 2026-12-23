@@ -1,0 +1,199 @@
+format = 1
+
+[[release]]
+mbid = "957b1a15-bbcc-462b-b6b0-7bc60a84eb54"
+title = "The Ghostless Takes"
+type = "album"
+date = "2005"
+tracks = [
+  { n = 1, title = "Jimmy", mbid = "5977676a-266a-49a5-9d3f-b9717658494a" },
+  { n = 2, title = "Lovelinesse", mbid = "bf67c2f2-c3a3-488b-98a0-f30640485c2e" },
+  { n = 3, title = "Fire Day", mbid = "e8b98e4f-146f-44fd-b5a0-4a1c74f50dfc" },
+  { n = 4, title = "Private Lily", mbid = "785e1c84-c2fe-4110-8390-ca1d724ff222" },
+  { n = 5, title = "Hanoi Blue", mbid = "9033a17e-30d3-40dc-ae01-3b7675dc820f" },
+  { n = 6, title = "Animals Can't Laugh", mbid = "86424bce-f985-4bf4-96fe-8aae6f14ed0f" },
+  { n = 7, title = "The Crimson Singer", mbid = "404008bf-dad6-4f12-8aac-4565a899eb33" },
+  { n = 8, title = "Untitled", mbid = "628fa396-a929-4595-9238-4a26ddb6bf7e" },
+]
+
+[[release]]
+mbid = "ce0aed93-f367-3b07-81aa-55ea06785da3"
+title = "Gee Whiz but This Is a Lonesome Town"
+type = "album"
+date = "2007-08-10"
+tracks = [
+  { n = 1, title = "Jimmy", mbid = "984df1b8-1799-4ee4-aaf1-a919784e9d76" },
+  { n = 2, title = "Oshkosh Bend", mbid = "dd91a34e-39b1-48d7-81ee-c7c5c81b799f" },
+  { n = 3, title = "Private Lily", mbid = "6031d88e-a3aa-46d4-a1d1-99f01783aeb7" },
+  { n = 4, title = "Motel", mbid = "e624bb8c-2f34-46cc-a24e-6112e34144aa" },
+  { n = 5, title = "Animals Can’t Laugh", mbid = "533aa983-cc49-46fc-9f32-45238b082f39" },
+  { n = 6, title = "(…)", mbid = "4008a80c-424a-452e-a747-e18d93894b01" },
+  { n = 7, title = "Cottonflower", mbid = "7de6b141-c924-47b6-99d7-5db6cb73d745" },
+  { n = 8, title = "Whiteman’s Ballad", mbid = "287a6b34-4516-4039-8e7f-fdfc21973991" },
+  { n = 9, title = "Tagono-Ura", mbid = "41b762a7-b6cf-410e-8305-2a573d3407ce" },
+  { n = 10, title = "Fireday", mbid = "87ad22ba-b0a0-4dc7-aa3b-30c6e8f2cabe" },
+  { n = 11, title = "Lovelinesse", mbid = "4d9ed6d2-221a-4a2b-98b9-57cabaca014c" },
+  { n = 12, title = "Jaywalker (Song for Beryl)", mbid = "be441e87-bb0d-4426-b1ae-40333955ebf6" },
+  { n = 13, title = "Enjoy The Silence", mbid = "6b83ff65-f457-468c-84a8-eadff2705983" },
+  { n = 14, title = "Bacon", mbid = "daaeb694-2b1a-43c5-9d64-7436f005098f" },
+]
+
+[[release]]
+mbid = "955a0175-30cf-4e2a-8f92-44e20a1f0e99"
+title = "Jimmy"
+type = "single"
+date = "2008"
+tracks = [
+  { n = 1, title = "Jimmy", mbid = "984df1b8-1799-4ee4-aaf1-a919784e9d76" },
+  { n = 2, title = "Enjoy the silence", mbid = "6b83ff65-f457-468c-84a8-eadff2705983" },
+]
+
+[[release]]
+mbid = "c9d566c7-9595-4853-8dd5-9ad8f82fae41"
+title = "The Lost Scenes of Puss'N'Boots"
+type = "album"
+date = "2009-03-24"
+tracks = [
+  { n = 1, title = "La Habanera", mbid = "5967704a-0779-4f28-a9e2-21c7c995fda3" },
+  { n = 2, title = "An Der schönen Blauen Donau", mbid = "1545b052-b340-4b24-a644-851d360f6235" },
+  { n = 3, title = "Greensleeves", mbid = "0376d2bc-db25-482a-b44a-a46578d37439" },
+  { n = 4, title = "The Chamberlain's Theme", mbid = "766753bf-42e6-4b0e-868a-5023698c3009" },
+  { n = 5, title = "I Feel Pretty", mbid = "84ca458d-64bd-4bab-a57e-9ebc9b4dfd02" },
+  { n = 6, title = "Noi Siamo Zingarelle", mbid = "3e0dae8d-44b4-4347-9025-f61123ee7053" },
+  { n = 7, title = "Il Coro Degli Schiavi", mbid = "ca2ac6bb-d028-47cd-a416-904008bccdcb" },
+  { n = 8, title = "Innavoig Nod", mbid = "3a9da376-67a9-4b3e-8678-646d793de0aa" },
+  { n = 9, title = "A Yiddishe Mame", mbid = "e3cfaeed-f52c-400f-bf74-7895c49f0428" },
+  { n = 10, title = "Noi Siamo Zingarelle II", mbid = "49470a2d-416c-4bc9-83f3-dca91e5766e7" },
+  { n = 11, title = "On The Beautiful Blue Danube", mbid = "eb8da8d0-54ec-460a-ab01-4db0fb26826d" },
+  { n = 12, title = "That's Love For You", mbid = "69a08eae-ffe7-4949-af40-7def5b8bf9a3" },
+  { n = 13, title = "Walkürenritt", mbid = "3a58728a-7def-49d2-82c4-d7fc143f4e5a" },
+]
+
+[[release]]
+mbid = "264e4cf3-7951-4c23-bc4d-74405a800f5f"
+title = "The Missing Room"
+type = "album"
+date = "2011-04-25"
+tracks = [
+  { n = 1, title = "I Will Do", mbid = "afc21094-fe22-41af-8672-709b07647616" },
+  { n = 2, title = "Isabella", mbid = "2068e615-62b0-48fc-bf86-5ee162f38686" },
+  { n = 3, title = "Clementine", mbid = "5bbb510d-bef6-42e0-9331-a05f78390418" },
+  { n = 4, title = "Where Is the Light", mbid = "8b693633-1fa5-49b2-a9c4-4521f4258914" },
+  { n = 5, title = "Beasty Jane", mbid = "c7b6a7ae-72a0-4b74-b6ef-a213cebbdcb2" },
+  { n = 6, title = "Serial Fields", mbid = "f9505e06-0653-449e-82ca-f2c385ba08c0" },
+  { n = 7, title = "How Many Tides (After Sean Sellers)", mbid = "495bfdb2-2628-4f35-a5a7-31270084c02a" },
+  { n = 8, title = "[ ]", mbid = "4fa1fb3d-9a4b-40bb-9db9-64ed5d262408" },
+  { n = 9, title = "Decaf", mbid = "ff9fc038-d3d8-4890-a1f2-3770bc5d9d47" },
+  { n = 10, title = "Julie Gold's Candy Cane Tale", mbid = "8b5e3c19-d82c-47e4-9a2f-9cac09be58b1" },
+  { n = 11, title = "Mah-Jong", mbid = "e7077930-599d-4013-8e89-8b9bfba55483" },
+  { n = 12, title = "The Dark Line in the Middle of Hope", mbid = "f1f5a11a-41c9-4a4a-87e3-4b101cad8147" },
+  { n = 13, title = "Roboto Hoshii", mbid = "5c466a89-50e3-4058-a2b0-71a72a0d437e" },
+]
+
+[[release]]
+mbid = "4f96ecdf-0ecc-4b47-9afe-19f38d58050d"
+title = "Moriarty Meets Mama Rosin"
+type = "ep"
+date = "2013-07-01"
+tracks = [
+  { n = 1, title = "Every Night", mbid = "249725d9-db6d-425e-8078-1d2ca5fbb799" },
+  { n = 2, title = "Calypso triste", mbid = "fd5c1c72-39de-4456-b617-84b443c94396" },
+  { n = 3, title = "Ginger Joe", mbid = "47f937fc-3f7d-484b-934c-b0252cf40370" },
+  { n = 4, title = "Sept jours en mer", mbid = "65482536-2de1-4778-8a21-7001c5de0884" },
+  { n = 5, title = "Matin pas en mai", mbid = "731f6a2b-a630-4768-a928-51a7df0d6d67" },
+]
+
+[[release]]
+mbid = "bf147cc2-d111-47d0-8f82-a5712b933989"
+title = "Fugitives"
+type = "album"
+date = "2013-09-16"
+tracks = [
+  { disc = 1, n = 1, title = "Candyman", mbid = "2d39977c-bc43-412b-b46e-4ee2780af98a" },
+  { disc = 1, n = 2, title = "Buffalo Skinners", mbid = "7e85d3a2-0e69-4c99-896c-737c2ec25016" },
+  { disc = 1, n = 3, title = "Matty Groves", mbid = "79b8fec2-cf87-4dde-bceb-1f4ce72af377" },
+  { disc = 1, n = 4, title = "Matin pas en mai", mbid = "1a6dcc17-45cc-4ef9-83b8-d75e4fd37c26" },
+  { disc = 1, n = 5, title = "Ramblin' Man", mbid = "63529633-93d7-4ebd-8894-ebd77e219fcb" },
+  { disc = 1, n = 6, title = "Little Sadie", mbid = "96851155-0dea-4fb0-ae80-050485e2d325" },
+  { disc = 1, n = 7, title = "Pretty Boy Floyd", mbid = "d12e850d-76f5-4c50-ae5b-48daad5176aa" },
+  { disc = 1, n = 8, title = "Moonshiner", mbid = "48358832-ddbe-423c-9335-3b991c26c91f" },
+  { disc = 2, n = 1, title = "Down in the Willow Garden", mbid = "7f86aeeb-3cdf-4296-8545-11a721cfc3b7" },
+  { disc = 2, n = 2, title = "Belle", mbid = "acba365c-1ce1-40a7-9d06-e706c4cd7248" },
+  { disc = 2, n = 3, title = "The Dying Crapshooter Blues", mbid = "49e55d64-297e-4e65-a325-00cd81fb9779" },
+  { disc = 2, n = 4, title = "Saint James Infirmary", mbid = "2ce08647-60f7-45c7-bc68-44a867e808a2" },
+  { disc = 2, n = 5, title = "Oklahoma Hils", mbid = "98361e47-b96f-473e-888d-c71b3091adee" },
+  { disc = 2, n = 6, title = "Fair and Tender Ladies", mbid = "5cdfbded-39dd-49da-9c62-8fb09b77f0ed" },
+  { disc = 2, n = 7, title = "Belle (Mumbai)", mbid = "ca7f3ae8-2e62-4bb8-98d6-299c674a8ee2" },
+]
+
+[[release]]
+mbid = "48b5eb2e-d073-4788-ac66-b9910f3d2e43"
+title = "Epitaph"
+type = "album"
+date = "2015-04-10"
+tracks = [
+  { disc = 1, n = 1, title = "When I Ride", mbid = "5d66c9c9-d22e-47e1-8d8b-7a20ba3b637e" },
+  { disc = 1, n = 2, title = "Reverse (Anger)", mbid = "0f027d95-07e8-4d20-8542-f94771bbbdf7" },
+  { disc = 1, n = 3, title = "History of Violence", mbid = "b609370d-bf11-4ea0-987b-0667fdad75c5" },
+  { disc = 1, n = 4, title = "Long Live The (D) Evil", mbid = "1ffcdfd8-4991-421f-bb59-0a8a1c811318" },
+  { disc = 1, n = 5, title = "Milena", mbid = "adb38381-a582-4c78-9116-6f2d70a526ce" },
+  { disc = 1, n = 6, title = "Diamonds Never Die", mbid = "fd2be64a-d575-45d2-9eb0-a092d66e9f2f" },
+  { disc = 1, n = 7, title = "Ginger Joe", mbid = "4bb2ec48-32e6-4c24-b3b4-0209fea7f0df" },
+  { disc = 2, n = 1, title = "Ginger Joe", mbid = "4bb2ec48-32e6-4c24-b3b4-0209fea7f0df" },
+  { disc = 2, n = 2, title = "May Be a Little Lie", mbid = "ff5d5c06-de9d-45a4-905e-120766abbb7c" },
+  { disc = 2, n = 3, title = "Across From My Window", mbid = "38234e7f-cf6e-470e-9517-9a7507867e85" },
+  { disc = 2, n = 4, title = "G.I. Jesus", mbid = "5a778134-e164-4aee-b718-97380181627e" },
+  { disc = 2, n = 5, title = "Back in Town", mbid = "aea9e75c-8799-4167-b186-bdee1e9d027b" },
+  { disc = 2, n = 6, title = "Fire Fire", mbid = "eb42b925-e974-4bba-960f-caf6b35cba75" },
+  { disc = 2, n = 7, title = "Long Is the Night", mbid = "8aac6f58-c506-4cf0-b269-eec84705f0eb" },
+  { disc = 3, n = 1, title = "When I Ride", mbid = "5d66c9c9-d22e-47e1-8d8b-7a20ba3b637e" },
+  { disc = 3, n = 2, title = "Reverse (Anger)", mbid = "0f027d95-07e8-4d20-8542-f94771bbbdf7" },
+  { disc = 3, n = 3, title = "History of Violence", mbid = "b609370d-bf11-4ea0-987b-0667fdad75c5" },
+  { disc = 3, n = 4, title = "Long Live the (D)evil", mbid = "1ffcdfd8-4991-421f-bb59-0a8a1c811318" },
+  { disc = 3, n = 5, title = "Milena", mbid = "adb38381-a582-4c78-9116-6f2d70a526ce" },
+  { disc = 3, n = 6, title = "Diamonds Never Die", mbid = "fd2be64a-d575-45d2-9eb0-a092d66e9f2f" },
+  { disc = 3, n = 7, title = "Ginger Joe", mbid = "4bb2ec48-32e6-4c24-b3b4-0209fea7f0df" },
+  { disc = 3, n = 8, title = "Maybe a Little Lie", mbid = "ff5d5c06-de9d-45a4-905e-120766abbb7c" },
+  { disc = 3, n = 9, title = "Across From My Windows", mbid = "38234e7f-cf6e-470e-9517-9a7507867e85" },
+  { disc = 3, n = 10, title = "G.I. Jesus", mbid = "5a778134-e164-4aee-b718-97380181627e" },
+  { disc = 3, n = 11, title = "Back in Town", mbid = "aea9e75c-8799-4167-b186-bdee1e9d027b" },
+  { disc = 3, n = 12, title = "Fire Fire", mbid = "eb42b925-e974-4bba-960f-caf6b35cba75" },
+  { disc = 3, n = 13, title = "Long Is the Night", mbid = "8aac6f58-c506-4cf0-b269-eec84705f0eb" },
+]
+
+[[release]]
+mbid = "306e1618-34dc-4954-9011-cf2023861094"
+title = "Epiphany"
+type = "album"
+date = "2016-11-01"
+tracks = [
+  { n = 1, title = "Pine Trees", mbid = "77473171-7aa7-4717-87a8-47b985c28bce" },
+  { n = 2, title = "Laurent's Burning Blues", mbid = "c7f84d72-6f93-4cc6-8ee4-c6a63e4c4da8" },
+  { n = 3, title = "Electric Soda", mbid = "b331b6b1-8a12-4265-802c-d51e9d0ad8b6" },
+  { n = 4, title = "I Am Dead", mbid = "5d0467c4-7676-4a3e-90c9-c2e759de5fae" },
+  { n = 5, title = "The Married Woman Blues", mbid = "8af125e0-3381-4e21-b078-2d01e93dcbaa" },
+  { n = 6, title = "AC", mbid = "0f9b231e-9c33-4042-9264-888d32a23de4" },
+  { n = 7, title = "Gin Trap", mbid = "a7855105-e154-447e-9aed-0621379803ae" },
+  { n = 8, title = "Birth of Isabella", mbid = "3e48c134-77a4-4030-b49b-e2d7f057074d" },
+  { n = 9, title = "Throw It Out The Window", mbid = "02777c52-d61b-4273-9aaa-359866dadb07" },
+  { n = 10, title = "Bandit Girl", mbid = "cd7b0ba3-e2b8-42f2-a431-74e7b6a3a451" },
+  { n = 11, title = "Gary Charley Frozen In Ice", mbid = "9908c41b-c013-4d42-ad35-911dd7cfb158" },
+  { n = 12, title = "Swallow You", mbid = "b15cc6d6-6556-4cc4-b839-045a2ee0df96" },
+  { n = 13, title = "Snowmen's Way", mbid = "847e18b4-2199-4e51-b2cc-3bfc408e63fd" },
+  { n = 14, title = "Sleepy Blood", mbid = "d1aca6ad-9975-4843-b180-4eebc92c1eea" },
+  { n = 15, title = "Across From My Windows (Klein Leberau version)", mbid = "716d1045-e836-4850-b16e-65a8974a3851" },
+  { n = 16, title = "Sometime May Come (When I Ride first version)", mbid = "7a91a3b9-68de-4321-a8a8-b136da5d0ed9" },
+  { n = 17, title = "Stones Falling Out Of His Pockets (A to Z sessions)", mbid = "7452d650-e041-49ce-8d9a-20bf907888af" },
+  { n = 18, title = "Ten Of Diamonds (912 sessions)", mbid = "cada06de-8649-4b15-9e76-a12e1bc49e0b" },
+  { n = 19, title = "The Boat (Fierce Dream Sessions)", mbid = "8f71ed8c-729d-480f-a857-6df0bc30f5ff" },
+  { n = 20, title = "Vater König (Charlie's Home sessions)", mbid = "7a4b6e3e-335b-4d96-8515-3a191eedd671" },
+  { n = 21, title = "Wayfaring Stranger (A to Z sessions)", mbid = "c6c70759-e1cd-4002-869e-b040f10b786c" },
+]
+
+[[release]]
+mbid = "48345bfa-07dc-4005-bd14-ddf1148d7853"
+title = "Jimmy"
+type = "single"
+tracks = [
+  { n = 1, title = "Jimmy ( Joachim Pastor & Romain Dalman remix)", mbid = "13128158-a91e-4a58-81ce-af4b3f46470d" },
+]

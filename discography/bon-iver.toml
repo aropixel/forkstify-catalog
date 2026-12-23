@@ -1,0 +1,509 @@
+format = 1
+
+[[release]]
+mbid = "187935b5-a0a4-3e6f-9684-48b67a5190a1"
+title = "For Emma, Forever Ago"
+type = "album"
+date = "2007-07-08"
+spotify = "4SxFsOO0h4Nz3lFJuysKq5"
+tracks = [
+  { n = 1, title = "Flume", mbid = "1080ccc2-23c0-47e1-8853-cb3c3cc7624e" },
+  { n = 2, title = "Lump Sum", mbid = "58d2aaf4-bd47-42da-a9fe-9476452634f7" },
+  { n = 3, title = "Skinny Love", mbid = "8a8ca6f4-2150-4b2b-935d-b66962de3b89" },
+  { n = 4, title = "The Wolves (Act I and II)", mbid = "ca11bdb5-c3df-4bbe-b6c2-f1acf81d5c2c" },
+  { n = 5, title = "Blindsided", mbid = "649a3ffb-9247-4fc3-828b-7b552424e05e" },
+  { n = 6, title = "Creature Fear", mbid = "f415141c-5db2-47b9-b84a-a14e28590abf" },
+  { n = 7, title = "Team", mbid = "8c9cd3c9-a1e8-4ae4-a422-7ccf74028558" },
+  { n = 8, title = "For Emma", mbid = "9292cc80-2875-4efa-b7f8-ec2e25525d15" },
+  { n = 9, title = "re: stacks", mbid = "2e5e2304-515f-4f19-bc00-b30fdb6b7f79" },
+]
+
+[[release]]
+mbid = "9e425f3d-119a-4511-8969-06adb9057ee6"
+title = "For Emma"
+type = "single"
+date = "2008-09-15"
+spotify = "0r6P10kXnGFKCVTzrNU0M8"
+tracks = [
+  { n = 1, title = "For Emma", mbid = "9292cc80-2875-4efa-b7f8-ec2e25525d15" },
+  { n = 2, title = "Wisconsin", mbid = "54e9526d-be31-4249-864a-ea6ac28742c3" },
+]
+
+[[release]]
+mbid = "8ff93c7e-99e3-3c02-8a21-f927dbda9530"
+title = "Blood Bank"
+type = "ep"
+date = "2009-01-20"
+spotify = "5MjC805qLtwgqXH1c0kpjK"
+tracks = [
+  { n = 1, title = "Blood Bank", mbid = "4d8995da-a1c1-48e8-a4af-70d265b9ba67" },
+  { n = 2, title = "Beach Baby", mbid = "7d748809-0178-49d4-b791-dc8f34bbc2bc" },
+  { n = 3, title = "Babys", mbid = "edd0bcc3-325b-4369-a8e8-c264c127a065" },
+  { n = 4, title = "Woods", mbid = "6a62aba7-94ea-405b-8d9e-59acbd9dcaa9" },
+]
+
+[[release]]
+mbid = "c630322d-6d3f-4d90-ace0-da646bfbf98a"
+title = "Come Talk to Me / Flume"
+type = "single"
+date = "2010-04-17"
+tracks = [
+  { n = 1, title = "Come Talk to Me", mbid = "6c1d1c7f-ead1-4a34-8d75-e7678041141a" },
+  { n = 2, title = "Flume", mbid = "0e6e691b-f536-4c83-94bf-d343f9a35d07" },
+]
+
+[[release]]
+mbid = "decefff8-4623-476e-bd07-1cd864ef13e2"
+title = "Monster"
+type = "single"
+date = "2010-08-27"
+tracks = [
+  { n = 1, title = "Monster", mbid = "2beff74d-69fe-4e53-9a47-26f29b64c6d4" },
+]
+
+[[release]]
+mbid = "2cb36662-3560-4b90-a0a5-7924ac039490"
+title = "Bon Iver, Bon Iver"
+type = "album"
+date = "2011-06-20"
+spotify = "2LpfNj3vB5rOXfaawLcOBg"
+tracks = [
+  { n = 1, title = "Perth", mbid = "84e50f81-4cd5-4586-ba7b-dc8ee4a97e43" },
+  { n = 2, title = "Minnesota, WI", mbid = "d8c90a11-8ed7-4b66-a0b2-21e99fe4536e" },
+  { n = 3, title = "Holocene", mbid = "c218b538-538d-4d71-9f6d-d063f5c57188" },
+  { n = 4, title = "Towers", mbid = "dd86c6c0-aefb-4cd1-a4d7-3843d5efc902" },
+  { n = 5, title = "Michicant", mbid = "d54609fe-4ecd-46db-8b40-23a89ca1c689" },
+  { n = 6, title = "Hinnom, TX", mbid = "5458d853-4231-4539-93f1-eb557e6d1e8e" },
+  { n = 7, title = "Wash.", mbid = "8612df62-c231-48bc-b907-e5fe8120a13f" },
+  { n = 8, title = "Calgary", mbid = "bf769c18-b6b9-41e7-a4f2-ba80751b82f8" },
+  { n = 9, title = "Lisbon, OH", mbid = "d2252d1c-d9e3-47ea-b2cd-b4a59b32b684" },
+  { n = 10, title = "Beth/Rest", mbid = "529c9a89-f04d-40e8-a922-f035a6ab5a32" },
+]
+
+[[release]]
+mbid = "3d9a18fd-4d7c-49a2-8244-835c9ebc7061"
+title = "Calgary"
+type = "single"
+date = "2011-06-22"
+tracks = [
+  { n = 1, title = "Calgary", mbid = "270ac005-e92f-427b-9203-4a049a7b4d3a" },
+  { n = 2, title = "I Can't Make You Love Me / Nick of Time", mbid = "6a649714-3121-4bea-a4ee-5411ca7a8222" },
+]
+
+[[release]]
+mbid = "ded6096d-13cd-4548-9bf0-414b650103c3"
+title = "Fall Creek Boys Choir"
+type = "single"
+date = "2011-08-29"
+spotify = "5AE3L5D9l2FpLc9ZJxOe8K"
+tracks = [
+  { n = 1, title = "Fall Creek Boys Choir", mbid = "16c11711-5693-4c8d-84e3-e2b844e65a42" },
+]
+
+[[release]]
+mbid = "8e1f0c96-aca7-47a4-81e9-74c431752910"
+title = "Holocene"
+type = "single"
+date = "2011-09-05"
+tracks = [
+  { n = 1, title = "Holocene", mbid = "c218b538-538d-4d71-9f6d-d063f5c57188" },
+  { n = 2, title = "Come Talk to Me", mbid = "6c1d1c7f-ead1-4a34-8d75-e7678041141a" },
+]
+
+[[release]]
+mbid = "7af42034-6149-4e8a-bd2d-093c75842b2d"
+title = "Towers"
+type = "single"
+date = "2012-01-23"
+spotify = "3fX29eGfAuwI1VDlvqIusr"
+tracks = [
+  { n = 1, title = "Towers", mbid = "dd86c6c0-aefb-4cd1-a4d7-3843d5efc902" },
+  { n = 2, title = "Bruised Orange (Chain of Sorrow)", mbid = "0adb9188-be23-4be2-bc6a-f55ab7664019" },
+]
+
+[[release]]
+mbid = "f96eb7e7-e3c4-4ac0-b50a-8cb2d2e47e28"
+title = "Beth/Rest"
+type = "single"
+date = "2012-08-16"
+tracks = [
+  { n = 1, title = "Beth/Rest", mbid = "529c9a89-f04d-40e8-a922-f035a6ab5a32" },
+  { n = 2, title = "Beth/Rest (Rare Book Room)", mbid = "536dff60-07b9-442a-9746-8569b8259976" },
+]
+
+[[release]]
+mbid = "4f4c0939-a27d-469c-b8fc-5d5718c32d64"
+title = "Stems Project"
+type = "album"
+date = "2012-10-02"
+spotify = "7uWt8lkGoXdApD6VsrUzgf"
+tracks = [
+  { n = 1, title = "Perth (Teen Daze remix)", mbid = "c8d0013d-808f-4003-ae3a-ff5ec42e90c7" },
+  { n = 2, title = "Minnesota, WI (Daydreamer remix)", mbid = "4b87df2a-cbe8-4ff0-993d-303736cd1c1a" },
+  { n = 3, title = "Holocene (Kyson remix)", mbid = "d3ac124d-898c-4a0c-851a-de89856961d0" },
+  { n = 4, title = "Towers (Stop the Car remix)", mbid = "a951d196-c153-4338-8fd2-f504cba9869e" },
+  { n = 5, title = "Michicant (Labstract remix)", mbid = "bd9dc6e6-3a6a-4f1d-bb7f-673bdafc4d5f" },
+  { n = 6, title = "Hinnom, TX (Ed Tullett remix)", mbid = "4db1e1f3-d4fd-4ca3-881a-e47da875908a" },
+  { n = 7, title = "Wash. (St. South remix)", mbid = "ef401e52-d871-4cc8-aead-a0eebcd710e0" },
+  { n = 8, title = "Calgary (Geography remix)", mbid = "d4961b84-c775-43e1-9a75-57f137e049a5" },
+  { n = 9, title = "Lisbon, OH (Jowls’ Tolkis remix)", mbid = "0443fe35-c66e-4cc5-a3ba-393165bf8f17" },
+  { n = 10, title = "Beth/Rest (Work Drugs remix)", mbid = "7fa915d3-3636-4089-9edd-88c16f277732" },
+  { n = 11, title = "Minnesota, WI (S. Carey remix)", mbid = "906e5d1d-25a4-4294-9f88-1407910c6d1a" },
+  { n = 12, title = "Hinnom, TX (Alpha Consumer remix)", mbid = "310ed4e6-c18c-43d1-885a-94f64545f91d" },
+  { n = 13, title = "Wash. (Dan Huiting & Adam Rucinski remix)", mbid = "16591ca2-abd4-430a-b37c-0344443d14c9" },
+  { n = 14, title = "Hinnom, TX (Reggie Pace remix)", mbid = "afa5413d-d292-40eb-bda5-a24de952dfa3" },
+  { n = 15, title = "Calgary (Matt McCaughan remix)", mbid = "ac176f68-6aac-4277-adf0-9bb67671b962" },
+  { n = 16, title = "Holocene (Dosh remix)", mbid = "7244dbd4-aedc-43c8-9dd5-eff47520cbc1" },
+]
+
+[[release]]
+mbid = "4eeb24f3-afdf-4217-a443-4e5150243a9d"
+title = "Friends"
+type = "single"
+date = "2016-07-01"
+spotify = "1QEKxyMgkgvKAG7RjX40MK"
+tracks = [
+  { n = 1, title = "Friends", mbid = "f4693547-de57-473e-8419-cc8ec220eab5" },
+]
+
+[[release]]
+mbid = "563202b8-700c-4f29-9980-00d9569d6785"
+title = "22/10"
+type = "single"
+date = "2016-08-12"
+spotify = "1hz6PP58vVLFpbfufj5c2z"
+tracks = [
+  { n = 1, title = "22 (OVER S∞∞N) (Bob Moose extended cab version)", mbid = "627f0258-cb4c-43bb-8659-3fa56cf8ed12" },
+  { n = 2, title = "10 d E A T h b R E a s T ⚄ ⚄ (extended version)", mbid = "c1714243-1b4d-4763-ba18-eff01254ca09" },
+]
+
+[[release]]
+mbid = "d5ccbb55-7c17-483a-8859-5dab404f15b9"
+title = "33 “GOD”"
+type = "single"
+date = "2016-08-29"
+tracks = [
+  { n = 1, title = "33 “GOD”", mbid = "ab804a7e-b245-4e53-81f1-492a89636cb7" },
+]
+
+[[release]]
+mbid = "f0e8f425-a941-48df-b5d7-2ceeaaf77c71"
+title = "22, a Million"
+type = "album"
+date = "2016-09-30"
+spotify = "1PgfRdl3lPyACfUGH4pquG"
+tracks = [
+  { n = 1, title = "22 (OVER S∞∞N)", mbid = "6379075a-414a-4dfd-9fab-6f8e06e32530" },
+  { n = 2, title = "10 d E A T h b R E a s T ⚄ ⚄", mbid = "bfa8e2c0-1842-4854-a5fd-de92cdb2411b" },
+  { n = 3, title = "715 - CR∑∑KS", mbid = "04d4f028-004d-4955-8ea9-09977d565008" },
+  { n = 4, title = "33 “GOD”", mbid = "ab804a7e-b245-4e53-81f1-492a89636cb7" },
+  { n = 5, title = "29 #Strafford APTS", mbid = "3705d30d-4d59-4651-9cce-2ab75c3f19ee" },
+  { n = 6, title = "666 ʇ", mbid = "d8538f10-e51c-45e9-88ec-7cc4905dbc29" },
+  { n = 7, title = "21 M◊◊N WATER", mbid = "407eec4a-c444-4d2c-adde-611e39d7ab92" },
+  { n = 8, title = "8 (circle)", mbid = "4db1ca79-cf28-4dcc-b4be-aa3ea8c71408" },
+  { n = 9, title = "____45_____", mbid = "76a00641-692e-44e8-b4a5-84eb172d1eaf" },
+  { n = 10, title = "00000 Million", mbid = "a75df4ec-9229-4f8f-9d3e-ad471407bea7" },
+]
+
+[[release]]
+mbid = "91d53a2d-fafa-4d16-b823-2c5144a2cd3c"
+title = "Hey, Ma"
+type = "single"
+date = "2019-06-03"
+spotify = "3uvIbuVDxN1FmzhQtZHgYL"
+tracks = [
+  { n = 1, title = "Hey, Ma", mbid = "4fcd4c1a-b553-4473-b70e-aa4771f36bb6" },
+]
+
+[[release]]
+mbid = "fd20852b-3308-4f32-844b-7aa7b4837606"
+title = "U (Man Like)"
+type = "single"
+date = "2019-06-03"
+spotify = "5BL62NsioBa5fpdLFu9nDt"
+tracks = [
+  { n = 1, title = "U (Man Like)", mbid = "740c8a73-046d-4dcb-9858-0179a7772b81" },
+]
+
+[[release]]
+mbid = "9a3f79f0-2c5d-4907-b548-5064f8bde7e1"
+title = "Faith"
+type = "single"
+date = "2019-07-11"
+spotify = "6udb0IhmEdSQvWwjfnh6UA"
+tracks = [
+  { n = 1, title = "Faith", mbid = "67706157-b833-4309-8094-244be519eb26" },
+]
+
+[[release]]
+mbid = "512dd529-89fb-4d02-b01c-2f188508427f"
+title = "Jelmore"
+type = "single"
+date = "2019-07-11"
+spotify = "5pZQ4Ytc9aR8om36guIgX7"
+tracks = [
+  { n = 1, title = "Jelmore", mbid = "d6c04657-f396-4d4d-aba7-44a1379503c5" },
+]
+
+[[release]]
+mbid = "a92e7c27-0669-42c8-a479-d21cf902a466"
+title = "Holyfields,"
+type = "single"
+date = "2019-08-08"
+spotify = "1oztJvqexlJyJtTUdkH2wH"
+tracks = [
+  { n = 1, title = "Holyfields,", mbid = "482571dc-aa21-40cf-bd8a-7def31edb55e" },
+]
+
+[[release]]
+mbid = "73e7597a-da0c-40b7-9cdc-44deb7cf4362"
+title = "Marion"
+type = "single"
+date = "2019-08-08"
+spotify = "1hYANxqSqTLYjaeHdD2TfC"
+tracks = [
+  { n = 1, title = "Marion", mbid = "af83299b-aaab-479c-86d8-28872866b045" },
+]
+
+[[release]]
+mbid = "0b85c354-be4e-4401-b64b-c24f50b09835"
+title = "Naeem"
+type = "single"
+date = "2019-08-08"
+spotify = "6GXEPutCTzXosjcz2hOvWy"
+tracks = [
+  { n = 1, title = "Naeem", mbid = "153157df-d2d6-4dd0-8a8c-de84e9463bda" },
+]
+
+[[release]]
+mbid = "9ea147c2-5dcd-4760-adc2-93f749ab5f7a"
+title = "We"
+type = "single"
+date = "2019-08-08"
+spotify = "0c3Jxsi5WxIco9sBidSZLz"
+tracks = [
+  { n = 1, title = "We", mbid = "7bd0bbaa-524d-44bb-a681-38ed4e28b46e" },
+]
+
+[[release]]
+mbid = "c21f8ab8-2264-40e4-beb2-097ae8b2614a"
+title = "iMi"
+type = "single"
+date = "2019-08-08"
+spotify = "3bPUex8ZN4NWUqsJPGO57f"
+tracks = [
+  { n = 1, title = "iMi", mbid = "4f133e91-713a-495e-b2b9-c5a0281ed752" },
+]
+
+[[release]]
+mbid = "e53d381a-3b37-4154-9a6e-7d343b3e182e"
+title = "i,i"
+type = "album"
+date = "2019-08-09"
+spotify = "54DU59anGQsdrFP7utpshG"
+tracks = [
+  { n = 1, title = "Yi", mbid = "6b13b434-b0df-4fb2-a9b1-5c59ce858c9b" },
+  { n = 2, title = "iMi", mbid = "4f133e91-713a-495e-b2b9-c5a0281ed752" },
+  { n = 3, title = "We", mbid = "7bd0bbaa-524d-44bb-a681-38ed4e28b46e" },
+  { n = 4, title = "Holyfields,", mbid = "482571dc-aa21-40cf-bd8a-7def31edb55e" },
+  { n = 5, title = "Hey, Ma", mbid = "4fcd4c1a-b553-4473-b70e-aa4771f36bb6" },
+  { n = 6, title = "U (Man Like)", mbid = "740c8a73-046d-4dcb-9858-0179a7772b81" },
+  { n = 7, title = "Naeem", mbid = "153157df-d2d6-4dd0-8a8c-de84e9463bda" },
+  { n = 8, title = "Jelmore", mbid = "d6c04657-f396-4d4d-aba7-44a1379503c5" },
+  { n = 9, title = "Faith", mbid = "67706157-b833-4309-8094-244be519eb26" },
+  { n = 10, title = "Marion", mbid = "af83299b-aaab-479c-86d8-28872866b045" },
+  { n = 11, title = "Salem", mbid = "19a399b4-b518-477a-b68d-671f4098d768" },
+  { n = 12, title = "Sh’Diah", mbid = "13652293-aec5-4de7-a16e-3f051ce66052" },
+  { n = 13, title = "RABi", mbid = "7b536956-81c2-4bd2-bf8b-e1a6b72cb358" },
+]
+
+[[release]]
+mbid = "de82059b-aeb0-4c8c-9b25-886d94d2bd89"
+title = "Take Me to the Light"
+type = "single"
+date = "2019-08-30"
+spotify = "4R76HCDw5ydbrktjkFC3B0"
+tracks = [
+  { n = 1, title = "Take Me to the Light", mbid = "42bb78be-4507-451e-a583-ccca8282e832" },
+]
+
+[[release]]
+mbid = "9cc629fc-5f97-4406-a6b5-b3e31f8bb16f"
+title = "PDLIF"
+type = "single"
+date = "2020-04-17"
+spotify = "3jCYZ7RhgLinLls6o0hBQN"
+tracks = [
+  { n = 1, title = "PDLIF", mbid = "25ab9f91-2c54-43aa-a914-73ee7b0387f6" },
+]
+
+[[release]]
+mbid = "cdcb42d2-d939-4b18-b088-600ab46a1161"
+title = "AUATC"
+type = "single"
+date = "2020-08-05"
+tracks = [
+  { n = 1, title = "AUATC", mbid = "128cec5d-fc89-4f68-a7ec-591dd5437ed5" },
+]
+
+[[release]]
+mbid = "7793acb9-4379-4612-9212-de69ebe95c54"
+title = "Jeanie"
+type = "single"
+date = "2020-09-29"
+spotify = "5jWHspWCxRbx19wglIUYkd"
+tracks = [
+  { n = 1, title = "Jeanie", mbid = "53ecff84-42b0-49d2-a035-add59e74b8d3" },
+]
+
+[[release]]
+mbid = "e879f598-f5b5-4293-ba0e-59e0f1f61bce"
+title = "So Unimportant"
+type = "single"
+date = "2022-03-16"
+spotify = "59yUecNF0BinJypi9HTQTq"
+tracks = [
+  { n = 1, title = "So Unimportant", mbid = "d8790360-6909-4a24-969e-e7034482708d" },
+]
+
+[[release]]
+mbid = "1c582b41-0b46-4e8b-bcfd-967414874fd0"
+title = "Weird Goodbyes"
+type = "single"
+date = "2022-08-22"
+spotify = "2HQGXK9797uB6Ir8yd7Das"
+tracks = [
+  { n = 1, title = "Weird Goodbyes", mbid = "9d1f6297-2788-49c2-a845-b59c378f63ed" },
+]
+
+[[release]]
+mbid = "bf74a982-3df3-4941-95c6-7ddf7d4aa2c3"
+title = "Heart of Gold"
+type = "single"
+date = "2023-06-02"
+spotify = "2dwZS75dB000xVnvUDBHYH"
+tracks = [
+  { n = 1, title = "Heart of Gold", mbid = "0b585578-1cb4-41eb-89b1-bb6cb03db31d" },
+]
+
+[[release]]
+mbid = "afc6ae89-e4f0-433b-a2dc-0ed150854e3a"
+title = "S P E Y S I D E"
+type = "single"
+date = "2024-09-20"
+spotify = "5VFsihsTprFnqRHyrNxMPs"
+tracks = [
+  { n = 1, title = "S P E Y S I D E", mbid = "e1053873-4c04-413b-8d3e-dc409db896be" },
+]
+
+[[release]]
+mbid = "f3ae2ecf-f9d2-4b59-a8cc-a3eefde84b89"
+title = "SABLE,"
+type = "ep"
+date = "2024-10-18"
+tracks = [
+  { n = 1, title = "...", mbid = "229045ca-05ae-4262-aa0d-455e13d2866f" },
+  { n = 2, title = "THINGS BEHIND THINGS BEHIND THINGS", mbid = "d33f832f-babf-4d13-9b17-8146b49a0c2b" },
+  { n = 3, title = "S P E Y S I D E", mbid = "e1053873-4c04-413b-8d3e-dc409db896be" },
+  { n = 4, title = "AWARDS SEASON", mbid = "a64b2da5-a774-4ec7-9716-45d598cddff9" },
+]
+
+[[release]]
+mbid = "c0d1e5cc-7a1a-4c31-819b-b5c026abc7e6"
+title = "Everything Is Peaceful Love"
+type = "single"
+date = "2025-02-14"
+spotify = "0TISqdrgN6Cvsg7rdDaUJs"
+tracks = [
+  { n = 1, title = "Everything Is Peaceful Love", mbid = "60a24f36-d33d-41c3-87bc-58305182f0eb" },
+  { n = 2, title = "...", mbid = "229045ca-05ae-4262-aa0d-455e13d2866f" },
+  { n = 3, title = "THINGS BEHIND THINGS BEHIND THINGS", mbid = "d33f832f-babf-4d13-9b17-8146b49a0c2b" },
+  { n = 4, title = "S P E Y S I D E", mbid = "e1053873-4c04-413b-8d3e-dc409db896be" },
+  { n = 5, title = "AWARDS SEASON", mbid = "a64b2da5-a774-4ec7-9716-45d598cddff9" },
+]
+
+[[release]]
+mbid = "3ef9110d-87a7-4a65-b051-b64e9dec9be7"
+title = "If Only I Could Wait b/w Walk Home"
+type = "single"
+date = "2025-03-14"
+spotify = "4rP5iSFeZtZBhbyJqqLAVh"
+tracks = [
+  { n = 1, title = "If Only I Could Wait", mbid = "26a773a5-e5ad-4d6c-ba4f-99bf1e37cdd2" },
+  { n = 2, title = "Walk Home", mbid = "e7fd6cc1-5e57-45fd-9df0-3edec50a1a05" },
+  { n = 3, title = "Everything Is Peaceful Love", mbid = "60a24f36-d33d-41c3-87bc-58305182f0eb" },
+  { n = 4, title = "...", mbid = "229045ca-05ae-4262-aa0d-455e13d2866f" },
+  { n = 5, title = "THINGS BEHIND THINGS BEHIND THINGS", mbid = "d33f832f-babf-4d13-9b17-8146b49a0c2b" },
+  { n = 6, title = "S P E Y S I D E", mbid = "e1053873-4c04-413b-8d3e-dc409db896be" },
+  { n = 7, title = "AWARDS SEASON", mbid = "a64b2da5-a774-4ec7-9716-45d598cddff9" },
+]
+
+[[release]]
+mbid = "4843294e-a8ab-4a39-864b-36faa09a2dd8"
+title = "SABLE, fABLE"
+type = "album"
+date = "2025-04-11"
+spotify = "3L3UjpXtom6T0Plt1j6l1T"
+tracks = [
+  { disc = 1, n = 1, title = "...", mbid = "229045ca-05ae-4262-aa0d-455e13d2866f" },
+  { disc = 1, n = 2, title = "THINGS BEHIND THINGS BEHIND THINGS", mbid = "d33f832f-babf-4d13-9b17-8146b49a0c2b" },
+  { disc = 1, n = 3, title = "S P E Y S I D E", mbid = "e1053873-4c04-413b-8d3e-dc409db896be" },
+  { disc = 1, n = 4, title = "AWARDS SEASON", mbid = "a64b2da5-a774-4ec7-9716-45d598cddff9" },
+  { disc = 2, n = 1, title = "Short Story", mbid = "0d50757e-0cf0-43e0-bcc5-a7b0413531ed" },
+  { disc = 2, n = 2, title = "Everything Is Peaceful Love", mbid = "60a24f36-d33d-41c3-87bc-58305182f0eb" },
+  { disc = 2, n = 3, title = "Walk Home", mbid = "e7fd6cc1-5e57-45fd-9df0-3edec50a1a05" },
+  { disc = 2, n = 4, title = "Day One", mbid = "bd446ca2-3fcf-4cd6-a64f-f851a70b3584" },
+  { disc = 2, n = 5, title = "From", mbid = "2e9f9e01-61c7-43eb-9806-8de5900bd970" },
+  { disc = 2, n = 6, title = "I'll Be There", mbid = "d5a4331b-edf9-43a8-bc78-7e006d254733" },
+  { disc = 2, n = 7, title = "If Only I Could Wait", mbid = "26a773a5-e5ad-4d6c-ba4f-99bf1e37cdd2" },
+  { disc = 2, n = 8, title = "There’s a Rhythmn", mbid = "ec0b1110-9ed3-4c32-b7b2-d9c2c3002631" },
+  { disc = 2, n = 9, title = "Au Revoir", mbid = "9e48870b-91ca-4ddd-8071-7cb9402a9341" },
+]
+
+[[release]]
+mbid = "2811027f-cea4-4149-a8b5-7466ae94a8f2"
+title = "Moon"
+type = "single"
+date = "2025-09-23"
+tracks = [
+  { n = 1, title = "Moon", mbid = "da7d9a97-8132-43f5-a73f-c4db38b212fa" },
+]
+
+[[release]]
+mbid = "5526d66b-da33-4142-a353-ccb6b6f9ed89"
+title = "I Want You Gone"
+type = "single"
+date = "2025-09-26"
+tracks = [
+  { n = 1, title = "I Want You Gone", mbid = "ade9e821-21a6-432c-a430-1d0c8b1d089f" },
+]
+
+[[release]]
+mbid = "495cb1d1-ec4a-4b15-9e35-f7c09fb7f81a"
+title = "Tie you down"
+type = "single"
+date = "2025-10-10"
+spotify = "1I791510xrKrTghdNBHfgm"
+tracks = [
+  { n = 1, title = "Tie you down", mbid = "fd8185cd-3911-41d2-b537-08a6ff9b2e8a" },
+]
+
+[[release]]
+mbid = "5270e446-ad88-48d3-b0bb-80236a84b1e4"
+title = "Sold Out"
+type = "single"
+date = "2025-12-22"
+tracks = [
+  { n = 1, title = "Sold Out", mbid = "47ec7c09-f937-42e0-b26d-a7a844f9caf7" },
+]
+
+[[release]]
+mbid = "3eb6c2bd-eca8-4b56-8dcc-05c551a35222"
+title = "Flood / Glow"
+type = "single"
+date = "2026-02-03"
+spotify = "157nXaMjEIEJYdZ4eysE7J"
+tracks = [
+  { n = 1, title = "Flood", mbid = "21ee61c0-cb71-4dd7-8fbc-8db0224b19d9" },
+  { n = 2, title = "Glow", mbid = "574c5a45-53be-4fa3-b886-9f0c7e74086d" },
+]

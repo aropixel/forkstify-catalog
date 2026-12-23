@@ -1,0 +1,66 @@
+format = 1
+
+[[release]]
+mbid = "ba53dcbd-9328-3cf7-bc72-179b4512867e"
+title = "Layla and Other Assorted Love Songs"
+type = "album"
+date = "1970-11"
+spotify = "5iIWnMgvSM8uEBwXKsPcXM"
+tracks = [
+  { disc = 1, n = 1, title = "I Looked Away", mbid = "e9aea3cf-0b24-4f6d-89f1-990446b0b739" },
+  { disc = 1, n = 2, title = "Bell Bottom Blues", mbid = "c0ccb9e4-7627-4683-89d5-3d89a117e3e6" },
+  { disc = 1, n = 3, title = "Keep On Growing", mbid = "e2c38e99-d36b-41fa-8cad-58bd850032ab" },
+  { disc = 1, n = 4, title = "Nobody Knows You When You’re Down and Out", mbid = "2d455358-1eec-4061-b5a2-6aa85d8e7038" },
+  { disc = 1, n = 5, title = "I Am Yours", mbid = "768451a3-2935-4810-b0ae-e1affae9cb08" },
+  { disc = 1, n = 6, title = "Anyday", mbid = "be15de56-87e9-442b-8328-0139a415f71e" },
+  { disc = 1, n = 7, title = "Key to the Highway", mbid = "ff30248d-de5a-46aa-b092-d9b3742833c0" },
+  { disc = 2, n = 1, title = "Tell the Truth", mbid = "e3e7a7dd-f959-4a10-8474-8e6a48e13dec" },
+  { disc = 2, n = 2, title = "Why Does Love Got to Be So Sad?", mbid = "3757e1ca-a8f7-4e9d-bcc6-18f019052f2f" },
+  { disc = 2, n = 3, title = "Have You Ever Loved a Woman", mbid = "7806caba-0757-4d54-9277-7c4780a2ecfc" },
+  { disc = 2, n = 4, title = "Little Wing", mbid = "936ff3dd-034f-42c6-8c16-4528d93136bd" },
+  { disc = 2, n = 5, title = "It’s Too Late", mbid = "2b75ad4c-a20c-4151-8f45-a7dfc23aa7d6" },
+  { disc = 2, n = 6, title = "Layla", mbid = "44c3ead8-c238-4d1b-be18-c48fe828135b" },
+  { disc = 2, n = 7, title = "Thorn Tree in the Garden", mbid = "2588a33e-f8d0-4000-9539-cc2cd4b7cfe6" },
+]
+
+[[release]]
+mbid = "67c7aea2-ae11-4adc-a592-7366d74f9687"
+title = "Layla / Bell Bottom Blues"
+type = "single"
+date = "1971"
+tracks = [
+  { n = 1, title = "Layla", mbid = "0607c274-2e8c-478e-8ce5-529e45cc4588" },
+  { n = 2, title = "Bell Bottom Blues", mbid = "b99b0078-b9c7-4207-9ba6-0020863a8bb0" },
+]
+
+[[release]]
+mbid = "ae1edb99-51c2-46c3-b7b3-1b240a53aaaa"
+title = "Why Does Love Got to Be So Sad"
+type = "single"
+date = "1973-03"
+tracks = [
+  { n = 1, title = "Why Does Love Got to Be So Sad", mbid = "945bc306-37fe-4202-96a7-cd64d5f26dbc" },
+  { n = 2, title = "Presence of the Lord", mbid = "a59d29cf-02af-41d9-9809-e74328cc0139" },
+]
+
+[[release]]
+mbid = "f03010ee-0517-4aca-8e1f-3e4b846ecf65"
+title = "Wonderful Tonight / Layla"
+type = "single"
+date = "1988"
+tracks = [
+  { n = 1, title = "Wonderful Tonight", mbid = "0ad55b53-db63-4acf-b285-ca1e98b9d22a" },
+  { n = 2, title = "Layla (full version)", mbid = "eab30823-dabe-45f4-8d19-2013729af679" },
+  { n = 3, title = "I Shot the Sheriff", mbid = "1a838100-d5b6-4bfa-b616-5e6b8bffa979" },
+  { n = 4, title = "Wonderful Tonight (live version)", mbid = "041a7ed1-510e-4691-9ee6-e72fc352546b" },
+]
+
+[[release]]
+mbid = "7ee24a22-9a4c-46f4-8157-b022572f4db6"
+title = "Got to Get Better in a Little While / Layla"
+type = "single"
+date = "2011-04-16"
+tracks = [
+  { n = 1, title = "Got to Get Better in a Little While", mbid = "f12e8688-f6ab-40fa-9e50-b9948a6e761d" },
+  { n = 2, title = "Layla", mbid = "44c3ead8-c238-4d1b-be18-c48fe828135b" },
+]

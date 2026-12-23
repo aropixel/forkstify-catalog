@@ -1,0 +1,450 @@
+format = 1
+
+[[release]]
+mbid = "47e62190-67b6-3d37-951c-43eb14894b3e"
+title = "Kraftwerk"
+type = "album"
+date = "1970-07"
+tracks = [
+  { n = 1, title = "Ruckzuck", mbid = "8e88b7ce-07ea-42b5-9c8d-b5054d50f915" },
+  { n = 2, title = "Stratovarius", mbid = "6a273cee-59c0-462b-9f39-7a904d3607ee" },
+  { n = 3, title = "Megaherz", mbid = "74d66ef0-6480-42a5-8da7-2693749ae2cc" },
+  { n = 4, title = "Vom Himmel hoch", mbid = "e062a20d-1c5c-459d-8534-f0f62f7fe8e7" },
+]
+
+[[release]]
+mbid = "b44d78cc-41d7-3f84-b397-4b135a3f7d9d"
+title = "Kraftwerk 2"
+type = "album"
+date = "1972-01"
+tracks = [
+  { n = 1, title = "Klingklang", mbid = "7a8ab32b-c372-4f84-895a-27f2497dc418" },
+  { n = 2, title = "Atem", mbid = "362edf3c-b431-454e-909f-c09a584eb240" },
+  { n = 3, title = "Strom", mbid = "f30ca240-3eca-46c3-be53-b4ac026b3130" },
+  { n = 4, title = "Spule 4", mbid = "6b7b3d3c-1f40-4750-8e9a-962e2321dd89" },
+  { n = 5, title = "Wellenlänge", mbid = "0c8bf90d-4448-4c09-ae30-a49ab257201a" },
+  { n = 6, title = "Harmonika", mbid = "837cbf3e-a132-4efe-a60a-71ad3e7bad5d" },
+]
+
+[[release]]
+mbid = "6d2f3c22-7f2f-3076-9005-96c6540616f7"
+title = "Ralf & Florian"
+type = "album"
+date = "1973"
+tracks = [
+  { n = 1, title = "Elektrisches Roulette", mbid = "13be4a84-1f37-4b10-82d2-30175c2904ba" },
+  { n = 2, title = "Tongebirge", mbid = "2e462b9c-d70a-4e86-93fa-3988788882ff" },
+  { n = 3, title = "Kristallo", mbid = "870b5187-f199-454d-bfc6-d85a7177e2d8" },
+  { n = 4, title = "Heimatklänge", mbid = "1cb9a189-c618-436b-87ec-c9026ee2c306" },
+  { n = 5, title = "Tanzmusik", mbid = "365ae52f-77a6-44cf-999c-72ab017ff107" },
+  { n = 6, title = "Ananas Symphonie", mbid = "8be09ca2-fd5f-437e-bc92-03797ce34562" },
+]
+
+[[release]]
+mbid = "141acf3d-db39-343e-969d-d74c0c8f07fe"
+title = "Kohoutek-Kometenmelodie"
+type = "single"
+date = "1973-12"
+tracks = [
+  { n = 1, title = "Kohoutek - Kometenmelodie (Version 1)", mbid = "7279d63f-2de4-4dc2-b7e6-71e8a11129e4" },
+  { n = 2, title = "Kohoutek - Kometenmelodie (Version 2)", mbid = "b76fdc6e-91a7-44e0-bffc-1d0aa30ccbce" },
+]
+
+[[release]]
+mbid = "5bb58171-9e68-4da2-bdae-f6e5e8ae7524"
+title = "Autobahn"
+type = "single"
+date = "1974"
+spotify = "5orxiTjaRqcY5bUDpM7rEw"
+tracks = [
+  { n = 1, title = "Autobahn", mbid = "cd11de2c-8ec9-4aaf-b179-d332eee185be" },
+  { n = 2, title = "Morgenspaziergang", mbid = "91210053-5c1e-4f03-9424-10fadd864aca" },
+]
+
+[[release]]
+mbid = "633ca9a2-ef21-424d-985c-ceb26f1b6be1"
+title = "Kometenmelodie 2"
+type = "single"
+date = "1974"
+tracks = [
+  { n = 1, title = "Kometenmelodie 2", mbid = "8b24d1a2-80f6-4aba-88a0-63ff7c29f1dc" },
+  { n = 2, title = "Mitternacht", mbid = "8c73aaa6-8eb9-4ec7-9338-9c7953a27e24" },
+]
+
+[[release]]
+mbid = "f73729e8-4501-3088-aa20-44945296036e"
+title = "Autobahn"
+type = "album"
+date = "1974-11"
+spotify = "0DzC0tyowMi2O9QfkDRvfJ"
+tracks = [
+  { n = 1, title = "Autobahn", mbid = "1fcc329c-a3c1-486e-8345-565e7f261ab7" },
+  { n = 2, title = "Kometenmelodie 1", mbid = "80503080-270f-47c5-abe8-3bc8cdef5fc0" },
+  { n = 3, title = "Kometenmelodie 2", mbid = "03be4495-e0a7-4229-a7dd-288ec5191933" },
+  { n = 4, title = "Mitternacht", mbid = "8c73aaa6-8eb9-4ec7-9338-9c7953a27e24" },
+  { n = 5, title = "Morgenspaziergang", mbid = "91210053-5c1e-4f03-9424-10fadd864aca" },
+]
+
+[[release]]
+mbid = "3104a2a1-9642-392d-b846-54b754072edb"
+title = "Radioaktivität"
+type = "single"
+date = "1975"
+tracks = [
+  { n = 1, title = "Radioactivity", mbid = "2d4bb9ff-3cec-4b54-bc4c-e08c9d0e4551" },
+  { n = 2, title = "Antenna", mbid = "e753534f-a19c-43d2-9a41-18c223b6d4e6" },
+]
+
+[[release]]
+mbid = "104cc34f-b4f9-3fb1-b2a0-fce32b36ec1f"
+title = "Radio‐Aktivität"
+type = "album"
+date = "1975"
+spotify = "4nEgdO6tkE2v5LO3mpUEe9"
+tracks = [
+  { n = 1, title = "Geigerzähler", mbid = "0743da5b-d322-478f-a9be-e9a888934259" },
+  { n = 2, title = "Radioaktivität", mbid = "9953ae5d-a5a9-49ae-a0c1-03e0835c6e61" },
+  { n = 3, title = "Radioland", mbid = "6d907bd7-7e61-4199-b70c-5cb3cbd202fd" },
+  { n = 4, title = "Ätherwellen", mbid = "2c5c2945-fe93-46e6-879f-919c18554cb4" },
+  { n = 5, title = "Sendepause", mbid = "cb2e3306-7523-4be2-bab5-1d4818e5fbe7" },
+  { n = 6, title = "Nachrichten", mbid = "9ae505aa-ad88-403c-b260-590fa1c27b03" },
+  { n = 7, title = "Die Stimme der Energie", mbid = "d8cf5b4b-4681-4ff3-8139-d9dddb12bf76" },
+  { n = 8, title = "Antenne", mbid = "6a25f908-8eb1-43dc-9063-a4c40ab2f8eb" },
+  { n = 9, title = "Radio Sterne", mbid = "47f29a3f-e357-48a1-baa2-37842dbed7c3" },
+  { n = 10, title = "Uran", mbid = "a0c767d1-b4c9-4dc0-b8d8-ddc04518452a" },
+  { n = 11, title = "Transistor", mbid = "091d0143-ce2f-4f0a-a066-284857ccbf3b" },
+  { n = 12, title = "Ohm Sweet Ohm", mbid = "68b6e147-3e67-4179-bcae-aace878710c5" },
+]
+
+[[release]]
+mbid = "f7b596dc-7a34-3901-9184-4e5ac407bb46"
+title = "Showroom Dummies"
+type = "single"
+date = "1977"
+tracks = [
+  { n = 1, title = "Showroom Dummies (edited version)", mbid = "6e0ed02b-e86a-408c-b525-de4b590cf7a6" },
+  { n = 2, title = "Europe Endless (edited version)", mbid = "23938c74-3487-434b-87b3-fa954a1da720" },
+]
+
+[[release]]
+mbid = "33101a28-ae05-3a69-873c-684e336fe2df"
+title = "Trans Europa Express"
+type = "album"
+date = "1977"
+spotify = "0HHRIVjvBcnTepfeRVgS2f"
+tracks = [
+  { n = 1, title = "Europa Endlos", mbid = "86ec3eaa-272d-44a5-b6cd-4b7837fd0e2d" },
+  { n = 2, title = "Spiegelsaal", mbid = "e81427c2-e97e-4a10-9902-1e32bb59ad05" },
+  { n = 3, title = "Schaufensterpuppen", mbid = "80da959e-5a7e-40e9-8cee-4d3f55c828d7" },
+  { n = 4, title = "Trans Europa Express", mbid = "9a957b07-3843-4ddf-aa64-2ad5daa18fec" },
+  { n = 5, title = "Metall auf Metall", mbid = "da6fb79c-37c3-4d5d-8b49-906ba54348ac" },
+  { n = 6, title = "Abzug", mbid = "f3ef41db-ed8e-49aa-8f6b-757207ba8961" },
+  { n = 7, title = "Franz Schubert", mbid = "a51a0d50-f2ba-4073-a896-e109d8075e7a" },
+  { n = 8, title = "Endlos Endlos", mbid = "46bd2e60-b41b-40a7-98cb-f738da10d75b" },
+]
+
+[[release]]
+mbid = "6854b34f-024d-31f6-81dc-92b3aa832ec9"
+title = "Trans Europa Express"
+type = "single"
+date = "1977"
+tracks = [
+  { n = 1, title = "Trans Europa Express", mbid = "8da93d95-d8ca-423c-af84-609253af5875" },
+  { n = 2, title = "Franz Schubert", mbid = "55c2c582-f732-4265-9990-c5bbe9b14d93" },
+]
+
+[[release]]
+mbid = "5ee2c8fa-3b5f-3456-a421-7e2d4838186d"
+title = "Das Model"
+type = "single"
+date = "1978"
+tracks = [
+  { n = 1, title = "Das Model", mbid = "934c2b4b-8767-489c-a2b6-2d8e5daa853c" },
+  { n = 2, title = "Neonlicht", mbid = "6470d07f-cb1f-4aec-8444-aef92d9bb3ab" },
+  { n = 3, title = "Die Roboter", mbid = "520b57eb-2b49-49ff-94eb-528c6a4c07b6" },
+  { n = 4, title = "Trans Europa Express", mbid = "8da93d95-d8ca-423c-af84-609253af5875" },
+]
+
+[[release]]
+mbid = "d6407db3-6381-3b0a-bb86-c9133c389c39"
+title = "Die Roboter"
+type = "single"
+date = "1978"
+tracks = [
+  { n = 1, title = "Die Roboter", mbid = "520b57eb-2b49-49ff-94eb-528c6a4c07b6" },
+  { n = 2, title = "Spacelab", mbid = "82cc99f7-3215-4e83-8c17-0c9dbc449fea" },
+]
+
+[[release]]
+mbid = "d5656b16-5408-4190-bbab-bf12006aaed8"
+title = "Metropolis"
+type = "single"
+date = "1978"
+tracks = [
+  { n = 1, title = "Metropolis", mbid = "dc1e6442-7e13-495f-833d-5a6f5d2fcec2" },
+  { n = 2, title = "El Modelo", mbid = "e615f123-b8eb-40ae-a497-a4f4bbfda078" },
+]
+
+[[release]]
+mbid = "6e964900-d58e-4d73-aaf3-a48334cb378d"
+title = "Neon Lights"
+type = "single"
+date = "1978"
+tracks = [
+  { n = 1, title = "Neon Lights", mbid = "07e66e1c-c8d7-450c-b2ea-dddd7d9561ad" },
+  { n = 2, title = "Trans Europe Express", mbid = "3a755a1a-90ba-49df-a203-5729f5b89217" },
+  { n = 3, title = "The Model", mbid = "6b346faa-e8eb-4c4f-927f-37684bebe651" },
+]
+
+[[release]]
+mbid = "35d766b6-bf96-4047-9faa-0aaf6d4d4a36"
+title = "Spacelab"
+type = "single"
+date = "1978"
+tracks = [
+  { n = 1, title = "Spacelab", mbid = "356eb8a5-67bc-40d6-85f0-ae9e19971a11" },
+  { n = 2, title = "The Model", mbid = "6f78de43-5c10-4a81-8095-cb0e70e45ca6" },
+]
+
+[[release]]
+mbid = "d147e89b-90ca-35b6-9f7b-3e34b8edf63f"
+title = "Die Mensch·Maschine"
+type = "album"
+date = "1978-05"
+spotify = "3eyz60xEK5dGEeZF1JJSi9"
+tracks = [
+  { n = 1, title = "The Robots", mbid = "c3425799-284e-454a-a006-873c953f1cad" },
+  { n = 2, title = "Spacelab", mbid = "356eb8a5-67bc-40d6-85f0-ae9e19971a11" },
+  { n = 3, title = "Metropolis", mbid = "4cf9bf33-f088-466d-926b-a9a08477d3ae" },
+  { n = 4, title = "The Model", mbid = "6f78de43-5c10-4a81-8095-cb0e70e45ca6" },
+  { n = 5, title = "Neon Lights", mbid = "07e66e1c-c8d7-450c-b2ea-dddd7d9561ad" },
+  { n = 6, title = "The Man·Machine", mbid = "fc468954-6d42-468f-b6a5-9ba6aa4f1c49" },
+]
+
+[[release]]
+mbid = "2e58b620-cf80-3b07-a5bc-edabd69ba285"
+title = "Computerwelt"
+type = "album"
+date = "1981"
+spotify = "2ZYLme9VXn1Eo8JDtfN7Y9"
+tracks = [
+  { n = 1, title = "Computerwelt", mbid = "653360a0-8057-4a31-8933-0b34d8c4c47e" },
+  { n = 2, title = "Taschenrechner", mbid = "200c3469-0a0b-41b1-ba41-3610149429c1" },
+  { n = 3, title = "Nummern", mbid = "66f889c5-97b8-4033-b9aa-d4c6e19a0ad1" },
+  { n = 4, title = "Computerwelt 2", mbid = "ab853ea4-06b0-4370-b3cf-7adda6d9b921" },
+  { n = 5, title = "Computer Liebe", mbid = "a4177cbb-f44d-432f-9519-b039603536c0" },
+  { n = 6, title = "Heimcomputer", mbid = "73d47e4f-c351-48db-9376-9aba63bffddf" },
+  { n = 7, title = "It’s More Fun to Compute", mbid = "6d12f470-8e55-4e44-aa50-111e882420af" },
+]
+
+[[release]]
+mbid = "8a2bb862-5164-32d5-9b37-f9371f5a3056"
+title = "Computerwelt"
+type = "single"
+date = "1981"
+tracks = [
+  { n = 1, title = "Computerwelt (special mix)", mbid = "515154ed-1625-4821-81e2-933157434a98" },
+  { n = 2, title = "Nummern", mbid = "66f889c5-97b8-4033-b9aa-d4c6e19a0ad1" },
+  { n = 3, title = "Computerwelt 2", mbid = "ab853ea4-06b0-4370-b3cf-7adda6d9b921" },
+]
+
+[[release]]
+mbid = "afe5e012-5da1-48c8-94bd-5f5a3216d0b1"
+title = "Numbers / Computer Love"
+type = "single"
+date = "1981"
+tracks = [
+  { n = 1, title = "Numbers", mbid = "bef7999f-2ae9-4c6f-9511-dc4e5ddb9fbb" },
+  { n = 2, title = "Computer Love", mbid = "4045a1ce-5399-462c-9a1e-d7f2c00b1749" },
+]
+
+[[release]]
+mbid = "1286c979-74a7-4015-9139-b6a7741396d0"
+title = "Pocket Calculator"
+type = "single"
+date = "1981-05"
+tracks = [
+  { n = 1, title = "Pocket Calculator", mbid = "97fcd596-c5e2-4989-8b9c-6a9d55a2cd19" },
+  { n = 2, title = "Numbers", mbid = "a55a8eae-ff9a-405e-8d1e-180dadb7687e" },
+  { n = 3, title = "Dentaku (long version)", mbid = "e4ec74f1-ed6f-424e-8400-ca9d5cfd2987" },
+]
+
+[[release]]
+mbid = "2894918c-d4c5-485c-a82d-c3261e0ae583"
+title = "Computer Love / The Model"
+type = "single"
+date = "1981-06"
+tracks = [
+  { n = 1, title = "Computer Love", mbid = "4045a1ce-5399-462c-9a1e-d7f2c00b1749" },
+  { n = 2, title = "The Model", mbid = "6f78de43-5c10-4a81-8095-cb0e70e45ca6" },
+]
+
+[[release]]
+mbid = "decb77fa-c1b7-3441-9827-4b527441f38d"
+title = "Tour de France"
+type = "single"
+date = "1983"
+tracks = [
+  { n = 1, title = "Tour de France (François Kevorkian remix)", mbid = "70488240-bd61-46d1-a7e0-b6cf3d893c9a" },
+  { n = 2, title = "Tour de France", mbid = "bcfd1296-8864-43ad-99bc-c8a497adff1e" },
+]
+
+[[release]]
+mbid = "dfa794c3-60a7-3efd-a2d2-3300e4a1936a"
+title = "Musique Non Stop"
+type = "single"
+date = "1986-10"
+tracks = [
+  { n = 1, title = "Musique Non Stop (edit 1)", mbid = "0f3bded2-f389-4af8-8a6d-0f1d7e6b6657" },
+  { n = 2, title = "Musique Non Stop (edit 2)", mbid = "c357ae08-b94e-42de-b2cf-86d3c063ba56" },
+]
+
+[[release]]
+mbid = "2b04bde9-1bbc-3f6b-b67d-24ad473d8912"
+title = "Electric Cafe"
+type = "album"
+date = "1986-11-03"
+spotify = "0nAgRvbMJVG8g5iYk9v9pa"
+tracks = [
+  { n = 1, title = "Boing Boom Tschak", mbid = "8c0d5b11-5ee1-40e7-a39a-3bb90c59bfbe" },
+  { n = 2, title = "Techno Pop", mbid = "1b47fff0-c505-40d0-8110-1555a1c438dc" },
+  { n = 3, title = "Musique Non Stop", mbid = "e56899c5-d238-47f2-a967-a7be6716a3a0" },
+  { n = 4, title = "The Telephone Call", mbid = "b64e44b3-acac-4c9b-94a5-b69943dbedf3" },
+  { n = 5, title = "Sex Object", mbid = "0635415f-9b2d-4016-9f87-8860b577eb4b" },
+  { n = 6, title = "Electric Cafe", mbid = "18d6853d-c35a-4676-9b30-212cb0288c87" },
+]
+
+[[release]]
+mbid = "2b78f7c3-59ee-3a02-8d16-2ab0617d6aa4"
+title = "The Telephone Call"
+type = "single"
+date = "1987-02"
+tracks = [
+  { n = 1, title = "The Telephone Call (remix)", mbid = "814031c4-f006-4b9e-a9f7-4d21febf14bb" },
+  { n = 2, title = "House Phone", mbid = "487c8d46-3a6a-417b-807d-5caeff7ef562" },
+  { n = 3, title = "Der Telefon Anruf (German version)", mbid = "e473efdf-c016-459c-bdbd-1083fbad5b7c" },
+]
+
+[[release]]
+mbid = "d66e2a59-2c14-47df-87c5-203ebe744d8a"
+title = "Die Roboter"
+type = "single"
+date = "1991"
+tracks = [
+  { n = 1, title = "Robotnik (Kling Klang mix)", mbid = "8b42c05c-d32b-4a74-a97a-494f92664fc3" },
+  { n = 2, title = "Die Roboter (single edit)", mbid = "6ff5d3b3-95b5-4f8b-8a06-f32972531e46" },
+  { n = 3, title = "Robotronik (Kling Klang mix)", mbid = "e156f007-5fa7-4c90-a764-cb81cad5e451" },
+]
+
+[[release]]
+mbid = "7e5c9d66-887a-3af1-8385-13b517af6229"
+title = "The Mix"
+type = "album"
+date = "1991-06-10"
+spotify = "6MSQB6392VPzRUXzkG6Eso"
+tracks = [
+  { n = 1, title = "The Robots", mbid = "a5950b66-1554-416e-aadd-edb5d8abd20f" },
+  { n = 2, title = "Computer Love", mbid = "6cf9b429-c248-4fcb-bb74-2deb764ebad4" },
+  { n = 3, title = "Pocket Calculator", mbid = "bebb2471-68af-45ff-b0bc-59a04681f598" },
+  { n = 4, title = "Dentaku", mbid = "020983f8-323d-4740-875c-2841d94a79dc" },
+  { n = 5, title = "Autobahn", mbid = "d9b10fe2-44b6-45db-bb30-bbf5098ecb5a" },
+  { n = 6, title = "Radioactivity", mbid = "5a6feaf7-3e43-4bbe-b5be-ff42898e6f61" },
+  { n = 7, title = "Trans Europe Express", mbid = "1ebac446-e4d4-4a62-b83d-d65b0337b99a" },
+  { n = 8, title = "Abzug", mbid = "04ecf15d-c74f-45c7-81d6-ad8fa4e52ac2" },
+  { n = 9, title = "Metal on Metal", mbid = "054659c5-8ae7-4897-8818-52a8c0b6f022" },
+  { n = 10, title = "Home Computer", mbid = "648bd34b-56bb-448d-91f5-0d9ef92a4ce7" },
+  { n = 11, title = "Musik Non Stop", mbid = "07671eb1-c9c8-488e-87dc-b59af875c02a" },
+  { n = 12, title = "Numbers", mbid = "960b9617-7217-4914-94bd-3e8eb88a2f81" },
+]
+
+[[release]]
+mbid = "2e3210d5-d98a-4fae-a64b-06088ae1e71c"
+title = "Expo2000"
+type = "ep"
+date = "1999"
+tracks = [
+  { n = 1, title = "Expo2000 (Kling Klang mix 2000)", mbid = "ea67ec5a-e573-4354-95ad-f281f011db19" },
+  { n = 2, title = "Expo2000 (Kling Klang mix 2001)", mbid = "7b82c51b-94b4-4836-8b9d-ad40ed394072" },
+  { n = 3, title = "Expo2000 (Kling Klang mix 2002)", mbid = "fb843c1d-aa83-4933-be4c-887e03624a04" },
+  { n = 4, title = "Expo2000 (radio mix)", mbid = "2245d5d0-faa9-412d-8bc8-fdace6cbada2" },
+]
+
+[[release]]
+mbid = "955db964-872f-3975-8322-7e48d091a700"
+title = "Expo2000"
+type = "single"
+date = "1999-06"
+tracks = [
+  { n = 1, title = "Expo2000 (radio mix)", mbid = "cb9e5d62-9ca8-4582-bf9c-3976b3e1fd6a" },
+  { n = 2, title = "Expo2000 (Kling Klang mix 2000)", mbid = "ea67ec5a-e573-4354-95ad-f281f011db19" },
+  { n = 3, title = "Expo2000 (Kling Klang mix 2002)", mbid = "fb843c1d-aa83-4933-be4c-887e03624a04" },
+  { n = 4, title = "Expo2000 (Kling Klang mix 2001)", mbid = "7b82c51b-94b4-4836-8b9d-ad40ed394072" },
+]
+
+[[release]]
+mbid = "416f968b-8ddf-3470-b98c-ede67b797c6d"
+title = "Tour de France 2003"
+type = "single"
+date = "2003-07-04"
+spotify = "62LrLaYbRUxOVynTKhJvPX"
+tracks = [
+  { n = 1, title = "Tour de France 03 (version 1)", mbid = "2c149724-3469-406e-a3f6-395a2126a6dc" },
+  { n = 2, title = "Tour de France 03 (version 2)", mbid = "d40db710-2521-4456-a722-6f50163ecd20" },
+]
+
+[[release]]
+mbid = "e963cb1e-ec72-303d-9a3f-9fcb89188436"
+title = "Tour de France Soundtracks"
+type = "album"
+date = "2003-08-04"
+spotify = "6NYyISRJeOlJ1IldQtNvMw"
+tracks = [
+  { n = 1, title = "Prologue", mbid = "325789bf-e55a-4933-a627-c1d8f824fc64" },
+  { n = 2, title = "Tour de France (Etape 1)", mbid = "587f8b4e-42e0-43cc-bf70-07104ee5fc0d" },
+  { n = 3, title = "Tour de France (Etape 2)", mbid = "48ae6952-6335-4cad-975c-a0d8267e3084" },
+  { n = 4, title = "Tour de France (Etape 3)", mbid = "841256ae-a593-44a6-b086-450129a99fa7" },
+  { n = 5, title = "Chrono", mbid = "327542e4-1c7d-4eb2-b5cc-4bd2d8ab3b79" },
+  { n = 6, title = "Vitamin", mbid = "a4161260-95c2-4b78-bbed-ae26a2426293" },
+  { n = 7, title = "Aero Dynamik", mbid = "3231c18f-00ad-4f79-83df-d7cbcfb04437" },
+  { n = 8, title = "Titanium", mbid = "115f05be-db5e-4c4c-a2ca-b3bd477632af" },
+  { n = 9, title = "Elektro Kardiogramm", mbid = "37f001f1-1893-42b5-be36-92914ac9fac7" },
+  { n = 10, title = "La forme", mbid = "a3d27544-13d7-418a-97dd-aa3cebdcf248" },
+  { n = 11, title = "Regeneration", mbid = "d84f8b8a-fbeb-40e4-b987-53deceb5d34b" },
+  { n = 12, title = "Tour de France", mbid = "fc7112f9-a06d-4f32-9bd3-c86eeb0cf288" },
+  { n = 13, title = "Tour de France 03 (Version 1)", mbid = "2c149724-3469-406e-a3f6-395a2126a6dc" },
+  { n = 14, title = "Tour de France 03 (Version 2)", mbid = "a383f6c9-f442-47f0-b630-f8a19e85496f" },
+  { n = 15, title = "Tour de France 03 (Version 3)", mbid = "8dbc2b35-2e6b-4438-ab42-c0caf7181e2a" },
+  { n = 16, title = "Tour de France 03 (Long Distance Version 2)", mbid = "330a8d34-5c82-47fd-b970-d2dd99f9eaf0" },
+]
+
+[[release]]
+mbid = "1f9f27bd-b357-44a2-9a09-0019e6563ea4"
+title = "Tour de France (Etape 2) (edit)"
+type = "single"
+date = "2003-08-19"
+spotify = "1nljEbQjim83J1nY39nES4"
+tracks = [
+  { n = 1, title = "Tour de France (Etape 2) (edit)", mbid = "98b7aaef-baf2-4b4b-b3b3-57bff6639e0d" },
+]
+
+[[release]]
+mbid = "1ba6ad93-6662-34ec-b6c0-8d711fcba611"
+title = "Aerodynamik"
+type = "single"
+date = "2004-03-15"
+tracks = [
+  { n = 1, title = "Aerodynamik (Kling Klang radio mix)", mbid = "8ca896e4-398a-43f4-8b65-d1fd4d8a2838" },
+  { n = 2, title = "Aerodynamik (Kling Klang dynamix)", mbid = "a5965343-3ae1-4e42-8d65-edef711f0afe" },
+  { n = 3, title = "Aerodynamik (Alex Gopher / Etienne de Crecy dynamik mix)", mbid = "98084eb6-807f-42ae-b4aa-e2cfa41ee460" },
+  { n = 4, title = "Aerodynamik (François K Aero mix)", mbid = "2f820494-783c-4187-91f6-659cc001a9ae" },
+]
+
+[[release]]
+mbid = "0d0b8cf7-cc96-4cbd-9863-8d470f1b8704"
+title = "Heimcomputer"
+type = "single"
+date = "2021-05-11"
+spotify = "7dHE30hK9R9xduXuxu4i4Y"
+tracks = [
+  { n = 1, title = "Heimcomputer", mbid = "dac3e034-f50f-4e0d-9f1e-a9cfc50b2c82" },
+]

@@ -1,0 +1,154 @@
+format = 1
+
+[[release]]
+mbid = "4da9f328-e6e3-3767-a18c-57fdb6c75040"
+title = "Demo n°1"
+type = "ep"
+date = "1996"
+tracks = [
+  { n = 1, title = "Let Me Run", mbid = "555b5e88-673e-498e-a09b-d5f73d5cbf36" },
+  { n = 2, title = "No Stank Tonight", mbid = "468cadeb-aedd-4aad-b673-4dc0c4df3bd4" },
+  { n = 3, title = "L'Armée", mbid = "289c77f0-ddbd-4c2e-b1c5-cb507b496c07" },
+  { n = 4, title = "Want Me to Work", mbid = "c33058d5-c30d-4425-a423-107f3799c17b" },
+]
+
+[[release]]
+mbid = "d36ddf6a-9846-31b8-be4d-c34f8f48ed78"
+title = "Musika"
+type = "album"
+date = "1997"
+spotify = "0jmMOIkCqtA06oIAUAAy3R"
+tracks = [
+  { n = 1, title = "Haffi Go", mbid = "27bf2c7c-ba8d-4f4d-bd01-ced17e2b4291" },
+  { n = 2, title = "Derrière l'amer", mbid = "52f4e8d4-80d4-4b32-808c-5f7d4cdb0921" },
+  { n = 3, title = "Mister Conqueror", mbid = "3c41d53c-1e10-4b3f-abe5-3ba566d0cd08" },
+  { n = 4, title = "Mighty Woman", mbid = "9f178fb5-a7d3-4769-a72d-a1a797db571f" },
+  { n = 5, title = "Not So Funny", mbid = "964d8383-05ab-43fb-857d-93b4ddbaa66c" },
+  { n = 6, title = "France ta mère", mbid = "10fb8d32-34be-4d6d-948a-c52ba122c90f" },
+  { n = 7, title = "Zatla tribe", mbid = "2c1ba9a4-a606-4c2f-aa79-b9362ab81b73" },
+  { n = 8, title = "Let Me Run", mbid = "d3f6b49b-0bc3-4d91-9c53-ccd5ad546cd2" },
+  { n = 9, title = "Sufferin' Souls / [untitled]", mbid = "1633cdff-a3cf-4311-8104-0ca4d0bca1ea" },
+]
+
+[[release]]
+mbid = "7c04fb2d-9d3e-3a71-ba2d-904f13ec2c0c"
+title = "Tout va bien"
+type = "ep"
+date = "1999"
+spotify = "3Ksj8GATFO9eAkwgx7QG9i"
+tracks = [
+  { n = 1, title = "La Cité des gones", mbid = "39215be1-4606-450b-946e-4f06926056ff" },
+  { n = 2, title = "Zonka passer", mbid = "8379c8f9-0b70-42cb-a393-fc02c9fc5845" },
+  { n = 3, title = "Mister Spidon", mbid = "d7b0f654-e37c-46b2-94e5-3a8a0b42f978" },
+  { n = 4, title = "Travailler sans en avoir l'air / [untitled]", mbid = "b3b026fe-5879-4a93-a5c3-49cd4cc1e180" },
+]
+
+[[release]]
+mbid = "cff5020f-ca76-3e21-9d9f-815174985465"
+title = "Au marché des illusions"
+type = "album"
+date = "2001-01-10"
+spotify = "3830AI4hp4ZrWRNDoe0BUo"
+tracks = [
+  { n = 1, title = "Intro", mbid = "96c6f289-cd98-4445-80a1-4d9ffe85d89d" },
+  { n = 2, title = "Shout It", mbid = "bf812eed-a297-453b-9649-09d367798959" },
+  { n = 3, title = "Au marché des illusions", mbid = "7a2b10e4-66b8-4d69-8443-29c1ea02ec72" },
+  { n = 4, title = "Casse la fatigue", mbid = "187d711d-55f5-499d-85b4-fe6b7e088daf" },
+  { n = 5, title = "Paul", mbid = "9fcd6273-05b7-431c-abf0-fede2bb32cbf" },
+  { n = 6, title = "Lorenzo", mbid = "55888706-20b7-4a29-b604-1a7e5c78bcaa" },
+  { n = 7, title = "Yakafokon", mbid = "ce015ac6-5d8c-489a-b7d4-35e4fe44918a" },
+  { n = 8, title = "Pauvre Fou", mbid = "b43876d6-6160-4069-89fa-46c1edb6da0f" },
+  { n = 9, title = "Le Passé dans l’rétro", mbid = "69d2f737-b2bc-458e-826b-aa3978a91214" },
+  { n = 10, title = "À l’humeur de mèche", mbid = "b4932eab-cc91-4503-a7bd-c8db9384c792" },
+  { n = 11, title = "Don Quichote Is Not Dead", mbid = "db1af4f9-1847-4f62-8a12-9970a0d4a346" },
+  { n = 12, title = "Lundi 6h", mbid = "bead8c86-1d8b-4d7c-b6ec-bcfd49cdb222" },
+  { n = 13, title = "Il pleut des bombes", mbid = "0e84a6c2-9d7e-4f47-b008-3580dd01296a" },
+  { n = 14, title = "Cheer Up", mbid = "5b70d92f-aadd-4951-a980-eb6f40a7b945" },
+]
+
+[[release]]
+mbid = "de89b8e7-db8d-3354-8c42-abd4558978af"
+title = "Dances of Resistance"
+type = "album"
+date = "2004-05-10"
+tracks = [
+  { n = 1, title = "Contra la guerra : Greva general ! (Manifestation contre la guerre en Iraq)", mbid = "3e091f55-3656-495d-83e8-9405213a234b" },
+  { n = 2, title = "Dances of Resistance", mbid = "d12e8b55-e03a-448e-b3ee-76395e88d423" },
+  { n = 3, title = "No Competition", mbid = "cd15956a-74bb-46ea-bd88-02470c3385d2" },
+  { n = 4, title = "Circus", mbid = "6c878982-e077-44dc-9eb5-22427aefec61" },
+  { n = 5, title = "De la musique et du bruit", mbid = "dd39d718-95f8-4c06-9561-d8206c95c8e1" },
+  { n = 6, title = "Mr Clown", mbid = "954ced92-d573-4f58-8bf4-a758cfccc3d5" },
+  { n = 7, title = "J'aurais bien voulu", mbid = "4d016d41-7365-4b9f-b266-47cd10461fb8" },
+  { n = 8, title = "Interlude barbare", mbid = "02908710-5a78-40df-a820-d36c15e1da0f" },
+  { n = 9, title = "Musical Terrorism Act", mbid = "5c5c11a0-4458-465f-8125-3fbe564fdda4" },
+  { n = 10, title = "Warlord", mbid = "dca1ad92-00b8-44b0-8997-857e4b9fc272" },
+  { n = 11, title = "Parade acoustique", mbid = "90e18b2b-f28c-4e2f-8691-9515ff367602" },
+  { n = 12, title = "Sailor's Wife", mbid = "4386139f-9ec1-4ca4-87f0-9b67be212a65" },
+  { n = 13, title = "La Caravane", mbid = "250a8703-5b63-4f67-b8b0-da1051bce7d0" },
+  { n = 14, title = "Lost in the Jungle", mbid = "eae33a31-9e07-437c-8b78-da6ed6994a8f" },
+  { n = 15, title = "L'Huile sur le feu", mbid = "2860fd14-f5df-48d6-b654-1995f4c14c11" },
+  { n = 16, title = "Petite Caravane barbare", mbid = "8e9dc495-a0cd-4419-8b4b-6cff4415efcd" },
+  { n = 17, title = "My Friend / À la foire sur un air de carovalse", mbid = "8a5a90f4-a3a7-41b0-80a1-c0165c500cae" },
+]
+
+[[release]]
+mbid = "b545e464-2f8f-3ea8-972f-81cd64cd69b3"
+title = "La Belle Étoile"
+type = "album"
+date = "2009-03-01"
+spotify = "63qaGTgT4P4CRXnJZ2AYCo"
+tracks = [
+  { n = 1, title = "Des fois", mbid = "dfffb4c7-e442-4ee0-8b93-39a063bd21c5" },
+  { n = 2, title = "Marions-nous au soleil", mbid = "07434bf9-709c-442f-a348-4667f017371e" },
+  { n = 3, title = "L’Envol", mbid = "99f35140-a503-4bbc-80b9-8dd57e525698" },
+  { n = 4, title = "Sur la tête", mbid = "28a9f2a2-46cc-4956-a49f-807d4d54b9c6" },
+  { n = 5, title = "La Cigarette", mbid = "09a3bef9-c1e3-49b4-b172-6f49587514d5" },
+  { n = 6, title = "Perdu", mbid = "f1364d3f-15a6-4c95-b51a-d9d42aac4b33" },
+  { n = 7, title = "Valsamourette", mbid = "0fa06c56-7056-48aa-94a9-cdd42f959c3f" },
+  { n = 8, title = "Nina", mbid = "5b21a652-d50e-42f5-a2d3-58c1cc17dcd6" },
+  { n = 9, title = "Le Fils caché du pape", mbid = "55aa4fbf-4f72-4ed1-8f64-f97e4b8c609f" },
+  { n = 10, title = "Sista", mbid = "74cc0427-1603-4545-bfb0-30614e52ca41" },
+  { n = 11, title = "Une minute", mbid = "e204a4cd-f610-4901-838f-48b22779dab9" },
+  { n = 12, title = "Ici", mbid = "00109909-14ee-4ec7-b0a6-bfec76fde182" },
+]
+
+[[release]]
+mbid = "a41231a7-5c0d-4b93-b941-fd0c8b059485"
+title = "Never Stop"
+type = "album"
+date = "2013-08-26"
+tracks = [
+  { n = 1, title = "Never Stop", mbid = "f8bb9884-5233-451b-b7ca-6e8cdc29d218" },
+  { n = 2, title = "Demain dehors", mbid = "7e609e9d-5343-4dae-b3c3-6b824099d5eb" },
+  { n = 3, title = "Ce soir", mbid = "011084a9-1b8c-4b09-bc0a-3ae10b76a023" },
+  { n = 4, title = "Open Bar", mbid = "e1860937-18f3-4830-be6b-71d30ffccdac" },
+  { n = 5, title = "Ton silence", mbid = "6c417e82-0ae8-403c-b4e4-4948a862b426" },
+  { n = 6, title = "De passage", mbid = "67d1aaa3-671f-4830-9bc2-40ca27af2706" },
+  { n = 7, title = "Nuit de printemps", mbid = "9e3735cd-c815-404f-8547-17b80940e302" },
+  { n = 8, title = "Je plane", mbid = "8622af31-8f24-4d72-8ce7-a20973674d86" },
+  { n = 9, title = "I Like You", mbid = "645cce20-081b-436e-9718-0d18bfc8c1d3" },
+  { n = 10, title = "Babylon Requiem intro", mbid = "ecfb5d27-c179-40b4-8885-c8241ad0da48" },
+  { n = 11, title = "Babylon Requiem", mbid = "12faa315-a1d8-44ab-94b2-af381883381c" },
+]
+
+[[release]]
+mbid = "4f770c0d-92ef-485d-8edc-16ea7c3b9b58"
+title = "State of Emergency"
+type = "album"
+date = "2020-05-15"
+spotify = "7qyDBWvBznGuTbI4nSmrx0"
+tracks = [
+  { n = 1, title = "Monster", mbid = "482c095c-fc0b-4c31-8d97-fdbedd8c9a45" },
+  { n = 2, title = "Cuckoo", mbid = "d3ed3a39-ba9a-4514-8e44-e1b589df4146" },
+  { n = 3, title = "Dancing Girl", mbid = "cd5bb3b0-ff3d-4152-9729-706cc51b2886" },
+  { n = 4, title = "Les Oiseaux de passage", mbid = "42331aa6-749f-47ad-8e68-55b2a50a61cb" },
+  { n = 5, title = "Rio Grande", mbid = "55b2c41a-7a6d-427a-bfac-1b81c1724220" },
+  { n = 6, title = "State of Emergency", mbid = "0fd1b9e3-3e1b-4173-b8ee-20ffa1cd1061" },
+  { n = 7, title = "Degeneration", mbid = "3fbbacb6-723d-4892-8e82-f8430cf76c69" },
+  { n = 8, title = "Fallin", mbid = "0ad0d0d3-c62e-4ccc-a457-56209cad7e17" },
+  { n = 9, title = "Tu n'écoutes même pas", mbid = "be6d5bf2-8d5c-44c7-9317-9411ae7826c9" },
+  { n = 10, title = "The Partisan", mbid = "445e01c9-5b09-41a6-9502-33a6ef6986e2" },
+  { n = 11, title = "Easy", mbid = "9b0175c6-92ae-4e3e-b00f-65c1b8c92ba6" },
+  { n = 12, title = "Fire Drill", mbid = "2d560f25-147c-4a58-8796-26fd61f81755" },
+  { n = 13, title = "Lettre Ouverte", mbid = "87f92567-635d-4357-ab04-0bbcee3eacc8" },
+]

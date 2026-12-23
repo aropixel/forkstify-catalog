@@ -1,0 +1,746 @@
+format = 1
+artists = [
+  "3043ab78-07a1-4a2a-9528-c873ceddba94",  # Jay McShann
+  "57304928-b78f-4fff-9469-2a23ea6af6de",  # Jay McShann's Kansas City Stompers
+  "83bb8401-71b5-4d70-8b4b-aba03a7de22e",  # Jay McShann & His Orchestra
+  "c3165e43-309c-4a5a-a10a-77d7646338b1",  # Jay McShann Quartet
+  "d0f8773b-7ffd-4691-953b-9380d3a9be18",  # Jay McShann and His Jazz-Men
+]
+
+[[release]]
+mbid = "00531e8b-7e78-4956-9982-127ba4f35d0c"
+title = "Kansas City Memories"
+type = "ep"
+date = "1954"
+tracks = [
+  { disc = 1, n = 1, title = "The Jumpin Blues", mbid = "0412fb70-3377-431f-b9f1-bb4197a38783" },
+  { disc = 1, n = 2, title = "Hootie Blues", mbid = "1b4f0099-96ad-4dac-9b04-6a538111ecdb" },
+  { disc = 1, n = 3, title = "Dexter Blues", mbid = "49546d26-49bd-49fb-8aed-debf2a65dead" },
+  { disc = 1, n = 4, title = "Confessin' the Blues", mbid = "e738ed55-c869-4757-b09e-3ba8d08bd170" },
+  { disc = 2, n = 1, title = "Sepian Bounce", mbid = "43a1e467-935c-4b6e-9fc6-c0888e221005" },
+  { disc = 2, n = 2, title = "Swingmatism", mbid = "8487d45d-b09a-43be-95cd-7bba0a7bc337" },
+  { disc = 2, n = 3, title = "Say Forward, I'll March", mbid = "c58a9bf3-ef46-4790-8941-859a86bac165" },
+  { disc = 2, n = 4, title = "Get Me on Your Mind", mbid = "ae4ae39d-04e3-405c-8e79-130f0acd4eb5" },
+]
+
+[[release]]
+mbid = "461edf02-9dd2-4768-9bb6-cb2b9b1f69bd"
+title = "Hand's Off / Another Night"
+type = "single"
+date = "1955"
+tracks = [
+  { n = 1, title = "Hand's Off", mbid = "2b10d208-61cf-4321-99c5-292081ffc67e" },
+  { n = 2, title = "Another Night", mbid = "c0dde2b0-6036-42d6-9f77-af728822a175" },
+]
+
+[[release]]
+mbid = "f3efafba-4ec1-4fab-922c-f9b466afb1a2"
+title = "Goin' to Kansas City Blues"
+type = "album"
+date = "1957"
+tracks = [
+  { n = 1, title = "Jumpin' The Blues", mbid = "1da04743-c036-4637-897d-7f647408e31c" },
+  { n = 2, title = "Until The Real Thing Comes Along (The Slave Song)", mbid = "a6862202-147a-4d84-8978-a76de0ad9c54" },
+  { n = 3, title = "Hootie Blues", mbid = "143c3e8f-eeac-4aa9-a298-c81012de25aa" },
+  { n = 4, title = "Rain Is Such A Lonesome Sound", mbid = "31c5db70-1de9-4015-be10-3dd3f850a90c" },
+  { n = 5, title = "Confessin' The Blues", mbid = "c839af6c-441f-479c-b995-baaa2ea95975" },
+  { n = 6, title = "Piney Brown Blues", mbid = "51ef535f-7b46-4d8d-a30e-e500e181fe2a" },
+  { n = 7, title = "Froggy Bottom", mbid = "cfb9a2d0-573c-4aed-9d0a-1b07ff7d4247" },
+  { n = 8, title = "Gee Baby, Ain't I Good To You", mbid = "2e6ff61d-2dec-4697-8883-05571505f0f9" },
+  { n = 9, title = "Blue Monday", mbid = "70bfa192-6fa5-4516-bf12-1c9c9c638367" },
+  { n = 10, title = "Ooh Wee, Then The Lights Go Out", mbid = "f3636bd2-15a3-41a4-b17c-e793f6030e22" },
+]
+
+[[release]]
+mbid = "539b4304-22f7-41e7-a7b9-8c7f7e042dd7"
+title = "McShann's Piano"
+type = "album"
+date = "1967"
+tracks = [
+  { n = 1, title = "Vine Street Boogie", mbid = "bb21af12-9a2d-4b27-9af1-8ae9e56368ef" },
+  { n = 2, title = "The Staggers", mbid = "fa63fc2b-2fc9-4d9c-8a67-7d206863e00f" },
+  { n = 3, title = "Yardbrid Waltz", mbid = "fa4f4c98-57a2-4b07-914d-52e6fd56ec52" },
+  { n = 4, title = "Confessin The Blues", mbid = "40505de2-c554-4602-a219-5c0f4173f8e4" },
+  { n = 5, title = "Moten Swing", mbid = "5f283117-19f2-4c63-96a5-22274a30e7bb" },
+  { n = 6, title = "The Man From Muskogee", mbid = "43a7ce28-6682-4f8d-a483-2c39fcae66cd" },
+  { n = 7, title = "Blues For An Old Cat", mbid = "2efa682d-8301-466c-9618-a06a83be66a5" },
+  { n = 8, title = "I Ain't Mad At You", mbid = "a641ac55-0adb-48a8-bed3-ca4ebbcfd48e" },
+  { n = 9, title = "Doo Wah Doo", mbid = "58af5640-5535-4c69-a079-8a9e1ab0aa61" },
+  { n = 10, title = "Dexter Blues", mbid = "baed57b8-451f-43ba-b506-03f36267c395" },
+]
+
+[[release]]
+mbid = "55375f8c-f881-4ff8-8432-f871b181a44c"
+title = "The Man From Muskogee"
+type = "album"
+date = "1973"
+tracks = [
+  { n = 1, title = "After You've Gone", mbid = "b192ac57-7bf5-4483-90a4-c00f80da6cfd" },
+  { n = 2, title = "Four Day Rider", mbid = "61c8a034-94bd-44cc-aef2-2582811859d7" },
+  { n = 3, title = "Yardbird Suite", mbid = "cc4d4f21-dd68-462d-9f2c-40bee1f55b48" },
+  { n = 4, title = "I'll Catch The Sun", mbid = "e1b7992b-59b2-4786-b8ab-1058bc850820" },
+  { n = 5, title = "Things Ain't What They Used To Be", mbid = "7f4dd9fd-7f6a-43b8-a44a-412b083ae46c" },
+  { n = 6, title = "Smooth Sailing", mbid = "5e697aef-7993-40c6-ac6a-3311465a8fb1" },
+  { n = 7, title = "Mary Ann", mbid = "8c31cd07-8b41-437d-8695-b870f68eea88" },
+  { n = 8, title = "These Foolish Things", mbid = "63ceb13b-5419-4a46-85f4-585bb460916a" },
+  { n = 9, title = "Hootie Blues", mbid = "0cd6c19e-65fd-4591-9d2a-68cdf8cfe1fe" },
+  { n = 10, title = "Nancy Boogie", mbid = "71b7be37-6c17-4f18-80da-faefa31e94a3" },
+  { n = 11, title = "Jumping At The Woodside", mbid = "5bc509c9-cd8a-4fbc-8775-1587ef7a153d" },
+]
+
+[[release]]
+mbid = "bca86022-50ad-4a47-8f29-09a03ca13bcf"
+title = "Kansas City Joys"
+type = "album"
+date = "1976"
+tracks = [
+  { n = 1, title = "Every Tub", mbid = "4ea4549c-747d-477b-940c-5afb651959f8" },
+  { n = 2, title = "Swingin' The Blues", mbid = "5322def6-333e-444b-98c4-db02c0c7a455" },
+  { n = 3, title = "Kansas City Joys", mbid = "7fc4c759-64c7-4cd8-a866-5389c1e86e4d" },
+  { n = 4, title = "Time Out", mbid = "50d64102-1c63-4e70-afac-15b37bb57553" },
+  { n = 5, title = "'Fore Day Rider", mbid = "f55eaa7a-dcf1-4e97-92e9-3aef9c6a1233" },
+  { n = 6, title = "Tickle Toe", mbid = "211dd8db-6b27-4f43-9e26-e1af676c11fc" },
+  { n = 7, title = "Sugar Hips", mbid = "ac822be8-8ecf-4ec1-a907-50e3f3a7e33d" },
+  { n = 8, title = "Sister Pork Chops", mbid = "7d3d42df-7d59-40a7-b841-6e0d7fb03ad8" },
+]
+
+[[release]]
+mbid = "7b92531e-db70-4e0e-a6b7-d2e4458f95b2"
+title = "Crazy Legs & Friday Strut"
+type = "album"
+date = "1977"
+tracks = [
+  { n = 1, title = "My Melancholy Baby", mbid = "22e06591-da47-4b04-a43f-f57f377c7d22" },
+  { n = 2, title = "Say It Isn't So", mbid = "500cbfbb-311e-4b92-aee1-aa5722c0e0dd" },
+  { n = 3, title = "Shakey George", mbid = "b216cfdd-f2a6-467e-995c-7e3939adf4fd" },
+  { n = 4, title = "It Must Be True", mbid = "d36c3a4e-403f-4170-9c47-7d930e55fc38" },
+  { n = 5, title = "Ellington Medley: I Got It Bad and That Ain't Good / In a Sentimental Mood / Sophisticated Lady", mbid = "a3317cf6-8c1d-4983-9dbf-0599f4162a45" },
+  { n = 6, title = "Crazy Legs and Friday Strut", mbid = "a28256c0-4cec-4f8a-b55a-94802df80c6a" },
+  { n = 7, title = "If I Could Be With You One Hour Tonight", mbid = "b96c1f3d-809e-4cd5-9913-45a215d064bb" },
+  { n = 8, title = "Rock a Bye Basie", mbid = "73fbff70-2e90-4141-870c-7af65de79925" },
+]
+
+[[release]]
+mbid = "2e7f91f9-d965-40a7-8b00-7f686f5376c5"
+title = "Hot Biscuits"
+type = "album"
+date = "1977"
+tracks = [
+  { n = 1, title = "Five Months, Two Weeks, Two Days", mbid = "c06372c8-0912-4f12-948c-f4947d9c7a9d" },
+  { n = 2, title = "Mejsestien", mbid = "e66154b1-15dc-4528-8b1c-96dbde53a2e2" },
+  { n = 3, title = "Diblin' and Dablin'", mbid = "a0ac416f-e908-4e2d-91ef-127ba1306c89" },
+  { n = 4, title = "Honum in Stockholm", mbid = "06216be2-3f1c-4af6-92c8-1e8f3101f29f" },
+  { n = 5, title = "Jumpin' With McShann", mbid = "441be1b4-7e70-4cce-8310-7da71c26bcaf" },
+  { n = 6, title = "This Little Woman of Mine", mbid = "0fbbfaac-68e3-419d-8d76-c90d0113e537" },
+  { n = 7, title = "Fore Day Rider", mbid = "d1be2ad1-3809-4015-8761-9a988c530d49" },
+  { n = 8, title = "Vem Kan Segla Forutan Vind", mbid = "70b2aff9-67f8-426d-8603-b75c1278308a" },
+  { n = 9, title = "Critic’s Choice", mbid = "c7a7485d-aeda-4a82-90d3-62811e18389a" },
+  { n = 10, title = "Tain’t Nobody’s Business", mbid = "6555e318-1ec6-47d3-bb64-28c966ae856a" },
+  { n = 11, title = "Hot Biscuits", mbid = "9114591d-5a13-4919-9e11-9166346d05f1" },
+]
+
+[[release]]
+mbid = "b837a70c-a427-4cda-90ac-3403e7750af4"
+title = "Kansas City Hustle"
+type = "album"
+date = "1978"
+tracks = [
+  { n = 1, title = "Round Midnight", mbid = "ec8b9b11-7f06-4156-b45d-e04c18dcd0d5" },
+  { n = 2, title = "(Since I Lost My Baby) I Almost Lost My Mind", mbid = "37669a84-198d-4f42-841e-3d471c07d57e" },
+  { n = 3, title = "Kansas City Hustle", mbid = "c04c70d1-7545-44bc-a927-66177efe2c06" },
+  { n = 4, title = "Willow Weep For Me", mbid = "1434668b-6a82-418b-9f42-c22179f7d62f" },
+  { n = 5, title = "Blue Turbulence", mbid = "04e4f70f-e0a6-4d5e-816d-1d185c153665" },
+  { n = 6, title = "Don't Get Around Much Any More", mbid = "2ab55ce3-1410-4061-bd0d-722e29f8c703" },
+  { n = 7, title = "Baby Won't You Please Come Home", mbid = "266320a9-50c2-4ff7-b3e4-771fffbfa731" },
+  { n = 8, title = "Rockin' Chair", mbid = "b7d62fb4-0391-4b0b-b116-42e93d670b55" },
+  { n = 9, title = "My Sweet Mama", mbid = "6052e8db-2bd1-4058-b5ca-d72a0a2e209a" },
+]
+
+[[release]]
+mbid = "4a644c95-7f93-3fd0-93e2-86f014ff865f"
+title = "The Last of the Blue Devils"
+type = "album"
+date = "1978"
+spotify = "6uVMAymadbYSAusGSUnNqw"
+tracks = [
+  { n = 1, title = "Confessin' the Blues", mbid = "dc20331a-5bd0-463f-aee1-c3b2a25272de" },
+  { n = 2, title = "'Tain't Nobody's Bizness If I Do", mbid = "8636ae6a-d7fd-4bcb-9004-8a1d44aee306" },
+  { n = 3, title = "Hootie Blues", mbid = "afed3acd-b3f3-4a6c-89e8-7359fb0bb370" },
+  { n = 4, title = "Blue Devil Jump", mbid = "93bb0d86-b392-4001-9fa6-9cf82acc91c5" },
+  { n = 5, title = "My Chile", mbid = "5ba13c0d-6b7e-47c3-ac51-cc990a289ce0" },
+  { n = 6, title = "Jumpin' at the Woodside", mbid = "e9f702fa-573e-4675-819b-9e1058d82c11" },
+  { n = 7, title = "Just for You", mbid = "b4e79cbd-6341-42d3-b1b7-68be409e2fda" },
+  { n = 8, title = "Hot Biscuits", mbid = "8f86d837-8549-4f28-a3cd-644d0f3148ec" },
+  { n = 9, title = "'Fore Day Rider", mbid = "291229fb-2efa-449b-b6c5-c69f549f6bb0" },
+  { n = 10, title = "Kansas City", mbid = "19fc8f3f-eed0-417a-a755-7f8a49f0654b" },
+]
+
+[[release]]
+mbid = "5dfcb198-5639-4ab9-82b4-0083fca11077"
+title = "The Big Apple Bash"
+type = "album"
+date = "1979"
+tracks = [
+  { n = 1, title = "Crazy Legs and Friday Strut", mbid = "c8228715-6f49-4abc-9401-bf52b0e0e6be" },
+  { n = 2, title = "Georgia on My Mind", mbid = "78a641e7-d536-471c-b5c0-d7b1f0ac6f3d" },
+  { n = 3, title = "Dickie's Dream", mbid = "67a8f043-7815-42ba-8eb1-c7235f5598f4" },
+  { n = 4, title = "Ain't Misbehavin'", mbid = "5ebcdd8d-6c40-4105-bb52-1605ba3fc63e" },
+  { n = 5, title = "I'd Rather Drink Muddy Water", mbid = "2d440443-4dd8-496e-b4db-eda65f642501" },
+  { n = 6, title = "Blue Feeling", mbid = "f3874d22-15c8-45b2-9c78-0157cd6c3bc5" },
+  { n = 7, title = "Jumpin' the Blues", mbid = "fd6012af-eb1e-4431-b4e4-1d8ce116edca" },
+]
+
+[[release]]
+mbid = "514b3094-268a-47d4-a226-fde93b4908fc"
+title = "The Last of the Whorehouse Piano Players (Two Pianos Vol. 1)"
+type = "album"
+date = "1980"
+tracks = [
+  { n = 1, title = "Little Rock Getaway", mbid = "2be5ac84-84e9-4b51-b9ee-7ab0e75e4864" },
+  { n = 2, title = "Am I Blue", mbid = "1ed46dd3-32d6-41ef-870d-bb0bd62a1f5b" },
+  { n = 3, title = "All of Me", mbid = "8cb36acf-28f4-4f73-bcf3-48510a47b6b8" },
+  { n = 4, title = "Honky Tonk", mbid = "c6899669-e999-4efe-813a-57af309ded6c" },
+  { n = 5, title = "Rosetta", mbid = "792e5afb-fd24-4840-968d-9cb8cc451a4a" },
+  { n = 6, title = "St. Louis Blues", mbid = "eb14034e-818c-4fa1-9304-bc813d700d2e" },
+  { n = 7, title = "Please Don't Talk About Me", mbid = "ab0e94a9-0444-4be5-b1db-a25c53272ee8" },
+  { n = 8, title = "Girl of My Dreams", mbid = "33fd0b8f-5d12-466a-a190-5d5f798dc3ef" },
+]
+
+[[release]]
+mbid = "fe9eeee5-442c-46ad-b969-127791672e96"
+title = "Tuxedo Junction"
+type = "album"
+date = "1980"
+tracks = [
+  { n = 1, title = "Tuxedo Junction", mbid = "30281164-da36-4000-9384-ad724a3a2dc3" },
+  { n = 2, title = "One Sided Love", mbid = "69e53868-a507-432a-a69c-0342824e48b9" },
+  { n = 3, title = "Robbins Nest", mbid = "05baf1bd-e7a3-45b9-9e61-9122f921ecf0" },
+  { n = 4, title = "Froggy Bottom", mbid = "41cc5281-58e9-4295-bb92-2c29859bb00a" },
+  { n = 5, title = "Gee Baby Ain't I Good to You", mbid = "a46cdc59-ad24-44da-b69e-b743061da75f" },
+  { n = 6, title = "Do Nothing Til You Hear From Me", mbid = "43da951a-cb81-4758-af7c-3a1eb022383b" },
+  { n = 7, title = "Barrelhouse Bolero", mbid = "9958b052-5d40-400b-a691-ea7fc9470dd6" },
+]
+
+[[release]]
+mbid = "50278815-27fd-44c7-9a0f-15181d168c87"
+title = "I Giganti Del Jazz Vol. 63"
+type = "album"
+date = "1981"
+tracks = [
+  { n = 1, title = "Roll' Em", mbid = "4e89957d-7f95-4706-ad74-3c8d1e186240" },
+  { n = 2, title = "Funky K.C.", mbid = "5cd323aa-cc1a-4de9-af7b-8b300a6854e6" },
+  { n = 3, title = "Black and Blue Boogie", mbid = "493f6f3d-0cd5-451a-91e1-77e0ce06cc3b" },
+  { n = 4, title = "Edith Boogie Woogie", mbid = "32ff77c7-71db-4a43-a611-12db71e81b15" },
+  { n = 5, title = "Buck's Boogie Woogie", mbid = "595b7581-eece-4c33-99af-c1f3d325cebb" },
+  { n = 6, title = "Rejane Boogie", mbid = "e1ce8a68-a7df-490d-b2ff-1db5e065d049" },
+  { n = 7, title = "Pinetops's Boogie Woogie", mbid = "903e7a48-d3e3-4dbc-8ef0-19059b7a747e" },
+  { n = 8, title = "Honky Tonk Train Blues", mbid = "03b10f6d-53a5-4fe7-b065-8bcc02a10af3" },
+  { n = 9, title = "Midnight Boogie", mbid = "0a509f60-19ae-437e-ad16-985e52864035" },
+  { n = 10, title = "Funky Butt Boogie", mbid = "a3889315-cc65-4480-9173-cbd08b4538e3" },
+  { n = 11, title = "I Enjoyed Myself in Pau", mbid = "210b6f03-b616-4ace-906a-e0f42ce6b9ea" },
+  { n = 12, title = "Boogie Woogie N. 2", mbid = "d1d6dde5-aca0-43bc-aa06-acfc1babc95b" },
+]
+
+[[release]]
+mbid = "2e28df02-b364-4c2c-8c50-be4f02775cd0"
+title = "I Giganti Del Jazz, Vol. 59"
+type = "album"
+date = "1981"
+tracks = [
+  { n = 1, title = "Keep Your Hands Off Her", mbid = "205efffa-086c-4ddd-8dad-63c00a81153d" },
+  { n = 2, title = "Hootie’s Ignorant Oil", mbid = "063d5414-decb-4ead-9fd8-366080e88e3a" },
+  { n = 3, title = "Confessin’ the Blues", mbid = "7898b7c0-0811-49f8-b746-09e63eea8fb8" },
+  { n = 4, title = "Roll ’Em", mbid = "bda490da-69b7-456b-af4b-009c919b7055" },
+  { n = 5, title = "Kansas City", mbid = "cced1b01-4cf9-4110-b81a-b56d96e9bbf6" },
+  { n = 6, title = "Jay’s Blues", mbid = "e3921ba8-ef3f-472a-b477-cbf4a7bea4a4" },
+  { n = 7, title = "All Keys Boogie", mbid = "6e015948-66e3-4b49-b1c9-7ebcc64e9610" },
+  { n = 8, title = "Midnight Boogie", mbid = "fe410394-c001-4ef7-b3d5-f36e01d1b551" },
+  { n = 9, title = "Back Beat Boogie", mbid = "02c26ad5-67f6-4bd0-a7e1-8af7f2ec893a" },
+  { n = 10, title = "Boogie Woogie Soul Train", mbid = "ba82247f-3584-47d8-aa16-e97155ee3de6" },
+  { n = 11, title = "Pinetop’s Boogie", mbid = "40baffa6-5b1b-43c9-a774-b2f40bc1ee68" },
+]
+
+[[release]]
+mbid = "cb13b5cf-ad26-42a3-88fb-85a06b802bfc"
+title = "Saturday Night Function"
+type = "album"
+date = "1981"
+tracks = [
+  { n = 1, title = "John Hardy's Wife", mbid = "786792e8-c802-494c-b0cc-5c581d4ade14" },
+  { n = 2, title = "Trouble in Mind", mbid = "b98dd4a3-2ce2-4caf-8d5a-74dd88ef72a8" },
+  { n = 3, title = "Jive at Five", mbid = "ae7c5164-785a-47ca-887c-0fe8f869ecd8" },
+  { n = 4, title = "Russian Lullaby", mbid = "96f63229-2be7-4e62-8d35-732c490322aa" },
+  { n = 5, title = "Good Queen Bess", mbid = "f6b5873f-5afb-4d51-94e8-9a0a0228e18e" },
+  { n = 6, title = "Arkansas Blues", mbid = "66633f2d-0b7a-40d2-ac1c-9f9f46390d6b" },
+  { n = 7, title = "Saturday Night Function", mbid = "93644963-f4a8-47be-8fb5-fb17cb6c4ad2" },
+  { n = 8, title = "Rosalie", mbid = "4e82eb17-d2b9-4140-9115-5be7e66f7cb4" },
+]
+
+[[release]]
+mbid = "096ef0b7-0254-406a-8290-2c08411984be"
+title = "Piano Giants vol. 2"
+type = "album"
+date = "1982"
+tracks = [
+  { n = 1, title = "Vine Street Boogie", mbid = "0602566e-3400-45d6-b595-6690273dd6f9" },
+  { n = 2, title = "'Tain't Nobody's Biz-Ness If I Do", mbid = "c458636f-eb56-4e91-8cb5-1af8a2d50e19" },
+  { n = 3, title = "Confessin' the Blues", mbid = "225b8182-6313-4fa5-b572-ded646364462" },
+  { n = 4, title = "Ain't Misbehavin'", mbid = "9946e1db-23c4-4a94-ad7d-31aef7d1f812" },
+  { n = 5, title = "Ellington Medley: Prelude to a Kiss / Sophisticated Lady / Perdido / Caravan", mbid = "794c720b-0072-4e34-86f0-7864787ef4aa" },
+  { n = 6, title = "If Dreams Come True", mbid = "17cef350-bb0f-4883-b864-b524f5ed2e37" },
+  { n = 7, title = "Giant Steps", mbid = "67240c64-4b0a-4f5a-b6f0-d16479adb5b8" },
+  { n = 8, title = "Indiana", mbid = "962dd323-93e3-4dc8-94d1-d6556ea1353a" },
+]
+
+[[release]]
+mbid = "f410c53b-8159-476b-b04c-4ede31edf359"
+title = "Anytime, Anyplace, Anywhere!"
+type = "album"
+date = "1983"
+tracks = [
+  { n = 1, title = "How High the Moon", mbid = "564d96ee-e848-4f87-88bf-c3a0739ba68c" },
+  { n = 2, title = "Anytime, Anyplace, Anywhere", mbid = "1ea05d56-2e41-4b46-acab-866af27e5164" },
+  { n = 3, title = "I Can't Get Started", mbid = "73767905-8b99-467f-a03e-c32f3020e904" },
+  { n = 4, title = "Slim's Jam No. 2", mbid = "1304a930-90aa-41c4-92b5-017a366084e6" },
+  { n = 5, title = "Everything's OK in the UK", mbid = "6561728a-14d2-48dd-b666-8983f605b23d" },
+  { n = 6, title = "The Music Goes Round and Round", mbid = "bd8dae9e-bba3-44d1-b571-9edb1140e4fd" },
+  { n = 7, title = "Satin Doll", mbid = "fe009b29-8b98-4f0b-86d0-50064bdf7ae0" },
+  { n = 8, title = "Honeysuckle Rose", mbid = "d47e1dc9-de24-498f-b522-2e800b3c6438" },
+]
+
+[[release]]
+mbid = "3a9b77c7-21b1-4bcb-b3bb-3cf442a6a9f7"
+title = "Blowin' In From K.C."
+type = "album"
+date = "1983"
+tracks = [
+  { n = 1, title = "Raw Meat", mbid = "c283fc1c-518f-4ab4-a0f2-3895b0368544" },
+  { n = 2, title = "Tearing Hair", mbid = "bb5f569e-3cf6-42eb-8630-a0b6432d8f2f" },
+  { n = 3, title = "What's Your Story Morning Glory", mbid = "ac65d402-7648-4067-9cb5-63ed60756c59" },
+  { n = 4, title = "Star Mist", mbid = "8d93da82-8237-497d-aeef-e50ca8d3c695" },
+  { n = 5, title = "Jumpin' Joe", mbid = "cd68aa83-e4a2-4226-a66f-5b853dc6ff23" },
+  { n = 6, title = "Dog Food", mbid = "e090f14a-9f18-4d47-b15b-dc0522ee2e7d" },
+  { n = 7, title = "If I Could Be With You", mbid = "2779b752-f826-4b0b-ad51-0d416e6d2243" },
+  { n = 8, title = "Backstage At The Apollo", mbid = "08fff0c8-12b2-43cf-9295-b9d1161379f8" },
+]
+
+[[release]]
+mbid = "22ec1c32-8b49-4f70-a24f-f5f8139521c1"
+title = "Just a Lucky So and So"
+type = "album"
+date = "1983-08-24"
+tracks = [
+  { n = 1, title = "When I Grow Too Old to Dream", mbid = "9bec2747-ab22-4f5c-80d3-7684ec8dbf2b" },
+  { n = 2, title = "Georgia on My Mind", mbid = "f3f450d2-ebc4-4582-9458-f004ce0626bb" },
+  { n = 3, title = "Basin Street Blues", mbid = "6060e79e-3704-49d4-9a7c-03c2604601db" },
+  { n = 4, title = "Red Sails in the Sunset", mbid = "053d469e-150b-4bb5-8c80-fd6b7a2c26f3" },
+  { n = 5, title = "On a Clear Day You Can See Forever", mbid = "77a070c3-3f19-4663-bad8-2fd35cfab273" },
+  { n = 6, title = "Lazy River", mbid = "bdec80d4-1b02-4731-8b91-e38d54d133b9" },
+  { n = 7, title = "Once Upon a Time", mbid = "47c5126a-9477-4dae-8e6f-84b20fa612a7" },
+  { n = 8, title = "Just a Lucky So and So", mbid = "86846941-80ea-4c17-bdc3-5f3d82afbe73" },
+]
+
+[[release]]
+mbid = "cded91e0-faec-4689-b490-0aea54409404"
+title = "Last of the Whorehouse Piano Players"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Honey", mbid = "31a398a7-0022-4236-b8e0-37f76cfeb8cd" },
+  { n = 2, title = "Old Fashioned Love", mbid = "0773c6ab-f05f-43f3-bf9b-c0955b82cbad" },
+  { n = 3, title = "'Fore Day Rider", mbid = "ccda52f9-51ec-48b3-98e5-18f01d394a3b" },
+  { n = 4, title = "On the Sunny Side of the Street", mbid = "c3b22928-9072-4fca-9b35-75684bc2508e" },
+  { n = 5, title = "Sweet Georgia Brown", mbid = "eff663f8-783e-4c94-a2ef-e78b0dd75106" },
+  { n = 6, title = "Do Wah", mbid = "f1ab0c5e-39c1-49ce-9c72-1e79ec943ee7" },
+  { n = 7, title = "Indiana", mbid = "ca3f78c3-9e44-41bc-b029-eabcbbf3d3f5" },
+  { n = 8, title = "'Deed I Do", mbid = "a074092d-7351-4034-b8f3-524be5ffc442" },
+  { n = 9, title = "Crazy Rhythm", mbid = "dd877750-b8dc-4403-8e46-6ac6737f5499" },
+  { n = 10, title = "Cherry", mbid = "a7a720aa-215e-4f85-bf33-c0e30cbf23d9" },
+  { n = 11, title = "Pretty Baby", mbid = "83cdaee8-e97b-4358-861c-ea3daddb4675" },
+  { n = 12, title = "I've Found a New Baby", mbid = "2d081cd2-4dc3-44d2-8842-7777df147abd" },
+  { n = 13, title = "JazzSpeak", mbid = "212aa0c6-a382-446d-a671-676e097c4d2e" },
+]
+
+[[release]]
+mbid = "340796c1-a28d-4552-8239-f431b470763c"
+title = "Swingmatism"
+type = "album"
+date = "1990"
+tracks = [
+  { n = 1, title = "Swingmatism", mbid = "601ff3c3-5b04-470f-b7f0-68b77fc47cfd" },
+  { n = 2, title = "Am I Blue", mbid = "9829646a-d6b0-4c03-93f9-6bddeb87f930" },
+  { n = 3, title = "The Shadow of Your Smile", mbid = "1777fceb-5c8a-44ad-969f-36f589159d64" },
+  { n = 4, title = "Lullaby of Birdland", mbid = "cde8ac52-0493-4bde-99a0-497fc18b841e" },
+  { n = 5, title = "Just a Sittin' and a Rockin'", mbid = "01539cfe-07bc-40e6-b7db-71e269fe7cee" },
+  { n = 6, title = "All Too Soon", mbid = "91bc94d6-3780-4da7-ac65-5fc704eca630" },
+  { n = 7, title = "The Jeep Is Jumpin'", mbid = "5ba7df4c-1dd8-43c2-a000-2ec4d6e87035" },
+  { n = 8, title = "Evenin'", mbid = "c95211c3-bb92-4df2-97a9-df67c02d7684" },
+  { n = 9, title = "The Mooche", mbid = "1b152f35-915a-4b37-8330-a157bb0d8933" },
+  { n = 10, title = "A Night in Tunisia", mbid = "b8fe2f6f-ec9c-4ff6-a970-190a66f51247" },
+]
+
+[[release]]
+mbid = "1216724d-6739-4b20-ba8f-ac6efa7f3087"
+title = "Blue Pianos"
+type = "album"
+date = "1991"
+tracks = [
+  { n = 1, title = "Jumping Hans", mbid = "137a8035-72d3-4b54-a6b8-314ae27484ae" },
+  { n = 2, title = "Kansas City, Here We Go!", mbid = "9522af57-b9ea-4605-ad79-b9653956d7d3" },
+  { n = 3, title = "Groovy Afternoon", mbid = "18549966-9878-4574-b7aa-93ccdf92b027" },
+  { n = 4, title = "J.A.M.D.' Boogie", mbid = "6a0e414d-dd1d-4bae-bc61-60ce526d0324" },
+  { n = 5, title = "Lazy Lover Boogie", mbid = "ca653a19-643f-4001-ae17-9e99b2fca9fd" },
+  { n = 6, title = "Our Children", mbid = "1f486699-cc63-4540-8bfe-5bdc9a669601" },
+  { n = 7, title = "Joy With Jay", mbid = "88a2646a-0337-48bc-9768-ee21ef155733" },
+  { n = 8, title = "Just Jiving the Blues", mbid = "c3a2c4f7-7e42-4148-a1f7-432f38a606f0" },
+  { n = 9, title = "Blue Pianos", mbid = "275dc3f1-1398-418e-af98-7896e3e180b3" },
+  { n = 10, title = "Old Vienna's in the Groove", mbid = "f98e5291-0caa-4a86-a24a-905f8b84caac" },
+  { n = 11, title = "Breaking the Boogie", mbid = "11df4d3f-881f-4aa9-ab24-e34764fd3e40" },
+  { n = 12, title = "Wee Baby Blues", mbid = "d1b9555a-87ac-4456-857e-9ddbc374e59f" },
+]
+
+[[release]]
+mbid = "5fc5e72f-cf08-485d-a045-a3a7f9e31a66"
+title = "Paris All-Star Blues"
+type = "album"
+date = "1991"
+tracks = [
+  { n = 1, title = "The Jumpin' Blues", mbid = "e0f541d0-75e8-406b-9bd5-a23616b0c690" },
+  { n = 2, title = "Moten Swing", mbid = "f41f6598-add9-4212-b172-c989d8075f04" },
+  { n = 3, title = "I'm Just a Lucky So and So", mbid = "f0a4ed06-6d9e-4a38-a774-4c0f9c8a38c7" },
+  { n = 4, title = "Lonely Boy Blues", mbid = "48b71612-d36c-451c-b5c3-95a92d420643" },
+  { n = 5, title = "Parker's Mood", mbid = "b715861a-de53-41ac-ae40-42fdcc5223b7" },
+  { n = 6, title = "Say Forward, I'll March", mbid = "677dc3e9-4a2b-4b94-8e9b-7fc097a83ef6" },
+  { n = 7, title = "Tender Touch", mbid = "288a906b-0054-4640-b60a-cf978d312502" },
+  { n = 8, title = "Swingin' the Blues", mbid = "4354686d-3989-4dbb-bce6-fa49334df1e6" },
+  { n = 9, title = "Confessin' the Blues", mbid = "0d4c3d80-7017-4a70-93fc-dc1a8a3bf6a0" },
+  { n = 10, title = "Have You Ever Had the Blues", mbid = "5aff0e9c-e369-4606-8439-1888a91b290c" },
+  { n = 11, title = "Sebastian", mbid = "a615692f-6cc4-4cb4-8f28-44b2a2d57d86" },
+  { n = 12, title = "Vine Street Boogie", mbid = "f6618115-2201-4df5-b263-4bfe514970f3" },
+  { n = 13, title = "Hootie Blues", mbid = "e2d76107-6656-4130-94c8-2fddd879f92f" },
+]
+
+[[release]]
+mbid = "63eb7d98-8a59-4c91-a428-5c7bb99e17f8"
+title = "Blues from Kansas City"
+type = "album"
+date = "1992"
+tracks = [
+  { n = 1, title = "Swingmatism", mbid = "b02f7931-402e-4656-8c27-b1bd2345a4a7" },
+  { n = 2, title = "Hootie Blues", mbid = "b1cfdc33-f7a4-49a0-b3f1-0f6eb4772246" },
+  { n = 3, title = "Dexter Blues", mbid = "cc9518e0-531b-43ee-a641-0dff7baaed65" },
+  { n = 4, title = "Vine Street Boogie", mbid = "1591fc97-e896-48d8-87a6-34da67024ffa" },
+  { n = 5, title = "Confessin' the Blues", mbid = "fab655a9-1e3d-4fa2-9363-fd54b4646aca" },
+  { n = 6, title = "Hold 'Em Hootie", mbid = "dcf4938d-76f3-41e2-961c-601d60475ea5" },
+  { n = 7, title = "One Woman's Man", mbid = "83431eff-e8e8-4e26-be1f-29a8540e5e67" },
+  { n = 8, title = "'Fore Day Rider", mbid = "fe94c2a6-fd7e-4886-8f3b-f053d4fdd95d" },
+  { n = 9, title = "So You Won't Jump", mbid = "72b6f754-77bb-4ab9-92be-ea074c51381c" },
+  { n = 10, title = "New Confessin' the Blues", mbid = "3a146cdf-22fc-4e27-8d48-e471d43bec77" },
+  { n = 11, title = "Red River Blues", mbid = "fb664c99-f6fb-4946-8798-8229bcd3e5b7" },
+  { n = 12, title = "Baby Heart Blues", mbid = "1194f889-1f32-4bdb-b34c-62902df71112" },
+  { n = 13, title = "Cryin' Won't Make Me Stay", mbid = "6843db84-9628-48e0-8439-050b5b0bf2a1" },
+  { n = 14, title = "Hooite's Ignorant Oil", mbid = "4d8a57d0-b143-49ac-ad55-6856efb13334" },
+  { n = 15, title = "Lonely Boy Blues", mbid = "652cbaa5-9c62-4ce3-abbb-221f3d7fb49f" },
+  { n = 16, title = "Get Me On Your Mind", mbid = "19c692a1-a7f6-43fd-9334-08d26e8e5f7e" },
+  { n = 17, title = "The Jumpin' Blues", mbid = "645c5776-aec7-4018-8d4b-19947ea3071f" },
+  { n = 18, title = "Sepian Bounce", mbid = "7de088e9-025a-470e-ad3a-d56fedbfb4dc" },
+  { n = 19, title = "Say Forward, I'll March", mbid = "81349d38-2803-42c9-8eaf-c5cb150556e7" },
+  { n = 20, title = "Wrong Neighborhood", mbid = "66e227a5-4914-4871-a252-c7949ef96030" },
+  { n = 21, title = "Hometown Blues", mbid = "27abdacb-00f3-43db-a2c8-f37a54e119c8" },
+]
+
+[[release]]
+mbid = "72a46a3f-d69f-3ed5-8d98-cb59af35e9a2"
+title = "Jim & Jay's Christmas"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "Silent Night", mbid = "7a4b297b-186c-42aa-b756-5aeea9d14c88" },
+  { n = 2, title = "Christmas Night In Harlem", mbid = "39d687b1-051d-4088-8a00-81e657915a7e" },
+  { n = 3, title = "I'll Be Home For Christmas", mbid = "18561204-b296-4639-9c3a-67061578bd1a" },
+  { n = 4, title = "I Saw Mommy Kissing Santa Claus", mbid = "0dc183ea-e868-47c7-81a6-ef678429a2c6" },
+  { n = 5, title = "White Christmas", mbid = "28ef786e-dbdb-4661-a0e5-07d1a4d140bf" },
+  { n = 6, title = "It Came Upon The Midnight Clear", mbid = "b6d2ca43-f01c-452c-89dc-e1dcbe83e7fb" },
+  { n = 7, title = "Christmas In New Orleans", mbid = "a0e8918e-ed69-4946-9116-ef5bc2c68c87" },
+  { n = 8, title = "Jay's Christmas Candy", mbid = "dc6e4fc2-105e-4ef0-9454-ed8949f5cd8e" },
+  { n = 9, title = "Hark The Herald Angels Sing", mbid = "66b6adff-3f75-4a76-8641-a1d0b33122fa" },
+  { n = 10, title = "The Christmas Song", mbid = "f82d6935-69c9-470e-9c62-ad0beaca0e3a" },
+  { n = 11, title = "Rudolf The Red Nosed Reindeer", mbid = "abcb126b-7e75-43f9-8a95-a41b5ded72bf" },
+  { n = 12, title = "Hootie's Christmas Baby", mbid = "c79261d0-4119-4a1c-ae1f-d92a6b552d1e" },
+  { n = 13, title = "Silver Bells", mbid = "3899750c-eed4-4764-a62e-4ae8513b4a45" },
+  { n = 14, title = "Auld Lang Syne", mbid = "5ed34123-3413-4511-a508-c30d249e91f9" },
+]
+
+[[release]]
+mbid = "bcc7ff84-61f5-49ea-8358-695ea162df13"
+title = "Some Blues"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "I'm Gonna Sit Right Down and Write Myself a Letter", mbid = "1c8af136-eccb-4833-bc28-cdb2757c7013" },
+  { n = 2, title = "Gee Baby, Ain't I Good to You", mbid = "b2db634d-1b5d-4a6d-b52f-33676ccfe2bb" },
+  { n = 3, title = "Rompin' at Rudy's", mbid = "b7d73378-81fd-44e5-b9e8-cdd582d6c1d2" },
+  { n = 4, title = "Sweet Lorraine", mbid = "4581967d-7c19-4ffc-902c-e2e3191c24eb" },
+  { n = 5, title = "Daddling", mbid = "ab2cee1a-365c-48b7-80e9-d3f776591636" },
+  { n = 6, title = "Preaching Blues", mbid = "f227b0c3-f0e9-46f5-adae-de1709373587" },
+  { n = 7, title = "Ho House Blues", mbid = "0aa9795e-29bb-4f4a-9f71-811b33877e08" },
+  { n = 8, title = "Smoke Gets in Your Eyes", mbid = "847c63c7-5306-4ad3-9cae-32dfd338cab0" },
+  { n = 9, title = "Don't You Love Your Daddy No More", mbid = "6ed75f1d-6f48-45c6-8485-5304f69f77a6" },
+  { n = 10, title = "Hey Hootie!", mbid = "ec72435b-7546-44a4-8032-1bb49b3cdb62" },
+  { n = 11, title = "The Jumpin' Blues", mbid = "b8504f58-33ca-40f0-8ce2-3eadaede959e" },
+  { n = 12, title = "I Want a Little Girl", mbid = "15a6b62c-69db-469a-824d-2b3876189c5f" },
+  { n = 13, title = "Jazzpeak", mbid = "362970ba-fdea-4c99-b5db-441d00fd366d" },
+]
+
+[[release]]
+mbid = "4ba56b43-8a5d-3724-aa10-d930b4dd887f"
+title = "The Missouri Connection"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "The Missouri Connection", mbid = "940c0e73-29ac-47e5-a418-64027d1bb330" },
+  { n = 2, title = "I'm Getting Sentimental Over You", mbid = "46e1e7ca-00c6-434f-b161-e6718b966752" },
+  { n = 3, title = "I'm Just a Lucky So and So", mbid = "a7dc565a-db9a-4657-98f8-f73d38ecd490" },
+  { n = 4, title = "Jumpin the Blues", mbid = "3e9a45bd-36be-43dd-b8a7-a525a8c8ba2d" },
+  { n = 5, title = "Sweet Lorraine", mbid = "768a7ac9-faf1-4dd8-ad35-c1010a6dddcf" },
+  { n = 6, title = "Reflections", mbid = "72fa7c9b-5f82-411a-861f-36a41ea12e49" },
+  { n = 7, title = "What Am I Here For", mbid = "7390585f-8014-4ee9-8e04-c262f27282e1" },
+  { n = 8, title = "Fiddlin' Around", mbid = "828a66b8-0772-4e6f-838e-74b872ff21d2" },
+  { n = 9, title = "All of Me", mbid = "9e33b3aa-0df0-48ab-8675-993d757b526f" },
+  { n = 10, title = "In a Sentimental Mood", mbid = "f1e4a10f-8412-4de7-9b16-021f60e560b0" },
+  { n = 11, title = "There Will Never Be Another You", mbid = "b1d4ba72-3be4-4e06-98a7-6775ca00b0c0" },
+]
+
+[[release]]
+mbid = "5437e0ec-a3c0-4a07-8c3d-4ee5bb37ec69"
+title = "Vine Street Boogie"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "My Chile", mbid = "7f44f432-2a2a-4ff8-83ae-dc7e9959b4dc" },
+  { n = 2, title = "Hootie Blues", mbid = "88a1d8a9-b5ae-48c7-a5f1-67857e21e77c" },
+  { n = 3, title = "Satin Doll", mbid = "de049520-0e9e-4776-a249-1422f4834f65" },
+  { n = 4, title = "I’m Beginning to See the Light", mbid = "e894a238-a6a8-4c98-a46e-6b4b59e2abba" },
+  { n = 5, title = "Vine Street Boogie", mbid = "c07a036f-b9d6-450f-a24e-9db6eb3bad29" },
+  { n = 6, title = "Confessin’ the Blues", mbid = "64b6caea-5e01-4940-81d9-80557b906a7f" },
+  { n = 7, title = "Yardbird Waltz", mbid = "5aaf0ce7-3bd6-48a5-9a0d-22e327848fd9" },
+  { n = 8, title = "Hootie’s Ignorant Oil", mbid = "c22228bc-4700-487b-b4ff-79ede4922039" },
+]
+
+[[release]]
+mbid = "a577461a-4494-3566-a6de-ff72608e196e"
+title = "Marian McPartland's Piano Jazz: With Guest Jay McShann"
+type = "album"
+date = "1996"
+tracks = [
+  { n = 1, title = "Vine Street Boogie", mbid = "4610679b-15d9-4bec-9f93-742a523c3c16" },
+  { n = 2, title = "[conversation]", mbid = "55e6c982-93d7-403b-a7bd-197a9724d4ec" },
+  { n = 3, title = "Georgia on My Mind", mbid = "b268e3ef-89ce-4242-a2ef-bb23b18d860f" },
+  { n = 4, title = "[conversation]", mbid = "0f248cd7-127a-4a1e-8478-1130d1c18371" },
+  { n = 5, title = "'Deed I Do", mbid = "116612db-69db-44f1-87ba-b5de64f01a7d" },
+  { n = 6, title = "[conversation]", mbid = "b525cc4d-47ec-4aad-8963-8d8085469a2b" },
+  { n = 7, title = "Living Back Street for You", mbid = "550bd169-0134-483f-bf31-b950272d32c9" },
+  { n = 8, title = "[conversation]", mbid = "cbaccfdb-ca78-4d5e-9080-6fba23de12d1" },
+  { n = 9, title = "My Chile", mbid = "5498818e-58b5-401f-8cb8-a7696fc3399a" },
+  { n = 10, title = "[conversation]", mbid = "451d5117-4e12-46f7-9a03-d465ec50a9a3" },
+  { n = 11, title = "'Tain't Nobody's Bizness If I Do", mbid = "94e292e2-91cc-40ef-b71b-8ea295b61d0c" },
+  { n = 12, title = "[conversation]", mbid = "bc22dad0-650c-43cf-ac04-493906f77f23" },
+  { n = 13, title = "What's Your Story Morning Glory?", mbid = "f128b5a3-849c-4d1a-9f48-b02267ff099d" },
+  { n = 14, title = "[conversation]", mbid = "cf10bb68-4db9-4a5c-aba0-c6e950e4c1ef" },
+  { n = 15, title = "Confessin' the Blues", mbid = "c4f5ab99-418d-4ccc-b756-1417957fb90b" },
+  { n = 16, title = "[conversation]", mbid = "f116dbb0-69d2-4292-8079-00a1ceab27de" },
+  { n = 17, title = "Oh, Lady Be Good", mbid = "01f3ce54-7aed-4417-a95d-68fd2f3d16e4" },
+  { n = 18, title = "[conversation]", mbid = "ee040e69-41a4-412a-8bc6-b11a45b77135" },
+]
+
+[[release]]
+mbid = "e5e1a966-8bfa-442d-8925-b3cfe92c6be4"
+title = "Best Of Friends"
+type = "album"
+date = "1997"
+tracks = [
+  { n = 1, title = "'Deed I Do", mbid = "64366413-1965-42b7-a321-065a92fe9491" },
+  { n = 2, title = "One O'Clock Jump", mbid = "65cf760c-c548-4f8a-af68-fbbdfcdd2b58" },
+  { n = 3, title = "Going To Kansas City", mbid = "bfbfcdd3-ca33-48a8-9d5e-d2ed0f0a61cb" },
+  { n = 4, title = "One Sweet Blues", mbid = "e32e8872-92c6-4925-a177-ceb478c7362a" },
+  { n = 5, title = "Rosetta", mbid = "1f7cc850-057e-4176-9033-3cd2dd26c4a3" },
+  { n = 6, title = "How Deep Is The Ocean", mbid = "1a898d81-7910-4b60-90dc-904f5f85516b" },
+  { n = 7, title = "Anything", mbid = "a5bc2a02-e348-4e91-947f-c1cb1473192b" },
+  { n = 8, title = "Hello Little Girl", mbid = "6a548c69-74e4-46ff-b162-9da25449733d" },
+  { n = 9, title = "Lady Be Good", mbid = "64fbe5ec-c0f7-41a7-bbce-81e44ad82330" },
+  { n = 10, title = "Casey'S Shuffle", mbid = "e58a5cf8-8c3d-4433-a6ef-21a13dd874db" },
+  { n = 11, title = "The Stroll", mbid = "a34374bd-bf4d-465d-836c-22e0c2a6733d" },
+  { n = 12, title = "A Mess Of Trouble", mbid = "ce72af7d-c08e-4995-9845-fa151a9da11a" },
+  { n = 13, title = "Noodlin'", mbid = "70fafe68-b0f2-47b9-98b2-b55a5fa457cd" },
+  { n = 14, title = "Al's Theme", mbid = "6abee6bd-87c1-4013-addc-47889bd0bd1c" },
+]
+
+[[release]]
+mbid = "81515454-2e0c-4c5a-93e0-bb6da1a31827"
+title = "Jazz & Blues on Marians' Records"
+type = "album"
+date = "1997"
+tracks = [
+  { n = 1, title = "Hootie's Blues", mbid = "4257fd1f-a5ed-4b26-b43b-3f75ed8b591e" },
+  { n = 2, title = "If You Were Mine", mbid = "d13ca586-fcc7-4dfa-b468-0f0daf50a8d1" },
+  { n = 3, title = "Deep Purple", mbid = "577f381f-e7a8-48e9-8ea6-b3298f707876" },
+  { n = 4, title = "Bern Festival Jump", mbid = "a4d4f3bc-69ca-4ce6-a773-32ba5e5af6b1" },
+  { n = 5, title = "Four Day Creep", mbid = "825e030d-2fb2-4d30-8011-1cbe467cef17" },
+  { n = 6, title = "Ignorant Oil", mbid = "69cd9e42-a527-41f6-b02b-11a8d22c24c2" },
+  { n = 7, title = "J.C. To H.Z.", mbid = "f6c9784b-f4d6-4dac-9e86-008efa317f3a" },
+  { n = 8, title = "Mean to Me", mbid = "8e2a989f-79f1-42ca-a30c-4bfcd5b4b19f" },
+  { n = 9, title = "Chicago", mbid = "0d8ca439-b5f3-42a3-94e9-c9c23122eee1" },
+  { n = 10, title = "Backwater Blues", mbid = "b6bc85dd-e932-461e-9dbe-2f1de4979ecc" },
+  { n = 11, title = "Joshua", mbid = "cc7aa567-e3e6-4f6f-8ff1-702a409d4a2f" },
+]
+
+[[release]]
+mbid = "b95bab6e-d154-38b9-b33d-11ed2cebaa1c"
+title = "Hootie's Jumpin' Blues"
+type = "album"
+date = "1997-04-22"
+tracks = [
+  { n = 1, title = "Hootie Blues", mbid = "39a28684-341f-49d9-9f4d-8ec477179983" },
+  { n = 2, title = "Vine Street Boogie", mbid = "e293c0d8-feb9-44f9-b650-d44a535ccdf0" },
+  { n = 3, title = "'Fore Day Rider", mbid = "d9ecea46-fe4b-43c7-bff5-25dea4a242e5" },
+  { n = 4, title = "Hands Off", mbid = "3c5e3a4f-fe1b-4809-8635-b8f5b77a245a" },
+  { n = 5, title = "Profoundly Blue", mbid = "d6cd0bae-e559-4f46-b35f-9ea3f2b9de8c" },
+  { n = 6, title = "Doo Wah Doo", mbid = "d35107db-c1b6-40af-8c1f-8ae747dc1bb7" },
+  { n = 7, title = "I Want a Little Girl", mbid = "89143921-d1cc-4d84-8b77-99c7c76c2403" },
+  { n = 8, title = "Jumpin' the Blues", mbid = "074bad5b-71a7-4159-b58c-20b1dee85d28" },
+  { n = 9, title = "Confessin' the Blues", mbid = "0a265409-3ddc-4fdf-90dc-c90c513d3986" },
+  { n = 10, title = "Hootie Ignorant Oil", mbid = "e7137e8d-1bb8-4b3a-a3e1-0d7b5d1d958d" },
+  { n = 11, title = "Hootie Blues for Big Miller", mbid = "a26ee4ad-d5ab-4ef4-b382-48dc6b854f55" },
+  { n = 12, title = "Bonus Track Medley: Interview / Hootie's Blues for Big Miller / Hootie's Kansas City Boogie", mbid = "fa7985d5-f25c-44a2-b573-00685bdb2d50" },
+]
+
+[[release]]
+mbid = "cac7a23f-e99f-361c-b386-9437e68580e3"
+title = "Still Jumpin' the Blues: With Duke Robillard and Maria Muldaur"
+type = "album"
+date = "1999-04-20"
+tracks = [
+  { n = 1, title = "Goin' to Chicago", mbid = "d425cf7b-cc8d-4a4c-8513-ddbcbcc37fb6" },
+  { n = 2, title = "Moten Swing", mbid = "1ff81beb-41c0-447b-970c-19fc4f41c313" },
+  { n = 3, title = "Sunny Side of the Street", mbid = "da85c9d9-44f9-45a0-9408-da89d4050284" },
+  { n = 4, title = "Ain't Nobody's Business", mbid = "960fbfc2-429b-48c4-8a45-a82360df371a" },
+  { n = 5, title = "Come on Over to My House", mbid = "0ee6fd95-7ea3-4c5b-8519-51937a551753" },
+  { n = 6, title = "Trouble in Mind", mbid = "78363541-1b35-40c5-935e-ff672f3d91ab" },
+  { n = 7, title = "Say Forward, I'll March", mbid = "e451711d-919d-4788-aac5-7cf0e3ee18b2" },
+  { n = 8, title = "Backwater Blues", mbid = "5f2e1876-d857-450d-89c3-eea5304762a0" },
+  { n = 9, title = "She's Got It", mbid = "b4aca8a7-5298-44e4-aee9-fc5dcbebb6af" },
+  { n = 10, title = "Hootie's K.C. Christmas Prayer", mbid = "700ddd0a-56c7-431f-9c08-d4fe4ce2f012" },
+  { n = 11, title = "Interview With Jay McShann", mbid = "8c4a9993-1514-40a0-aac2-b3b36f9a1358" },
+]
+
+[[release]]
+mbid = "de5d9b22-f101-4b05-9896-444ae6a923a7"
+title = "What a Wonderful World"
+type = "album"
+date = "1999-11-09"
+tracks = [
+  { n = 1, title = "Piney Brown Blues", mbid = "63004a42-0f56-4ae0-9d35-d0223e57e636" },
+  { n = 2, title = "Cherry Red", mbid = "f1365889-8255-4bf7-be22-a5a833ab7c01" },
+  { n = 3, title = "Just for You", mbid = "001e91ae-57bb-46b7-b117-4aa8b8db16aa" },
+  { n = 4, title = "Gee Baby Ain't I Good to You", mbid = "a32644bd-bfad-4122-9ef8-04ee37e1d6c8" },
+  { n = 5, title = "Crazy Legs and Friday Strut", mbid = "a9cdb94e-9750-4c26-a96e-676c26ff1168" },
+  { n = 6, title = "Rain Is Such a Lonesome Sound", mbid = "935dfe30-1d2a-45bc-8108-a68b38896580" },
+  { n = 7, title = "Land of Dreams", mbid = "3730a971-ce16-46c1-be55-1f359eb7a453" },
+  { n = 8, title = "Lonely Boy Blues", mbid = "a2600a64-f9a6-426b-9d5f-e1e5c83728eb" },
+  { n = 9, title = "Hot Biscuits", mbid = "2b9a0c2e-9848-478b-8c32-2b946b5a5dec" },
+  { n = 10, title = "Blue Monday", mbid = "a67e520a-4f49-456b-8242-f434e84c2489" },
+  { n = 11, title = "What a Wonderful World", mbid = "7bf196cd-026f-482f-a258-b4582c9682dc" },
+  { n = 12, title = "Until the Real Thing Comes Along", mbid = "3bacad06-ca00-401a-ac99-1b5ae0475898" },
+]
+
+[[release]]
+mbid = "09955b47-0317-4e17-8c30-51d4404d5b4a"
+title = "Goin' to Kansas City"
+type = "album"
+date = "2003-09-23"
+tracks = [
+  { n = 1, title = "Kansas City", mbid = "e518f741-8a81-4e11-987f-a8059bdc77ef" },
+  { n = 2, title = "Trouble in Mind", mbid = "5b4413ee-c2d5-45bd-ade4-d30182a5ece4" },
+  { n = 3, title = "When I Grow Too Old to Dream", mbid = "f8a7af44-263c-48fa-abac-7b67062530c8" },
+  { n = 4, title = "Nasty Attitude", mbid = "e57789db-eff1-4fe6-82d2-8295c3b9e49f" },
+  { n = 5, title = "My Chile", mbid = "d5088da2-67ef-4c72-a4ed-80512c865b53" },
+  { n = 6, title = "Wrong Neighborhood", mbid = "262c7cc1-1863-4af5-ad4c-975ed157a540" },
+  { n = 7, title = "Just for You", mbid = "b3ba7c0c-70e4-4a3e-aa65-8a088b71f5ba" },
+  { n = 8, title = "Confessin' the Blues", mbid = "4f7b05f5-ec0c-4ffa-abb4-540f2ccdf369" },
+  { n = 9, title = "Kansas City (Revisited)", mbid = "c2b7c3f9-98f7-4d5d-bb67-049817f3c598" },
+  { n = 10, title = "Jay and Johnnie Conversation", mbid = "9a2be75d-b892-490c-8a55-6dd60aaba12f" },
+  { n = 11, title = "Some Kinda Crazy", mbid = "7ea37b53-73e2-4d85-a6c1-fd2f5e3c0cca" },
+  { n = 12, title = "One Woman's Man", mbid = "d63ded2b-8ae7-4d24-ae37-16c2a8a94ae7" },
+  { n = 13, title = "Doo Wah Doo", mbid = "e68e543e-941d-4928-a11f-240fe9299577" },
+  { n = 14, title = "'Fore Day Rider", mbid = "3cdb0599-5b27-492b-9036-a8239195578a" },
+  { n = 15, title = "Ain't Nobody's Business", mbid = "4ce5b07b-a825-4f65-989d-8ffb99f040ca" },
+  { n = 16, title = "The Fish Fry Boogie", mbid = "89607818-96b6-4e14-a114-ba277e554bae" },
+  { n = 17, title = "Crying Won't Make Me Stay", mbid = "4825cb0b-e957-4850-b0cd-e826967d8858" },
+  { n = 18, title = "Interview (Jay at Home and at His Piano)", mbid = "8fcc83b9-d494-4b75-a366-326c24cd4a89" },
+]
+
+[[release]]
+mbid = "1191413d-f5d8-46e3-a76b-5c7e02b9f400"
+title = "After Hours"
+type = "album"
+date = "2023-05-10"
+tracks = [
+  { n = 1, title = "After Hours", mbid = "8ae5dab3-0284-4d00-906d-fe126566e597" },
+  { n = 2, title = "Kansas City Blues", mbid = "9ed29503-9d16-4773-9681-eb6ae751f16c" },
+  { n = 3, title = "How Long Blues", mbid = "b2a45d52-58bc-49bb-bc04-4ecddb3bf13e" },
+  { n = 4, title = "The Staggers", mbid = "97d10c2c-7c88-4653-bb02-a10dc04cbee0" },
+  { n = 5, title = "Vognporten Boogie", mbid = "ca4b1789-2291-48b4-962e-dc50b7053e47" },
+  { n = 6, title = "Ace in the Hole", mbid = "41c04924-9a15-41fc-9d1d-93c1fefc25f2" },
+  { n = 7, title = "Yardbird Waltz", mbid = "925b2c91-930e-410c-b0b3-45ce5914d0fd" },
+  { n = 8, title = "Man From Muskogee", mbid = "0ab2e381-78a5-4136-922b-f2299fbef270" },
+  { n = 9, title = "Diblin' and Dablin'", mbid = "b21659cf-bc3f-4d26-9fb0-58e7cf1e64b8" },
+  { n = 10, title = "Fore Day Rider", mbid = "f48162ea-67b8-4733-a0af-d2af588ef84c" },
+  { n = 11, title = "Tain't Nobody's Business", mbid = "99296707-179e-4f2f-b89d-38cfff42d670" },
+  { n = 12, title = "Doo-Wah-Doo", mbid = "a4ed16f7-e0ea-4398-8933-13db614926b8" },
+  { n = 13, title = "Hot Biscuits", mbid = "9096e3e9-5a59-4521-b296-5c2e7096b29b" },
+  { n = 14, title = "Cherry Red", mbid = "45c7b20c-20de-4f47-8b57-cd8ca861f784" },
+  { n = 15, title = "Jumpin' With McShann", mbid = "5665275a-67dd-4571-91d2-21b00ba0bcef" },
+  { n = 16, title = "After Hours", mbid = "73922475-9163-439b-9a53-7dfeffd3fc27" },
+]
+
+[[release]]
+mbid = "0cee5368-4cd2-42e4-807b-8d17d947ec3e"
+title = "Early Bird"
+type = "ep"
+tracks = [
+  { n = 1, title = "The Jumpin' Blues", mbid = "e07bded1-263b-4f53-b7c6-1c5703769cb3" },
+  { n = 2, title = "Hootie Blues", mbid = "5e24b4cc-0d99-40d4-83e1-7908bc6cfaa5" },
+  { n = 3, title = "Sepian Bounce", mbid = "5dc343d9-774f-4536-bb97-f03ea2bfebd4" },
+  { n = 4, title = "Swingmatism", mbid = "fd2c547c-7469-4406-8f59-c9753886ce90" },
+]
+
+[[release]]
+mbid = "4caa28de-e78d-40ea-9b24-85917375be5d"
+title = "Jimmy Witherspoon & Jay McShann"
+type = "album"
+tracks = [
+  { n = 1, title = "Ain't Nobody's Business", mbid = "4e76b762-1c18-44ca-93ac-b6ff6d88ab0d" },
+  { n = 2, title = "In the Evening", mbid = "d66703e5-9f34-43f2-9469-1b37c8aa094a" },
+  { n = 3, title = "Frog-I-More", mbid = "bcc037bb-546b-4233-81a2-9d7e5cde2a26" },
+  { n = 4, title = "McShann Bounce", mbid = "422ade1f-bb17-4a09-a1c7-1e0264db1ac1" },
+  { n = 5, title = "How Long Blues", mbid = "3ad4cb1c-a820-42cb-83e6-866bfcd38181" },
+  { n = 6, title = "Money's Getting Cheaper", mbid = "afdfbd30-947a-45d1-9ad7-6b3634624602" },
+  { n = 7, title = "Skidrow Blues", mbid = "a4988cc6-ac02-4b2b-8f46-f1cd4db8f69f" },
+  { n = 8, title = "Spoon Calls Hootie", mbid = "9f3d1d3c-4a6e-4d92-aa07-112a9823915b" },
+  { n = 9, title = "Backwater Blues", mbid = "b0d6017c-7c7f-451e-bd92-244411da6eb0" },
+  { n = 10, title = "Jumpin' With Louis", mbid = "ae045a82-148d-4fc3-b6cc-ea10c4e58f2d" },
+  { n = 11, title = "Destruction Blues", mbid = "cfa56a6f-0d62-4e7a-9536-18de292bd423" },
+  { n = 12, title = "Ain't Nobody's Business", mbid = "8053e8e3-5b04-4b50-9953-81f11596d890" },
+  { n = 13, title = "Hot Biscuits", mbid = "b79797e8-12ab-4310-b22d-9522a4ee0a53" },
+  { n = 14, title = "Slow Drag Blues", mbid = "f487bda5-c39a-4238-bc07-0c42a9f5cecd" },
+  { n = 15, title = "M.R. Boogie", mbid = "eb97105d-91f8-4304-a9e6-5212f4977732" },
+  { n = 16, title = "Buttermilk", mbid = "ba61c171-11bd-4d2f-bc13-40b0867f9c45" },
+  { n = 17, title = "Skidrow Blues", mbid = "ffa601ad-749c-4dfa-a04a-ced0563462b6" },
+  { n = 18, title = "Soft Winds", mbid = "798fc60e-e73a-439d-9275-dd85b09b45be" },
+  { n = 19, title = "No Name Boogie", mbid = "41d7fc59-3927-4ffd-8327-52715b51f2bd" },
+  { n = 20, title = "Thinking About My Baby", mbid = "49f14537-77f2-4763-8665-6b11417129a4" },
+  { n = 21, title = "Geronimo", mbid = "fbc328cb-89d8-4c82-8c63-f8aee2ba82ff" },
+  { n = 22, title = "Twelve O'Clock Whistle", mbid = "eee0bc08-3181-458b-a815-b84913ae0973" },
+  { n = 23, title = "Mellodrag", mbid = "faba9118-76c3-435c-8624-3ce2338e2a8f" },
+  { n = 24, title = "Eatin' Watermelon", mbid = "ab89863e-7cce-4cca-801c-aae57542527d" },
+]

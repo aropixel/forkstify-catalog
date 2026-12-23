@@ -1,0 +1,120 @@
+format = 1
+
+[[release]]
+mbid = "116b94a2-4361-3ec2-af92-270d97dc10f9"
+title = "Cut"
+type = "album"
+date = "1979-09"
+spotify = "0TfUvdJAj5ggwaLihQQ5qs"
+tracks = [
+  { n = 1, title = "Instant Hit", mbid = "4be0d7e8-076f-49b6-bcf4-6d0673fb1969" },
+  { n = 2, title = "So Tough", mbid = "40e429fe-56a6-4d0f-a895-a4d9d632812f" },
+  { n = 3, title = "Spend, Spend, Spend", mbid = "d3f0b589-312b-42c9-8cdc-54d2e364e458" },
+  { n = 4, title = "Shoplifting", mbid = "90015772-9813-4b25-bbbf-76fc4389153e" },
+  { n = 5, title = "FM", mbid = "e4569221-44c9-422e-b062-fdf3af4fac08" },
+  { n = 6, title = "Newtown", mbid = "380de17c-22ea-4ced-8dcd-8ecf47f4ab23" },
+  { n = 7, title = "Ping Pong Affair", mbid = "8e91a1ae-587b-4610-a286-4aafea20ce1e" },
+  { n = 8, title = "Love und Romance", mbid = "bc443beb-12cf-4985-ace3-3823704511d3" },
+  { n = 9, title = "Typical Girls", mbid = "23aadf53-597f-43e3-a3c9-ce4e75bedb6e" },
+  { n = 10, title = "Adventures Close to Home", mbid = "6639e147-e282-48c8-84c8-12a2f68294ca" },
+]
+
+[[release]]
+mbid = "d16f02a0-4b1e-3301-8b52-4ab7f6b0cce4"
+title = "Typical Girls"
+type = "single"
+date = "1979-09-21"
+tracks = [
+  { n = 1, title = "Typical Girls", mbid = "69f16070-3c24-4d6a-a4d7-7a04899a8a1e" },
+  { n = 2, title = "I Heard It Through the Grapevine", mbid = "98607ec9-ba33-4244-a0aa-1830c8476117" },
+]
+
+[[release]]
+mbid = "f88fddde-2c55-3f8b-9dcd-248dc5ceb8c6"
+title = "In the Beginning There Was Rhythm / Where There’s a Will There’s a Way"
+type = "single"
+date = "1980-03-07"
+tracks = [
+  { n = 1, title = "In the Beginning There Was Rhythm", mbid = "a8167d79-1d44-4f68-93ad-cc0d0bfb8a07" },
+  { n = 2, title = "Where There’s a Will There’s a Way", mbid = "25d2b7c2-bcbc-46da-9c19-57ff86712f57" },
+]
+
+[[release]]
+mbid = "64b9bd8c-d226-35f4-91a0-c159591172fc"
+title = "Man Next Door"
+type = "single"
+date = "1980-06-04"
+tracks = [
+  { n = 1, title = "Man Next Door", mbid = "dcd6066b-c0fa-4aa1-9c9b-87526deaf25a" },
+  { n = 2, title = "Man Next Door (version)", mbid = "3cd82b3a-f33d-42ea-9cee-675898b3b3f7" },
+]
+
+[[release]]
+mbid = "e24d020c-5eca-3bcd-a65a-ff8e5cf3fa9a"
+title = "Animal Space"
+type = "single"
+date = "1980-10-18"
+tracks = [
+  { n = 1, title = "Animal Space", mbid = "0397fbbe-5014-40bf-b15f-7c3f3c3ae873" },
+  { n = 2, title = "Animal Spacier", mbid = "7134c05a-7749-4e04-81a6-1053be1af4b6" },
+]
+
+[[release]]
+mbid = "1dabedd4-34e3-3126-9d5d-843b216b9690"
+title = "Earthbeat"
+type = "single"
+date = "1981-08"
+tracks = [
+  { n = 1, title = "Earthbeat", mbid = "89005427-3aef-462a-a8e7-341ac357bf0a" },
+  { n = 2, title = "Begin Again, Rhythm", mbid = "7ef3eafb-2a33-41b3-ad6b-f11495277f99" },
+]
+
+[[release]]
+mbid = "ac3061cf-5588-36ad-909b-ec313eaa0532"
+title = "Return of the Giant Slits"
+type = "album"
+date = "1981-10"
+tracks = [
+  { n = 1, title = "Earthbeat", mbid = "6186de49-60ea-4122-8b29-1cf562821b36" },
+  { n = 2, title = "Or What It Is?", mbid = "4c3e00d4-7556-4abc-80d8-c1848cdf69e4" },
+  { n = 3, title = "Face Place", mbid = "650cc174-14ef-49af-9782-021e29754a73" },
+  { n = 4, title = "Walk About", mbid = "863a9ea2-9923-4231-9b3e-f1b6fe14d1ca" },
+  { n = 5, title = "Difficult Fun", mbid = "226bea2c-ce5c-46cf-8965-8379489102df" },
+  { n = 6, title = "Animal Space / Spacier", mbid = "b9f25c5f-d6f4-48b3-abf1-72ad4793a867" },
+  { n = 7, title = "Improperly Dressed", mbid = "f34dd275-a047-4987-ba58-3de32a29ab37" },
+  { n = 8, title = "Life on Earth", mbid = "e1eecb29-0539-4e4b-8d21-009a88f87706" },
+]
+
+[[release]]
+mbid = "aff23355-76e1-39e9-99f4-159dfb47931f"
+title = "Revenge of the Killer Slits"
+type = "single"
+date = "2006-10-17"
+tracks = [
+  { n = 1, title = "Slits Tradition", mbid = "816c1ede-13bb-4818-9b17-0a8572c946d0" },
+  { n = 2, title = "Number One Enemy", mbid = "d9e92dc8-a0a8-46b3-9318-449a94c8e9bf" },
+  { n = 3, title = "Kill Them With Love", mbid = "4ac97f36-75ef-48a7-93bb-0703e51fb87a" },
+]
+
+[[release]]
+mbid = "4f77ec4a-021f-4b04-83be-a27a992a512d"
+title = "Trapped Animal"
+type = "album"
+date = "2009-10-05"
+tracks = [
+  { n = 1, title = "Ask Ma", mbid = "9bc0da94-e96b-4b59-a417-08a19fe49921" },
+  { n = 2, title = "Lazy Slam", mbid = "585a29f2-a764-4ce6-aac2-1e173da29709" },
+  { n = 3, title = "Pay Rent", mbid = "2a8253a7-8d76-404a-97e1-a660056dbbec" },
+  { n = 4, title = "Reject", mbid = "789083b5-9d6a-47d9-97ed-8d6f38cde01c" },
+  { n = 5, title = "Trapped Animals", mbid = "85bd4715-56b2-4722-9a40-fd14e0676565" },
+  { n = 6, title = "Issues", mbid = "aabbf398-a9c6-44ba-9b3f-cc7c3937cf7a" },
+  { n = 7, title = "Peer Pressure", mbid = "234322f2-144f-4feb-87e7-97423a36c3ee" },
+  { n = 8, title = "Partner From Hell", mbid = "1eb8b19e-0777-4f3a-abc3-fba9288e6ebf" },
+  { n = 9, title = "Babylon", mbid = "4a579af4-24f7-4e72-aca2-476c8e687589" },
+  { n = 10, title = "Cry Baby", mbid = "b6025a03-5a8d-4de8-8e29-bf9de24c67e8" },
+  { n = 11, title = "Reggae Gypsy", mbid = "7385fab8-f054-4e87-991d-ec5d5f26ba84" },
+  { n = 12, title = "Be It", mbid = "03b2891c-39d3-4f96-a567-3c19023ea75f" },
+  { n = 13, title = "Can't Relate", mbid = "1beaf109-8d62-46b4-a0f5-cff2137ba998" },
+  { n = 14, title = "Had a Day", mbid = "78fce132-5ef4-421f-ab07-3ee779e36fa1" },
+  { n = 15, title = "[untitled]", mbid = "8c9e323c-c64a-4eb3-b062-3d480098efb7" },
+]

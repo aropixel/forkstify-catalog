@@ -1,0 +1,77 @@
+format = 1
+
+[[release]]
+mbid = "18037a41-2695-3a8f-a732-f6653a7f125b"
+title = "The Stooges"
+type = "album"
+date = "1969-08-05"
+spotify = "3MANoCcmaHWeXSuWiO3iVo"
+tracks = [
+  { n = 1, title = "1969", mbid = "50a1b36d-7054-42e7-bb56-f67c1b355fc1" },
+  { n = 2, title = "I Wanna Be Your Dog", mbid = "dce4a14b-d63d-4b60-8fb9-f160dc3043a2" },
+  { n = 3, title = "We Will Fall", mbid = "e882c102-7923-4909-9181-75beba8c44a4" },
+  { n = 4, title = "No Fun", mbid = "a7581aff-fda9-40bd-85f0-e01aaa612b2e" },
+  { n = 5, title = "Real Cool Time", mbid = "1721d648-fe7c-44de-a29f-7ca729846883" },
+  { n = 6, title = "Ann", mbid = "7d557717-8acd-42a5-a35a-90f506426982" },
+  { n = 7, title = "Not Right", mbid = "ad2f6f55-ae3d-4c43-a838-c3008bdd73fb" },
+  { n = 8, title = "Little Doll", mbid = "5c57f2fb-d4a0-44af-8fbd-a47e4b40dd92" },
+]
+
+[[release]]
+mbid = "edd57263-df77-3f1a-8803-8beb5d5b1a64"
+title = "Fun House"
+type = "album"
+date = "1970-07-07"
+spotify = "5qhXaVIC5BdE4a5Kq1FMZG"
+tracks = [
+  { n = 1, title = "Down on the Street", mbid = "bf3b4028-b400-47bf-9bad-73b12a2aead4" },
+  { n = 2, title = "Loose", mbid = "258eb7c1-3126-45c9-8d70-f5c79a96788c" },
+  { n = 3, title = "T.V. Eye", mbid = "b5bff735-2965-4a14-9020-d4f4f5c017a3" },
+  { n = 4, title = "Dirt", mbid = "46a18089-09c6-4281-853b-27c524fef7af" },
+  { n = 5, title = "1970", mbid = "523fc0d1-e8a2-45af-95b7-68f4a4ec6b85" },
+  { n = 6, title = "Fun House", mbid = "78e7d38f-b755-4de7-9751-bc09f89e10ca" },
+  { n = 7, title = "L.A. Blues", mbid = "44ca62ef-f3fa-4379-9749-6304ac1088bd" },
+]
+
+[[release]]
+mbid = "6ad91d96-2848-42f3-9738-9345a316f15d"
+title = "Extended Play"
+type = "ep"
+date = "2005-05-30"
+spotify = "5g2XKqBttknmv1PUkiz96V"
+tracks = [
+  { n = 1, title = "Hard to Beat", mbid = "289e900f-aca1-4d36-91b7-da8cdc8fa515" },
+  { n = 2, title = "Head On", mbid = "aa914a54-fc43-4783-948d-9ff156be7577" },
+  { n = 3, title = "I Got a Right", mbid = "55064c97-bdfd-490e-b97e-690fd62857ed" },
+]
+
+[[release]]
+mbid = "1e0da02b-85f2-3566-8151-5eb45e9f80f4"
+title = "The Weirdness"
+type = "album"
+date = "2007-03-06"
+spotify = "5S38cTeAWT2aqlArzdWbuc"
+tracks = [
+  { n = 1, title = "Trollin'", mbid = "39888d30-95c7-4a12-a877-7c48fc697960" },
+  { n = 2, title = "You Can't Have Friends", mbid = "c2e15b60-79e6-4b32-a8ef-235304f4c6f6" },
+  { n = 3, title = "ATM", mbid = "f525f19e-aca8-48d7-8a52-975f437d7a0c" },
+  { n = 4, title = "My Idea of Fun", mbid = "8dc5c714-821d-4322-999a-c6e0b56a42ab" },
+  { n = 5, title = "The Weirdness", mbid = "7a5bf439-b715-40c7-b3c1-f755537a5977" },
+  { n = 6, title = "Free & Freaky", mbid = "c847ae0e-8083-4ec3-9ecb-eca44ecff97f" },
+  { n = 7, title = "Greedy Awful People", mbid = "40970be5-f395-4f4d-8d08-e86a1ffc8a58" },
+  { n = 8, title = "She Took My Money", mbid = "6bd96ca2-8a03-4dfc-83cc-fd08666ed167" },
+  { n = 9, title = "The End of Christianity", mbid = "f8df8181-4a3f-4f59-ab57-e7e896535ba6" },
+  { n = 10, title = "Mexican Guy", mbid = "46d31ff5-6aaa-48e3-a10a-afd0de79437d" },
+  { n = 11, title = "Passing Cloud", mbid = "adccff69-0f33-47f4-a845-0790d7ff10e7" },
+  { n = 12, title = "I'm Fried", mbid = "f71f6b14-e829-43d1-99dc-29a7399d0a06" },
+]
+
+[[release]]
+mbid = "8ab80090-2a3f-4a21-995f-dbcc1e2ce893"
+title = "No Fun"
+type = "single"
+date = "2013-04-20"
+tracks = [
+  { n = 1, title = "No Fun", mbid = "a7581aff-fda9-40bd-85f0-e01aaa612b2e" },
+  { n = 2, title = "No Fun", mbid = "1233555e-dd91-4d7e-920b-0f86ec264b44" },
+]

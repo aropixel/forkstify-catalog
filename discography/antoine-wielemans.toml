@@ -1,0 +1,18 @@
+format = 1
+
+[[release]]
+mbid = "c244c794-c0dc-4132-a0f0-8ece1e1d4e03"
+title = "Vattetot"
+type = "album"
+date = "2021-11-05"
+tracks = [
+  { n = 1, title = "Sel", mbid = "e3697577-98ca-4d95-8a4c-4a0b85eb2c59" },
+  { n = 2, title = "Chien", mbid = "f9d6d7ed-e6b9-4d3e-b809-9883ab09d06a" },
+  { n = 3, title = "Bruxelles", mbid = "00b6b617-70a3-4ffb-8cff-1687f34a57c2" },
+  { n = 4, title = "Poéie", mbid = "f06def4f-a3dc-417e-88b2-5e6b7d64d85a" },
+  { n = 5, title = "De l'Or", mbid = "9604ab66-962e-4d8b-9468-cfe62fc6890d" },
+  { n = 6, title = "Samedikea", mbid = "5a0f4c38-d2b2-46f2-b54e-78cdf5cadd2d" },
+  { n = 7, title = "Ici", mbid = "dce935ab-eaf2-4d71-8bba-f017d7e3e1db" },
+  { n = 8, title = "Fin d'été", mbid = "3c01db28-f466-4376-bc6e-24a3f8c103f9" },
+  { n = 9, title = "Blanche", mbid = "6e4d176e-f870-4a64-9fd3-8f41f9657fa4" },
+]

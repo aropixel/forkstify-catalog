@@ -1,0 +1,109 @@
+format = 1
+
+[[release]]
+mbid = "d8e8cf5f-613a-4755-b910-92a8d0c24308"
+title = "Waves / Death Suite"
+type = "single"
+date = "2009-08-23"
+spotify = "48lTirKJr3KPyjFKS0AjM4"
+tracks = [
+  { n = 1, title = "Waves", mbid = "47a1048e-921c-4fce-ae77-98ad0200ffa5" },
+  { n = 2, title = "Death Suite", mbid = "3a58bfab-0625-4b3b-9308-631d6f2212c0" },
+]
+
+[[release]]
+mbid = "8390fac6-b6f2-4760-bb3b-7af78765a456"
+title = "Waves Remake / Remaking Waves"
+type = "single"
+date = "2009-11-22"
+spotify = "7oYrBKB1aRdJ10B2xiqtDS"
+tracks = [
+  { n = 1, title = "Waves (Chilly Gonzales Piano remake)", mbid = "258bf4f9-b43e-4988-b866-071a4ba1f90c" },
+  { n = 2, title = "Remaking Waves", mbid = "535d6eb4-ce8f-4a90-87f7-24c1d0fcce63" },
+]
+
+[[release]]
+mbid = "7533f60e-361c-4c8f-bce7-deace3fe2622"
+title = "Avalanche / Lemonade"
+type = "single"
+date = "2010-03-17"
+spotify = "7pFcGvVBaGdBO2VoRO3qpW"
+tracks = [
+  { n = 1, title = "Lemonade (Justin Robertson's Deadstock 33's remix)", mbid = "eddf4991-e1e6-4b0d-a7ee-439cb183cacf" },
+]
+
+[[release]]
+mbid = "81bb71fd-3a04-4107-aa34-e4a9d2b71fc3"
+title = "Avalanche (Terminal Velocity)"
+type = "single"
+date = "2011-07-25"
+spotify = "5hHWnrAQqGJgFJpaaEtdfJ"
+tracks = [
+  { n = 1, title = "Avalanche (Terminal Velocity)", mbid = "667dd777-7f24-4c95-8e65-0c49465356bd" },
+]
+
+[[release]]
+mbid = "e9f01000-266b-4c28-94be-06113aab6107"
+title = "Roland Rat / Brain Storm"
+type = "single"
+date = "2012-04-01"
+spotify = "4rQEr5r9X7qp4KSoOaEWLf"
+tracks = [
+  { n = 1, title = "Roland Rat", mbid = "cd117bac-f32d-4d71-b082-cad56457ff44" },
+  { n = 2, title = "Brain Storm", mbid = "bbcee361-7a9b-4842-913b-3cf82f843f98" },
+]
+
+[[release]]
+mbid = "f70bcee0-57c3-42c7-98f7-94f4db62de52"
+title = "A Sydney Jook"
+type = "single"
+date = "2012-09-03"
+spotify = "539RVcgPkmCEJnUQ833BKy"
+tracks = [
+  { n = 1, title = "A Sydney Jook", mbid = "049f6521-7591-4ddd-82f1-b43ba65c9677" },
+  { n = 2, title = "A Sydney Jook (Bok Bok Remix)", mbid = "49d5b5a6-d40e-4efb-be45-69895877cb64" },
+  { n = 3, title = "A Sydney Jook (Willie Burns Freedom Remix)", mbid = "362df678-f3cc-48f0-a08a-3f40365ba021" },
+]
+
+[[release]]
+mbid = "40805812-83f3-40c2-ade7-45e462abe178"
+title = "Illumination"
+type = "ep"
+date = "2013-11-29"
+tracks = [
+  { n = 1, title = "A Hold on Love", mbid = "39730334-3478-48ab-988d-8d18d900126e" },
+  { n = 2, title = "Bang", mbid = "9e8fe4ab-193c-4c0c-9648-dfbc25c49164" },
+  { n = 3, title = "Check Out Your Mind", mbid = "655cd4f5-9333-4d90-93d8-f5a3ae2db01f" },
+]
+
+[[release]]
+mbid = "7ad1dd5c-546a-4a53-a01a-e5157b1670c8"
+title = "Spectrum / Silver Echoes"
+type = "single"
+date = "2018-11-09"
+tracks = [
+  { n = 1, title = "Spectrum", mbid = "2747d9fb-cab3-448e-8d00-ba41b9a2d337" },
+  { n = 2, title = "Silver Echoes", mbid = "129cc72a-c24f-49df-8ef6-d664541ece6e" },
+]
+
+[[release]]
+mbid = "fe0ad208-0a98-4d56-82fc-4cc41ea8bf72"
+title = "Spectrum / Silver Echoes (Matrixxman and Machine Woman Remixes)"
+type = "ep"
+date = "2019-03-08"
+tracks = [
+  { n = 1, title = "Spectrum (Matrixxman Highway remix)", mbid = "26faee44-88b7-4ba5-93c9-20adcee804d7" },
+  { n = 2, title = "Silver Echoes (Minimal Machine Woman remix)", mbid = "fc9ad738-bd1a-421e-a06e-31a3576c2f76" },
+  { n = 3, title = "Silver Echoes (True Machine Woman remix)", mbid = "2e20e24e-8f28-44a1-8bd0-4830a7325dec" },
+]
+
+[[release]]
+mbid = "d5daa420-f168-4c6e-ae61-dcff28d9a31a"
+title = "Automatic - Remixes"
+type = "ep"
+date = "2021-04-30"
+tracks = [
+  { n = 1, title = "Automatic", mbid = "45dd81ca-1d1d-4596-ab84-887fbc98fa65" },
+  { n = 2, title = "Automatic (Palms Trax remix)", mbid = "c1bb4f44-36e4-4e78-88ab-31a4789ae17c" },
+  { n = 3, title = "Automatic (LA Priest remix)", mbid = "d4c7d9d0-bdcb-44f9-a9a1-853c6f9a5590" },
+]

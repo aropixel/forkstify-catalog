@@ -1,0 +1,419 @@
+format = 1
+artists = [
+  "b4d31609-8343-46f8-ad6a-728c5860c53e",  # Julien Doré
+  "cbf1d15d-a8db-4fee-89f8-3138ca0ea0cd",  # Julien Doré and The Bash
+]
+
+[[release]]
+mbid = "fe49a4df-521a-3898-b0d6-914452cb75a0"
+title = "Moi… Lolita"
+type = "single"
+date = "2007-08-27"
+spotify = "2rSikm5lNLy8ExzFMUHc7c"
+tracks = [
+  { n = 1, title = "Moi… Lolita", mbid = "f280ee3e-f268-4a52-8f66-0d72ab83f42c" },
+  { n = 2, title = "Moi… Lolita (Dig Up Elvis version)", mbid = "45d13e9d-be2c-47dc-8383-be6b284db379" },
+  { n = 3, title = "Freaky New Child", mbid = "98564884-f4fe-43d3-97de-c909c720d630" },
+]
+
+[[release]]
+mbid = "fe67672a-a029-4d49-a90c-b4833cb4fb7c"
+title = "Les Limites"
+type = "single"
+date = "2008"
+tracks = [
+  { n = 1, title = "Les Limites (radio version)", mbid = "6b94daa7-6aa6-44de-a6d6-21ab15ccce40" },
+]
+
+[[release]]
+mbid = "14f962a3-cc58-3576-a027-ac65bc82f76d"
+title = "Ersatz"
+type = "album"
+date = "2008-06-13"
+spotify = "4AZM1HExGqfdN9ODAl2cbw"
+tracks = [
+  { n = 1, title = "Acacia", mbid = "8127df12-dd86-496f-8a11-457e7443fe90" },
+  { n = 2, title = "Les Bords de mer", mbid = "f3ab8c83-69b8-4713-8b94-0dc51b77e69d" },
+  { n = 3, title = "Les Limites", mbid = "6e7d1e43-0e1b-4aed-a249-92d504456f9c" },
+  { n = 4, title = "Bouche pute", mbid = "4629e223-763f-41ce-8c10-6d92a1c81cec" },
+  { n = 5, title = "Les Figures imposées", mbid = "ed6517df-33f9-4683-ae9e-3228c8793c10" },
+  { n = 6, title = "Dans tes rêves", mbid = "874e2550-04a8-46dc-8acd-9bf6c2d476dc" },
+  { n = 7, title = "Pudding Morphina", mbid = "58e35f9f-af8d-423f-a0b4-7517d1a8d0bd" },
+  { n = 8, title = "Piano Lys", mbid = "384c0efd-3e7e-4da6-a03c-cc7ba8b93997" },
+  { n = 9, title = "Soirées parisiennes", mbid = "d61c30d0-fe9e-4421-bca3-0e7d697e8918" },
+  { n = 10, title = "J’aime pas", mbid = "a091a236-cb00-4a7d-b659-26d2d84cec8f" },
+  { n = 11, title = "First Lady", mbid = "a36efada-63a3-4329-b680-6c917ba32eaa" },
+  { n = 12, title = "SS in Uruguay", mbid = "35f339cc-253a-4529-a579-3fb5f513058a" },
+  { n = 13, title = "Los Angeles", mbid = "f69b2ffa-9600-4e2b-ad19-b75f82259dde" },
+  { n = 14, title = "De mots", mbid = "effe612f-03d5-4711-bcc4-7e9e983c5f59" },
+]
+
+[[release]]
+mbid = "da7f0474-27cc-40f7-b921-2a21e42508b3"
+title = "Pour un infidèle"
+type = "single"
+date = "2009-11-16"
+tracks = [
+  { n = 1, title = "Pour un infidèle (version radio)", mbid = "96086b4b-cc4a-478c-90aa-be56f3cbb1ad" },
+]
+
+[[release]]
+mbid = "c7d30146-e389-4e86-b9d9-76e1e9465fa6"
+title = "Holiday"
+type = "album"
+date = "2010-12-06"
+spotify = "0MKc0fRxgd4HdodM9WArEc"
+tracks = [
+  { n = 1, title = "Campari", mbid = "ea65fedf-3e07-4ef6-a55a-210cfc627af7" },
+  { n = 2, title = "We Are in Holiday", mbid = "7a9d5987-fba4-43e6-a502-0862afe17680" },
+  { n = 3, title = "I Am Gay", mbid = "974ebb78-caf0-4ba2-aa43-ad6b8fff61ce" },
+  { n = 4, title = "Chantal", mbid = "ad47fd3b-8234-4316-9746-64a50309c033" },
+  { n = 5, title = "Country Sun & Reggae Night", mbid = "12ea3d6f-f690-4cdf-aae2-ce1339d8fcac" },
+  { n = 6, title = "Marina", mbid = "bac1a851-ecb5-4570-9fd3-8a34806f4a7b" },
+  { n = 7, title = "Dance with My Music", mbid = "6f58d7d8-1506-47c0-adc9-5e71769c6f7e" },
+  { n = 8, title = "Sonnerie téléphone “Dance With My Music”", mbid = "d4ba1c92-1264-4306-973a-aab653b02198" },
+  { n = 9, title = "Bob 4 Hammond", mbid = "d506991e-1604-402b-8c3f-c479635d712e" },
+  { n = 10, title = "You Did It For Me", mbid = "77c7ab08-e76a-4538-99ca-50fa83a27ad0" },
+  { n = 11, title = "La polizia", mbid = "1d87b654-a80b-4c81-b57e-5cfc629e1de0" },
+  { n = 12, title = "Prélude de Bach (Live Club Med Palavas 1993)", mbid = "5cec1573-236e-48c2-996c-e624bbb4cd41" },
+  { n = 13, title = "Rousse", mbid = "5614cc75-a334-47ce-b892-bfb24487ad0d" },
+  { n = 14, title = "Guèpe", mbid = "968e2de8-782d-47ae-9d14-505a0e0b5241" },
+  { n = 15, title = "Quai de la gare", mbid = "dfd6ec21-43a8-4d12-9fff-5d7b0c496bf7" },
+  { n = 16, title = "Plateform Shoes", mbid = "3ab224f6-a3b6-4cf6-8803-69e1c7163354" },
+  { n = 17, title = "Les gens ne m’aiment pas", mbid = "b4b1b651-ba7b-4e82-8ed1-40ce0a3a7338" },
+  { n = 18, title = "Avé les doigts", mbid = "145b6a91-7f00-4c68-9156-9828e77cdc74" },
+  { n = 19, title = "Normandia le meurtre", mbid = "e42f1d38-e815-4ef1-a092-b5ca8a8ff87d" },
+  { n = 20, title = "Swallow Tree", mbid = "4c85cfaa-bfce-4df9-8bf0-4aba244ba6ce" },
+  { n = 21, title = "She’s Gone", mbid = "fb79f986-8f8c-4a51-95bd-d3e10f5d2f7a" },
+]
+
+[[release]]
+mbid = "e8a47177-cfd8-4ef0-bf67-1b00c15e7abe"
+title = "Blonde"
+type = "single"
+date = "2011"
+tracks = [
+  { n = 1, title = "Blonde", mbid = "023c39f5-ec4f-442d-8872-3f27d784d596" },
+]
+
+[[release]]
+mbid = "e204f357-208e-4896-bedd-8ae3dbf44c16"
+title = "Kiss Me Forever"
+type = "single"
+date = "2011-01-24"
+tracks = [
+  { n = 1, title = "Kiss Me Forever", mbid = "844c7ce6-bf7f-48c6-a51a-60a6d09f04e6" },
+]
+
+[[release]]
+mbid = "3ac79304-0168-4282-b864-1490f83601ae"
+title = "Bichon"
+type = "album"
+date = "2011-03-11"
+spotify = "0Hx7VxGQQW9XzNILowladd"
+tracks = [
+  { n = 1, title = "Baie des anges", mbid = "9f712c34-29e3-4ae7-917a-2b1470382f51" },
+  { n = 2, title = "Kiss Me Forever", mbid = "844c7ce6-bf7f-48c6-a51a-60a6d09f04e6" },
+  { n = 3, title = "BB Baleine", mbid = "e02923d4-6401-4e58-ba60-7fd86b1a4c96" },
+  { n = 4, title = "L'Été Summer", mbid = "4f2145f6-af99-4151-9a1c-b2cebda39c15" },
+  { n = 5, title = "Golf Bonjovi", mbid = "4959ca70-20db-49cc-81eb-5ee534566c91" },
+  { n = 6, title = "Laisse Avril", mbid = "8a5de0db-eac9-42d2-8ac5-63d29e457fcd" },
+  { n = 7, title = "Roubaix mon amour", mbid = "9f792eef-7d9c-42a9-9f7a-ac1437e5767d" },
+  { n = 8, title = "Glenn Close", mbid = "21094186-53ba-496a-b932-b2499c6de6fe" },
+  { n = 9, title = "Vitriol", mbid = "f0917840-1124-455e-9f90-f0c7a1e308e7" },
+  { n = 10, title = "Miami", mbid = "8d23b202-f54e-4b5a-a7fa-597a898bf76b" },
+  { n = 11, title = "Bleu canard", mbid = "9a24b364-8ed3-474c-a2a6-e7b8127bf974" },
+  { n = 12, title = "Homosexuel", mbid = "27cdf0df-1048-437e-8c25-303ac7879f77" },
+  { n = 13, title = "Bergman", mbid = "b1019bea-0020-4247-ab8e-17a6b75fff70" },
+]
+
+[[release]]
+mbid = "3d593be7-0a6f-4cd7-b80f-6c450a0235c8"
+title = "Paris-Seychelles"
+type = "single"
+date = "2013-07-12"
+tracks = [
+  { n = 1, title = "Paris-Seychelles", mbid = "b8cdf44f-5703-4ff3-920f-37077cd955fb" },
+]
+
+[[release]]
+mbid = "ba338289-adb8-43d9-a1f8-c3c17eed92cb"
+title = "LØVE"
+type = "album"
+date = "2013-10-28"
+tracks = [
+  { n = 1, title = "Viborg", mbid = "5d25ec32-6c30-49eb-8051-83416a6042f8" },
+  { n = 2, title = "Paris-Seychelles", mbid = "b8cdf44f-5703-4ff3-920f-37077cd955fb" },
+  { n = 3, title = "Habemus papaye", mbid = "53899c4d-fdd2-40f4-85cc-629ec841c831" },
+  { n = 4, title = "Hôtel Thérèse", mbid = "92ec3989-de88-4f1b-adcd-c0ee08330e91" },
+  { n = 5, title = "Heaven", mbid = "bafe208a-e5f9-4069-8562-4d7eb25840dc" },
+  { n = 6, title = "Chou wasabi", mbid = "fca802c4-22b7-482c-993a-359151b71a4e" },
+  { n = 7, title = "Platini", mbid = "7f71782e-33c7-4f12-b876-4b39b3db0960" },
+  { n = 8, title = "London nous aime", mbid = "2daef99d-bf5e-428a-bd17-73c3303c3008" },
+  { n = 9, title = "Mon apache", mbid = "c1e98def-a81b-4a48-abd0-62a574689b34" },
+  { n = 10, title = "On attendra l'hiver", mbid = "ec4a346f-ec95-4a3d-ac99-d5507ca57e79" },
+  { n = 11, title = "Corbeau blanc", mbid = "13fd8d37-2f11-4091-898a-e280d4078d57" },
+  { n = 12, title = "Balto", mbid = "3a78c7ce-ce0e-4505-9f90-f9796c5b2c51" },
+]
+
+[[release]]
+mbid = "25897df4-c144-46ec-bfdf-b439ad00f6db"
+title = "Chou Wasabi"
+type = "single"
+date = "2014-07-17"
+spotify = "7upazJKftuDgM2EHosAIwh"
+tracks = [
+  { n = 1, title = "Chou Wasabi", mbid = "c2d97062-50fa-402e-a74b-fa2e143c4e5c" },
+]
+
+[[release]]
+mbid = "2aefc596-e7cd-48ce-926a-ca8d468c4880"
+title = "Piano sølo"
+type = "album"
+date = "2014-11-17"
+tracks = [
+  { n = 1, title = "Mon apache", mbid = "4cfa76e1-1c1d-4947-a33c-cf2918458747" },
+  { n = 2, title = "Chou Wasabi", mbid = "37947f40-8b41-48fb-9147-1fcb1a0e2ec0" },
+  { n = 3, title = "On attendra l'hiver", mbid = "2e13680b-6707-4f24-acce-71c62dd49e15" },
+  { n = 4, title = "Habemus papaye", mbid = "769d81e2-b2c8-4d02-8bfd-71bc0c4e2736" },
+  { n = 5, title = "Paris-Seychelles", mbid = "9fa6b33b-491a-49d4-84bb-39fe3991e9cf" },
+  { n = 6, title = "Balto", mbid = "bfeee2fe-5f01-4b0c-b101-1fa23d7752ff" },
+  { n = 7, title = "Mal comme", mbid = "8b498dd0-4e7f-469c-97ac-d697c75ff873" },
+  { n = 8, title = "Week-End à Rome", mbid = "27572663-80bd-4ced-86c2-c6d39d68efb6" },
+]
+
+[[release]]
+mbid = "3f2e813d-a6a4-4d29-b385-c1750749b039"
+title = "Le Lac"
+type = "single"
+date = "2016-07-08"
+tracks = [
+  { n = 1, title = "Le Lac", mbid = "35cb2e5b-fb59-4c43-ae19-6dd9ee56fffa" },
+]
+
+[[release]]
+mbid = "e31225c1-09b1-4d84-baa3-1358da52663d"
+title = "&"
+type = "album"
+date = "2016-10-14"
+tracks = [
+  { n = 1, title = "Porto Vecchio", mbid = "83f508c4-3171-4723-82f1-b2f37661cf5f" },
+  { n = 2, title = "Coco Câline", mbid = "f80364f8-69cd-4af3-9123-9fc48e99a890" },
+  { n = 3, title = "Sublime & silence", mbid = "c02cc31d-2868-4f4e-88e5-82972d2bcfdf" },
+  { n = 4, title = "Le Lac", mbid = "35cb2e5b-fb59-4c43-ae19-6dd9ee56fffa" },
+  { n = 5, title = "Corail", mbid = "b5db1c95-49cc-47d9-8d1e-e5250183d712" },
+  { n = 6, title = "Mon écho", mbid = "acfdd6dc-f9c0-490e-bb9e-82d18ca98bbd" },
+  { n = 7, title = "Romy", mbid = "4a5b95ab-deea-457a-81b9-451a25245319" },
+  { n = 8, title = "Moonlight Serenade", mbid = "7c7fbcff-1208-408a-bb03-c5032fba5ce7" },
+  { n = 9, title = "Eden", mbid = "80f5f9f9-57df-4899-a789-7214c3ea526a" },
+  { n = 10, title = "Magnolia", mbid = "47fb56da-1e95-4089-9626-f788901cb022" },
+  { n = 11, title = "Beyrouth plage", mbid = "3b58556e-5901-4170-b835-59ff9705cd46" },
+  { n = 12, title = "Caresse", mbid = "6b5edf03-e22e-48dd-a0a7-ea795c049289" },
+  { n = 13, title = "De mes sombres archives", mbid = "530ca051-3013-4d6d-97c4-84b46ea9de3a" },
+  { n = 14, title = "Histoire d’&", mbid = "a8e42409-17c7-429f-a05a-db97640f04a3" },
+]
+
+[[release]]
+mbid = "c50008b1-6c8f-4dc2-a949-8a8e080cfd46"
+title = "Coco Câline"
+type = "single"
+date = "2017-06-16"
+tracks = [
+  { n = 1, title = "Coco Câline (Dim Sum remix)", mbid = "e37ea3b2-45b3-4918-bb9d-554005be2217" },
+  { n = 2, title = "Coco Câline (Alle Farben remix)", mbid = "1c4e4a5f-a14f-4edd-86f7-0019bc901f4b" },
+  { n = 3, title = "Coco Câline (Addal remix)", mbid = "ac7dfb9e-47a3-42d2-a7f9-094a7fde984b" },
+  { n = 4, title = "Coco Câline (Filatov & Karas remix)", mbid = "237eca2e-228b-4c95-823f-425fad33a51a" },
+  { n = 5, title = "Coco Câline (Tez Cadey remix)", mbid = "63c50c3e-2553-4b65-b76c-08d6258a4234" },
+  { n = 6, title = "Coco Câline (karaoke version)", mbid = "70dcc3c6-fe50-4c35-93b0-87b08d348122" },
+]
+
+[[release]]
+mbid = "09b1343f-82ae-4b53-a264-d245b401f58c"
+title = "Vous & moi"
+type = "album"
+date = "2018-03-02"
+tracks = [
+  { n = 1, title = "Le lac (acoustic)", mbid = "ca0135f7-8ad3-4560-a19a-75da1d6417f4" },
+  { n = 2, title = "Coco câline (acoustic)", mbid = "551f6671-3b7c-4d7a-a0d6-e6709875659b" },
+  { n = 3, title = "Porto-vecchio (acoustic)", mbid = "e6348d7e-f285-4d48-9e84-ef15234afe20" },
+  { n = 4, title = "Moonlight serenade (acoustic)", mbid = "0cd4fb99-360d-42fd-bb69-400aa481fb31" },
+  { n = 5, title = "Africa (acoustic)", mbid = "60c9939f-a66e-4988-88e0-1b61e50262cf" },
+  { n = 6, title = "Eden (acoustic)", mbid = "adccc860-29df-454f-b5d3-b67ad2c3bdf8" },
+  { n = 7, title = "Sublime & Silence (acoustic)", mbid = "b6f3a4c4-b0dd-4f85-8c10-3b207b8ae0a0" },
+  { n = 8, title = "Romy (acoustic)", mbid = "62211551-eef9-4ba5-ba8a-b1f22acd3d91" },
+  { n = 9, title = "Caresse (acoustic)", mbid = "0460bc20-4ec8-4bac-88fb-29a3bc3a0fbc" },
+  { n = 10, title = "Magnolia (acoustic)", mbid = "cf3436e7-d958-4db2-ba02-c9abf330632c" },
+  { n = 11, title = "De mes sombres archives (acoustic)", mbid = "81155875-edbc-4485-a40f-5f4d641561b7" },
+  { n = 12, title = "Aline (acoustic)", mbid = "5c825640-4d52-40db-91b2-299674e13b1b" },
+]
+
+[[release]]
+mbid = "c7abfcf0-d9db-45ab-a724-8b5a583c984a"
+title = "La Fièvre"
+type = "single"
+date = "2020-07-24"
+tracks = [
+  { n = 1, title = "La Fièvre", mbid = "1bf2a121-50f5-44f3-be60-a22742a38fdd" },
+  { n = 2, title = "La Fever (Uslef Remix)", mbid = "5021dc1a-68f7-4356-8d4b-6d4742fa7dd1" },
+]
+
+[[release]]
+mbid = "9e1dad13-599e-45da-b50d-e128e842465c"
+title = "Barracuda II"
+type = "single"
+date = "2020-08-24"
+tracks = [
+  { n = 1, title = "Barracuda II", mbid = "242cbcc4-8695-4a47-b1ab-25ccb6d06b75" },
+]
+
+[[release]]
+mbid = "de5d28be-f58e-48a2-a7c5-aabcd10acd0b"
+title = "Barracuda"
+type = "single"
+date = "2020-09-04"
+tracks = [
+  { n = 1, title = "Barracuda I", mbid = "4c77198c-6057-4a16-affc-1dffc73176d6" },
+  { n = 2, title = "Barracuda II", mbid = "242cbcc4-8695-4a47-b1ab-25ccb6d06b75" },
+]
+
+[[release]]
+mbid = "bddca231-9372-40a6-a687-1c2311e95efb"
+title = "aimée"
+type = "album"
+date = "2020-09-04"
+spotify = "6fe3I9uhOQQJQC2bnR3x7H"
+tracks = [
+  { n = 1, title = "La Fièvre", mbid = "1bf2a121-50f5-44f3-be60-a22742a38fdd" },
+  { n = 2, title = "Barracuda I", mbid = "4c77198c-6057-4a16-affc-1dffc73176d6" },
+  { n = 3, title = "Kiki", mbid = "b6fb4074-7df0-49a0-8d83-513c5e5125cb" },
+  { n = 4, title = "La Bise", mbid = "dc03f000-9256-4070-98ef-a3ac3d7307fa" },
+  { n = 5, title = "Nous", mbid = "03c9eb0d-0adf-49c4-80e5-0948a53ffbd8" },
+  { n = 6, title = "L’Île au lendemain", mbid = "e5c425b4-bdd9-4022-bf8b-9da200f22188" },
+  { n = 7, title = "Ami", mbid = "b6b503f3-283d-4bbb-b8e9-ef8a2f3252d9" },
+  { n = 8, title = "Bla‐bla‐bla", mbid = "2117d36a-24f0-4dbc-9434-15b9a32f4c9e" },
+  { n = 9, title = "Waf", mbid = "3593b539-f8e2-49b2-8378-5e54393e8dab" },
+  { n = 10, title = "Lampedusa", mbid = "dd5de210-28dc-4d0a-8601-6ef1ef613d99" },
+  { n = 11, title = "Barracuda II", mbid = "242cbcc4-8695-4a47-b1ab-25ccb6d06b75" },
+]
+
+[[release]]
+mbid = "72f2740f-a6f7-46ea-a2c8-d3c75a40507f"
+title = "La Bise"
+type = "single"
+date = "2020-11-20"
+tracks = [
+  { n = 1, title = "La Bise", mbid = "dc03f000-9256-4070-98ef-a3ac3d7307fa" },
+  { n = 2, title = "La Bise (Uslef remix)", mbid = "d341e1fd-395f-4dcc-ae17-219b9e596b28" },
+]
+
+[[release]]
+mbid = "324b7a9c-dcea-4cd0-85da-17109c2f1d22"
+title = "La Chanson des choses inutiles"
+type = "single"
+date = "2021-01-13"
+spotify = "5dMKtab0yG19S7YGOpvgNk"
+tracks = [
+  { n = 1, title = "La Chanson des choses inutiles", mbid = "36311b6c-74fa-4785-b5b4-fd4b3a46bd63" },
+]
+
+[[release]]
+mbid = "4b75fd0a-aa89-42f2-a6dd-40e326edbecd"
+title = "Dragostea Din Tei - Souvenirs d’enfance"
+type = "single"
+date = "2021-10-12"
+tracks = [
+  { n = 1, title = "Dragostea Din Tei - Souvenirs d’enfance", mbid = "3fb8b280-e341-4e0b-8f13-3dcca69f6633" },
+]
+
+[[release]]
+mbid = "c5ea1257-4fd5-46cf-b6d3-a91f2ca009d8"
+title = "Larme fatale"
+type = "single"
+date = "2021-10-24"
+spotify = "1hGzZhYUHL423lFUlL7XgO"
+tracks = [
+  { n = 1, title = "Larme fatale", mbid = "eb0e4fb1-43dd-4bb4-8d20-86af6407f090" },
+]
+
+[[release]]
+mbid = "28d06301-eb47-4c7e-98e9-bc7732ba57ec"
+title = "Loser"
+type = "single"
+date = "2022-06-10"
+spotify = "2hpU6rZMjiZib5dSX5bRp6"
+tracks = [
+  { n = 1, title = "Loser", mbid = "2bca33ef-2f34-45b7-8ed8-7bee09a75df4" },
+]
+
+[[release]]
+mbid = "31ab206e-5db4-479d-af0a-983904ea7af4"
+title = "Pourvu qu’elles soient douces"
+type = "single"
+date = "2024-08-28"
+spotify = "3b7kZroIkFW2IdfVIdYS3V"
+tracks = [
+  { n = 1, title = "Pourvu qu’elles soient douces", mbid = "a474a799-7fc9-4c04-98b9-a4e5b2fafd1a" },
+]
+
+[[release]]
+mbid = "ee89a941-ec4d-4f6d-a639-8b03d8e8fe7f"
+title = "Toutes les femmes de ta vie"
+type = "single"
+date = "2024-09-26"
+spotify = "6ssnzGVbWrn8zssfMS3Aol"
+tracks = [
+  { n = 1, title = "Toutes les femmes de ta vie", mbid = "d4347d19-34da-45de-ade6-eca02f33cf39" },
+]
+
+[[release]]
+mbid = "7868abec-f529-40fd-a1a6-54b8785dcf37"
+title = "Ah les crocodiles"
+type = "single"
+date = "2024-10-16"
+spotify = "0WxicFS99fD7dwj7ZP4SsT"
+tracks = [
+  { n = 1, title = "Ah les crocodiles", mbid = "aa9f7dfe-5917-445e-8aa2-0006429520ad" },
+]
+
+[[release]]
+mbid = "2b4f2eb4-a404-42f9-a69c-d7e86281ed8b"
+title = "IMPOSTEUR"
+type = "album"
+date = "2024-11-08"
+tracks = [
+  { n = 1, title = "Pourvu qu’elles soient douces", mbid = "a474a799-7fc9-4c04-98b9-a4e5b2fafd1a" },
+  { n = 2, title = "Mourir sur scène", mbid = "790bde62-3a68-48ec-ab37-d5bc556020b9" },
+  { n = 3, title = "Toutes les femmes de ta vie", mbid = "d4347d19-34da-45de-ade6-eca02f33cf39" },
+  { n = 4, title = "Les Démons de minuit", mbid = "474690f1-761d-442f-a8b8-591eef199899" },
+  { n = 5, title = "Un homme heureux", mbid = "2d65a004-b011-43ca-8fca-9c6e6c7f7c54" },
+  { n = 6, title = "Fly Me to the Moon", mbid = "5b8da73e-5760-4814-b7e4-927f748851cd" },
+  { n = 7, title = "Femme Like U", mbid = "108f0653-21c8-4778-a3b9-7baf0c9ac00f" },
+  { n = 8, title = "Sarà perché ti amo", mbid = "d367a9c5-a979-4dd1-9717-3d6d808c4c47" },
+  { n = 9, title = "Pull marine", mbid = "287e1c6f-1412-47a1-8062-99abd47e2a56" },
+  { n = 10, title = "Paroles Paroles", mbid = "62c02632-be22-48a8-9eab-d5accf2db28e" },
+  { n = 11, title = "Cuitas les bananas", mbid = "76a6d31d-44d9-4e11-a810-2cb44774818e" },
+  { n = 12, title = "Sensualité", mbid = "f742624b-e09f-4f69-b074-cc17f748f34f" },
+  { n = 13, title = "Ah les crocodiles", mbid = "aa9f7dfe-5917-445e-8aa2-0006429520ad" },
+  { n = 14, title = "Les Sunlights des tropiques", mbid = "628c9b7b-55ff-40ca-8216-8831bf54a511" },
+  { n = 15, title = "Couleur menthe à l’eau", mbid = "0ca8dc37-974a-405a-8fb8-8614915e0966" },
+  { n = 16, title = "Les Yeux de la mama", mbid = "592dd7c2-c9eb-40a8-a946-ae254da96c51" },
+  { n = 17, title = "Moi Lolita", mbid = "475977f9-a388-4896-9e4b-9da11baf8192" },
+]
+
+[[release]]
+mbid = "5b13b009-1d6d-42a5-b062-2066013f3cf2"
+title = "Viens on essaie"
+type = "single"
+date = "2025-07-04"
+tracks = [
+  { n = 1, title = "Viens on essaie", mbid = "91aeb5f1-7ffd-4251-b183-6471c26dd63a" },
+]
+
+[[release]]
+mbid = "bf32e15c-d3ca-410c-a980-52059de941c4"
+title = "Il y a trop de gens qui t'aiment"
+type = "single"
+date = "2026-08-28"
+tracks = [
+  { n = 1, title = "Il y a trop de gens qui t'aiment", mbid = "fc54463c-8bdb-4c59-9ed8-73973682fa1d" },
+]

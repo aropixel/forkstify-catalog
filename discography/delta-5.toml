@@ -1,0 +1,93 @@
+format = 1
+
+[[release]]
+mbid = "1b64aeb8-9b83-434c-9423-39842614f69e"
+title = "Mind Your Own Business"
+type = "single"
+date = "1979-09"
+spotify = "2R1ACOAAFt042tseCYLsdJ"
+tracks = [
+  { n = 1, title = "Mind Your Own Business", mbid = "f151a212-dc8c-41ba-bbd1-4a0a962c8043" },
+  { n = 2, title = "Now That You've Gone", mbid = "32366be2-9950-4dbf-907a-c32952cb4d68" },
+]
+
+[[release]]
+mbid = "f16ffbc3-5e96-404e-85eb-c27427b197f1"
+title = "Anticipation"
+type = "single"
+date = "1980-02"
+tracks = [
+  { n = 1, title = "Anticipation", mbid = "e4368d96-db0a-46b0-a3f2-2cd0156843c1" },
+  { n = 2, title = "You", mbid = "a9709a93-ab4c-4c3b-b331-c931dff8c641" },
+]
+
+[[release]]
+mbid = "d973b4eb-9342-48a1-ab16-b4ffcd488922"
+title = "See the Whirl"
+type = "album"
+date = "1981"
+tracks = [
+  { n = 1, title = "Innocenti", mbid = "1f8298e2-092b-44a4-a217-41469eae20e7" },
+  { n = 2, title = "Final Scene", mbid = "0dac08f3-823b-4ab2-874c-8e2728f269da" },
+  { n = 3, title = "Circuit", mbid = "8b76ca3c-f5dd-433e-802d-0495e76c8766" },
+  { n = 4, title = "Open Life", mbid = "8933afe1-d8a8-4317-9e2b-c47fea322d55" },
+  { n = 5, title = "Trail", mbid = "eca3cc79-008c-4ec6-9776-ac553f5537ba" },
+  { n = 6, title = "Shadow", mbid = "198ad8af-b5b7-4ab8-be4d-7e5b4a04e2e7" },
+  { n = 7, title = "Delta 5", mbid = "ba730716-c6d0-4195-b4f2-89c33dc08092" },
+  { n = 8, title = "Anticipation", mbid = "0323f056-3ef3-47cb-ad72-8861c4223127" },
+  { n = 9, title = "Journey", mbid = "5a8b839a-c8f2-4582-88f0-e2ede3e2edd8" },
+  { n = 10, title = "Make Up", mbid = "4c4ec5fa-1b62-4415-8f51-f7db4c26397f" },
+  { n = 11, title = "Triangle", mbid = "8e9db9a7-0932-438e-b977-ef62bc081d6d" },
+  { n = 12, title = "Waiting", mbid = "05ce22af-3f16-4b05-be59-9fd6aeda2b21" },
+  { n = 13, title = "Telephone", mbid = "253c2b73-6870-4029-8e66-904554c44782" },
+  { n = 14, title = "Different Fur", mbid = "b51e4610-1a9b-4a0d-b55f-671f90932cb5" },
+]
+
+[[release]]
+mbid = "e1078fd7-cba3-4a6e-9ff8-f7a8b415d714"
+title = "Shadow"
+type = "single"
+date = "1981"
+tracks = [
+  { n = 1, title = "Shadow", mbid = "5747c140-e81f-4a23-9b42-96437c04874b" },
+  { n = 2, title = "Leaving", mbid = "a648366f-df4d-4524-9f23-9db401fcd6b4" },
+]
+
+[[release]]
+mbid = "c8c691cc-b47e-4048-86e8-6f035be6cccc"
+title = "Powerlines / The Heart Is A Lonely Hunter"
+type = "single"
+date = "1982-08-05"
+tracks = [
+  { n = 1, title = "Powerlines", mbid = "177fe0e6-dea9-4e2d-9ad9-0aea6ae4d89d" },
+  { n = 2, title = "The Heart Is A Lonely Hunter", mbid = "4d1bfc9c-9b39-4bd0-89bf-de55cebb9fad" },
+]
+
+[[release]]
+mbid = "96358dc5-e58a-399f-8fb6-1a52360500b8"
+title = "See the Whirl & Singles"
+type = "album"
+tracks = [
+  { n = 1, title = "Mind Your Own Business", mbid = "f151a212-dc8c-41ba-bbd1-4a0a962c8043" },
+  { n = 2, title = "Now That You're Gone", mbid = "42e23e60-ad25-401b-b5ac-b669500bd0e4" },
+  { n = 3, title = "You", mbid = "a9709a93-ab4c-4c3b-b331-c931dff8c641" },
+  { n = 4, title = "Try", mbid = "bfd63bbc-c88d-4b50-8168-3bf5f19b073e" },
+  { n = 5, title = "Colour", mbid = "4e4831c6-847e-4f54-9c9d-b824b173fa07" },
+  { n = 6, title = "Leaving", mbid = "a648366f-df4d-4524-9f23-9db401fcd6b4" },
+  { n = 7, title = "Powerlines", mbid = "177fe0e6-dea9-4e2d-9ad9-0aea6ae4d89d" },
+  { n = 8, title = "The Heart Is a Lonely Hunter", mbid = "4d1bfc9c-9b39-4bd0-89bf-de55cebb9fad" },
+  { n = 9, title = "Innocenti", mbid = "00099fe5-d760-4b18-a50b-6cf6458fbdb5" },
+  { n = 10, title = "Final Scene", mbid = "0dac08f3-823b-4ab2-874c-8e2728f269da" },
+  { n = 11, title = "Circuit", mbid = "279daffb-1c3d-47d7-a6d0-8504b219274d" },
+  { n = 12, title = "Open Life", mbid = "23d5c3e5-a10f-4406-9e13-c777d947bc10" },
+  { n = 13, title = "Trail", mbid = "e1b9c368-0671-44ce-b042-41950aa66209" },
+  { n = 14, title = "Shadow", mbid = "5747c140-e81f-4a23-9b42-96437c04874b" },
+  { n = 15, title = "Delta 5", mbid = "d6349c4a-f614-499a-a024-df11a0edce12" },
+  { n = 16, title = "Anticipation", mbid = "bdfe20ca-9ff7-46ae-9cf5-f257bfd04d69" },
+  { n = 17, title = "Journey", mbid = "5a8b839a-c8f2-4582-88f0-e2ede3e2edd8" },
+  { n = 18, title = "Make Up", mbid = "57373468-a1db-4aa1-9d9b-03e1b137ef00" },
+  { n = 19, title = "Triangle", mbid = "b6543bb2-df14-4f87-b41c-311a04861a2f" },
+  { n = 20, title = "Waiting", mbid = "5125b55a-297f-42c9-9f4f-647078c47187" },
+  { n = 21, title = "Telephone", mbid = "7470cf0f-b98e-4fb3-94df-1da60b96cf22" },
+  { n = 22, title = "Different Fun", mbid = "bb550e24-ef34-4990-bc84-d18e6bf26c58" },
+]

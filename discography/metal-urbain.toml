@@ -1,0 +1,72 @@
+format = 1
+
+[[release]]
+mbid = "2aff185d-4395-4944-ab7c-c188e15da080"
+title = "Paris maquis"
+type = "single"
+date = "1977"
+tracks = [
+  { n = 1, title = "Paris maquis", mbid = "997864b4-4a58-4b83-bcbf-115786d49edd" },
+  { n = 2, title = "Clé de contact", mbid = "2928eaa0-6bb0-41d5-9c54-da938099b9ee" },
+]
+
+[[release]]
+mbid = "b24c66d4-17c4-3d29-ab09-a8d708fb847e"
+title = "Panik"
+type = "single"
+date = "1977-05"
+tracks = [
+  { n = 1, title = "Panik", mbid = "d8ff9dc6-77c2-440b-afa8-b6fa6cfbcda6" },
+  { n = 2, title = "Lady Coca Cola", mbid = "a22b7efc-f12c-4401-a795-f84467f44c2a" },
+]
+
+[[release]]
+mbid = "0c164570-1324-36f2-888c-4052a7ed807d"
+title = "Hysterie connective / Pas poubelle"
+type = "single"
+date = "1978"
+tracks = [
+  { n = 1, title = "Hysterie connective", mbid = "c045ae04-a463-467e-b1ef-e6e3bc9575c1" },
+  { n = 2, title = "Pas poubelle", mbid = "02b76a46-ccfe-4e79-aff8-c437500c2734" },
+]
+
+[[release]]
+mbid = "ecbc694d-e5ef-3848-98c9-f1acf0c2cadb"
+title = "J'irai chier dans ton vomi"
+type = "album"
+date = "2006-10-30"
+tracks = [
+  { n = 1, title = "Change de chaîne", mbid = "9845e733-261f-4403-ad69-1d5ad0affb23" },
+  { n = 2, title = "Hello hello", mbid = "e67fae2e-54d3-453b-b3ce-4a1240fedb0e" },
+  { n = 3, title = "Logotomie", mbid = "b2731889-48df-4383-8c82-378ea5ea53ab" },
+  { n = 4, title = "J'irai chier dans ton vomi", mbid = "ba5acf84-06a6-4fb4-a9ff-82dce0764513" },
+  { n = 5, title = "Tourner en rond", mbid = "a2f2784d-41f1-4f6a-a472-4042430922a2" },
+  { n = 6, title = "Sinistre", mbid = "5bbc935a-4db6-4f38-8ae4-ea02bccf2d46" },
+  { n = 7, title = "Mon âme au diable", mbid = "6f5f20ac-9b0a-4dff-bc25-ab3b8aa55205" },
+  { n = 8, title = "Inventer ta vie", mbid = "3fc85681-7072-496b-abf4-3909691aaea5" },
+  { n = 9, title = "Cliché", mbid = "1154b886-47ca-4cf4-94b9-6a7af9410f8c" },
+  { n = 10, title = "Ici c'est la guerre", mbid = "95450531-099b-40ce-9028-89e9511e2d9b" },
+  { n = 11, title = "Carnaval", mbid = "202fda4b-7613-4c87-99b8-f414dfc79b06" },
+  { n = 12, title = "Envoyer la dose", mbid = "9e02e5f2-e15f-4031-8380-65e9ce839968" },
+  { n = 13, title = "Hello hello (demo)", mbid = "a939ba99-a0f9-4cad-af20-da6ab0c22bc6" },
+  { n = 14, title = "Cliché (demo)", mbid = "0507f2f9-202b-406e-9b13-4fbcb41b3020" },
+  { n = 15, title = "Carnaval (demo)", mbid = "7ada87f2-9f59-44a7-a09a-e7f7f61977e8" },
+  { n = 16, title = "J'irai chier dans ton vomi (demo)", mbid = "128d683d-88ea-4747-900e-a1c091130b62" },
+  { n = 17, title = "L'homme pressé (demo)", mbid = "08b6c9e7-bf8b-41b9-bff1-ee23ff6024b2" },
+]
+
+[[release]]
+mbid = "55040b77-5fd5-49ae-a96d-b27b3d416ba4"
+title = "Crève salope"
+type = "album"
+date = "2008-10"
+tracks = [
+  { n = 1, title = "Hysterie Connective", mbid = "70211242-f420-456e-8c05-fea56f9876aa" },
+  { n = 2, title = "Snuff Movie", mbid = "ff02d708-2d44-442f-ad23-7cb4ec1326ed" },
+  { n = 3, title = "Ultraviolence", mbid = "a5de6dc1-c885-49fc-aad6-de26bdb0297c" },
+  { n = 4, title = "Lady Coke", mbid = "c8f377e1-00ed-40f1-bbfe-057d100b47e9" },
+  { n = 5, title = "Numéro Zéro", mbid = "971a9225-f99c-46f7-9ce1-bc9623f3f103" },
+  { n = 6, title = "Ghetto", mbid = "77cedfd8-673e-4e5e-8425-ded14812b82c" },
+  { n = 7, title = "Crève Salope", mbid = "a02e0cf3-7501-4f0e-9b88-15e1b6b45644" },
+  { n = 8, title = "Panik", mbid = "1afd0fba-a99c-4e2b-8649-5f025247d9d5" },
+]

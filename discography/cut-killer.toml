@@ -1,0 +1,77 @@
+format = 1
+
+[[release]]
+mbid = "79ddd25c-4f21-4761-a647-370346e33e2e"
+title = "Mal Partis"
+type = "single"
+date = "1997-06-11"
+tracks = [
+  { n = 1, title = "Mal partis", mbid = "cef20e8a-46e7-44fb-bfa2-f4d47801659e" },
+]
+
+[[release]]
+mbid = "e39f5cfc-7959-4bc1-8677-5b920b48fdd2"
+title = "Le Prologue"
+type = "album"
+date = "1998"
+tracks = [
+  { n = 1, title = "Éclipse", mbid = "240a606e-83c0-4b48-bc4c-0d0547a7dab0" },
+  { n = 2, title = "On perd not'vie à la gagner", mbid = "a8b4d592-8070-4d99-a094-16eb0b609c8e" },
+  { n = 3, title = "Le Dos au mur", mbid = "070b124f-dd5a-4654-a434-e4aea9fdb59c" },
+  { n = 4, title = "Les lions vivent dans la brousse", mbid = "9fcda5d7-a16a-4aeb-a738-a53487fd5258" },
+  { n = 5, title = "Trafic de rimes", mbid = "188694e4-1652-400a-9868-6bc3b7e8d742" },
+]
+
+[[release]]
+mbid = "c40eed43-1b42-34db-b7d3-1dbad1a2954e"
+title = "La Squale"
+type = "album"
+date = "2000-11-21"
+tracks = [
+  { n = 1, title = "La squale thème", mbid = "47fa062b-cf55-4860-b1f3-fa55f8d28fcf" },
+  { n = 2, title = "Si c'est la merde", mbid = "eff84172-1609-4e32-8d42-86e17a8a39ad" },
+  { n = 3, title = "Block à block", mbid = "d4a02c7e-caf0-4293-8793-7b1a3c13837c" },
+  { n = 4, title = "Mixtaire", mbid = "2e89c28d-ae5a-44cf-93d0-22776d1156c1" },
+  { n = 5, title = "Jeune fille d'en bas", mbid = "ee0b9608-6f67-4d0a-b003-c7ccc29aebbe" },
+  { n = 6, title = "Les mecs paro", mbid = "1d16e48f-42ef-4951-b772-aa2aa8de27ba" },
+  { n = 7, title = "Pose pas d'question", mbid = "739baea4-6ef8-4d06-a45b-dd1f35ee5489" },
+  { n = 8, title = "10 perce", mbid = "56dd717b-8d01-48cc-b37c-05041485b5fc" },
+  { n = 9, title = "Buttes Chaumont 1-2", mbid = "9c27de15-7169-44db-af64-f4a0ac9ca871" },
+  { n = 10, title = "Royal squale", mbid = "29d8fe43-faff-4a96-859f-36b521ca4ad4" },
+  { n = 11, title = "Parce qu'on est jeune", mbid = "1d494186-3ddb-49a7-a38c-b7dc41c79f1c" },
+  { n = 12, title = "Back To The 'Hood", mbid = "6aaa3f7f-0d5d-4171-aa04-70d9cfe728e9" },
+  { n = 13, title = "Main dans la main", mbid = "e379cae2-713e-462a-ad87-8ab7cc1c8e63" },
+  { n = 14, title = "Ça braque et ça deal", mbid = "51bda697-895a-4fd2-b491-e69e0bbabc8b" },
+  { n = 15, title = "Love scène afrolove", mbid = "73a40f24-b2aa-406f-89ff-a70e2e5acc76" },
+  { n = 16, title = "D'où je viens", mbid = "9d8bd24d-78e1-4e81-9676-3f8ac7406194" },
+  { n = 17, title = "Désirée thème", mbid = "3f065287-48e3-4c28-a01e-f5b59a85d5c7" },
+]
+
+[[release]]
+mbid = "52b1326f-d874-4555-aed2-dd4abc9baf51"
+title = "I Love Rap"
+type = "album"
+date = "2007-06-12"
+spotify = "137rbxN0vPt1bVst3oJwaK"
+tracks = [
+  { n = 1, title = "Intro Braille", mbid = "3840ccf6-2650-4b86-85a1-309f43a29e56" },
+  { n = 2, title = "Odb Rip", mbid = "726078d1-fb23-4218-aff0-ccc0a53aa322" },
+  { n = 3, title = "Disco Inferno", mbid = "fa02df09-c456-4a46-a784-f4db95f26606" },
+  { n = 4, title = "The Potion", mbid = "4975841e-abfa-4e3d-b836-f72373608998" },
+  { n = 5, title = "Get Down", mbid = "d63ae641-7fdc-4cd9-9351-151a21d7c6cf" },
+  { n = 6, title = "Take Me Home", mbid = "68c2ef54-4580-4380-a804-314da4828940" },
+  { n = 7, title = "Let Me in", mbid = "6900ee65-bf07-4369-a00d-79062bf5c42a" },
+  { n = 8, title = "Hot Girl", mbid = "d3eaa0a1-9453-48fe-a37a-5ccdd6a59646" },
+  { n = 9, title = "She’s Coming Home Whit Me", mbid = "83b9c78a-7f94-49f6-871b-a04fae76312f" },
+  { n = 10, title = "I’m Hova", mbid = "9e4e1964-094c-47b7-9d16-5c28b0193fc5" },
+  { n = 11, title = "No Need for", mbid = "f0e3a1a4-fd4c-4f5e-915b-4c81cafde2e3" },
+  { n = 12, title = "How We Do", mbid = "6c593a9b-3bd6-4ff8-af4d-9b1d2d5eb622" },
+  { n = 13, title = "Never Enough", mbid = "ffafa664-6f6d-4867-9398-961ed8d00bbd" },
+  { n = 14, title = "Clap Them Things Remix", mbid = "4804c5a3-c0b6-4fa2-9ac1-fb50836830a2" },
+  { n = 15, title = "Virgo", mbid = "76b1a51f-8747-4da6-9133-0f722a30dc71" },
+  { n = 16, title = "Hold You Down", mbid = "997e3ad6-94b2-40b5-bedc-fc9935c1b9c9" },
+  { n = 17, title = "Ghetto (remix DJ Noodles)", mbid = "445665fb-9d35-4dbe-9ca7-d8f295a323a5" },
+  { n = 18, title = "Hennesy - Remix", mbid = "d687244a-123a-4f6b-aa5f-f908432a71bb" },
+  { n = 19, title = "What U Gon Do", mbid = "5792fc58-6aea-463d-8b9e-ce0e7f30d20a" },
+  { n = 20, title = "Thugs Get Lonely", mbid = "da373199-3a49-4627-a503-325ad920bcf7" },
+]

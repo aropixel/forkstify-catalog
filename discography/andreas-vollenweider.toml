@@ -1,0 +1,390 @@
+format = 1
+artists = [
+  "6438bd71-ddc1-4619-a383-20d28ee55b43",  # Andreas Vollenweider
+  "d8d7270c-9b7c-4a09-b28c-b056a8b3da02",  # Andreas Vollenweider & Friends
+]
+
+[[release]]
+mbid = "177281ce-a46e-326a-aa54-7b5022cbe9dd"
+title = "Eine Art Suite in XIII Teilen"
+type = "album"
+date = "1979"
+tracks = [
+  { n = 1, title = "Teil I", mbid = "f1718d22-4698-4d4e-b14a-f1a4cf438288" },
+  { n = 2, title = "Teil II", mbid = "3a115610-387b-483f-94d4-dcb3ba614d4c" },
+  { n = 3, title = "Teil III", mbid = "143d8903-784d-483c-adc4-792d6cbb7da3" },
+  { n = 4, title = "Teil IV", mbid = "27158e6e-1876-4f3b-8fc7-2c33c3debce9" },
+  { n = 5, title = "Teil V", mbid = "d69d8d21-d424-41a4-87c8-5ffc8fd69200" },
+  { n = 6, title = "Teil VI", mbid = "11137be3-12cd-48e4-928d-e49c6256bd95" },
+  { n = 7, title = "Teil VII", mbid = "79a282f5-878d-4dff-ba85-cf1ed479e155" },
+  { n = 8, title = "Teil VIII", mbid = "c7696311-11bf-4937-a600-2cf29dd73706" },
+  { n = 9, title = "Teil IX", mbid = "4da1169f-467b-4cbd-bb52-43d972b8957b" },
+  { n = 10, title = "Teil X", mbid = "dc34a2fe-9ed4-4f96-b597-8f1e0d84e26b" },
+  { n = 11, title = "Teil XI", mbid = "e8fcb634-8f05-486d-bc56-d59ddd7efc53" },
+  { n = 12, title = "Teil XII", mbid = "df8e3cbd-bfa1-4be8-bb8c-a0f71d7287f6" },
+  { n = 13, title = "Teil XIII", mbid = "07119fc8-7260-443f-b6fc-d7dcdbdecb77" },
+]
+
+[[release]]
+mbid = "b78ffb54-e34d-32bd-9139-2957c7352fc7"
+title = "…Behind the Gardens – Behind the Wall – Under the Tree…"
+type = "album"
+date = "1981"
+spotify = "1wDxqZZTnQNubYdiNKor9k"
+tracks = [
+  { n = 1, title = "Behind the Gardens – Behind the Wall – Under the Tree (Including: Red – Dark Blue – Yellow)", mbid = "658f28c8-6e29-45fc-9910-65ca6c37584d" },
+  { n = 2, title = "Pyramid – In the Wood – In the Bright Light", mbid = "c640f24d-0929-432b-ad5a-101c11ee535d" },
+  { n = 3, title = "Micro – Macro", mbid = "40720949-b5b7-42f9-8846-68c77967cbf7" },
+  { n = 4, title = "Skin and Skin", mbid = "499fc499-f5a0-4c60-ba9f-e35b861f42c4" },
+  { n = 5, title = "Moonlight, Wrapped Around Us", mbid = "4e57dc54-9a51-4b5b-8d87-ef8382f8f1a3" },
+  { n = 6, title = "Lion and Sheep", mbid = "401f05b9-0377-42d8-99dd-d864486f6fdd" },
+  { n = 7, title = "Sunday", mbid = "2b88132c-9808-41c1-ba2b-b1ed77db7c08" },
+  { n = 8, title = "Afternoon", mbid = "e502fbf4-9413-4883-bb0f-4b896f2a1164" },
+  { n = 9, title = "Hands and Clouds", mbid = "804180c3-28e9-4087-b0a9-d2d39c34233d" },
+]
+
+[[release]]
+mbid = "710a270c-a879-3d2f-b6ee-04e42f8c9bcd"
+title = "Caverna Magica (…Under the Tree — In the Cave…)"
+type = "album"
+date = "1982-11-01"
+spotify = "6RL8XkIxNFhMEwXeiNepu4"
+tracks = [
+  { n = 1, title = "Caverna magica", mbid = "811e91d9-8af2-473b-8522-f18706cc0158" },
+  { n = 2, title = "Mandragora", mbid = "d40304e3-c398-495e-9c7c-82d2304a407f" },
+  { n = 3, title = "Lunar Pond", mbid = "770dc7bd-6602-4e7a-b495-b1e9d9157ea6" },
+  { n = 4, title = "Schajah Saretosh", mbid = "5da6c9a0-3979-4bcc-acf2-ec0b98fceb44" },
+  { n = 5, title = "Sena Stanjéna?", mbid = "c5e8f054-6391-483a-9485-3ae133689b80" },
+  { n = 6, title = "Belladonna", mbid = "7608122b-1bd6-4092-b024-7ff668457f1a" },
+  { n = 7, title = "Angoh!", mbid = "31ca0bf4-c282-4c26-b426-9a53e92e2bf6" },
+  { n = 8, title = "Huiziopochtli / Con Chiglia", mbid = "bb81e833-0962-434b-a5ff-15e528686796" },
+  { n = 9, title = "Geastrum Coronatum", mbid = "b4368c33-9082-495f-b308-feaefb196858" },
+  { n = 10, title = "Pace verde", mbid = "d18e3eda-01a8-4fa2-aa5d-5139f2135aaa" },
+]
+
+[[release]]
+mbid = "97ee1884-23ee-3039-8041-ddecb84515ec"
+title = "White Winds (Seeker’s Journey)"
+type = "album"
+date = "1984"
+spotify = "3xy84vvyNU7ozOxm1jykJc"
+tracks = [
+  { n = 1, title = "The White Winds / The White Boat (First View)", mbid = "9da86d93-9d18-463a-a73c-091e2a477307" },
+  { n = 2, title = "Hall of the Stairs / Hall of the Mosaics (Meeting You)", mbid = "878bd244-f0e5-4bd1-b99e-56660edba0a6" },
+  { n = 3, title = "The Glass Hall (Choose the Crystal) / The Play of the Five Balls / The Five Planets / Canopy Choir", mbid = "06f19165-5a11-4966-a51b-3dcb0636c7fb" },
+  { n = 4, title = "The Woman and the Stone", mbid = "1eedb24f-323e-4cd9-8313-c5bc16ca795d" },
+  { n = 5, title = "The Stone (Close‐Up)", mbid = "947fc995-b85b-4655-bdea-71927fef6208" },
+  { n = 6, title = "Phases of the Three Moons", mbid = "63888615-7600-44f7-ab0d-eff355c81a82" },
+  { n = 7, title = "Flight Feet & Root Hands", mbid = "dc230d03-2df4-46c1-9138-8c9929e036d1" },
+  { n = 8, title = "Brothership", mbid = "d780fac9-4695-4a06-870b-61a62a3a01fa" },
+  { n = 9, title = "Sisterseed", mbid = "5dd02855-ffb2-4a30-9252-bb7896f78b86" },
+  { n = 10, title = "Trilogy (At the White Magic Gardens) / The White Winds", mbid = "7807a0d2-de83-440f-af5d-ed292374545e" },
+]
+
+[[release]]
+mbid = "244f9243-fbc0-322e-8bba-e394c8be8131"
+title = "Down to the Moon"
+type = "album"
+date = "1986"
+spotify = "2DM9WPZiokvkAm4Y7xqXjF"
+tracks = [
+  { n = 1, title = "Down to the Moon", mbid = "5007b74f-54fc-4b13-82eb-28878d0f82bf" },
+  { n = 2, title = "Moon Dance", mbid = "4d5a00e2-f250-4720-80bf-c087cdbafa7a" },
+  { n = 3, title = "Steam Forest", mbid = "f7481282-51d5-48c7-9c37-154fd83caa48" },
+  { n = 4, title = "Water Moon", mbid = "448bcc25-d042-40a1-94d0-2aac9dce50bd" },
+  { n = 5, title = "Night Fire Dance", mbid = "0e206cff-c664-4e8b-b29b-fbd02720a86a" },
+  { n = 6, title = "Quiet Observer", mbid = "6d1f9ec7-3190-4c0d-b0ec-a2b3c4170586" },
+  { n = 7, title = "Silver Wheel", mbid = "73df0f82-b602-4206-9479-38a34a7c1fa7" },
+  { n = 8, title = "Drown in Pale Light", mbid = "892b2026-fde7-4b53-80c9-93296cc88c45" },
+  { n = 9, title = "The Secret, the Candle, and Love", mbid = "79960dcd-862b-4fe1-ad85-7fd8a22f549b" },
+  { n = 10, title = "Hush – Patience at Bamboo Forest", mbid = "7e9d0112-884f-4a49-80d3-87a49012a617" },
+  { n = 11, title = "Three Silver Ladies Dance", mbid = "407cae5c-1dbc-4bcf-96e4-e1d5cab51600" },
+  { n = 12, title = "La Lune et l’enfant", mbid = "58512eeb-6e3d-4225-ba53-6b8af57dfb56" },
+]
+
+[[release]]
+mbid = "dd829851-fb22-3ec4-8358-5dc051893b1a"
+title = "Dancing With the Lion"
+type = "album"
+date = "1989-07-07"
+spotify = "56EOamthibjth9GE7nr9Ko"
+tracks = [
+  { n = 1, title = "Unto the Burning Circle", mbid = "4142c466-16e3-47f2-8b3e-587c8c183537" },
+  { n = 2, title = "Dancing With the Lion", mbid = "fe18dc04-b2a7-4ec0-b9e3-ba1355f266da" },
+  { n = 3, title = "Hippolyte", mbid = "88e0c85f-4bba-4ddc-a787-763872817870" },
+  { n = 4, title = "Dance of the Masks", mbid = "71f940de-fc4b-4cc5-9b0e-be159cf6b3f1" },
+  { n = 5, title = "Pearls & Tears", mbid = "3394ca3c-b5ad-4087-8800-ebbb97b8288e" },
+  { n = 6, title = "Garden of My Childhood", mbid = "609ed2d5-e276-4d57-add2-7786383d66ee" },
+  { n = 7, title = "Still Life", mbid = "6e3f2a8d-0d5f-443f-9a4c-d70a9bf1ceb3" },
+  { n = 8, title = "And the Long Shadows", mbid = "f63b3f6f-684e-4577-a2bd-85e787ce6c2a" },
+  { n = 9, title = "See, My Love...", mbid = "31c99df3-23c9-40e8-97a9-9112dda05d84" },
+  { n = 10, title = "Silver Dew, Golden Grass", mbid = "682f1e76-769c-4dc2-9887-43cd05dafb63" },
+  { n = 11, title = "Ascent From the Circle", mbid = "7ef0fe91-7442-4fde-ba52-e22a86c8581f" },
+]
+
+[[release]]
+mbid = "d077e04b-6d5b-469c-8c99-a2b395bce008"
+title = "Traumgarten"
+type = "album"
+date = "1990-04-02"
+spotify = "340vu15Hclv6KmI5y1Lby8"
+tracks = [
+  { n = 1, title = "Jakobs Traum", mbid = "0aca1e6d-e122-4f1d-b799-3b0f11f0f4eb" },
+  { n = 2, title = "Tanz der Wesen auf den gläsernen Lichtbergen", mbid = "f511c8f1-8a1a-49a6-8fdd-0dde09cab4f5" },
+  { n = 3, title = "Der Mond und die Wolkenreiter", mbid = "09591ed6-3937-4fa1-b7d6-24cbd0ff3d11" },
+  { n = 4, title = "Der Fischer und seine Frau auf dem gelben Fluss", mbid = "019c6bf4-106d-48e8-9349-e151ff2332ef" },
+  { n = 5, title = "Elegie", mbid = "3c0e9f7b-41c5-46aa-b9a6-a5f52c083616" },
+  { n = 6, title = "Phoenix", mbid = "984b05fa-f90e-4c9e-9d87-74cd8fccc866" },
+  { n = 7, title = "The Metaphors", mbid = "35e031db-cfab-4fe5-a5ee-0967e03fe87c" },
+  { n = 8, title = "Die Vogelpredigt", mbid = "bc0634aa-a2c0-4d98-8242-1083c126ab90" },
+  { n = 9, title = "Ein Liebeslied", mbid = "a5454598-f552-413b-ae1c-0163e0009d8c" },
+  { n = 10, title = "Spaziergang mit meinem Vater / Sommerregen", mbid = "c558cf1d-9713-48b4-91b9-e0896bf51581" },
+  { n = 11, title = "Farbenspiele", mbid = "473dfbba-aa33-4cb8-901e-fab6448754fd" },
+  { n = 12, title = "Hommage", mbid = "ae90a0c3-33aa-4cba-acba-fae329e9235c" },
+  { n = 13, title = "May Green Be the Grass...", mbid = "68c01087-57c6-48bc-b7f6-4e161a731e33" },
+  { n = 14, title = "Das Geheimnis und die Lampe", mbid = "dc545cd3-5a8f-4010-98fe-c0ea904e04d3" },
+  { n = 15, title = "Vesperglocke", mbid = "784b4cab-ed35-48f7-9ced-47ea7633d774" },
+  { n = 16, title = "Abschied am grossen Tor", mbid = "ec7aa40d-cfdf-4ff7-bd4a-b27b81af1036" },
+]
+
+[[release]]
+mbid = "7533d247-e670-356c-b70a-cbab8b46755d"
+title = "Book of Roses"
+type = "album"
+date = "1991"
+spotify = "4dUIMUIH8uOmSD2pqdqeNl"
+tracks = [
+  { n = 1, title = "La strega (Her Journey to the Grand Ball)", mbid = "6251d09e-257b-43f2-b66c-b7cda039f7e7" },
+  { n = 2, title = "The Grand Ball of the Duljas", mbid = "41f74e5d-0413-4a83-9ece-20d70eaedd99" },
+  { n = 3, title = "Morning at Boma Park", mbid = "bc03e30f-a9a0-4de0-ab47-af85479c0711" },
+  { n = 4, title = "The Five Curtains", mbid = "2f17393a-58b8-48fd-aaac-7f24ce58ea94" },
+  { n = 5, title = "Book of Roses", mbid = "52589f31-b5e6-411f-806a-cab269155a3f" },
+  { n = 6, title = "In Doga Gamee", mbid = "71fd21b8-8f98-4fb5-9830-85147179a7e8" },
+  { n = 7, title = "Passage to Promise", mbid = "7be9c40b-8582-4208-94d8-c84b70762cf9" },
+  { n = 8, title = "In the Woods of Kroandal", mbid = "0b08c7f6-5c4d-4de4-b7dd-34db292e648d" },
+  { n = 9, title = "Jugglers in Obsidian", mbid = "295de439-d104-4d4d-9921-09eb2be69464" },
+  { n = 10, title = "Chanson de l’heure bleue", mbid = "1eb5070a-b0bc-435e-ac74-cbebd5690375" },
+  { n = 11, title = "Czippa and the Ursanian Girl", mbid = "79dbcf12-3163-4582-8746-adb25b15dcdb" },
+  { n = 12, title = "The Birds of Tilmun", mbid = "282da642-7ffe-4517-994d-7425eb878a4c" },
+  { n = 13, title = "Hirzel", mbid = "c86d4a7b-d76b-4b95-8640-e7c59920d6da" },
+  { n = 14, title = "Jours d’amour", mbid = "33f6c7e3-8a80-4143-b540-7d348cd4e7c2" },
+  { n = 15, title = "Manto’s Arrow and the Sphinx", mbid = "5b95000f-0aa8-4535-8b15-6579439dfd07" },
+  { n = 16, title = "Letters to a Young Rose", mbid = "f5d69607-3d37-4116-9421-f05f4dcaba8b" },
+]
+
+[[release]]
+mbid = "0cf3618f-6745-37d2-b2c9-c37f5f0da89f"
+title = "Eolian Minstrel"
+type = "album"
+date = "1993-11-16"
+spotify = "41qdqU8DqYMh5Eg6Oop8el"
+tracks = [
+  { n = 1, title = "Song of Isolde", mbid = "6f61a9d9-c361-4c2b-b934-b9c86cc87b73" },
+  { n = 2, title = "Across the Iron River (The Return)", mbid = "942a5a79-76c9-402b-9c11-d07c331583f6" },
+  { n = 3, title = "Reason Enough (All the King’s Men)", mbid = "38243d73-d79b-46ed-bb7d-1430a54545a5" },
+  { n = 4, title = "Eolian Minstrel", mbid = "fdea3c81-b6a7-4512-a62b-cd4437955090" },
+  { n = 5, title = "Jaden Maiden", mbid = "62dd3299-f325-4cc0-a1dd-413271e6342a" },
+  { n = 6, title = "The Secret Shrine of Icarus", mbid = "262ec233-da90-400e-bb0a-715ddb382a7b" },
+  { n = 7, title = "Harvest", mbid = "933716d9-acab-4f89-a8fb-e69b94daccf8" },
+  { n = 8, title = "The Years in the Forest", mbid = "0336e398-2561-44b0-a402-b84fdf23e05c" },
+  { n = 9, title = "Desert of Rain", mbid = "7fb74e78-29f2-4d07-a57a-71eadce2ac4c" },
+  { n = 10, title = "Private Fires", mbid = "e2c48c95-2319-4607-8503-c47e20430d15" },
+  { n = 11, title = "The Five Sisters", mbid = "30264624-6c14-4039-b481-e54e011b25d0" },
+  { n = 12, title = "Painter’s Waltz", mbid = "6ede7183-b914-4641-9010-0a4c5647428e" },
+  { n = 13, title = "Leaves of the Great Tree", mbid = "3d64c1be-32c1-44c5-8868-75a8f9858f29" },
+  { n = 14, title = "Lake of Time", mbid = "dc5dd689-184f-40a7-861f-b0e34af08683" },
+]
+
+[[release]]
+mbid = "624ed9ea-84e6-3eac-86f0-2ca34639f424"
+title = "Kryptos"
+type = "album"
+date = "1997-11-05"
+spotify = "2fuUjzLESnRRBubXfSiV4o"
+tracks = [
+  { n = 1, title = "Domus Cordis: Father’s Tree / The Painted Gate", mbid = "cd21ec37-93b6-4c8c-984c-6ef6a2c55ebd" },
+  { n = 2, title = "Morgana Palace", mbid = "00403233-060d-4076-b77c-10dd25f16967" },
+  { n = 3, title = "Hermes’ Wedding", mbid = "43137195-621d-406d-b93e-28931e0f12ce" },
+  { n = 4, title = "Under the Trees of Hope", mbid = "51729437-45e3-48a5-b96f-560a71f8e64e" },
+  { n = 5, title = "Passionata", mbid = "77202c7c-dcab-4554-9fc8-94d1ef5af18b" },
+  { n = 6, title = "Wanja the Wanderer (Concerto for Harp & Orchestra)", mbid = "d90ed28b-3c07-43e9-b863-032af10a173b" },
+  { n = 7, title = "Bhambororo!", mbid = "8ff8b0b9-3907-4149-bd51-67f7912f5b9a" },
+  { n = 8, title = "Forest Folks", mbid = "5da0bd26-2d2f-495d-9b4e-5c015ffb515f" },
+  { n = 9, title = "Quendel and Rhomas", mbid = "d42b95bc-dd2c-427e-b7aa-74188a861d7d" },
+  { n = 10, title = "Trigon: East of Time / Missa Obscura / South of Time", mbid = "98f2fc77-cc49-4eba-9f39-03dcbda58439" },
+  { n = 11, title = "May Green Be the Grass…", mbid = "d1464550-739b-4c65-9cec-19ad3a15685a" },
+  { n = 12, title = "Circulus Finalis: Return of the Heroes / the Heroes’ Telling", mbid = "0269f33c-7b02-4bb1-9648-87e98d66eb1a" },
+]
+
+[[release]]
+mbid = "9e221d3b-8a64-378c-aefa-88d27990f0e7"
+title = "Cosmopoly"
+type = "album"
+date = "1999"
+spotify = "4ebJVrsHMn2nT5Rou068d9"
+tracks = [
+  { n = 1, title = "Morning Poem", mbid = "aade7dc1-3d22-4d81-8fc9-2a4d19affbb7" },
+  { n = 2, title = "Stella", mbid = "371cf3b6-2638-477e-a0e3-5bb1c649a0d7" },
+  { n = 3, title = "Elle Chelle", mbid = "288cdba1-a6fb-40c0-9c62-52acd34911fc" },
+  { n = 4, title = "Vals del sur", mbid = "2f9c3f92-8dd5-4d1a-b784-48d1cf2bc7c0" },
+  { n = 5, title = "Hush, My Heart, Be Still ...", mbid = "6a032cf9-a636-4ac0-ab7e-a19d347cd68a" },
+  { n = 6, title = "Petit Smile", mbid = "0f586303-b78b-4823-9624-9d2ef4fd4043" },
+  { n = 7, title = "Under One Moon", mbid = "018b524d-42a2-462e-b73c-c37efc693c42" },
+  { n = 8, title = "Ancient Pulse", mbid = "7a7ab5a0-5731-4041-aee8-26bd90f6e299" },
+  { n = 9, title = "Peachtree Valley", mbid = "6453c697-bea4-42dd-ab4f-d1743721dd96" },
+  { n = 10, title = "Bright Moon, Still Shining ...", mbid = "2f368faf-6ac2-47b9-b00a-3188286f1080" },
+  { n = 11, title = "At the Forest Fountain", mbid = "21d02a1c-3f98-4c56-9eed-adc172bb80c4" },
+  { n = 12, title = "Your Silver Key", mbid = "a093523a-5817-4711-91a1-4b4b604833c8" },
+  { n = 13, title = "Long Road to You", mbid = "17241dfb-ede1-48f8-a94b-518e11ac6092" },
+  { n = 14, title = "Capriccio", mbid = "e39c56ed-d497-4f91-a86e-5e62fce3cab9" },
+  { n = 15, title = "Will-o’-the-Wisp (Ignus Fatuus)", mbid = "82711d13-5f48-4cc3-878c-56bdb6e08f15" },
+  { n = 16, title = "Cor do amor", mbid = "82129839-5d11-442b-8a8c-4552a3b07976" },
+  { n = 17, title = "The Fishbirdtree - Little Snap", mbid = "5d0fc0a1-629c-402b-8f3b-4676094c6716" },
+]
+
+[[release]]
+mbid = "089fe385-b032-3bbd-a023-51182fdc80fc"
+title = "VOX"
+type = "album"
+date = "2004-01-01"
+spotify = "0onryHlu6PYlvZ1eUfv6jb"
+tracks = [
+  { n = 1, title = "Hey You, Yes... You! (At the Gate of Sound)", mbid = "38065688-ee7e-48a8-bfb8-8a3954d9750d" },
+  { n = 2, title = "Wake Up and Dance! (All the Good Reasons...)", mbid = "efe249d9-929d-4e8e-b7e8-9ca84e5859f0" },
+  { n = 3, title = "Pilgrim (...and I Shall Not Be Sad)", mbid = "4e4b3588-aa4c-4896-9256-5e2e5b6db1b9" },
+  { n = 4, title = "Seven Doors", mbid = "b0f1594d-cd18-4c19-8041-73bad861d004" },
+  { n = 5, title = "Enchanted Rocks", mbid = "2e2488f0-419b-4c1f-8434-bbcc9c4762a0" },
+  { n = 6, title = "These Hearts of Gold", mbid = "6a014b5b-1da5-47ee-828e-c65f84dd03b9" },
+  { n = 7, title = "The King & the Fool", mbid = "f21b97b3-afc8-4773-9456-3c6b27166097" },
+  { n = 8, title = "The Sons of Sysiphos", mbid = "94f7defa-7d69-4cc6-b64d-7cd6526b8e84" },
+  { n = 9, title = "Paper Walls", mbid = "a7d4d77e-9bc3-4728-9a55-a77e26e416f8" },
+  { n = 10, title = "Innocent", mbid = "d5d9f266-1db9-42cc-8569-f326ab62f4ed" },
+  { n = 11, title = "Ripples in the Lake of Time", mbid = "74a87939-7557-4ab4-b775-70dd64c57206" },
+  { n = 12, title = "Silver Moment (Come Down to the Moon)", mbid = "0bbeebe2-5575-4bbb-8086-900d54ea797f" },
+  { n = 13, title = "Kira’s Waltz", mbid = "4ad3ad25-8a2d-47be-b284-7bde3c7d6646" },
+  { n = 14, title = "What If It Wasn’t a Dream?", mbid = "2341e061-007f-4cae-bd70-d3b1140d1f4e" },
+]
+
+[[release]]
+mbid = "646ee499-01e1-3431-88b9-dd11cbeb61bf"
+title = "Midnight Clear"
+type = "album"
+date = "2006-11-17"
+spotify = "7hssOk0N92zC2gcw1dC4qL"
+tracks = [
+  { n = 1, title = "The Holly and the Ivy", mbid = "736b5574-092b-4a8c-87b7-e6d1d86053fa" },
+  { n = 2, title = "Over the Hills and Over the Vale", mbid = "257abc6b-f957-4d31-bef1-f09b151abce3" },
+  { n = 3, title = "Midnight Clear", mbid = "0728d855-302c-4f96-a18b-950abbab1154" },
+  { n = 4, title = "The Coventry Carol", mbid = "4d7200e9-e3ce-4e68-a7c7-b34ca11f93b3" },
+  { n = 5, title = "The Wexford Carol", mbid = "78766f98-aacd-4d45-9859-43418ded05b6" },
+  { n = 6, title = "Suspended Note", mbid = "6dd03653-1e9f-43dd-9ec3-759fdd9ea3e3" },
+  { n = 7, title = "The Yorkshire Wassail", mbid = "baf9fe0b-2017-4894-9a37-5b90f70d9868" },
+  { n = 8, title = "What Child Is This", mbid = "414e065b-9483-4275-8daf-3096c54e8852" },
+  { n = 9, title = "Carol of the Drum", mbid = "001e0c1a-becb-4101-ad45-bf0afd2b0708" },
+  { n = 10, title = "Forgive", mbid = "a8b5e93a-a548-4b54-a789-ca373651d5c1" },
+  { n = 11, title = "Jesu, Joy of Man’s Desiring", mbid = "ee56dbc0-2e4a-40dc-ba88-9e37c1d80348" },
+  { n = 12, title = "Child in a Manger", mbid = "e151de45-5eb7-4532-942c-554e4fc3213c" },
+  { n = 13, title = "Hymn to the Secret Heart", mbid = "77e059ca-b165-4f31-8365-1e7eeea2e5d6" },
+]
+
+[[release]]
+mbid = "530c6402-c27f-4f8f-8f90-f1f18d1bd49b"
+title = "Air"
+type = "album"
+date = "2009-02-27"
+spotify = "4kn6xhg7jJf69u5MkD6NMx"
+tracks = [
+  { n = 1, title = "Airdance", mbid = "91afa49e-c4df-4b1c-b0b4-5fd414a33433" },
+  { n = 2, title = "Prescious Smile", mbid = "1d8fcd8d-fe66-40fa-81d2-92d2520f2d33" },
+  { n = 3, title = "Oxygenia & Icarus", mbid = "89363ebb-54c7-40c8-9da0-8ba748bc2f73" },
+  { n = 4, title = "Windseeds", mbid = "15ecfb12-55ae-4c87-a847-2493926b45a3" },
+  { n = 5, title = "Milonga Magica", mbid = "3da4d6fb-4d19-4e72-8437-4ef9cbefaf9a" },
+  { n = 6, title = "World Inside a Grain of Sand", mbid = "9035edca-c42a-4103-be8a-908a89033791" },
+  { n = 7, title = "Tumbleweed Dreams", mbid = "71ffbb23-7416-4ddf-abd8-8a1710b225ff" },
+  { n = 8, title = "One Breath", mbid = "86e1676e-0cea-43ab-8b45-dfd7c2064577" },
+  { n = 9, title = "Keep on Dancing (For Heavens Sake!)", mbid = "9b01053e-0e5b-464b-a961-06571447226c" },
+  { n = 10, title = "Liebeslied", mbid = "c06a6d45-5c8f-439e-9f51-77d819a3b8db" },
+  { n = 11, title = "Siesta", mbid = "0d5bd95f-6082-432e-b0c5-c2c551cf49e3" },
+  { n = 12, title = "The Golden Dancing Shoes", mbid = "e4e60801-8d70-45b1-b1d2-2a95349f438d" },
+  { n = 13, title = "Air - Epilogue", mbid = "079dd44f-f8e0-4ac4-9c67-b68b38b9aafa" },
+]
+
+[[release]]
+mbid = "3a27ab53-49ad-49ad-8129-3f8e730d17be"
+title = "Buchinnen"
+type = "album"
+date = "2011"
+tracks = [
+  { n = 1, title = "Blaue Stund", mbid = "6dc7a34b-5710-45b0-a7a1-bf011761dd34" },
+  { n = 2, title = "Nachtwald", mbid = "a86d0f30-694e-45bb-a6e9-cf6d50ede2ce" },
+  { n = 3, title = "Im Waldheim", mbid = "15c25f87-e50d-48b9-8a15-1748bb9f1d27" },
+  { n = 4, title = "Outer Daanz", mbid = "0f591393-b9c0-431f-a966-8d98917bef5f" },
+  { n = 5, title = "Inner Daanz", mbid = "3daa473e-7636-4ad4-a23b-484c5a4e5433" },
+  { n = 6, title = "Espenlaub", mbid = "4841f4be-c254-4594-9f44-1d3ffd18cc4e" },
+  { n = 7, title = "Nornen", mbid = "319dd763-86f6-4668-9c28-311f7202da5a" },
+  { n = 8, title = "Faungeraun", mbid = "1ef127f7-b0a3-42c9-9fe6-345cde2063ce" },
+  { n = 9, title = "Panbalz", mbid = "9e7b52be-bb66-4442-8a33-b83332a1aaa2" },
+  { n = 10, title = "Buchinnen", mbid = "d9d4a15c-2cf1-4805-aff4-49581ad3fbf1" },
+  { n = 11, title = "Aus allen Richtungen", mbid = "6b3cce91-eec1-4fed-80ee-30480a823c58" },
+  { n = 12, title = "Satyrs Morgen", mbid = "36391776-9f5a-4cae-b3d9-70b60a55a8ee" },
+]
+
+[[release]]
+mbid = "d8d8e6b9-9b38-4485-9cc7-09588f7ac15c"
+title = "Quiet Places"
+type = "album"
+date = "2020-10-02"
+spotify = "76zejc3bDNrBwCOlrM2B4Z"
+tracks = [
+  { n = 1, title = "Pygmalion", mbid = "ec8ff378-28d9-4b8c-875c-122de70dd700" },
+  { n = 2, title = "Polyhymnia", mbid = "66a6b0af-238d-4744-ad85-823bffd89996" },
+  { n = 3, title = "The Pyramidians", mbid = "c5709459-cda1-4ac7-85dc-f033c811e461" },
+  { n = 4, title = "Entangled", mbid = "0dffd742-2523-4f02-9abc-7aee8d4e32e8" },
+  { n = 5, title = "Come to the Quiet Place", mbid = "1f05fad5-e999-46ee-a734-299786ce4c8b" },
+  { n = 6, title = "Venus in the Mirror", mbid = "3f48e584-721b-430e-9f5e-accb6198530d" },
+  { n = 7, title = "Bella Smiling", mbid = "e76d390d-2ced-4345-904b-8a4a1edc44a1" },
+  { n = 8, title = "Wanderungen", mbid = "34239238-ea33-40cc-a230-cb78202b45b7" },
+  { n = 9, title = "Sculpture", mbid = "1ec04f0f-ce36-4361-a56d-4a7e75ebbad2" },
+  { n = 10, title = "Fields of Blue", mbid = "52ece757-717c-4536-b3e8-3d26ff9897a8" },
+]
+
+[[release]]
+mbid = "21fc77f6-b0d3-4ef6-a05a-3f4d73fe37cf"
+title = "Woa Woa"
+type = "single"
+date = "2022-09-09"
+spotify = "2OyyUqmgUHQoElauot6L8G"
+tracks = [
+  { n = 1, title = "Woa Woa (single edit)", mbid = "7bb39ac0-f30c-40c2-87e2-8b397c6e51b4" },
+]
+
+[[release]]
+mbid = "e47d17b1-84e6-42c0-8c3f-714250f5ac26"
+title = "As We Sail on By"
+type = "single"
+date = "2022-10-07"
+spotify = "63DSF4FikPkPZ5CMvhO9Vm"
+tracks = [
+  { n = 1, title = "As We Sail on By (single edit)", mbid = "6df42c3a-8118-4d1f-a62e-d31d95658273" },
+  { n = 2, title = "Woa Woa (single edit)", mbid = "7bb39ac0-f30c-40c2-87e2-8b397c6e51b4" },
+]
+
+[[release]]
+mbid = "2f591845-b312-411e-99bc-20615926af23"
+title = "Slow Flow & Dancer"
+type = "album"
+date = "2022-10-28"
+spotify = "5vkbLTlgOFkWwwa5VoVwOv"
+tracks = [
+  { disc = 1, n = 1, title = "As We Sail on By", mbid = "70612315-33d8-4bf2-9127-f04196b6fc7c" },
+  { disc = 1, n = 2, title = "Deep Green Waltz", mbid = "370d1e6a-419f-4337-b23b-ab3cc67e1773" },
+  { disc = 1, n = 3, title = "Slow Flow", mbid = "97d56e04-bc35-4fe3-aed9-f04b850ca654" },
+  { disc = 1, n = 4, title = "Forevernow", mbid = "e0482369-38f4-4b3a-a195-5eb77ac9140d" },
+  { disc = 1, n = 5, title = "In the Heart of Your Mind", mbid = "361c601d-c09b-46a7-9f19-01f6ec42c1e2" },
+  { disc = 1, n = 6, title = "Find Me in My Dream", mbid = "64429b51-b44b-40f3-8c78-dbd2dc440945" },
+  { disc = 2, n = 1, title = "Woa Woa", mbid = "2365c4d9-21f3-4bd0-84a9-a77c9e67bed7" },
+  { disc = 2, n = 2, title = "Scarabaeus", mbid = "094b45c8-65c7-41b5-b48e-309aeb43478b" },
+  { disc = 2, n = 3, title = "The Golden Bird", mbid = "d2bcfe3c-4d10-419e-8547-1cd9b4ce52fc" },
+  { disc = 2, n = 4, title = "Uthando", mbid = "ac6eb85a-be1e-4de2-83c3-63ddeea7b08b" },
+  { disc = 2, n = 5, title = "Up & Out", mbid = "bc03ea09-199b-4fc8-ba82-94353241df38" },
+]

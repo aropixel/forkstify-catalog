@@ -1,0 +1,212 @@
+format = 1
+
+[[release]]
+mbid = "def6e493-6ded-4ada-b097-88c90716c764"
+title = "Vacation"
+type = "single"
+date = "2017-05-25"
+tracks = [
+  { n = 1, title = "Vacation", mbid = "37ca8531-9619-4bc6-a7ab-f864dbda6092" },
+]
+
+[[release]]
+mbid = "181f1e6c-7485-41a4-8377-bb0ad1d51297"
+title = "Cooks"
+type = "single"
+date = "2017-07-16"
+tracks = [
+  { n = 1, title = "Cooks", mbid = "5dd245a8-b41e-418f-9b12-ca43b1d7aac1" },
+]
+
+[[release]]
+mbid = "42ab2fe5-3620-4ef7-ad07-1ddb70086be9"
+title = "Wolfcat"
+type = "single"
+date = "2017-08-31"
+tracks = [
+  { n = 1, title = "Wolfcat", mbid = "1a2c21f4-3ca5-4fd6-bdc0-23b3de02a8b3" },
+]
+
+[[release]]
+mbid = "4c681b6c-2036-4f5f-834d-f42546538e44"
+title = "Goodie Bag"
+type = "single"
+date = "2017-11-05"
+spotify = "0y8sikccXZ3TIW4PkjtI8R"
+tracks = [
+  { n = 1, title = "Goodie Bag", mbid = "5dc9444e-eaee-4f0b-9e62-4ed0a1028b35" },
+]
+
+[[release]]
+mbid = "b9484ca7-73f5-49a8-bbea-e2469aca1832"
+title = "Lucy"
+type = "single"
+date = "2018-03-22"
+spotify = "5hM5ssh6iYFAQSPerkaWbx"
+tracks = [
+  { n = 1, title = "Lucy", mbid = "c3b5c291-fc5e-4b38-9cdb-efeaa867ecc7" },
+]
+
+[[release]]
+mbid = "832a4d74-0894-464d-9fe9-f439a051fb47"
+title = "Habit"
+type = "single"
+date = "2018-12-07"
+tracks = [
+  { n = 1, title = "Habit", mbid = "1da4fdb6-76a6-43c0-8ecc-089e65e8a220" },
+]
+
+[[release]]
+mbid = "7b1a8fd1-4b2c-4361-88c9-8233496ace22"
+title = "Lava"
+type = "single"
+date = "2019-04-05"
+tracks = [
+  { n = 1, title = "Lava", mbid = "4f8c21a2-d489-405b-91aa-39940a2481e2" },
+]
+
+[[release]]
+mbid = "6bc079b1-c32c-4cd3-b804-246d297e6a90"
+title = "Lately"
+type = "ep"
+date = "2019-05-03"
+spotify = "4PeU1vYLxDKGzU3641YmFI"
+tracks = [
+  { n = 1, title = "Lava", mbid = "4f8c21a2-d489-405b-91aa-39940a2481e2" },
+  { n = 2, title = "Ipanema", mbid = "0288b3a2-85fc-4ed1-963f-1f5d465e956c" },
+  { n = 3, title = "Habit", mbid = "1da4fdb6-76a6-43c0-8ecc-089e65e8a220" },
+  { n = 4, title = "Foolsong", mbid = "e1153ae0-0341-44a2-b42d-14da48be8953" },
+  { n = 5, title = "Maybe She", mbid = "76f8ad50-e774-4ae0-8527-63355ddf33ee" },
+]
+
+[[release]]
+mbid = "5d07fed3-7e9f-4d85-a867-4e5fae52861f"
+title = "Window"
+type = "single"
+date = "2020-04-17"
+spotify = "4JxgricHyH0BbMUaefAHfR"
+tracks = [
+  { n = 1, title = "Window", mbid = "5424eecf-4dfd-45fd-9dc4-765e0e4d004a" },
+]
+
+[[release]]
+mbid = "d9c28bc6-94aa-4bba-b43c-af18ae5aa68e"
+title = "Cheesin’"
+type = "single"
+date = "2020-04-22"
+spotify = "6VA0Ybh6uHkRpCf1pKhlzh"
+tracks = [
+  { n = 1, title = "Cheesin’", mbid = "98056f77-d7bb-4f3c-876e-c17a3abca3c2" },
+]
+
+[[release]]
+mbid = "3239f7c1-1acc-4b02-9ae9-b8492f803039"
+title = "BS"
+type = "single"
+date = "2020-09-10"
+spotify = "1mmtCAKto81kdJtokCAfc6"
+tracks = [
+  { n = 1, title = "BS", mbid = "3323af28-12aa-4687-b3dc-481a64ae4780" },
+]
+
+[[release]]
+mbid = "4cc8b29b-ef62-43ec-9e47-6e308e387a49"
+title = "Kenny"
+type = "single"
+date = "2021-04-30"
+spotify = "33xwiZOclaWIDKouzuc32w"
+tracks = [
+  { n = 1, title = "Kenny", mbid = "572fa323-1880-4a69-b034-312e3a390d4b" },
+]
+
+[[release]]
+mbid = "2a3c6aef-f401-42ed-ba3f-ee906145589c"
+title = "If This Isn’t Nice, I Don’t Know What Is"
+type = "album"
+date = "2021-08-13"
+spotify = "0QnWm07An8WyO3eupjBDoP"
+tracks = [
+  { n = 1, title = "Woof", mbid = "7cf4f0bd-8135-49de-8d5c-586c984c835b" },
+  { n = 2, title = "Rocky", mbid = "49bf0ba5-1adc-4ebf-ac1e-8e4f3dd725fd" },
+  { n = 3, title = "That’s Life", mbid = "00a9274a-2c35-4d02-8096-aea5f5eedc63" },
+  { n = 4, title = "Woopie", mbid = "cfbadcf8-62e0-40da-8aa2-fa12f94b14dd" },
+  { n = 5, title = "Get By", mbid = "38ff3ca9-03c9-4503-a23a-50f8611b5123" },
+  { n = 6, title = "Before You Were Mine", mbid = "fb348be9-16af-4684-87b7-0bf2d19bec18" },
+  { n = 7, title = "Drake", mbid = "c05292eb-d08b-4e68-865e-bdc955c3f91d" },
+  { n = 8, title = "Window", mbid = "5424eecf-4dfd-45fd-9dc4-765e0e4d004a" },
+  { n = 9, title = "Kenny", mbid = "572fa323-1880-4a69-b034-312e3a390d4b" },
+  { n = 10, title = "Get Down", mbid = "3e75d36b-d447-4ed6-977f-fb7ecfadcf1e" },
+  { n = 11, title = "All Along", mbid = "3d30c5b6-f0de-4462-9c89-c772181b09dc" },
+  { n = 12, title = "WTF", mbid = "24da1150-5f38-4498-a79b-54f4631dbbcc" },
+  { n = 13, title = "These Days", mbid = "ef5a685d-2c92-4b18-8882-b90fdb119030" },
+]
+
+[[release]]
+mbid = "8bbd9a26-c1a6-4c67-a7e5-220cd1d0f4ec"
+title = "Pool"
+type = "single"
+date = "2022-03-17"
+tracks = [
+  { n = 1, title = "Pool", mbid = "1231ab42-36d2-45d0-914d-aebd24f9a2fb" },
+]
+
+[[release]]
+mbid = "4ed185a9-7d77-42f6-8a01-25ca833f61d6"
+title = "Anyone But You"
+type = "single"
+date = "2023-12-22"
+tracks = [
+  { n = 1, title = "Anyone But You", mbid = "3aa40e60-3bbe-4864-9981-75786b624397" },
+]
+
+[[release]]
+mbid = "4861c629-19cb-4bd3-ac6b-7d6fc57c7ba7"
+title = "Shotput"
+type = "single"
+date = "2024-03-22"
+spotify = "4d6gnwGphGyx6ZPZRbs5Ir"
+tracks = [
+  { n = 1, title = "Shotput", mbid = "3b0dc616-a371-4e53-99c5-f47f562a9485" },
+]
+
+[[release]]
+mbid = "ffce9b15-520a-40a9-afdb-7b374498be36"
+title = "Again"
+type = "single"
+date = "2024-04-19"
+spotify = "6s144Vjf21zEdbZpySRE82"
+tracks = [
+  { n = 1, title = "Again", mbid = "c8cedccc-0ad8-4bc0-9c50-cfd84501e64e" },
+]
+
+[[release]]
+mbid = "e022807b-bcb1-4dd3-b1bf-7f45dabbb919"
+title = "All Your Life"
+type = "single"
+date = "2024-05-17"
+spotify = "0VwdyfZunjwEUq26Yd5Dez"
+tracks = [
+  { n = 1, title = "All Your Life", mbid = "c0762a0a-39b6-4ebf-9234-df76e0c12ec8" },
+]
+
+[[release]]
+mbid = "65ee75d7-f8d3-488e-afe0-ca686b95268f"
+title = "Loveseat"
+type = "album"
+date = "2024-06-28"
+spotify = "7oP7ABjXuVjSCiDexJ2bza"
+tracks = [
+  { n = 1, title = "Again", mbid = "362fe7c0-5a2f-407e-ad93-b37cd8d10932" },
+  { n = 2, title = "Shotput", mbid = "3b0dc616-a371-4e53-99c5-f47f562a9485" },
+  { n = 3, title = "Forwards", mbid = "d126abfc-d801-487f-925d-6608d880159c" },
+  { n = 4, title = "Run It Back", mbid = "5ed363d0-ac28-4fc4-93c0-65024f1a3df5" },
+  { n = 5, title = "Lemon", mbid = "5dcd3c9f-747a-4d01-94bf-226408641f03" },
+  { n = 6, title = "Shit Don’t Change", mbid = "0b55c814-824c-4f95-a8c8-4a1b2463a83b" },
+  { n = 7, title = "Frida Kahlo", mbid = "1a998130-5f2a-4e2e-aad8-978db415b124" },
+  { n = 8, title = "Houston", mbid = "19807eda-329d-4077-ac1f-230b3d9332f0" },
+  { n = 9, title = "Big Fish", mbid = "d059017d-1b12-4a2b-8cb5-5b1d4e4158b2" },
+  { n = 10, title = "Baby", mbid = "10b28b0d-1fac-47b1-bd69-173d8ea3f1d0" },
+  { n = 11, title = "All Your Life", mbid = "3c587af5-0438-4c2f-99e1-79c5561403f9" },
+  { n = 12, title = "Little Things", mbid = "803766d8-6cfa-456c-9a81-fb5992c5ee5a" },
+  { n = 13, title = "Rid of Me", mbid = "ddcc4a8b-f0c8-41d3-82f8-23cacf3ca7c5" },
+]

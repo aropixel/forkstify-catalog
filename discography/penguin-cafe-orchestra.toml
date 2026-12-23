@@ -1,0 +1,142 @@
+format = 1
+
+[[release]]
+mbid = "d4ae4d1a-2fc6-3996-9d72-db5724280237"
+title = "Music From the Penguin Cafe"
+type = "album"
+date = "1976"
+spotify = "2mrujo5T64bQN2SvPWranQ"
+tracks = [
+  { n = 1, title = "Penguin Cafe Single", mbid = "dfdfc6b6-a4ab-48e6-af31-425828492349" },
+  { n = 2, title = "Zopf: From the Colonies", mbid = "c5c53ea8-da12-4318-86c5-77a81cf0f17c" },
+  { n = 3, title = "Zopf: In a Sydney Motel", mbid = "e668fe16-a008-4b25-a54c-0dff3135e059" },
+  { n = 4, title = "Zopf: Surface Tension (Where the Trees Meet the Sky)", mbid = "ef11629f-9651-49a8-a9a3-7ca017c5bfc1" },
+  { n = 5, title = "Zopf: Milk", mbid = "09a32efd-344b-42d6-8bb2-c024bd0f0fcc" },
+  { n = 6, title = "Zopf: Coronation", mbid = "8f017d04-74bf-4e41-8f7d-92d082853017" },
+  { n = 7, title = "Zopf: Giles Farnaby's Dream", mbid = "cda1695b-5dbe-414c-94ad-aa50b315ec56" },
+  { n = 8, title = "Zopf: Pigtail", mbid = "3a9ee1b0-b9fa-4f4a-acef-3770bcb85619" },
+  { n = 9, title = "The Sound of Someone You Love Who's Going Away and It Doesn't Matter", mbid = "63abc2b2-7da7-4989-8e18-1a8567237db4" },
+  { n = 10, title = "Hugebaby", mbid = "8baf1955-da3e-4a27-84a2-002458ccb91c" },
+  { n = 11, title = "Chartered Flight", mbid = "7125be92-5e59-4ab6-a32c-4faa378876c5" },
+]
+
+[[release]]
+mbid = "e2af1866-52df-3716-b51c-f18b90996748"
+title = "Penguin Cafe Orchestra"
+type = "album"
+date = "1981"
+tracks = [
+  { n = 1, title = "Air à Danser", mbid = "e21f1b4f-15f3-4b17-a358-6429071d41d5" },
+  { n = 2, title = "Yodel 1", mbid = "90754935-6474-47ca-bab5-4f2874fadc10" },
+  { n = 3, title = "Telephone and Rubber Band", mbid = "d33515f6-0213-4f4a-a61f-1049e886d037" },
+  { n = 4, title = "Cutting Branches for a Temporary Shelter", mbid = "17fe2fff-7629-406d-8c14-344abd850332" },
+  { n = 5, title = "Pythagoras's Trousers", mbid = "1d841f2d-09e8-447a-9b12-5f25c6a3302b" },
+  { n = 6, title = "Numbers 1-4", mbid = "6e455869-5a67-46e4-9d70-9ee020709cab" },
+  { n = 7, title = "Yodel 2", mbid = "dc02ba90-6edf-4a8d-bbe8-4ef2b53d4c03" },
+  { n = 8, title = "Salty Bean Fumble", mbid = "57e9ee31-6c1e-4231-a942-f09ef13198a2" },
+  { n = 9, title = "Paul's Dance", mbid = "ea2f4946-c5be-4a25-94e7-382d163ede91" },
+  { n = 10, title = "The Ecstasy of Dancing Fleas", mbid = "14772ffa-ecce-43ea-acb0-938d8751ddb6" },
+  { n = 11, title = "Walk Don't Run", mbid = "12ac3a90-22b5-45cc-9d40-e777b3e5201b" },
+  { n = 12, title = "Flux", mbid = "2a90ba26-7ea7-4bd8-8126-f047d652fda1" },
+  { n = 13, title = "Simon's Dream", mbid = "70137073-b287-4c9d-95ff-0a9f36292910" },
+  { n = 14, title = "Harmonic Necklace", mbid = "bd19b220-b545-423a-a214-33f10677aaff" },
+  { n = 15, title = "Steady State", mbid = "5a0b195f-1e75-4b3e-bb7b-5c223398580d" },
+]
+
+[[release]]
+mbid = "46a22133-d0eb-36e7-b710-fa6fec9e9ea5"
+title = "The Penguin Cafe Orchestra Mini Album"
+type = "ep"
+date = "1983"
+tracks = [
+  { n = 1, title = "The Penguin Cafe Single", mbid = "6fbc0a3c-c135-4f61-a497-2f23cd582911" },
+  { n = 2, title = "Air à Danser", mbid = "9917fbb6-cab5-43dc-8a84-571fe3e628e1" },
+  { n = 3, title = "The Toy", mbid = "914f4168-25b6-4bc7-b165-e6443163a5ed" },
+  { n = 4, title = "Numbers 1-4", mbid = "ab18e638-78d5-4d78-b789-0e4c0f701978" },
+  { n = 5, title = "Salty Bean Fumble", mbid = "18a04b41-9e6b-4170-a3e7-148bd0a52fe6" },
+  { n = 6, title = "Piano Music", mbid = "2e482016-3dae-4db6-ac6e-81082e1e567f" },
+]
+
+[[release]]
+mbid = "861651cf-7068-3838-97a1-dad000640931"
+title = "Broadcasting From Home"
+type = "album"
+date = "1984"
+spotify = "6lD2Vx9UzGNdq2Hs8RAMp2"
+tracks = [
+  { n = 1, title = "Music for a Found Harmonium", mbid = "7664e3e4-4fdb-42ee-b9f3-bee5216eca8e" },
+  { n = 2, title = "Prelude & Yodel", mbid = "ce5a7244-57c4-4121-b0ef-6fb1126e5512" },
+  { n = 3, title = "More Milk", mbid = "21a5d404-1ab3-4d15-b6b0-b8ae14ac7e56" },
+  { n = 4, title = "Sheep Dip", mbid = "5d06b6e0-9d0d-4814-bbda-0199ec39ddae" },
+  { n = 5, title = "White Mischief", mbid = "74f2e196-409b-478f-a00a-d4e20e9b0cc5" },
+  { n = 6, title = "In the Back of a Taxi", mbid = "664a3067-cae2-470a-aae1-f47593a82ee9" },
+  { n = 7, title = "Music by Numbers", mbid = "1639d5f9-605e-4923-abf5-795edd5a31a5" },
+  { n = 8, title = "Another One From the Colonies", mbid = "ae0b6042-996a-47a1-89a5-1847119024aa" },
+  { n = 9, title = "Air", mbid = "2c2b6e28-c3db-415a-9d93-4e0dce68bc84" },
+  { n = 10, title = "Heartwind", mbid = "9211a451-3498-4fff-b7ae-1df05669593f" },
+  { n = 11, title = "Isle of View (Music for Helicopter Pilots)", mbid = "6b84404e-f2eb-4cba-a082-9a50c5c2a891" },
+  { n = 12, title = "Now Nothing", mbid = "8102a6f0-d708-48c0-9276-afdc804bc746" },
+]
+
+[[release]]
+mbid = "77d8f656-f560-30e0-bd04-be2a04156a0f"
+title = "Signs of Life"
+type = "album"
+date = "1987"
+spotify = "4DHqHb4uF0NMgZejNMYs2L"
+tracks = [
+  { n = 1, title = "Bean Fields", mbid = "30f8a2f5-7af5-408e-8d98-b9315b79b9d3" },
+  { n = 2, title = "Southern Jukebox Music", mbid = "f6a85bd1-92f9-471d-a364-73cc72a84ae3" },
+  { n = 3, title = "Horns of the Bull", mbid = "19847500-50f0-4375-b0cf-2163138bd73b" },
+  { n = 4, title = "Oscar Tango", mbid = "d7fc7153-0f75-43b2-b15c-cd80fb3d2703" },
+  { n = 5, title = "The Snake and the Lotus (The Pond)", mbid = "fa7e4d39-1092-49b7-a833-a93d4fbdc509" },
+  { n = 6, title = "Rosasolis", mbid = "3e0cf6a6-0fc4-47ed-b261-e7f13c62d6b6" },
+  { n = 7, title = "Dirt", mbid = "6ce1e60b-1113-4b7d-91fa-4b1488a224f7" },
+  { n = 8, title = "Sketch", mbid = "033a557e-5e9f-4e4a-8cdb-8a37f221c32a" },
+  { n = 9, title = "Perpetuum Mobile", mbid = "4d0439a6-5afa-4c51-b5ca-41bddd4a87d6" },
+  { n = 10, title = "Swing the Cat", mbid = "a6e9c167-41ec-4707-bf30-56f44eafec9f" },
+  { n = 11, title = "Wildlife", mbid = "0608b239-adbb-42cb-9d69-8ac7001af2a1" },
+]
+
+[[release]]
+mbid = "e50a3774-f070-3c6b-9ec5-a75488801dc9"
+title = "Union Cafe"
+type = "album"
+date = "1993"
+spotify = "3Mdc5y2m488KgglaOlGhqi"
+tracks = [
+  { n = 1, title = "Scherzo and Trio", mbid = "780ffeb8-9dff-41bc-8b28-3f12b3bf6eb0" },
+  { n = 2, title = "Lifeboat (Lovers Rock)", mbid = "0663fcdd-0a16-4028-af30-a0db119cc016" },
+  { n = 3, title = "Nothing Really Blue", mbid = "dae5f7bd-d6e0-41ee-9ca2-1a60dca3019b" },
+  { n = 4, title = "Cage Dead", mbid = "df3385f7-133c-4d85-bae5-f93b36b1cd8a" },
+  { n = 5, title = "Vega", mbid = "3b607de5-2a49-424c-ab33-f6348cdbf5b4" },
+  { n = 6, title = "Yodel 3", mbid = "21ddab90-8547-4b08-908d-ff08efc2af61" },
+  { n = 7, title = "Organum", mbid = "3a232bc2-ca25-4278-a3c8-d65aa46f2804" },
+  { n = 8, title = "Another One From Porlock", mbid = "f1828e58-a493-4cc7-bc1e-73edbce04705" },
+  { n = 9, title = "Thorn Tree Wind", mbid = "f7ee5608-13b2-4990-859b-2351a0d13d02" },
+  { n = 10, title = "Silver Star of Bologna", mbid = "11c9d597-076d-4a96-96cf-10ded5dd18a3" },
+  { n = 11, title = "Discover America", mbid = "29d92917-dd37-4bfe-8379-1cd97ad8e1ab" },
+  { n = 12, title = "Pythagoras on the Line", mbid = "36302d22-1f98-4df6-9a8f-18d55cdf1d66" },
+  { n = 13, title = "Kora Kora", mbid = "0667ba94-b578-44be-9120-62adc918034d" },
+  { n = 14, title = "Lie Back and Think of England", mbid = "dacfafdc-6938-4233-b02a-5baccc801bc7" },
+  { n = 15, title = "Red Shorts", mbid = "160f8c31-080a-416f-8725-5a7679243b2f" },
+  { n = 16, title = "Passing Through", mbid = "7d53aabf-60dc-41a8-80cc-0c75d6e9f390" },
+]
+
+[[release]]
+mbid = "9c356e1d-2073-3b21-99dd-fca2f9230aa0"
+title = "Oskar und Leni"
+type = "album"
+date = "1999-10-12"
+tracks = [
+  { n = 1, title = "Life Boat", mbid = "958ad383-de19-473b-859b-62704f1a256f" },
+  { n = 2, title = "Anotherone From the Porlock", mbid = "ff2a2c07-4202-4fce-8e4d-42b4890f8d0d" },
+  { n = 3, title = "Southern Jukebox Music", mbid = "4504ec22-6a8e-489b-8345-834d751c473b" },
+  { n = 4, title = "Nothing Really Blue", mbid = "eaebf511-4e27-4c20-ab8f-f6ad36c98230" },
+  { n = 5, title = "Silver Star of Bologna", mbid = "11c9d597-076d-4a96-96cf-10ded5dd18a3" },
+  { n = 6, title = "Steady State", mbid = "2d577254-4c23-4df8-bc29-af2a6ca5d5e1" },
+  { n = 7, title = "Oscar Tango", mbid = "400c7361-3c87-4e9f-bc9f-d7e0d48eb023" },
+  { n = 8, title = "Thorn Tree Wind", mbid = "ad7ff37a-c333-4cb0-8686-f43f25e2bbb3" },
+  { n = 9, title = "Red Shorts", mbid = "14bc3193-3725-4f6e-bc15-12e5fd26c6ef" },
+  { n = 10, title = "Air à danser", mbid = "1dba907f-3325-43c4-9a4c-916940d9f794" },
+]

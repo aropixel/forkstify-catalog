@@ -1,0 +1,1048 @@
+format = 1
+artists = [
+  "07a17571-81fc-4cf8-a634-98f0d926d313",  # Ty Segall
+  "1ee99d70-214b-4331-8214-9e5881f2388e",  # Ty Segall & Freedom Band
+  "d0a5d602-5172-46ed-9b4d-bae8fb8c33f9",  # Ty Segall Band
+]
+
+[[release]]
+mbid = "8d5b609d-fe0c-4a6d-80e7-0a3a8e34c524"
+title = "Horn the Unicorn"
+type = "album"
+date = "2007"
+spotify = "0ohaUCWkAHgA8JtR9sqybK"
+tracks = [
+  { n = 1, title = "Shoot Me in the Head", mbid = "f625fe2e-b5a5-4dd9-89c2-8f4d23303997" },
+  { n = 2, title = "Can’t Talk to You", mbid = "bb5458eb-f588-4f30-b980-146a0d4425ab" },
+  { n = 3, title = "Apples", mbid = "b2ab97b5-aa72-46cd-bfe5-15c8593ccce2" },
+  { n = 4, title = "The Drag", mbid = "bb2da431-ab3a-41cf-b96c-9beef26c3e86" },
+  { n = 5, title = "Thee Jammm", mbid = "92fede5a-cf1f-4eb6-9383-2d8e5c65f14e" },
+  { n = 6, title = "Where We Go", mbid = "2aa00013-be51-47be-ba7d-8cd67db4c17b" },
+  { n = 7, title = "So Alone", mbid = "c11cfe24-7555-4dbe-bd6c-995eaf7a16d2" },
+  { n = 8, title = "You’re Not Me", mbid = "1b732420-1637-488d-b360-c7b2c9febe18" },
+  { n = 9, title = "Bike", mbid = "41c28209-21a1-4cd8-8dc0-0d801a135271" },
+]
+
+[[release]]
+mbid = "7596922d-2513-4adc-8c0a-1cc4a824a67e"
+title = "Halfnonagon"
+type = "ep"
+date = "2008"
+tracks = [
+  { n = 1, title = "The Happy Farmer", mbid = "ddcd4491-dbdd-4fba-be46-ca0b4aaeafb7" },
+  { n = 2, title = "Lollipop", mbid = "f85a389d-c9fc-4647-8742-f95d732b0a27" },
+  { n = 3, title = "I Don’t Know My Name", mbid = "5c5ebec2-da3d-4ec9-9541-ae00a2859c43" },
+  { n = 4, title = "Bills", mbid = "1091e18f-eeaa-400a-a5e7-725e30fc2597" },
+  { n = 5, title = "Breathless", mbid = "6495f81e-9805-4b9a-a5b4-ffeab7e3dd20" },
+  { n = 6, title = "I Don’t Wanna Die Tonight", mbid = "bc7b39e8-da95-4d17-983d-4c1ffbb5a0a7" },
+  { n = 7, title = "This Town", mbid = "84b141ac-a3ab-454a-b73f-dbbbb08052b1" },
+]
+
+[[release]]
+mbid = "0262b9af-ab07-4568-b24f-bf6b392c9cca"
+title = "It"
+type = "single"
+date = "2008"
+tracks = [
+  { n = 1, title = "Where We Go", mbid = "71aacfba-1578-430b-9cad-e393af1578b3" },
+  { n = 2, title = "It", mbid = "d764bb7f-b973-4a37-be92-408b7064c8bc" },
+  { n = 3, title = "Son of Sam", mbid = "ce8dc136-7a5f-43d3-b2db-7c328c8f59f7" },
+  { n = 4, title = "Sweets", mbid = "e5fede0e-961f-4f5a-8708-cd5d0d821ebe" },
+]
+
+[[release]]
+mbid = "161eeb5c-951d-4957-81cb-2858fa65eefd"
+title = "Skin"
+type = "single"
+date = "2008"
+tracks = [
+  { n = 1, title = "Skin", mbid = "3e72bd37-4e14-4ccf-a810-b19215173961" },
+  { n = 2, title = "Booksmarts", mbid = "c3e4f986-b4c0-4e69-8a1b-889c081fdea6" },
+  { n = 3, title = "Ms White", mbid = "0b294823-35fc-4848-8f73-e31253af6eb9" },
+  { n = 4, title = "...And Then Judy Walked In", mbid = "ef04903d-8204-4d8a-a0f5-c0433bdd39e8" },
+]
+
+[[release]]
+mbid = "ea37c747-e064-39ea-9da5-dd0d1fba2165"
+title = "Ty Segall"
+type = "album"
+date = "2008"
+tracks = [
+  { n = 1, title = "Go Home", mbid = "5db41b58-1250-4355-9cc8-5d1b39232dc9" },
+  { n = 2, title = "Pretty Baby (You’re So Ugly)", mbid = "7fa6fdd1-8fc7-4d68-9168-be83b4b99596" },
+  { n = 3, title = "The Drag", mbid = "282cce0d-9dfc-496c-9375-99122907e9a3" },
+  { n = 4, title = "Watching You", mbid = "277c4ab5-51cd-459d-a987-5c0b82848039" },
+  { n = 5, title = "Oh Mary", mbid = "95cced52-ade2-4c12-a1e4-33ea5a5ff5b3" },
+  { n = 6, title = "[untitled]", mbid = "e9ac666f-d3b4-4130-9b2e-04dd1fea9a08" },
+  { n = 7, title = "Don’t Do It", mbid = "e1ccfecf-2467-4ebc-89b9-e3cb07d7386e" },
+  { n = 8, title = "You’re Not Me", mbid = "7c2477e8-6fb9-4173-a4ef-5e0676e5d2e0" },
+  { n = 9, title = "Dating", mbid = "f1b1beaa-f904-406b-9fd6-411ef52fb00e" },
+  { n = 10, title = "You Should Never Have Opened That Door", mbid = "aac1214b-b8ca-45d2-a254-c47a695b41d6" },
+  { n = 11, title = "So Alone", mbid = "7272131c-4fc8-42de-82fd-424580557251" },
+  { n = 12, title = "An Ill Jest", mbid = "c40716b7-fdb2-459e-ac63-ce6e2fa57c27" },
+]
+
+[[release]]
+mbid = "18e2cfbb-03a3-49cd-ac02-f7d7c7f1671e"
+title = "My Sunshine"
+type = "single"
+date = "2009"
+tracks = [
+  { n = 1, title = "My Sunshine", mbid = "1b67b312-7699-43c9-8f27-2c25ddb4f09b" },
+  { n = 2, title = "Fuzzy Cat", mbid = "edbc239f-7b0d-4c02-887f-e4dd3acba885" },
+  { n = 3, title = "Do It Clean", mbid = "50ab26b4-d34c-4f62-a84f-2aea2e324f06" },
+]
+
+[[release]]
+mbid = "77500b7f-bb17-4c5b-b8f1-71f2fc273b06"
+title = "Reverse Shark Attack"
+type = "album"
+date = "2009"
+spotify = "4cN3aqYuoMLhiAURSElAWr"
+tracks = [
+  { n = 1, title = "I Wear Black", mbid = "0470daa9-2efd-4752-84cb-a1d951414227" },
+  { n = 2, title = "Drop Dead Baby", mbid = "6ffefc36-baa2-4b41-9ef5-8361d58d5388" },
+  { n = 3, title = "High School", mbid = "1a7cf9e3-a56c-4f55-8f63-934909c0de46" },
+  { n = 4, title = "Ramona", mbid = "a932006b-d9cb-4fbb-ae16-9fc1775267f9" },
+  { n = 5, title = "Doctor Doctor", mbid = "c49d8ce3-ae09-4cd2-a39a-ebf7be5e63a6" },
+  { n = 6, title = "Bikini Babes", mbid = "9eeec86d-ea73-44c7-8cfd-81e6117f69ac" },
+  { n = 7, title = "Take Up Thy Stethescope and Walk", mbid = "ad63de19-8128-4921-af10-1491e5209c0c" },
+  { n = 8, title = "Reverse Shark Attack", mbid = "99cbbd0e-587b-45c0-91e9-624f5abe20a1" },
+]
+
+[[release]]
+mbid = "46369b4e-bb02-459f-9032-3a29ca1c3de0"
+title = "Universal Momma"
+type = "single"
+date = "2009"
+tracks = [
+  { n = 1, title = "Universal Momma", mbid = "023d926a-ad56-46e7-ab71-d3db7350e0eb" },
+  { n = 2, title = "86’d", mbid = "ec104648-eea9-4b76-b5a5-5d1395c80d04" },
+]
+
+[[release]]
+mbid = "f1765b7d-509f-4437-8448-dc31eb721e6d"
+title = "Pop Song"
+type = "single"
+date = "2009-04"
+tracks = [
+  { n = 1, title = "Pop Song", mbid = "fcf567b9-b15c-42f5-a64c-25a91c1c9664" },
+  { n = 2, title = "So, I Went to Beach, Melody", mbid = "87f62c09-8b58-4ba4-86d1-49d94bfa96ec" },
+  { n = 3, title = "Kit Carson", mbid = "a531aa8a-42c3-4867-886b-ecc0087dd124" },
+]
+
+[[release]]
+mbid = "a74df189-6968-420c-b2c3-c6aac21d7272"
+title = "Swag / Sitting in the Back of a Morris Marina Parked at the Pier Eating Sandwiches Whilst the Rain Drums on the Roof"
+type = "album"
+date = "2009-06"
+tracks = [
+  { n = 1, title = "Schwag", mbid = "bf581fe8-b621-4eda-8407-34476bd4cbea" },
+  { n = 2, title = "Swag", mbid = "286f4670-ea27-41a5-ab4a-a8b6c1041815" },
+  { n = 3, title = "In Love", mbid = "30f76a7d-8396-49de-ae91-bed2ae56e414" },
+  { n = 4, title = "Be a Caveman", mbid = "69bc8c41-b7ea-40a0-95e1-beb862f24ec1" },
+  { n = 5, title = "Goin Down", mbid = "5ba792ae-8831-4517-9291-5f9088bad0ba" },
+  { n = 6, title = "No No", mbid = "e33af329-a0e1-422b-9e66-9ac5076aac02" },
+  { n = 7, title = "Played (Paid)", mbid = "d920997f-935a-481e-b05b-abfca2475484" },
+  { n = 8, title = "Contract", mbid = "56b59e55-f4ca-4fe1-bed8-635f93c8d9a5" },
+  { n = 9, title = "Infestation", mbid = "d8d7a433-9feb-4556-a9f2-be9ef93adec3" },
+  { n = 10, title = "You Make Me", mbid = "0cc2898e-deb1-4fb0-9fc6-8968548652d5" },
+  { n = 11, title = "A Radio in the Dark", mbid = "627ad0b7-34da-4dae-8f18-6b18222672cf" },
+  { n = 12, title = "Glass Shatters", mbid = "ffdcbc0e-5d9f-4a79-ab0e-406a83c5f51b" },
+  { n = 13, title = "You Don’t Love Me", mbid = "5a3d9b37-302f-4cf5-85e3-0e4b09a816b5" },
+]
+
+[[release]]
+mbid = "03151e6a-2397-42ac-a5c0-7af4e8ec663d"
+title = "The Drag / Maria Stacks"
+type = "single"
+date = "2009-06"
+tracks = [
+  { n = 1, title = "The Drag", mbid = "40e27f36-f0dc-4329-b6fe-5058f51ac8c1" },
+  { n = 2, title = "Maria Stacks", mbid = "90d50cd1-f29e-4e85-90ef-eff80b959c62" },
+]
+
+[[release]]
+mbid = "4955d85a-99f5-4c7a-9fc0-34cd3323c992"
+title = "Cents"
+type = "ep"
+date = "2009-06-20"
+tracks = [
+  { n = 1, title = "Cents", mbid = "ece25031-3329-450c-b07d-c9b4e436f849" },
+  { n = 2, title = "No No No", mbid = "482321a5-4786-49f2-8842-0a1d9e468805" },
+  { n = 3, title = "Standing at the Station", mbid = "b94bdf85-bada-4035-85a4-30cbf097adee" },
+]
+
+[[release]]
+mbid = "724e04c5-daa2-49ca-bad8-a4c85caeed7d"
+title = "Lemons"
+type = "album"
+date = "2009-07-14"
+tracks = [
+  { n = 1, title = "It #1", mbid = "47362a3e-3541-4313-bd3c-66c70301697e" },
+  { n = 2, title = "Standing at the Station", mbid = "5e47f235-afef-445a-9ec7-7392a56a1df9" },
+  { n = 3, title = "In Your Car", mbid = "e383e3b6-6227-4f4d-884c-61cdf7235cfa" },
+  { n = 4, title = "Lovely One", mbid = "024148a7-02d0-4b16-9426-b09fdbbf8c3e" },
+  { n = 5, title = "Can’t Talk", mbid = "9a6c9676-6144-44fc-b2f3-65f21c49ecb8" },
+  { n = 6, title = "Cents", mbid = "10504538-31c0-408c-a15f-8d33ff83b82d" },
+  { n = 7, title = "Untitled #2", mbid = "7c76a2ce-b8ac-4bb9-b187-16950d7dd3bb" },
+  { n = 8, title = "Rusted Dust", mbid = "d368dc97-584c-405f-be83-0557e65d74fa" },
+  { n = 9, title = "Die Tonight", mbid = "329cd7ef-17c7-4395-a188-0cc022179f37" },
+  { n = 10, title = "Johnny", mbid = "d8fce83c-1fbd-4569-9320-8b420d6c2211" },
+  { n = 11, title = "Drop Out Boogie", mbid = "88ca5a49-ce87-4e58-a390-4af641eacd6d" },
+  { n = 12, title = "Like You", mbid = "3c10ad15-41a2-4abd-97c4-198b3a2dfe4c" },
+]
+
+[[release]]
+mbid = "da0d625b-44e3-4de5-85ee-7aea0cc5ac4a"
+title = "Diamond Way / My Head Explodes"
+type = "single"
+date = "2010"
+tracks = [
+  { n = 1, title = "Diamond Way", mbid = "87939ca0-e9b7-4378-97e0-2316671c1d7a" },
+  { n = 2, title = "My Head Explodes", mbid = "a1137b5e-c6e6-4ee6-8d3c-436ae5f66d27" },
+]
+
+[[release]]
+mbid = "50518abe-6aff-4b06-a81f-0c22f7887dd0"
+title = "“San Francisco Rock Compilation” or “Food” or “Weird Beer From Microsoft”"
+type = "album"
+date = "2010"
+tracks = [
+  { n = 1, title = "Food", mbid = "922cb552-24e3-4b39-9dcc-8a13afac515a" },
+  { n = 2, title = "A Breakfast With Pigs", mbid = "1c927219-6ac6-4fbe-97e7-1a17f59d0a56" },
+  { n = 3, title = "Turzeee", mbid = "7c3a7206-59e5-4bee-8799-86cfceb3acab" },
+  { n = 4, title = "Big Mouth", mbid = "cc924db5-72dc-4d97-b202-38921c249233" },
+  { n = 5, title = "Toeheads", mbid = "eb613e3b-3f3b-4c3c-88ef-b995880e0047" },
+  { n = 6, title = "Happy Creeps", mbid = "7ecc0773-d72a-45a4-9a12-5a7328fe9262" },
+  { n = 7, title = "TOFL Test Ch. 1–3", mbid = "8e2ef59d-7024-4de7-87c1-160c76019586" },
+  { n = 8, title = "Toeheads, Part 2", mbid = "5d882139-3bb4-4076-9192-15bf7c8a2826" },
+  { n = 9, title = "H.B. Song / ???", mbid = "012fe8fc-8d36-44ed-8f06-3da0fa4c7068" },
+  { n = 10, title = "Where Did Judy Go", mbid = "a346ad09-fd10-4928-b34e-8c994dde2a40" },
+  { n = 11, title = "I Ate Your Top Ramen", mbid = "18daabbe-fd30-4017-aed0-a17ad5c06fe2" },
+]
+
+[[release]]
+mbid = "49dd9efb-787c-4559-a2f2-aa4581c972c5"
+title = "Caesar"
+type = "single"
+date = "2010-03"
+tracks = [
+  { n = 1, title = "Caesar", mbid = "fce1846a-12f1-4467-964d-02a3160493bd" },
+  { n = 2, title = "Bullet Proof Nothing", mbid = "9a774b83-54b1-4616-b2b3-24c350b835c0" },
+]
+
+[[release]]
+mbid = "88aeacfc-9212-42fe-bdda-428292683967"
+title = "Melted"
+type = "album"
+date = "2010-05-25"
+spotify = "5P0LN9xrnLY1By7mlkKtkx"
+tracks = [
+  { n = 1, title = "Finger", mbid = "cc85c1d9-4fca-4dfc-b8da-f56128b89ca5" },
+  { n = 2, title = "Caesar", mbid = "dd37b0a9-c65b-43c1-85ba-b22ffe1cf5d5" },
+  { n = 3, title = "Girlfriend", mbid = "2c55097f-3c6d-40a6-b3cf-e8c9e340dd99" },
+  { n = 4, title = "Sad Fuzz", mbid = "d3e24cb1-26a4-4788-9ce9-755accb9892d" },
+  { n = 5, title = "Melted", mbid = "8994c27c-d07a-4b62-8b53-57afcea0f21c" },
+  { n = 6, title = "Mike D’s Coke", mbid = "5a6064c8-de5c-41b3-8a39-918350fcd055" },
+  { n = 7, title = "Imaginary Person", mbid = "f32c718c-730d-4f69-aefb-82b3028483e3" },
+  { n = 8, title = "My Sunshine", mbid = "f809d023-890c-453d-b562-626adc720163" },
+  { n = 9, title = "Bees", mbid = "db959545-4c7a-4980-b2a8-4fdff7388520" },
+  { n = 10, title = "Mrs.", mbid = "fd2a7597-c85e-4f90-bd0b-5535e5ac088b" },
+  { n = 11, title = "Alone", mbid = "515ce174-2911-43a7-9383-cb9010af304b" },
+]
+
+[[release]]
+mbid = "3f563407-af4d-4fc2-a860-afe2461bc44d"
+title = "Bruise Cruise, Vol. 1"
+type = "single"
+date = "2010-12-21"
+tracks = [
+  { n = 1, title = "Happy Creeps", mbid = "61659ea8-61d4-4956-88a9-249797c162f6" },
+  { n = 2, title = "Crushed Grass", mbid = "0376408c-a6b0-4ce2-869f-c9fd62604f17" },
+]
+
+[[release]]
+mbid = "d9d843d2-a895-40b7-a1ac-e1b38b490065"
+title = "Ty Rex"
+type = "ep"
+date = "2011-04-16"
+tracks = [
+  { n = 1, title = "Fist Heart Mighty Dawn Dart", mbid = "8e106d9d-b257-4b86-a7c3-c8dd5a5865ab" },
+  { n = 2, title = "Buick Mackane", mbid = "c9220888-3c1b-440a-9155-2854de9b0ac1" },
+  { n = 3, title = "The Slider", mbid = "44c738c4-3ae8-4dbd-bc40-dc21c03cfdc3" },
+  { n = 4, title = "Woodland Rock", mbid = "d13a41ae-b536-400f-a938-cb3b6f61a705" },
+  { n = 5, title = "Salamanda Palaganda", mbid = "ba364d32-b7b0-457e-80f1-6a73f1338b3d" },
+  { n = 6, title = "Elemental Child", mbid = "df9e20ed-567b-4e20-a4d0-16a23ed7bffe" },
+]
+
+[[release]]
+mbid = "4a600f1c-50db-4c9e-bb0a-6225472ead73"
+title = "I Can’t Feel It"
+type = "single"
+date = "2011-05-07"
+tracks = [
+  { n = 1, title = "I Can’t Feel It", mbid = "8b7d5096-a26b-4c26-9335-39e32933bc8f" },
+  { n = 2, title = "Children of Paul", mbid = "dcf3270c-5e9a-4a46-bf92-1e71aac1159a" },
+]
+
+[[release]]
+mbid = "ef59dab8-0ff5-4b58-9ae7-83d61e0363c5"
+title = "Goodbye Bread"
+type = "album"
+date = "2011-06-21"
+spotify = "01mhQ5flpgrSLut3KInx0B"
+tracks = [
+  { n = 1, title = "Goodbye Bread", mbid = "a2e2653d-21cb-44fa-ae24-f41d7f12a007" },
+  { n = 2, title = "California Commercial", mbid = "e599a2eb-5341-4aa1-9ae3-229cd1517e14" },
+  { n = 3, title = "Comfortable Home (A True Story)", mbid = "78899a0a-91f4-4fc2-a6f3-9484b268c351" },
+  { n = 4, title = "You Make The Sun Fry", mbid = "ef45e615-2234-48df-9862-1322514047a4" },
+  { n = 5, title = "I Can’t Feel It", mbid = "76140289-a93f-40a3-b279-1aad6e02e971" },
+  { n = 6, title = "My Head Explodes", mbid = "df8c8662-6d26-4ed5-ac37-24750c4e53a1" },
+  { n = 7, title = "The Floor", mbid = "3698c7f0-5989-48f4-a6cd-a528724b74f3" },
+  { n = 8, title = "Where Your Head Goes", mbid = "d7673f13-f24e-4e24-9ac5-c300d1a86f4f" },
+  { n = 9, title = "I Am With You", mbid = "fb92c133-52ab-418b-9285-a13505702c40" },
+  { n = 10, title = "Fine", mbid = "df326d7a-5f7f-48fd-b2b8-9532a96677fe" },
+]
+
+[[release]]
+mbid = "15a31c07-d787-4c98-80ed-f20255516a96"
+title = "Spiders"
+type = "single"
+date = "2011-11-08"
+tracks = [
+  { n = 1, title = "Spiders", mbid = "7674ba6e-724e-4958-86ae-6932147735f7" },
+  { n = 2, title = "Hand Glams", mbid = "b3bb3fd5-c063-4810-85c2-463a3dbb7a04" },
+  { n = 3, title = "Cherry Red", mbid = "3368bd29-8d1a-4b4d-b694-dbd89d5bab6e" },
+]
+
+[[release]]
+mbid = "3cc7db11-3441-40b7-b29f-6f74b5493922"
+title = "It’s a Problem / I Could Be Better Than You but I Don’t Wanna Change"
+type = "single"
+date = "2012-03-03"
+tracks = [
+  { n = 1, title = "It’s a Problem", mbid = "35089c8d-2275-40e4-8a65-882bb7d35120" },
+  { n = 2, title = "I Could Be Better Than You but I Don’t Wanna Change", mbid = "9b824da1-a776-423c-b51d-1ba29bbb39b0" },
+]
+
+[[release]]
+mbid = "0b86bf0e-f49c-43e2-83eb-586abd54b8a4"
+title = "Hair"
+type = "album"
+date = "2012-04-23"
+spotify = "0m42WBTtUKsrpasciolybQ"
+tracks = [
+  { n = 1, title = "Time", mbid = "b6737bf6-42bb-43a6-8ed9-e7c69cc3f2e1" },
+  { n = 2, title = "I Am Not a Game", mbid = "652f501a-dc77-4acd-830d-3cc08b500caf" },
+  { n = 3, title = "Easy Ryder", mbid = "d89a9125-9a8f-490b-9b05-25ebf6c65352" },
+  { n = 4, title = "The Black Glove/Rag", mbid = "619ac386-4e16-487b-91ae-8903471d42cd" },
+  { n = 5, title = "Crybaby", mbid = "0e3cbb17-54d9-46a3-b3e4-c4f9a9d54f78" },
+  { n = 6, title = "(I Can’t) Get Around You", mbid = "9a0673a7-5ad9-4ab5-838e-f2e21dcf361a" },
+  { n = 7, title = "Scissor People", mbid = "d92cbbe8-ee92-495d-b6fe-0d06c65c7644" },
+  { n = 8, title = "Tongues", mbid = "27828551-3cac-4c40-bb01-e2b00822a8e6" },
+]
+
+[[release]]
+mbid = "a1ddceee-9777-4d2f-b7c3-f867fb7f2339"
+title = "Slaughterhouse"
+type = "album"
+date = "2012-06-26"
+spotify = "6QhMtcOQO98vzhYdzfjRAs"
+tracks = [
+  { n = 1, title = "Death", mbid = "059be4b6-2485-4896-9df9-a191e0ffd4c6" },
+  { n = 2, title = "I Bought My Eyes", mbid = "24c52bdc-eb01-419d-b1f8-fdcd06e642ec" },
+  { n = 3, title = "Slaughterhouse", mbid = "5ad61510-e90d-4ad8-bd99-fae1dd3e1db7" },
+  { n = 4, title = "The Tongue", mbid = "ec908e6a-96d9-402e-b16c-1269076d43e9" },
+  { n = 5, title = "Tell Me What's Inside Your Heart", mbid = "9c5a227a-b763-4042-93ce-0381d045bf79" },
+  { n = 6, title = "Wave Goodbye", mbid = "a256b89d-0ec2-4a1a-a24e-849a3047219f" },
+  { n = 7, title = "Muscle Man", mbid = "a3dd78f8-a86e-46fe-8ac6-c8a66188a382" },
+  { n = 8, title = "That's the Bag I'm In", mbid = "f222c6a4-afc7-4c14-b64f-74de4d4f18e8" },
+  { n = 9, title = "Diddy Wah Diddy", mbid = "1b378919-84d1-4428-bda0-cdcd54bea04a" },
+  { n = 10, title = "Oh Mary", mbid = "87b7ab8a-3bde-49c1-af1f-f4e46c91bc68" },
+  { n = 11, title = "Fuzz War", mbid = "7cedb9e2-c090-4d9b-a21b-d620d63bdae7" },
+]
+
+[[release]]
+mbid = "3c436a6f-c6da-464c-b03f-4b1c5bfe2a2f"
+title = "The Hill"
+type = "single"
+date = "2012-09-04"
+tracks = [
+  { n = 1, title = "The Hill", mbid = "9ce1b3e1-f35f-42e3-9ba2-02fb1e19e888" },
+  { n = 2, title = "Mother Lemonade", mbid = "6c25e857-67b9-43ae-a951-b9d20bb9878a" },
+]
+
+[[release]]
+mbid = "a6f2dcd2-c543-409c-8103-6feb8b2b48ab"
+title = "I Hate the Kids"
+type = "single"
+date = "2012-09-20"
+tracks = [
+  { n = 1, title = "I Hate the Kids", mbid = "99719f2e-16da-4857-a8d4-b11da21a31a5" },
+  { n = 2, title = "Needles in the Camel’s Eye", mbid = "c98db5e5-e3ef-41f6-a1db-67ec3eac4464" },
+]
+
+[[release]]
+mbid = "85e76b2c-c661-41a9-8fe4-60cb3283ec43"
+title = "Twins"
+type = "album"
+date = "2012-10-09"
+spotify = "08Y3RQQYOLQLfx1fPHOaxQ"
+tracks = [
+  { n = 1, title = "Thank God for Sinners", mbid = "f4982630-3c79-4cb9-a714-a125aaed9fd2" },
+  { n = 2, title = "You're the Doctor", mbid = "d232b215-cb22-4c28-9ae9-05b03259b6c5" },
+  { n = 3, title = "Inside Your Heart", mbid = "97a40e1e-19eb-4692-9542-17c90cd5ec7d" },
+  { n = 4, title = "The Hill", mbid = "9ce1b3e1-f35f-42e3-9ba2-02fb1e19e888" },
+  { n = 5, title = "Would You Be My Love", mbid = "530cc96d-eb5b-4e0f-ac24-847cafc811d0" },
+  { n = 6, title = "Ghost", mbid = "142eacb0-8500-4816-96e6-db3cd85fd608" },
+  { n = 7, title = "They Told Me Too", mbid = "1cfaef6c-4ff4-40a6-b914-08fbeb1b6da2" },
+  { n = 8, title = "Love Fuzz", mbid = "f4f849de-c992-44fe-b503-56d6bd2d43a6" },
+  { n = 9, title = "Handglams", mbid = "38e8e7d4-4fe4-4d21-ba53-bd135c8f6753" },
+  { n = 10, title = "Who Are You?", mbid = "f6325321-f896-47ba-a067-50cfd906e25c" },
+  { n = 11, title = "Gold On the Shore", mbid = "85977694-b75b-43d9-aae6-9287778517d6" },
+  { n = 12, title = "There Is No Tomorrow", mbid = "15006ad9-264a-4a95-bdf8-fa65bd0387dc" },
+]
+
+[[release]]
+mbid = "b589fd6d-b110-4088-875b-09569ea5033b"
+title = "Would You Be My Love / For Those Who Weep"
+type = "single"
+date = "2013-01-22"
+tracks = [
+  { n = 1, title = "Would You Be My Love", mbid = "d7e78ee5-854c-41de-925a-41429ad4a002" },
+  { n = 2, title = "For Those Who Weep", mbid = "680a4998-584b-452b-ab18-03a51c9f71e1" },
+]
+
+[[release]]
+mbid = "0ff2501e-8d6d-452a-b15a-5d40bc70768a"
+title = "Ty Rex 2"
+type = "ep"
+date = "2013-04-20"
+tracks = [
+  { n = 1, title = "Cat Black (Wizard Hat)", mbid = "5f1e796b-1397-48d8-a9a5-d7ec808ed955" },
+  { n = 2, title = "The Motivator", mbid = "57678dce-ae1d-4a4b-bafb-f2f2c43c10d8" },
+]
+
+[[release]]
+mbid = "12b7bed6-9e58-4fa7-bcc8-86c5418dbc2d"
+title = "Less Artists More Condos Series #7"
+type = "single"
+date = "2013-04-30"
+tracks = [
+  { n = 1, title = "Music for a Film 1", mbid = "d91b682d-94c0-43ef-bae8-7906206d6794" },
+  { n = 2, title = "Mountain", mbid = "38262337-8a9d-41c8-97dd-358ce23da1b5" },
+]
+
+[[release]]
+mbid = "7ca36b38-d4e2-4238-a39a-f1443c0fc9bc"
+title = "Sleeper"
+type = "album"
+date = "2013-08-19"
+spotify = "0d1hQ4bIi7RnmffWRB5czk"
+tracks = [
+  { n = 1, title = "Sleeper", mbid = "542f2112-7cc9-4359-8a4b-3ba08b1bc24e" },
+  { n = 2, title = "The Keepers", mbid = "4fe360af-3073-4266-9063-9ecb5db8e059" },
+  { n = 3, title = "Crazy", mbid = "be97c321-96a6-43ff-b617-0b8e74fcffe2" },
+  { n = 4, title = "The Man Man", mbid = "2ddb8f3e-10ca-49bd-80d5-bb798f4c22a4" },
+  { n = 5, title = "She Don’t Care", mbid = "dd0f0ad8-321c-4019-b454-c6f97ce55ef5" },
+  { n = 6, title = "Come Outside", mbid = "41b6c101-55ce-4832-92bc-1ef7c0f02af1" },
+  { n = 7, title = "6th Street", mbid = "59405f8c-1572-4cb9-84cf-502adf447c2d" },
+  { n = 8, title = "Sweet C.C.", mbid = "4db3f86e-3f26-4459-85d2-04b3fd0f5229" },
+  { n = 9, title = "Queen Lullabye", mbid = "21cbe440-32ab-40da-a482-70d03213df3e" },
+  { n = 10, title = "The West", mbid = "845a307b-d7c3-4691-a6ef-509cccda6509" },
+]
+
+[[release]]
+mbid = "80fffb1b-9b8b-4a23-92dd-5cff9fcc132e"
+title = "Gemini"
+type = "album"
+date = "2013-10-15"
+tracks = [
+  { n = 1, title = "Thank God for Sinners", mbid = "4093017a-ba19-4eb8-a80f-513fcfa9ec05" },
+  { n = 2, title = "You're the Doctor", mbid = "5fe52263-2930-46ce-b7cb-7159a7cdb37a" },
+  { n = 3, title = "Inside Your Heart", mbid = "c059bb6d-2edc-498a-bf56-a3053a407b8a" },
+  { n = 4, title = "The Hill", mbid = "76e76997-aa1d-481a-9f9b-62fb9f85bc16" },
+  { n = 5, title = "Would You Be My Love", mbid = "3d200b7f-33bc-463e-8361-6353b36dfa93" },
+  { n = 6, title = "Ghost", mbid = "6e9994a5-16c5-4aea-a249-c15c56394839" },
+  { n = 7, title = "They Told Me Too", mbid = "32434993-d18d-4d1a-ad99-68e1c39ea9ff" },
+  { n = 8, title = "Handglams", mbid = "71e29125-b4b9-4886-8336-026ff8cfd22e" },
+  { n = 9, title = "Who Are You", mbid = "360cd524-6862-4df7-8228-823080516665" },
+  { n = 10, title = "Gold on the Shore", mbid = "243bd8e3-8b22-4b37-9cbc-1b44412b1dd7" },
+  { n = 11, title = "There Is No Tomorrow", mbid = "d696bf98-7a6b-4960-b30d-86526d092e0a" },
+]
+
+[[release]]
+mbid = "a125caa1-1b72-4244-9059-d2a868d43707"
+title = "Feel"
+type = "single"
+date = "2014-05-20"
+tracks = [
+  { n = 1, title = "Feel", mbid = "ee3d860f-b287-484e-8351-0506700a23fa" },
+  { n = 2, title = "The Fakir", mbid = "1f710608-4df8-4777-b876-e24759b26262" },
+]
+
+[[release]]
+mbid = "955fba0f-6aab-407a-b6cf-cce8b4f79717"
+title = "Manipulator"
+type = "album"
+date = "2014-08-26"
+spotify = "2pIFOXH6DxLbWcUO19mbXa"
+tracks = [
+  { n = 1, title = "Manipulator", mbid = "1cfeceea-cd52-4978-bcca-36c99868c81f" },
+  { n = 2, title = "Tall Man Skinny Lady", mbid = "ba402ea4-d0e6-4993-a3d5-e7d00420b8a4" },
+  { n = 3, title = "The Singer", mbid = "fbf1f33f-d83b-4b87-a2d4-5bd8891003b6" },
+  { n = 4, title = "It’s Over", mbid = "2617425f-d3d5-4a4f-8e74-96d78fab212d" },
+  { n = 5, title = "Feel", mbid = "a7cb9ed6-0617-4e3a-aa03-406030bdc85c" },
+  { n = 6, title = "The Faker", mbid = "fb6094fb-9fe3-42a1-8abe-db18caa8ed10" },
+  { n = 7, title = "The Clock", mbid = "f20c9c0f-7013-426e-91a0-79120a6edaca" },
+  { n = 8, title = "Green Belly", mbid = "afac2bc6-39bc-418e-ab09-c7016a1a31eb" },
+  { n = 9, title = "The Connection Man", mbid = "e44089eb-c6e5-4e7d-a578-8c713ea9768d" },
+  { n = 10, title = "Mister Main", mbid = "256eeafe-c967-4fc6-986b-e9d1f597cb4a" },
+  { n = 11, title = "The Hand", mbid = "810690fe-5eba-46b1-8032-1f0dfe3c7c39" },
+  { n = 12, title = "Susie Thumb", mbid = "85ac1c11-b533-44d6-9981-154738f956bf" },
+  { n = 13, title = "Don’t You Want to Know? (Sue)", mbid = "7256103f-f0a6-4f55-ba01-cd7c2f1fcbfc" },
+  { n = 14, title = "The Crawler", mbid = "a7f932ec-b018-4045-95fe-67b06513e05c" },
+  { n = 15, title = "Who’s Producing You?", mbid = "39da04ba-734b-4a7d-91d4-c7e4cac9f179" },
+  { n = 16, title = "The Feels", mbid = "cbde8ba5-7724-4037-a9f1-150601aa1442" },
+  { n = 17, title = "Stick Around", mbid = "7390f990-e5b0-4644-a0ee-65e7e8f0cd0f" },
+]
+
+[[release]]
+mbid = "33abc414-dd18-4bc8-8a49-02c5ed37b25e"
+title = "Mr. Face"
+type = "ep"
+date = "2015-01-13"
+tracks = [
+  { disc = 1, n = 1, title = "Mr. Face", mbid = "f07855d1-2e68-4e22-a134-0b659229e961" },
+  { disc = 1, n = 2, title = "Circles", mbid = "db7b6c9c-5e04-4b1d-b923-76adac5029a1" },
+  { disc = 2, n = 1, title = "Drug Mugger", mbid = "9e28987d-7abd-43aa-b91e-c0b5ff324e0b" },
+  { disc = 2, n = 2, title = "The Picture", mbid = "2b54a9c5-b847-42df-bbd2-1aa7faa88918" },
+]
+
+[[release]]
+mbid = "3c3ca8ad-514b-47ed-af80-6cc3036f8283"
+title = "Emotional Mugger"
+type = "album"
+date = "2016-01-22"
+spotify = "5117nxIQNXWAERUh4xQ8A3"
+tracks = [
+  { n = 1, title = "Squealer", mbid = "9a836a76-4ade-4a44-89fb-41a0731629cc" },
+  { n = 2, title = "Californian Hills", mbid = "78e1e0be-5780-448f-9577-7eae82848fd7" },
+  { n = 3, title = "Emotional Mugger / Leopard Priestess", mbid = "5b31ae9f-794d-402d-8753-6b85c7576432" },
+  { n = 4, title = "Breakfast Eggs", mbid = "17b5ea75-9252-485e-924e-9bc54e1061a6" },
+  { n = 5, title = "Diversion", mbid = "302fc5e7-d11e-4e3f-8237-161fbc5b8e3c" },
+  { n = 6, title = "Baby Big Man (I Want a Mommy)", mbid = "2f5b6cb4-5e48-4b4d-9974-669a77aad0d5" },
+  { n = 7, title = "Mandy Cream", mbid = "768d8ab5-a3ad-488b-ac11-e8c9216cf4e8" },
+  { n = 8, title = "Candy Sam", mbid = "9137486a-c7b1-4a3d-a38c-228222f2bdc1" },
+  { n = 9, title = "Squealer Two", mbid = "bdd8e063-8511-4a1e-819d-68b796e23853" },
+  { n = 10, title = "W.U.O.T.W.S.", mbid = "320c1b9c-5233-4f64-bc5a-3854f8d131d4" },
+  { n = 11, title = "The Magazine", mbid = "5f3355e5-258e-463f-a752-487cf5b91bc2" },
+]
+
+[[release]]
+mbid = "ed72e6ae-fce5-4b19-835d-8fd97a046d63"
+title = "Gotta Get Up / Me & My Arrow"
+type = "single"
+date = "2016-05-27"
+tracks = [
+  { n = 1, title = "Gotta Get Up", mbid = "69e790ad-7dbd-4dcf-a76f-ae155ca1946d" },
+  { n = 2, title = "Me and My Arrow", mbid = "c956cdff-24b1-4a75-a260-5e3efcba124f" },
+]
+
+[[release]]
+mbid = "bcc76cdb-fd40-4c62-945b-fc79519d2d26"
+title = "Ty Segall"
+type = "album"
+date = "2017-01-27"
+spotify = "1Qnvso5kK0rSkAIdrsg8Kc"
+tracks = [
+  { n = 1, title = "Break a Guitar", mbid = "c162a191-2898-429f-bf52-c81f30943f77" },
+  { n = 2, title = "Freedom", mbid = "4633fbe9-5953-42a8-a437-879b5c842ddf" },
+  { n = 3, title = "Warm Hands (Freedom Returned)", mbid = "a7ef21f3-1c56-45cc-99a7-751d9dc5de12" },
+  { n = 4, title = "Talkin’", mbid = "9b4c09ed-03d0-49ec-893f-7f1a883adb6f" },
+  { n = 5, title = "The Only One", mbid = "fc46f0d0-5a64-481d-a7c2-4f90be025cd3" },
+  { n = 6, title = "Thank You Mr. K", mbid = "280cb628-99ed-4ce9-88bd-f0d81a2bbd6b" },
+  { n = 7, title = "Orange Color Queen", mbid = "1aee2de1-a7a6-4443-8601-439188ef7571" },
+  { n = 8, title = "Papers", mbid = "fd9dcdb3-75ef-4492-9f2a-8bc40c10141c" },
+  { n = 9, title = "Take Care (To Comb Your Hair)", mbid = "59f59dbc-7070-434f-8c8a-33ab2595ad84" },
+  { n = 10, title = "Untitled", mbid = "f40cf943-212f-4a95-ba08-eea365fefb37" },
+]
+
+[[release]]
+mbid = "9cf7d12d-7951-433e-bfc3-907495179738"
+title = "Sentimental Goblin"
+type = "ep"
+date = "2017-05-17"
+tracks = [
+  { n = 1, title = "Pan", mbid = "acbe4ff3-c360-43f5-a138-3af45a370402" },
+  { n = 2, title = "Black Magick", mbid = "eccffced-9cd1-4aeb-91d0-301b71034ca3" },
+]
+
+[[release]]
+mbid = "7e8a0784-e754-4ca9-a25a-5c5d43005e61"
+title = "Fried Shallots"
+type = "ep"
+date = "2017-07-28"
+tracks = [
+  { n = 1, title = "Big Man", mbid = "a4506eaa-27ee-47b9-9dcf-35434e3794be" },
+  { n = 2, title = "Dust", mbid = "38972182-ec9e-4c29-9c2e-6b099e0cc87b" },
+  { n = 3, title = "When The Gulls Turn To Ravens", mbid = "59e03ed4-1f57-444f-89ee-622085acfe59" },
+  { n = 4, title = "Is It Real", mbid = "3af06cbc-6876-453d-a934-9c49c4fa78f1" },
+  { n = 5, title = "Another Hustle", mbid = "a6fc29d6-78d5-4671-8f49-fb7c59e5b277" },
+  { n = 6, title = "Talkin'", mbid = "8a058def-76f7-48f1-969e-271cb77d5eb1" },
+]
+
+[[release]]
+mbid = "decd6fa8-cf7c-4935-bf8f-a034691c699f"
+title = "Alta"
+type = "single"
+date = "2017-09-26"
+tracks = [
+  { n = 1, title = "Alta", mbid = "5898388f-579d-474f-8a8d-7e66cfccdcb8" },
+]
+
+[[release]]
+mbid = "4892c8d3-d4b5-4b32-a5ab-fa48dad09e0f"
+title = "Meaning"
+type = "single"
+date = "2017-10-18"
+tracks = [
+  { n = 1, title = "Meaning", mbid = "91b1debc-8406-4b89-b2d9-93207360bf0e" },
+]
+
+[[release]]
+mbid = "c9227fb9-0e81-4b03-b2e0-bcdf552f56ed"
+title = "My Lady’s on Fire"
+type = "single"
+date = "2017-11-07"
+tracks = [
+  { n = 1, title = "My Lady’s On Fire", mbid = "31152d3b-d3f3-4818-993f-8192053c0044" },
+]
+
+[[release]]
+mbid = "f1a892fa-8cf0-4505-bb65-c1fa20682651"
+title = "The Main Pretender"
+type = "single"
+date = "2017-11-27"
+tracks = [
+  { n = 1, title = "The Main Pretender", mbid = "07a6a395-1439-476e-b0f3-53a7fb6ff507" },
+]
+
+[[release]]
+mbid = "5aa8715d-3554-4c10-934d-469a54987562"
+title = "Every 1’s a Winner"
+type = "single"
+date = "2017-12-05"
+tracks = [
+  { n = 1, title = "Every 1’s a Winner", mbid = "a7478071-e1fb-4144-afcb-f473e203c44a" },
+]
+
+[[release]]
+mbid = "b413f67f-a68b-48d7-8b33-abbc09e9f763"
+title = "Freedom’s Goblin"
+type = "album"
+date = "2018-01-26"
+spotify = "5BInay8c4KClHpYL94IBed"
+tracks = [
+  { n = 1, title = "Fanny Dog", mbid = "c6b4e2fe-67ed-4dae-8376-2d14df49975a" },
+  { n = 2, title = "Rain", mbid = "2c173802-fb75-4704-a285-cb0a1275bba2" },
+  { n = 3, title = "Every 1’s a Winner", mbid = "8b3ada1b-612a-4808-9e4f-dd61daa06ef1" },
+  { n = 4, title = "Despoiler of Cadaver", mbid = "54d14d1d-ec49-4721-86bf-3d4e6f67654f" },
+  { n = 5, title = "When Mommy Kills You", mbid = "e63dded9-22ce-4c33-90ed-6b63be0ec48a" },
+  { n = 6, title = "My Lady’s on Fire", mbid = "cab18861-0a53-4a88-a30f-68d52de1dd34" },
+  { n = 7, title = "Alta", mbid = "961ac860-8b01-4662-99b1-69ba0ae12a7e" },
+  { n = 8, title = "Meaning", mbid = "ecd3de86-f6ba-401a-a4c5-4997fa931732" },
+  { n = 9, title = "Cry Cry Cry", mbid = "b166e081-180e-4a1f-92e8-5eef618c80ee" },
+  { n = 10, title = "Shoot You Up", mbid = "60048cc6-97ad-4dc7-b802-5d02c3b6890a" },
+  { n = 11, title = "You Say All the Nice Things", mbid = "fc8f3565-4062-4412-9ad2-16d76a3615a1" },
+  { n = 12, title = "The Last Waltz", mbid = "74aee6e9-e0c6-4cfb-9039-c4f119469bed" },
+  { n = 13, title = "She", mbid = "8c5d4d1c-3a39-472f-8547-885464086ef6" },
+  { n = 14, title = "Prison", mbid = "ed354ff0-fdc0-4b6a-a39a-3467a95f807f" },
+  { n = 15, title = "Talkin 3", mbid = "10204f28-2153-4f07-af82-4d5e7440ce94" },
+  { n = 16, title = "The Main Pretender", mbid = "69587949-db51-497a-b79e-450b0280066f" },
+  { n = 17, title = "I’m Free", mbid = "a2f79e28-9302-4017-a733-19dd2081cf91" },
+  { n = 18, title = "5 ft. Tall", mbid = "326253d7-e371-4354-951c-3dd36bf25f6d" },
+  { n = 19, title = "And, Goodnight", mbid = "57aa5021-e9e0-4631-af35-b4b39f8e709b" },
+]
+
+[[release]]
+mbid = "bc94885c-2b9a-4940-a681-eed7306d547b"
+title = "Fanny Dog (Royal)"
+type = "single"
+date = "2018-04-23"
+tracks = [
+  { n = 1, title = "Fanny Dog (Royal)", mbid = "576325a2-4e55-4369-b9e4-469fc57ac66c" },
+]
+
+[[release]]
+mbid = "16da0ea4-b353-42f9-9314-88b9fc457461"
+title = "Good Boy"
+type = "single"
+date = "2018-05-14"
+spotify = "4acuqnOXjEIsZyAiKK40gE"
+tracks = [
+  { n = 1, title = "Good Boy", mbid = "4acdd1bc-8bfb-4bd7-9d4a-b9ba0763dcfe" },
+]
+
+[[release]]
+mbid = "a44b1be1-068c-4019-bdb4-a40189b95686"
+title = "Joy"
+type = "album"
+date = "2018-07-20"
+spotify = "39kWGJaqVqvJzoIXaabzQu"
+tracks = [
+  { n = 1, title = "Beginning", mbid = "ad6924ba-27a9-48d2-a7db-f683cd023014" },
+  { n = 2, title = "Please Don't Leave This Town", mbid = "c79dee74-ce05-4016-8801-806611113177" },
+  { n = 3, title = "Room Connector", mbid = "0124c894-9dd6-4cd0-810f-02ce56c3ac6a" },
+  { n = 4, title = "Body Behavior", mbid = "c515c7e6-d23e-4eec-a5e1-948923bacaa5" },
+  { n = 5, title = "Good Boy", mbid = "981cd1e6-fc61-41af-a00e-f5b1e4f59755" },
+  { n = 6, title = "Hey Joel, Where You Going With That?", mbid = "b19fa71c-b360-4d04-b446-e21a456a406d" },
+  { n = 7, title = "Rock Flute", mbid = "ebbe6ec8-67be-4774-a8a3-d6c9f4ce21b3" },
+  { n = 8, title = "A Nod", mbid = "440f5618-e227-45e6-8f3d-49078582c732" },
+  { n = 9, title = "Grin Without Smile", mbid = "6a51253f-185b-4718-b9a7-c28afd7d318f" },
+  { n = 10, title = "Other Way", mbid = "d93d02de-fc63-4595-90e5-dc59a6928609" },
+  { n = 11, title = "Prettiest Dog", mbid = "fc02edbb-7b8c-4bea-b692-8cac7f2ce0d1" },
+  { n = 12, title = "Do Your Hair", mbid = "7fbf4bb7-01d8-42d2-bb79-9a369d28ec3e" },
+  { n = 13, title = "She Is Gold", mbid = "c7432c0b-7cd0-4f61-b2d4-4eb8feb58223" },
+  { n = 14, title = "Tommy's Place", mbid = "d94d1f1a-ddbf-451a-829e-3f2512920d25" },
+  { n = 15, title = "My Friend", mbid = "c306704f-1087-4a78-9d80-32e7b1bd97e8" },
+]
+
+[[release]]
+mbid = "f8404e92-e180-4879-94bf-8e014b676ba0"
+title = "Class War"
+type = "single"
+date = "2018-10-17"
+spotify = "665EeZ1lfoVatPrKGHbMcs"
+tracks = [
+  { n = 1, title = "Class War", mbid = "8b6ce7f7-0948-4767-ab51-e4fbcf77f279" },
+]
+
+[[release]]
+mbid = "3bd9ac81-8e40-4106-aa83-2254766b4dde"
+title = "Orange Rainbow"
+type = "album"
+date = "2018-10-18"
+tracks = [
+  { n = 1, title = "Lag el Sty", mbid = "7e1d7196-4a3e-43af-8b1f-120d5002032d" },
+  { n = 2, title = "Lawnmower", mbid = "56e257b8-204a-4c95-8b98-9090b5cfbc35" },
+  { n = 3, title = "Carpet", mbid = "9d4c91bb-489f-4830-959d-9c61d942920f" },
+  { n = 4, title = "I Killed Him", mbid = "28952fae-e652-4309-8b54-586984f7b9ac" },
+  { n = 5, title = "Big Stuffs", mbid = "9e2a9ca9-1fe7-4233-b13d-b041f61daa31" },
+  { n = 6, title = "Centipede", mbid = "825376d5-ac32-44b1-904e-f5a382a9861c" },
+  { n = 7, title = "Scene 4", mbid = "a7332e44-662c-4965-847a-58cbdf34969d" },
+  { n = 8, title = "Dueling Lord", mbid = "9839e5d9-99be-41c3-a334-5b8e0f3555e9" },
+  { n = 9, title = "Rainbow Bridge", mbid = "9a8a7d74-7afd-4278-9c80-a97eb953191e" },
+  { n = 10, title = "I Killed Him 2", mbid = "70ec985d-3ea9-47b4-b81a-29e00f784ceb" },
+  { n = 11, title = "Rug", mbid = "61494caa-aadd-4af4-9724-652109cff7d0" },
+  { n = 12, title = "Commercial", mbid = "92cc3f65-e703-4547-8ceb-0c64064e9423" },
+  { n = 13, title = "Denty", mbid = "6b3d86f9-57ca-4269-b885-9cd25c0a8235" },
+]
+
+[[release]]
+mbid = "c779efbc-4e5d-4467-a308-25e40bef8ba1"
+title = "Fudge Sandwich"
+type = "album"
+date = "2018-10-26"
+spotify = "3DSA6rDV2HqxmPnjngocEw"
+tracks = [
+  { n = 1, title = "Lowrider", mbid = "ea966445-ab8b-4aa7-aeff-de29acb1a6d2" },
+  { n = 2, title = "I’m a Man", mbid = "0f5c7229-b2a5-4311-aee8-c84382793f0b" },
+  { n = 3, title = "Isolation", mbid = "066304ba-55fe-4b0e-a4da-3c10772353c1" },
+  { n = 4, title = "Hit It and Quit It", mbid = "1df7274f-507e-4781-9ba2-1d73ef57a262" },
+  { n = 5, title = "Class War", mbid = "8b6ce7f7-0948-4767-ab51-e4fbcf77f279" },
+  { n = 6, title = "The Loner", mbid = "ead46dff-0e06-4cc5-bb6f-7d431781b5cd" },
+  { n = 7, title = "Pretty Miss Titty", mbid = "cce68914-ba84-4d35-aacf-880086e30f77" },
+  { n = 8, title = "Archangel Thunderbird", mbid = "259a7202-9ad1-41de-9db0-fc11a9edd32e" },
+  { n = 9, title = "Rotten to the Core", mbid = "822b5f49-64bf-4c5a-b725-c3b786450ded" },
+  { n = 10, title = "St. Stephen", mbid = "aa759f1c-2f19-4ca5-add3-73a2d3f8e41a" },
+  { n = 11, title = "Slowboat", mbid = "57c5cadc-66c0-43da-bded-3877d90732ce" },
+]
+
+[[release]]
+mbid = "dc979c3c-6462-4b7a-81eb-ce4b7084b0f2"
+title = "Fanny"
+type = "single"
+date = "2018-11-16"
+tracks = [
+  { n = 1, title = "Fanny (original demo)", mbid = "8d0578f7-fab0-4a75-9f2e-03df1f50ad57" },
+  { n = 2, title = "Fanny (acoustic San Diego)", mbid = "cd7290ce-a18d-45b4-9289-39b4800aa7f2" },
+  { n = 3, title = "Fanny (sketch)", mbid = "0d144147-d8b3-4146-bb4a-84278ddf87d6" },
+]
+
+[[release]]
+mbid = "631ac6aa-a333-4999-8b4e-fcae0f2ca907"
+title = "First Taste"
+type = "album"
+date = "2019-08-02"
+spotify = "5Wp2w6fVi7u9a2NKOtLOmM"
+tracks = [
+  { n = 1, title = "Taste", mbid = "31dfba5f-b639-4c13-9047-f42c59695064" },
+  { n = 2, title = "Whatever", mbid = "8336376e-fba3-4c4d-aa32-631ec3b20bc2" },
+  { n = 3, title = "Ice Plant", mbid = "2a0cae9b-41b0-4a8a-8623-64774c977e4f" },
+  { n = 4, title = "The Fall", mbid = "d002c748-ac2e-4480-845f-5db04b36392c" },
+  { n = 5, title = "I Worship the Dog", mbid = "8b31f147-cd96-4499-8374-766ccf675098" },
+  { n = 6, title = "The Arms", mbid = "b64629ad-2fff-4405-9452-4fa46282c68c" },
+  { n = 7, title = "When I Met My Parents Pt. 1", mbid = "6776bf32-e347-46d6-bf0e-dab2117a73ba" },
+  { n = 8, title = "I Sing Them", mbid = "6a5a2596-db10-4a2f-8f7e-f77862a6bd7b" },
+  { n = 9, title = "When I Met My Parents Pt. 3", mbid = "3eb6b073-2a4d-4451-b517-cf43813760a5" },
+  { n = 10, title = "Radio", mbid = "c1bd0136-da61-42ec-aecf-8eed24e03c8e" },
+  { n = 11, title = "Self Esteem", mbid = "df72bec4-2f74-45dd-8bf0-7f1bed54effd" },
+  { n = 12, title = "Lone Cowboys", mbid = "ad4dc47e-e92a-42f4-95a5-c0ed591c791e" },
+]
+
+[[release]]
+mbid = "9000e0f2-193a-421c-bdc2-aebf94f011d6"
+title = "Segall Smeagol"
+type = "ep"
+date = "2020-03-31"
+tracks = [
+  { n = 1, title = "Coconut", mbid = "6b43de64-5f89-40d9-b142-a28a16dba0ba" },
+  { n = 2, title = "Gotta Get Up", mbid = "98139de1-0e34-45fb-9f1e-a5b9d8286734" },
+  { n = 3, title = "Drivin Along", mbid = "53c1cb7f-2523-443f-bc94-8adb08c39dc1" },
+  { n = 4, title = "Early in the Morning", mbid = "00c25261-ded9-4dd5-bfdc-72aad77b0cae" },
+  { n = 5, title = "The Moonbeam Song", mbid = "a2d3400c-0c12-4ac4-8b7a-cb94e6d18441" },
+  { n = 6, title = "Jump Into the Fire", mbid = "817592c6-c067-449e-8084-7d5c96911fb8" },
+]
+
+[[release]]
+mbid = "3413eaf7-c6df-4f43-b8c2-220d22222ff0"
+title = "She’s a Beam"
+type = "single"
+date = "2020-06-05"
+tracks = [
+  { n = 1, title = "She’s a Beam", mbid = "b6e5cdef-be66-4105-a9c9-d468726316bc" },
+  { n = 2, title = "Milk Bird Flyer", mbid = "ebd68f54-597a-4c57-a9c1-84c79f635803" },
+]
+
+[[release]]
+mbid = "53b893e3-8500-4186-808c-f6016c71e736"
+title = "Harmonizer"
+type = "album"
+date = "2021-08-03"
+spotify = "2UuUDTEWHRyGgIuzQReANA"
+tracks = [
+  { n = 1, title = "Learning", mbid = "9168d5d6-6cc9-4289-8c39-3aa76a023852" },
+  { n = 2, title = "Whisper", mbid = "bb6fe747-dfbc-4b47-9edb-51e938d5a197" },
+  { n = 3, title = "Erased", mbid = "592e5d9a-a0cf-460a-bef0-eaf0091de582" },
+  { n = 4, title = "Harmonizer", mbid = "3c867f83-c185-45ca-96b7-6e36c81db40d" },
+  { n = 5, title = "Pictures", mbid = "7f02262a-1bd5-43ad-bd8f-14da0a3aac55" },
+  { n = 6, title = "Ride", mbid = "e7a1fdee-9842-4a1e-94d7-cdd476b9896c" },
+  { n = 7, title = "Waxman", mbid = "61bb42c7-a019-4e12-aa8d-97c7085f7292" },
+  { n = 8, title = "Play", mbid = "285f2308-91c6-4908-9d88-e04e314ce502" },
+  { n = 9, title = "Feel Good", mbid = "2fa05168-47a7-4358-83c7-5ba53b6be0e1" },
+  { n = 10, title = "Changing Contours", mbid = "c35a0f54-ef25-4bf4-9fb3-9a1e10fa0055" },
+]
+
+[[release]]
+mbid = "9023c252-981e-4e09-a311-4b11684b3386"
+title = "Whirlybird (Original Motion Picture Soundtrack)"
+type = "album"
+date = "2022-02-22"
+spotify = "4XTo0vzA5BaY3UsQdbGjy4"
+tracks = [
+  { n = 1, title = "Whirlybird", mbid = "e27ae772-2b99-4b7d-936a-7582aace5543" },
+  { n = 2, title = "First Date", mbid = "7eb7ae20-592f-41b7-a428-f64e3bd8ce73" },
+  { n = 3, title = "Los Angeles News Service", mbid = "d7dfe137-bd75-4edb-a3ab-d12b3164316c" },
+  { n = 4, title = "Getting the Story", mbid = "d1f8dc99-740c-4383-b22f-0c68f0c48f54" },
+  { n = 5, title = "Sky Duo", mbid = "bd266879-0b55-458f-80c4-618b97135cef" },
+  { n = 6, title = "Lawrence Welk III", mbid = "f196e9e8-b82a-4531-aa03-6e678eb77ca0" },
+  { n = 7, title = "First Pursuit", mbid = "df11d8cb-1b8b-43a4-bd47-8d7ef83f89f8" },
+  { n = 8, title = "1992", mbid = "96e56dc0-8087-4f54-b816-fd809c0b4936" },
+  { n = 9, title = "High", mbid = "a0a04b11-cb45-46bc-ae97-09690f617e47" },
+  { n = 10, title = "News Junkies", mbid = "2bc39b24-3d76-4e49-8e57-429be1cb0d28" },
+  { n = 11, title = "Story of the Century", mbid = "a815f3f7-2728-4094-b696-50bbe11ac396" },
+  { n = 12, title = "Whirly Suite", mbid = "b8365e2b-a784-47bf-ad21-40d3a7ca5195" },
+  { n = 13, title = "Last Flight", mbid = "475affd1-bcb9-4f5f-b11b-056d2cc0aa29" },
+]
+
+[[release]]
+mbid = "38798992-729a-46e2-ba30-6881d6d81523"
+title = "\"Hello, Hi\""
+type = "album"
+date = "2022-07-22"
+spotify = "6GQh3hPNHA7ZOixEdKQKD9"
+tracks = [
+  { n = 1, title = "Good Morning", mbid = "a2072eab-d875-4fd0-8551-9993bbc212c0" },
+  { n = 2, title = "Cement", mbid = "4f01f527-1284-4bad-8524-911a7fe64ab5" },
+  { n = 3, title = "Over", mbid = "05a91666-34b8-4613-bb20-a2270f1380d0" },
+  { n = 4, title = "Hello, Hi", mbid = "d1d29698-e809-4ec8-9d83-cc8ea9e71388" },
+  { n = 5, title = "Blue", mbid = "49bf0d2a-2050-4a45-ad3a-eddf9ad40af5" },
+  { n = 6, title = "Looking at You", mbid = "02775151-7635-4144-a86f-6ca5b0c6ea39" },
+  { n = 7, title = "Don’t Lie", mbid = "2b2b27f1-3aa0-462c-b0e6-9ea4fe70475f" },
+  { n = 8, title = "Saturday Pt. 1", mbid = "9ed72a13-dcdc-4909-acf7-7be2353dfca0" },
+  { n = 9, title = "Saturday Pt. 2", mbid = "ca89a2a5-04ec-4501-9fa9-a574672f0902" },
+  { n = 10, title = "Distraction", mbid = "d3a85db6-dcee-4364-8a49-abf7c5d1458b" },
+]
+
+[[release]]
+mbid = "f816e6b0-8cbc-4bcf-842e-746241fd87d6"
+title = "Void"
+type = "single"
+date = "2023-08-28"
+spotify = "5c4fN5oAuiO7geZEXF60w5"
+tracks = [
+  { n = 1, title = "Void", mbid = "e5a0fbb7-29fb-44b5-ac51-a733db2604f2" },
+]
+
+[[release]]
+mbid = "f0b0ccc8-cecc-411b-94ce-31288b624042"
+title = "My Room"
+type = "single"
+date = "2023-11-06"
+spotify = "2n8TEXBMxygQ1OcUxlkGK4"
+tracks = [
+  { n = 1, title = "My Room", mbid = "a3b75d11-659a-4f8b-8a0c-ac8bfc6908c0" },
+  { n = 2, title = "Eggman", mbid = "c01b191a-9133-4dad-9c39-69917729f3d6" },
+  { n = 3, title = "Void", mbid = "91a0d4e2-c4ff-493b-be25-8698e0dd6780" },
+]
+
+[[release]]
+mbid = "51975d68-4b4e-4052-a3ab-11c2a1a37712"
+title = "Four Bells"
+type = "ep"
+date = "2024-01-06"
+tracks = [
+  { n = 1, title = "My Best Friend (demo version)", mbid = "b92c760e-1b61-4e9a-820e-aa074cb1e03b" },
+  { n = 2, title = "Hi, Dee Dee (demo version)", mbid = "b6863f47-9287-44e0-adbb-82e166fca38f" },
+  { n = 3, title = "I Hear (Instrumental demo version)", mbid = "6ef968ba-b022-4eba-95a5-9a54c3cebc63" },
+  { n = 4, title = "Just Keep Singing [To You] (demo version)", mbid = "a7fc3684-3bfb-4713-9609-86204a612b1a" },
+]
+
+[[release]]
+mbid = "1e773ea6-b8fa-4ee8-a6fb-e14e3a866603"
+title = "My Best Friend"
+type = "ep"
+date = "2024-01-08"
+spotify = "5eZNZwivm3Ux6EHvLfK3ba"
+tracks = [
+  { n = 1, title = "My Best Friend", mbid = "a36458a7-0c4b-47e8-8e16-ea0fb2324d44" },
+  { n = 2, title = "My Room", mbid = "4f768133-a6fe-4e7e-a6ad-760364403e28" },
+  { n = 3, title = "Eggman", mbid = "7111c23c-f45b-4b62-98fd-767985737eae" },
+  { n = 4, title = "Void", mbid = "c1bb6e6b-2967-4149-90cb-06a1b9c9521e" },
+]
+
+[[release]]
+mbid = "07977ce9-7229-47c2-a902-e4613e6def36"
+title = "Three Bells"
+type = "album"
+date = "2024-01-26"
+spotify = "3ZRn2YWUwzPX5iMuw1zGQh"
+tracks = [
+  { n = 1, title = "The Bell", mbid = "9938927d-0762-4b7c-aab5-12d3cbef6de3" },
+  { n = 2, title = "Void", mbid = "e5a0fbb7-29fb-44b5-ac51-a733db2604f2" },
+  { n = 3, title = "I Hear", mbid = "e682727a-49bd-4485-bed1-91cf46c2a22f" },
+  { n = 4, title = "Hi Dee Dee", mbid = "a0ec58d7-fafe-48e4-8a4c-70a2079d89b0" },
+  { n = 5, title = "My Best Friend", mbid = "6a830d7e-6543-4590-952a-ad913aa95590" },
+  { n = 6, title = "Reflections", mbid = "9d552ee2-1d97-485e-bc81-625d51a38a90" },
+  { n = 7, title = "Move", mbid = "012d8d10-6ba2-4e26-b7a1-44a0326621be" },
+  { n = 8, title = "Eggman", mbid = "1fe5c0f1-5c43-4f7e-8f97-b49083f12d0d" },
+  { n = 9, title = "My Room", mbid = "c500afb8-ff60-4e2a-a597-e59680fd9120" },
+  { n = 10, title = "Watcher", mbid = "24067e54-fb74-496c-b530-784ec7e05a7e" },
+  { n = 11, title = "Repetition", mbid = "94d6b480-107c-46f8-8c74-ab567eb8dd6d" },
+  { n = 12, title = "To You", mbid = "31286354-7d55-4c14-b17e-675aaab9704f" },
+  { n = 13, title = "Wait", mbid = "2fa0dc50-3a87-4cce-891c-75b443a3817b" },
+  { n = 14, title = "Denée", mbid = "13c2df7a-8230-48f8-b407-0bc37c00d340" },
+  { n = 15, title = "What Can We Do", mbid = "fadff9ea-3d70-4d10-9dc4-7cfa28973f0c" },
+]
+
+[[release]]
+mbid = "a78a8f03-1216-4ccd-91c1-244ca7a6b992"
+title = "Love Rudiments"
+type = "album"
+date = "2024-08-30"
+spotify = "6IEeyqP22Fc68VpR7TkVG7"
+tracks = [
+  { n = 1, title = "First Look / First Conversation / Walk Home Pt. I", mbid = "1d029034-1632-47de-a131-beb33db8bcac" },
+  { n = 2, title = "Getting Ready / Arrival / The Dance / Walk Home Pt. II / First Touch", mbid = "628fa225-2a1b-42b2-95c3-7daa211de353" },
+  { n = 3, title = "Honeymoon / Life / Confrontation / Argument / Separation / Realization", mbid = "1043ad54-b59d-45cc-ac5c-95b16be5f63d" },
+  { n = 4, title = "Love Rudiments", mbid = "dfd9577c-7d40-46a4-8963-21ee50af1fb6" },
+]
+
+[[release]]
+mbid = "439e7250-c93e-45b2-bfc3-21a1bf9af015"
+title = "Fantastic Tomb"
+type = "single"
+date = "2025-03-11"
+spotify = "1rtZ36lOiP4z2X1KNevJGg"
+tracks = [
+  { n = 1, title = "Fantastic Tomb", mbid = "be264503-90d2-4053-b3af-a4d0939d8a03" },
+]
+
+[[release]]
+mbid = "e02a410c-8615-4442-96cc-a3de732c1a95"
+title = "Possession"
+type = "single"
+date = "2025-04-28"
+spotify = "1PvIegH0b1BhcyekL5igmK"
+tracks = [
+  { n = 1, title = "Possession", mbid = "01a85631-379c-4a30-bce5-b655da84c388" },
+  { n = 2, title = "Fantastic Tomb", mbid = "51b3c836-7107-48a8-8777-71694cae6de1" },
+]
+
+[[release]]
+mbid = "ad302229-cd11-472f-88ab-1e245977372f"
+title = "Possession"
+type = "album"
+date = "2025-05-30"
+spotify = "3ZxMlJq7ztw1jd5mDEaNkl"
+tracks = [
+  { n = 1, title = "Shoplifter", mbid = "005c45d0-7b82-4e79-ab11-bbbe38ee3c90" },
+  { n = 2, title = "Possession", mbid = "5cf9d1f3-35b2-4cde-af25-1a10ec046d95" },
+  { n = 3, title = "Buildings", mbid = "a770ae18-7a7f-4698-a0e0-b0abebf101bb" },
+  { n = 4, title = "Shining", mbid = "736393fb-46c1-4b4d-84b4-96054b9a505c" },
+  { n = 5, title = "Skirts of Heaven", mbid = "b4cb27c6-ee55-40df-afbc-d3479f20f675" },
+  { n = 6, title = "Fantastic Tomb", mbid = "51b3c836-7107-48a8-8777-71694cae6de1" },
+  { n = 7, title = "The Big Day", mbid = "7c869a17-4a9a-4e02-a13a-524780307d87" },
+  { n = 8, title = "Hotel", mbid = "de552c5d-fc5e-4b0f-b8f4-80612a46c784" },
+  { n = 9, title = "Alive", mbid = "c20acd20-0d48-48d5-8752-6297001491c3" },
+  { n = 10, title = "Another California Song", mbid = "d00d7ca0-d0d0-44ab-8738-b44d13bb051c" },
+]
+
+[[release]]
+mbid = "e69e9991-f5b9-4ac7-b934-72e60015e1b9"
+title = "Black Paint"
+type = "single"
+date = "2026-06-09"
+spotify = "6jtbWvwTX0UHN2d7O8ol2d"
+tracks = [
+  { n = 1, title = "Black Paint", mbid = "60ee8a54-3e61-4043-9f34-f4603b810be0" },
+]
+
+[[release]]
+mbid = "6c305f97-b5fb-4256-b23b-3d45a9392dfb"
+title = "Running to Nowhere"
+type = "single"
+date = "2026-07-13"
+tracks = [
+  { n = 1, title = "Running to Nowhere", mbid = "b1e5f286-5cab-4381-aca6-41244cbe655f" },
+  { n = 2, title = "Black Paint", mbid = "60ee8a54-3e61-4043-9f34-f4603b810be0" },
+]
+
+[[release]]
+mbid = "add8f339-d19d-426d-a279-198244e90d41"
+title = "Chrome"
+type = "album"
+date = "2026-08-28"
+tracks = [
+  { n = 1, title = "Hospital", mbid = "f090ee23-4311-4296-aea5-ea3a1890124f" },
+  { n = 2, title = "Running to Nowhere", mbid = "b1e5f286-5cab-4381-aca6-41244cbe655f" },
+  { n = 3, title = "Black Paint", mbid = "60ee8a54-3e61-4043-9f34-f4603b810be0" },
+  { n = 4, title = "Glass", mbid = "6fcd3f03-2d07-4c0f-8b7d-38b3887437a8" },
+  { n = 5, title = "Play Cowboys", mbid = "0d00d5c1-7412-4f2c-896e-7bad91ada7c0" },
+  { n = 6, title = "Everything You’ve Been", mbid = "ccaf12be-b33c-472e-9e32-ce84d2dbf8e4" },
+  { n = 7, title = "Let Go", mbid = "cac734ed-ff8c-4b1b-9679-97daa884b287" },
+  { n = 8, title = "Separation", mbid = "95b775d7-eb80-44c8-8307-21b2f97e3bdd" },
+  { n = 9, title = "Chrome", mbid = "66f3040d-1370-4c42-8163-4cb517be3ed5" },
+]
+
+[[release]]
+mbid = "e75fe821-ae1e-4e10-9991-b89c31828af8"
+title = "Love Fuzzz"
+type = "ep"
+date = "2026-08-28"
+tracks = [
+  { n = 1, title = "Love Fuzzz", mbid = "3cd8fc5a-f1ff-4531-aefd-20a1106ff182" },
+  { n = 2, title = "My Pet Guru", mbid = "7d6116a1-5f66-4164-ab73-562e46f8a288" },
+]

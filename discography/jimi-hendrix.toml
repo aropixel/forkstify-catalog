@@ -1,0 +1,585 @@
+format = 1
+
+[[release]]
+mbid = "50955100-d3eb-4eff-a177-991f85fa9d0d"
+title = "Strange Things"
+type = "album"
+date = "1968"
+tracks = [
+  { n = 1, title = "Get That Feeling", mbid = "38798457-8f70-42cd-80e6-22414485e7c1" },
+  { n = 2, title = "Strange Things", mbid = "55d3e538-226c-4596-9833-0c10d047fdfe" },
+  { n = 3, title = "Odd Ball", mbid = "c75991a1-73cc-4b44-bda1-959da3e9084d" },
+  { n = 4, title = "Love Love", mbid = "f2460966-b4c9-4547-9d31-7e0c2408e0b6" },
+  { n = 5, title = "Simon Says", mbid = "66edf9f1-f977-49ff-aed9-ee22c83f6a88" },
+  { n = 6, title = "Gloomy Monday", mbid = "e196e507-92f6-4399-b419-d7cb21142a75" },
+  { n = 7, title = "Welcome Home", mbid = "5233c714-ff32-4508-9301-7e81faf987c5" },
+]
+
+[[release]]
+mbid = "cd5fb8d2-90d6-4ef8-a471-9eaffaa6e8c5"
+title = "Flashing"
+type = "album"
+date = "1968-08"
+tracks = [
+  { n = 1, title = "Gloomy Monday", mbid = "e196e507-92f6-4399-b419-d7cb21142a75" },
+  { n = 2, title = "Hornet Nest", mbid = "bc35cb07-be5c-4caf-91f8-49ca68df4382" },
+  { n = 3, title = "Fool for You Baby", mbid = "4b77d5d9-2b44-4e79-94c5-0736025cb626" },
+  { n = 4, title = "Happy Birthday", mbid = "77823a0b-d7a8-44c8-b33b-c7a98d4b2322" },
+  { n = 5, title = "Flashing", mbid = "a5b1e683-7fd6-4ee8-9892-b192442e42ba" },
+  { n = 6, title = "Day Tripper", mbid = "c75c8705-7f39-43ec-a7bf-be451f23eed5" },
+  { n = 7, title = "Odd Ball", mbid = "c75991a1-73cc-4b44-bda1-959da3e9084d" },
+  { n = 8, title = "Love Love", mbid = "f2460966-b4c9-4547-9d31-7e0c2408e0b6" },
+  { n = 9, title = "Don't Accuse Me", mbid = "c2a2aae3-30de-4f57-a58e-f0db58d9db02" },
+]
+
+[[release]]
+mbid = "92e86a2c-0e83-4e40-8b3d-ac64576cf7bf"
+title = "Let Me Light Your Fire / The Burning of the Midnight Lamp"
+type = "single"
+date = "1969"
+tracks = [
+  { n = 1, title = "Let Me Light Your Fire", mbid = "b2436115-0464-4c91-bb7f-c270e244d0e0" },
+  { n = 2, title = "The Burning of the Midnight Lamp", mbid = "0e0edb32-d7e5-42ed-9e43-b8046744dff1" },
+]
+
+[[release]]
+mbid = "600df4d1-6df9-4b0e-a68a-543a1ceea4b9"
+title = "I’m a Man"
+type = "single"
+date = "1970"
+tracks = [
+  { n = 1, title = "I’m a Man", mbid = "f44a8c4a-895d-43cf-a9a7-78d018fe987f" },
+  { n = 2, title = "Bright Lights, Big City", mbid = "dbf2e391-cf38-46c7-a5b2-c2ed6c77d9d4" },
+]
+
+[[release]]
+mbid = "e4fa9fd8-fe26-42ea-b0f4-bf99d94ba893"
+title = "No Such Animal"
+type = "single"
+date = "1970"
+tracks = [
+  { n = 1, title = "No Such Animal (Part I)", mbid = "10aee394-d681-4b4c-8e8e-75b79c27b990" },
+  { n = 2, title = "No Such Animal (Part II)", mbid = "bb4d4d5e-9a43-4665-af34-cb92ff6ad01d" },
+]
+
+[[release]]
+mbid = "81825a14-6c46-4bb0-8054-3b795658d175"
+title = "Stepping Stone"
+type = "single"
+date = "1970-04-08"
+tracks = [
+  { n = 1, title = "Stepping Stone", mbid = "a0a4ae1d-7c7b-46f2-9244-7d4423cc9d7b" },
+  { n = 2, title = "Izabella", mbid = "54ce2518-6abe-47d5-8fc7-2d8a30858b5c" },
+]
+
+[[release]]
+mbid = "d637986a-dd3d-45c8-aeca-75771f2f7d9d"
+title = "Dolly Dagger / Star Spangled Banner"
+type = "single"
+date = "1971"
+tracks = [
+  { n = 1, title = "Dolly Dagger", mbid = "cf6a4e7f-6df4-44ca-a8d9-d1ac8bf3bcbe" },
+  { n = 2, title = "Star Spangled Banner", mbid = "061714ae-94ac-4902-b8ee-348c171d0a4e" },
+]
+
+[[release]]
+mbid = "f8b91be3-cbb0-4e73-a353-d168a928b48f"
+title = "Gypsy Eyes"
+type = "single"
+date = "1971"
+tracks = [
+  { n = 1, title = "Gypsy Eyes", mbid = "89adda21-6c76-4659-bed7-5f1de702a5f6" },
+  { n = 2, title = "Remember", mbid = "b408deb0-9f37-4440-8128-d950276992ac" },
+  { n = 3, title = "Purple Haze", mbid = "34df3c86-0976-4b9c-86bc-4e548db6fbca" },
+  { n = 4, title = "Stone Free", mbid = "3dca824b-8b3b-4791-8067-2c4783c35c94" },
+]
+
+[[release]]
+mbid = "54c6a0b2-863b-48ce-8ef0-90953604c260"
+title = "Original Sound Track ‘Experience’"
+type = "album"
+date = "1971"
+tracks = [
+  { n = 1, title = "The Sunshine of Your Love", mbid = "c6bb6065-61fc-4a91-b478-28488553b9eb" },
+  { n = 2, title = "Room Full of Mirrors", mbid = "9b3aebba-f925-421f-b06c-8583250a4f5e" },
+  { n = 3, title = "Bleeding Heart", mbid = "8d61592c-bcc1-4993-bbba-198a7964d733" },
+  { n = 4, title = "Smashing of Amps", mbid = "b5924611-3bb6-41e3-88f6-b2d5dd194d21" },
+]
+
+[[release]]
+mbid = "7ab9cb52-d9d1-3dd1-b678-45e0d6f98cc6"
+title = "The Cry of Love"
+type = "album"
+date = "1971-03-05"
+spotify = "7ykAHaoptbCYaO0HAjpgcL"
+tracks = [
+  { n = 1, title = "Freedom", mbid = "dd53ea7c-d3fe-433c-9fe5-634a6faaaab7" },
+  { n = 2, title = "Drifting", mbid = "447cec5c-bc69-4a26-8712-3d104c02a3ce" },
+  { n = 3, title = "Ezy Ryder", mbid = "117da2b9-071b-4871-a59f-e06d9c37b722" },
+  { n = 4, title = "Night Bird Flying", mbid = "fd84113f-513c-4294-9d4c-b59a8eb87c1c" },
+  { n = 5, title = "My Friend", mbid = "f69580c6-9b83-4cc6-8e01-0fa6f24f6512" },
+  { n = 6, title = "Straight Ahead", mbid = "3ccbb93f-2d92-4d5e-a447-6fc675626b55" },
+  { n = 7, title = "Astro Man", mbid = "f13b65e3-9f3b-431f-929a-3bc582a082a9" },
+  { n = 8, title = "Angel", mbid = "3115d85d-5892-4522-b9ea-d901661fd2ba" },
+  { n = 9, title = "In From the Storm", mbid = "dce19cbd-c279-4600-adf6-d72109229b69" },
+  { n = 10, title = "Belly Button Window", mbid = "6cc9c9b1-fece-4772-85c5-c5dff2fe1214" },
+]
+
+[[release]]
+mbid = "020ef5ad-aa39-3e0f-8529-bcedde8c04d5"
+title = "Rainbow Bridge"
+type = "album"
+date = "1971-10"
+spotify = "2et0fTgbRp3w4Izzs4uVtz"
+tracks = [
+  { n = 1, title = "Dolly Dagger", mbid = "e8f76f96-2f5f-49fd-a6ef-50e42c466ea1" },
+  { n = 2, title = "Earth Blues", mbid = "77f1bf5c-50e8-40d5-9a7e-f9331884879c" },
+  { n = 3, title = "Pali Gap", mbid = "7d55da8c-e077-41ee-ae16-7020b8174f84" },
+  { n = 4, title = "Room Full of Mirrors", mbid = "a028dc53-7c3c-4a50-9ac2-3d408d754773" },
+  { n = 5, title = "Star Spangled Banner", mbid = "3d3c3d81-156a-4001-82b7-c37217fc3d93" },
+  { n = 6, title = "Look Over Yonder", mbid = "9665cedf-c529-40d8-b07f-d9248c9116be" },
+  { n = 7, title = "Hear My Train A-Comin'", mbid = "373e362d-c7d4-46c1-9f04-72452df5d209" },
+  { n = 8, title = "Hey Baby (New Rising Sun)", mbid = "2d3fea30-9c82-4f46-b0db-9f4b4922d413" },
+]
+
+[[release]]
+mbid = "05efe408-31d0-4037-a3ba-e18b11216265"
+title = "Suspicious"
+type = "single"
+date = "1972"
+tracks = [
+  { n = 1, title = "Suspicious", mbid = "41bca68f-19b1-483c-85fa-d801a07f31d4" },
+  { n = 2, title = "Hot Trigger", mbid = "1ab4fc23-6680-4472-b50b-3056ea99d65a" },
+]
+
+[[release]]
+mbid = "2c987541-2e0b-355c-ab2e-a2420d9bf46b"
+title = "War Heroes"
+type = "album"
+date = "1972"
+tracks = [
+  { n = 1, title = "Bleeding Heart", mbid = "f27eba97-ff1a-43b5-a8fb-57d10f415c49" },
+  { n = 2, title = "Highway Chile", mbid = "18b32a88-51f4-4c69-bbbe-71d19bd475a4" },
+  { n = 3, title = "Tax Free", mbid = "d9e13150-e732-49de-904e-1c2e6df30293" },
+  { n = 4, title = "Peter Gunn Catastrophe", mbid = "fc676bec-e8e5-40cb-a4bc-f980c3dc448d" },
+  { n = 5, title = "Stepping Stone", mbid = "71f82bbe-6591-4604-8501-e51017785472" },
+  { n = 6, title = "Midnight", mbid = "0545f409-0aaf-453f-b841-301ea35c34d3" },
+  { n = 7, title = "3 Little Bears", mbid = "53b6d1c8-09ed-4616-a27c-47be5ed9c8e4" },
+  { n = 8, title = "Beginning", mbid = "04b294ba-c9f7-4ba3-ac39-cdbf395ff657" },
+  { n = 9, title = "Izabella", mbid = "393074f1-4aa0-47ae-9776-a0741a307de4" },
+]
+
+[[release]]
+mbid = "8982506f-bc45-4e1f-9c18-c021e306c069"
+title = "Waterfall (inédit) / 51st Anniversary"
+type = "single"
+date = "1972"
+tracks = [
+  { n = 1, title = "Waterfall", mbid = "65d6cc4a-b99d-44e6-b522-fce4e4ce45dd" },
+  { n = 2, title = "51st Anniversary", mbid = "7c1e7742-bac9-4a42-9dd4-fe79394d6e68" },
+]
+
+[[release]]
+mbid = "f296c169-aff1-41a1-8bbb-1b179b905094"
+title = "Johnny B. Goode / Lover Man"
+type = "single"
+date = "1972-04"
+tracks = [
+  { n = 1, title = "Johnny B. Goode", mbid = "145e3231-17ad-4e93-9b8d-aa06a61fb82c" },
+  { n = 2, title = "Lover Man", mbid = "033a5bb5-e99b-40ea-bf6c-c467c1f364f8" },
+]
+
+[[release]]
+mbid = "5ec6b0ec-4be2-436f-8414-b16ca13cd05f"
+title = "Sound Track Recordings from the Film “Jimi Hendrix”"
+type = "album"
+date = "1973-07"
+tracks = [
+  { disc = 1, n = 1, title = "Rock Me Baby", mbid = "5cba5695-e70b-4e57-a3db-5337d26064e0" },
+  { disc = 1, n = 2, title = "Wild Thing", mbid = "894623c2-6282-47d5-9ccc-bcd7e60d5025" },
+  { disc = 1, n = 3, title = "Machine Gun I", mbid = "e7939e75-7003-4e62-aaac-911590a0c752" },
+  { disc = 1, n = 4, title = "Interviews I", mbid = "47b2f3fe-07e0-488a-8ad9-377edc712009" },
+  { disc = 1, n = 5, title = "Johnny B. Goode", mbid = "5e2b55be-2c0b-4497-b17d-63d3f58b88c5" },
+  { disc = 1, n = 6, title = "Hey Joe", mbid = "269343d9-3cc2-4206-b829-0fc20f24889e" },
+  { disc = 1, n = 7, title = "Purple Haze", mbid = "0f58228c-dee7-4d0f-afdb-7446e23e7559" },
+  { disc = 1, n = 8, title = "Like a Rolling Stone", mbid = "3de78abf-cbc5-49dd-ba57-276ac442e194" },
+  { disc = 1, n = 9, title = "Interviews II", mbid = "359d2611-2140-466e-a3c7-16469a7bc4ee" },
+  { disc = 2, n = 1, title = "The Star Spangled Banner (traditional)", mbid = "07e95712-6e07-44e9-8c47-a4a25e342b0b" },
+  { disc = 2, n = 2, title = "Machine Gun II", mbid = "ed404580-3810-4fbe-bbb0-9b5d363e6d8d" },
+  { disc = 2, n = 3, title = "Hear My Train A Comin’", mbid = "bafb2c84-de9b-4b8a-bfc8-2ad1de86193d" },
+  { disc = 2, n = 4, title = "Interviews III", mbid = "fe5c29cf-12e8-4148-94be-cf74270793e6" },
+  { disc = 2, n = 5, title = "Red House", mbid = "0db836cd-2b89-46fe-837f-391f1d77406d" },
+  { disc = 2, n = 6, title = "In From the Storm", mbid = "ac3ddcf7-09ca-4e52-afa5-4980a188e363" },
+  { disc = 2, n = 7, title = "Interviews IV", mbid = "161886ff-82d7-47db-bfb4-d370085aea50" },
+]
+
+[[release]]
+mbid = "d9a63223-662d-4512-96c5-360e8bd4cb07"
+title = "Hear My Train A’ Comin"
+type = "single"
+date = "1973-08-17"
+spotify = "7uiaHdh8PX5WpdOyqJfz2P"
+tracks = [
+  { n = 1, title = "Hear My Train A Comin’", mbid = "bafb2c84-de9b-4b8a-bfc8-2ad1de86193d" },
+  { n = 2, title = "Rock Me Baby", mbid = "5cba5695-e70b-4e57-a3db-5337d26064e0" },
+]
+
+[[release]]
+mbid = "9e7caa48-9665-4d7e-9bd8-9481bfd3edd9"
+title = "Musique originale du film Jimi Plays Berkeley"
+type = "album"
+date = "1975"
+tracks = [
+  { n = 1, title = "Johnny B. Goode", mbid = "cf1a56ae-d8c9-4e9d-a1c0-6bddab1443fa" },
+  { n = 2, title = "Purple Haze", mbid = "69036c96-0b0a-4ced-b012-6a51b92d10db" },
+  { n = 3, title = "Star Spangled Banner", mbid = "4f22e2e3-6f5c-4c03-9149-865ad9ac7799" },
+  { n = 4, title = "Little Wings", mbid = "98bc1601-1732-43da-bdfa-d5e850eea87e" },
+  { n = 5, title = "Woodoo Chile", mbid = "14734d4d-30d9-4406-89c8-82e723a37d1e" },
+  { n = 6, title = "Machine Gun", mbid = "7b86c3a6-2571-4c7a-8a70-36d8bfa90a3b" },
+  { n = 7, title = "I Don’t Live Today", mbid = "206b7e93-36e5-4479-9d59-056f41345eb1" },
+  { n = 8, title = "Lover Man", mbid = "57c30983-d787-4b7e-9a0c-452c3d3897fd" },
+]
+
+[[release]]
+mbid = "ee86146e-ab9b-33b0-9bf7-65bc75e244fb"
+title = "Crash Landing"
+type = "album"
+date = "1975-03"
+tracks = [
+  { n = 1, title = "Message to Love", mbid = "04cacf61-95b0-4fca-96ee-2ad863060268" },
+  { n = 2, title = "Somewhere Over the Rainbow", mbid = "6e308cd3-8d26-4a26-a898-ba5ae550c91d" },
+  { n = 3, title = "Crash Landing", mbid = "04217f34-c748-4d30-a600-8f450a732dd9" },
+  { n = 4, title = "Come Down Hard on Me", mbid = "dbeda607-0201-4866-b7fc-d0ea66a1ca7e" },
+  { n = 5, title = "Peace in Mississippi", mbid = "e5da70e2-b1be-404b-a69f-0add8d055f99" },
+  { n = 6, title = "With the Power", mbid = "384157ef-24a5-4c57-aa6b-a033813a8ab4" },
+  { n = 7, title = "Stone Free Again", mbid = "aa16856b-bc80-4017-9b24-cdeae0c9595f" },
+  { n = 8, title = "Captain Coconut", mbid = "810bfea2-08b2-463a-8527-5641df591b22" },
+]
+
+[[release]]
+mbid = "4d7d8bad-5b92-3ca8-ab5e-4af450e6eca2"
+title = "Midnight Lightning"
+type = "album"
+date = "1975-11"
+tracks = [
+  { n = 1, title = "Trashman", mbid = "af5d6322-8d1b-4b3c-a189-abea4f6e7c60" },
+  { n = 2, title = "Midnight Lightning", mbid = "a3146a5d-5ea9-4849-86c7-6dc6b9da0401" },
+  { n = 3, title = "Hear My Train A Coming", mbid = "d8fd082a-6838-4f5a-930f-401adedf1ecd" },
+  { n = 4, title = "Gypsy Boy", mbid = "4989b351-8918-4b68-9964-15561de174ce" },
+  { n = 5, title = "Blue Suede Shoes", mbid = "a34bc764-c751-4bb8-a67c-9b8a1ec5b955" },
+  { n = 6, title = "Machine Gun", mbid = "1fefb693-e195-424a-9e34-d026ec09bc16" },
+  { n = 7, title = "Once I Had a Woman", mbid = "246511e4-4247-4291-a184-3da620e647de" },
+  { n = 8, title = "Beginnings (Jam Back at the House)", mbid = "c9c082e1-a264-4717-8873-8a289c58eb41" },
+]
+
+[[release]]
+mbid = "47cd7d4b-e06b-4cf2-b72f-8d75def767ef"
+title = "Gloria / Hey Joe"
+type = "single"
+date = "1978"
+tracks = [
+  { n = 1, title = "Gloria", mbid = "9ffaf63b-b7ad-4b5a-87e6-069bc88ad35b" },
+  { n = 2, title = "Hey Joe", mbid = "9659225e-ec2a-436c-8d5f-a917fd104af2" },
+]
+
+[[release]]
+mbid = "ff46bd40-313b-35e1-acff-c4aec695be36"
+title = "Gloria"
+type = "single"
+date = "1979"
+tracks = [
+  { n = 1, title = "Gloria", mbid = "9ffaf63b-b7ad-4b5a-87e6-069bc88ad35b" },
+]
+
+[[release]]
+mbid = "bb735b47-2272-4616-bb92-ea297e0ec3ca"
+title = "Hey Joe / Purple Haze"
+type = "single"
+date = "1980"
+tracks = [
+  { n = 1, title = "Hey Joe", mbid = "98839598-c702-4666-ba7f-1da11a1d6611" },
+  { n = 2, title = "Purple Haze", mbid = "6146cf8f-f348-4370-8230-ed0e26d3a068" },
+]
+
+[[release]]
+mbid = "d779da07-606c-3818-a485-bea4a96c2eae"
+title = "Nine to the Universe"
+type = "album"
+date = "1980"
+tracks = [
+  { n = 1, title = "Nine to the Universe", mbid = "5b033037-5ecd-4986-8fb4-9546ec41f9d6" },
+  { n = 2, title = "Jimi/Jimmy Jam", mbid = "237cfe94-bd96-4e28-a999-db44dea8bda2" },
+  { n = 3, title = "Young/Hendrix", mbid = "5c59c0ad-c0cb-4ae4-9a71-3bfb00ebb70d" },
+  { n = 4, title = "Easy Blues", mbid = "a466791d-e133-4445-9568-0886766e1f57" },
+  { n = 5, title = "Drone Blues", mbid = "45a229d4-9185-4862-85d1-04b931d5e7bf" },
+]
+
+[[release]]
+mbid = "1688a77d-9d04-4277-85af-cade6a9b4dc8"
+title = "Voodoo Chile (slight return)"
+type = "single"
+date = "1982"
+tracks = [
+  { n = 1, title = "Voodoo Chile (slight return)", mbid = "78b533ab-79f0-4ba9-9b9f-ba1654332b88" },
+  { n = 2, title = "Gypsy Eyes", mbid = "073ccb86-8594-463a-af18-7517a7c239dc" },
+  { n = 3, title = "Hey Joe", mbid = "98839598-c702-4666-ba7f-1da11a1d6611" },
+  { n = 4, title = "Third Stone From the Sun", mbid = "00888395-ffc2-4f83-80a4-8a5429663c13" },
+]
+
+[[release]]
+mbid = "2bae5477-0bab-30bf-a31e-aba4916a56ba"
+title = "Doriella du Fontaine"
+type = "single"
+date = "1984"
+tracks = [
+  { n = 1, title = "Doriella Du Fontaine", mbid = "fbfa8c4c-3c47-4703-b209-c968af30910e" },
+  { n = 2, title = "Doriella Du Fontaine (instrumental)", mbid = "a57d3b73-1c2e-4819-b55f-bcac31f478f2" },
+]
+
+[[release]]
+mbid = "73551ac6-cedb-48a2-aaa9-17ee83b37353"
+title = "Gloria"
+type = "ep"
+date = "1988"
+tracks = [
+  { n = 1, title = "Gloria", mbid = "9ffaf63b-b7ad-4b5a-87e6-069bc88ad35b" },
+  { n = 2, title = "Hey Joe", mbid = "98839598-c702-4666-ba7f-1da11a1d6611" },
+  { n = 3, title = "Voodoo Chile (slight return)", mbid = "78b533ab-79f0-4ba9-9b9f-ba1654332b88" },
+  { n = 4, title = "Purple Haze", mbid = "6146cf8f-f348-4370-8230-ed0e26d3a068" },
+]
+
+[[release]]
+mbid = "460a8f04-f907-41d9-b796-ac70c76910ea"
+title = "Purple Haze"
+type = "single"
+date = "1988"
+tracks = [
+  { n = 1, title = "Purple Haze", mbid = "b95d2b50-f8b9-4f81-a257-5a2295a21642" },
+  { n = 2, title = "51st Anniversary", mbid = "223c846e-462f-4a2d-9b54-635f11c7205d" },
+  { n = 3, title = "All Along the Watchtower", mbid = "2e2116dc-e3cc-453e-8606-05352f0e862b" },
+  { n = 4, title = "Hey Joe", mbid = "80fd3e16-a201-4985-952c-8ff73691e8fc" },
+]
+
+[[release]]
+mbid = "447ee8d5-a652-4b9e-b5d0-11c28a6a15cf"
+title = "Crosstown Traffic"
+type = "single"
+date = "1990"
+tracks = [
+  { n = 1, title = "Crosstown Traffic", mbid = "feb64d01-6e05-4974-bb44-0046deca1bdb" },
+  { n = 2, title = "Voodoo Chile (slight return)", mbid = "78b533ab-79f0-4ba9-9b9f-ba1654332b88" },
+  { n = 3, title = "All Along the Watchtower", mbid = "44f896ea-fba6-4471-b85b-1f3206893c7d" },
+  { n = 4, title = "Have You Ever Been (to Electric Ladyland)", mbid = "dcaa3820-d54d-4a56-84b3-dc1a522b39b2" },
+]
+
+[[release]]
+mbid = "37a005f0-2b28-4848-b11c-f095fff9fc76"
+title = "All Along the Watchtower"
+type = "single"
+date = "1991"
+tracks = [
+  { n = 1, title = "All Along the Watchtower", mbid = "afcc3151-4756-4a16-b9ba-c31563a4d82b" },
+  { n = 2, title = "Come On (Part 1) (Unissued version)", mbid = "bc7d9be1-baf7-4882-9136-1f20a7605bc7" },
+]
+
+[[release]]
+mbid = "fe801b25-bdd0-3a30-b607-85f66e614cd8"
+title = "The Wind Cries Mary"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "The Wind Cries Mary", mbid = "17bd2da7-8aab-4a95-b29f-2dde4c8e8741" },
+  { n = 2, title = "Fire", mbid = "a23e9204-c148-4348-acf0-0bf918eda773" },
+  { n = 3, title = "Foxy Lady", mbid = "755229ae-adbf-4302-b41b-c55352206e91" },
+  { n = 4, title = "May This Be Love", mbid = "5cd893ff-8c26-48eb-9d0f-7c315c0a65f4" },
+]
+
+[[release]]
+mbid = "123f0085-a4d5-4f3f-9a81-729584b1e482"
+title = "Welcome to the Electric Circus"
+type = "album"
+date = "1994"
+tracks = [
+  { n = 1, title = "Fire", mbid = "41e529ea-51e6-41cb-b556-d831f6204a9e" },
+  { n = 2, title = "Foxy Lady", mbid = "09165750-134a-4b05-9f9b-d725c94ef5bc" },
+  { n = 3, title = "Tax Free", mbid = "ddc6efab-98a7-4190-8bda-ce4732652a6b" },
+  { n = 4, title = "Spanish Castle Magic", mbid = "d5f09c39-6adb-45ec-a76e-8e129180bcea" },
+  { n = 5, title = "Red House", mbid = "19bcad1d-568b-4f0f-9abd-e50fa9cdb212" },
+  { n = 6, title = "Sunshine of Your Love", mbid = "fc6cec2c-ab80-45fe-b0b8-a9c14c5c38a9" },
+  { n = 7, title = "I Don't Live Today / Star Spangled Banner", mbid = "7b3e93e5-ebc4-4e56-a88f-15ed5c9ce3fb" },
+  { n = 8, title = "Purple Haze", mbid = "14a91eb2-3df1-4669-b395-1c60d8f91aea" },
+]
+
+[[release]]
+mbid = "b1d98688-9453-3435-bf49-6472a75f1766"
+title = "Woodstock 25th Anniversary"
+type = "single"
+date = "1994"
+tracks = [
+  { n = 1, title = "Fire", mbid = "a22203ab-7ec7-4b25-a618-847ccf312a53" },
+  { n = 2, title = "Red House", mbid = "a3461822-8c2c-479f-b009-0aa7e1fd48be" },
+  { n = 3, title = "Star Spangled Banner / Villanova Junction", mbid = "9fec52ea-55f7-4159-bba3-c6f9ac1f8c21" },
+]
+
+[[release]]
+mbid = "7001b7ad-c147-454d-9698-427e9fd213fe"
+title = "Izabella"
+type = "single"
+date = "2004"
+tracks = [
+  { n = 1, title = "Izabella", mbid = "ff53da6d-4544-41b3-8f8d-4cb8df8b5ac5" },
+  { n = 2, title = "Message to the Universe (Message to Love)", mbid = "7309784d-e153-487a-a538-dc43289bff57" },
+]
+
+[[release]]
+mbid = "cf694285-522f-4395-9884-85806d22138c"
+title = "Little Wing / Spanish Castle Magic"
+type = "single"
+date = "2005"
+tracks = [
+  { n = 1, title = "Little Wing", mbid = "383a136a-4c45-4e0e-98b8-88108b068dfe" },
+  { n = 2, title = "Spanish Castle Magic", mbid = "99564903-ae09-4a4e-8ce3-f2a1eb49e14e" },
+]
+
+[[release]]
+mbid = "8b15934c-36cc-499c-83c6-7b0449454e42"
+title = "Valleys of Neptune"
+type = "single"
+date = "2010-02-05"
+tracks = [
+  { n = 1, title = "Valleys of Neptune", mbid = "b932c3fa-c074-4fd8-9ae9-7ec1d00924c9" },
+]
+
+[[release]]
+mbid = "ff4b5b0d-b166-4c14-9758-b7bf5393320e"
+title = "Bleeding Heart"
+type = "single"
+date = "2010-03-01"
+tracks = [
+  { n = 1, title = "Bleeding Heart", mbid = "1acfabef-c58b-4d13-be07-8f61e6ee553c" },
+  { n = 2, title = "Peace in Mississippi", mbid = "7a43d1b7-b589-4d67-bfc7-803cee29082b" },
+]
+
+[[release]]
+mbid = "b2d9b350-fbd5-4157-94f7-d9ec2a6723e6"
+title = "Peace in Mississippi"
+type = "single"
+date = "2010-05-21"
+tracks = [
+  { n = 1, title = "Peace in Mississippi", mbid = "e453c7dc-1f97-41fe-bbf1-8538eee73e7c" },
+]
+
+[[release]]
+mbid = "6b3e2f90-c89b-439a-96ae-8b7242150887"
+title = "Love or Confusion"
+type = "single"
+date = "2010-09-27"
+spotify = "6KkDQL2dIKj7NPe8qimGen"
+tracks = [
+  { n = 1, title = "Love or Confusion", mbid = "d9a7f6c4-c1ea-400d-a282-d674709d4e26" },
+  { n = 2, title = "12 Bar With Horns", mbid = "06177419-3c28-4a55-9e31-e6a394b5be01" },
+]
+
+[[release]]
+mbid = "dcf09c25-0965-4876-92c8-53d0be44594a"
+title = "Somewhere"
+type = "single"
+date = "2013-01-29"
+spotify = "3tjrxFFNS6CCA2YKkn2AR8"
+tracks = [
+  { n = 1, title = "Somewhere", mbid = "657e20c8-a66a-43e3-a1ce-40830b5c2b7b" },
+]
+
+[[release]]
+mbid = "cb25a0c6-e387-4cf3-ab82-761da6b93816"
+title = "Stone Free"
+type = "single"
+date = "2017-01-13"
+tracks = [
+  { n = 1, title = "Stone Free", mbid = "f5dec311-edae-4bc3-8b92-b4991c9e5b83" },
+  { n = 2, title = "Lover Man", mbid = "7c0a12df-05a6-4ea3-a21b-aabce55f9aff" },
+]
+
+[[release]]
+mbid = "5a1b5a42-7e9b-4091-b109-ef466cab29bc"
+title = "Mannish Boy"
+type = "single"
+date = "2018-01-16"
+spotify = "5rE080Yu5iVAGcIkpHBOOX"
+tracks = [
+  { n = 1, title = "Mannish Boy", mbid = "5cbc34ef-e370-471e-a81a-af322de5b28f" },
+]
+
+[[release]]
+mbid = "64b6b4fe-3a15-498e-b50e-81e5bf698b2f"
+title = "Lover Man"
+type = "single"
+date = "2018-02-22"
+spotify = "65NuKYYptQoxPgsdAAEJhS"
+tracks = [
+  { n = 1, title = "Lover Man", mbid = "a6483947-e781-4c81-bfb4-287bf520d68d" },
+]
+
+[[release]]
+mbid = "36dcb4f4-7efe-4f3a-943e-75c7ac232f83"
+title = "Both Sides of the Sky"
+type = "album"
+date = "2018-03-09"
+spotify = "0EfHWQeb3T1UJw9KrqN407"
+tracks = [
+  { n = 1, title = "Mannish Boy", mbid = "5cbc34ef-e370-471e-a81a-af322de5b28f" },
+  { n = 2, title = "Lover Man", mbid = "a6483947-e781-4c81-bfb4-287bf520d68d" },
+  { n = 3, title = "Hear My Train a Comin’", mbid = "c708cc66-cca2-41bc-8b76-b4cbf9da292d" },
+  { n = 4, title = "Stepping Stone", mbid = "0ea48178-6176-4eab-8f35-6b2717f86375" },
+  { n = 5, title = "$20 Fine", mbid = "2c83a5bf-d525-4701-b4f3-4c3aae32e793" },
+  { n = 6, title = "Power of Soul", mbid = "dbf05662-6664-4153-ba24-00518920443f" },
+  { n = 7, title = "Jungle", mbid = "021ebbf9-7ef4-4717-9e1b-fa8cfe15ec7f" },
+  { n = 8, title = "Things I Used to Do", mbid = "6cb078dc-433f-4927-9d0e-738162412ad9" },
+  { n = 9, title = "Georgia Blues", mbid = "d5f4beac-d302-4b1b-acf2-260bc41371c6" },
+  { n = 10, title = "Sweet Angel", mbid = "503e724d-c2de-4d25-a29b-c6b7e735d281" },
+  { n = 11, title = "Woodstock", mbid = "8674923e-9f48-4d60-9295-726e42f1ac94" },
+  { n = 12, title = "Send My Love to Linda", mbid = "16ab7962-7b4a-4df7-b1db-ed15a496e441" },
+  { n = 13, title = "Cherokee Mist", mbid = "c50eeaa0-1885-4dc0-931b-5bd34b28462d" },
+]
+
+[[release]]
+mbid = "1e407080-7c2e-44da-b06b-77bfd9c39ac7"
+title = "A Jimi Hendrix Tribute"
+type = "album"
+date = "2021-04-09"
+tracks = [
+  { n = 1, title = "Tribute To Jimi Hendrix - Vol. 1", mbid = "54143cc9-8a76-44ff-96a0-c5913bbe0d00" },
+  { n = 2, title = "Voodoo Chile", mbid = "dcd8db27-1dd0-40fc-a41a-d38729ffb9d1" },
+  { n = 3, title = "Red House", mbid = "e12839cb-74c8-4b9f-8588-84ceb80fc5a6" },
+  { n = 4, title = "Hey Joe", mbid = "7247981d-f241-461f-bc0e-418cbf3a8fb5" },
+  { n = 5, title = "Experience In Blues", mbid = "ae11cad1-4821-4e27-8728-96da025a2a2b" },
+]
+
+[[release]]
+mbid = "087e845b-3efb-4a8a-b9e8-e23af871e073"
+title = "Angel"
+type = "single"
+date = "2022-11-25"
+tracks = [
+  { n = 1, title = "Angel", mbid = "c12d7130-4b25-4af3-9f5e-416a6f5715c2" },
+]
+
+[[release]]
+mbid = "2e99c11c-46d7-4674-ae2a-3146ff49f38e"
+title = "Angel (take 7)"
+type = "single"
+date = "2024-07-26"
+spotify = "53xTpVEw3pIVU2tHmzXgHq"
+tracks = [
+  { n = 1, title = "Angel (take 7)", mbid = "fe9b6af7-02b5-4638-98da-943dc399a640" },
+]
+
+[[release]]
+mbid = "b586ae72-5bde-4580-8c08-4d65ee072fd0"
+title = "Drifting (alternate version / November 20, 1970)"
+type = "single"
+date = "2024-08-16"
+spotify = "6pQU54mtNcKXRKXUJZX4Lw"
+tracks = [
+  { n = 1, title = "Drifting (alternate version / November 20, 1970)", mbid = "b15011dd-3cd4-40be-8cb8-a1a38818c84e" },
+]

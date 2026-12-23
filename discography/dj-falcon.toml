@@ -1,0 +1,13 @@
+format = 1
+
+[[release]]
+mbid = "dededf4e-e7af-34d5-8745-54a611902f2a"
+title = "Hello My Name Is DJ Falcon"
+type = "ep"
+date = "1999"
+tracks = [
+  { n = 1, title = "First", mbid = "a1c71616-e5a0-436f-974d-5d1d753d2943" },
+  { n = 2, title = "Honeymoon", mbid = "52705e04-0215-4656-82af-6b18c45c4d07" },
+  { n = 3, title = "[untitled]", mbid = "1abe53b1-3a08-4d3a-a5f7-b3153b009cf6" },
+  { n = 4, title = "Unplugged", mbid = "36de5fe6-2760-42d1-8120-24b2b0b656c8" },
+]

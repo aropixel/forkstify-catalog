@@ -1,0 +1,332 @@
+format = 1
+artists = [
+  "355eed00-6c40-4d33-940a-600b2597407a",  # R.L. Burnside
+  "1df06c7b-c87c-4559-a5da-72d3d7077f15",  # R.L. Burnside & The Sound Machine
+]
+
+[[release]]
+mbid = "07ee57ba-ef4d-36e7-8b4e-c24de44f5fce"
+title = "Sound Machine Groove"
+type = "album"
+date = "1981"
+tracks = [
+  { n = 1, title = "Shake, Little Baby", mbid = "dc9d2157-5831-4672-b174-918158fe067e" },
+  { n = 2, title = "Rolling and Tumbling", mbid = "2c6af26a-3751-4c39-8c9f-2d1cc1d581f9" },
+  { n = 3, title = "Bad Luck City", mbid = "5ba33489-1eb7-42a7-a205-b32dcf40016c" },
+  { n = 4, title = "Going Down South", mbid = "6563a2cc-70ab-452a-91b2-6180903aa92f" },
+  { n = 5, title = "Sound Machine Groove", mbid = "a10c3bf2-4978-4a15-8f4a-b0c415a7a4ed" },
+  { n = 6, title = "Jumper Hanging Out on the Line", mbid = "ec821911-5ef7-4142-8d47-538c687606e9" },
+  { n = 7, title = "Searching for My Baby", mbid = "d6763054-40d0-4bb6-b360-144008899f1f" },
+  { n = 8, title = "Long Haired Doney", mbid = "ef89eeb9-f3fb-4613-b78d-c1e61491edea" },
+  { n = 9, title = "Pretty Woman", mbid = "0956a095-1981-4fe4-a730-72ffa0991919" },
+  { n = 10, title = "Goin' Away Baby", mbid = "df00449b-341c-4c1f-94e2-2176d40ecba3" },
+]
+
+[[release]]
+mbid = "5276504b-2d0e-3206-b12b-e21cff9d6cb8"
+title = "Too Bad Jim"
+type = "album"
+date = "1994"
+tracks = [
+  { n = 1, title = "Shake 'em on Down", mbid = "551e87dc-1a2f-4bbf-91c3-752ca2505d5f" },
+  { n = 2, title = "When My First Wife Left Me", mbid = "680a2deb-071c-4785-ae6f-8d716c4fcf1c" },
+  { n = 3, title = "Short-haired Woman", mbid = "0b3256a2-6762-40ec-8317-657b1ecdf55a" },
+  { n = 4, title = "Old Black Mattie", mbid = "4fd02d62-898e-48a7-b073-0b59f44ea664" },
+  { n = 5, title = "Fireman Ring the Bell", mbid = "cc547ccc-467e-40c7-88bf-42f5e8e441d7" },
+  { n = 6, title = "Peaches", mbid = "eff58fbf-9f50-4e73-9952-250609d56a11" },
+  { n = 7, title = "Miss Glory B.", mbid = "e753ae5a-372a-4070-9ddc-c8584a71fc00" },
+  { n = 8, title = ".44 Pistol", mbid = "34a9692a-e8f8-4be3-8848-5e4b8b991cb8" },
+  { n = 9, title = "Death Bell Blues", mbid = "731df1a2-9b2e-419c-af86-a34a18cd02cc" },
+  { n = 10, title = "Goin' Down South", mbid = "45c9ae81-1fef-41bd-8b9d-96113cb36901" },
+]
+
+[[release]]
+mbid = "57fb7e2f-f261-4e26-98c3-5cc9d8ca66ec"
+title = "Mississippi Hill Country Blues"
+type = "album"
+date = "1995"
+tracks = [
+  { n = 1, title = "Miss Maybelle", mbid = "f6c25ed4-fddc-4544-ab85-08e6492f32d8" },
+  { n = 2, title = "House Up on the Hill", mbid = "8177a734-5d42-4671-ba2e-2614983f499a" },
+  { n = 3, title = "Gone So Long", mbid = "c2a918f7-54f8-4e7a-a454-887fbf17c71c" },
+  { n = 4, title = "Skinny Woman", mbid = "c79c0478-ff2d-4476-9b82-67d1a4bd8754" },
+  { n = 5, title = "See What My Buddy Done", mbid = "d5e29764-90e0-4b97-a8c2-806903b78c85" },
+  { n = 6, title = "Don't Care How Long You're Gone", mbid = "df216f44-4718-430b-b137-f576eb373797" },
+  { n = 7, title = "Lost Without Your Love", mbid = "903138d4-5deb-44be-988e-ac0070eb2723" },
+  { n = 8, title = "Shake 'em on Down", mbid = "54321178-523c-4ba3-9880-243730f34e9e" },
+  { n = 9, title = "Bad Luck and Trouble", mbid = "01073cff-6335-4e24-9a04-68f5f03f1ef1" },
+  { n = 10, title = "Just Like a Woman", mbid = "2627a9f2-399f-4cf1-96f6-af4cb5be1d9c" },
+  { n = 11, title = "Greyhound Bus Station", mbid = "b19e74c7-b385-4c7a-b9cc-5e38b6957289" },
+  { n = 12, title = "Crying Won't Make Me Stay", mbid = "8a74fba2-5d23-4a1b-bb15-4ab64c473145" },
+  { n = 13, title = "Rolling and Tumbling", mbid = "a98b9fc3-b23d-40b8-b368-53d2b84c7d12" },
+  { n = 14, title = "Mellow Peaches", mbid = "11077d9e-a85c-4b7b-88a0-720fa8f6eb8b" },
+  { n = 15, title = "I Believe", mbid = "e3bd782e-402e-4009-95d1-db105e40f23f" },
+  { n = 16, title = "Poor Boy", mbid = "bd683867-99a1-4c65-a7a2-614f7e26a76e" },
+  { n = 17, title = "Poor Black Mattie", mbid = "4904af2f-a294-40ab-a1b1-4f5bd40f4980" },
+  { n = 18, title = "Jumper on the Line", mbid = "5eb0ff39-7cdc-499f-a7d0-20d681fac09f" },
+  { n = 19, title = "Long Haired Doney", mbid = "ce17f1ec-8a9a-47c5-ad0e-86e728ab339b" },
+]
+
+[[release]]
+mbid = "262bc91e-d1bf-31df-8d5e-974f27377989"
+title = "A Ass Pocket of Whiskey"
+type = "album"
+date = "1996-05-25"
+tracks = [
+  { n = 1, title = "Goin’ Down South", mbid = "756eb507-d1cd-4b42-9491-49d35228bc50" },
+  { n = 2, title = "Boogie Chillen", mbid = "6c8cf75f-e9a3-410e-b179-358c43848cf1" },
+  { n = 3, title = "Poor Boy", mbid = "56be9161-d2e3-47ab-b03e-a1d4e7d7c949" },
+  { n = 4, title = "2 Brothers", mbid = "6a175562-9f4e-4391-bca8-beda9eaeaf05" },
+  { n = 5, title = "Snake Drive", mbid = "151eda2a-e620-46d9-98e6-64e93dc88641" },
+  { n = 6, title = "Shake ’em On Down", mbid = "f4d60a90-8f70-4d56-897a-9b5d1e58eb80" },
+  { n = 7, title = "The Criminal Inside Me", mbid = "2c1953e2-e669-42e0-ae8e-e08c387e0926" },
+  { n = 8, title = "Walkin’ Blues", mbid = "3aafac58-62b0-4291-ac57-a783e925a945" },
+  { n = 9, title = "Tojo Told Hitler", mbid = "1f9c8a4a-d824-415a-8331-e7587c5178a4" },
+  { n = 10, title = "Have You Ever Been Lonely?", mbid = "469e7054-c30e-4f04-b6be-8e493ff1da11" },
+]
+
+[[release]]
+mbid = "dace69b8-2902-33ee-950f-15d4eff98fc2"
+title = "Mr. Wizard"
+type = "album"
+date = "1997-03-11"
+tracks = [
+  { n = 1, title = "Over the Hill", mbid = "814eb324-f98e-40fa-b5ec-92c0a598e92a" },
+  { n = 2, title = "Alice Mae", mbid = "c1a946ad-0d3c-45ba-aa38-6c650db7fe46" },
+  { n = 3, title = "Georgia Women", mbid = "97780b4d-8d8b-481f-a91c-d302229b19a4" },
+  { n = 4, title = "Snake Drive", mbid = "bc4037b7-103e-42b0-baae-d350c388bdd0" },
+  { n = 5, title = "Rollin' & Tumblin'", mbid = "de7d8cec-1199-4946-bdbb-0dabe3e6b80a" },
+  { n = 6, title = "Out on the Road", mbid = "801eb05e-ac24-4233-9c55-7e4616301dbd" },
+  { n = 7, title = "Highway 7", mbid = "32654100-ac3a-4469-acca-b08d49915a05" },
+  { n = 8, title = "Tribute to Fred", mbid = "76e5952c-7446-46a9-9d7f-a184c4291b21" },
+  { n = 9, title = "You Gotta Move", mbid = "2df51961-fa6c-47a9-a588-0d036eff2a65" },
+]
+
+[[release]]
+mbid = "1c297f77-a98a-39b3-b0e7-e78f7a5fd87e"
+title = "Acoustic Stories"
+type = "album"
+date = "1997-09-23"
+tracks = [
+  { n = 1, title = "When My First Wife Left Me", mbid = "dd71f70c-975e-4535-9c43-1675c6dac29f" },
+  { n = 2, title = "Death Bell Blues", mbid = "17b6c774-9d3a-4a95-87de-8e80fc0b25d4" },
+  { n = 3, title = "Skinny Woman", mbid = "0a804b30-be58-4e03-bc92-78368c695235" },
+  { n = 4, title = "Monkey in the Pool Room", mbid = "10b521ce-6f00-4717-a6bb-62bd9fedeae7" },
+  { n = 5, title = "Hobo Blues", mbid = "bda9bfba-3c90-4ec0-89a6-836057480d79" },
+  { n = 6, title = "Walking Blues", mbid = "0d91da62-bf8a-4f60-811b-92f7ad182c13" },
+  { n = 7, title = "Long Haired Doney", mbid = "0513a8e0-4714-4c2c-b66f-6bed5fce9755" },
+  { n = 8, title = "Poor Black Mattie", mbid = "e48d3dea-f53c-477f-a0f3-46022cf60c34" },
+  { n = 9, title = "Meet Me in the Bottom", mbid = "c85bd95f-7d87-4693-80b7-d822c1b90f5f" },
+  { n = 10, title = "Miss Glory B", mbid = "1c97d01e-4579-4712-932f-b5803cf8acf5" },
+  { n = 11, title = "Kindhearted Woman Blues", mbid = "85966e82-fcd8-4b05-ba87-c58c43aaf0a3" },
+]
+
+[[release]]
+mbid = "8f857c1e-4b03-3716-9810-7be753fae827"
+title = "Mississippi Blues"
+type = "album"
+date = "1997-10-21"
+tracks = [
+  { n = 1, title = "Jumper Hanging Out on the Line", mbid = "ec760fe5-8c19-40aa-84a2-821317702e4e" },
+  { n = 2, title = "Sweet Little Angel", mbid = "6e558f68-693c-42a8-8c17-430c4cc28cf5" },
+  { n = 3, title = "Long Haired Doney", mbid = "a1bc8986-4b1e-4387-94ca-bf26ae1c2fa1" },
+  { n = 4, title = "Nightmare Blues", mbid = "cfb072ef-016f-4f17-96e9-017aaa2129da" },
+  { n = 5, title = "Poor Black Mattie", mbid = "e2cbe704-3a9b-4f3f-aeb7-bf5fe68fbad3" },
+  { n = 6, title = "Catfish Blues", mbid = "42e1865e-4a73-423e-b7bc-21bd901f5560" },
+  { n = 7, title = "Death Bells", mbid = "4a123f1b-cbc4-4535-b7b9-345c8fa31b6d" },
+  { n = 8, title = "Dust My Broom", mbid = "f6e0a5c1-b579-4493-9bef-0fdfde15b8e1" },
+  { n = 9, title = "Bad Luck and Trouble", mbid = "2d61387c-6b69-4b21-9862-1fdc2783c361" },
+  { n = 10, title = "Rolling and Tumbling", mbid = "bcecf420-e744-4886-9024-40deef7aaf90" },
+  { n = 11, title = "When My First Wife Quit Me", mbid = "5cb78287-8713-47af-865e-1ef4cb74b69f" },
+]
+
+[[release]]
+mbid = "35ce4dd4-c38e-4c93-899d-234e024c2fd4"
+title = "Rollin' Tumblin'"
+type = "single"
+date = "1998"
+tracks = [
+  { n = 1, title = "Rollin’ Tumblin’ (remix)", mbid = "2ec4ede8-47a0-4032-99fc-4641981145aa" },
+  { n = 2, title = "Rollin’ Tumblin’ (AJM3 remix)", mbid = "c0e9948a-7f70-4288-a0cd-2d2fe682be91" },
+  { n = 3, title = "Going Down South (remix)", mbid = "805812e5-da9c-4c2b-b29d-ec1bdb8f972a" },
+  { n = 4, title = "Sht Bug", mbid = "587f9b43-5bb0-467b-bd5c-38a21ae2e2f7" },
+  { n = 5, title = "Rollin’ Tumblin’ (original version)", mbid = "b50d483f-6336-4cdb-a14e-7564e77e4521" },
+]
+
+[[release]]
+mbid = "422d0eca-e749-3b96-abe1-ca2ef2cf40b8"
+title = "Come On In"
+type = "album"
+date = "1998-08-11"
+spotify = "6QyepVbPWpjsQZAEgqmDsJ"
+tracks = [
+  { n = 1, title = "Been Mistreated", mbid = "38e3e5c1-d446-43f8-9dbb-3d94d9806df7" },
+  { n = 2, title = "Come On In (live)", mbid = "6da4e710-516c-4ed4-9f9b-2d66e87a748c" },
+  { n = 3, title = "Let My Baby Ride", mbid = "0df0a6e1-7ac3-4c5d-bd86-48d4c61d4a7e" },
+  { n = 4, title = "Don’t Stop Honey", mbid = "193dd546-c276-4d27-8b3e-e4bce07a138b" },
+  { n = 5, title = "It’s Bad You Know", mbid = "856fbd7d-c975-4edc-8979-052449500f2d" },
+  { n = 6, title = "Just Like a Woman", mbid = "776406f1-09ba-4f3b-b369-9aab7e179f29" },
+  { n = 7, title = "Come On In (part 2)", mbid = "19bcc31c-7699-443d-a435-15fbfef3e102" },
+  { n = 8, title = "Rollin’ Tumblin’ (remix)", mbid = "2c468840-6abd-4532-86e2-6a5a3ced1619" },
+  { n = 9, title = "Please Don’t Stay", mbid = "6501de77-12e9-4a3c-8c1d-3dd25f9117e7" },
+  { n = 10, title = "Shuck Dub", mbid = "6cc846fa-c61b-4c24-9d76-fd928643a96b" },
+  { n = 11, title = "Come On In (part 3)", mbid = "dc212622-814e-4501-9977-3c9b9caec995" },
+  { n = 12, title = "Heat", mbid = "18157148-a914-4d0f-a992-ccee032102f4" },
+]
+
+[[release]]
+mbid = "de62a44a-c2e2-300e-abe1-bfa4bdd6bce8"
+title = "My Black Name A-Ringin'"
+type = "album"
+date = "1999-12-07"
+tracks = [
+  { n = 1, title = "Goin' Down South", mbid = "31036fb5-9def-4e83-b09a-8b6b62134556" },
+  { n = 2, title = "Two Trains Runnin'", mbid = "58e9629c-0177-4fe6-b91a-efe3a6c2382b" },
+  { n = 3, title = "Sat Down on My Bed and Cried", mbid = "0308063a-bce0-43e7-b55b-9492e43dcba4" },
+  { n = 4, title = "Nine Days in Jail", mbid = "9ffdfbaf-19f3-40b6-9b08-8685562dd1f9" },
+  { n = 5, title = "Long Haired Doney", mbid = "4ee77f26-e119-44fd-b00b-d2b24c56fa19" },
+  { n = 6, title = "Hobo Blues", mbid = "097b0398-2ed5-421f-96a3-1fe9c56a0171" },
+  { n = 7, title = "My Black Name A-Ringin'", mbid = "7fcbd13f-2479-4b8f-807b-43cfac3b33c3" },
+  { n = 8, title = "Catfish Blues", mbid = "b26c636d-436e-4125-9e33-40c43096a890" },
+  { n = 9, title = "See My Jumper", mbid = "ea79968e-ffa9-4a1a-8bee-6e0c36aec8cc" },
+  { n = 10, title = "Peach Tree Blues", mbid = "4bf3587e-5b62-4b0b-91a0-206b4585c44f" },
+  { n = 11, title = "Goin' Away Blues", mbid = "4c1d4ac2-5b82-4569-a231-5f87d26a82ca" },
+  { n = 12, title = "Poor Boy", mbid = "49f66373-7edc-490d-8d64-d13146ecf34e" },
+  { n = 13, title = "Tom Wilson's Place", mbid = "f1b5ff5b-d677-4d56-bf2a-dac5f84622cc" },
+]
+
+[[release]]
+mbid = "52f62a98-f9c0-3a2c-a2cd-eec05ed98e6d"
+title = "Wish I Was in Heaven Sitting Down"
+type = "album"
+date = "2000-10-24"
+tracks = [
+  { n = 1, title = "Hard Time Killing Floor", mbid = "e750a4d6-04b7-4f4e-86ff-09d163c32008" },
+  { n = 2, title = "Got Messed Up", mbid = "8bbd0f4c-00a6-4f35-a6b9-b59029b3805f" },
+  { n = 3, title = "Miss Maybelle", mbid = "e7148d06-7b85-4ba4-bd11-180a51e7064b" },
+  { n = 4, title = "Wish I Was in Heaven Sitting Down", mbid = "d0b24027-9d03-4ebb-8eb8-560ffe9e9cd3" },
+  { n = 5, title = "Too Many Ups", mbid = "08a476ff-ba59-4908-97cf-b668a081d258" },
+  { n = 6, title = "Nothin' Man", mbid = "17a3675a-8d99-45ea-9bfa-73aa03e60546" },
+  { n = 7, title = "See What My Buddy Done", mbid = "c37a62c1-625c-488b-afa2-ff6102f001e8" },
+  { n = 8, title = "My Eyes Keep Me in Trouble", mbid = "8d482702-3fb1-43e5-8da8-4900371af270" },
+  { n = 9, title = "Bad Luck City", mbid = "a2f0dec8-f324-42d2-bff5-824e0a7871f8" },
+  { n = 10, title = "Chain of Fools", mbid = "93cf6083-a851-432f-959c-55e348875e2c" },
+  { n = 11, title = "R.L.'s Story", mbid = "58af12f0-fcff-41fb-9fef-1002489032d3" },
+]
+
+[[release]]
+mbid = "c96eea49-c6c9-47c3-bbf0-2cfb4e25eb2b"
+title = "Burnside’s Darker Blues"
+type = "ep"
+date = "2003-06-10"
+tracks = [
+  { n = 1, title = "Boogie Intro", mbid = "060b59fa-ccfe-41f7-b898-ca3ae3fb5ca2" },
+  { n = 2, title = "Glory Be", mbid = "d71d14d6-7210-4351-b5b6-b2998d1d740c" },
+  { n = 3, title = "Go to Jail", mbid = "b6c199c0-c57a-4029-ab94-deedc2f256ea" },
+  { n = 4, title = "Bird Without a Feather", mbid = "c5a7e078-6607-44f3-9160-80dbd44923d7" },
+  { n = 5, title = "Black Mattie", mbid = "20f5aca0-9121-4af6-90fe-12fb6fbe972d" },
+  { n = 6, title = "Goin’ Down South", mbid = "525b0cd5-e8ab-4f0a-84f1-935fe2854607" },
+  { n = 7, title = "Detroit Boogie", mbid = "33f149a1-1022-488b-bd48-abd27873a112" },
+]
+
+[[release]]
+mbid = "0ca268ff-668c-3a67-aa02-9feae18c47c9"
+title = "A Bothered Mind"
+type = "album"
+date = "2004-08-17"
+tracks = [
+  { n = 1, title = "Detroit Boogie, Part 1", mbid = "ccbe4130-2cc1-40a0-9cf1-760195d0d0dd" },
+  { n = 2, title = "See What My Buddy Done", mbid = "77099882-b552-45e5-a205-b4cd57a2cd65" },
+  { n = 3, title = "Shake 'em on Down", mbid = "27151d00-4cbb-4eb4-9f19-36fcef1cf5d0" },
+  { n = 4, title = "Going Down South", mbid = "7650add8-1392-4c5d-aa1c-83ad6bfe44d5" },
+  { n = 5, title = "My Name Is Robert Too", mbid = "defcf06b-7480-4a73-a800-19e06a6bea0b" },
+  { n = 6, title = "Someday Baby", mbid = "f9753a83-8a3c-4657-9104-fb697a47e5a1" },
+  { n = 7, title = "Go to Jail", mbid = "b223df6c-7a10-4c93-aefb-f3b57195105c" },
+  { n = 8, title = "Bird Without a Feather", mbid = "3f2f6db2-930b-480c-86ea-c2f72b77cbf1" },
+  { n = 9, title = "Glory Be", mbid = "aa8f4f99-d972-41c5-b3c2-b34534b830af" },
+  { n = 10, title = "Goin' Away Baby", mbid = "3f8f977d-5f12-43ef-8af8-35d13fe6ac32" },
+  { n = 11, title = "Rollin' and Tumblin'", mbid = "7fbe6112-c2d6-466c-aed6-233577000d0f" },
+  { n = 12, title = "Stole My Check", mbid = "08fb3ffd-7686-4fc4-b9b1-a48caec3fe0c" },
+  { n = 13, title = "Detroit Boogie, Part 2", mbid = "d5d610e6-8eb6-4d29-97b0-0a45cc8529d0" },
+]
+
+[[release]]
+mbid = "5795353f-b15f-46cf-b831-92e4d5660dc1"
+title = "Raw Electric"
+type = "album"
+date = "2005"
+tracks = [
+  { n = 1, title = "My Woman Done Left Me", mbid = "2f5e5594-446b-490e-a13b-46b63a2212c0" },
+  { n = 2, title = "You Don't Love Me", mbid = "db5101f7-969b-4450-a43c-fb31e9977727" },
+  { n = 3, title = "Dust My Broom", mbid = "304e80a2-a2c0-4456-86c3-34da976d8fc1" },
+  { n = 4, title = "Pretty Woman", mbid = "0dd93174-9403-4869-b0dc-7d6a4057421c" },
+  { n = 5, title = "Last Night (I Lost The Best Friend I Ever Had)", mbid = "39136f97-84bb-4474-bb03-e43de830650d" },
+  { n = 6, title = "Slippin' And Slidin'", mbid = "1d2e7611-c04d-4f0f-b1f0-68b9637eee41" },
+  { n = 7, title = "Going Down South", mbid = "c8a7a61f-c71f-45e3-a387-f87958bc4789" },
+  { n = 8, title = "Rolling And Tumbling", mbid = "e653d3f7-389f-4192-ad69-0ea0b74e709a" },
+  { n = 9, title = "How Many More Years", mbid = "b8e88c93-213f-4e2a-8fd7-292de3722eaa" },
+  { n = 10, title = "Well, Well, Well", mbid = "2a9c1e7c-c08f-4797-9536-acccd234e3d7" },
+  { n = 11, title = "Leave Me And My Woman Alone (Friend Of Mine)", mbid = "bbabcb9c-912b-43f5-a1b9-92d7a2d9c129" },
+  { n = 12, title = "My Baby Caught The Train (Who's Been Talkin')", mbid = "e6fd2918-2690-440b-aa03-a94a1bf4d3db" },
+  { n = 13, title = "Scrambling For My Shoes (Walking Blues)", mbid = "63879e3c-1de4-4fa6-a148-96b66a4934ef" },
+  { n = 14, title = "Sitting On Top Of The World", mbid = "133a6efa-ce40-4b33-a8af-1fa24a969ce6" },
+  { n = 15, title = "Searching For My Baby", mbid = "31fd0352-02f0-4079-b457-857c41974dbf" },
+  { n = 16, title = "Going Away, Baby", mbid = "8f0a0e7e-4e8a-49b1-bc6b-0cd88d887057" },
+  { n = 17, title = "Jumper Hanging Out On The Line", mbid = "1e40e535-f4b1-4cee-bb0a-ee0d3165fd22" },
+]
+
+[[release]]
+mbid = "5cb24f97-4de5-4d90-9429-f7049919cd5a"
+title = "Long Distance Call"
+type = "album"
+date = "2017-04-22"
+tracks = [
+  { n = 1, title = "Death Bells Ringing", mbid = "40ef097e-2162-4f93-a09e-ea9ae55de061" },
+  { n = 2, title = "Ramblin on My Mind", mbid = "167a42b2-f28c-43dc-a370-e7b30c2d1649" },
+  { n = 3, title = "When My First Wife Left Me", mbid = "a6e9edf8-996c-4d17-94b4-c4aec738d2fc" },
+  { n = 4, title = "Walking Blues", mbid = "c3c094af-a939-4343-aae0-abdd08f554ce" },
+  { n = 5, title = "Long Distance Call", mbid = "aa9221bc-2d78-4178-a60d-8544666fb5b7" },
+  { n = 6, title = "If You Don't Want Me Baby", mbid = "f4701dc6-5bf1-443b-b780-ba11569c238b" },
+  { n = 7, title = "Early in the Morning", mbid = "64f8ce92-75bb-4e16-8bf0-90e1ba922b43" },
+  { n = 8, title = "Sweet Blank Angel", mbid = "3fca120f-8a21-41a2-a980-df07b06f78b3" },
+  { n = 9, title = "Short Haired Woman", mbid = "af4c9a99-f420-4148-b289-0ce9c2c5d562" },
+  { n = 10, title = "44 Pistol", mbid = "c8906376-35c1-4dcc-a1d2-a0d5a31a4e26" },
+  { n = 11, title = "Sat Down on My Bed and Cried", mbid = "7276064b-2bf3-45d0-9f62-404dbe6e6ba9" },
+]
+
+[[release]]
+mbid = "39e6935e-e7fe-4c3c-afb5-cb7109011a92"
+title = "Worried Blues"
+type = "album"
+date = "2017-09-22"
+tracks = [
+  { n = 1, title = "Goin' Down South", mbid = "7fb843ab-cf1b-456a-abe2-0635cc9b1339" },
+  { n = 2, title = "Two Trains Runnin'", mbid = "342c7d02-8ce6-4642-b0f0-de02899f9da0" },
+  { n = 3, title = "Sat Down on My Bed and Cried", mbid = "a640149b-630c-4a58-8d82-34f333d5a21e" },
+  { n = 4, title = "Nine Days in Jail", mbid = "b5329a22-c0d7-4b36-b86d-6e369bf171f6" },
+  { n = 5, title = "Long Haired Doney", mbid = "940ad8ca-97a3-4bd1-9ba3-c48b32aba0f1" },
+  { n = 6, title = "Hobo Blues", mbid = "b85223a0-092b-4f74-bb03-dcdd875d5241" },
+  { n = 7, title = "My Black Name Ringin'", mbid = "e5918804-ad91-4a8b-ae99-c9b6be2c630e" },
+  { n = 8, title = "Catfish Blues", mbid = "fbf153cd-aae7-405a-b7f2-783c4b8c0095" },
+  { n = 9, title = "See My Jumper", mbid = "8cced325-0c62-4f4c-8879-8f646071f4bd" },
+  { n = 10, title = "Peach Tree Blues", mbid = "1ea045a5-1cf5-46d2-b530-8e372fc80c43" },
+  { n = 11, title = "Goin' Away Blues", mbid = "8f1e095c-a00e-4e2d-b6aa-d46a536a40be" },
+  { n = 12, title = "Poor Boy", mbid = "5ba51963-cef2-4f99-af6a-cbbfa23ff2dd" },
+  { n = 13, title = "Tom Wilson's Place", mbid = "cf359c5b-95b1-48ba-b48e-4ef0c73eb3c5" },
+]
+
+[[release]]
+mbid = "97553b4e-ea0f-4d46-bde2-2e781efca9f6"
+title = "On The Farm"
+type = "album"
+date = "2026-09-18"
+tracks = [
+  { n = 1, title = "Jumper on the Line", mbid = "ab4bed38-ce3f-46ba-ad1b-7d6b1c8db215" },
+  { n = 2, title = "My First Wife Left Me", mbid = "36f0ac23-2cb5-43e6-9e4a-c4643b280cc2" },
+  { n = 3, title = "Unidentified Blues", mbid = "7c6c9e86-6e5f-4ac9-ba07-42af1570b8fb" },
+  { n = 4, title = "Poor Boy, A Long Way From Home", mbid = "1eebaf93-ffd1-4328-a6a5-6cd329fac18c" },
+  { n = 5, title = "Gone in the Morning", mbid = "6a02892f-5d53-4499-8de1-74682faa843c" },
+  { n = 6, title = "Instrumental Boogie", mbid = "d44edbdf-2b03-4fbd-9fc1-c52eacc9add7" },
+  { n = 7, title = "Poor Black Mattie", mbid = "2dbb2e1e-e5e3-4fbc-b45c-8153d6680308" },
+  { n = 8, title = "Burnside - Tractor Song", mbid = "3ad29760-a1d8-4012-a6a3-faa7f27d26e3" },
+]

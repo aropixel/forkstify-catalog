@@ -1,0 +1,525 @@
+format = 1
+artists = [
+  "fc6214b3-6d82-4803-be74-01ece1723e42",  # Wilson Pickett
+  "b5ac43ab-48dc-4072-b830-269a5648e93e",  # Wilson Pickett & His Orchestra
+]
+
+[[release]]
+mbid = "f0334bb1-c0da-46b6-b2b3-00cb680e726f"
+title = "Let Me Be Your Boy / My Heart Belongs to You"
+type = "single"
+date = "1962"
+tracks = [
+  { n = 1, title = "Let Me Be Your Boy", mbid = "7d86416f-7003-4746-8bde-374b9e250072" },
+  { n = 2, title = "My Heart Belongs to You", mbid = "39ef526e-461a-4878-b631-2caf64aeb6a7" },
+]
+
+[[release]]
+mbid = "1a9601ef-0252-4642-b1b4-5eace897ff90"
+title = "It’s Too Late"
+type = "album"
+date = "1963"
+tracks = [
+  { n = 1, title = "If You Need Me", mbid = "b294dc49-71f7-45cc-868f-bb29e6106f77" },
+  { n = 2, title = "I’m Gonna Love You", mbid = "98d3ff7d-3fd5-4a1d-8b09-978cbe2863ee" },
+  { n = 3, title = "Baby Don’t Weep", mbid = "f4e5c8c0-8c19-4300-a8af-ba9798b759f9" },
+  { n = 4, title = "Peace Breaker", mbid = "6a60f24d-da39-4488-ad58-a613777cd041" },
+  { n = 5, title = "Down to My Last Heart Break", mbid = "e31cffd6-a908-46f6-8e9a-6b840f827321" },
+  { n = 6, title = "R.B. Special (Robert’s Monkey Beat)", mbid = "123d24d4-65e1-414b-8af8-616eb878d3ac" },
+  { n = 7, title = "I Can’t Stop", mbid = "cf004526-466a-44f8-9c81-356ef58dbd98" },
+  { n = 8, title = "I’ll Never Be the Same", mbid = "7f35e799-f160-4f40-bc47-c10cf69f48c0" },
+  { n = 9, title = "Baby Call on Me", mbid = "3759d38a-f402-4f72-b218-b944683b03b9" },
+  { n = 10, title = "Give Your Lovin’ Right Now", mbid = "350b8f85-ccae-489c-b01f-14f62f56c215" },
+  { n = 11, title = "It’s Too Late", mbid = "020b76da-ee26-49bc-85c1-acd485506900" },
+]
+
+[[release]]
+mbid = "3dc1dbed-60ae-3221-9a2d-a9bffe60001c"
+title = "If You Need Me / Baby Call on Me"
+type = "single"
+date = "1963-05"
+tracks = [
+  { n = 1, title = "If You Need Me", mbid = "46caf5e6-3da9-4f52-9327-f975064bbdb8" },
+  { n = 2, title = "Baby Call on Me", mbid = "303f30be-d339-4bec-851e-947078354ff4" },
+]
+
+[[release]]
+mbid = "2df7ec2c-7be5-3b13-a68b-3e0bd92dfd45"
+title = "It’s Too Late / I’m Gonna Love You"
+type = "single"
+date = "1963-07"
+tracks = [
+  { n = 1, title = "It’s Too Late", mbid = "81894295-583b-4362-985f-9da67112c97a" },
+  { n = 2, title = "I’m Gonna Love You", mbid = "7e49f29c-77b2-44d3-9912-57b0faf02f33" },
+]
+
+[[release]]
+mbid = "3373d2a9-580d-36e9-a34b-cf37def3c546"
+title = "I’m Down to My Last Heartbreak / I Can’t Stop"
+type = "single"
+date = "1963-10"
+tracks = [
+  { n = 1, title = "I’m Down to My Last Heartbreak", mbid = "0bc33239-5c8b-401d-864a-b840d0802cd5" },
+  { n = 2, title = "I Can’t Stop", mbid = "2de53214-7c3c-4faa-8bf0-e31ceaa3acba" },
+]
+
+[[release]]
+mbid = "4abd8fe8-8dd0-36ed-8a7a-84f33c3aa659"
+title = "In the Midnight Hour"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "In the Midnight Hour", mbid = "7a55e1f7-c6e8-4eab-8f67-ce213064bdd0" },
+  { n = 2, title = "Teardrops Will Fall", mbid = "b077df13-a8a8-48cd-a854-adf89f4621b0" },
+  { n = 3, title = "Take a Little Love", mbid = "27fd4ef9-b6ad-4d02-929c-4f6155b25b0a" },
+  { n = 4, title = "For Better or Worse", mbid = "b82da755-ebe4-43fe-893a-62fb2c06ce33" },
+  { n = 5, title = "I Found a Love", mbid = "178bbcb6-22b7-4068-b732-2e158ad5ee76" },
+  { n = 6, title = "That’s a Man’s Way", mbid = "a736c0fd-e296-4448-8bcb-4bfdc5d9efe2" },
+  { n = 7, title = "I’m Gonna Cry", mbid = "049be645-4ea8-4e45-8438-671e8a4a0942" },
+  { n = 8, title = "Don’t Fight It", mbid = "8fa8ab79-610b-4ce0-8219-d837c6511383" },
+  { n = 9, title = "Take This Love I’ve Got", mbid = "7d8d6a20-a2b1-4992-9ccd-924364b17264" },
+  { n = 10, title = "Come Home Baby", mbid = "ab372a0d-8f91-4b5c-82c6-eab04a728643" },
+  { n = 11, title = "I’m Not Tired", mbid = "c80d6344-6825-4d4a-9bb1-41dbeeef9638" },
+  { n = 12, title = "Let’s Kiss and Make Up", mbid = "891634e3-f4d7-4c81-aa52-79cd22e006e1" },
+]
+
+[[release]]
+mbid = "c435c93c-fe51-3ef6-829b-5334d72065f1"
+title = "In the Midnight Hour"
+type = "single"
+date = "1965"
+tracks = [
+  { n = 1, title = "In the Midnight Hour", mbid = "7a55e1f7-c6e8-4eab-8f67-ce213064bdd0" },
+  { n = 2, title = "I’m Not Tired", mbid = "fb19eaaf-8e3a-49a1-943d-85f1dc229ca4" },
+]
+
+[[release]]
+mbid = "a102b4ef-bd1d-4ea4-9159-c059a2481c87"
+title = "Land of 1000 Dances / You’re So Fine"
+type = "single"
+date = "1966"
+tracks = [
+  { n = 1, title = "Land of 1000 Dances", mbid = "fcd19a15-ad73-4c9c-a4fb-28c1b1885671" },
+  { n = 2, title = "You’re So Fine", mbid = "cf1a1f89-6a57-43cf-8001-4571107a8da9" },
+]
+
+[[release]]
+mbid = "dbf57d85-8982-3c30-970b-7cad718c8448"
+title = "Mustang Sally / Three Time Loser"
+type = "single"
+date = "1966"
+tracks = [
+  { n = 1, title = "Mustang Sally", mbid = "05b4476f-7f3c-41a2-a71d-215a0c66bfd5" },
+  { n = 2, title = "Three Time Loser", mbid = "ad04ec67-efbd-400b-b086-33fa2b36d972" },
+]
+
+[[release]]
+mbid = "719d4b8d-a765-42db-acc1-762fce92dd67"
+title = "634-5789 (Soulsville, U.S.A.)"
+type = "single"
+date = "1966-01"
+tracks = [
+  { n = 1, title = "634-5789 (Soulsville, U.S.A.)", mbid = "d3bbaba9-c3de-46a6-973c-7989dfe1417b" },
+  { n = 2, title = "That’s a Man’s Way", mbid = "a736c0fd-e296-4448-8bcb-4bfdc5d9efe2" },
+]
+
+[[release]]
+mbid = "5ff29756-3878-388c-a4ab-add12b24fb89"
+title = "The Exciting Wilson Pickett"
+type = "album"
+date = "1966-08-01"
+tracks = [
+  { n = 1, title = "Land of 1000 Dances", mbid = "3bb572a3-7220-4612-9b62-c68ef026e2ba" },
+  { n = 2, title = "Something You Got", mbid = "321c0b98-0cf7-4842-b96b-5b0091c15a1a" },
+  { n = 3, title = "634-5789", mbid = "042fa3c8-490d-49f1-bb07-55cd2cf9a2fc" },
+  { n = 4, title = "Barefootin'", mbid = "68aab999-8cad-4a59-9d87-c9eceba622e6" },
+  { n = 5, title = "Mercy, Mercy", mbid = "b14760fe-1af3-42f0-9022-33af598b97c3" },
+  { n = 6, title = "You're So Fine", mbid = "d76b8374-f3da-497c-b502-756b3cdc8bc9" },
+  { n = 7, title = "In the Midnight Hour", mbid = "7a55e1f7-c6e8-4eab-8f67-ce213064bdd0" },
+  { n = 8, title = "Ninety-Nine and a Half (Won't Do)", mbid = "7c68efec-cc27-4ae7-a91d-f4c2450cbb44" },
+  { n = 9, title = "Danger Zone", mbid = "b68378a6-842a-4d3e-8ce9-d8a07fe397c3" },
+  { n = 10, title = "I'm Drifting", mbid = "cd5afc13-7819-44ee-b06f-07e827c8471b" },
+  { n = 11, title = "It's All Over", mbid = "ce8738f4-60ac-4e59-ab28-15aeadd3d044" },
+  { n = 12, title = "She's So Good to Me", mbid = "13160c6a-b37b-441a-90c1-d616f1395d8e" },
+]
+
+[[release]]
+mbid = "82b5d8b1-641b-3fba-a910-1e0def74d504"
+title = "The Sound of Wilson Pickett"
+type = "album"
+date = "1967"
+tracks = [
+  { n = 1, title = "Soul Dance Number Three", mbid = "ccbd868f-5fbd-4a4e-8919-4794b487724c" },
+  { n = 2, title = "Funky Broadway", mbid = "2a304760-176b-4cce-9c87-a245c6cedcb1" },
+  { n = 3, title = "I Need a Lot of Loving Every Day", mbid = "a9e075e1-be92-43fb-9317-68be2d35db49" },
+  { n = 4, title = "I Found a Love, Part I", mbid = "11855bc0-d100-4479-a2c8-52c74972f6c8" },
+  { n = 5, title = "I Found a Love, Part II", mbid = "1bb4e069-bf95-435e-9711-8218b0678f35" },
+  { n = 6, title = "You Can’t Stand Alone", mbid = "a359973c-9ad1-4275-8bb2-f8897d3c8cac" },
+  { n = 7, title = "Mojo Mamma", mbid = "b2c2905c-db2c-4482-89cc-df74a5e52a73" },
+  { n = 8, title = "I Found the One", mbid = "c347282c-4c17-44d3-8bcd-ec4e6c034708" },
+  { n = 9, title = "Something Within Me", mbid = "4ca1946a-8f38-41bc-bb24-ee7615e6f4f8" },
+  { n = 10, title = "I’m Sorry About That", mbid = "e997c15d-48bc-4732-b6c5-a6bfc29e121b" },
+  { n = 11, title = "Love Is a Beautiful Thing", mbid = "8d8a6580-ff96-4c09-a91f-9f80418bd0a0" },
+]
+
+[[release]]
+mbid = "c3297cdd-5485-3418-8b46-bf78f84c5aa0"
+title = "The Wicked Pickett"
+type = "album"
+date = "1967"
+tracks = [
+  { n = 1, title = "Mustang Sally", mbid = "05b4476f-7f3c-41a2-a71d-215a0c66bfd5" },
+  { n = 2, title = "New Orleans", mbid = "6fdbea65-9766-48bf-9798-fc83b8d81551" },
+  { n = 3, title = "Sunny", mbid = "a6046597-5b85-4f53-b431-3e30b36e58e7" },
+  { n = 4, title = "Everybody Needs Somebody to Love", mbid = "7c281628-b0eb-47ac-857d-603925e3c4af" },
+  { n = 5, title = "Ooh Poo Pah Doo", mbid = "d13ece11-80c3-48cb-8ac9-da8a9db972d3" },
+  { n = 6, title = "She Ain't Gonna Do Right", mbid = "d1ca369e-8c5f-41fd-a4bc-b67f39d7d927" },
+  { n = 7, title = "Knock on Wood", mbid = "0ca235d2-3e95-4352-a102-0442f7595ef4" },
+  { n = 8, title = "Time Is on My Side", mbid = "38915eb0-e73f-4d40-8457-ca6a2490fc9a" },
+  { n = 9, title = "Up Tight Good Woman", mbid = "d1e12792-e002-4c1e-8ed5-6f9ffc527441" },
+  { n = 10, title = "You Left the Water Running", mbid = "3a53d6d3-2e4c-48d8-bfb8-7086791b3930" },
+  { n = 11, title = "Three Time Loser", mbid = "0e8ad81d-ec8d-4515-aa31-1157926abf59" },
+  { n = 12, title = "Nothing You Can Do", mbid = "929edd39-5fb5-4ce9-8efa-0c6560816141" },
+]
+
+[[release]]
+mbid = "4ac5a476-4cff-3672-929c-ae167d5fe6c5"
+title = "I’m in Love"
+type = "album"
+date = "1968"
+tracks = [
+  { n = 1, title = "Jealous Love", mbid = "806e62be-a965-4809-94ba-3bf8ad580f5d" },
+  { n = 2, title = "Stagger Lee", mbid = "41df60cb-c64d-4c6f-9256-813cc06a3455" },
+  { n = 3, title = "That Kind of Love", mbid = "f8af53d9-02ee-4d3a-994c-ba18e8118d2d" },
+  { n = 4, title = "I’m in Love", mbid = "ac24b3af-211c-4e96-89a8-916e0fc59088" },
+  { n = 5, title = "Hello Sunshine", mbid = "3e912e5f-9961-42c5-ab9c-e60a24d4065f" },
+  { n = 6, title = "Don’t Cry No More", mbid = "ed44ff66-cbf3-4989-899f-6244619c930b" },
+  { n = 7, title = "We’ve Got to Have Love", mbid = "42975d58-a2ae-4753-ae74-77bbbf038620" },
+  { n = 8, title = "Bring It on Home to Me", mbid = "899b2627-4672-41c2-b149-863fc1486469" },
+  { n = 9, title = "She’s Lookin’ Good", mbid = "a16996ac-ac0a-4fd3-9bd5-d6478a91fd66" },
+  { n = 10, title = "I’ve Come a Long Way", mbid = "87d72f2d-f59c-4a41-ad19-33069895ec6c" },
+]
+
+[[release]]
+mbid = "f12a43f4-df58-3dad-9ec0-d5597af10209"
+title = "The Midnight Mover"
+type = "album"
+date = "1968"
+tracks = [
+  { n = 1, title = "I’m the Midnight Mover", mbid = "5db2bd80-7b1c-4897-b6b8-650ab44b8e83" },
+  { n = 2, title = "It’s a Groove", mbid = "278769b5-c421-4021-a036-b5ff27845f3a" },
+  { n = 3, title = "Remember, I Been Good to You", mbid = "aa84cde3-1d74-4f49-bfa9-d91cda5828bd" },
+  { n = 4, title = "I’m Gonna Cry", mbid = "049be645-4ea8-4e45-8438-671e8a4a0942" },
+  { n = 5, title = "Deborah", mbid = "bc54703e-7420-4739-94e5-58b7e3087a09" },
+  { n = 6, title = "I Found a True Love", mbid = "f21219d2-a632-45e2-878c-943640f2ad24" },
+  { n = 7, title = "Down by the Sea", mbid = "36ac63e5-6945-4074-8db2-d3ebb43776b3" },
+  { n = 8, title = "Trust Me", mbid = "1b139d35-fc5f-4dbc-908c-f5bd745c533a" },
+  { n = 9, title = "Let’s Get an Understanding", mbid = "d6681e60-48c4-465a-9677-33e2aa6931e7" },
+  { n = 10, title = "For Better or Worse", mbid = "b82da755-ebe4-43fe-893a-62fb2c06ce33" },
+]
+
+[[release]]
+mbid = "50fa28aa-efc1-38a8-a207-a129afd393b2"
+title = "Hey Jude"
+type = "album"
+date = "1969-02"
+tracks = [
+  { n = 1, title = "Save Me", mbid = "9b35e846-ed83-43d9-9f78-f782ec1df2bd" },
+  { n = 2, title = "Hey Jude", mbid = "872d69bc-6598-4622-8d81-64b2e18ea9b3" },
+  { n = 3, title = "Back in Your Arms", mbid = "25f17994-5b95-439b-aa55-857525c62594" },
+  { n = 4, title = "Toe Hold", mbid = "d8d3bfa3-05d6-4aa9-a720-bc13e0de39df" },
+  { n = 5, title = "Night Owl", mbid = "aba6c702-2394-4dad-aa75-c6b4335d6d65" },
+  { n = 6, title = "My Own Style of Loving", mbid = "b976c761-69bb-48f8-a814-5e2a0a0ca087" },
+  { n = 7, title = "A Man and a Half", mbid = "008a38d3-4093-40d5-b9f6-e457d4258130" },
+  { n = 8, title = "Sit Down and Talk This Over", mbid = "62c6444b-9e95-4a09-b862-35d9f1864da0" },
+  { n = 9, title = "Search Your Heart", mbid = "54404ef9-b57a-473a-8620-20c8a2bd5386" },
+  { n = 10, title = "Born to Be Wild", mbid = "51e1c25f-832d-4986-a4d9-312d1106b983" },
+  { n = 11, title = "People Make the World", mbid = "289cd06d-6efe-4c79-bbde-b30eb0b70430" },
+]
+
+[[release]]
+mbid = "7613f511-ec5f-4a48-9ba6-2cac55854533"
+title = "Mini-Skirt Minnie"
+type = "single"
+date = "1969-03"
+tracks = [
+  { n = 1, title = "Mini-Skirt Minnie", mbid = "772d6fc6-9749-4a6e-bb25-f02542bfb61a" },
+  { n = 2, title = "Back in Your Arms", mbid = "2db46ce0-5937-4ccb-9000-8d8356343164" },
+]
+
+[[release]]
+mbid = "a5406d96-927b-3afd-b59f-801de72e50bb"
+title = "Right On"
+type = "album"
+date = "1970"
+tracks = [
+  { n = 1, title = "Groovy Little Woman", mbid = "ee12e2bc-ea87-4ad6-bc10-8b6695908218" },
+  { n = 2, title = "Funky Way", mbid = "f3c8fc71-2a57-40ad-bb43-339107cf089c" },
+  { n = 3, title = "Sugar Sugar", mbid = "1bb0eaa3-8aa0-4fb1-a197-94c50bae2091" },
+  { n = 4, title = "Sweet Inspiration", mbid = "bd398641-072c-4b65-b337-e702380eac8f" },
+  { n = 5, title = "This Old Town", mbid = "2e5864d8-6f5a-49ff-8a95-ab1e34fdf4b5" },
+  { n = 6, title = "You Keep Me Hangin' On", mbid = "b98e6d6c-0032-4fbc-b40c-6a7983bc30f8" },
+  { n = 7, title = "Lord Pity Us All", mbid = "0402d01e-9831-4e03-9a40-1b8a0c86bad7" },
+  { n = 8, title = "It's Still Good", mbid = "a0a61300-b8c1-4f70-bcd3-c8e7f4f845e8" },
+  { n = 9, title = "Woman Likes to Hear That", mbid = "0b48df97-369c-4ab2-bd9a-83a6e3f0d938" },
+  { n = 10, title = "She Said Yes", mbid = "a2fa3fb2-ced8-4c5c-bc8b-b22d8b8349fe" },
+  { n = 11, title = "Hey Joe", mbid = "67515589-7e68-4903-bf42-1d9cd7a8ea8f" },
+  { n = 12, title = "Steal Away", mbid = "5bafa982-81cf-4f00-972d-61f5a4e36c8b" },
+]
+
+[[release]]
+mbid = "f23233ce-5fa7-4937-8246-678ade1405e3"
+title = "Sugar Sugar"
+type = "single"
+date = "1970-03"
+tracks = [
+  { n = 1, title = "Sugar Sugar", mbid = "1bb0eaa3-8aa0-4fb1-a197-94c50bae2091" },
+  { n = 2, title = "Cole, Cooke and Redding", mbid = "83c56883-a6a8-4ba7-820d-7abc7f57e1fb" },
+]
+
+[[release]]
+mbid = "3159f256-a25d-3fb0-ab34-25b48e93dccf"
+title = "In Philadelphia"
+type = "album"
+date = "1970-08-24"
+tracks = [
+  { n = 1, title = "Run Joey Run", mbid = "e467a995-68ff-465c-b05e-299a6b034106" },
+  { n = 2, title = "Help the Needy", mbid = "083f8890-3e69-4d01-a630-be51c6d4eeff" },
+  { n = 3, title = "Come Right Here", mbid = "78ee9845-09c8-49b7-aed5-e32cd8b1c523" },
+  { n = 4, title = "Bumble Bee (Sting Me)", mbid = "cbdf5323-1a19-4ce1-8a42-9ef2eacf8ad3" },
+  { n = 5, title = "Don't Let the Green Grass Fool You", mbid = "d296e5d4-a015-4b91-904c-367a28178e2a" },
+  { n = 6, title = "Get Me Back on Time, Engine Number 9, Part 1", mbid = "4c504950-88fe-4e34-b844-a43c173eb19b" },
+  { n = 7, title = "Get Me Back on Time, Engine Number 9, Part 2", mbid = "eafa9a87-4ea7-46aa-a26e-0eb5f491c203" },
+  { n = 8, title = "Days Go By", mbid = "6eba5686-d68c-4e91-9d1e-5332dac1f87e" },
+  { n = 9, title = "International Playboy", mbid = "eda0fd14-edd0-4018-bb1b-7e511ebfe9e1" },
+  { n = 10, title = "Ain't No Doubt About It", mbid = "914ec8f7-8382-479a-bcb2-d995531b3b2c" },
+]
+
+[[release]]
+mbid = "3ed0d68c-03a6-34ea-895a-278746f8d754"
+title = "Don’t Knock My Love"
+type = "album"
+date = "1971-12"
+tracks = [
+  { n = 1, title = "Fire and Water", mbid = "6c8b9c0c-2770-4bd6-b235-622f69200190" },
+  { n = 2, title = "A Mighty Long Way", mbid = "8c1b534f-2817-476a-bdac-c94d74e888b3" },
+  { n = 3, title = "Covering the Same Old Ground", mbid = "553d5492-f207-46df-aaa7-1b79aab313d2" },
+  { n = 4, title = "Don’t Knock My Love, Part 1", mbid = "f65796b7-c194-4470-b296-c5f5b1479ec3" },
+  { n = 5, title = "Don’t Knock My Love, Part 2", mbid = "59e0473d-91df-4dfb-a575-d69a7f1606c8" },
+  { n = 6, title = "Call My Name, I’ll Be There", mbid = "a55cba23-e610-417c-b5b4-34e46bc8773b" },
+  { n = 7, title = "Hot Love", mbid = "daed181e-585a-455d-bc4a-703c5f4d132d" },
+  { n = 8, title = "Not Enough Love to Satisfy", mbid = "6e7ea192-6e2c-438c-8839-7f67f52df518" },
+  { n = 9, title = "You Can’t Judge a Book by Its Cover", mbid = "561933f5-0f32-4866-9745-9715c96b1c0c" },
+  { n = 10, title = "Pledging My Love", mbid = "56776999-b61b-4381-9b6e-99bf5eaeaad8" },
+  { n = 11, title = "Mama Told Me Not to Come", mbid = "6f8c0f89-b618-48a0-99fe-ee710d382492" },
+  { n = 12, title = "Woman Let Me Be Down Home", mbid = "65b4de52-6b94-4522-8de4-2dfb26af04a0" },
+]
+
+[[release]]
+mbid = "69029eb1-c7a0-4a8c-8cca-8431536cb22d"
+title = "Miz Lena’s Boy"
+type = "album"
+date = "1973"
+tracks = [
+  { n = 1, title = "Take a Closer Look at the Woman You’re With", mbid = "b8f026a7-113b-4cd7-80e2-78081e4c23dd" },
+  { n = 2, title = "Memphis Tennessee", mbid = "5598d9b8-9de5-44a8-8735-e80ca29cef68" },
+  { n = 3, title = "Soft Soul Boogie Woogie", mbid = "4fa1d0e5-7773-4c4a-b5e0-8c5a59d459f0" },
+  { n = 4, title = "Help Me Make It Through the Night", mbid = "bc75e42b-2c2b-4af6-860d-47a43626a1d9" },
+  { n = 5, title = "Never My Love", mbid = "11fcdcf6-b8fc-4643-98d9-ff086ed4e848" },
+  { n = 6, title = "You Lay’d It on Me", mbid = "7c1094ab-642a-4029-81e7-6080526471f6" },
+  { n = 7, title = "Is Your Love Life Better", mbid = "f529ef97-cb4b-4fdd-9f81-cb280e9220ed" },
+  { n = 8, title = "Two Women and a Wife", mbid = "689b0b08-5f11-4975-aa78-0a087e5f1759" },
+  { n = 9, title = "Why Don’t You Make Up Your Mind", mbid = "9d2170ae-74ae-4747-b76c-42e999a8b7c5" },
+  { n = 10, title = "Take the Pollution Out of Your Mouth", mbid = "a30bb4cc-a63d-43b1-aa69-febb446c0bd5" },
+]
+
+[[release]]
+mbid = "c91869eb-6d62-4804-85d1-e4b9660b82e3"
+title = "Mr. Magic Man"
+type = "album"
+date = "1973"
+tracks = [
+  { n = 1, title = "Mr. Magic Man", mbid = "c77b148f-5c91-4587-8af7-7677c08db5c2" },
+  { n = 2, title = "Only I Can Sing This Song", mbid = "92d0a42c-6c9f-4314-bc80-8d7967fed85e" },
+  { n = 3, title = "Love Is Beautiful", mbid = "5b268001-da04-4197-8959-622a18d39f61" },
+  { n = 4, title = "I Sho’ Love You", mbid = "e5d38c98-ff18-4a48-a836-7b5d550df176" },
+  { n = 5, title = "Baby Man", mbid = "2cd55164-57ed-446c-94f5-06588e80d982" },
+  { n = 6, title = "Sin Was the Blame", mbid = "d7ef4cca-bba2-47a5-afb0-aabc123fadfc" },
+  { n = 7, title = "What It Is", mbid = "cd66dc82-7d6e-45ee-b1b4-02a15f417d6c" },
+  { n = 8, title = "If You Need Me", mbid = "9e8ece23-a61d-4e67-9b36-e92297caf216" },
+  { n = 9, title = "I Can’t Let My True Love Slip Away", mbid = "95d3c4df-645e-4252-b281-40f207c55508" },
+  { n = 10, title = "I Keep Walking Straight Ahead", mbid = "1b8f0940-4131-4e95-80d3-260e4ab8eee2" },
+]
+
+[[release]]
+mbid = "fd9eee2f-f1d5-4b3f-822f-3f6ba52d33ec"
+title = "Pickett in the Pocket"
+type = "album"
+date = "1974"
+tracks = [
+  { n = 1, title = "Iron It Out", mbid = "cdd1d996-af9c-4888-8603-8ba2ae0ffc13" },
+  { n = 2, title = "Isn’t That So", mbid = "9e886c83-c125-4ef1-9ef3-d414233ec29a" },
+  { n = 3, title = "Take a Look", mbid = "60c9477f-5900-4adf-a988-ff33c43d30b8" },
+  { n = 4, title = "I Was Too Nice", mbid = "b98efeb2-b531-492f-9168-4f79ff09bf1d" },
+  { n = 5, title = "Don’t Pass Me By", mbid = "e0a7c4c3-4e4a-4ae5-b158-38ac88d52e7b" },
+  { n = 6, title = "What Good Is a Lie", mbid = "487b3f06-9ccb-45a5-904a-57110fec8e4b" },
+  { n = 7, title = "Young Boy Blues", mbid = "0677d1cf-3ac6-4192-afe8-82fdf681b3e3" },
+  { n = 8, title = "Take Your Pleasure Where You Find It", mbid = "f8384907-18c9-41b2-898e-fc06368f675e" },
+  { n = 9, title = "You’re the One", mbid = "4b40ed9e-2fe5-4c86-8fe7-094f61f25c09" },
+]
+
+[[release]]
+mbid = "eb45e50b-aab6-3a64-8659-e60b5908c5d6"
+title = "Join Me and Let’s Be Free"
+type = "album"
+date = "1975"
+tracks = [
+  { n = 1, title = "Join Me and Let’s Be Free", mbid = "f343f73c-3400-4cfe-adc6-569d97d519cb" },
+  { n = 2, title = "Let’s Make Love Right", mbid = "c8b98153-ef37-428e-91f7-b119398861ef" },
+  { n = 3, title = "I’ve Got a Good Friend", mbid = "b029f3ab-14e5-4b04-9526-00d0b8475c64" },
+  { n = 4, title = "Smokin’ in the United Nations", mbid = "ee48135d-6dc4-49ae-b69e-9cd6012f8a7b" },
+  { n = 5, title = "Gone", mbid = "6763a506-a7d6-4f14-a1dc-666d304e9f29" },
+  { n = 6, title = "Good Things", mbid = "32b88ea8-af4f-472e-8a8b-b159b6171ccd" },
+  { n = 7, title = "Higher Consciousness", mbid = "28d2a8cb-a7ba-4643-894c-db488f398bd6" },
+  { n = 8, title = "Bailin’ Hay on a Rainy Day", mbid = "107532ae-09b0-4907-8e34-da39920288e6" },
+  { n = 9, title = "Mighty Mouth", mbid = "caf763ec-b7e5-4920-b7b6-e964c7ec8407" },
+]
+
+[[release]]
+mbid = "090b0d8e-2de7-43ce-92a9-b7008a1231ab"
+title = "Chocolate Mountain"
+type = "album"
+date = "1976"
+tracks = [
+  { n = 1, title = "I’m Gonna Do It All Over", mbid = "25079ce7-6497-4824-8b32-0c5f7b2139ae" },
+  { n = 2, title = "Let Me Know", mbid = "f11723d1-b796-4ba2-8719-d88e240a8fdd" },
+  { n = 3, title = "The Best Part of a Man", mbid = "03293b81-d8e3-4218-8476-63608c6d7eb4" },
+  { n = 4, title = "Love Will Keep Us Together", mbid = "651cc777-c09f-4cb9-9e99-51d24947a234" },
+  { n = 5, title = "Sweetwater Jail", mbid = "6823c6ca-4bcd-4b72-acb6-b04613a9db88" },
+  { n = 6, title = "It’s Gonna Be Good", mbid = "6e8f518a-9439-4b3e-be73-057cdbb23a00" },
+  { n = 7, title = "I’m Changed", mbid = "21ac82c9-27cb-4221-864a-21842009f039" },
+  { n = 8, title = "How Will I Ever Know", mbid = "a3d5bfae-21a4-41a7-9f0e-24e204198f1d" },
+  { n = 9, title = "That Woman", mbid = "1ae12647-3349-420e-934b-325f808b4663" },
+  { n = 10, title = "Are You Ready", mbid = "0c588797-e04b-4817-ad5c-cbfef705f33a" },
+]
+
+[[release]]
+mbid = "951032b6-df86-410b-b35f-95b02cfac1a4"
+title = "If You Need Me"
+type = "album"
+date = "1976"
+tracks = [
+  { n = 1, title = "If You Need Me", mbid = "b294dc49-71f7-45cc-868f-bb29e6106f77" },
+  { n = 2, title = "I’m Gonna Love You", mbid = "39e373b6-e8ff-4a44-9614-8c682d2aebaa" },
+  { n = 3, title = "Baby Don’t Weep", mbid = "12986555-39bb-48a2-902b-1e859aa5dc41" },
+  { n = 4, title = "Peacebreaker", mbid = "394b323e-b6ec-4d7d-b183-6801ca99c189" },
+  { n = 5, title = "Down to My Last Heartbreak", mbid = "96489e1b-a118-4a91-bd1c-f3cfcb53001c" },
+  { n = 6, title = "Robert’s Monkey Beat", mbid = "a71ae50d-77b4-4e01-aa57-e9a0ff4de579" },
+  { n = 7, title = "I Can’t Stop", mbid = "213bd052-7852-4815-a19f-dbb60d367583" },
+  { n = 8, title = "I’ll Never Be the Same", mbid = "e2b3f4df-1a31-423e-88e7-0dc76bb187ef" },
+  { n = 9, title = "Baby Call on Me", mbid = "2f79c54f-2463-41a1-8dff-8a51f703923f" },
+  { n = 10, title = "Give Your Lovin’ Right Now", mbid = "f6800300-44d9-4bb7-87f8-6e9ffd2c2f90" },
+  { n = 11, title = "It’s Too Late", mbid = "fa90aad1-df17-4c8e-abde-e19d3c63d12d" },
+]
+
+[[release]]
+mbid = "45996346-2240-4fa3-bdf7-7736b5414644"
+title = "A Funky Situation"
+type = "album"
+date = "1978"
+tracks = [
+  { n = 1, title = "Dance With Me", mbid = "067b3905-8ab6-4c52-bf3c-60ef79ae87fd" },
+  { n = 2, title = "She’s So Tight", mbid = "41afd7e0-7670-441e-b56e-871ed70d10dc" },
+  { n = 3, title = "The Night We Called It a Day", mbid = "42e59474-06ad-49ed-88ec-80d2e83940a0" },
+  { n = 4, title = "Dance You Down", mbid = "67ef4d07-267a-4ece-a4c9-3df26d0b9ae7" },
+  { n = 5, title = "Hold on to Your Hiney", mbid = "5a2c88b4-78e1-4dda-87dd-2893cbfd3e1d" },
+  { n = 6, title = "Groovin’", mbid = "35886d4b-d3f0-4739-b3af-0a51ef6b1f9f" },
+  { n = 7, title = "Lay Me Like You Hate Me", mbid = "c7f56664-40cd-494d-a8b7-215a7d8e6902" },
+  { n = 8, title = "Funky Situation", mbid = "6fc0cbe3-d419-4dc5-9cb9-b3e2359d95dd" },
+  { n = 9, title = "Time to Let the Sun Shine on Me", mbid = "6ba9a623-4945-4012-83c9-175152af7b6b" },
+  { n = 10, title = "Who Turned You On", mbid = "b983c46a-dbde-4102-b9b5-99c4a9c55451" },
+]
+
+[[release]]
+mbid = "0ccca7e4-03bc-440a-adc4-e6a616848c5e"
+title = "I Want You"
+type = "album"
+date = "1979"
+tracks = [
+  { n = 1, title = "I Want You", mbid = "52995464-fa61-41a6-a216-e6f33757d393" },
+  { n = 2, title = "Love of My Life", mbid = "ac7503b5-f2f2-44e8-a110-6846b060eb4f" },
+  { n = 3, title = "Shameless", mbid = "b192e756-ad30-452b-8b40-b847cb15bfd3" },
+  { n = 4, title = "Live With Me", mbid = "32e72642-552e-4a02-98ba-71654283a8ad" },
+  { n = 5, title = "Groove City", mbid = "981631cd-c1ba-42e3-a8a8-912ee13ecfe1" },
+  { n = 6, title = "Superstar", mbid = "87b4ade2-3012-4e3b-94c3-1914f806208f" },
+  { n = 7, title = "Granny", mbid = "56f67c46-bf45-4572-a3a7-7b9ed828720a" },
+]
+
+[[release]]
+mbid = "41909db8-2019-4eb7-b5f3-a9eaae37a6ed"
+title = "Right Track"
+type = "album"
+date = "1981"
+tracks = [
+  { n = 1, title = "Back on the Right Track", mbid = "d1ffb8cc-0f23-4750-8225-fed07455846f" },
+  { n = 2, title = "If You Can’t Beat ’Em, Join ’Em", mbid = "8a7c4a09-6275-4993-8c96-04f32f92c746" },
+  { n = 3, title = "Help Me Be (without)", mbid = "7deafc1b-c437-43ce-9d0a-c24b8a7773ae" },
+  { n = 4, title = "Ain’t Gonna Give You No More", mbid = "bce177df-0a27-455d-9c65-7aedaa58d33f" },
+  { n = 5, title = "Maybe This Time", mbid = "9a51cda4-d82b-42d1-86ab-970c539f8a14" },
+  { n = 6, title = "Don’t Underestimate the Power of Love", mbid = "2f7b0229-4e8c-4f77-aec2-2493febe90b7" },
+  { n = 7, title = "It’s You", mbid = "7efa1372-bccd-4f4e-af45-5247c7aed1a5" },
+]
+
+[[release]]
+mbid = "db62f412-5c72-3dc2-8a57-e9394182b791"
+title = "American Soul Man"
+type = "album"
+date = "1987"
+tracks = [
+  { n = 1, title = "A Thing Called Love", mbid = "cfe1b4eb-82cc-4933-b148-7f0e4787772c" },
+  { n = 2, title = "When Your Heart Speaks", mbid = "d6be3b60-7017-4f72-9962-2cfc052f2d20" },
+  { n = 3, title = "Love Never Let Me Down", mbid = "bba4f222-0062-427f-a019-bc52af6561aa" },
+  { n = 4, title = "A Man of Value", mbid = "6165b3d2-0d84-404b-8a30-a3a13e0dcc3d" },
+  { n = 5, title = "I Wanna Make Love to You", mbid = "f03f384d-9829-49b4-852d-b202b64cf8b1" },
+  { n = 6, title = "In the Midnight Hour", mbid = "b69d6420-08a2-4e04-83f8-864f6a352406" },
+  { n = 7, title = "Don’t Turn Away", mbid = "c58da6f6-cec8-48ab-b15e-88f9c09dd5eb" },
+  { n = 8, title = "Just Let Her Know", mbid = "7a0b3beb-f5bf-4b07-98a9-0e765f541080" },
+  { n = 9, title = "Can’t Stop Now", mbid = "cffe2330-3898-4754-96f4-2523f486bab6" },
+]
+
+[[release]]
+mbid = "b832a4bf-b912-37c2-bbd2-31fcbe41bd5d"
+title = "It’s Harder Now"
+type = "album"
+date = "1999-09-14"
+tracks = [
+  { n = 1, title = "Outskirts of Town", mbid = "1a9d7fe0-190a-4bf5-85db-6ff96d90445b" },
+  { n = 2, title = "Taxi Love", mbid = "5fc282e8-9c52-46c7-a326-e983290814cb" },
+  { n = 3, title = "What’s Under That Dress?", mbid = "3219ac28-a438-496e-8007-99c477a554e6" },
+  { n = 4, title = "Stomp", mbid = "5a85706e-58c4-4d15-ad04-79634181605a" },
+  { n = 5, title = "Soul Survivor", mbid = "a81d5af5-463d-444e-a485-58a0a75a4ca9" },
+  { n = 6, title = "It’s Harder Now", mbid = "ce099d0e-4dde-4766-89f1-321f50bcb326" },
+  { n = 7, title = "It Ain’t Easy", mbid = "a4e6eb11-f83e-4eef-b154-0f3586910071" },
+  { n = 8, title = "Bad People", mbid = "e2291a6e-88c8-40b2-8ae2-c6263b9fc55b" },
+  { n = 9, title = "All About Sex", mbid = "21337da5-7b59-42eb-99d2-6ca7acbaed36" },
+  { n = 10, title = "Better Him Than Me", mbid = "1975194b-9e1d-4ee5-a573-da3b3c066423" },
+  { n = 11, title = "Stone Crazy World", mbid = "97905e89-2d70-4566-b78e-b4ad6b9cbf03" },
+]
+
+[[release]]
+mbid = "52884af5-8d53-4789-bcf7-34c70c97623d"
+title = "Engine 9 Remixes"
+type = "single"
+date = "2012-09-10"
+tracks = [
+  { n = 1, title = "Engine #9 (Tee’s InHouse mix)", mbid = "11661a1a-c6fa-4a4d-987f-be58ebf5a9a3" },
+  { n = 2, title = "Engine #9 (Tee’s mix)", mbid = "fd096869-e9ec-4a5f-8449-0fcfbb016943" },
+]
+
+[[release]]
+mbid = "02def65e-d18a-435f-a960-8800ae6f89ed"
+title = "Hey Jude"
+type = "single"
+tracks = [
+  { n = 1, title = "Hey Jude", mbid = "6c44ad28-71d3-480d-ba47-b1bc4728ac04" },
+]

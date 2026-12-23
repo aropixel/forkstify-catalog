@@ -1,0 +1,16 @@
+format = 1
+artists = [
+  "6d2a6a98-cddf-489a-80dc-b03b873368b8",  # Bennie Moten
+  "2684820c-b2b2-4740-a423-f11c6e1bbf6c",  # Bennie Moten and His Orchestra
+  "270deb49-6650-4f3e-b1fb-1e8274ec5687",  # Bennie Moten’s Kansas City Orchestra
+]
+
+[[release]]
+mbid = "c6639173-d293-48e9-894e-ddf4dab313c1"
+title = "Moten's Swing / Toby"
+type = "single"
+date = "1933-03-24"
+tracks = [
+  { n = 1, title = "Moten's Swing", mbid = "119a108c-2148-4af2-9d64-6517afd0532e" },
+  { n = 2, title = "Toby", mbid = "dcc8b3b3-6332-439a-baff-420c96f1eba2" },
+]

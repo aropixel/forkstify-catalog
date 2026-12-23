@@ -1,0 +1,85 @@
+format = 1
+
+[[release]]
+mbid = "0c49e734-4a71-45a5-8101-a7e79ae74ae9"
+title = "Parfait Tirage / La Ballade de Jim"
+type = "single"
+date = "2011-09-20"
+tracks = [
+  { n = 1, title = "Parfait Tirage", mbid = "d6af92c4-eec0-4b4b-ad11-3ea2f87c338c" },
+  { n = 2, title = "La Ballade de Jim", mbid = "05f449de-23dc-4a40-aba4-25e06353dae1" },
+]
+
+[[release]]
+mbid = "781bfe86-806e-4bf5-9e1f-ac406db82be0"
+title = "Hémisphère / Je m'ennuie"
+type = "single"
+date = "2012-05-22"
+tracks = [
+  { n = 1, title = "Hémisphère", mbid = "d071310f-d18d-41fa-8813-60500e7074c5" },
+  { n = 2, title = "Je m'ennuie", mbid = "ba5ccc8a-cac5-4f29-a6dc-9d0b08a98c63" },
+]
+
+[[release]]
+mbid = "90a6206b-2f92-441e-876e-3c586b19973e"
+title = "Garde-le pour toi"
+type = "single"
+date = "2014-09-22"
+tracks = [
+  { n = 1, title = "Garde-le pour toi", mbid = "99ac0f80-8e9a-4bd1-9060-88bcf919043f" },
+]
+
+[[release]]
+mbid = "d74b2131-365a-431f-95fc-04ec7d5b1df3"
+title = "Couleurs primaires"
+type = "ep"
+date = "2015-01-19"
+tracks = [
+  { n = 1, title = "Garde-le pour toi", mbid = "99ac0f80-8e9a-4bd1-9060-88bcf919043f" },
+  { n = 2, title = "Sur une chanson en français", mbid = "c2cff376-06fd-4812-afb0-5aabd81ba6fb" },
+  { n = 3, title = "Le Bal des oubliés", mbid = "b9c34423-64f3-4049-a325-06f81e3ee468" },
+  { n = 4, title = "Garde-le pour toi (Thee Loving Hand Mix Parts I + II)", mbid = "c617e453-1c5d-4670-8d2e-61cfb8f7fd28" },
+  { n = 5, title = "Sur une chanson en français (Superpitcher Remix)", mbid = "4ef54f28-57e2-49c8-866c-5ab6a6b72ccb" },
+]
+
+[[release]]
+mbid = "9504b982-ca56-4d36-b0c8-96776fc4df2a"
+title = "Toi et moi"
+type = "single"
+date = "2016-02-10"
+tracks = [
+  { n = 1, title = "Toi et moi", mbid = "9b06c5fc-889f-4f42-a040-df12e3c60aa9" },
+]
+
+[[release]]
+mbid = "a7fb5f92-2ccc-4e3e-8e9d-287b7da7d191"
+title = "Recto verso"
+type = "album"
+date = "2016-09-16"
+tracks = [
+  { disc = 1, n = 1, title = "Instantané", mbid = "e5024c54-0df2-421f-9d7d-560d98be42df" },
+  { disc = 1, n = 2, title = "Recto verso", mbid = "10ca4838-e54e-425a-9701-e9bd58458bf5" },
+  { disc = 1, n = 3, title = "Quand tu souris", mbid = "5ddaea71-dae3-4f71-80ad-2c4f4b9f0006" },
+  { disc = 1, n = 4, title = "Toi et moi", mbid = "9b06c5fc-889f-4f42-a040-df12e3c60aa9" },
+  { disc = 1, n = 5, title = "Mieux que tout", mbid = "bc84a41d-d6bc-41f3-b47e-0736d8074f27" },
+  { disc = 1, n = 6, title = "Garde-le pour toi", mbid = "99ac0f80-8e9a-4bd1-9060-88bcf919043f" },
+  { disc = 2, n = 1, title = "Miroir (Un)", mbid = "7faf13fe-a865-4190-a156-fd72a878a620" },
+  { disc = 2, n = 2, title = "Miroir (Deux)", mbid = "9c42bc5f-9b0a-4a9e-b479-f08f0c180ada" },
+  { disc = 2, n = 3, title = "Paradis (reprise)", mbid = "4569f3c1-ee3c-46b7-b8c3-7c3ce8b9d238" },
+  { disc = 2, n = 4, title = "De semaine en semaine", mbid = "385319cf-dcfc-4ca0-b2e8-3cf20bc2f8d2" },
+  { disc = 2, n = 5, title = "Contours", mbid = "4f612794-f5df-4312-b9d5-0354d1ab1c83" },
+  { disc = 2, n = 6, title = "Chacun pour soi", mbid = "9803b05f-c9bc-4d33-b40f-959d206a7adf" },
+]
+
+[[release]]
+mbid = "a00120bb-a0b3-4a95-9c12-02e79c0486c2"
+title = "Recto verso"
+type = "single"
+date = "2017-03-24"
+tracks = [
+  { n = 1, title = "Recto verso (Metronomy remix)", mbid = "e331df8e-b1c1-4089-97dc-2c00d30d3fdd" },
+  { n = 2, title = "Recto verso (Mall Grab remix)", mbid = "82254c95-9a07-41a3-888e-f91ece5c1709" },
+  { n = 3, title = "Recto verso (Etienne Jaumet remix)", mbid = "9a6e367f-4138-444f-a568-7aa93da210e5" },
+  { n = 4, title = "Recto verso (Le Colisée remix)", mbid = "9e3b37d9-e7d9-48e1-ae71-c65570056076" },
+  { n = 5, title = "Recto verso (Paradis radio remix)", mbid = "3345e107-eafd-4535-b3bf-7b9c2b81f34a" },
+]

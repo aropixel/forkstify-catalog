@@ -1,0 +1,373 @@
+format = 1
+artists = [
+  "a996b5bd-db99-4257-b036-336f63448aa2",  # Bobby McFerrin
+  "31d5725c-60af-4a07-8eaa-178f3710dbd0",  # Bobby McFerrin's Circlesong
+]
+
+[[release]]
+mbid = "04518097-93d6-362f-9f6d-2069634a816b"
+title = "Bobby McFerrin"
+type = "album"
+date = "1982-09"
+tracks = [
+  { n = 1, title = "Dance With Me", mbid = "fa358f38-0d2d-44b5-8f41-4c41f9ee07b3" },
+  { n = 2, title = "Feline", mbid = "8c482296-6bc8-4b12-880e-359a300b85c4" },
+  { n = 3, title = "You've Really Got a Hold on Me", mbid = "ab068e16-d9f3-419f-ab18-f32c30e4c312" },
+  { n = 4, title = "Moondance", mbid = "c97d2738-48b3-42a7-8ce2-0053800c0426" },
+  { n = 5, title = "All Feets Can Dance (Anybody 'thout Feet Can Dance on Their Hands)", mbid = "f1d93ba5-bbec-4f67-88a1-b92239d0bc68" },
+  { n = 6, title = "Sightless Bird", mbid = "f88c174f-ce95-46b0-b992-4b389ba326ac" },
+  { n = 7, title = "Peace", mbid = "96ce7925-5f90-4268-90ce-733bda22b527" },
+  { n = 8, title = "Jubilee", mbid = "92493686-12d4-4bf2-b4d0-5fda7a91efa3" },
+  { n = 9, title = "Hallucinations", mbid = "bb56d4c9-0750-4fad-9ac8-7f25b567a413" },
+  { n = 10, title = "Chicken", mbid = "61364a2c-0b04-47d6-83e8-019b2ca26366" },
+]
+
+[[release]]
+mbid = "edaf1918-2f65-43c9-af5a-9fb13b5e257c"
+title = "Vocal Summit"
+type = "album"
+date = "1983"
+tracks = [
+  { n = 1, title = "Spiral Dance", mbid = "4937c23a-0f51-4abb-8381-eb6810d628f0" },
+  { n = 2, title = "New York Polka", mbid = "9a82b83d-5e1d-4565-a491-e3ef224eec92" },
+  { n = 3, title = "Conversation Junior", mbid = "f7bef7a2-1bf2-4036-b842-90879e74c97b" },
+  { n = 4, title = "Stream", mbid = "67cb89fb-72bd-4b38-b80e-54a6a8c4a852" },
+  { n = 5, title = "Meet You There", mbid = "bac1f6b2-44f4-4569-9c41-f1dbad2b17bd" },
+  { n = 6, title = "Chant for Five", mbid = "636231d7-3737-4298-a1b9-9695338c7f19" },
+  { n = 7, title = "Sorrow Is Not Forever - Love is", mbid = "cdb889ff-fe44-4a4a-8e37-002eb0b50c31" },
+  { n = 8, title = "That's Me", mbid = "c02a1435-e768-4c72-a469-5791dcbeb505" },
+]
+
+[[release]]
+mbid = "36ba634b-b0a6-4b75-b5a1-e66f5edb5379"
+title = "Tangents"
+type = "album"
+date = "1984"
+tracks = [
+  { n = 1, title = "Tangents", mbid = "17ad66c5-f7e5-4c01-b677-08ae38b79f76" },
+  { n = 2, title = "Sir Tashi and the Yetti", mbid = "c4f786de-f4d7-4343-9776-21aa3414f11b" },
+  { n = 3, title = "Ballad for Hakima", mbid = "996430db-7fbe-44f8-86d9-561eeb5c4467" },
+  { n = 4, title = "Fifty Tenth Street", mbid = "cf0c1cee-da54-4d73-a887-32580e01ac6b" },
+  { n = 5, title = "Computerized Indifference", mbid = "33b475cc-05dd-4e64-b144-b83941d00a4a" },
+  { n = 6, title = "Sangoma and Nelly", mbid = "3bf083f7-c8b3-4a08-a4ea-82034a987595" },
+  { n = 7, title = "You Are the One", mbid = "b8ab7c06-8a96-4a71-866f-c38b295a5890" },
+  { n = 8, title = "Spook and Fade", mbid = "a3504fd0-9a78-4298-b3ae-98b13ba0e9c3" },
+]
+
+[[release]]
+mbid = "52c97801-d99c-3c87-a5c9-906d68371ff0"
+title = "The Elephant's Child"
+type = "album"
+date = "1987"
+tracks = [
+  { n = 1, title = "The Elephant's Child", mbid = "115b2bc6-de44-48d9-a0d2-3f2dc16996b6" },
+  { n = 2, title = "Kolo, Kolo, Kolo", mbid = "8668304b-8a3d-4f0b-b8eb-6d02dc645958" },
+  { n = 3, title = "The Elephant's Child Lullaby", mbid = "b0d84eaa-73b7-409c-9ef3-f9d5d642bc05" },
+  { n = 4, title = "Snake!", mbid = "9982aeac-e575-427d-814d-e6cd4e8ba424" },
+  { n = 5, title = "Fever Trees", mbid = "7c0a33e4-9343-4b49-b761-80af8f855ee0" },
+  { n = 6, title = "Frisking and Wisking", mbid = "d3935cea-00b1-44d4-98cb-6ff49f96aa7c" },
+  { n = 7, title = "The Crocodile Song", mbid = "51c6ab4a-0434-4d9f-bf2c-8dfd2770e2ed" },
+  { n = 8, title = "Just Playing Around", mbid = "7f926571-d060-4f64-95d4-d6046f66da98" },
+  { n = 9, title = "New Nose is Good News", mbid = "ff1a994f-ecf4-4426-ad46-f82f250ae324" },
+  { n = 10, title = "All His Dear Families", mbid = "7eb7fdc7-1d4c-4567-a279-050d5a3200d4" },
+]
+
+[[release]]
+mbid = "749c39d2-ec9b-480e-b6f1-ffa3202f62ed"
+title = "Good Lovin'"
+type = "single"
+date = "1988"
+tracks = [
+  { n = 1, title = "Good Lovin’ (extended version)", mbid = "dc27c024-e800-4052-9e1c-76d8998fbfad" },
+  { n = 2, title = "Good Lovin’ (LP version)", mbid = "617754e5-1e78-47f2-a0c0-f530d27f2080" },
+  { n = 3, title = "Come to Me (LP version)", mbid = "3e98e041-a83b-4e8e-9d13-16b94366829d" },
+]
+
+[[release]]
+mbid = "34a4e77d-d799-4ee8-a12f-e90c597f5d08"
+title = "Thinkin’ About Your Body"
+type = "single"
+date = "1988"
+tracks = [
+  { n = 1, title = "Thinkin’ About Your Body", mbid = "5054013d-236b-4e26-8b21-02b69fe4dade" },
+  { n = 2, title = "Don’t Worry, Be Happy", mbid = "6b74f878-6c0b-4625-a878-cbabd81d0db2" },
+  { n = 3, title = "From Me to You", mbid = "f2486b63-fe84-49a5-af01-25dec2c0460c" },
+  { n = 4, title = "Come to Me", mbid = "b6225eda-afc1-4126-8b05-51df594618aa" },
+]
+
+[[release]]
+mbid = "9fd6b049-e5c4-37f9-b773-d82de9dd0a0d"
+title = "Don’t Worry, Be Happy"
+type = "single"
+date = "1988-07-24"
+tracks = [
+  { n = 1, title = "Don’t Worry, Be Happy (7″ version)", mbid = "2286e475-4d16-42c8-9fb4-e3725b6a2c6d" },
+  { n = 2, title = "Simple Pleasures", mbid = "78471ab9-3321-4f75-988c-3d41a283e38e" },
+  { n = 3, title = "From Me to You", mbid = "f2486b63-fe84-49a5-af01-25dec2c0460c" },
+  { n = 4, title = "Don’t Worry, Be Happy (LP version)", mbid = "6b74f878-6c0b-4625-a878-cbabd81d0db2" },
+]
+
+[[release]]
+mbid = "6e844ba6-e276-3050-9b5a-ede5fbb1d3a8"
+title = "Simple Pleasures"
+type = "album"
+date = "1988-08-22"
+tracks = [
+  { n = 1, title = "Don’t Worry, Be Happy", mbid = "6b74f878-6c0b-4625-a878-cbabd81d0db2" },
+  { n = 2, title = "All I Want", mbid = "d704ecf9-7e2f-436f-bd58-81b299e3916e" },
+  { n = 3, title = "Drive My Car", mbid = "ccebef17-c8b9-42ce-aa5a-105d0c31f2f3" },
+  { n = 4, title = "Simple Pleasures", mbid = "78471ab9-3321-4f75-988c-3d41a283e38e" },
+  { n = 5, title = "Good Lovin’", mbid = "9b44c5fe-7310-4d99-b0ad-3a770acb29e1" },
+  { n = 6, title = "Come to Me", mbid = "3e98e041-a83b-4e8e-9d13-16b94366829d" },
+  { n = 7, title = "Susie Q", mbid = "fa0a553b-9d35-4d1c-b086-459c9f0c34a6" },
+  { n = 8, title = "Drive", mbid = "c32ed4b9-bf28-4830-a6a3-0d20b8fb3c35" },
+  { n = 9, title = "Them Changes", mbid = "cdbd03ed-7f1c-46aa-9e0b-18da86ea9fc5" },
+  { n = 10, title = "Sunshine of Your Love", mbid = "a7dc5874-3004-47d2-863e-7d62f5f4525c" },
+]
+
+[[release]]
+mbid = "41528054-f466-42c7-9821-4b9a9213c13b"
+title = "Don't Worry, Be Happy"
+type = "ep"
+date = "1989"
+tracks = [
+  { n = 1, title = "Don't Worry, Be Happy", mbid = "69d0a6af-838d-4d06-aee1-ec1f8967cfac" },
+  { n = 2, title = "Good Lovin'", mbid = "617754e5-1e78-47f2-a0c0-f530d27f2080" },
+  { n = 3, title = "Come to Me", mbid = "b953c899-c985-4fe6-9b2c-fa4528aeaa7b" },
+  { n = 4, title = "Sunshine of Your Love", mbid = "bbad58f3-fb32-4b2e-9f4a-4e376f10171a" },
+]
+
+[[release]]
+mbid = "3178062f-b842-3e47-823c-1e0f71e4c713"
+title = "Medicine Music"
+type = "album"
+date = "1990-10-16"
+tracks = [
+  { n = 1, title = "Medicine Man", mbid = "fb67e6b4-afce-4340-b977-ad3aecd8e42b" },
+  { n = 2, title = "Baby", mbid = "15f4b8f2-08de-4026-b2a9-6934f4159bb4" },
+  { n = 3, title = "Yes, You", mbid = "aacc0c4c-8e44-4446-bef2-ec63ad4cc8f2" },
+  { n = 4, title = "The Garden", mbid = "7b1c7aed-32b6-4b18-af19-62dd6f8b880d" },
+  { n = 5, title = "Common Threads", mbid = "ed151974-ca53-4ba7-a70b-300794b98ef0" },
+  { n = 6, title = "Sweet in the Mornin'", mbid = "29679fef-4aaf-4724-bd4d-5f1fe60eeb6b" },
+  { n = 7, title = "Discipline", mbid = "99c53d49-e687-4035-9722-3bcd5e359261" },
+  { n = 8, title = "He Ran All the Way", mbid = "9a816b44-7781-4b03-a9df-60559c361767" },
+  { n = 9, title = "Angry", mbid = "a0326441-1da7-4f84-ae24-8bc1a60b9b8a" },
+  { n = 10, title = "The Train", mbid = "f6e9f41d-9115-45dc-b355-c78863eb0d10" },
+  { n = 11, title = "Soma So De La De Sase", mbid = "9d014407-2c42-4a28-8dc5-64d16e4b46cb" },
+  { n = 12, title = "The 23rd Psalm", mbid = "da37de03-8539-4df5-aa20-2d33053538f0" },
+]
+
+[[release]]
+mbid = "1ad3095a-09b1-3b02-9593-92e0f93b283c"
+title = "Hush"
+type = "album"
+date = "1991-08-28"
+tracks = [
+  { n = 1, title = "Grace", mbid = "f0ded37e-97b0-4829-8b23-d5c8a5a1c10c" },
+  { n = 2, title = "Concerto for 2 Mandolins in G Major: Andante", mbid = "88357d30-9ad9-4487-8b60-c9971d87f62e" },
+  { n = 3, title = "Flight of the Bumblebee", mbid = "dcba3a23-0ea6-4682-abd1-0eee6fdcbc82" },
+  { n = 4, title = "Stars", mbid = "4d319b0f-c495-4689-b23d-864707099b7b" },
+  { n = 5, title = "Hush Little Baby", mbid = "83d9130c-8637-4bdf-92ff-61e79a8e43e4" },
+  { n = 6, title = "Vocalise", mbid = "2d5e57ea-e55a-486c-ab80-8382b4351d46" },
+  { n = 7, title = "Musette", mbid = "fc7a555e-23a9-4815-8b96-1b71b1ff97c0" },
+  { n = 8, title = "Coyote", mbid = "47fd8bdf-e1ad-4d3e-8efd-560029db60e5" },
+  { n = 9, title = "Sonata for 2 Cellos: Allegro Prestissimo", mbid = "eae00da1-4658-4c75-8b1d-7ec6695a46c4" },
+  { n = 10, title = "Ave Maria", mbid = "ed4736ae-6a40-4c7d-8507-22ceff0a2db4" },
+  { n = 11, title = "Hoedown!", mbid = "02b6d92d-b170-4fe4-82df-6bd6f4647f85" },
+  { n = 12, title = "Orchestral Suite no. 3: Air", mbid = "0ea8b120-170d-446e-ba0f-76c4d256a618" },
+  { n = 13, title = "Good-Bye", mbid = "301fc97e-71fd-4786-b81c-687803c4b437" },
+]
+
+[[release]]
+mbid = "8fedab42-0438-3999-9516-862c5de5d85c"
+title = "Hush"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "Hush Little Baby (radio version)", mbid = "7db70197-f832-4168-9646-724636a8b3e3" },
+  { n = 2, title = "Musette", mbid = "e3be3c2b-1e64-40de-a009-2a4033a23fa9" },
+  { n = 3, title = "Grace", mbid = "ebacc68c-167d-461f-8826-4d155a4db841" },
+]
+
+[[release]]
+mbid = "16807826-f4bf-3d4a-8028-2784980fc713"
+title = "Bang! Zoom"
+type = "album"
+date = "1995"
+tracks = [
+  { n = 1, title = "Bang! Zoom", mbid = "7d2d7726-737c-4843-aaa9-ffe3f7155fd2" },
+  { n = 2, title = "Remembrance", mbid = "d2906370-cc53-4a49-b78b-3860ed1ddc58" },
+  { n = 3, title = "Friends", mbid = "ddde0665-fe0a-4530-99ce-448707575a78" },
+  { n = 4, title = "Selim", mbid = "3d99dd5c-041e-4f03-8393-55cadc55c29c" },
+  { n = 5, title = "Freedom Is a Voice", mbid = "a54bc23b-96e1-4728-b2dc-021f5242e9d8" },
+  { n = 6, title = "Heaven’s Design", mbid = "c93ef541-b751-41f2-9e95-8fa2f224d3d2" },
+  { n = 7, title = "My Better Half", mbid = "29b3feea-9373-4dcc-9a4a-522212cfcc75" },
+  { n = 8, title = "Kids’ Toys", mbid = "d0f04a50-954e-4ffe-abd8-d407ddb9d477" },
+  { n = 9, title = "Mere Words", mbid = "c92b96b4-fe1d-4342-9440-4475cbd09764" },
+]
+
+[[release]]
+mbid = "1ab16c3b-7d1e-3a0d-b653-2c37a6a6421d"
+title = "Paper Music"
+type = "album"
+date = "1995-07-18"
+tracks = [
+  { n = 1, title = "Overture to The Marriage of Figaro, K. 492", mbid = "9797e272-2416-476b-849e-3d68dcd79be4" },
+  { n = 2, title = "Menuet From String Quintet No. 1 in E major, op. 13, no. 5, G. 275", mbid = "9bf5b49c-a2df-45f2-a138-c01a584a3bdf" },
+  { n = 3, title = "Pavane, op. 50", mbid = "30d8ae7c-957c-4461-bf77-48ddcbec3ca6" },
+  { n = 4, title = "Minuetto & Finale From Pulcinella Suite (rev. 1949)", mbid = "ca7a5988-8709-464e-8cdb-a22df97c8148" },
+  { n = 5, title = "Concerto in G minor for 2 Cellos, Strings, and Continuo, RV 531: I. Allegro", mbid = "a61c6ea7-c812-4980-a2de-4393a9ef6f7c" },
+  { n = 6, title = "Concerto in G minor for 2 Cellos, Strings, and Continuo, RV 531: II. Largo", mbid = "5e6c2569-b77a-4a17-9e02-5edcdb0e4c81" },
+  { n = 7, title = "Concerto in G minor for 2 Cellos, Strings, and Continuo, RV 531: III. Allegro", mbid = "3eb8fbce-33ab-4c4a-a050-0732d6575efa" },
+  { n = 8, title = "Scherzo From A Midsummer Night’s Dream, op. 61, no. 1", mbid = "551ffa60-388a-4ebd-8708-3a4eccdf4d40" },
+  { n = 9, title = "First Movement From Concerto for Violin, Strings, and Continuo in A minor, BWV 1041", mbid = "0be0dbb9-e8ed-40b7-99b9-7d8f428af96d" },
+  { n = 10, title = "Eine kleine Nachtmusik, K. 525: I. Allegro", mbid = "805ef0da-d282-4fbc-87d7-4f58121a6a00" },
+  { n = 11, title = "Eine kleine Nachtmusik, K. 525: II. Romance. Andante", mbid = "d80db8e4-a081-4805-bc6a-18d886e22aa7" },
+  { n = 12, title = "Eine kleine Nachtmusik, K. 525: III. Menuetto. Allegretto – Trio", mbid = "5ea3d0ac-f829-4295-9259-51bfc700f6da" },
+  { n = 13, title = "Eine kleine Nachtmusik, K. 525: IV. Rondo. Allegro", mbid = "2016e0d2-71f2-42ae-9691-b4f84a63f66a" },
+  { n = 14, title = "Andante cantabile for Cello and String Orchestra, op. posth.", mbid = "5bc66ab1-a6b5-4600-8960-a5e6811cfa6a" },
+]
+
+[[release]]
+mbid = "136d71d7-d911-3d0d-816e-3701b539df28"
+title = "The Mozart Sessions"
+type = "album"
+date = "1996-10-01"
+tracks = [
+  { n = 1, title = "Concerto for Piano and Orchestra No. 23 in A Major, K.488 (Prelude: I .Allegro)", mbid = "e79a0cd8-c158-41eb-a558-7d5a9d09e8c7" },
+  { n = 2, title = "Concerto for Piano and Orchestra No. 23 in A Major, K.488 (Prelude: II. Adagio)", mbid = "025506fb-84df-4d7b-8d2b-2e366a2db21b" },
+  { n = 3, title = "Concerto for Piano and Orchestra No. 23 in A Major, K.488 (Prelude: III. Allegro assai)", mbid = "2b687f64-0ce5-4961-832f-04296aadb55f" },
+  { n = 4, title = "Concerto for Piano and Orchestra No. 20 in D Minor, K. 466 (Prelude: I. Allegro)", mbid = "156a1fda-e27b-4a99-a44d-f9332fbe887f" },
+  { n = 5, title = "Concerto for Piano and Orchestra No. 20 in D Minor, K. 466 (Prelude: II. Romance)", mbid = "4fa78c9a-ad58-45a0-8244-86e0dd24952d" },
+  { n = 6, title = "Concerto for Piano and Orchestra No. 20 in D Minor, K. 466 (Prelude: III. Rondo [Allegro assai])", mbid = "a315b633-0640-47e0-b27e-83d3594ceaa7" },
+  { n = 7, title = "Song for Amadeus (Improvisation of Sonata No. 2 in F Major, K.280/189e: II. Adagio)", mbid = "b78355fa-4662-48ec-85c7-a5cf0a39efdf" },
+]
+
+[[release]]
+mbid = "e0e69f2d-923b-40ff-b31c-f4c0188aef3c"
+title = "Don't Worry Be Happy!"
+type = "album"
+date = "1997"
+tracks = [
+  { n = 1, title = "Don’t Worry, Be Happy", mbid = "6b74f878-6c0b-4625-a878-cbabd81d0db2" },
+  { n = 2, title = "Turtle Shoes", mbid = "37321137-89e0-4c69-bf7f-15bb2ecbc3fd" },
+  { n = 3, title = "Another Night in Tunisia", mbid = "38bb0704-fce1-4c64-ac16-bd8f2e2db438" },
+  { n = 4, title = "Even for Me (live)", mbid = "f048f53a-311c-481b-8492-7f0b1454771f" },
+  { n = 5, title = "Manana Iguana (live)", mbid = "cf673610-89dc-4ee9-92f3-077db8581ba7" },
+  { n = 6, title = "Drive", mbid = "c32ed4b9-bf28-4830-a6a3-0d20b8fb3c35" },
+  { n = 7, title = "I Hear Music (live)", mbid = "d1dab3a6-3f25-43d4-8cd2-d393f433335c" },
+  { n = 8, title = "Walkin’ (live)", mbid = "820c73c2-cfc5-455c-bcc2-3dc8a738951f" },
+  { n = 9, title = "’Round Midnight (live)", mbid = "e2029c83-cbee-4cb3-a5bb-8587d6bf7219" },
+]
+
+[[release]]
+mbid = "ca244b94-04c0-3bb0-ae7d-184462f1694f"
+title = "Circlesongs"
+type = "album"
+date = "1997-04-01"
+spotify = "7HGK4cHt9g3XPyQO38sSQn"
+tracks = [
+  { n = 1, title = "Circlesong One", mbid = "9dff7e7a-e6b9-4fcb-ab87-bf9f47645eaf" },
+  { n = 2, title = "Circlesong Two", mbid = "611470bf-fc22-4e58-89db-60b9a744f3c4" },
+  { n = 3, title = "Circlesong Three", mbid = "0bc169af-55c3-4377-a080-5929ab1f5333" },
+  { n = 4, title = "Circlesong Four", mbid = "76a8d997-386b-4442-a0e4-ee27f8416c27" },
+  { n = 5, title = "Circlesong Five", mbid = "c0cea655-a2f7-46ca-9077-c57e781ab3f2" },
+  { n = 6, title = "Circlesong Six", mbid = "d22aa5e5-e1da-4198-8bb5-09e47cacf958" },
+  { n = 7, title = "Circlesong Seven", mbid = "e0c9702d-f0e6-45ea-8365-feaeade47e48" },
+  { n = 8, title = "Circlesong Eight", mbid = "1df7f000-9c72-49e3-ace5-183ec99c0eeb" },
+]
+
+[[release]]
+mbid = "da5482c6-a047-3024-a8cb-b00008471cdb"
+title = "Beyond Words"
+type = "album"
+date = "2002-03-12"
+tracks = [
+  { n = 1, title = "Invocation", mbid = "8a6915f5-3f22-45c4-9c40-4d4fefaf09e3" },
+  { n = 2, title = "Kalimba Suite", mbid = "d0ea7627-fa6b-4a5e-9619-af2a7ed54ab4" },
+  { n = 3, title = "A Silken Road", mbid = "37509899-c9b0-497a-a6b7-39fce6f644d8" },
+  { n = 4, title = "Fertile Field", mbid = "743e216f-6c95-4656-98eb-0ec30fcafcd6" },
+  { n = 5, title = "Dervishes", mbid = "3bbd08fe-e0c9-48c4-9c28-b386361a5802" },
+  { n = 6, title = "Ziggurat", mbid = "a9c07b89-8ad3-47bd-80f5-92f43879c885" },
+  { n = 7, title = "Sisters", mbid = "02b18d87-a187-4865-8d3a-216cfb8ff4d3" },
+  { n = 8, title = "Circlings", mbid = "778ad594-0ee6-4cc8-b272-e61406679621" },
+  { n = 9, title = "Chanson", mbid = "8bb786a6-8ba9-4ab9-92f2-a7e771c3715b" },
+  { n = 10, title = "Windows", mbid = "4d378935-5032-4ff3-9aca-b193a650d75c" },
+  { n = 11, title = "Marlowe", mbid = "5e09b0a3-a608-4a66-a3fa-8aa69ace788e" },
+  { n = 12, title = "Mass", mbid = "bf299ef4-d959-4990-948f-949fda75d5a1" },
+  { n = 13, title = "Pat & Joe", mbid = "1ffa2b83-82c2-4aae-926e-1ebc0261fe7c" },
+  { n = 14, title = "Taylor Made", mbid = "42f6cc0b-f695-4102-92a9-9eebb7a7329f" },
+  { n = 15, title = "A Piece, a Chord", mbid = "cc7b839c-c6fd-43b3-952a-60b5b2c75152" },
+  { n = 16, title = "Monks / The Shepherd", mbid = "83df8226-12d9-42f7-b1a7-bb58a71a8909" },
+]
+
+[[release]]
+mbid = "752905aa-6b6b-46e4-81d4-d478164d77ae"
+title = "Live in Barcelona: Palau De La Música Catalana"
+type = "album"
+date = "2009-02-24"
+tracks = [
+  { n = 1, title = "Improvisació 1 (Live)", mbid = "e48322c4-2535-46c7-b0dd-358fc27999f0" },
+  { n = 2, title = "Improvisació 2 (Live)", mbid = "01f36f28-f68f-47ee-8264-a7304128a045" },
+  { n = 3, title = "Improvisació 3 (Live)", mbid = "db40007d-3f1d-428a-93ac-29d81d961a9a" },
+  { n = 4, title = "Smile (Live)", mbid = "50174728-1f2b-417f-9fd2-d0f017c7eb6b" },
+  { n = 5, title = "Ave Maria Sobre un Preludi de Johann Sebastian Bach (Live)", mbid = "130acdeb-781f-4685-8f2d-7c781f97c853" },
+  { n = 6, title = "Drive My Car (Live)", mbid = "776bdc08-8f38-4e5b-96ca-ea1f4ce78f9e" },
+  { n = 7, title = "Blackbird (Live)", mbid = "13daeedf-9dee-4927-845a-c7ae6bc85fcb" },
+  { n = 8, title = "Improvisació 5 (Live)", mbid = "76d22a99-18d8-4eee-b71d-45df9e709be5" },
+  { n = 9, title = "La Filadora (Live)", mbid = "51ab0b89-b8e5-4e75-add5-f4696cd80cc6" },
+  { n = 10, title = "Grace (Live)", mbid = "d31c4232-16f7-4659-8e4c-83f4a2bd5284" },
+  { n = 11, title = "Improvisació 6 (Live)", mbid = "e76f7ee2-9f72-4358-83b4-87b35c7cc105" },
+  { n = 12, title = "Improvisació 7 (Live)", mbid = "eea1ca95-a7c8-4247-9bde-078944b9a91f" },
+  { n = 13, title = "Improvisació 8 (Live)", mbid = "d66e5191-16af-4ff6-b9c2-166a19e05c2d" },
+  { n = 14, title = "Improvisació 9 (Live)", mbid = "627ba651-9c0b-4f7a-8848-4cffbfc1f1db" },
+  { n = 15, title = "Improvisació 10 (Live)", mbid = "62741ad9-6bb6-4773-8cfe-5e081bfbf2f6" },
+  { n = 16, title = "Ària de la Suite No.3 en Re Major, BWV 1068 (Live)", mbid = "fc6a15c9-0c74-4416-87e5-2f4e51f39cbf" },
+]
+
+[[release]]
+mbid = "fab3c3ae-d182-46ff-be72-4bbee36c5721"
+title = "VOCAbuLarieS"
+type = "album"
+date = "2010-03-15"
+spotify = "0rjE1zlJ6rqllWesCjm8Cg"
+tracks = [
+  { n = 1, title = "Baby", mbid = "9bc8ddfb-e2d6-48b3-b272-93e20ec17906" },
+  { n = 2, title = "Say Ladeo", mbid = "6e4f16ee-2f49-480f-888c-906c68f332ea" },
+  { n = 3, title = "Wailers", mbid = "a98a8d28-1b5f-4209-8bc5-4a3d1e76a8e7" },
+  { n = 4, title = "Messages", mbid = "f426f26c-ff55-4caa-8087-5aa8a1b56de4" },
+  { n = 5, title = "The Garden", mbid = "a50015cf-72ac-4fa0-9c4d-dd1d791f4a07" },
+  { n = 6, title = "He Ran to the Train", mbid = "0906824b-f874-4695-a598-353ba537f674" },
+  { n = 7, title = "Brief Eternity", mbid = "bd8359e8-8d72-46b0-8f8f-2b6904df4c63" },
+]
+
+[[release]]
+mbid = "3bcbe8aa-354d-473e-83e8-6e6e0a94a95e"
+title = "Spirityouall"
+type = "album"
+date = "2013-04-16"
+spotify = "4MgCtjrMLC62iaK1FviipK"
+tracks = [
+  { n = 1, title = "Everytime", mbid = "c1a1c103-c9a2-4a70-9d7b-110457f60e50" },
+  { n = 2, title = "Swing Low", mbid = "b1ed98fb-757c-44fd-9f3e-190726032454" },
+  { n = 3, title = "Joshua", mbid = "a7c5a01c-5837-49fb-b55c-f1148b5d76b1" },
+  { n = 4, title = "Fix Me Jesus", mbid = "3cabb89b-56f3-4e32-9490-9a45796b88c2" },
+  { n = 5, title = "Woe", mbid = "a9808f6d-3d37-40c4-88bf-93bcc970d97d" },
+  { n = 6, title = "I Shall Be Released", mbid = "e2e417f4-f900-470a-a154-d3fb8a641554" },
+  { n = 7, title = "Whole World", mbid = "242fbbc7-7cfd-49f0-aebf-bcd00368a35e" },
+  { n = 8, title = "Gracious", mbid = "7dafac0e-4774-4200-ad56-225fd63da96f" },
+  { n = 9, title = "25:15", mbid = "cd4f748e-2ef2-4e6a-aceb-d148f134715a" },
+  { n = 10, title = "Wade", mbid = "5ecd94fb-ec1e-49b2-b3a4-49a95ef701c9" },
+  { n = 11, title = "Glory", mbid = "bdde3fc8-4b60-4786-873d-bb9730114567" },
+  { n = 12, title = "Jesus Makes It Good", mbid = "3eed2252-d86e-464e-8c2d-d87de1fae134" },
+  { n = 13, title = "Rest / Yes, Indeed", mbid = "c14df51a-b971-426c-be99-11c6c16da4c0" },
+]
+
+[[release]]
+mbid = "6d998aa3-7948-459e-895f-1231c0631c77"
+title = "Sing! Day of song"
+type = "single"
+date = "2023-07-07"
+tracks = [
+  { n = 1, title = "Sing! Day of song", mbid = "c471ddb8-13b5-4d70-8a88-59a3d43988dd" },
+]

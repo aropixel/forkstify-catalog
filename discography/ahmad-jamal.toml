@@ -1,0 +1,920 @@
+format = 1
+artists = [
+  "cf816800-4e0e-4d80-9cca-50a725e93787",  # Ahmad Jamal
+  "da1a8ffc-e00d-472b-b5ab-510a8e1c9508",  # Ahmad Jamal’s Three Strings
+]
+
+[[release]]
+mbid = "4d992a8b-bd08-34a0-8716-5b9c483ffa1d"
+title = "Chamber Music of the New Jazz"
+type = "album"
+date = "1955"
+tracks = [
+  { n = 1, title = "New Rhumba", mbid = "f1dc734f-b676-4b2c-9f74-fb2727a6f3d8" },
+  { n = 2, title = "A Foggy Day", mbid = "364c8ff5-07bf-4d44-89ce-ee6bf72d08c8" },
+  { n = 3, title = "All of You", mbid = "ef3be190-92ac-4660-8e4b-2f76a0c541d8" },
+  { n = 4, title = "It Ain't Necessarily So", mbid = "ed70f0e6-fafd-4c57-9eb2-0e0ead799470" },
+  { n = 5, title = "Medley: I Don't Want to Be Kissed (By Anyone but You) / The Alphabet Song", mbid = "ffa99be2-2e68-447a-b4b4-14831d3eaf5a" },
+  { n = 6, title = "I Get a Kick Out of You", mbid = "9f92498e-837a-4ac7-b89d-b725432e139e" },
+  { n = 7, title = "Jeff", mbid = "d06bcbe3-4777-4c0d-b801-f14c8ea0d15d" },
+  { n = 8, title = "Darn That Dream", mbid = "a5a61b3e-a02e-45b9-a58e-652fd54e8ffd" },
+  { n = 9, title = "Spring Is Here", mbid = "ad6cbff9-e9dc-4440-a04a-d6fe04444de8" },
+]
+
+[[release]]
+mbid = "cb4c4449-2976-4d0c-b865-5f4b7b8496dc"
+title = "Ahmad Jamal"
+type = "album"
+date = "1959"
+tracks = [
+  { n = 1, title = "Taboo", mbid = "667fd1c6-86a0-4b61-ad34-cf0a829146b1" },
+  { n = 2, title = "Should I", mbid = "6fba3a10-655d-475c-a117-ea018b7cfb19" },
+  { n = 3, title = "Stompin at the Savoy", mbid = "870f462b-9e58-4baa-b88e-c9dceb55fd41" },
+  { n = 4, title = "The Girl Next Door", mbid = "5409cd24-29c1-41ea-ac7d-67cdd0fcdc18" },
+  { n = 5, title = "I Wish I Knew", mbid = "d423ec38-da31-480c-9b0b-dc2b2b1af7b7" },
+  { n = 6, title = "Cheek to Cheek", mbid = "7ed1ed8a-7b45-45d9-b139-a8c652839b2d" },
+  { n = 7, title = "Autumn in New York", mbid = "65693a29-37e5-4864-8db3-c83179fd6afe" },
+  { n = 8, title = "Secret Love", mbid = "1ee9646c-4804-458f-9420-866a27ba049f" },
+  { n = 9, title = "Squatty Roo", mbid = "127fdbe2-9793-49b0-ae18-5d9ee3a820b5" },
+  { n = 10, title = "That's All", mbid = "3c33309c-204b-4f5a-83ad-6f877bb0bcd9" },
+]
+
+[[release]]
+mbid = "cfff15f3-d28e-3834-9d90-a7bcd6ece0ea"
+title = "Jamal at the Penthouse"
+type = "album"
+date = "1959"
+tracks = [
+  { n = 1, title = "Comme Çi, Comme Ça", mbid = "a461b114-36f2-49fa-970d-709e82d94788" },
+  { n = 2, title = "Ivy", mbid = "31247011-a545-4746-9ce1-6f77e0972a0d" },
+  { n = 3, title = "Never Never Land", mbid = "dd3c7779-e5f6-40bb-ac92-7441d30d9669" },
+  { n = 4, title = "Tangerine", mbid = "13fc267a-ddbc-49fe-8eee-0d143457b653" },
+  { n = 5, title = "Ahmad’s Blues", mbid = "191d6d4c-4bbc-4536-b21f-4d8fe5632365" },
+  { n = 6, title = "Seleritus", mbid = "474b76fe-d46b-4135-b557-5b36ac04bc90" },
+  { n = 7, title = "I Like to Recognize the Tune", mbid = "1598c94d-b623-4f7d-9939-bbab0adcb793" },
+  { n = 8, title = "I’m Alone With You", mbid = "4cabda6a-cdda-47c1-ae21-3c872b57ccc2" },
+  { n = 9, title = "Sophisticated Gentlemen", mbid = "2c7285e0-ca09-42eb-8520-dcd80f156609" },
+]
+
+[[release]]
+mbid = "df6aabf3-f05f-4cb0-bc26-da275eca5c87"
+title = "The Piano Scene of Ahmad Jamal"
+type = "album"
+date = "1959"
+tracks = [
+  { n = 1, title = "Old Devil Moon", mbid = "73822b77-87be-40f5-8583-9256a1a243f7" },
+  { n = 2, title = "Ahmad's Blues", mbid = "76b1fe7b-3c92-48b3-9888-90006aa86655" },
+  { n = 3, title = "Poinciana", mbid = "e05ae076-a8b4-4d4d-b59d-2d0e0dc3a7df" },
+  { n = 4, title = "Billy Boy", mbid = "b92b15dc-d2c3-4a6f-8788-5919900b943d" },
+  { n = 5, title = "Will You Still Be Mine", mbid = "52097ab8-2b1b-44c3-95c7-4e0b35a23ec1" },
+  { n = 6, title = "Pavanne", mbid = "b625e51c-da1b-4b4a-b919-e6b948f9d163" },
+  { n = 7, title = "Crazy He Calls Me", mbid = "cb8cdfc1-1c42-4c14-ad00-83de3a062067" },
+  { n = 8, title = "The Surrey With the Fringe on Top", mbid = "1c43e7b8-ea02-42f1-b1ae-b0dd4521f152" },
+  { n = 9, title = "Aki and Ukthay", mbid = "1dcadc68-3417-4b76-9d67-aa7e35f34add" },
+  { n = 10, title = "Slaughter on 10th Avenue", mbid = "34118e31-e382-400b-a347-d13d58348337" },
+  { n = 11, title = "A Gal in Calico", mbid = "16e7db64-448e-473b-a6c5-4053869ec734" },
+  { n = 12, title = "It's Easy to Remember", mbid = "c9b95fe7-8a04-4e2e-9864-1507c0021058" },
+]
+
+[[release]]
+mbid = "20f36996-60a0-478e-b051-811d45291c8a"
+title = "Happy Moods"
+type = "album"
+date = "1960-01-07"
+spotify = "0wulNVxoVugGBX7bwAAmGj"
+tracks = [
+  { n = 1, title = "Little Old Lady", mbid = "34e2b884-33df-4d84-8c41-39e4a9cf53be" },
+  { n = 2, title = "For All We Know", mbid = "e269c24f-54ce-4c77-8e2c-c0e06f138141" },
+  { n = 3, title = "Pavanne", mbid = "29615552-8d0c-4ad2-9499-0fa73a25c090" },
+  { n = 4, title = "Excerpt From the Blues", mbid = "8f75c549-9647-4238-8248-6fcd2b0cbd61" },
+  { n = 5, title = "You'd Be So Easy to Love", mbid = "f5520b1b-65c8-46e1-b01a-5e8f879c54b1" },
+  { n = 6, title = "Time on My Hands", mbid = "3b58fa02-de7d-40eb-bde7-b90b65b0581a" },
+  { n = 7, title = "Rain Check", mbid = "30cd5578-e1c2-4ed2-83bb-b9a613daf53b" },
+  { n = 8, title = "I'll Never Stop Loving You", mbid = "6f274b2d-aee3-45e5-91f7-f84f1a1e294b" },
+  { n = 9, title = "Speak Low", mbid = "566dfdda-af0e-4be2-b869-c838f619c5cc" },
+  { n = 10, title = "Rhumba No. 2", mbid = "5ebcf1c7-51b3-4a67-b65f-4944d212436c" },
+]
+
+[[release]]
+mbid = "c97ea88a-90a6-46d1-8049-2d41f0562c34"
+title = "All of You"
+type = "album"
+date = "1962"
+tracks = [
+  { n = 1, title = "Time on My Hands", mbid = "888180a5-baa9-4a57-a65c-7798cdd91115" },
+  { n = 2, title = "Angel Eyes", mbid = "69a58683-2202-4058-89de-47cbae4805e6" },
+  { n = 3, title = "You Got to My Head", mbid = "5a0737d3-713f-4a97-b2b0-daac07b5d61c" },
+  { n = 4, title = "Star Eyes", mbid = "72ca799a-f235-46b1-beb3-224c7869fe0b" },
+  { n = 5, title = "All of You", mbid = "6826bffc-453c-4d72-a993-c484c53652a2" },
+  { n = 6, title = "You're Blase", mbid = "6e1d5c7e-24c3-4839-b65c-2d5a4af16f44" },
+  { n = 7, title = "What Is This Thing Called Love", mbid = "a7a231f9-edf1-4f3a-bb54-d8809fe86b3a" },
+]
+
+[[release]]
+mbid = "33b8c707-2343-34f9-9cec-df636813c9b4"
+title = "Macanudo"
+type = "album"
+date = "1962"
+tracks = [
+  { n = 1, title = "Montevideo", mbid = "4a375ffb-cb5a-47ea-9a42-129e9d84edd5" },
+  { n = 2, title = "Bogota", mbid = "77c7a4bd-8329-4feb-bdcd-ca1b31ed2b49" },
+  { n = 3, title = "Sugar Loaf at Twilight", mbid = "60b26737-e510-4bb6-ba83-1897f510183d" },
+  { n = 4, title = "Haitian Market Place", mbid = "f542b1df-4e4b-4852-91ef-ef6aa2bf91f4" },
+  { n = 5, title = "Buenos Aires", mbid = "a7d74d2c-abcb-405c-b72e-ab24d6e0e68f" },
+  { n = 6, title = "Bossa Nova Do Marilla", mbid = "9b351809-60e5-4fd5-b95a-51cc60ad854a" },
+  { n = 7, title = "Carnival in Panama", mbid = "5762b910-7dde-462b-b740-7ab32bfa2b50" },
+  { n = 8, title = "Belo Horizonte", mbid = "a80db9ef-7476-4a23-b592-aea28696168b" },
+]
+
+[[release]]
+mbid = "405297be-967c-4707-a30e-c8bf88a811ce"
+title = "Naked City Theme"
+type = "album"
+date = "1964"
+tracks = [
+  { n = 1, title = "Naked City Theme", mbid = "4bcd0778-db51-4245-be63-7e3b77687235" },
+  { n = 2, title = "Minor Moods", mbid = "548e4209-5641-4a59-a834-0d0e54c169bb" },
+  { n = 3, title = "Haitian Market Place", mbid = "d3782ebf-8047-41ec-a2a0-af75784da4f1" },
+  { n = 4, title = "Beautiful Love", mbid = "381fbdb1-238d-423d-a9cc-e3b50cf6af7e" },
+  { n = 5, title = "One for Miles", mbid = "c68f6f7d-0173-4a0b-a8b0-30b985d91a6b" },
+  { n = 6, title = "Lollipops and Roses", mbid = "7f20dc09-ed72-41fb-9996-50d662f90d0e" },
+]
+
+[[release]]
+mbid = "68fb2899-7619-4cd9-955f-859447e34460"
+title = "Extensions"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "Extensions", mbid = "fce1e4b7-f1a8-4ea7-aa6f-6cdc44ff482c" },
+  { n = 2, title = "Dance to the Lady", mbid = "57268871-0b78-4c47-a36b-ef6023f4f7d7" },
+  { n = 3, title = "This Terrible Planet", mbid = "502b5428-74a3-464b-ad56-06daac2e9625" },
+  { n = 4, title = "Whisper Not", mbid = "dc92588c-d38a-432c-9195-03ccce38e746" },
+]
+
+[[release]]
+mbid = "25481f7f-cdcb-4d10-860c-9e83e7e588c9"
+title = "Rhapsody"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "I Hear a Rhapsody", mbid = "83998863-5659-4ed5-abcd-9ba06dcf9955" },
+  { n = 2, title = "This Could Be the Start of Something", mbid = "5f5f780b-37cf-4827-b345-5b20c5276ce1" },
+  { n = 3, title = "Then I'll Be Tired of You", mbid = "7914929f-5a6f-4e9c-b3c2-f956fc9d1260" },
+  { n = 4, title = "Effendi", mbid = "360a54d9-d214-4493-b0dc-3bbb553cc07b" },
+  { n = 5, title = "Invitation", mbid = "8e6f85e3-e73f-4968-9cf2-2e6ad8b4c53a" },
+  { n = 6, title = "The Shadow of Your Smile (Love Theme From the Sandpiper)", mbid = "bd8f740e-d18c-409d-b4e5-87b4733c0530" },
+  { n = 7, title = "Strange", mbid = "91f0e7ec-3069-4ba6-9012-303dc019cafa" },
+  { n = 8, title = "You Can Be Sure", mbid = "5f9421a3-a45e-4e6b-a6d4-ae4c1325c9de" },
+  { n = 9, title = "Concern", mbid = "0b205aed-6346-44f2-aa50-16c7755a66eb" },
+]
+
+[[release]]
+mbid = "a36e4f98-f3c7-499d-8c25-13e021b6c09d"
+title = "The Roar of the Greasepaint - The Smell of the Crowd"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "Look at That Face", mbid = "4d40ac90-ce85-46bf-a03c-972b12785e95" },
+  { n = 2, title = "Where Would You Be Without Me", mbid = "2df7b519-73bb-4ed9-b937-557eea3c6fda" },
+  { n = 3, title = "It Isn't Enough", mbid = "2cd6ca40-7a27-462f-82e3-ea2a6919219e" },
+  { n = 4, title = "Who Can I Turn To (When Nobody Needs Me)", mbid = "cb55cc75-bd70-4454-beb2-c0c353b163ba" },
+  { n = 5, title = "Sweet Beginning", mbid = "b2573e82-77b9-4732-bef7-e5b2030a1a38" },
+  { n = 6, title = "This Dream", mbid = "2a692f9c-c4eb-4c76-b483-0c47ec56a64e" },
+  { n = 7, title = "Feeling Good", mbid = "2891efbb-784d-4344-870a-d4905197d3e8" },
+  { n = 8, title = "My First Love Song", mbid = "84e3e67c-352e-4a2c-8dc4-da8dc597cd5b" },
+  { n = 9, title = "A Wonderful Day Like Today", mbid = "ac7add31-7e5f-49d3-b0b7-08f5f77be276" },
+  { n = 10, title = "That's What It Is to Be Young", mbid = "4780b75b-fb6f-4eeb-aaeb-238370602e3d" },
+  { n = 11, title = "The Beautiful Land", mbid = "67575f65-2aab-448f-a9b1-2fc15203673b" },
+]
+
+[[release]]
+mbid = "7abd13f6-6112-34d0-a013-902ff3742441"
+title = "Heat Wave"
+type = "album"
+date = "1966"
+tracks = [
+  { n = 1, title = "Heat Wave", mbid = "89105de9-a6bb-49b6-ac5e-750121ca6747" },
+  { n = 2, title = "April in Paris", mbid = "38d33759-4283-42dc-812e-5fda90fb6417" },
+  { n = 3, title = "Allison", mbid = "9784ab38-d42d-4470-ac04-9330040d000d" },
+  { n = 4, title = "Gloria", mbid = "5811e7d0-1d31-4423-b3a7-cdc347904864" },
+  { n = 5, title = "St. Thomas", mbid = "f697948b-8988-44bd-8956-33fd26cf2327" },
+  { n = 6, title = "Misty", mbid = "56483845-a070-42d2-99f2-e26bdf645103" },
+  { n = 7, title = "Maybe September", mbid = "ebfba9c4-62a3-4086-b176-e2220552f9b2" },
+  { n = 8, title = "The Fantastic Vehicle", mbid = "eec1da81-482f-4c9d-b509-f6888eabb336" },
+  { n = 9, title = "The Girl Next Door", mbid = "40ce9e9a-8617-47f9-a347-df83c763c5d5" },
+]
+
+[[release]]
+mbid = "0234d668-5e7a-4806-a5bf-64ab1a051d52"
+title = "Cry Young"
+type = "album"
+date = "1967"
+tracks = [
+  { n = 1, title = "A Beautiful Friendship", mbid = "81e7ee21-7d96-41d2-81de-269b77ec1ca8" },
+  { n = 2, title = "Where Is Love", mbid = "fec6eb1d-e1d5-42ed-95cb-d6cdfcb1b704" },
+  { n = 3, title = "Little Ditty", mbid = "fe93b25c-a0c3-4c32-8615-5182017237f5" },
+  { n = 4, title = "Who Needs Manhattan", mbid = "dd0d6d0a-9786-4f2f-b6fe-2173c4fdf5f9" },
+  { n = 5, title = "Minor Moods", mbid = "423d014c-b176-4973-9635-7dbee421a5a0" },
+  { n = 6, title = "Cry Young", mbid = "f9d6baa7-1be8-42f5-948c-785d364db343" },
+  { n = 7, title = "Nature Boy", mbid = "0ff2ef76-c942-4841-9dab-adb1be637fd2" },
+  { n = 8, title = "There Are Such Things", mbid = "8959ffa8-6126-4edc-9020-e5cb32979a26" },
+  { n = 9, title = "Call Me Irresponsible", mbid = "fe8cff92-dd93-4249-89b5-c1427690e1ab" },
+  { n = 10, title = "Tropical Breeze", mbid = "20605349-6db4-4798-8f20-42280658f99a" },
+  { n = 11, title = "C'est si bon", mbid = "a1bb85fa-0f34-4188-b4b8-f5fd6b4e1554" },
+]
+
+[[release]]
+mbid = "6f44491f-1c66-442a-9d63-b4e1a13e81ff"
+title = "The Bright, the Blue and the Beautiful"
+type = "album"
+date = "1968"
+tracks = [
+  { n = 1, title = "Wild Is the Wind", mbid = "d488d743-30f9-48e6-992c-4f709cb0a3f0" },
+  { n = 2, title = "Ballad for Beverly", mbid = "0e77fc67-0d21-4a86-9211-8faae5ef4a3d" },
+  { n = 3, title = "Of Bass I Love", mbid = "717d4cd1-5388-4173-b6e2-d1aa7e07eaee" },
+  { n = 4, title = "Yesterdays", mbid = "eeabd54d-3359-4df9-a65a-4f3b53a49eed" },
+  { n = 5, title = "I Wish I Knew (How It Would Feel to Be Free)", mbid = "d9acd29b-2752-418c-9a41-39b823285d78" },
+  { n = 6, title = "At Long Last Love", mbid = "ce21f574-23d0-4b5f-b796-efb2174ebc52" },
+  { n = 7, title = "Never Let Me Go", mbid = "98476632-7657-4dbb-bc4a-4c4108c83e42" },
+  { n = 8, title = "Gypsies in the Wind", mbid = "40d0ded7-5392-4cfa-b0da-a6704d050362" },
+  { n = 9, title = "Lover Man", mbid = "03d02cef-52a7-4d25-a0b7-1a03e6c25df7" },
+  { n = 10, title = "By Myself", mbid = "54037ba3-720a-4081-b7d5-bc00baa8e565" },
+]
+
+[[release]]
+mbid = "77a2f4e0-79ac-4fcf-81b4-f39f92a4b59a"
+title = "Tranquility"
+type = "album"
+date = "1968"
+spotify = "5NFYSeaYwuDklLDaUZiTl0"
+tracks = [
+  { n = 1, title = "I Say a Little Prayer", mbid = "6d3a60c0-5eba-4504-9a6b-e3035f460ab4" },
+  { n = 2, title = "The Look of Love", mbid = "c5b593d2-e33e-44b2-bfc6-700df3837784" },
+  { n = 3, title = "When I Look in Your Eyes", mbid = "6eeea2ed-4fbd-4d97-815f-2b61044e0a37" },
+  { n = 4, title = "Illusions Opticas", mbid = "bc9d82bc-b1dd-4f56-ae02-18f6139ba665" },
+  { n = 5, title = "Nothing Ever Changes My Love for You", mbid = "4d0bacd0-7be4-4f40-925a-c3dc8f6270ae" },
+  { n = 6, title = "Emily", mbid = "0f9462e7-0ad2-495e-9776-6891f226bda2" },
+  { n = 7, title = "Tranquility", mbid = "4cc954d6-1e00-4bfd-b0e3-d12d2b5f853b" },
+  { n = 8, title = "Free Again", mbid = "0411dcc2-cfc9-4335-b12b-d699c4553b61" },
+  { n = 9, title = "Manhattan Reflections", mbid = "4908e413-b603-437f-84b7-471f59b4e2f2" },
+]
+
+[[release]]
+mbid = "5a69eac9-431a-4c47-94df-0f03e096fd7c"
+title = "Ahmad Jamal ’73"
+type = "album"
+date = "1973-10"
+tracks = [
+  { n = 1, title = "The World Is a Ghetto", mbid = "18aded77-f894-4471-bc52-81a11f5aeffe" },
+  { n = 2, title = "Children of the Night", mbid = "bab382f2-3467-4439-9e4d-e3495221b408" },
+  { n = 3, title = "Superstition", mbid = "e91b6e66-ba85-4db7-b0db-6c6aff118aef" },
+  { n = 4, title = "Trilby", mbid = "ac47f629-1b84-4159-8fc3-12444dbf2595" },
+  { n = 5, title = "Sustah, Sustah", mbid = "8cbda8a4-db00-4df0-8e20-58d60486f62e" },
+  { n = 6, title = "Soul Girl", mbid = "792c82da-ac54-4e2a-8fe3-6f183a4b9aea" },
+  { n = 7, title = "Peace at Last", mbid = "8793e1dc-d434-48f9-8474-9b2e3357019e" },
+]
+
+[[release]]
+mbid = "e745e6c1-357f-4ec4-91ad-b111bb8fd529"
+title = "Jamal Plays Jamal"
+type = "album"
+date = "1974"
+tracks = [
+  { n = 1, title = "Eclipse", mbid = "2904a009-e92d-41d9-9dc5-90b272b91235" },
+  { n = 2, title = "Pastures", mbid = "f907d31c-93ce-4c82-ba29-8d62f5239007" },
+  { n = 3, title = "Dialogue", mbid = "89481aad-d087-432d-9f7a-d2a4b96c6b49" },
+  { n = 4, title = "Spanish Interlude", mbid = "8dd074a8-d9a8-4177-b8ff-f5ca06518125" },
+  { n = 5, title = "Death & Resurrection", mbid = "5464aa78-cb83-4bc5-b864-3cc9bbd62eaf" },
+  { n = 6, title = "Swahililand", mbid = "3fb8bcc8-179b-4676-89a5-942129ec2ef5" },
+]
+
+[[release]]
+mbid = "c5633240-e0db-30c7-ad3d-354acffb93b8"
+title = "Jamalca"
+type = "album"
+date = "1974-08"
+tracks = [
+  { n = 1, title = "Ghetto Child", mbid = "fd470286-58e5-482f-a9ad-c822cd52bf81" },
+  { n = 2, title = "Misdemeanor", mbid = "ba553d48-7b04-49a6-9828-e5c7ae7e665d" },
+  { n = 3, title = "Along the Nile", mbid = "010a3b3d-93b0-400d-b1e9-8744b5ac9e11" },
+  { n = 4, title = "Trouble Man", mbid = "42901cd7-01bf-4ab9-8e0a-4a09e6aff4d6" },
+  { n = 5, title = "Jamalca", mbid = "1db250db-98ff-4648-92cb-4317b0a632f0" },
+  { n = 6, title = "Don't Misunderstand", mbid = "1d21bdfe-eb87-413c-8bd6-230850e08bb6" },
+  { n = 7, title = "Theme Bahamas", mbid = "fda126d2-6582-4b2e-b5da-3107ff3adb0c" },
+  { n = 8, title = "Children Calling", mbid = "d47cc5b1-c192-4de5-af82-3d156e53c197" },
+  { n = 9, title = "Theme From M*A*S*H (Suicide Is Painless)", mbid = "aa8f840b-3f4c-4f00-858b-f9020f1a1dbb" },
+]
+
+[[release]]
+mbid = "9fd8454d-17f3-3a32-9b71-2845be373095"
+title = "Steppin Out With a Dream"
+type = "album"
+date = "1976"
+tracks = [
+  { n = 1, title = "Handicapper", mbid = "2518abc2-0cb0-47be-a4b8-e5957d0db1b7" },
+  { n = 2, title = "Prelude to a Kiss", mbid = "cede8b36-c0d6-4a98-a16d-0a5ffe6b41a8" },
+  { n = 3, title = "My One and Only Love", mbid = "4d4ae8bd-0d23-4e45-920e-13930ee052b6" },
+  { n = 4, title = "Tucson", mbid = "269bcf58-b53e-4e86-a402-31d8e8bac292" },
+  { n = 5, title = "Crossfire", mbid = "9b2b3645-56c7-4d06-a85d-578fac7121f0" },
+]
+
+[[release]]
+mbid = "61cbcd82-1502-3be2-8925-c1d0fa608a2d"
+title = "One"
+type = "album"
+date = "1978"
+tracks = [
+  { n = 1, title = "One (Ahad)", mbid = "d48995f6-3aed-4d73-abf4-2e57c174f1ed" },
+  { n = 2, title = "Just the Way You Are", mbid = "4df08f34-44fe-4976-a030-498bf65dcfc7" },
+  { n = 3, title = "Jet", mbid = "4ef8deb8-3042-47dd-8f6b-45bcea4dd875" },
+  { n = 4, title = "Black Cow", mbid = "74ace9b9-d99c-4b21-b687-2cb2e22883f5" },
+  { n = 5, title = "Dynamo", mbid = "1ea32b91-d863-4cbc-b853-a04a683ef640" },
+  { n = 6, title = "Sumayah", mbid = "0addba97-f6d8-4333-89a9-80600a1e73df" },
+  { n = 7, title = "Festival", mbid = "a72ad04c-113f-4d31-8811-9767a1e766e7" },
+]
+
+[[release]]
+mbid = "5e75c3b1-a334-3e77-b465-1bd819d8f135"
+title = "Genetic Walk"
+type = "album"
+date = "1980"
+tracks = [
+  { n = 1, title = "Genetic Walk", mbid = "0234a0e9-ff01-4434-94c4-db848cd07fd9" },
+  { n = 2, title = "Spartacus Love Theme", mbid = "32f62ab2-ea15-4ba6-a90d-b06efe4d8135" },
+  { n = 3, title = "Chaser", mbid = "db57f401-e6c7-41d1-8f72-8147dff91070" },
+  { n = 4, title = "La Costa", mbid = "5dc3e208-ae5d-4877-9ccd-08ae3ee9ea5d" },
+  { n = 5, title = "Pablo Sierra", mbid = "b2881d8b-72d8-4fc0-918a-0a81e6dd8b9e" },
+  { n = 6, title = "Bellows", mbid = "903cdf72-c1cd-4e4a-a351-cfa1c9e2ab4d" },
+  { n = 7, title = "Don't Ask My Neighbors", mbid = "34e833b2-ec0e-42e5-93a6-e3d42be835c9" },
+  { n = 8, title = "Time for Love", mbid = "58ea278f-efc6-4800-9408-9c995415a83a" },
+]
+
+[[release]]
+mbid = "252e98e2-ecc4-3b2a-a443-39bdc9ada96c"
+title = "Intervals"
+type = "album"
+date = "1980"
+tracks = [
+  { n = 1, title = "You’re Welcome, Stop On By", mbid = "ce93f0e7-510c-4178-b6f3-76ff0fc42327" },
+  { n = 2, title = "Jordie", mbid = "341138ba-7578-49c9-ba8f-07587fd4f2d2" },
+  { n = 3, title = "So in Love", mbid = "cf93884b-6859-4431-90fd-f47da1b33b4c" },
+  { n = 4, title = "Reggae", mbid = "c04bc5c4-9f87-4fa3-a1b9-53b576ce98e3" },
+  { n = 5, title = "Boatride", mbid = "d3a9b99a-7588-442d-b2a5-0639cd171a36" },
+  { n = 6, title = "Excerpt From “My One and Only Love”", mbid = "fcb78386-6ff9-4115-ba8e-d697852be433" },
+  { n = 7, title = "The Tube", mbid = "092e4ddf-875d-45a2-b067-6decb38869b0" },
+  { n = 8, title = "Bones", mbid = "61c74249-c5d7-46ae-a5e0-0fba4d78fe10" },
+]
+
+[[release]]
+mbid = "5f15e7e2-4fa3-3b51-b9e1-1ac1b85e0e1d"
+title = "Night Song"
+type = "album"
+date = "1980"
+tracks = [
+  { n = 1, title = "When You Wish Upon a Star", mbid = "1a4376a7-3bde-4ee5-b1df-715675077985" },
+  { n = 2, title = "Deja Vu", mbid = "2dcf5f3c-b691-4ddb-a8a0-3672cd381aa7" },
+  { n = 3, title = "Need to Smile", mbid = "eddbfee4-faca-4611-b38c-2ec416db77bf" },
+  { n = 4, title = "Bad Times (Theme From Defiance)", mbid = "5c333b34-99d1-4285-b278-593d7440ea95" },
+  { n = 5, title = "Touch Me in the Morning", mbid = "0ee22349-8f24-4615-a682-b638a5a539c2" },
+  { n = 6, title = "Night Song", mbid = "376bd802-0368-49b1-ba51-a974a726cb88" },
+  { n = 7, title = "Theme From M*A*S*H", mbid = "bdfd849e-2e95-4e16-b0fa-2b80c9572ace" },
+  { n = 8, title = "Something's Missing in My Life", mbid = "16d4d53f-2769-4e06-83af-5a19c86b46ab" },
+]
+
+[[release]]
+mbid = "46cd015a-2c14-42b0-989e-f46237fc2fe6"
+title = "American Classical Music"
+type = "album"
+date = "1982"
+tracks = [
+  { n = 1, title = "Lament for a Dying Boy", mbid = "c288be5b-1ed2-42ef-bd52-e2ef55254ed5" },
+  { n = 2, title = "Somewhere Along the Nile", mbid = "5d395f7b-f03a-4d93-9c93-3c0afa4d0e90" },
+  { n = 3, title = "Close Enough for Love", mbid = "b41f8429-8981-495c-9e56-b6bef5f9b254" },
+  { n = 4, title = "Firefly", mbid = "62e9faf1-7406-4bfe-a4ab-cd3d5b9bc988" },
+  { n = 5, title = "Mellowdrama", mbid = "99152da4-d5c8-4b4e-98ad-6d3f0f804ba0" },
+  { n = 6, title = "Goodbye Mr. Evans", mbid = "23267e6c-c7a4-460b-8dc8-cd3a38f15b00" },
+  { n = 7, title = "Polka Dots and Moonbeams", mbid = "5c357a10-6375-44c0-9f1a-b9461700d246" },
+  { n = 8, title = "Bluesette", mbid = "1a233d7d-fa03-4d87-8ecd-c69d0588136b" },
+]
+
+[[release]]
+mbid = "dd5ffad6-0f54-39f6-a225-dcf9b6f9d15b"
+title = "Digital Works"
+type = "album"
+date = "1985"
+tracks = [
+  { n = 1, title = "Poinciana", mbid = "7a6730e8-c0ee-4a76-a19f-2b013ccf08c9" },
+  { n = 2, title = "But Not for Me", mbid = "a20675bc-72e1-4923-a482-84667de3d1bd" },
+  { n = 3, title = "Midnight Sun", mbid = "fdc092cc-b34c-48af-b252-2163270dfeca" },
+  { n = 4, title = "Footprints", mbid = "8457ba5f-90ed-4277-819f-88b4c3c01bd9" },
+  { n = 5, title = "Once Upon a Time", mbid = "7e8fa9c6-a9ec-4a2a-87e7-80b99536a373" },
+  { n = 6, title = "One", mbid = "4d52f7dd-d8ad-42a5-baea-8758183e4d65" },
+  { n = 7, title = "La Costa", mbid = "a8a59b1a-ad00-486e-9ddb-0e5f88c04e99" },
+  { n = 8, title = "Misty", mbid = "a419f955-4a1b-42bf-ab10-fc6ea7fad2a1" },
+  { n = 9, title = "Theme From M*A*S*H", mbid = "af496a9a-52ae-4a28-9b36-c4c7d4aed047" },
+  { n = 10, title = "Biencavo", mbid = "53fb5fcc-8573-44d1-9109-da0897d6e9de" },
+  { n = 11, title = "Time for Love", mbid = "ca3ccfc5-ce6f-46ac-b143-4d2fdefc761f" },
+  { n = 12, title = "Wave", mbid = "bc2fa92a-f6a8-4fe2-a1eb-40ca0ed6a532" },
+]
+
+[[release]]
+mbid = "8c23e3ec-2154-3a04-8784-f3b297ee7e1c"
+title = "Rossiter Road"
+type = "album"
+date = "1986"
+tracks = [
+  { n = 1, title = "Milan", mbid = "7290d563-1ce3-4dc5-bffa-1d66ef0bcbc4" },
+  { n = 2, title = "If I Find the Way", mbid = "9bc8a54e-e826-4a0d-b97f-9623391c0a9f" },
+  { n = 3, title = "Without You", mbid = "cf1cba87-a9b9-4738-b0f9-b44625acfb49" },
+  { n = 4, title = "Acorn", mbid = "eba3b932-afe9-481d-8ef9-f60d44ea10a2" },
+  { n = 5, title = "Yellow Fellow", mbid = "a485d8a9-9ea9-4281-b800-b27dabf50900" },
+  { n = 6, title = "Autumn Rain", mbid = "47442fae-589c-4111-b871-6dc8eecc2b9a" },
+  { n = 7, title = "Winter Snow", mbid = "9482c64b-4730-4401-81ba-b63ba8d05cf5" },
+  { n = 8, title = "Rossiter Road", mbid = "d6f37028-7513-44bf-8432-b77af9ae1ba9" },
+]
+
+[[release]]
+mbid = "6696cac1-748c-3200-b97d-f1d3f8f597aa"
+title = "Crystal"
+type = "album"
+date = "1987"
+tracks = [
+  { n = 1, title = "Quest for Light", mbid = "3b422134-59dd-4b2e-b88b-86f167c90e95" },
+  { n = 2, title = "Arabesque", mbid = "f01d16f6-9348-4c30-a900-4b079719d5e9" },
+  { n = 3, title = "Avo", mbid = "0a82a419-6fc9-492f-a7c6-8ce4b025ee2b" },
+  { n = 4, title = "Piano Solo", mbid = "6fff433c-0c95-4c62-b998-956178782db3" },
+  { n = 5, title = "For My Daughter", mbid = "8e3d5f1d-a57c-43e7-a54e-6774ef22069e" },
+  { n = 6, title = "Perugia", mbid = "1c3d4d93-96a1-4b68-80b6-4c1c4217f5a3" },
+  { n = 7, title = "The Last Day", mbid = "63452e9a-83d1-427d-97f7-bf1de68c8203" },
+  { n = 8, title = "Crystal", mbid = "896cf449-381d-4e8b-8d46-9246174467ac" },
+  { n = 9, title = "Swahililand", mbid = "6523a088-5430-4e6c-a48b-5232c70b54c4" },
+  { n = 10, title = "The Canteen", mbid = "be0c96c2-0bd2-470d-ae2b-a1c216e96e08" },
+]
+
+[[release]]
+mbid = "8e6329a3-6a31-4656-9e16-430fddd10a77"
+title = "The Sound of Jazz - Ahmad Jamal In Concert"
+type = "album"
+date = "1988"
+tracks = [
+  { n = 1, title = "Waltz For Debby", mbid = "4239c424-1d64-4e09-a2f4-4969161b970e" },
+  { n = 2, title = "Folks Who Live On The Hill", mbid = "75ae611e-8788-40b7-a0f0-4762297e3910" },
+  { n = 3, title = "People", mbid = "f71a2243-f21d-46e4-befb-9926202c9d3e" },
+  { n = 4, title = "Baia", mbid = "532bdc16-f7e9-428d-a024-639fa9e84f1d" },
+  { n = 5, title = "The Good Life", mbid = "43acb10a-aa0d-423b-a5d3-55bbf441906c" },
+  { n = 6, title = "Autumn In New York", mbid = "c58a3c8f-1463-4286-b981-6ea9214a184d" },
+  { n = 7, title = "I've Never Been In Love Before", mbid = "342d42f6-e835-4ec0-bc4d-c83dffbed805" },
+]
+
+[[release]]
+mbid = "af98ebb8-7263-4c6a-88ff-99a0786030fc"
+title = "Live At The Alhambra"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "We Kiss in a Shadow", mbid = "8e4e5cfd-39d7-46bb-be93-13621127258f" },
+  { n = 2, title = "Sweet and Lovely", mbid = "21f9f42b-0990-450f-8ba0-39fbb4df20c7" },
+  { n = 3, title = "The Party's Over", mbid = "8ea1ec35-f2b3-4646-9b79-2186b9e81ee2" },
+  { n = 4, title = "Love for Sale", mbid = "1f09c8b4-ba7d-442d-b436-57d447ebd863" },
+  { n = 5, title = "Snow Fall", mbid = "39da726f-0a85-44e6-a250-d94054f37de6" },
+  { n = 6, title = "Broadway", mbid = "a77f1b0d-a217-4916-9a29-94b9f5d79604" },
+  { n = 7, title = "Willow Weep for Me", mbid = "a0e26569-89d9-41ae-aa8a-6538622b1b05" },
+  { n = 8, title = "Autumn Leaves", mbid = "8bfe5a2f-8f1f-40fb-aa25-4b86756fb805" },
+  { n = 9, title = "Isn't It Romantic", mbid = "4ecf1347-9a69-40cc-81ca-593a4abcc280" },
+  { n = 10, title = "The Breeze and I", mbid = "90a7738f-4941-49f9-b685-b37cd3d2b19b" },
+  { n = 11, title = "Time on My Hands", mbid = "b6629a49-865f-49fe-a325-52d3d217772f" },
+  { n = 12, title = "Angel Eyes", mbid = "bdf7da47-131a-4350-890b-72c42f59b2c8" },
+  { n = 13, title = "All of You", mbid = "14e7fe73-f2bc-484e-969c-c44038e98fdc" },
+  { n = 14, title = "You're Blasé", mbid = "25c3eafa-e300-4ccf-8887-05936b08388f" },
+]
+
+[[release]]
+mbid = "13e16966-4cd4-383b-8669-52d2bd743e74"
+title = "Pittsburgh"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Pittsburgh", mbid = "f0bdad9f-0b40-449d-bcf9-cba6fe88d5e3" },
+  { n = 2, title = "Bellows", mbid = "05eee818-a7e7-4a57-b9af-6f6e34c6c447" },
+  { n = 3, title = "Mellowdrama", mbid = "58c25865-966c-4946-a3db-45d1c5973328" },
+  { n = 4, title = "Foolish Ways", mbid = "8714100e-1eb5-45e7-9e7a-80f3ff06538b" },
+  { n = 5, title = "Divertimento", mbid = "f531d187-7361-4c43-aba0-8378623a79a0" },
+  { n = 6, title = "Cycles", mbid = "993e570f-4351-4fc3-abec-89b3ee2f21ec" },
+  { n = 7, title = "Fly Away", mbid = "aea17dbd-07fc-494f-bbca-64219924aea9" },
+  { n = 8, title = "Apple Avenue", mbid = "d4daf24f-ce2c-40ef-80c1-6d9bb7b5d915" },
+]
+
+[[release]]
+mbid = "be52f7b0-fe19-331e-889c-46be551ca0f3"
+title = "Poinciana"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Old Devil Moon", mbid = "73822b77-87be-40f5-8583-9256a1a243f7" },
+  { n = 2, title = "Ahmad's Blues", mbid = "76b1fe7b-3c92-48b3-9888-90006aa86655" },
+  { n = 3, title = "Poinciana", mbid = "e05ae076-a8b4-4d4d-b59d-2d0e0dc3a7df" },
+  { n = 4, title = "Billy Boy", mbid = "b92b15dc-d2c3-4a6f-8788-5919900b943d" },
+  { n = 5, title = "Will You Still Be Mine", mbid = "52097ab8-2b1b-44c3-95c7-4e0b35a23ec1" },
+  { n = 6, title = "Pavanne", mbid = "b625e51c-da1b-4b4a-b919-e6b948f9d163" },
+  { n = 7, title = "Crazy He Calls Me", mbid = "cb8cdfc1-1c42-4c14-ad00-83de3a062067" },
+  { n = 8, title = "The Surrey With the Fringe on Top", mbid = "1c43e7b8-ea02-42f1-b1ae-b0dd4521f152" },
+  { n = 9, title = "Aki & Ukthay (Brother & Sister)", mbid = "1dcadc68-3417-4b76-9d67-aa7e35f34add" },
+  { n = 10, title = "Slaughter on 10th Avenue", mbid = "34118e31-e382-400b-a347-d13d58348337" },
+  { n = 11, title = "A Gal in Calico", mbid = "6fe950b4-da40-4c42-b69f-e2473ca98061" },
+  { n = 12, title = "It's Easy to Remember", mbid = "c9b95fe7-8a04-4e2e-9864-1507c0021058" },
+]
+
+[[release]]
+mbid = "0df3b1de-2df4-4892-870d-e4c77dd95d1d"
+title = "The CBS Jazz Piano Collection - Ahmad Jamal, Volume 1: \"The Three Strings\""
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "The Surrey With the Fringe on Top", mbid = "97001307-3366-4105-a368-75f5273a9061" },
+  { n = 2, title = "Will You Still Be Mine", mbid = "0962732c-ea8c-4c94-8dc1-a114c132bc0f" },
+  { n = 3, title = "Rica Pulpa", mbid = "c0a23234-562f-4bcd-8d01-e8a1040b1fcb" },
+  { n = 4, title = "Perfidia", mbid = "3d8c0ee2-fe47-4730-a0a6-9a42d85a0563" },
+  { n = 5, title = "Aki and Ukthay (Brother and Sister)", mbid = "1dcadc68-3417-4b76-9d67-aa7e35f34add" },
+  { n = 6, title = "Billy Boy", mbid = "b92b15dc-d2c3-4a6f-8788-5919900b943d" },
+  { n = 7, title = "Ahmad's Blues", mbid = "76b1fe7b-3c92-48b3-9888-90006aa86655" },
+  { n = 8, title = "A Gal in Calico", mbid = "6fe950b4-da40-4c42-b69f-e2473ca98061" },
+  { n = 9, title = "Slaughter on 10th Avenue", mbid = "7f09a31a-b2d9-461a-a11f-24fe158cd013" },
+  { n = 10, title = "Old Devil Moon", mbid = "f919ea52-e3ad-4d0b-881f-961b97a05728" },
+  { n = 11, title = "Black Beauty", mbid = "fc1f03d0-6060-4fae-9046-f55b9571dff1" },
+  { n = 12, title = "Don't Blame Me", mbid = "00f25f45-de30-414b-8169-cedad741e35e" },
+]
+
+[[release]]
+mbid = "1e8c4ca0-abe3-4806-98bc-c5d43c0e33ef"
+title = "The CBS Jazz Piano Collection - Ahmad Jamal, Volume 2: \"The Ahmad Jamal Trio\""
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Autumn Leaves", mbid = "89fd068a-09ac-4e5d-81b4-4f2f40362f6a" },
+  { n = 2, title = "Crazy He Calls Me", mbid = "03f3b90f-fa34-44a9-9317-5003f9c8588e" },
+  { n = 3, title = "They Can't Take That Away", mbid = "0dc3b4fd-273f-4251-832e-f0af0bc80d26" },
+  { n = 4, title = "It's Easy to Remember", mbid = "3af7a7cf-4f97-4e5e-b715-6ea423ca5bfd" },
+  { n = 5, title = "Squeeze Me", mbid = "f4f75d30-c021-460b-acc9-1a70a746ba89" },
+  { n = 6, title = "Something to Remember You By", mbid = "713cadf4-364c-4a52-9e2d-130c9cf12d46" },
+  { n = 7, title = "Poinciana (The Song of the Tree)", mbid = "dbc39ab3-ebdf-4118-a8a2-ad8266b14196" },
+  { n = 8, title = "The Donkey Serenade", mbid = "1ee1b83d-dba7-4242-9594-e2cd6adb471a" },
+  { n = 9, title = "Love for Sale", mbid = "a8b4a767-b851-4eb2-9e6a-de5243610a3b" },
+  { n = 10, title = "Pavanne", mbid = "7809232d-da98-4c88-85ed-765ee12686b2" },
+]
+
+[[release]]
+mbid = "ab18774e-691f-30b3-89c2-3695fa44d639"
+title = "The Essence, Part 1"
+type = "album"
+date = "1995"
+tracks = [
+  { n = 1, title = "Flight", mbid = "8b7a2dae-77ee-4761-ac8c-45ed8876fc81" },
+  { n = 2, title = "Toulouse", mbid = "57bb2481-ea6e-4637-a4e4-a73ce95017f7" },
+  { n = 3, title = "The Essence", mbid = "64c149df-de12-461b-8225-5d561ae2f20d" },
+  { n = 4, title = "Lover Man (Oh, Where Can You Be?)", mbid = "5b94e322-c7ba-4e97-832e-0b3836193a81" },
+  { n = 5, title = "Catalina", mbid = "066b4775-be62-4073-af74-f41fb710d267" },
+  { n = 6, title = "Autumn Leaves", mbid = "f59b4209-a4fa-488e-9cd6-645fb23abbf3" },
+  { n = 7, title = "Street of Dreams", mbid = "3757ad86-da0b-4350-8dfc-7d139e7f6df2" },
+  { n = 8, title = "Bahia", mbid = "d3cb71b2-fe62-4100-ba99-09b84378dc24" },
+]
+
+[[release]]
+mbid = "a4d517d4-f334-3014-95ec-983198b0c923"
+title = "I Remember Duke, Hoagy & Strayhorn"
+type = "album"
+date = "1995-01-24"
+tracks = [
+  { n = 1, title = "My Flower", mbid = "5ccd6400-be48-4dc6-a203-d6764c3425c7" },
+  { n = 2, title = "I Got It Bad (and That Ain't Good)", mbid = "7b6c21eb-958c-41d4-90d8-eee59d78f60e" },
+  { n = 3, title = "In a Sentimental Mood", mbid = "7ec2539e-dc8d-4c77-bf6e-9693ab8f31ed" },
+  { n = 4, title = "Ruby", mbid = "35217eca-39e6-4014-a2ea-cf108ce79cb3" },
+  { n = 5, title = "Don't You Know I Care", mbid = "23931269-3482-4ea4-9785-33d190f6a598" },
+  { n = 6, title = "Prelude to a Kiss", mbid = "a1a3e75a-8d23-4899-982e-8402731a522e" },
+  { n = 7, title = "Do Nothing 'Till You Hear From Me", mbid = "970c38b0-d805-4a70-bbea-7bc3c6c9f245" },
+  { n = 8, title = "Chelsea Bridge", mbid = "ab8c9c2b-945b-4502-9f84-aa3724f0af8b" },
+  { n = 9, title = "I Remember Hoagy", mbid = "c5d4813e-7327-41e2-a550-1c411cdf285d" },
+  { n = 10, title = "Skylark", mbid = "3844c294-205d-41f7-a78b-ab35137892a1" },
+  { n = 11, title = "Never Let Me Go", mbid = "89a583c8-bd8e-4d7e-a2c5-c47d774d67b4" },
+  { n = 12, title = "Goodbye", mbid = "c33cf54a-b5bf-4b32-a1a5-8c03b0ef2757" },
+]
+
+[[release]]
+mbid = "4376b4e6-17e5-3626-bf96-59bb8b4d97d8"
+title = "Big Byrd: The Essence, Part 2"
+type = "album"
+date = "1996"
+tracks = [
+  { n = 1, title = "Lament", mbid = "f03071e0-4d58-48b2-98a1-9be802f46ec5" },
+  { n = 2, title = "There's a Lull in My Life", mbid = "36870a92-867f-4fe2-87ef-3bfbdb8f2d6a" },
+  { n = 3, title = "Manhattan Reflections", mbid = "4db25146-babd-45f2-9964-730b8c1b0faf" },
+  { n = 4, title = "Big Byrd", mbid = "2ba39e32-5e03-4298-8f21-4182d999374e" },
+  { n = 5, title = "Jamie My Boy", mbid = "04e3b142-f86c-4def-a7d6-71e7770f88d3" },
+  { n = 6, title = "I Love You", mbid = "46e2c310-90a8-45f9-8edf-319ab010831f" },
+]
+
+[[release]]
+mbid = "727c1703-1ad1-4493-9b1c-897ee4a351e6"
+title = "Ahmad Jamal With The Assai Quartet"
+type = "album"
+date = "1997"
+tracks = [
+  { n = 1, title = "Temple Court", mbid = "70db15f0-e4f6-4034-b617-454e4a2dfe21" },
+  { n = 2, title = "Comp Time", mbid = "fe60d3ee-a074-4e7a-a325-d57dfd2cf37a" },
+  { n = 3, title = "Feast", mbid = "2f5f8b51-0ada-4f62-bacb-130fa7ede5b3" },
+  { n = 4, title = "Patouche", mbid = "18a05cbd-e948-4202-8f43-62cb0ef20672" },
+  { n = 5, title = "A Short Piece", mbid = "ca539153-a7b6-467f-b501-e2fc8b0c7613" },
+  { n = 6, title = "Pots En Verre - Solo Piano Improvisations No. 1", mbid = "7c8bb08a-79a6-4802-a405-d6bd717859d2" },
+  { n = 7, title = "Pots En Verre - Solo Piano Improvisations No. 2", mbid = "679590ef-f7a3-408a-b2f4-cdf5f08d63db" },
+  { n = 8, title = "Pots En Verre - Solo Piano Improvisations No. 3", mbid = "ed8e37bc-d517-434b-ae84-c48fcb7d7cab" },
+  { n = 9, title = "Pots En Verre - Solo Piano Improvisations No. 4", mbid = "83a3970f-42b3-4ca8-bf6a-48af33864972" },
+  { n = 10, title = "Everybody Knows", mbid = "2de0f365-b7c3-4396-8684-8421756a3839" },
+]
+
+[[release]]
+mbid = "0aa106a8-40f3-3c3c-8f7e-925409316f67"
+title = "Nature: The Essence, Part III"
+type = "album"
+date = "1998-06-30"
+tracks = [
+  { n = 1, title = "If I Find You Again (Quartet)", mbid = "b5013a00-5e3d-4da1-b191-3733df8d4124" },
+  { n = 2, title = "Like Someone in Love", mbid = "23d6bb79-0c7b-4f81-8e81-247058b66d18" },
+  { n = 3, title = "Chaperon", mbid = "ae085a7d-1042-475e-832b-1aeed93baa61" },
+  { n = 4, title = "Devil's in My Den", mbid = "68539865-b707-49f2-bfe2-653ac1028e98" },
+  { n = 5, title = "And We Were Lovers", mbid = "053adbc8-9f7b-4544-ad42-bb36c7211b83" },
+  { n = 6, title = "Fantastic Vehicle (Abridged version)", mbid = "b998f501-b05a-4568-8241-ba6ae2450a54" },
+  { n = 7, title = "The End of a Love Affair (Abridged version)", mbid = "01beddb4-ca30-4e47-93e1-670d6dd45df9" },
+  { n = 8, title = "Cabin in the Sky (Medley)", mbid = "c164b7fb-fedd-4910-b5b0-206bf0e8c94c" },
+  { n = 9, title = "If I Find You Again (Duet)", mbid = "0a07e8cc-47ad-4e5d-b684-569a28300a4c" },
+]
+
+[[release]]
+mbid = "3b06b12c-3c29-4c06-9d45-b31d95c8524b"
+title = "The Ahmad Jamal Trio / Alhambra"
+type = "album"
+date = "1998-08-24"
+tracks = [
+  { n = 1, title = "Perfidia", mbid = "ffd45e84-672d-4ce2-9000-fd0574f623d6" },
+  { n = 2, title = "Love for Sale", mbid = "70ce9ca9-c5e4-4b51-89ac-3b43e60a7a3e" },
+  { n = 3, title = "Rica Pulpa", mbid = "26fcdde1-855c-442a-92c4-8e1d571143b9" },
+  { n = 4, title = "Squeeze Me", mbid = "63137814-58b8-4aec-b86f-96671d65fe28" },
+  { n = 5, title = "Something to Remember You By", mbid = "b202f60f-f08e-4c87-8b5b-583e23c05881" },
+  { n = 6, title = "Black Beauty", mbid = "9399e9e7-fb4e-4e7e-8f25-f1da7ed4a9c7" },
+  { n = 7, title = "The Donkey Serenade", mbid = "ff41aee5-7665-45ee-bf91-2c9c2cc49465" },
+  { n = 8, title = "Don't Blame Me", mbid = "db5192c1-f6e8-46b9-be9e-376a76e27739" },
+  { n = 9, title = "They Can't Take That Away From Me", mbid = "dd32a4ae-d921-44a5-ae43-0e68a7178a21" },
+  { n = 10, title = "We Kiss in a Shadow", mbid = "6fba711b-c1ee-4c38-b5df-1a94711bf4f4" },
+  { n = 11, title = "Sweet and Lovely", mbid = "b39d2cf3-1ecf-4d3c-b170-2e9eeec34079" },
+  { n = 12, title = "The Party's Over", mbid = "b337c690-594e-4eb1-873d-fe6cd465229c" },
+  { n = 13, title = "Love for Sale", mbid = "77a033b3-41ba-4872-b967-3f5ff4fce484" },
+  { n = 14, title = "Snow Fall", mbid = "83b7ea05-4b65-47aa-86fa-7cca6ebb5d28" },
+  { n = 15, title = "Broadway", mbid = "9ae21a8d-279d-405d-9dd5-aa234e57d43d" },
+  { n = 16, title = "Willow Weep for Me", mbid = "89f0968a-6df5-487e-a3ca-44325588a9d9" },
+  { n = 17, title = "Autumn Leaves", mbid = "89fd068a-09ac-4e5d-81b4-4f2f40362f6a" },
+  { n = 18, title = "Isn't It Romantic?", mbid = "790ae8a6-4169-4dca-99d0-311f942db84d" },
+  { n = 19, title = "The Breeze and I", mbid = "d950dd65-9bfc-4902-b48f-afd9fa5b0eda" },
+]
+
+[[release]]
+mbid = "b11030aa-f490-380e-a357-80507c774a53"
+title = "Picture Perfect"
+type = "album"
+date = "2001-02-27"
+tracks = [
+  { n = 1, title = "Building N°1", mbid = "92a8e88f-31c9-4bb7-a4cd-8ccfc7c3a55c" },
+  { n = 2, title = "Le Moment De Vérité - The Proving Ground", mbid = "039b4b68-4f29-4791-8828-155fd8c5a83c" },
+  { n = 3, title = "Le Rituel - The Ritual", mbid = "e647160e-7919-4dfb-b5bd-260043e2c656" },
+  { n = 4, title = "Whisperings", mbid = "afa53ff6-0af9-47d1-9b14-e3ac36a845e4" },
+  { n = 5, title = "It Always Happens", mbid = "221b5c5b-115c-4dde-b8e8-5d2fc32cef8a" },
+  { n = 6, title = "My Latin", mbid = "b8bc6e40-b8b5-47c9-ae0d-32fbc8810623" },
+  { n = 7, title = "Spot One", mbid = "9beed86f-23b7-4a1e-aac3-c3140b41b4f3" },
+  { n = 8, title = "Picture Perfect", mbid = "066c9d7b-1d3d-44ad-907b-c3f20165dee6" },
+  { n = 9, title = "Mystifying", mbid = "b33d2476-41d7-4615-97fd-60a7ba3211a2" },
+  { n = 10, title = "The Blooming Lower", mbid = "2daee233-7a88-4b7f-ada8-e404ae1e989c" },
+  { n = 11, title = "Ultra Violet", mbid = "afeb8a18-6c6f-4776-9610-381c7deecc3a" },
+  { n = 12, title = "It's Only a Flower", mbid = "3add5cf0-c1bc-473a-814d-bf522680c398" },
+]
+
+[[release]]
+mbid = "35fbc467-1372-37b6-b058-8104a443e2fd"
+title = "In Search of... Momentum"
+type = "album"
+date = "2003-04-08"
+tracks = [
+  { n = 1, title = "In Search Of", mbid = "8667eb37-05e2-4e91-946e-b90ba78db821" },
+  { n = 2, title = "Should I", mbid = "d4285cea-2164-45d8-b2c3-3a15885f6370" },
+  { n = 3, title = "Excerpts From I'll Take the 20", mbid = "d2e79922-e79b-4013-906d-61e295737692" },
+  { n = 4, title = "Island Fever", mbid = "48c07c4d-1408-4c32-a6f7-6246eb6092e4" },
+  { n = 5, title = "I've Never Been in Love Before", mbid = "24d7288f-5a09-475b-bb59-49a36cae3bef" },
+  { n = 6, title = "Where Are You", mbid = "a1295aa8-78ab-4234-a8a9-f05c1916d2d8" },
+  { n = 7, title = "Where Are You Now", mbid = "9f6c1ca7-3548-4a72-966d-b498b97716ae" },
+  { n = 8, title = "You Can See", mbid = "ac3d84d6-ae35-4d28-b463-875491f405ce" },
+  { n = 9, title = "Perfidia", mbid = "d23b5d43-4dc9-4ab3-85b2-b3f615e26002" },
+  { n = 10, title = "I'll Always Be With You", mbid = "2227ff9d-be8b-4bc6-bcf8-55b6888ec043" },
+]
+
+[[release]]
+mbid = "c31d6a2e-8ab4-4de6-a1cc-1a0c6a7510ab"
+title = "The Legendary Okeh & Epic Recordings"
+type = "album"
+date = "2005"
+tracks = [
+  { n = 1, title = "The Surrey With the Fringe on Top", mbid = "1c43e7b8-ea02-42f1-b1ae-b0dd4521f152" },
+  { n = 2, title = "Will You Still Be Mine", mbid = "52097ab8-2b1b-44c3-95c7-4e0b35a23ec1" },
+  { n = 3, title = "Ahamd's Blues", mbid = "76b1fe7b-3c92-48b3-9888-90006aa86655" },
+  { n = 4, title = "A Gal in Calico", mbid = "6fe950b4-da40-4c42-b69f-e2473ca98061" },
+  { n = 5, title = "Aki and Ukthay", mbid = "1dcadc68-3417-4b76-9d67-aa7e35f34add" },
+  { n = 6, title = "Billy Boy", mbid = "b92b15dc-d2c3-4a6f-8788-5919900b943d" },
+  { n = 7, title = "Black Beauty", mbid = "fc1f03d0-6060-4fae-9046-f55b9571dff1" },
+  { n = 8, title = "Love for Sale", mbid = "fdf07678-eca6-430f-842a-f5c0e8907a1b" },
+  { n = 9, title = "Something to Remember You By", mbid = "5d78aaee-a90e-4fec-9dff-dcd21f39c987" },
+  { n = 10, title = "Poinciana", mbid = "1adec361-c5e2-41b5-bd8f-fd35a7e1f3c9" },
+  { n = 11, title = "Don't Blame Me", mbid = "445d2179-7da0-4626-9be4-917eb6e503c6" },
+  { n = 12, title = "Autumn Leaves", mbid = "89fd068a-09ac-4e5d-81b4-4f2f40362f6a" },
+  { n = 13, title = "They Can't Take That Away From Me", mbid = "3a4eafe3-7f0c-4642-988c-e7335ad0535f" },
+  { n = 14, title = "Old Devil Moon", mbid = "29c500f2-a50d-4bd8-b961-a113ba646271" },
+  { n = 15, title = "It's Easy to Remember", mbid = "a7094f7a-6c67-4277-bcdb-2ddeccec5b20" },
+  { n = 16, title = "Squeeze Me", mbid = "76007c2b-6f72-4fbe-91cc-eaa3d39851a2" },
+  { n = 17, title = "Crazy He Calls Me", mbid = "cb8cdfc1-1c42-4c14-ad00-83de3a062067" },
+  { n = 18, title = "Pavanne", mbid = "cce2d4aa-5ce5-4052-9152-6cf6ca55d582" },
+  { n = 19, title = "Perfidia", mbid = "c4c1a6b0-789b-436f-b7b5-b67f4e27ad12" },
+  { n = 20, title = "Rica Pulpa", mbid = "12c1373d-c736-425d-8a15-7687048870ef" },
+  { n = 21, title = "The Donkey Serenade", mbid = "633881a8-b623-44b1-83ad-66b9a2c2bed9" },
+]
+
+[[release]]
+mbid = "ce8852d6-232c-3b7f-b94f-0c390b91032d"
+title = "After Fajr"
+type = "album"
+date = "2005-06-07"
+tracks = [
+  { n = 1, title = "I'm Old Fashioned", mbid = "a528a1f3-d9eb-4b1e-94fa-df602a55aa56" },
+  { n = 2, title = "After Fajr", mbid = "bc187db0-b955-45e5-a737-2a1930c0fd83" },
+  { n = 3, title = "Milan", mbid = "16ff9b1f-39ac-4116-83a7-17ae46b76cc5" },
+  { n = 4, title = "Yours Is My Heart Alone", mbid = "34279913-d96f-44e1-8a24-b8805a26021b" },
+  { n = 5, title = "Swahililand", mbid = "2ca771f5-cacb-45d5-afac-67b480bac99b" },
+  { n = 6, title = "My Heart Stood Still", mbid = "387248e0-f45a-4852-baee-c135a1c6b46e" },
+  { n = 7, title = "Time on My Hands", mbid = "5af058cd-4bc2-464a-8293-5823c91ec61b" },
+  { n = 8, title = "Topsy Turvy", mbid = "a508cef4-e65e-4a5f-9426-9c8ec8581b22" },
+  { n = 9, title = "Manhattan Reflections", mbid = "14ef7ab5-0c8a-4fb9-9a08-6324ac75c236" },
+]
+
+[[release]]
+mbid = "359de9a4-b935-3a58-9a13-fe25dbd55613"
+title = "It's Magic"
+type = "album"
+date = "2008-03-31"
+tracks = [
+  { n = 1, title = "Dynamo", mbid = "bc38e0cc-627c-41dc-8c3f-a76dbac6bb2b" },
+  { n = 2, title = "Swahililand", mbid = "ca6b0d0d-47b7-4916-bae1-32f9023f9603" },
+  { n = 3, title = "Back to the Island", mbid = "8d182176-cca3-4c88-beae-22761e20d077" },
+  { n = 4, title = "It's Magic", mbid = "7e37d94f-920f-430d-b2da-b646c6421968" },
+  { n = 5, title = "Wild Is the Wind / Sing", mbid = "d7a673a6-a647-4ced-a8aa-10b12ccc5784" },
+  { n = 6, title = "The Way You Look Tonight", mbid = "2654815e-c73a-4ff0-9054-8ea915dc0daf" },
+  { n = 7, title = "Arabesque", mbid = "038794d6-6407-4e0b-a225-272a1bc29d43" },
+  { n = 8, title = "Papillon", mbid = "ea1dafc8-66a3-45d8-bf04-735ae8ad5b55" },
+  { n = 9, title = "Fitnah", mbid = "a2608423-1c6a-4188-9b9e-c5e871afbe48" },
+]
+
+[[release]]
+mbid = "c3ffd47d-1657-4c86-aa05-22df4e629320"
+title = "A Quiet Time"
+type = "album"
+date = "2009-10-19"
+tracks = [
+  { n = 1, title = "Paris After Dark", mbid = "7e8ad434-6224-4b7f-ad54-8be3789d6575" },
+  { n = 2, title = "The Love Is Lost", mbid = "1d089174-f1b4-4cff-8372-5aa61f116d5e" },
+  { n = 3, title = "Flight to Russia", mbid = "f63468c5-a07e-4dd5-b143-2c5633cd4d0d" },
+  { n = 4, title = "Petry", mbid = "f3083350-54c0-4d21-9a1f-92f6148aeab5" },
+  { n = 5, title = "Hi-Fly", mbid = "f987cd9b-f855-4406-908f-b1c69e8a1466" },
+  { n = 6, title = "My Inspiration", mbid = "c2d21847-b5ca-4835-a512-dbbf3c0abe24" },
+  { n = 7, title = "After JALC (Jazz at Lincoln Center)", mbid = "ddd13011-a0e6-4f62-b6b3-2fa7d63ea328" },
+  { n = 8, title = "A Quiet Time", mbid = "1e835a5c-555e-4e63-ad7e-18bf1cad8750" },
+  { n = 9, title = "Tranquility", mbid = "3d315dd7-17aa-4ccd-a692-609cfb1ede6b" },
+  { n = 10, title = "The Blooming Flower", mbid = "2ffa6214-bfe9-4065-a6a7-86480b6147bf" },
+  { n = 11, title = "I Hear a Rhapsody", mbid = "5f6837c1-ce36-45c8-bf6b-60a1ed3c2b80" },
+]
+
+[[release]]
+mbid = "6ffdbaa3-6937-4ce5-843d-3295afdbecc9"
+title = "Blue Moon"
+type = "album"
+date = "2012-02-06"
+tracks = [
+  { n = 1, title = "Autumn Rain", mbid = "4c0295e5-078f-4628-8d3e-fe3fc2123c66" },
+  { n = 2, title = "Blue Moon", mbid = "296aaebc-a612-4d18-846e-dce114a2d68d" },
+  { n = 3, title = "Gypsy", mbid = "467d209c-dc3e-4ae4-a5a5-80bfe7db2313" },
+  { n = 4, title = "Invitation", mbid = "23feb127-e7e7-4b49-be8c-d1556e5c911b" },
+  { n = 5, title = "I Remember Italy", mbid = "c257bc8f-a039-435b-b3b8-edccfb71cb99" },
+  { n = 6, title = "Laura", mbid = "27b034cf-b695-4843-8ae3-8a9636f7b0bb" },
+  { n = 7, title = "Morning Mist", mbid = "243b6aba-e362-4f53-82c5-3ecd52c0c0f4" },
+  { n = 8, title = "This Is the Life", mbid = "7adbd67a-52b0-48b4-bfdc-8c929cb90240" },
+  { n = 9, title = "Woody'N You", mbid = "aad3ec35-6b9d-42d0-9dd0-03fb136ab6d8" },
+]
+
+[[release]]
+mbid = "3d185255-ed66-41aa-8d60-f8d841fb1032"
+title = "Saturday Morning - La Buissonne Studio Sessions"
+type = "album"
+date = "2013-09-09"
+tracks = [
+  { disc = 1, n = 1, title = "Back to the Future", mbid = "813c4122-1f39-4b38-a77e-f3d3da3bb7b2" },
+  { disc = 1, n = 2, title = "I'll Always Be With You", mbid = "525cb5ac-2e55-464c-b374-0ea6387ee285" },
+  { disc = 1, n = 3, title = "Saturday Morning", mbid = "e77f1b60-2c0c-4b97-8ba0-0eaa2f9abbd8" },
+  { disc = 1, n = 4, title = "Edith's Cake", mbid = "9c2f332f-ca96-46d4-8b57-fc4a4880ec28" },
+  { disc = 1, n = 5, title = "The Line", mbid = "7049f7f7-cf56-4995-a976-41cd7fe98607" },
+  { disc = 1, n = 6, title = "I'm in the Mood for Love", mbid = "62d8e9d2-de7b-4c7c-a3f4-282535440956" },
+  { disc = 2, n = 1, title = "Firefly", mbid = "42e98b3d-65e7-43d8-b682-28e235cf367c" },
+  { disc = 2, n = 2, title = "Silver", mbid = "69d9b63a-f157-40b9-a3c7-95a61dfa5f31" },
+  { disc = 2, n = 3, title = "I Got It Bad and That Ain't Good", mbid = "d4c9fe3c-cd10-45a8-8aee-e9e11c2dcc70" },
+  { disc = 2, n = 4, title = "One", mbid = "4fdaaec7-cbcd-4d70-8d09-2df69faa7306" },
+  { disc = 2, n = 5, title = "Gyroscope", mbid = "e5faff05-a7d9-49de-82bb-84de762b5305" },
+  { disc = 2, n = 6, title = "Arabesque", mbid = "ce07f1bf-6be1-42fa-afac-6cf8d61530ba" },
+  { disc = 2, n = 7, title = "Saturday Morning (reprise)", mbid = "58ae0059-0ce3-4b01-ad2b-223abf51bf2d" },
+]
+
+[[release]]
+mbid = "ac536f59-d0ab-4463-a94b-19cbdae665ff"
+title = "Marseille"
+type = "album"
+date = "2017-06-07"
+tracks = [
+  { n = 1, title = "Marseille (Instrumental)", mbid = "583dd901-89e7-406f-a1d1-a7e9b4d4837f" },
+  { n = 2, title = "Sometimes I Feel Like A Motherless Child", mbid = "3da44bd8-7f06-4708-aa27-6789f90546c6" },
+  { n = 3, title = "Pots en verre", mbid = "e8286415-4c67-452a-ae0b-87fce88702d3" },
+  { n = 4, title = "Marseille", mbid = "f59eda90-4d14-41b0-b91b-867898d0a0d1" },
+  { n = 5, title = "Autumn Leaves", mbid = "917597a4-4909-417d-b252-097e9cc8aacc" },
+  { n = 6, title = "I Came to See You / You Were Not There", mbid = "c30e1449-2243-4093-9b82-e1608cbaedbc" },
+  { n = 7, title = "Baalbeck", mbid = "66ed9ea0-6372-4242-9da9-2bd383c3b315" },
+  { n = 8, title = "Marseille", mbid = "738daca2-2ad6-4401-b13d-4ce92693f592" },
+]
+
+[[release]]
+mbid = "a35d2a4f-c676-4e8d-8b54-628761503e11"
+title = "Ballades"
+type = "album"
+date = "2019"
+tracks = [
+  { n = 1, title = "Marseille", mbid = "a9932650-db22-4d68-9741-79eb1ae4642e" },
+  { n = 2, title = "Because I Love You", mbid = "76b3b605-e20b-4aa3-8d78-e8a229603ca0" },
+  { n = 3, title = "I Should Care", mbid = "b5edba0e-7c4b-48ca-bc2d-2cb21794cda6" },
+  { n = 4, title = "Poinciana", mbid = "363d21fd-ccbd-49f6-ae7b-d3569366e62a" },
+  { n = 5, title = "Land of Dreams", mbid = "adcdc1a4-1cbd-4bb2-86dd-ee53f59139ee" },
+  { n = 6, title = "What's New", mbid = "b2638350-097c-4b40-ac8f-8cd2c17ebb1e" },
+  { n = 7, title = "So Rare", mbid = "15fdf0ec-6e71-453f-8763-d2cf52ac9ffd" },
+  { n = 8, title = "Whisperings", mbid = "7a819f71-34d4-4951-927e-d983e3dd998f" },
+  { n = 9, title = "Spring Is Here / Your Story", mbid = "31d0e31c-b85c-445e-a647-b7b77099de14" },
+  { n = 10, title = "Emily", mbid = "0b61bc9d-bb7e-4a39-a1f9-5ed70129478f" },
+]
+
+[[release]]
+mbid = "02e8bd0f-d6e7-4bd6-8440-3ea0b546d288"
+title = "Live in Paris (1971) - Lost ORTF Recordings"
+type = "album"
+date = "2022-10-14"
+tracks = [
+  { n = 1, title = "Bogota", mbid = "a424c6e7-5705-4ef4-9666-6d55fe88ed10" },
+  { n = 2, title = "Manhattan Reflections", mbid = "67670e32-f0f7-491d-bd5f-8920116a310e" },
+  { n = 3, title = "Effendi", mbid = "23c00161-5441-4ca6-a8c4-ae76934950f8" },
+]
+
+[[release]]
+mbid = "3e56c9ae-f09a-4835-8936-91451e8aa165"
+title = "We Live in a Jazz World vol. 5: Ahmad Jamal"
+type = "album"
+date = "2024-04-16"
+tracks = [
+  { n = 1, title = "But Not for Me", mbid = "6df00172-0057-4949-888c-34638207a218" },
+  { n = 2, title = "Surrey With the Fringe on the Top", mbid = "3a7ee3f6-a6e6-465f-822c-bf3d974d1ff4" },
+  { n = 3, title = "Moonlight in Vermont", mbid = "a4458f0f-6cff-4731-8421-847611ed88d4" },
+  { n = 4, title = "Music, Music, Music", mbid = "71f9cbc2-7117-436f-b525-8510563b298d" },
+  { n = 5, title = "No Greater Love", mbid = "5c7d5ad4-c194-4d37-88fb-e114e420bf72" },
+  { n = 6, title = "Poinciana", mbid = "07eb1709-62d2-4bc9-8d1a-06e7ee9c9df9" },
+  { n = 7, title = "Woody'n You", mbid = "56aeac0d-b4af-4150-ab27-5e8309fc672b" },
+  { n = 8, title = "What's New", mbid = "af42ece3-b74a-4361-b5d9-64b3f95e3731" },
+  { n = 9, title = "Too Late Now", mbid = "e1fd726a-320b-489f-abf5-850cf36e4464" },
+  { n = 10, title = "All the Things You Are", mbid = "19f192f0-2e27-47d7-8b7d-2d8a8206900d" },
+  { n = 11, title = "Cherokee", mbid = "50922061-034a-4afa-b3c6-57284780f6eb" },
+  { n = 12, title = "It Might As Well Be Spring", mbid = "508348a8-4c64-456f-8296-714d0f3885dc" },
+  { n = 13, title = "I'll Remember April", mbid = "f015b18a-7dcd-4db0-8eb6-2894dec751af" },
+  { n = 14, title = "My Funny Valentine", mbid = "a910363a-df17-4fad-8e45-e7b727ca5930" },
+  { n = 15, title = "Gone with the Wind", mbid = "12a8a729-8596-4d2f-acb0-64b94f5e7749" },
+  { n = 16, title = "Billy Boy", mbid = "beb1e34f-f4dd-45eb-b24f-775c4aad530f" },
+  { n = 17, title = "It's You or No One", mbid = "70936602-e6a3-4e72-9ae2-082d2c342c6b" },
+  { n = 18, title = "They Can't Take that Away from Me", mbid = "761d9d5a-ea3b-4c53-a764-449b8a3c9f14" },
+  { n = 19, title = "Poor Butterfly", mbid = "53b0736b-3d25-456b-bdf4-7ae319c01ef8" },
+]
+
+[[release]]
+mbid = "64f91a84-8eee-30af-a89d-daef7afd51ac"
+title = "The Good Life"
+type = "album"
+tracks = [
+  { n = 1, title = "Waltz for Debby", mbid = "249414c5-9d9d-4201-902e-c4ed31c6b579" },
+  { n = 2, title = "Folks Who Live on the Hill", mbid = "ba2662a5-cb41-4420-91af-7ba603b28eef" },
+  { n = 3, title = "People", mbid = "c70cd78a-1101-4e54-a208-f0f14365ccd9" },
+  { n = 4, title = "Baia", mbid = "908fe728-82da-4392-9b75-c7d5d6819a81" },
+  { n = 5, title = "The Good Life", mbid = "d6f22b87-31b5-4596-a414-01e7f7e12262" },
+  { n = 6, title = "Autumn in New York", mbid = "7a01fffa-d537-40b2-a4ba-8210aabb69d2" },
+  { n = 7, title = "I've Never Been in Love Before", mbid = "76d61ba6-bf08-4ac9-a958-291a5b0c03c1" },
+]

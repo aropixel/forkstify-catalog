@@ -1,0 +1,336 @@
+format = 1
+
+[[release]]
+mbid = "bb515a2d-d46f-426e-a0ca-90a47068f575"
+title = "Different Strokes / Sorry Bout Dat"
+type = "single"
+date = "1967-10"
+tracks = [
+  { n = 1, title = "Different Strokes", mbid = "7ccec747-1ff2-4480-9e63-978b78ce946f" },
+  { n = 2, title = "Sorry Bout Dat", mbid = "07fd3df3-d850-46d1-a4fe-c5538a540a9a" },
+]
+
+[[release]]
+mbid = "3c968e13-bd74-3f8a-a359-3d60a05cc9e3"
+title = "Dresses Too Short"
+type = "album"
+date = "1968"
+tracks = [
+  { n = 1, title = "Dresses Too Short", mbid = "8c79f883-9fbb-46c7-a144-e4c930643933" },
+  { n = 2, title = "I Can Take Care of Business", mbid = "49c93e20-50d6-48ee-bb4c-b2287799cb23" },
+  { n = 3, title = "Different Strokes", mbid = "7ccec747-1ff2-4480-9e63-978b78ce946f" },
+  { n = 4, title = "Soul Drippin'", mbid = "21a31b90-66a9-4f48-b0b7-8dbdebf47e03" },
+  { n = 5, title = "Fox Hunting on the Weekend", mbid = "3cb0223f-d846-442d-9636-e9dfe8a94d64" },
+  { n = 6, title = "Ode to Soul Man", mbid = "906c4225-3555-417b-b910-832e5ed72f97" },
+  { n = 7, title = "Come on Sock It to Me", mbid = "01bf0df3-8cb3-4d3e-934c-1e230ff614ed" },
+  { n = 8, title = "I'll Take Those Skinny Legs", mbid = "fb8b7fac-c81f-4f34-bc6c-966d29904657" },
+  { n = 9, title = "Try Me", mbid = "4f3947cb-9140-49a9-a7f7-a46856bdf34c" },
+  { n = 10, title = "Same Kind of Thing", mbid = "630681e9-fe2e-4e78-af4f-1b44c48a8ee6" },
+  { n = 11, title = "I've Got the Real Thing", mbid = "ab46984f-12df-44ef-9bf4-30aa5e690214" },
+  { n = 12, title = "Sorry 'Bout Dat!", mbid = "07fd3df3-d850-46d1-a4fe-c5538a540a9a" },
+]
+
+[[release]]
+mbid = "a414beed-afc3-4280-bca5-a3e0a1a87f9e"
+title = "Is It Because I'm Black / Let Them Hang High"
+type = "single"
+date = "1969-09"
+tracks = [
+  { n = 1, title = "Is It Because I'm Black", mbid = "5d474966-7b2e-48fe-b437-90924aa3f052" },
+  { n = 2, title = "Let Them Hang High", mbid = "81769ad5-67a8-4d4e-9a19-120262ad97e0" },
+]
+
+[[release]]
+mbid = "762a4eda-6759-3712-b6d7-6a91dc6549df"
+title = "Is It Because I’m Black"
+type = "album"
+date = "1970"
+spotify = "076qHSzvu55zhfDwgOGiv5"
+tracks = [
+  { n = 1, title = "Is It Because I’m Black", mbid = "a03695af-e70a-4fba-975c-9e1791fdd690" },
+  { n = 2, title = "Come Together", mbid = "7d7cdd65-af48-43ac-bd77-27d73dd85795" },
+  { n = 3, title = "Together, Forever", mbid = "b3b69cf1-91cc-4b73-945e-0ac036c42e63" },
+  { n = 4, title = "Concrete Reservation", mbid = "8520a5ce-6589-4270-91e5-9a0384108b8d" },
+  { n = 5, title = "Black Balloons", mbid = "7182b2b3-01ca-4bff-b133-ebe1466fa41e" },
+  { n = 6, title = "Walk a Mile in My Shoes", mbid = "3aae20b6-4d42-43b5-846f-2dfdc0aac11b" },
+  { n = 7, title = "I’m Talkin’ Bout Freedom", mbid = "1d55d011-f1e8-46bc-a87d-429df87080ab" },
+  { n = 8, title = "Right On", mbid = "227d0caf-b03c-49bb-b072-79b3e6ce3362" },
+]
+
+[[release]]
+mbid = "97889309-92d6-314a-9601-f4a09568e303"
+title = "Annie Got Hot Pants Power"
+type = "single"
+date = "1971"
+tracks = [
+  { n = 1, title = "Annie Got Hot Pants Power, Part 1", mbid = "9449a5e6-e937-47f8-9098-642f1f3060eb" },
+  { n = 2, title = "Annie Got Hot Pants Power, Part 2", mbid = "7b722509-6e8b-4d9f-baf1-d50b0446c91a" },
+]
+
+[[release]]
+mbid = "f5a9bf5b-1cd9-4b48-9c7a-5203eac2d6dd"
+title = "Get Ready / Same Kind Of Thing"
+type = "single"
+date = "1971"
+tracks = [
+  { n = 1, title = "Get Ready", mbid = "60f97728-ec0d-4ad1-8531-2be518418714" },
+  { n = 2, title = "Same Kind of Thing", mbid = "630681e9-fe2e-4e78-af4f-1b44c48a8ee6" },
+]
+
+[[release]]
+mbid = "b65348ff-f351-335f-a7ab-f606f78103b1"
+title = "Back for a Taste of Your Love"
+type = "album"
+date = "1973"
+spotify = "6Wre5JoWJZoyWB0OTAYNW3"
+tracks = [
+  { n = 1, title = "Back for a Taste of Your Love", mbid = "aa8db5bf-5393-4747-8e01-77f44da88946" },
+  { n = 2, title = "I’m Yours", mbid = "9a4d2362-b38c-4ca0-8810-0c48db57b9ac" },
+  { n = 3, title = "I Let a Good Girl Go", mbid = "0ee19190-2b89-4716-be65-15630eeb44ef" },
+  { n = 4, title = "Anyway the Wind Blows", mbid = "04da244e-dd46-4e63-b0f3-e204f9cb8705" },
+  { n = 5, title = "You Don’t Know Me", mbid = "c8d12a81-b7eb-436b-8186-65df05d3a539" },
+  { n = 6, title = "Feelin’ Frisky", mbid = "e4b3218a-2ffa-4e81-90d0-e38595056e33" },
+  { n = 7, title = "We Did It", mbid = "a32e9399-8677-4e98-bf02-3c2289d0daab" },
+  { n = 8, title = "Wind, Blow Her Back My Way", mbid = "036c1f35-773d-4de2-823b-8f4c94e12e7b" },
+  { n = 9, title = "I Hate I Walked Away", mbid = "1b8adb02-6408-4da5-b00b-af6d45d72c23" },
+  { n = 10, title = "The Love You Left Behind", mbid = "38884c46-5317-45d9-8169-55c70ce1b507" },
+]
+
+[[release]]
+mbid = "76314ded-a5e0-4ce0-ab72-41644849fc6a"
+title = "Back for a Taste of Your Love / Wind, Blow Her Back My Way"
+type = "single"
+date = "1973"
+tracks = [
+  { n = 1, title = "Back for a Taste of Your Love", mbid = "aa8db5bf-5393-4747-8e01-77f44da88946" },
+  { n = 2, title = "Wind, Blow Her Back My Way", mbid = "036c1f35-773d-4de2-823b-8f4c94e12e7b" },
+]
+
+[[release]]
+mbid = "73b25862-575d-3715-b99e-96ef4c687a32"
+title = "Diamond in the Rough"
+type = "album"
+date = "1974"
+tracks = [
+  { n = 1, title = "Let Yourself Go", mbid = "56566a1d-8355-4d11-a1a0-9c0e81da0d09" },
+  { n = 2, title = "Don’t Do It", mbid = "6f2b9003-fede-42d0-bfa5-8d854cd0a359" },
+  { n = 3, title = "I Want to Take You Home", mbid = "6ac8b5bb-594d-4bd9-aaff-7c9401a0a4bd" },
+  { n = 4, title = "Could I Be Falling in Love", mbid = "c331e670-343c-415c-a821-e7d82cc2f72d" },
+  { n = 5, title = "Stuck in Chicago", mbid = "a1113450-657e-443e-914f-86ab906b4500" },
+  { n = 6, title = "Diamond in the Rough", mbid = "937f546e-760b-4ad8-a811-a161fa853f6a" },
+  { n = 7, title = "Keeping Down Confusion", mbid = "0f737e28-3099-4b25-b38d-48ce50cd2335" },
+  { n = 8, title = "Please, Don’t Give Up on Me", mbid = "5c75c4b1-18cf-4cd7-90a4-23c36588af0f" },
+  { n = 9, title = "Music to My Ears", mbid = "bee6b40c-9843-4318-8e62-73cbf4b410cd" },
+  { n = 10, title = "I Hear the Love Chimes", mbid = "d42adb81-5b33-4ca3-a3ae-01537d20e6c4" },
+]
+
+[[release]]
+mbid = "ba2c9842-6c20-47ba-84b6-4e5d47db12a9"
+title = "Take Me to the River / Could I Be Falling in Love"
+type = "single"
+date = "1975"
+tracks = [
+  { n = 1, title = "Take Me to the River", mbid = "cc000c4c-5527-436d-a96c-f73e9d031083" },
+  { n = 2, title = "Could I Be Falling in Love", mbid = "1a9b9aab-a4a7-43a9-84b0-62bdbe6cc2e9" },
+]
+
+[[release]]
+mbid = "8a120a29-b5cc-39d1-b066-632cd5c7f572"
+title = "Total Explosion"
+type = "album"
+date = "1975"
+tracks = [
+  { n = 1, title = "I Only Have Love", mbid = "3124308f-8f67-4988-a184-8cffadc058e5" },
+  { n = 2, title = "Bustin’ Up or Bustin’ Out", mbid = "73760ec6-f04e-4cf6-bf99-8c1547ff7271" },
+  { n = 3, title = "Star Bright Star Lite", mbid = "4b27edfa-d169-489e-be86-6ac6663df038" },
+  { n = 4, title = "Watch What You Do to Me", mbid = "cfe3dcd5-498a-4be0-8287-d7086a0c9f4a" },
+  { n = 5, title = "Steppin’ Out", mbid = "c616f2aa-798b-4cb7-9baf-7e5f752e6758" },
+  { n = 6, title = "Take Me to the River", mbid = "cc000c4c-5527-436d-a96c-f73e9d031083" },
+  { n = 7, title = "It Ain’t Easy", mbid = "9789a940-5565-42e3-858d-8871925ec707" },
+  { n = 8, title = "’Bout to Make Me Leave Home", mbid = "4c3823e8-c489-48b2-9bca-d4a165f78b0b" },
+  { n = 9, title = "That’s Just My Luck", mbid = "2eb1437a-5688-426a-bc0e-ddebea8dbc34" },
+]
+
+[[release]]
+mbid = "a42d952b-ba3d-44a0-8759-e1d58e24caeb"
+title = "Uptown Shakedown"
+type = "album"
+date = "1979"
+tracks = [
+  { n = 1, title = "Mystery Lady", mbid = "791996d4-e9b7-4764-a2c2-b8597a175a84" },
+  { n = 2, title = "Let’s Dance for Love", mbid = "1f2fec56-8f51-4faf-9886-3dc9f2a2c5f6" },
+  { n = 3, title = "Gimme Little Sign", mbid = "959f6b9d-581e-4ea0-a8a6-f2ca08e20930" },
+  { n = 4, title = "You’re the Star of the Show", mbid = "52ee8fce-fd1a-4ba1-822f-e8908804cc38" },
+  { n = 5, title = "Blue Water", mbid = "40916a34-f6da-424c-b7eb-9059fd98b4f6" },
+  { n = 6, title = "Who's Gonna Love You", mbid = "ed7ba6e5-87c0-4e80-a162-1eb688871a59" },
+  { n = 7, title = "Otis Redding Medley: Respect / Wholesale Love / Snatch a Little Piece / I Can't Turn You Loose / Fa-Fa-Fa-Fa-Fa (Sad Song) / Sittin' On (The Dock of the Bay)", mbid = "dd684645-afb4-44b4-b4a6-31ae847f21db" },
+]
+
+[[release]]
+mbid = "db1b826f-1c08-40ee-9d85-637ce1ef7337"
+title = "Ms. Fine Brown Frame"
+type = "album"
+date = "1982"
+tracks = [
+  { n = 1, title = "Ms. Fine Brown Frame", mbid = "c3085746-0854-4625-9a11-73701422bbae" },
+  { n = 2, title = "Keep On Loving Me", mbid = "c80e583e-cf8c-49a0-9876-b735bc81a6f9" },
+  { n = 3, title = "They Can't See Your Good Side", mbid = "10150934-aac2-4368-9106-2ea3dc5baa39" },
+  { n = 4, title = "Groove Me", mbid = "9d40d14c-7f37-4468-bf75-9b425b18cbf8" },
+  { n = 5, title = "Sweet Thing", mbid = "d48a61a2-22e3-4e42-a196-e7b75078e56d" },
+  { n = 6, title = "You Don't Have To Go", mbid = "8c876056-f7fd-44b9-ac2f-f1a5c1b4ec96" },
+  { n = 7, title = "It Ain't Easy", mbid = "4497bc1d-f6fc-4c11-bb7e-7de6bc291dc4" },
+]
+
+[[release]]
+mbid = "3d2909bf-0f6d-4e02-b4ff-c917a1c0da6e"
+title = "Back in the Game"
+type = "album"
+date = "1994-01-01"
+tracks = [
+  { n = 1, title = "Back in the Game", mbid = "a561c03a-d8af-4afd-8d98-5c84bfcf37ab" },
+  { n = 2, title = "I Like Your Style", mbid = "6081b2dc-0334-4de9-a106-69dba562cd84" },
+  { n = 3, title = "I Can’t Stop", mbid = "21affeec-91ca-4d97-969c-99df7e7f5fea" },
+  { n = 4, title = "Please Don’t Give Up on Me", mbid = "3e7d4d89-38ba-4bd4-b1e0-6e2fd02d9889" },
+  { n = 5, title = "Keep on Loving Me", mbid = "f2a74775-714a-45ab-9507-9368d034435e" },
+  { n = 6, title = "Take Me to the River", mbid = "4f123b88-345e-47fa-9572-074538f39947" },
+  { n = 7, title = "Ghetto Woman", mbid = "a529812e-1531-43a7-9c87-8a338e733334" },
+  { n = 8, title = "Watch What You Do to Me", mbid = "f21ec307-8364-44ed-9369-ae5a1a8d685f" },
+  { n = 9, title = "Dipped in the Water", mbid = "a0feb51d-1df6-4370-a3e8-4c4d06b8580d" },
+  { n = 10, title = "Driving Wheel", mbid = "7dfccda3-7eea-41df-8eca-5053adca0478" },
+  { n = 11, title = "Any Way the Wind Blows", mbid = "1b05aa03-a6d5-4605-9a3a-f3a9dfb024f5" },
+  { n = 12, title = "Clean Up Man", mbid = "d8ea2c42-54a6-4da1-a8af-a1dfe04f9e1e" },
+  { n = 13, title = "I Will Rise Again", mbid = "cd95998d-b2b8-4b06-bbb4-d455bb14113e" },
+  { n = 14, title = "All of Your Love", mbid = "e9c8127e-3e58-4edf-9b96-d94086ac2288" },
+]
+
+[[release]]
+mbid = "c28ca4c7-33dc-376f-9a1e-a5f13c856cbb"
+title = "This Time Together by Father and Daughter"
+type = "album"
+date = "1995"
+tracks = [
+  { n = 1, title = "Blues Song", mbid = "cd93b2a5-13de-4ec2-bd52-87902ea3f10e" },
+  { n = 2, title = "Lover Man", mbid = "9f03fa0e-5820-4e8e-8630-0b9c28f93b58" },
+  { n = 3, title = "Sweet Love Hang Over", mbid = "ec81c6db-0e1f-45d8-820d-edfe03945687" },
+  { n = 4, title = "Keep on Loving Me", mbid = "12bb7763-31cc-4238-b7a3-1caa835810dd" },
+  { n = 5, title = "I Need Some Body", mbid = "28a4f85b-b453-4880-8296-8cf6d4be0fab" },
+  { n = 6, title = "They Can’t See Your Good Side", mbid = "0fedc58a-dc55-41db-8c66-89d5f3ca45b1" },
+  { n = 7, title = "A Time for Us", mbid = "03d9fdd0-d0e5-4a85-948b-4f23fba7f4cc" },
+  { n = 8, title = "Sister", mbid = "c9316fb8-27b6-4bad-b397-c4b57731db3c" },
+  { n = 9, title = "Ms. Fine Brown Frame", mbid = "75f18d1c-847f-4872-a15f-04cdf8044d57" },
+  { n = 10, title = "I’m Woman", mbid = "eb7f233b-630a-42a0-80cb-ec6ccb43d8c9" },
+  { n = 11, title = "Trippin", mbid = "2cdd696c-e66e-4cea-aa2d-e22e76fec246" },
+  { n = 12, title = "Different Strokes", mbid = "baa37254-f025-427e-afc0-91eca401df76" },
+  { n = 13, title = "Piece of the Rock", mbid = "7883d74f-8881-48f3-93fd-75259ba4273f" },
+  { n = 14, title = "Here We Go", mbid = "5a17dd0a-6f34-409c-a794-8bd2ad0983b8" },
+  { n = 15, title = "Goodie Goodie Good Times", mbid = "de05e1a0-5625-4012-a368-486af67dba2f" },
+]
+
+[[release]]
+mbid = "0a800ec1-aa58-4632-9240-6adcee065eb9"
+title = "Talkin’ About Chicago"
+type = "album"
+date = "1999-01-01"
+tracks = [
+  { n = 1, title = "Come On With It", mbid = "f3b5aa39-c1c9-4966-a101-84131550dbf8" },
+  { n = 2, title = "Cheryl", mbid = "0a2332f9-2369-47ae-b84b-b7ca10a19f0b" },
+  { n = 3, title = "Sweet Dynamite!", mbid = "b33a4f40-be84-481c-aa99-efc76f9d6c14" },
+  { n = 4, title = "Talkin’ Bout Chicago", mbid = "bfe72798-9770-47c2-95e0-db9e7fc1d479" },
+  { n = 5, title = "Diff’rent Strokes (B.E.T.)", mbid = "963c5681-dfd7-4e27-a5b6-de83588806a5" },
+  { n = 6, title = "I’m Back Into You", mbid = "7e1c2235-02a1-4030-a425-4b9491a67daa" },
+  { n = 7, title = "Different Kind of Man", mbid = "815e9ff0-eb6d-4964-85f0-e0b51a7d6d71" },
+  { n = 8, title = "Surrounded", mbid = "14404217-8a7f-4973-bd12-b5f648d34317" },
+  { n = 9, title = "Caribbean Beach", mbid = "34ebf80a-693d-46cf-8f7a-e4e4a2d937fd" },
+  { n = 10, title = "Get Free - Call Me", mbid = "37e34a29-80ff-402e-8ab5-7932e205d91b" },
+  { n = 11, title = "Trade Secret", mbid = "203f9bd5-26a1-4c88-83c4-56cd634fef49" },
+  { n = 12, title = "Finger Lickin’ Good", mbid = "af467ff6-cc8c-4de0-882f-8849743bb5a0" },
+  { n = 13, title = "All Night Long", mbid = "1f874b60-0739-4ecb-aa45-14188393da87" },
+  { n = 14, title = "Woo‐Wee!", mbid = "e73ea0aa-e624-4dda-ae2f-e06a25e96990" },
+]
+
+[[release]]
+mbid = "6b055721-8202-41fc-a7a9-74f8941dccdd"
+title = "Hands of Time"
+type = "album"
+date = "2000-02-01"
+tracks = [
+  { n = 1, title = "Tell Me in the Morning", mbid = "572acbc7-bfe1-4e0a-8714-a536d534fdd6" },
+  { n = 2, title = "Hands of Time", mbid = "a758192d-554e-4145-95be-9331067d29e9" },
+  { n = 3, title = "Beyond the Finish Line", mbid = "ec587598-83c1-4f79-bb5d-f7e077635a56" },
+  { n = 4, title = "Talk to Me", mbid = "6001fca3-768e-4339-a5da-c6a6c8c49c8f" },
+  { n = 5, title = "Wake Up Cryin’", mbid = "14c40aff-c1bb-4376-ba1a-fe0af726c944" },
+  { n = 6, title = "Superwoman", mbid = "5f1fe287-fc67-417c-8755-97b0fc0a1194" },
+  { n = 7, title = "You’re Number One", mbid = "32ecb0f5-30fa-4a5d-ae09-8f4e019f869b" },
+  { n = 8, title = "Listen to Me Closely", mbid = "573cec17-09a9-4f69-94ec-47e18cb04d85" },
+  { n = 9, title = "Touch of Your Love", mbid = "740aee44-9b7c-44f9-b5a8-38b3111ca5e8" },
+  { n = 10, title = "Funky Situation", mbid = "90c01809-26c1-4acd-96c4-6fc9a5ba8775" },
+  { n = 11, title = "Bonus / Wake Up Cryin’", mbid = "cad2a994-c23d-404f-a62b-f297b7202d1a" },
+]
+
+[[release]]
+mbid = "56697d8a-8b00-4ecd-a11f-cd813cd44da2"
+title = "Two Johnsons Are Better Than One"
+type = "album"
+date = "2001"
+tracks = [
+  { n = 1, title = "Two Johnsons Are Better Than One", mbid = "15031639-80fd-4229-a188-a8a84fe12b17" },
+  { n = 2, title = "Uncomplicated Life", mbid = "f0f8b440-1d0d-465f-9bce-f805064a0ddb" },
+  { n = 3, title = "I Used to Be a Millionaire", mbid = "a4b3a6b1-e2c4-4d0c-b339-52690a24be2b" },
+  { n = 4, title = "Is It Because I’m Black", mbid = "4bb12fe1-9083-4a26-82e3-cfd06593b337" },
+  { n = 5, title = "If I Wuz White", mbid = "57795d1e-4610-4588-8173-2b1a3565a257" },
+  { n = 6, title = "I Feel the Pain", mbid = "c0ea979e-099e-48a8-8a1a-06ccffca7e25" },
+  { n = 7, title = "Oprah", mbid = "47817efd-2cfd-4621-a099-a9b3811ccb34" },
+  { n = 8, title = "Ashes in the Ashtray", mbid = "97e539d3-074d-4414-a107-d4eee13e19bf" },
+  { n = 9, title = "Dangerous", mbid = "2bac64b1-da5e-42f5-bcb6-71a0f9883c29" },
+  { n = 10, title = "Let Her Go", mbid = "4ce5d4dc-2df1-4e8c-8d57-64a8e27a0535" },
+  { n = 11, title = "Living the Life", mbid = "18f68fed-0425-4b27-b8bd-259972882aba" },
+  { n = 12, title = "I Can’t Survive", mbid = "772f1d05-a26a-47ab-96c8-44d0b1f18f8c" },
+  { n = 13, title = "Goodie Goodie Goodtime", mbid = "c619d310-114e-4ff4-9cd4-a15c307d977a" },
+  { n = 14, title = "Bottoms Up", mbid = "6339d92e-2574-4f7e-a11e-e60eeb3fc30d" },
+]
+
+[[release]]
+mbid = "12c47cc6-6a13-41df-90be-0dcc0f99a215"
+title = "Is It Because I'm Black (extended)"
+type = "single"
+date = "2011-07-17"
+tracks = [
+  { n = 1, title = "Is It Because I'm Black (extended)", mbid = "0b054811-5e1c-4c38-a626-dd71cceab782" },
+]
+
+[[release]]
+mbid = "05a9deb7-bf83-4814-b715-2c30b96c8e7c"
+title = "I’m Talking Bout Freedom"
+type = "single"
+date = "2011-07-17"
+tracks = [
+  { n = 1, title = "I’m Talking Bout Freedom", mbid = "b54f41f3-631b-4a64-b79a-48a9110dace9" },
+]
+
+[[release]]
+mbid = "413d0c88-9173-462a-9eff-19eb1518de88"
+title = "Bridge to a Legacy"
+type = "album"
+date = "2012-05-21"
+tracks = [
+  { n = 1, title = "Who’s Still In Love", mbid = "9d8e359b-9fc2-4abe-bb1c-593222e2a02f" },
+  { n = 2, title = "I Been Missin’ U", mbid = "6397323f-3343-4808-a860-f2855c05d4ba" },
+  { n = 3, title = "Half a Love", mbid = "9d5025d1-4fc4-4046-a801-dc578de374ce" },
+  { n = 4, title = "Unconditional Love", mbid = "54433f52-c7ae-47dc-9793-f881254138cc" },
+  { n = 5, title = "Midnight Woman", mbid = "c3c791ed-686c-419f-99b9-c036d4252f70" },
+  { n = 6, title = "Piece of the Rock", mbid = "07cd27ca-0a08-40b6-8ad9-24352f9d039e" },
+  { n = 7, title = "I Don’t Know Why", mbid = "07837c3f-225a-4246-b842-74301da45d14" },
+  { n = 8, title = "Let’s Get It on Again", mbid = "555068f6-2075-484f-b4e9-518d1ccfdb79" },
+  { n = 9, title = "They Can’t See Your Good Side", mbid = "def1a453-6acb-4e5f-9d4b-1388e00448c3" },
+  { n = 10, title = "Sexy Wayz", mbid = "514677ea-2ebe-468b-bc9a-548637e68cc9" },
+]
+
+[[release]]
+mbid = "8726596e-545b-42b6-b38c-28a56a5dd687"
+title = "Different Strokes / Is It Because I'm Black"
+type = "single"
+date = "2021-09-30"
+tracks = [
+  { n = 1, title = "Different Strokes", mbid = "7ccec747-1ff2-4480-9e63-978b78ce946f" },
+  { n = 2, title = "Is It Because I'm Black", mbid = "f7682f05-b7a9-4874-a0e2-38dc223b757b" },
+]

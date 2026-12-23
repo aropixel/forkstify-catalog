@@ -1,0 +1,643 @@
+format = 1
+
+[[release]]
+mbid = "6405a17a-db14-3854-9cf6-9575879f951f"
+title = "Nothing You Can Do / Get It While You Can"
+type = "single"
+date = "1965"
+tracks = [
+  { n = 1, title = "Nothing You Can Do", mbid = "20d9e68f-cb0e-4cfc-9b43-3fb9109d8b72" },
+  { n = 2, title = "Get It While You Can", mbid = "0de78ba1-1ddc-492c-b79e-f12c45f5396f" },
+]
+
+[[release]]
+mbid = "fd6f0317-0ea8-4958-aff6-fbf44af39f33"
+title = "Broadway Walk / Somebody Special"
+type = "single"
+date = "1967"
+tracks = [
+  { n = 1, title = "Broadway Walk", mbid = "0c49fa35-d443-4c08-92c6-f61563e1fdf7" },
+  { n = 2, title = "Somebody Special", mbid = "3cb092d3-e784-4238-a491-372d016b3130" },
+]
+
+[[release]]
+mbid = "329e85a5-7058-3c05-a304-4164f1927821"
+title = "Fly Me to the Moon"
+type = "album"
+date = "1968"
+tracks = [
+  { n = 1, title = "Fly Me to the Moon", mbid = "26baa032-f747-453e-a18f-2a425cc0cf0c" },
+  { n = 2, title = "Baby! You Oughta Think It Over", mbid = "3895a144-2217-4a5c-a8de-3e3ae8cce525" },
+  { n = 3, title = "I’m a Midnight Mover", mbid = "0ed4be77-43d6-48f6-89c6-337964d39e1f" },
+  { n = 4, title = "What Is This?", mbid = "32135fb0-c7b8-42a5-b457-3e797d205c00" },
+  { n = 5, title = "Somebody Special", mbid = "5287aea1-d684-49af-a9df-a7064a270912" },
+  { n = 6, title = "Take Me", mbid = "4dcc0911-d5a8-41ff-a40c-7ea60501549a" },
+  { n = 7, title = "Moonlight in Vermont", mbid = "ad808bb1-eef2-4b99-926a-086b87b92e74" },
+  { n = 8, title = "Love, the Time Is Now", mbid = "9fa3671b-7b16-444a-b4c4-5c6ba6e94273" },
+  { n = 9, title = "I’m in Love", mbid = "c682d832-f37a-4ca0-a4e2-38dfd256eba2" },
+  { n = 10, title = "California Dreamin’", mbid = "3c5d67f5-4be4-4cea-86f3-c81243418397" },
+  { n = 11, title = "No Money in My Pocket", mbid = "6fafb534-8aab-4a46-88fa-8c9ea5e61880" },
+  { n = 12, title = "Lillie Mae", mbid = "0a74facd-aa85-4833-b7b5-37ee679b8082" },
+]
+
+[[release]]
+mbid = "b90aa38d-7dfa-4096-a20b-23cbf861c35b"
+title = "What Is This / What You Gonna Do (When Your Love Is Gone)"
+type = "single"
+date = "1968"
+tracks = [
+  { n = 1, title = "What Is This", mbid = "32135fb0-c7b8-42a5-b457-3e797d205c00" },
+  { n = 2, title = "What You Gonna Do (When Your Love Is Gone)", mbid = "68fc3e44-61d0-4fca-af78-9dea2f9ce71e" },
+]
+
+[[release]]
+mbid = "56ae99ac-186b-4b21-bcd4-0bbd6836142a"
+title = "My Prescription"
+type = "album"
+date = "1970-02"
+tracks = [
+  { n = 1, title = "How I Miss You Baby", mbid = "156a1cb9-0bed-4579-b4b1-10dbea21cb3e" },
+  { n = 2, title = "More Than I Can Stand", mbid = "600d96e0-e8fe-424d-95a7-3afc0a68bf57" },
+  { n = 3, title = "It’s Gonna Rain", mbid = "4549b3fa-7c87-4af9-a999-59e1beddf547" },
+  { n = 4, title = "Everyone’s Gone to the Moon", mbid = "aae6a52c-a239-4e4c-956a-2fbc8cdc64ef" },
+  { n = 5, title = "I Can’t Take It Like a Man", mbid = "3a793e30-0c64-48ce-96ae-4dcabaf276bb" },
+  { n = 6, title = "I Left My Heart in San Francisco", mbid = "2cafe1e7-7a76-43eb-977c-e328d72f96c3" },
+  { n = 7, title = "Arkansas State Prison", mbid = "93bd4d0b-e4d8-48ff-8247-5dd08b7e08b0" },
+  { n = 8, title = "I’m Gonna Forget About You", mbid = "f85cf1b3-b074-4864-8067-4f13ff1621de" },
+  { n = 9, title = "Don’t Look Back", mbid = "2c7f8abd-285e-4176-85da-f21534ddf130" },
+  { n = 10, title = "Tried and Convicted", mbid = "da5ca229-7062-4b05-b63e-56128efcf43c" },
+  { n = 11, title = "Fly Me to the Moon (In Other Words)", mbid = "26baa032-f747-453e-a18f-2a425cc0cf0c" },
+  { n = 12, title = "Thank You", mbid = "397af9f9-1ac9-4e4b-b8ff-d2c8be054dda" },
+]
+
+[[release]]
+mbid = "897a96de-490d-3aaf-bc90-f86ba0c157f6"
+title = "Communication"
+type = "album"
+date = "1971-09-15"
+tracks = [
+  { n = 1, title = "Communication", mbid = "e6422125-ec02-409b-9f1c-3fcfbb829100" },
+  { n = 2, title = "Come L'amore", mbid = "1661c031-b2cc-4eef-bf54-cacdc7a893ad" },
+  { n = 3, title = "Fire and Rain", mbid = "727f53e5-a31a-4719-ab59-8e0463eb739d" },
+  { n = 4, title = "(If You Don't Want My Love) Give It Back", mbid = "b8727583-418b-4238-9b95-4baa0ffbbb2c" },
+  { n = 5, title = "Medley: Monologue / (They long to Be) Close to You", mbid = "01524a75-b700-41ac-b5f8-d45b45b15762" },
+  { n = 6, title = "Everything Is Beautiful", mbid = "833e97bd-8b7d-48b2-bc6a-252b9ae56844" },
+  { n = 7, title = "That's The Way I Feel About Cha", mbid = "f6658fd8-7491-4d3c-9f45-f446699c3e6d" },
+  { n = 8, title = "Yield Not to Temptation", mbid = "86422ce7-40e8-42ca-bc96-30bdcaec321d" },
+]
+
+[[release]]
+mbid = "6f3f3d15-024f-4c7e-9c2f-e0aa0a5e20ed"
+title = "That’s the Way I Feel About Cha / Come L'Amore"
+type = "single"
+date = "1971-11"
+tracks = [
+  { n = 1, title = "That’s the Way I Feel About Cha", mbid = "674637e0-7407-40d6-9340-265b6b9caac4" },
+  { n = 2, title = "Come L'Amore", mbid = "f33de8ca-50b5-428a-a0bc-2db601390b03" },
+]
+
+[[release]]
+mbid = "7358d8b1-b31d-37c4-99fc-3023f18f1d1a"
+title = "Across 110th Street"
+type = "album"
+date = "1972"
+spotify = "22rF4DZs1lAde9CmXZIpdk"
+tracks = [
+  { n = 1, title = "Across 110th Street", mbid = "1a17e18f-613c-4ec8-926e-ff1af10b70e7" },
+  { n = 2, title = "Harlem Clavinette", mbid = "a9d679d9-a96e-4d96-a961-cbb4aee5618f" },
+  { n = 3, title = "If You Don’t Want My Love", mbid = "193b34e3-8585-4e1c-ab67-4583b79fe330" },
+  { n = 4, title = "Hang on in There", mbid = "a156d0e9-205d-4f58-8a86-d949d05d724c" },
+  { n = 5, title = "Quicksand", mbid = "1392cf00-380a-4807-b6d0-85191e5a3689" },
+  { n = 6, title = "Harlem Love Theme", mbid = "fcdf28dc-552e-4ea5-9336-b48f7474cdfb" },
+  { n = 7, title = "Across 110th Street (instrumental)", mbid = "06a6f510-f2eb-46b3-8aa5-90591a889213" },
+  { n = 8, title = "Do It Right", mbid = "b6ca17c2-d234-40e5-8a75-76f82b2129e4" },
+  { n = 9, title = "Hang on in There", mbid = "4de8f025-b129-4e9e-a73a-80528917951d" },
+  { n = 10, title = "If You Don’t Want My Love (instrumental)", mbid = "796970f6-ddbc-4d72-8ae3-155f97c0e013" },
+  { n = 11, title = "Across 110th Street, Part II", mbid = "23c8eb0d-6e32-4a74-b557-57b2a4abbb46" },
+]
+
+[[release]]
+mbid = "7bbdbf59-a10f-37ef-a4ab-7b4ede2a2ff6"
+title = "Understanding"
+type = "album"
+date = "1972"
+tracks = [
+  { n = 1, title = "I Can Understand It", mbid = "9993afaa-daeb-4c93-9684-372df69ccf1c" },
+  { n = 2, title = "Woman's Gotta Have It", mbid = "6f99abd4-3be9-4bf9-822f-df1aef3d7fbe" },
+  { n = 3, title = "And I Love Her", mbid = "4cfef24c-b0f2-4c5f-bfa5-03f3ddf1dfc3" },
+  { n = 4, title = "Got to Get You Back", mbid = "95387a2b-bba3-472c-b381-fd1febd444f6" },
+  { n = 5, title = "Simple Man", mbid = "386ffccd-ae25-4485-a75c-b96c975b9752" },
+  { n = 6, title = "Ruby Dean", mbid = "0bf80a96-1a18-49b7-832e-de5fb34fd63d" },
+  { n = 7, title = "Thing Called Love", mbid = "c1aa081a-2e47-40fc-9aeb-9befc2870ac9" },
+  { n = 8, title = "Sweet Caroline", mbid = "ada1e8fc-61b8-4273-8426-dfe46cec283f" },
+  { n = 9, title = "Harry Hippie", mbid = "71b26d7e-16bc-4868-9b67-8faeb8d7c0f4" },
+]
+
+[[release]]
+mbid = "202acacc-d0f4-45c0-9ee8-b2d3e0084bff"
+title = "Across 110th Street"
+type = "single"
+date = "1973"
+tracks = [
+  { n = 1, title = "Across 110th Street", mbid = "1a17e18f-613c-4ec8-926e-ff1af10b70e7" },
+  { n = 2, title = "Hang on in There", mbid = "4de8f025-b129-4e9e-a73a-80528917951d" },
+]
+
+[[release]]
+mbid = "f99c23e3-cf8e-3dc3-b940-daa80aa061d7"
+title = "Facts of Life"
+type = "album"
+date = "1973"
+tracks = [
+  { n = 1, title = "Nobody Wants You When You’re Down and Out", mbid = "08801c53-cc81-4cca-9005-24067a8dc731" },
+  { n = 2, title = "I’m Through Trying to Prove My Love to You", mbid = "5b86a8a2-0e0b-46e9-91e5-5406ddfac4d9" },
+  { n = 3, title = "If You Can’t Give Her Love, Give Her Up", mbid = "f2083f5c-3e50-4f6c-93c9-b0e93f8c8504" },
+  { n = 4, title = "That’s Heaven to Me", mbid = "26385a46-cc76-46d0-9a7f-76154f38b67d" },
+  { n = 5, title = "Holdin’ on to My Baby’s Love / Nobody", mbid = "aa80716a-8fbc-4845-9618-b1bda20a9a54" },
+  { n = 6, title = "Fact of Life / He’ll Be There When the Sun Goes Down", mbid = "50128979-28a6-471d-8780-bf5e9f61f95d" },
+  { n = 7, title = "Can’t Stop a Man in Love", mbid = "09e7cabe-3db7-4e7b-9034-06a4dcff33b7" },
+  { n = 8, title = "The Look of Love", mbid = "8b4ab86f-be43-491e-88f0-3eb808f2887a" },
+  { n = 9, title = "Natural Man", mbid = "bd1c42b1-97be-4d14-b0da-c7cc752647e7" },
+  { n = 10, title = "All Along the Watchtower", mbid = "53247391-207a-47a2-b966-5f66a6027fe0" },
+]
+
+[[release]]
+mbid = "4e19f2b7-eb8b-3686-8812-5b402269ef57"
+title = "Lookin’ for a Love Again"
+type = "album"
+date = "1974"
+tracks = [
+  { n = 1, title = "Lookin' for a Love", mbid = "3940bd24-c25f-4a20-a64e-a01c02e585d7" },
+  { n = 2, title = "I Don't Wanna Be Hurt by Ya Love Again", mbid = "9d0688fa-9e1d-46c7-84ab-28e2aacbc287" },
+  { n = 3, title = "Doing It My Way", mbid = "ae71dec8-2a30-492f-baa7-b90107aabf6e" },
+  { n = 4, title = "Let It Hang Out", mbid = "ee158b58-e3d9-4bce-9ac2-4c6b43811cf7" },
+  { n = 5, title = "Point of No Return", mbid = "cef9e76f-9ec4-423e-8575-6874d5ea7e94" },
+  { n = 6, title = "You're Welcome, Stop on By", mbid = "0aba7944-a622-41af-96e5-0026a00c5c30" },
+  { n = 7, title = "You're Messing Up a Good Thing", mbid = "30e33416-b806-414c-9dea-0c444bad377c" },
+  { n = 8, title = "Don't Let Me Down", mbid = "8662cffc-6c50-448b-a24b-b0ce9d620b4f" },
+  { n = 9, title = "Copper Kettle", mbid = "15bf1244-a335-4541-b59a-3b5814c156cb" },
+  { n = 10, title = "There's One Thing That Beats Failing", mbid = "5b19e0ab-2b5e-48ff-bae7-534fe1437ef3" },
+]
+
+[[release]]
+mbid = "160efe76-090b-4dc4-b92f-19460eecd048"
+title = "I Don’t Know What the World Is Coming To"
+type = "album"
+date = "1975"
+tracks = [
+  { n = 1, title = "Interlude #1 / I Don’t Know", mbid = "91be69c7-33b9-4784-910d-11d31087dce3" },
+  { n = 2, title = "Superstar", mbid = "64f0d451-e444-4e28-946e-e0460ccdf0b7" },
+  { n = 3, title = "(If You Want My Love) Put Something Down on It", mbid = "f216ede1-6a0a-4f44-8073-955eade84811" },
+  { n = 4, title = "Get It", mbid = "ed8946b6-2b0a-474a-92dc-8623004f49f8" },
+  { n = 5, title = "What’s Your World", mbid = "96f944aa-cf0e-467c-bd2b-98bfee9c9cbd" },
+  { n = 6, title = "Check It Out", mbid = "8802aa5b-7630-4ad3-8688-f18c1840f9ac" },
+  { n = 7, title = "Interlude #2", mbid = "ab5cbe20-a232-4e6d-b172-bff0169a85f2" },
+  { n = 8, title = "Jealous Love", mbid = "c36944e3-16c5-42ea-a96e-d53e39591329" },
+  { n = 9, title = "It’s All Over Now", mbid = "aab2867c-3302-46b9-951a-fae0305540b5" },
+  { n = 10, title = "Yes, Jesus Loves Me", mbid = "009b75bd-478f-484b-a5c8-7349c040af00" },
+]
+
+[[release]]
+mbid = "bb1e58e6-a109-300c-9445-784abe477ab6"
+title = "Safety Zone"
+type = "album"
+date = "1975-10-27"
+tracks = [
+  { n = 1, title = "Everything’s Gonna Be Alright", mbid = "9bf2f12a-b323-4861-b7f9-6a7621eafc0c" },
+  { n = 2, title = "I Wish It Would Rain", mbid = "43dcf683-b996-4d43-b5c5-f6c31a6198db" },
+  { n = 3, title = "Trust Me", mbid = "27f23f54-8928-408a-8453-5b2ecc49e65b" },
+  { n = 4, title = "Where There’s a Will, There’s a Way", mbid = "36d8b4b1-4041-4175-8e71-d671e2ef2156" },
+  { n = 5, title = "Love Ain’t Something You Get for Free", mbid = "cb646f3c-6359-45a1-b28d-14a166920f76" },
+  { n = 6, title = "Something You Got", mbid = "a14b5acc-096c-4407-8c1e-79104ea72ae1" },
+  { n = 7, title = "Daylight", mbid = "e4f35b3d-9c19-44aa-8c35-b98ed082eba2" },
+  { n = 8, title = "I Feel a Groove Comin’ On", mbid = "014237da-243a-4913-a7d0-568f1e4cb580" },
+]
+
+[[release]]
+mbid = "42663748-208a-4646-92ca-b634423a41c6"
+title = "BW Goes C&W"
+type = "album"
+date = "1976"
+spotify = "19y16Sf0U5Hx3KLjHQPE4H"
+tracks = [
+  { n = 1, title = "Don’t Make This the Last Date for You and Me", mbid = "053336f8-bee9-499e-9013-5a611b59d3c0" },
+  { n = 2, title = "Behind Closed Doors", mbid = "beaf3d4c-09ba-45eb-b739-79c2c37a3f32" },
+  { n = 3, title = "Bouquet of Roses", mbid = "0b5a59e6-a74a-462d-871a-13581f824860" },
+  { n = 4, title = "Tired of Living In the Country", mbid = "0fc8d66e-d79b-479b-a190-5852892e93e0" },
+  { n = 5, title = "Tarnished Rings", mbid = "c509e17b-7805-42ac-898d-54ed7cf7a848" },
+  { n = 6, title = "Big Bayou", mbid = "b2e2ecd8-b52a-42a8-9ac6-e2322b226264" },
+  { n = 7, title = "Song of the Mockingbird", mbid = "971797b1-2952-4909-a3b8-1154ba8340b5" },
+  { n = 8, title = "I’d Be Ahead If I Could Quit While I’m Behind", mbid = "dd7e5063-1723-4a3c-8a9a-f4885c908eda" },
+  { n = 9, title = "You", mbid = "a8cb9f97-90ce-4ed6-b032-6451cc6b3dc0" },
+  { n = 10, title = "I Take It On Home", mbid = "7178e757-e18d-4c61-8a07-00d6af454993" },
+]
+
+[[release]]
+mbid = "c75ab183-85b5-36f3-a3b8-0706d947f4b9"
+title = "Home Is Where Heart Is"
+type = "album"
+date = "1976"
+tracks = [
+  { n = 1, title = "Home Is Where the Heart Is", mbid = "f4ee3ca3-60e9-4029-8241-83038d01ea11" },
+  { n = 2, title = "A Little Bit Salty", mbid = "fba69611-7cf4-443e-8e63-7019a5f3d553" },
+  { n = 3, title = "Standing in the Safety Zone", mbid = "4908177c-8d8c-4220-aa1c-4053d4fedf2d" },
+  { n = 4, title = "One More Chance on Love", mbid = "7ed32737-844b-4de0-9c06-45efd484e469" },
+  { n = 5, title = "How Long (Has This Been Goin' On)", mbid = "7586a58d-4f8b-4ad2-ba14-ea0d1f280a13" },
+  { n = 6, title = "I Could Never Be Satisfied", mbid = "82782f57-c7bf-482e-944d-ceee4014a6c8" },
+  { n = 7, title = "Something for My Head", mbid = "58252337-da9f-40a0-bf19-9094cb3d0e4d" },
+  { n = 8, title = "A Change Is Gonna Come", mbid = "bd15a871-d963-4b69-a922-93de7f4e9a2d" },
+  { n = 9, title = "We've Only Just Begun", mbid = "89d4c599-3967-4a6f-87f5-d0e068e89a7e" },
+]
+
+[[release]]
+mbid = "94a30ab1-dfa0-4009-ad6b-4d7948f73189"
+title = "Pieces"
+type = "album"
+date = "1978"
+tracks = [
+  { n = 1, title = "It's Party Time", mbid = "23df742c-d896-44b1-ae80-5d49a6ca49d5" },
+  { n = 2, title = "Trust Your Heart", mbid = "344f8812-34d1-40ef-9010-6eaddcd458db" },
+  { n = 3, title = "Stop Before We Start", mbid = "d4fb8ee8-2df1-4b1f-9147-326c04153403" },
+  { n = 4, title = "When Love Begins Friendship Ends", mbid = "b8cbeeee-1f01-4e70-b248-8fe146bbac44" },
+  { n = 5, title = "Wind It Up", mbid = "ea33d16b-a170-44f6-b97b-636d59f65824" },
+  { n = 6, title = "Is This the Thanks I Get", mbid = "74433724-4e7b-43a3-8cdd-15cc3f60eac7" },
+  { n = 7, title = "Caught Up in the Middle", mbid = "2a9fd0de-cedf-4577-8b01-1ca05f0cc79b" },
+  { n = 8, title = "Never Let Nothing Get the Best of You", mbid = "581d538e-8204-4ca9-b2a2-9ffb6008c426" },
+]
+
+[[release]]
+mbid = "64904e2d-6984-4bcf-8753-be29c7448762"
+title = "Roads of Life"
+type = "album"
+date = "1979-03-19"
+tracks = [
+  { n = 1, title = "The Roads of Life", mbid = "0a11cf96-ddc0-42c6-9de7-43fc5f7e948a" },
+  { n = 2, title = "How Could You Break My Heart", mbid = "4d77fae6-eb20-42df-a73b-a6450bb978c2" },
+  { n = 3, title = "Honey Dripper Boogie", mbid = "8159a75a-e249-4c7f-865d-8258c8dbf29f" },
+  { n = 4, title = "The Roots in Me", mbid = "57e27c27-ef44-4e2b-ab4c-6cff3a33c73f" },
+  { n = 5, title = "What Are You Doin'", mbid = "bcd4adb3-70fe-4b52-9d09-05a8b8576bb0" },
+  { n = 6, title = "Give It Up", mbid = "1fcc0123-87cf-4fa4-9d9e-0da1b731de6c" },
+  { n = 7, title = "Mr. DJ Don't Stop the Music", mbid = "bfb0ac8c-8416-4d6a-81ed-f404a79316fd" },
+  { n = 8, title = "I Honestly Love You", mbid = "6e2b715a-40d5-4f3a-8ce3-c5aa84f73f67" },
+]
+
+[[release]]
+mbid = "3921b79d-b1f3-3651-9a3b-6795940b168d"
+title = "The Poet"
+type = "album"
+date = "1981"
+tracks = [
+  { n = 1, title = "So Many Sides of You", mbid = "114bed29-a708-4182-8521-29c4f874faf2" },
+  { n = 2, title = "Lay Your Lovin' On Me", mbid = "3e4c3261-c248-4a5a-934d-c224184548bb" },
+  { n = 3, title = "Secrets", mbid = "74846263-4dc0-4035-a742-33a4f4c6dcda" },
+  { n = 4, title = "Just My Imagination", mbid = "5f77f9cc-ab0a-4308-825b-408622afbb06" },
+  { n = 5, title = "Stand Up", mbid = "6e3ca3a6-d62b-484e-9030-8d7194e07da9" },
+  { n = 6, title = "Games", mbid = "6f484650-7a56-400e-9e8e-7441aa090836" },
+  { n = 7, title = "If You Think You're Lonely Now", mbid = "b6e37861-2c06-4da1-bf20-b98e83b16c00" },
+  { n = 8, title = "Where Do We Go From Here", mbid = "34d0d5df-4de9-489d-adc2-0baf59b434f7" },
+]
+
+[[release]]
+mbid = "fd6a7c36-bb90-4b34-86e2-53fed8b8de70"
+title = "It Takes a Lot of Strength to Say Goodbye"
+type = "single"
+date = "1984"
+tracks = [
+  { n = 1, title = "It Takes a Lot of Strength to Say Goodbye", mbid = "0ce0dc3a-508b-4c79-a849-040dc6df719a" },
+  { n = 2, title = "Who's Foolin' Who", mbid = "fc08461e-442d-454d-b31c-82fcdf901bea" },
+]
+
+[[release]]
+mbid = "e4b4c59d-00c3-3011-8596-72e316cfe83a"
+title = "The Poet II"
+type = "album"
+date = "1984"
+spotify = "5g5SJPfSBcC0Y7fzi44sCH"
+tracks = [
+  { n = 1, title = "Love Has Finally Come at Last", mbid = "60b5a2ff-0634-4250-9099-d00d0cf9b13b" },
+  { n = 2, title = "It Takes a Lot of Strength to Say Goodbye", mbid = "5eae3770-be00-433a-8bcd-6f0fc15638cd" },
+  { n = 3, title = "Through the Eyes of a Child", mbid = "c0117c15-273e-47ba-b2b8-2e24713c6e96" },
+  { n = 4, title = "Surprise, Surprise", mbid = "5c5f66e2-3978-46f1-818e-67fbdc9bacaf" },
+  { n = 5, title = "Tryin' to Get Over You", mbid = "481f6c63-1887-474f-847b-48978ae4dd8e" },
+  { n = 6, title = "Tell Me Why", mbid = "d3f0e75a-28e6-4549-8e54-779d980a39eb" },
+  { n = 7, title = "Who's Foolin' Who", mbid = "fc08461e-442d-454d-b31c-82fcdf901bea" },
+  { n = 8, title = "I Wish I Had Someone to Go Home To", mbid = "08688ab2-a6b2-4aa9-a95f-c7a407cc14ab" },
+  { n = 9, title = "American Dream", mbid = "42a38f4e-4ab6-4fc7-889a-f80a134c0fa3" },
+]
+
+[[release]]
+mbid = "5493ae4a-15aa-4fbb-88f2-338cf00f3dad"
+title = "So Many Rivers"
+type = "album"
+date = "1985"
+tracks = [
+  { n = 1, title = "I Wish He Didn’t Trust Me So Much", mbid = "79e72eff-113d-4ab0-8b62-06d282de39e9" },
+  { n = 2, title = "So Baby, Don’t Leave Home Without It", mbid = "6fc7132d-2a12-4ab1-97c3-635962a8071d" },
+  { n = 3, title = "So Many Rivers", mbid = "b2a0c779-084d-4d7a-bd86-a6f3b014c997" },
+  { n = 4, title = "Got to Be With You Tonight", mbid = "c08c00be-3ab7-4796-a588-4e24401ac495" },
+  { n = 5, title = "Gypsy Woman", mbid = "04f21cb6-5adc-4834-9f1a-623d59bbe568" },
+  { n = 6, title = "Whatever Happened to the Times", mbid = "e5b71d2b-f025-4fc3-8836-0c12553effeb" },
+  { n = 7, title = "Let Me Kiss It Where It Hurts", mbid = "fa41c415-2dc5-473f-afd7-b75fc9a6fec9" },
+  { n = 8, title = "Only Survivor", mbid = "e0c21a16-61fb-4e0b-ae50-991b2e90813c" },
+  { n = 9, title = "That’s Where It Is", mbid = "0f0212d7-ebc2-4e36-8f5d-922e3d10cf45" },
+  { n = 10, title = "Check It Out", mbid = "a5fda0b6-7632-483c-991a-00921cc30f54" },
+  { n = 11, title = "Whatever Happened to the Times (extended mix)", mbid = "121c3bf1-d792-408c-bf06-19448b07b0c0" },
+]
+
+[[release]]
+mbid = "611e7b10-beca-4685-82ce-9f18f7dc76f7"
+title = "Someday We’ll All Be Free"
+type = "album"
+date = "1985"
+tracks = [
+  { n = 1, title = "I’m So Proud", mbid = "714a5d7a-0945-4205-a971-45347c713c27" },
+  { n = 2, title = "Someday We’ll All Be Free", mbid = "f8bb4cf7-4124-4e1b-8ce0-c7031ce746f1" },
+  { n = 3, title = "Gifted One", mbid = "c1f85643-fd7a-4de5-94da-40517908cbc9" },
+  { n = 4, title = "Falling in Love Again", mbid = "7e17c3c8-070b-4b05-88e3-37d97778d456" },
+  { n = 5, title = "Searching for My Love", mbid = "1d3b5837-efb4-42b2-8eeb-8f7ff0868079" },
+  { n = 6, title = "In Over My Heart", mbid = "9a072aa9-85a0-4f06-a392-833a04c064c4" },
+  { n = 7, title = "I Wish I Had Someone to Go Home To", mbid = "21fec9e2-133f-458f-9e3a-d54a66b0f2e2" },
+]
+
+[[release]]
+mbid = "28b7591b-bc15-4852-bcaa-bef6021a1122"
+title = "Womagic"
+type = "album"
+date = "1986"
+tracks = [
+  { n = 1, title = "I Wanna Make Love to You", mbid = "20536c68-c9d0-4da9-b7a9-2bfd4b6b5f54" },
+  { n = 2, title = "When the Weekend Comes", mbid = "5daa9ebe-5b48-4f61-84c7-6f9ac80a3de3" },
+  { n = 3, title = "The Things We Do (When We’re Lonely)", mbid = "3cbfa0e2-cd7c-4ac2-a3d6-b0b463513144" },
+  { n = 4, title = "I Can’t Stay Mad", mbid = "e5d47384-77f6-489b-a296-c641ca3512d4" },
+  { n = 5, title = "Can’t Cha Hear the Children Calling", mbid = "303b40a5-d1d5-4918-a296-d39bcbd2838d" },
+  { n = 6, title = "Outside Myself", mbid = "ada9c825-bc8f-4128-8722-3bb6df14559a" },
+  { n = 7, title = "I Ain’t Got to Love Nobody Else", mbid = "b551ca2a-3f93-4b1f-979d-bce433076dc1" },
+  { n = 8, title = "More Than Love", mbid = "299d5180-8638-44c8-9dcf-8c802a195ac1" },
+  { n = 9, title = "It Ain’t Me", mbid = "e97101b7-cc79-4c5a-95f5-674d9414418f" },
+]
+
+[[release]]
+mbid = "f00a3ea5-c683-48fe-984c-70ef85bc4bac"
+title = "The Last Soul Man"
+type = "album"
+date = "1987"
+tracks = [
+  { n = 1, title = "Living in a Box", mbid = "422135ac-3744-4240-a9d0-7cfbe5ffa210" },
+  { n = 2, title = "When the Weekend Comes", mbid = "407bd937-6cb4-49f6-b303-bd16e0c83d03" },
+  { n = 3, title = "I Still Love You", mbid = "3bb5edb5-6cd0-45bb-ba46-792f9f725e9f" },
+  { n = 4, title = "Gina", mbid = "e2c0ac8a-8dd2-42f7-80de-9b0f0070e1c9" },
+  { n = 5, title = "A World Where No One Cries", mbid = "e13047d7-7576-4c72-b534-32d6c4203ff6" },
+  { n = 6, title = "A Woman Like to Hear That", mbid = "37b00699-6e94-49f7-a03c-5f8adb7577a4" },
+  { n = 7, title = "Real Love Please Stand Up", mbid = "c6021677-9c1b-43ee-acb2-79ca76f9dcec" },
+  { n = 8, title = "The Things We Do (When We're Lonely)", mbid = "38109de6-416b-4e8e-9efd-2f5ca219ea34" },
+  { n = 9, title = "Falling in Love Again", mbid = "7363d191-020f-4739-b37d-0a6c3eda1037" },
+  { n = 10, title = "Outside Myself", mbid = "d33633c3-3cef-4a56-847b-74dc31381446" },
+]
+
+[[release]]
+mbid = "ecc31ee3-259d-4750-b71a-cd976d18112b"
+title = "Ain't Nothing Like The Loving We Got"
+type = "single"
+date = "1989"
+tracks = [
+  { n = 1, title = "Ain't Nothing Like the Loving We Got", mbid = "0ca2e66d-186d-4ea1-882e-c61ed485c4ce" },
+  { n = 2, title = "If This Is Goodbye", mbid = "c006a106-295a-494e-b478-430b82d58dc6" },
+]
+
+[[release]]
+mbid = "30a17ee2-ec4b-4109-beb1-3f1b2c647452"
+title = "Save the Children"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Save the Children", mbid = "e992b528-5ad4-4067-a245-f571ea979d5c" },
+  { n = 2, title = "Priorities", mbid = "6d435691-0915-485e-8edf-4ed5f0403e96" },
+  { n = 3, title = "Too Close for Comfort", mbid = "b7dff547-cfda-48b3-8ab6-e53e474a4457" },
+  { n = 4, title = "Baby I'm Back", mbid = "8ca0e169-1e5a-472d-aab7-49bce1344f01" },
+  { n = 5, title = "She's My Girl", mbid = "ade01510-213b-4637-ad0c-4bb35d509997" },
+  { n = 6, title = "Freelove", mbid = "d9f484de-165a-45eb-aa70-fa93e2ac0569" },
+  { n = 7, title = "How Can It Be", mbid = "e7aa7995-dc6a-4cc7-9332-4ba77c051dbe" },
+  { n = 8, title = "Tough Job", mbid = "220e0e47-5bbd-4aa3-9d0e-af3018a662b3" },
+  { n = 9, title = "Now We're Together", mbid = "47e832e0-8d64-4726-9780-b5aadef08817" },
+  { n = 10, title = "Better Love (Everybody's Looking for a Better Love)", mbid = "b3e1e614-387d-4e42-bd2d-8c05e9947e4f" },
+]
+
+[[release]]
+mbid = "e74b30f9-5fae-4f41-97e2-fd50569525ce"
+title = "Harry Hippie / Looking For A Love"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "Harry Hippie", mbid = "6a9ed639-747b-46a9-a351-effdf7e2a703" },
+  { n = 2, title = "Looking For A Love", mbid = "010d60d8-e39c-462c-bddc-1d2eb6f4c72d" },
+]
+
+[[release]]
+mbid = "0cfb1e7a-b726-42b4-be35-2544a55454b3"
+title = "(I Wanna) Make Love To You"
+type = "album"
+date = "1993-01-01"
+spotify = "4sujZNn5nvKo8aLQ2ZI4T7"
+tracks = [
+  { n = 1, title = "I Wanna Make Love To You", mbid = "11bd0f41-57c0-4750-8a1a-f782d3ac69df" },
+  { n = 2, title = "The Things We Do (When We’re Lonely)", mbid = "276a7571-9161-4d92-b312-7995aadb60ca" },
+  { n = 3, title = "I Can’t Stay Mad", mbid = "63eb0e70-dca2-4acc-8c50-74b5e95cc835" },
+  { n = 4, title = "Can’tcha Hear The Children Calling", mbid = "cec1de09-a5c4-40ef-b017-194fcd88827b" },
+  { n = 5, title = "Outside Myself", mbid = "3d58b1d0-a469-47a1-a89f-60951d381810" },
+  { n = 6, title = "I Ain’t Got To Love Nobody Else", mbid = "2992fb39-5773-4a64-a729-229fd53c6e52" },
+  { n = 7, title = "More Than Love", mbid = "a2016c20-d511-463c-b0c4-7af9ea034f50" },
+  { n = 8, title = "When The Weekend Comes", mbid = "c6d93c11-8b2f-4e55-b8b3-1d7547fbc81d" },
+  { n = 9, title = "Gypsy Woman", mbid = "dc46bfad-6827-4282-b2c6-2491a3ddf747" },
+  { n = 10, title = "Let Me Kiss It Where It Hurts", mbid = "a050ac94-6c15-4ab5-9d4a-d8989369d035" },
+]
+
+[[release]]
+mbid = "ade42af2-8125-3a4e-b626-11e14da6d023"
+title = "Resurrection"
+type = "album"
+date = "1994"
+tracks = [
+  { n = 1, title = "Good Ole Days", mbid = "1fbcd28d-b6c6-4da8-b17b-b8aa15587a2d" },
+  { n = 2, title = "You Made Me Love Again", mbid = "be7e553d-09b7-49d5-b8a3-b0bdaa7dc1a8" },
+  { n = 3, title = "So High On Your Love", mbid = "55b96f65-a33e-46f4-bf3d-b08975dcc008" },
+  { n = 4, title = "Don't Break Your Promise (Too Soon)", mbid = "9f8043b9-4d15-4f4d-b117-81037a78375e" },
+  { n = 5, title = "Forever Love", mbid = "3878ced9-df39-4619-8987-f907da3c7ada" },
+  { n = 6, title = "Please Don't Change Your Mind", mbid = "3bc8af66-e2cb-4ab8-9ef6-7625f9fc99d7" },
+  { n = 7, title = "Trying Not To Break Down", mbid = "f163eed9-31c0-4879-afce-9f216182f3a1" },
+  { n = 8, title = "Cousin Henry", mbid = "99222cdf-e8d5-4549-bc3e-8deb2f1c682a" },
+  { n = 9, title = "Centerfield", mbid = "5ea9ae18-f1f2-43d4-9fef-35487b57a8cb" },
+  { n = 10, title = "Goin' Home", mbid = "a0896b5c-a099-499b-b327-31d79dc49e96" },
+  { n = 11, title = "Walkin On The Wild Side", mbid = "ac38f2be-01aa-4197-ba69-898e51a2d344" },
+  { n = 12, title = "Cry Myself To Sleep", mbid = "2596b582-0e85-40a8-8edc-70475b6ecddc" },
+  { n = 13, title = "Wish", mbid = "dcda60ae-ecef-42b7-8710-b6e18eef3d15" },
+  { n = 14, title = "Color Him Father", mbid = "1ef21bc0-2883-47b9-916d-6d4daf09a92f" },
+]
+
+[[release]]
+mbid = "2205ce7d-6080-4afe-949c-892f19bcca63"
+title = "I Wanna Know What Love Is"
+type = "single"
+date = "1995"
+tracks = [
+  { n = 1, title = "I Wanna Know What Love Is (radio edit)", mbid = "f608e4b5-d5b0-431f-be1a-cf3f7ced827a" },
+  { n = 2, title = "I Wanna Know What Love Is (instrumental)", mbid = "1492c508-89d2-4da6-8687-1c8306ca1984" },
+]
+
+[[release]]
+mbid = "8f23973a-4785-49ba-b083-530880cb4230"
+title = "It’s a Man’s Man’s Man’s World"
+type = "single"
+date = "1995"
+tracks = [
+  { n = 1, title = "Its a Mans Mans Mans World (original version)", mbid = "68c4271b-8518-4f1a-b218-705f09366b03" },
+  { n = 2, title = "Its a Mans Mans Mans World (Band of Gypsies edit)", mbid = "173977c1-1192-4870-8770-d850df2ed399" },
+  { n = 3, title = "Its a Mans Mans Mans World (Late Nite Swang Thang)", mbid = "285b43d2-542a-490a-a3d2-5b69eb27ffaf" },
+  { n = 4, title = "Its a Mans Mans Mans World (Sleaze Sisters Last dance Anthem mix)", mbid = "7fca3510-e537-4afa-ba50-b225aeedafba" },
+  { n = 5, title = "Its a Mans Mans Mans World (Band of Gypsies mix)", mbid = "6d66dcd3-798c-4240-86bd-8c3e985fdd60" },
+  { n = 6, title = "Its a Mans Mans Mans World (Monday Bar Full on vocal mix)", mbid = "8aa6edeb-bcad-46d3-a289-20e5d912ebdf" },
+  { n = 7, title = "Its a Mans Mans Mans World (Monday Bar dub)", mbid = "1b4e45c5-5325-4b47-8694-113aa038a243" },
+]
+
+[[release]]
+mbid = "59f709fb-16d1-3b2c-b837-72327446c675"
+title = "I Still Love You"
+type = "album"
+date = "1998"
+tracks = [
+  { n = 1, title = "Living in a Box", mbid = "3d1ee843-43da-4d70-a531-50fd4d4f9c37" },
+  { n = 2, title = "When the Weekend Comes", mbid = "468b73d7-8837-4798-964e-7cc6b1384406" },
+  { n = 3, title = "I Still Love You", mbid = "8a115314-a058-47e7-b547-a8067714ccb2" },
+  { n = 4, title = "Falling in Love Again", mbid = "3ae9f1a0-f636-41c1-88ea-4af42c1c41d8" },
+  { n = 5, title = "A Woman Likes to Hear Tgat", mbid = "37b00699-6e94-49f7-a03c-5f8adb7577a4" },
+  { n = 6, title = "Real Love Please Stand Up", mbid = "6e3a6f2b-8b0b-4b7f-8a7a-d39f3c717e0e" },
+  { n = 7, title = "The Things We Do (When We're Lonely)", mbid = "ece70e77-53a0-423b-a448-c36a7a39aa41" },
+  { n = 8, title = "Gina", mbid = "f2430677-7426-4721-b4bd-c1ce054b9635" },
+  { n = 9, title = "I Wish He Didn't Trust Me So Much", mbid = "9ef4e668-369a-439f-a66f-925be17d7543" },
+  { n = 10, title = "Got to Be With You Tonight", mbid = "de5fedfc-1720-40ef-b917-18b2a8ea7419" },
+]
+
+[[release]]
+mbid = "ba9cb8c1-83a6-3674-881d-d7be1ad8db5b"
+title = "Back to My Roots"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "Opening Narration", mbid = "4504056f-bb00-4913-a8e3-002e9c894aaa" },
+  { n = 2, title = "Rug", mbid = "2fe0cbce-704a-48ee-be7d-88b0712c4ed6" },
+  { n = 3, title = "Stand by Me", mbid = "fc82330c-721c-4e97-a7fe-2d13b9a33a87" },
+  { n = 4, title = "Oh Happy Day", mbid = "cf0658cc-b692-4277-ae0f-4bcaf1643061" },
+  { n = 5, title = "Jesus Be a Fence Around Me", mbid = "28127b54-c46e-4501-b403-db02deae49f4" },
+  { n = 6, title = "What a Friend We Have in Jesus", mbid = "a17f87f9-d0fd-4754-a0d8-6fb4222cf8f6" },
+  { n = 7, title = "Where There's a Will There's a Way", mbid = "6288cc70-16a0-4a0c-bed4-cfe418fcac92" },
+  { n = 8, title = "I'm Coming Home", mbid = "e18129bc-7a91-47f2-8bc4-44c48502b8ab" },
+  { n = 9, title = "It Is Well", mbid = "69f1e681-209e-4646-a9c5-83e50bc8fcca" },
+  { n = 10, title = "Motherless Child", mbid = "16f9482e-bc70-4b8f-97d2-181350aed9f0" },
+  { n = 11, title = "Bridge Over Troubled Water", mbid = "5fac8f00-e716-4481-a986-30db51660db5" },
+  { n = 12, title = "Looking Back", mbid = "be400e74-7894-4398-beb0-85358df2f620" },
+  { n = 13, title = "Ease My Troubled Mind", mbid = "b5f76d0d-1197-4870-9ef1-7cc38647256c" },
+  { n = 14, title = "Nearer My God to Thee", mbid = "1bea6294-ac30-4c4f-8711-f7f8848e7477" },
+  { n = 15, title = "Cousin Henry", mbid = "4423bb9c-8c8e-44ca-a22c-83a14f50f953" },
+  { n = 16, title = "A Hundred Pounds of Clay", mbid = "bdbf2064-3190-4d10-923b-cf5e5e3588f0" },
+  { n = 17, title = "Amen / This Little Light of Mine / Closing Narration", mbid = "a02c2c28-3fd4-47c8-94af-5cfbd5bcbe92" },
+]
+
+[[release]]
+mbid = "a3720d81-6809-4c85-ae46-89b49330b8f2"
+title = "Traditions"
+type = "album"
+date = "1999-11-04"
+tracks = [
+  { n = 1, title = "Dear Santa Claus (Adult version)", mbid = "9811fdda-68b3-4bf0-b2b4-e9f7d9ec3245" },
+  { n = 2, title = "This Christmas", mbid = "0913cf5d-b775-4f17-908a-94f6e6d2b5b1" },
+  { n = 3, title = "Have Yourself a Merry Little Christmas", mbid = "c1d38992-4cc7-4096-a620-26222dc5f9b3" },
+  { n = 4, title = "Christmas Ain’t Christmas", mbid = "9b737bfe-2e33-4b48-a0bd-88eb6d35648d" },
+  { n = 5, title = "White Christmas", mbid = "4961a410-9d7d-4c50-8a83-7e61668f9443" },
+  { n = 6, title = "The First Noel", mbid = "ba55681f-9f24-47d5-a792-d54265f49366" },
+  { n = 7, title = "Hark! The Herald Angels Sing", mbid = "bfe5e905-c5eb-4520-b5a6-f40e3d54defd" },
+  { n = 8, title = "The Christmas Song (Chestnuts Roasting on an Open Fire)", mbid = "8ebb91f4-35ed-4414-b360-79511f28904b" },
+  { n = 9, title = "Silent Night", mbid = "5eeba5c8-a753-4c9e-b48e-d2e481610aed" },
+  { n = 10, title = "Jingle Bells", mbid = "32df0467-a951-4bd6-9924-50ece63ab937" },
+  { n = 11, title = "Dear Santa Claus (Children’s version)", mbid = "0857f713-f93d-49cf-88e4-8bdb9085d1c0" },
+  { n = 12, title = "Winter Wonderland", mbid = "0707afaf-1e5a-4708-92d5-d526774c2c08" },
+  { n = 13, title = "O Holy Night", mbid = "4591bcdc-1900-467f-b218-6a6bbfb7be8d" },
+  { n = 14, title = "Rudolph the Red-Nosed Reindeer", mbid = "2466e103-e121-47bd-9415-66986a77f7b6" },
+  { n = 15, title = "Away in a Manger", mbid = "d149de7c-5dca-4fa3-9c75-fff801f9fddb" },
+  { n = 16, title = "Joy to the World", mbid = "67ac4aef-ca47-42f9-ade1-baa86d9390a5" },
+  { n = 17, title = "Auld Lang Syne", mbid = "61dcdc91-38fe-4b7a-9582-4e8e1dbf0d4b" },
+]
+
+[[release]]
+mbid = "9b44bf18-9e3b-3c04-a978-b3d08c51ed51"
+title = "California Dreamin'"
+type = "single"
+date = "2004-06-07"
+tracks = [
+  { n = 1, title = "California Dreamin'", mbid = "3c5d67f5-4be4-4cea-86f3-c81243418397" },
+  { n = 2, title = "Lookin' for a Love", mbid = "496b9333-3d6c-4cd6-b25f-72b5767824d2" },
+  { n = 3, title = "Holdin' on to My Baby's Love", mbid = "6cafa00b-6427-44ab-86a5-c882d34922a0" },
+]
+
+[[release]]
+mbid = "88f70b1e-b36e-4fdd-9a35-1db4803029b9"
+title = "The Bravest Man in the Universe"
+type = "single"
+date = "2012"
+tracks = [
+  { n = 1, title = "The Bravest Man in the Universe", mbid = "ee6595a9-ce79-444d-b1e1-b3d845d3872f" },
+  { n = 2, title = "The Bravest Man in the Universe (á cappella)", mbid = "e0dc26b9-d4d8-4918-8c07-194f36ffe1e6" },
+  { n = 3, title = "Please Forgive My Heart (Funk version)", mbid = "5a16dbe0-a690-45d8-9739-5122bfd4bcfb" },
+]
+
+[[release]]
+mbid = "ffbdc82e-2336-4aef-84bd-aaee82f7d016"
+title = "Please Forgive My Heart"
+type = "single"
+date = "2012-03-20"
+tracks = [
+  { n = 1, title = "Please Forgive My Heart", mbid = "2d5d40af-d02a-4127-a58a-66007316595c" },
+]
+
+[[release]]
+mbid = "0b19b88d-f53c-4e0f-a146-25dc0d1085b7"
+title = "The Bravest Man in the Universe"
+type = "album"
+date = "2012-06-01"
+spotify = "3k7rrPN7zRx0pfZ79ruu5c"
+tracks = [
+  { n = 1, title = "The Bravest Man in the Universe", mbid = "ee6595a9-ce79-444d-b1e1-b3d845d3872f" },
+  { n = 2, title = "Please Forgive My Heart", mbid = "78b09176-090f-4a44-bf13-fc792a437e46" },
+  { n = 3, title = "Deep River", mbid = "38c12cc4-a6c5-4342-a5c1-976cf139a386" },
+  { n = 4, title = "Dayglo Reflection", mbid = "c5b41919-5e6b-4419-8f7c-0e64bfc3dcb5" },
+  { n = 5, title = "Whatever Happened to the Times", mbid = "644f243b-eddb-41b1-ab62-89700e058fbb" },
+  { n = 6, title = "Stupid Introlude", mbid = "61ffafce-fc86-4049-9fa3-eb2528160727" },
+  { n = 7, title = "Stupid", mbid = "666142d9-6998-4998-a977-0ee788bbe9b0" },
+  { n = 8, title = "If There Wasn’t Something There", mbid = "c8b24f4f-7c8f-45a9-a17e-1c41d4a8ecb3" },
+  { n = 9, title = "Love Is Gonna Lift You Up", mbid = "d7d4c0bb-39da-4503-8e6e-e8b742c64986" },
+  { n = 10, title = "Nothin’ Can Save Ya", mbid = "bb7a08e4-52f5-422b-a727-6eca6e26399c" },
+  { n = 11, title = "Jubilee (Don’t Let Nobody Turn You Around)", mbid = "e434de21-0671-4662-a60d-292ba0c7650c" },
+  { n = 12, title = "It’s Been a Long Night", mbid = "47551131-dd28-4cff-b1c0-0160095e19ee" },
+  { n = 13, title = "Hold the River Down", mbid = "4b4ac604-127d-4980-bb45-8aae9b2a843a" },
+  { n = 14, title = "Central Avenue", mbid = "abb51cb6-e779-4cee-b325-ccf72e81335a" },
+  { n = 15, title = "Please Forgive My Heart (Funk version)", mbid = "5a16dbe0-a690-45d8-9739-5122bfd4bcfb" },
+]
+
+[[release]]
+mbid = "4852eef4-3a81-4241-97ce-012c11b9be6d"
+title = "New Day"
+type = "single"
+date = "2015"
+tracks = [
+  { n = 1, title = "New Day", mbid = "37041122-2395-4776-98de-6e6b030bc53e" },
+  { n = 2, title = "Do Anything For You", mbid = "3a4345b7-0cc1-4548-9064-4fbdb849de25" },
+  { n = 3, title = "New Day [extended version]", mbid = "b8c9ea00-7211-4e32-985f-9f961ef05cba" },
+]
+
+[[release]]
+mbid = "5de2234c-f7fc-4871-a67e-e4849b9623a8"
+title = "Dayglo Reflection (orchestral version)"
+type = "single"
+date = "2022-06-10"
+spotify = "5RavdrN0me6xkp4okXQWNI"
+tracks = [
+  { n = 1, title = "Dayglo Reflection (orchestral version)", mbid = "caacdcb8-3005-45d1-90c5-cab279ce03fc" },
+]

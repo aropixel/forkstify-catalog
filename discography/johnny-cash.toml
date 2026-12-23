@@ -1,0 +1,2662 @@
+format = 1
+artists = [
+  "d43d12a1-2dc9-4257-a2fd-0a3bb1081b86",  # Johnny Cash
+  "927a0e2e-5f51-462f-87a8-4ba03897e944",  # Johnny Cash & June Carter Cash
+]
+
+[[release]]
+mbid = "59afa584-8147-4ad1-b94a-62e2f6b161d5"
+title = "Hey, Porter! / Cry! Cry! Cry!"
+type = "single"
+date = "1955"
+tracks = [
+  { n = 1, title = "Hey, Porter!", mbid = "0f88979b-f084-466d-bf28-5c919df72bac" },
+  { n = 2, title = "Cry! Cry! Cry!", mbid = "9e8b5fb0-4eb3-4584-98f1-7831b59ab611" },
+]
+
+[[release]]
+mbid = "d094007a-6bc5-4cd5-b7fb-512b3b64c603"
+title = "Folsom Prison Blues / So Doggone Lonesome"
+type = "single"
+date = "1955-12-15"
+tracks = [
+  { n = 1, title = "Folsom Prison Blues", mbid = "73ddec7a-f259-4942-a9b2-a7b928b0f593" },
+  { n = 2, title = "So Doggone Lonesome", mbid = "533ffecd-cb31-46de-9f71-414211ca5ca7" },
+]
+
+[[release]]
+mbid = "afe7160d-d563-44f9-91bc-f59c8f9f8ad9"
+title = "Train of Love / There You Go"
+type = "single"
+date = "1956"
+tracks = [
+  { n = 1, title = "Train of Love", mbid = "aaa4995a-877a-4f2c-8e2e-b7cdadec78de" },
+  { n = 2, title = "There You Go", mbid = "ed5c0b1c-0529-4398-879c-c283bd739945" },
+]
+
+[[release]]
+mbid = "ec808373-d2af-4052-b62f-6bc5c6fc2eaf"
+title = "I Walk the Line / Get Rhythm"
+type = "single"
+date = "1956-05-19"
+spotify = "1ybcnccmuEwjwx9Y8NzvRH"
+tracks = [
+  { n = 1, title = "I Walk the Line", mbid = "b9e8436a-ef5d-4949-af67-f95ce1667f50" },
+  { n = 2, title = "Get Rhythm", mbid = "de5b5ed3-e120-43f3-9f91-99d8c17f9e1d" },
+]
+
+[[release]]
+mbid = "a275474f-a3e5-3dd0-a6be-09869dc00e6c"
+title = "Country Boy"
+type = "ep"
+date = "1957"
+tracks = [
+  { n = 1, title = "Country Boy", mbid = "3a420bfa-9594-4550-9258-2894cbe12907" },
+  { n = 2, title = "If the Good Lord's Willing", mbid = "21fa8cf5-5907-4885-a5b8-415920933fde" },
+  { n = 3, title = "The Rock Island Line", mbid = "8ddd0635-44c9-465d-8427-445a54b7d831" },
+  { n = 4, title = "I Heard That Lonesome Whistle Blow", mbid = "bd4e76b9-7ee3-4ff0-a314-d38ef0587e76" },
+]
+
+[[release]]
+mbid = "6882d94c-49bd-4123-8c05-5910e072a417"
+title = "Home of the Blues / Give My Love to Rose"
+type = "single"
+date = "1957"
+tracks = [
+  { n = 1, title = "Home of the Blues", mbid = "b7624ecf-c766-4aa7-b3ef-c87ebb039cb2" },
+  { n = 2, title = "Give My Love to Rose", mbid = "595a31b6-b5b3-4092-b94c-55707452a895" },
+]
+
+[[release]]
+mbid = "4d28e25e-070b-4c55-8104-7a216c8232b2"
+title = "Next in Line / Don't Make Me Go"
+type = "single"
+date = "1957-04-15"
+tracks = [
+  { n = 1, title = "Next in Line", mbid = "5ea95d1a-5e60-430a-9727-4835d5c309d2" },
+  { n = 2, title = "Don't Make Me Go", mbid = "a5359804-181c-4fe4-beb7-b51a476bb529" },
+]
+
+[[release]]
+mbid = "288b58ea-6b89-3dae-8428-2822fb15c7cb"
+title = "Johnny Cash With His Hot and Blue Guitar"
+type = "album"
+date = "1957-10-11"
+spotify = "17zRiRHTZcE86qmVnsy25L"
+tracks = [
+  { n = 1, title = "The Rock Island Line", mbid = "9ce0b05b-7f6d-43f7-8bb7-e427b047c218" },
+  { n = 2, title = "I Heard That Lonesome Whistle", mbid = "bd4e76b9-7ee3-4ff0-a314-d38ef0587e76" },
+  { n = 3, title = "Country Boy", mbid = "b23f5c98-f0a0-4706-b068-1643b196cfab" },
+  { n = 4, title = "If the Good Lord’s Willing", mbid = "7016adf7-40d9-4934-aac2-7dcc7936a3fd" },
+  { n = 5, title = "Cry, Cry, Cry", mbid = "9e8b5fb0-4eb3-4584-98f1-7831b59ab611" },
+  { n = 6, title = "Remember Me", mbid = "d8270a64-dd94-46b0-9e08-c7ce8c891272" },
+  { n = 7, title = "So Doggone Lonesome", mbid = "533ffecd-cb31-46de-9f71-414211ca5ca7" },
+  { n = 8, title = "I Was There When It Happened", mbid = "15fcad59-8f42-46da-a862-47ab81e99f46" },
+  { n = 9, title = "I Walk the Line", mbid = "b9e8436a-ef5d-4949-af67-f95ce1667f50" },
+  { n = 10, title = "The Wreck of Old ’97", mbid = "6a7c4b4f-89c1-4bae-ae5e-30883c6d24e5" },
+  { n = 11, title = "Folsom Prison Blues", mbid = "73ddec7a-f259-4942-a9b2-a7b928b0f593" },
+  { n = 12, title = "Doin’ My Time", mbid = "40d9fb64-ae0c-4ec7-a472-9b7db6f4ef2d" },
+]
+
+[[release]]
+mbid = "37d836cd-83e8-4dff-a7d1-d87e22382521"
+title = "Ballad of a Teenage Queen / Big River"
+type = "single"
+date = "1957-12-01"
+tracks = [
+  { n = 1, title = "Ballad of a Teenage Queen", mbid = "5eeaeb6f-d2e2-473a-8ff9-e186991bebe1" },
+  { n = 2, title = "Big River", mbid = "6a3d7e5e-20ac-45c6-bd03-56e5bd17ae5c" },
+]
+
+[[release]]
+mbid = "07a659dc-08f7-4975-b478-5253689af684"
+title = "4 Big Hits!"
+type = "ep"
+date = "1958"
+tracks = [
+  { n = 1, title = "Don’t Take Your Guns to Town", mbid = "afcfd1d8-e174-4fe5-ba86-4395df231c5b" },
+  { n = 2, title = "The Hanging Tree", mbid = "53cca8c7-a744-428f-912a-b4582bd5e726" },
+  { n = 3, title = "When It’s Springtime in Alaska (It’s Forty Below)", mbid = "54595285-7283-4ce6-b3a8-32248507d85e" },
+  { n = 4, title = "Pick Me Up on Your Way Down", mbid = "e8a43c98-a603-48cf-8005-973678e8474f" },
+]
+
+[[release]]
+mbid = "25371cff-ccba-4d59-bbe4-90411ebcac6f"
+title = "Guess Things Happen That Way / Come in Stranger"
+type = "single"
+date = "1958"
+tracks = [
+  { n = 1, title = "Guess Things Happen That Way", mbid = "c9f59b21-438b-4446-9783-919695d2bfb3" },
+  { n = 2, title = "Come in Stranger", mbid = "97612c4c-c2a1-43c8-8c86-8f2bba0e9bac" },
+]
+
+[[release]]
+mbid = "8aa6676e-c47d-4f58-852d-9db04e5b2390"
+title = "I Walk the Line"
+type = "ep"
+date = "1958"
+tracks = [
+  { n = 1, title = "I Walk the Line", mbid = "484a3000-cd3b-4fd4-bb98-64de3b5125bb" },
+  { n = 2, title = "The Wreck of the Old ’97", mbid = "1a3d1575-dc84-4232-ad6b-accdef086f70" },
+  { n = 3, title = "Folsom Prison Blues", mbid = "73ddec7a-f259-4942-a9b2-a7b928b0f593" },
+  { n = 4, title = "Doin’ My Time", mbid = "40d9fb64-ae0c-4ec7-a472-9b7db6f4ef2d" },
+]
+
+[[release]]
+mbid = "69a835e3-399a-46ab-aac7-8e5d8ec1781e"
+title = "It's Just About Time / I Just Thought You'd Like to Know"
+type = "single"
+date = "1958"
+tracks = [
+  { n = 1, title = "It's Just About Time", mbid = "aa9703c7-f5cd-495d-8eaf-47be4b3e1443" },
+  { n = 2, title = "I Just Thought You'd Like to Know", mbid = "1fda345f-f1d6-4d7c-867d-7e4417bd4d5c" },
+]
+
+[[release]]
+mbid = "8be7bc82-6b94-3523-ab30-638febe20c6e"
+title = "Sings Hank Williams"
+type = "ep"
+date = "1958"
+tracks = [
+  { n = 1, title = "I Can't Help It", mbid = "ee1392ab-13d0-42fd-b270-6a53a84dc2ec" },
+  { n = 2, title = "Hey, Good Lookin'", mbid = "d3a083d7-2906-4099-87e5-17575bc50fac" },
+  { n = 3, title = "You Win Again", mbid = "72353bb9-9bc5-4a8a-9c16-b43908fb1801" },
+  { n = 4, title = "I Could Never Be Ashamed of You", mbid = "94833295-2efb-4940-ab90-e33cc60ed330" },
+]
+
+[[release]]
+mbid = "4bd02a92-5e23-421b-895f-455d9ccb1cb6"
+title = "The Ways of a Woman in Love / You're the Nearest Thing to Heaven"
+type = "single"
+date = "1958"
+tracks = [
+  { n = 1, title = "The Ways of a Woman in Love", mbid = "ad36cfac-ad3a-4d86-b413-8eb3ffc2136d" },
+  { n = 2, title = "You're the Nearest Thing to Heaven", mbid = "0512d6e2-a591-49d1-ab0a-e4288405e2d6" },
+]
+
+[[release]]
+mbid = "08c487a6-8626-4962-9511-48d08d12d695"
+title = "What Do I Care / All Over Again"
+type = "single"
+date = "1958"
+tracks = [
+  { n = 1, title = "What Do I Care", mbid = "79b72e75-2d85-442c-8f36-4aa7552b825c" },
+  { n = 2, title = "All Over Again", mbid = "645109cb-fdc1-40e4-ae94-b775c46aeea4" },
+]
+
+[[release]]
+mbid = "00da4796-a49b-370f-8ac9-88cd90a4a5ac"
+title = "The Fabulous Johnny Cash"
+type = "album"
+date = "1958-11"
+spotify = "5WpICBkPVpU9un8ZBtHnPE"
+tracks = [
+  { n = 1, title = "Run Softly, Blue River", mbid = "637fc224-7ef3-46dc-8776-95be04d339bd" },
+  { n = 2, title = "Frankie’s Man Johnny", mbid = "0c337005-9263-4f79-a2c0-a628a6c5e856" },
+  { n = 3, title = "That’s All Over", mbid = "dcd6df9e-751e-4277-bdae-0b74cc0d8ec2" },
+  { n = 4, title = "The Troubador", mbid = "f4e8f850-4fbd-4b05-a186-9ab89c47bcea" },
+  { n = 5, title = "One More Ride", mbid = "611cc9a8-17c5-4bc6-9b5a-562ff1f25e19" },
+  { n = 6, title = "That’s Enough", mbid = "89c3f324-274a-46a5-8860-a651f5cca863" },
+  { n = 7, title = "I Still Miss Someone", mbid = "b62f056e-e444-4b30-b0f1-6c369497470c" },
+  { n = 8, title = "Don’t Take Your Guns to Town", mbid = "2f6b86cb-4664-454a-a05a-0cb0f8f7171f" },
+  { n = 9, title = "I’d Rather Die Young", mbid = "05634aa8-e8e9-4f45-9355-b75c40e1e63d" },
+  { n = 10, title = "Pickin’ Time", mbid = "2e0ff84a-00ed-475c-adde-48de181dd8b3" },
+  { n = 11, title = "Shepard of My Heart", mbid = "0a8628fa-74bf-4a43-8e31-d887c75bc9db" },
+  { n = 12, title = "Supper Time", mbid = "874bc9ce-b9d2-402d-98c9-cba2502f58eb" },
+]
+
+[[release]]
+mbid = "40f4e4d6-9ffe-4033-931c-e6db67389c7a"
+title = "I Got Stripes / Five Feet High And Rising"
+type = "single"
+date = "1959"
+tracks = [
+  { n = 1, title = "I Got Stripes", mbid = "122ce4cc-0dcc-43fe-b85d-141380a32a6d" },
+  { n = 2, title = "Five Feet High And Rising", mbid = "edb830d8-f9b1-4d69-8bf3-d077df994051" },
+]
+
+[[release]]
+mbid = "e1cf7e7d-e996-406b-b912-68fa769e92ae"
+title = "The Battle of New Orleans / Frankie’s Man, Johnny"
+type = "single"
+date = "1959"
+tracks = [
+  { n = 1, title = "The Battle of New Orleans", mbid = "46832303-2d7a-4d33-a21e-5176e56a51db" },
+  { n = 2, title = "Frankie’s Man, Johnny", mbid = "5a88d86d-bfc1-4952-9f05-92bc3af746ba" },
+]
+
+[[release]]
+mbid = "354397a5-2b77-4e49-8c88-1a42b7707f7b"
+title = "The Big Hits!"
+type = "ep"
+date = "1959"
+tracks = [
+  { n = 1, title = "The Battle of New Orleans", mbid = "0cc14646-cc64-4bd5-8a4c-c395632b0d46" },
+  { n = 2, title = "The Long Black Veil", mbid = "3b23aa17-093b-4c17-878c-850d899e0822" },
+  { n = 3, title = "Pointed Toe Shoes", mbid = "665b9c80-ca93-4d79-8375-c99591ff732c" },
+  { n = 4, title = "Frankie’s Man, Johnny", mbid = "8e5b0f38-1424-4984-8d40-dda7bb305a6c" },
+]
+
+[[release]]
+mbid = "16f3cb62-88f6-4d1b-b0e1-d06c00f36357"
+title = "Luther Played the Boogie / Thanks a Lot"
+type = "single"
+date = "1959-02-15"
+spotify = "2hF6smvdU4lv827syejIxT"
+tracks = [
+  { n = 1, title = "Luther Played the Boogie", mbid = "8e6a5908-c590-488d-b93b-8170a3053aa6" },
+  { n = 2, title = "Thanks a Lot", mbid = "2828d3d7-c1dd-411e-8e3d-31750dd76b73" },
+]
+
+[[release]]
+mbid = "8c498b0a-0f3c-4240-8bce-469a379ac920"
+title = "Hymns By Johnny Cash, Vol. 1"
+type = "ep"
+date = "1959-05"
+tracks = [
+  { n = 1, title = "It Was Jesus", mbid = "b8d4f1a0-0901-49a1-8d22-50b33b5bd696" },
+  { n = 2, title = "I Saw a Man", mbid = "b98c3a29-dc0d-4a39-acb3-54daf1fc8187" },
+  { n = 3, title = "Are All the Children In", mbid = "c8833321-dd73-4386-bae1-e2d701274404" },
+  { n = 4, title = "The Old Account", mbid = "89b38a1a-cf4d-4d80-a631-db19dc3b4ebf" },
+]
+
+[[release]]
+mbid = "687df0ac-d420-4809-9bfc-ccd69363783a"
+title = "Hymns by Johnny Cash"
+type = "album"
+date = "1959-05"
+spotify = "7kBFVcdGUF4yMCTIpHZuna"
+tracks = [
+  { n = 1, title = "It Was Jesus", mbid = "bbf1a1af-361d-4ce8-b55c-a7b130028b16" },
+  { n = 2, title = "I Saw a Man", mbid = "3140b5e8-8991-403b-abca-2faa3a119547" },
+  { n = 3, title = "Are All the Children In", mbid = "54570b45-8b4f-43a0-a2a0-46aaa07a3d45" },
+  { n = 4, title = "The Old Account", mbid = "a0736a05-fdaa-4ef6-a3f4-0c72e433cd30" },
+  { n = 5, title = "Lead Me Gently Home", mbid = "1f52c399-a7c1-43cf-ab6c-a00349e9a4c7" },
+  { n = 6, title = "Swing Low, Sweet Chariot", mbid = "66f1b8a5-f1f7-49bc-bba7-ac3dc107d101" },
+  { n = 7, title = "Snow in His Hair", mbid = "89b02f4d-f6db-445a-80e8-e20c16843d97" },
+  { n = 8, title = "Lead Me, Father", mbid = "650d4376-6ef8-45c8-8d98-a6a46c1938be" },
+  { n = 9, title = "I Called Him", mbid = "23372932-d5d6-4e29-ab03-3a061f890b09" },
+  { n = 10, title = "These Things Shall Pass", mbid = "4c21c5e1-ad21-490e-ac8a-6be95a2f5348" },
+  { n = 11, title = "He’ll Be a Friend", mbid = "581e787c-36e8-4d0f-b270-420f69e1ce94" },
+  { n = 12, title = "God Will", mbid = "6c64c79b-6956-4231-af01-ec6f146a7d5e" },
+]
+
+[[release]]
+mbid = "2e378e1f-a1cf-4756-85d2-cd22a91cdfd4"
+title = "I Forgot to Remember to Forget / Katy Too"
+type = "single"
+date = "1959-06"
+tracks = [
+  { n = 1, title = "I Forgot to Remember to Forget", mbid = "e931e5a3-3aa2-48a8-97d3-735cdcbe2ae2" },
+  { n = 2, title = "Katy Too", mbid = "a43b2751-888f-49bd-893e-334159c5c79f" },
+]
+
+[[release]]
+mbid = "81e30575-0b5e-4c94-b22b-cb974d9beb04"
+title = "Johnny Cash No.2"
+type = "ep"
+date = "1959-06"
+tracks = [
+  { n = 1, title = "Cry, Cry, Cry", mbid = "d71544eb-fc3f-4e25-a05f-01542a7c5b9e" },
+  { n = 2, title = "The Wreck Of The Old 97", mbid = "670e5785-ef0f-40f0-9088-b45156967417" },
+  { n = 3, title = "Folsom Prison Blues", mbid = "678a193d-bb16-4804-a837-1da67a379973" },
+  { n = 4, title = "Doing My Time", mbid = "71283319-73b2-4d81-adfb-44cfbca36e86" },
+]
+
+[[release]]
+mbid = "11814073-279b-4c65-8502-c0ec983cd9f1"
+title = "I Got Stripes / Five Feet High and Rising"
+type = "single"
+date = "1959-06-29"
+tracks = [
+  { n = 1, title = "I Got Stripes", mbid = "348c139b-2953-47a6-90f1-5481e7c664f6" },
+  { n = 2, title = "Five Feet High and Rising", mbid = "031dd627-833a-4584-91e7-583ad909b986" },
+]
+
+[[release]]
+mbid = "95f5ba76-f661-3eed-a954-42fa1d16ed71"
+title = "Songs of Our Soil"
+type = "album"
+date = "1959-09"
+spotify = "7oWFzGBweoGrFc2lxabmmP"
+tracks = [
+  { n = 1, title = "Drink to Me", mbid = "ff806841-a797-4a67-895a-7b1b6a7889dc" },
+  { n = 2, title = "Five Feet High and Rising", mbid = "4c337898-fa09-43bc-9b49-26e02188c493" },
+  { n = 3, title = "The Man on the Hill", mbid = "e4ae6a3f-f2c0-407c-9178-5637431864a2" },
+  { n = 4, title = "Hank and Joe and Me", mbid = "2ad2da79-09cb-4d3f-839b-20018e01580b" },
+  { n = 5, title = "Clementine", mbid = "32302bde-55a9-49eb-86bb-9cea382c0d51" },
+  { n = 6, title = "The Great Speckled Bird", mbid = "e39c3a37-0867-41c4-85bb-89c1a6706cc5" },
+  { n = 7, title = "I Want to Go Home", mbid = "2a4529fb-599a-46da-a8ec-03b18c39bad9" },
+  { n = 8, title = "The Caretaker", mbid = "c41f916e-b547-4b9f-adfd-ea57f30d64fe" },
+  { n = 9, title = "Old Apache Squaw", mbid = "97310f25-4313-4d07-aac4-0d5a0efdd7bd" },
+  { n = 10, title = "Don’t Step on Mother’s Roses", mbid = "7d361ef2-d1e9-474b-ab0b-531d6b78ccc3" },
+  { n = 11, title = "My Grandfather’s Clock", mbid = "2e4b646b-6090-43fb-aae7-d51f6c067df4" },
+  { n = 12, title = "It Could Be You", mbid = "41d5bb4e-189c-4528-9798-19fff6fe3c3d" },
+]
+
+[[release]]
+mbid = "251697da-a569-4900-b331-a2bf851c306f"
+title = "Little Drummer Boy"
+type = "single"
+date = "1959-10"
+tracks = [
+  { n = 1, title = "The Little Drummer Boy", mbid = "b0c6dc68-9e40-4720-988e-92ac221b2647" },
+  { n = 2, title = "I'll Remember You", mbid = "51541802-ca71-48a7-a051-deca8ffdd4c5" },
+]
+
+[[release]]
+mbid = "962dc920-dc64-4826-abb6-d48a8d3b8dba"
+title = "The Rebel - Johnny Yuma"
+type = "ep"
+date = "1959-11-07"
+tracks = [
+  { n = 1, title = "The Rebel - Johnny Yuma", mbid = "d463f671-16e7-4dc9-9990-780e9caa5b24" },
+  { n = 2, title = "Remember the Alamo", mbid = "51bbd3da-6b46-4d51-b265-50ac8e948a09" },
+  { n = 3, title = "The Ballad of Boot Hill", mbid = "bd84075d-446d-417e-a954-3847e9605d6f" },
+  { n = 4, title = "Lorena", mbid = "13b7bc0a-fab9-4e2d-afa0-702b34cf53df" },
+]
+
+[[release]]
+mbid = "9534db79-2967-4096-af3c-ae4c03e74fdf"
+title = "Straight A's in Love / I Love You Because"
+type = "single"
+date = "1959-12-31"
+tracks = [
+  { n = 1, title = "Straight A's in Love", mbid = "bd612d79-f1c6-4aed-ae40-3d2e86826583" },
+  { n = 2, title = "I Love You Because", mbid = "d3f3dc14-0767-411c-81d8-558435042ad7" },
+]
+
+[[release]]
+mbid = "f7753b55-3bd3-30a0-887f-0e186e1b7305"
+title = "Now, There Was a Song!"
+type = "album"
+date = "1960"
+spotify = "2Z1lepRNmISea8hcw3fAco"
+tracks = [
+  { n = 1, title = "Seasons of My Heart", mbid = "35bc8e15-ea87-478d-8b07-fd1228d498ef" },
+  { n = 2, title = "I Feel Better All Over", mbid = "a28253fb-f35f-484a-a1a8-cb81bd9f6b3b" },
+  { n = 3, title = "I Couldn’t Keep From Crying", mbid = "e03f86e4-db6c-4fa3-9030-5ee509caaff1" },
+  { n = 4, title = "Time Changes Everything", mbid = "52f3b53f-b8e0-4983-a79e-14ba0edd0636" },
+  { n = 5, title = "My Shoes Keep Walking Back to You", mbid = "865736c6-e2a2-47c1-8fbb-bf27552a9155" },
+  { n = 6, title = "I’d Just Be Fool Enough", mbid = "89e9d4e8-2e0c-4cd3-8f50-f6f3314bbd17" },
+  { n = 7, title = "Transfusion Blues", mbid = "76e29e0b-9501-42e9-81cf-8044d0fb5f31" },
+  { n = 8, title = "Why Do You Punish Me", mbid = "f6ff5425-c2c3-48d8-8dfc-ef8ee107a95c" },
+  { n = 9, title = "I Will Miss You When You Go", mbid = "b7dd3bdd-2afc-4a97-af2e-40a4fbc70375" },
+  { n = 10, title = "I’m So Lonesome I Could Cry", mbid = "8c488b0a-45f9-4734-948b-aa2602dfdf7e" },
+  { n = 11, title = "Just One More", mbid = "8bea84df-fe56-4a29-826b-9a8b5f2f4e81" },
+  { n = 12, title = "Honky‐Tonk Girl", mbid = "e58c63ba-da9d-42a7-92cd-b81ec3af1fed" },
+]
+
+[[release]]
+mbid = "609a420e-40d1-4458-8885-9549305832f5"
+title = "Oh Lonesome Me / Life Goes On"
+type = "single"
+date = "1960"
+tracks = [
+  { n = 1, title = "Oh Lonesome Me", mbid = "35532d11-9e5a-4811-9eae-34d8ca60677e" },
+  { n = 2, title = "Life Goes On", mbid = "507872c5-0706-4c87-a730-7ae6b840aabd" },
+]
+
+[[release]]
+mbid = "8fe0857d-7ed0-4e62-88a6-fd164e1f545c"
+title = "Smiling Bill McCall / Seasons Of My Heart"
+type = "single"
+date = "1960"
+tracks = [
+  { n = 1, title = "Smiling Bill McCall", mbid = "0911e10f-14c0-49c9-9007-85626dddc416" },
+  { n = 2, title = "Seasons of My Heart", mbid = "35bc8e15-ea87-478d-8b07-fd1228d498ef" },
+]
+
+[[release]]
+mbid = "5ba2d487-3730-48f5-af02-de0c8c504d9e"
+title = "Second Honeymoon"
+type = "single"
+date = "1960-06-07"
+tracks = [
+  { n = 1, title = "Second Honeymoon", mbid = "b06cd84f-9f8a-45ff-afde-900050b7b30c" },
+  { n = 2, title = "Honky-Tonk Girl", mbid = "036239fd-d526-4a91-bc61-9b4bc4bc2241" },
+]
+
+[[release]]
+mbid = "6bde2669-d540-4c9e-bb49-c58775731f9c"
+title = "Johnny Freedom"
+type = "single"
+date = "1960-08"
+tracks = [
+  { n = 1, title = "Johnny Freedom", mbid = "86ad714f-c1b5-4794-831b-843ce4bd0262" },
+  { n = 2, title = "Honky‐Tonk Girl", mbid = "30567bf0-efda-45eb-b5c2-fda155644f6d" },
+]
+
+[[release]]
+mbid = "b657899c-2f8e-3411-b794-6056a7bd44e0"
+title = "Ride This Train"
+type = "album"
+date = "1960-08-01"
+spotify = "48xnHOSfQyilVydxvTWrY6"
+tracks = [
+  { n = 1, title = "Loading Coal", mbid = "5c28731a-76a2-4277-a48f-d8bee7fb5efa" },
+  { n = 2, title = "Slow Rider", mbid = "2d5509e1-838a-49cc-9aca-13344bcd077c" },
+  { n = 3, title = "Lumberjack", mbid = "72955757-4203-48ba-9873-f8cc2a44395e" },
+  { n = 4, title = "Dorraine of Ponchartrain", mbid = "1b164f74-5051-49fb-bb90-e6dfde04e44f" },
+  { n = 5, title = "Going to Memphis", mbid = "de588e14-3e25-48de-990b-d1871e7bf598" },
+  { n = 6, title = "When Papa Played the Dobro", mbid = "574a3431-9250-4214-be1d-da7486695337" },
+  { n = 7, title = "Boss Jack", mbid = "7b55478c-65f8-4a90-b6c7-1a2b20f0fd57" },
+  { n = 8, title = "Old Doc Brown", mbid = "c449695c-5b3b-4e42-8a59-b8a1fffa4d7a" },
+]
+
+[[release]]
+mbid = "8137cea3-d396-42df-bfd7-63774c66531d"
+title = "Mean Eyed Cat / Port of Lonely Hearts"
+type = "single"
+date = "1960-10"
+tracks = [
+  { n = 1, title = "Mean Eyed Cat", mbid = "2275b8f1-e669-47b9-923a-246a5b19cc09" },
+  { n = 2, title = "Port of Lonely Hearts", mbid = "2af02886-e77c-42df-b383-352893f4477c" },
+]
+
+[[release]]
+mbid = "ae1949b3-f6eb-425d-ab54-d829fabb0d7a"
+title = "Girl in Saskatoon"
+type = "single"
+date = "1960-12-05"
+tracks = [
+  { n = 1, title = "Girl in Saskatoon", mbid = "a68e1ff7-64ac-4f72-bcff-d74a9b4151d1" },
+  { n = 2, title = "Locomotive Man", mbid = "f8ba090f-b1c2-40c5-8dc8-a63b285d128e" },
+]
+
+[[release]]
+mbid = "f1edd515-7f8a-4dbb-a013-97985424777a"
+title = "Sugartime / My Treasure"
+type = "single"
+date = "1961"
+tracks = [
+  { n = 1, title = "Sugartime", mbid = "37a8f9b2-33eb-4fb7-8ee0-723174539fd2" },
+  { n = 2, title = "My Treasurer", mbid = "e8968612-6407-4fd5-b008-e3e05aa5a374" },
+]
+
+[[release]]
+mbid = "512f7d67-3c11-422d-b093-8d1e5e5aa6ec"
+title = "Tennessee Flat-Top Box / Tall Men"
+type = "single"
+date = "1961"
+tracks = [
+  { n = 1, title = "Tennessee Flat-Top Box", mbid = "40872a29-0f0d-40e7-9c3f-f7af7b46c968" },
+  { n = 2, title = "Tall Men", mbid = "0fac17d7-9ac4-4db9-9eb4-f2a7f178f7e2" },
+]
+
+[[release]]
+mbid = "2379d5a7-b5ec-445c-bf0f-bb76ae84dd0a"
+title = "The Lure of the Grand Canyon"
+type = "album"
+date = "1961"
+tracks = [
+  { n = 1, title = "Sunrise", mbid = "6d842370-e61c-4d25-9c3f-18696954d43e" },
+  { n = 2, title = "Painted Desert", mbid = "863234e1-dc02-4ae2-9fd7-ecc70c80aa30" },
+  { n = 3, title = "On the Trail", mbid = "4f1a0827-656d-4570-93cc-bb1425c601f8" },
+  { n = 4, title = "Sunset", mbid = "8ad8991d-8d5a-4f3f-85b8-603a48b6045c" },
+  { n = 5, title = "Cloudburst", mbid = "a5b606f0-04a4-4cc7-806e-55954883b243" },
+  { n = 6, title = "“A Day in the Grand Canyon” Narrated by Johnny Cash", mbid = "5dec2c57-9279-4d61-84e3-1289451a1bf1" },
+]
+
+[[release]]
+mbid = "912391a5-f8ad-4fde-9821-fa6a038b8fa2"
+title = "The Rebel - Johnny Yuma / Forty Shades of Green"
+type = "single"
+date = "1961-04-03"
+tracks = [
+  { n = 1, title = "The Rebel - Johnny Yuma", mbid = "e6944508-922d-4376-a55c-b60c62ddb9c2" },
+  { n = 2, title = "Forty Shades of Green", mbid = "c9f801dd-1a4f-46a5-94fc-30fb68590436" },
+]
+
+[[release]]
+mbid = "fc6b647d-8915-3578-9465-44be5408c5e6"
+title = "Hymns From the Heart"
+type = "album"
+date = "1962-04-02"
+spotify = "6T7E8mJGFHvkQzyE0pIn2q"
+tracks = [
+  { n = 1, title = "He’ll Understand and Say Well Done", mbid = "dd0e5064-d7df-4cad-865b-e2490fc0ba0c" },
+  { n = 2, title = "God Must Have My Fortune Laid Away", mbid = "09afa55d-ab9f-4870-b615-12436dd5d280" },
+  { n = 3, title = "When I’ve Learned", mbid = "b2b04628-6bb9-4aa4-8fca-5f0da3e04c38" },
+  { n = 4, title = "I Got My Shoes", mbid = "f5be6a25-6f90-46e9-a097-9ff1fc10aae2" },
+  { n = 5, title = "Let the Lower Lights Be Burning", mbid = "08f555c3-d021-4b59-8090-1fe4170b3f0a" },
+  { n = 6, title = "If We Never Meet Again", mbid = "c6523e45-aeea-498c-87a0-3d3b12bfcfcf" },
+  { n = 7, title = "When I Take My Vacation in Heaven", mbid = "cc59cc88-8789-4024-bfda-3ecd9c840974" },
+  { n = 8, title = "When He Reached Down His Hand for Me", mbid = "79dd39c8-b75e-4d83-8b68-f56beed8cfce" },
+  { n = 9, title = "Taller Than Trees", mbid = "97e6cc49-fe3b-436a-ab6c-011ddacbef73" },
+  { n = 10, title = "I Won’t Have to Cross Jordan Alone", mbid = "1e827dad-d28c-49e4-83b0-f7e3a2eb53f5" },
+  { n = 11, title = "My God Is Real (Yes, God Is Real)", mbid = "efa7d95d-ee1c-4d41-ba1b-98e858a3d07b" },
+  { n = 12, title = "These Hands", mbid = "3a6941ab-4dd8-47f2-882a-14a8fac5cd63" },
+]
+
+[[release]]
+mbid = "acfec5f3-ef03-46b5-8f74-a5d537a23390"
+title = "Blue Train / Born to Lose"
+type = "single"
+date = "1962-04-27"
+tracks = [
+  { n = 1, title = "Blue Train", mbid = "8088cde4-1459-4b84-9698-af5d4e1c0b72" },
+  { n = 2, title = "Born to Lose", mbid = "0cb65f8a-6784-42d7-858f-b53dacbbdce2" },
+]
+
+[[release]]
+mbid = "2412681e-a33d-4a37-9d08-98bf9a459b70"
+title = "In the Jailhouse Now / A Little at a Time"
+type = "single"
+date = "1962-05-04"
+tracks = [
+  { n = 1, title = "In the Jailhouse Now", mbid = "a1e00af7-1656-4b1d-81a0-d611b890e889" },
+  { n = 2, title = "A Little at a Time", mbid = "4d71d9ae-0add-43cb-babf-6224e950ab9a" },
+]
+
+[[release]]
+mbid = "1e2773f6-5e57-31dc-acda-3819a5774ff6"
+title = "The Sound of Johnny Cash"
+type = "album"
+date = "1962-06-04"
+spotify = "4yci9GFXUfQW5Fx4hMavgS"
+tracks = [
+  { n = 1, title = "Lost on the Desert", mbid = "1bb6c076-dc7d-46b7-87e6-0491bd61b1b0" },
+  { n = 2, title = "Accidentally on Purpose", mbid = "8f90d8ff-198a-49b3-b6b3-a3f11a5ffa8e" },
+  { n = 3, title = "In the Jailhouse Now", mbid = "a1e00af7-1656-4b1d-81a0-d611b890e889" },
+  { n = 4, title = "Mr. Lonesome", mbid = "5e6efb01-b9cc-488e-b1cb-ef751d729cd3" },
+  { n = 5, title = "You Won’t Have Far to Go", mbid = "0d100be6-87f8-4351-8aad-bb423d304716" },
+  { n = 6, title = "In Them Old Cottonfields Back Home", mbid = "5e28deb2-a314-4009-bbca-88e7d9dfe06e" },
+  { n = 7, title = "Delia’s Gone", mbid = "e436f33a-01c7-4354-b869-f2863af108e8" },
+  { n = 8, title = "I Forgot More Than You’ll Ever Know", mbid = "9cb93c6e-8710-46b1-85ca-cf7b71c072f5" },
+  { n = 9, title = "You Remembered Me", mbid = "5d4f7745-ab1b-4ed1-876a-855e10fb6c6f" },
+  { n = 10, title = "I’m Free From the Chain Gang Now", mbid = "b96d25ed-38b6-4f49-a386-cf1f2e17b5ba" },
+  { n = 11, title = "Let Me Down Easy", mbid = "66f2f10c-1939-4b65-b57a-e11265ddfbbb" },
+  { n = 12, title = "Sing It Pretty, Sue", mbid = "ea8b0fd8-d574-4567-ae95-642f985682d8" },
+]
+
+[[release]]
+mbid = "7c6efa79-bb99-49c8-af2b-4f899768fe07"
+title = "Bonanza! / Pick a Bale o’ Cotton"
+type = "single"
+date = "1962-07-20"
+tracks = [
+  { n = 1, title = "Bonanza!", mbid = "d5fa32b2-3eed-41f0-b95d-8f6ccbc51edf" },
+  { n = 2, title = "Pick a Bale o’ Cotton", mbid = "099908d3-d97b-4c77-a4b2-48ddba056637" },
+]
+
+[[release]]
+mbid = "66bc5b6a-9a40-4edc-bf62-52f9d3c47d7f"
+title = "(There'll Be) Peace In The Valley (For Me) / Were You There (When They Crucified My Lord)"
+type = "single"
+date = "1962-11"
+tracks = [
+  { n = 1, title = "(There'll Be) Peace in the Valley (For Me)", mbid = "e808e812-afe1-49a9-91c2-747015dd87c5" },
+  { n = 2, title = "Were You There (When They Crucified My Lord)", mbid = "f7a7ed77-6bbd-4fe1-b5a8-f7c0130e3b9c" },
+]
+
+[[release]]
+mbid = "a5aa5956-00c6-4ef4-af2d-ea87a1169cbd"
+title = "Busted / Send a Picture of Mother"
+type = "single"
+date = "1962-12-28"
+tracks = [
+  { n = 1, title = "Busted", mbid = "2a86ee5f-f1cb-47ca-b14c-84232a0c0dba" },
+  { n = 2, title = "Send a Picture of Mother", mbid = "d91513f3-84f9-4ee5-8e4a-ac05f52bdc8d" },
+]
+
+[[release]]
+mbid = "46a247e5-4d60-3213-872a-b3345f8454e3"
+title = "Blood, Sweat and Tears"
+type = "album"
+date = "1963-01-07"
+spotify = "4IvEuOgJtbbPYJLfrd8dQD"
+tracks = [
+  { n = 1, title = "The Legend of John Henry’s Hammer", mbid = "70cc0032-09d4-440b-a50f-bb2eb0c2a452" },
+  { n = 2, title = "Tell Him I’m Gone", mbid = "210eb05f-f0ac-4620-8a45-5742e951bb23" },
+  { n = 3, title = "Another Man Done Gone", mbid = "eed122e2-a8ce-40e3-bfce-ec86738e0b17" },
+  { n = 4, title = "Busted", mbid = "2a86ee5f-f1cb-47ca-b14c-84232a0c0dba" },
+  { n = 5, title = "Casey Jones", mbid = "ff136032-ed9a-4911-87e8-90b47d5336f6" },
+  { n = 6, title = "Nine Pound Hammer", mbid = "4867479d-6086-4f79-8a32-23f40e18fde6" },
+  { n = 7, title = "Chain Gang", mbid = "38a7a239-7796-4905-a1e2-b3263262627b" },
+  { n = 8, title = "Waiting for a Train", mbid = "ace54198-10ad-4c77-a655-57157d72f7fe" },
+  { n = 9, title = "Roughneck", mbid = "c8bd88b7-a7f3-454d-b465-cbc84555ccb1" },
+]
+
+[[release]]
+mbid = "6dcf9135-7f78-4fd3-b1ad-66273ecc5e1a"
+title = "Ring of Fire / I'd Still Be There"
+type = "single"
+date = "1963-04-19"
+tracks = [
+  { n = 1, title = "Ring of Fire", mbid = "bfd37140-14fd-497a-a39d-c133011ac244" },
+  { n = 2, title = "I'd Still Be There", mbid = "dff64ef8-9273-4291-a08a-aa2c0e189c76" },
+]
+
+[[release]]
+mbid = "7270d813-c52f-4761-8b96-a41b83c2e9b0"
+title = "The Matador / Still in Town"
+type = "single"
+date = "1963-09-24"
+tracks = [
+  { n = 1, title = "The Matador", mbid = "674712ef-049f-4bdf-b36f-d22472e17c0d" },
+  { n = 2, title = "Still in Town", mbid = "f52f910f-32f4-4d27-a85d-bcb783452c41" },
+]
+
+[[release]]
+mbid = "77fd27bd-ffed-3384-87ca-8191fe9e42cb"
+title = "The Christmas Spirit"
+type = "album"
+date = "1963-11"
+spotify = "581uOc2TNDiBSHGwURmJTO"
+tracks = [
+  { n = 1, title = "The Christmas Spirit", mbid = "7743c7c2-191f-4237-bba4-a6d148b9c072" },
+  { n = 2, title = "I Heard the Bells on Christmas Day", mbid = "112e53e0-881e-42dd-8d1c-4319fce1a21c" },
+  { n = 3, title = "Blue Christmas", mbid = "d98fb44e-0395-427e-84bb-8b88a575d240" },
+  { n = 4, title = "The Gifts They Gave", mbid = "bf0f7f78-579c-4722-931b-1dff2e81bb92" },
+  { n = 5, title = "Here Was a Man", mbid = "7944211b-9709-41b2-8b0d-fd0aa19e3e00" },
+  { n = 6, title = "Christmas as I Knew It", mbid = "2c308f70-4900-4c4d-8d80-bf8a3f9cddb9" },
+  { n = 7, title = "Silent Night", mbid = "dd68a650-5936-49d9-89ca-6a4c92cc3187" },
+  { n = 8, title = "The Little Drummer Boy", mbid = "b0c6dc68-9e40-4720-988e-92ac221b2647" },
+  { n = 9, title = "Ringing the Bells for Jim", mbid = "d00f941b-52c7-462d-9a8c-a991bf382e45" },
+  { n = 10, title = "We Are the Shepherds", mbid = "7e32a788-9337-4228-9559-f1639026e091" },
+  { n = 11, title = "Who Kept the Sheep", mbid = "355a1b71-4eae-4794-baef-d053dd8dd582" },
+  { n = 12, title = "The Ballad of the Harp Weaver", mbid = "20acea86-27bb-47f8-a49b-ef402ea310b6" },
+]
+
+[[release]]
+mbid = "8fc2a449-90b5-3698-8dc9-de127b812b1d"
+title = "Bitter Tears: Ballads of the American Indian"
+type = "album"
+date = "1964"
+spotify = "6XCxXKCEeMPUD8WoHs4JNq"
+tracks = [
+  { n = 1, title = "As Long as the Grass Shall Grow", mbid = "b0b0eb51-6507-41ea-8ab6-6ece2871d4e3" },
+  { n = 2, title = "Apache Tears", mbid = "12aef805-783a-4452-b6f5-55167faf1dbb" },
+  { n = 3, title = "Custer", mbid = "b2d323f2-4017-452d-8440-aab5d41483b1" },
+  { n = 4, title = "The Talking Leaves", mbid = "dfa84955-70d5-4005-8b3a-3977a6837f21" },
+  { n = 5, title = "The Ballad of Ira Hayes", mbid = "7cc69ab5-c00f-4be7-a4bd-3425d199cb71" },
+  { n = 6, title = "Drums", mbid = "878b10fd-4c37-48b3-a132-f99f7ac2cdff" },
+  { n = 7, title = "White Girl", mbid = "ebce3699-739d-49f8-af34-77d1b7eb51a4" },
+  { n = 8, title = "The Vanishing Race", mbid = "cdca4d92-b74a-4929-bde2-060c3e48f247" },
+]
+
+[[release]]
+mbid = "f39282bd-ba09-4e8f-a39a-54b7f4baa9bd"
+title = "Keep on the Sunny Side"
+type = "album"
+date = "1964"
+spotify = "30NfKkepysJaQZwPlEgnCK"
+tracks = [
+  { n = 1, title = "Keep on the Sunny Side", mbid = "95a7bc98-dfa5-4512-9a9e-f7a01aaa9f05" },
+  { n = 2, title = "The Banks of the Ohio", mbid = "8f00ed78-9f18-46b6-8ee8-c88e56484c85" },
+  { n = 3, title = "My Clinch Mountain Home", mbid = "b9697a69-38fd-4e4e-9c19-d626998ca3f5" },
+  { n = 4, title = "Lonesome Valley", mbid = "b0040636-52dd-46c5-9508-304f500beb73" },
+  { n = 5, title = "Worried Man Blues", mbid = "a3a0ac38-373d-40f8-9586-697028812e8d" },
+  { n = 6, title = "Will the Circle Be Unbroken", mbid = "6dcccd1e-6097-49d0-9e9c-daf91683172a" },
+  { n = 7, title = "The Wabash Cannon Ball", mbid = "f112249c-89b2-4ec1-ab27-4f4970cb739b" },
+  { n = 8, title = "Broken-Hearted Lover", mbid = "254ad646-4553-438d-a6d4-d4c1d95a0782" },
+  { n = 9, title = "Brown Eyes", mbid = "a0df2833-fe3e-49da-91ba-5bfd6488acf3" },
+  { n = 10, title = "I'm Working on a Building", mbid = "9391a5bb-11d4-4c5e-b4bf-8e9fb99c5e61" },
+  { n = 11, title = "Gathering Flowers From the Hillside", mbid = "91d4ded3-8bda-4f0f-8bc9-68b88566538b" },
+  { n = 12, title = "When the Roses Bloom Again", mbid = "e43c324b-5223-4bef-8c25-845a8f85d903" },
+]
+
+[[release]]
+mbid = "d5cc4094-e681-4fb9-aa62-2ba4728f1ce9"
+title = "Wide Open Road / Belshazah"
+type = "single"
+date = "1964"
+tracks = [
+  { n = 1, title = "Wide Open Road", mbid = "29db8534-5eda-4d64-b8ae-99c25fb6de2c" },
+  { n = 2, title = "Belshazah", mbid = "acae20d1-4ecf-41c4-a3dd-413501909154" },
+]
+
+[[release]]
+mbid = "9b008c2f-8e69-4e42-97da-c1235f9f34eb"
+title = "Understand Your Man / Dark as a Dungeon"
+type = "single"
+date = "1964-01-13"
+tracks = [
+  { n = 1, title = "Understand Your Man", mbid = "e40ebf90-0cb7-4499-bd04-aab701b6feb9" },
+  { n = 2, title = "Dark as a Dungeon", mbid = "ba284022-d2bb-483d-8ff8-7a773d92f17e" },
+]
+
+[[release]]
+mbid = "394beb31-b770-3d4e-a40d-7fa99b6f0d1a"
+title = "I Walk the Line"
+type = "album"
+date = "1964-06"
+spotify = "1kd7QnBNMg5kygoclVuDqZ"
+tracks = [
+  { n = 1, title = "I Walk the Line", mbid = "88e9344a-a309-4aaf-84de-73b269e87cf9" },
+  { n = 2, title = "Bad News", mbid = "d2454766-c195-4fc7-81c9-d6bde421ba29" },
+  { n = 3, title = "Folsom Prison Blues", mbid = "819e3d5b-7920-43c5-921a-df753b89b4d5" },
+  { n = 4, title = "Give My Love to Rose", mbid = "133c011c-2715-4f2d-8151-fdd100bf261a" },
+  { n = 5, title = "Hey Porter", mbid = "3e5ce836-f512-412f-8183-07cca7715d33" },
+  { n = 6, title = "I Still Miss Someone", mbid = "7f3bf5c1-6058-4a0c-b427-d240f6422c3f" },
+  { n = 7, title = "Understand Your Man", mbid = "f675c23d-eb98-4d71-b354-f89f67f702ca" },
+  { n = 8, title = "Wreck of the Old ’97", mbid = "d77b17f0-89dc-4e2f-b085-3c83977985ea" },
+  { n = 9, title = "Still in Town", mbid = "b5e62c1a-29f0-4efd-bf94-ae894fe2ed92" },
+  { n = 10, title = "Big River", mbid = "44c6c3ef-35d5-4dd7-b6d2-58e44c7b7f7e" },
+  { n = 11, title = "Goodbye Little Darlin’ Goodbye", mbid = "561d33d4-805d-45b2-8198-41c8c2f57c36" },
+  { n = 12, title = "Troublesome Waters", mbid = "a62ec18f-4f2a-44d5-8907-bbe620a51a33" },
+]
+
+[[release]]
+mbid = "943962ce-4ccd-4387-af1d-abfd2f14121b"
+title = "It Ain’t Me, Babe / Time and Time Again"
+type = "single"
+date = "1964-10-06"
+tracks = [
+  { n = 1, title = "It Ain’t Me, Babe", mbid = "16b6990c-3627-4c9c-82df-6d5212d23b9a" },
+  { n = 2, title = "Time and Time Again", mbid = "8d926e6a-c269-4379-a410-ee5e98c62c61" },
+]
+
+[[release]]
+mbid = "4c59b7f1-23e2-3f9b-9c98-74e35ea72996"
+title = "Johnny Cash Sings the Ballads of the True West"
+type = "album"
+date = "1965"
+spotify = "0DohyZEfFj9zNrbh1U16oe"
+tracks = [
+  { n = 1, title = "Hiawatha's Vision", mbid = "a0e92c34-1427-4727-9f35-ba55e315a659" },
+  { n = 2, title = "The Road to Kaintuck", mbid = "0c0832cb-0857-43b9-bffc-9008547158a3" },
+  { n = 3, title = "The Shifting, Whispering Sands, Part I", mbid = "23c72a19-f64e-4513-9dd5-df1e264acca7" },
+  { n = 4, title = "The Ballad of Boot Hill", mbid = "8dcfe470-ad3c-4be1-9106-f531094f6a27" },
+  { n = 5, title = "I Ride an Old Paint", mbid = "e714102d-24ff-4389-b434-672ce8f843f2" },
+  { n = 6, title = "Hardin Wouldn't Run", mbid = "abb94904-92b9-4b3c-abc9-d90e15c8b7f4" },
+  { n = 7, title = "Mister Garfield", mbid = "0159f7d3-52e7-43ff-93cf-414357fe75a1" },
+  { n = 8, title = "The Streets of Laredo", mbid = "4835a519-1f78-4b99-9552-06cb8332b219" },
+  { n = 9, title = "Johnny Reb", mbid = "08cd2c2e-e618-4dc1-8a99-796cf55a2500" },
+  { n = 10, title = "A Letter From Home", mbid = "3575fbc1-4ac8-4ab0-99c4-d078e5ba55c5" },
+  { n = 11, title = "Bury Me Not on the Lone Prairie", mbid = "e1ce3fcc-11e0-4789-a206-b545c79d4962" },
+  { n = 12, title = "Mean as Hell", mbid = "a0630971-a5cf-461f-b46f-9d73e0850d39" },
+  { n = 13, title = "Sam Hall", mbid = "31851764-8f3d-4425-bfd4-a013e96c3b42" },
+  { n = 14, title = "25 Minutes to Go", mbid = "8af70c27-ad16-48ad-9092-63bcd3ca3352" },
+  { n = 15, title = "The Blizzard", mbid = "d7c8cc8c-ad41-4a03-83a8-06542e6133f1" },
+  { n = 16, title = "Sweet Betsy From Pike", mbid = "4a079589-eb1e-4a6a-94ad-4060ad70a1d2" },
+  { n = 17, title = "Green Grow the Lilacs", mbid = "40b5da6b-0297-46a9-bdf1-d1fa2ecbfbda" },
+  { n = 18, title = "Stampede", mbid = "7344f69c-5d82-4707-ad04-12bac6f25921" },
+  { n = 19, title = "The Shifting, Whispering Sands, Part II", mbid = "854a3ebd-6ba7-47eb-8062-4ba2bafaea41" },
+  { n = 20, title = "Reflections", mbid = "44029724-289d-4e3a-bf76-fcb01d281252" },
+]
+
+[[release]]
+mbid = "b7b44840-602a-3202-94ce-47f15f38e792"
+title = "Orange Blossom Special"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "Orange Blossom Special", mbid = "2b14524e-053d-4f01-98e1-79827ac0b242" },
+  { n = 2, title = "The Long Black Veil", mbid = "bbefc585-9e8c-4e7a-b9b1-d64b2078b8fb" },
+  { n = 3, title = "It Ain’t Me, Babe", mbid = "16b6990c-3627-4c9c-82df-6d5212d23b9a" },
+  { n = 4, title = "The Wall", mbid = "631a39d6-ba55-4454-b6c2-9f8b9ce6775b" },
+  { n = 5, title = "Don’t Think Twice, It’s Alright", mbid = "428a1f86-55b4-4e1c-91cb-f82f23b1e30e" },
+  { n = 6, title = "You Wild Colorado", mbid = "254f2c98-6f27-49f8-b0ca-4353ba18aa2a" },
+  { n = 7, title = "Mama, You’ve Been on My Mind", mbid = "9696bac0-31bd-4a0d-bc07-bb390bbe4aa1" },
+  { n = 8, title = "When It’s Springtime in Alaska (It’s Forty Below)", mbid = "384c19e0-32fa-4a40-9382-f9194c0b0187" },
+  { n = 9, title = "All of God’s Children Ain’t Free", mbid = "55936eb3-811a-441e-b63b-a232ce8b3f2b" },
+  { n = 10, title = "Danny Boy", mbid = "e5b2941b-5f13-44d0-9118-bd30f2080270" },
+  { n = 11, title = "Wildwood Flower", mbid = "3886973a-4854-488a-8394-67a9ab0370eb" },
+  { n = 12, title = "Amen", mbid = "14d56091-435d-46b9-b959-91264431bd31" },
+]
+
+[[release]]
+mbid = "b42ab2aa-b198-45e9-b42e-2789e62015fa"
+title = "The Sons of Katie Elder / A Certain Kinda Hurtin’"
+type = "single"
+date = "1965-07-12"
+tracks = [
+  { n = 1, title = "The Sons of Katie Elder", mbid = "dd018df6-e44d-4c45-a5fc-98ec65d9321e" },
+  { n = 2, title = "A Certain Kinda Hurtin’", mbid = "46b386fd-2539-4817-9958-69e96af77fbc" },
+]
+
+[[release]]
+mbid = "8546d6ff-c1da-32c8-8171-13a7bc287158"
+title = "Everybody Loves a Nut"
+type = "album"
+date = "1966"
+spotify = "1ZgOL6TjKfdS4mWznAG0JP"
+tracks = [
+  { n = 1, title = "Everybody Loves a Nut", mbid = "c8f0f7eb-b870-4731-929c-42112e8d58b7" },
+  { n = 2, title = "The One on the Right Is on the Left", mbid = "8e879d1d-4fbb-4d5a-9a92-48106dfb23b0" },
+  { n = 3, title = "Cup of Coffee", mbid = "039133e9-94fd-46b0-973b-7d39cfbee1f9" },
+  { n = 4, title = "The Bug That Tried to Crawl Around the World", mbid = "c4799882-c301-47cd-adc5-86712f223619" },
+  { n = 5, title = "The Singing Star’s Queen", mbid = "13fbb5dc-c88d-4b09-93a4-6662d271a4d5" },
+  { n = 6, title = "Austin Prison", mbid = "491f1b28-6c60-4aad-88a4-f54c6dfd9c57" },
+  { n = 7, title = "Dirty Old Egg Sucking Dog", mbid = "8c1a8312-02d5-42c3-9010-eac3b54a14cf" },
+  { n = 8, title = "Take Me Home", mbid = "6fee847d-9d8d-442a-b764-7b7c61e5df3d" },
+  { n = 9, title = "Please Don’t Play Red River Valley", mbid = "fd5a0a09-45dc-4e33-9dea-56f77dd1e4d3" },
+  { n = 10, title = "Boa Constrictor", mbid = "903482cf-c137-4800-bec4-662eba723b4c" },
+  { n = 11, title = "Joe Bean", mbid = "0fce51a0-2e6f-4756-9739-7cc0e9edc19d" },
+]
+
+[[release]]
+mbid = "9e16b2a7-114c-3173-a49b-f67361712d33"
+title = "Happiness Is You"
+type = "album"
+date = "1966"
+spotify = "4fG6inOCVfZWsNGGVfdSe6"
+tracks = [
+  { n = 1, title = "Happiness Is You", mbid = "d6672a43-701c-4d68-a7a6-cae9cc8ef73c" },
+  { n = 2, title = "Guess Things Happen That Way", mbid = "1164f505-2cbf-46f2-8733-f3d40851f002" },
+  { n = 3, title = "Ancient History", mbid = "883a8324-9399-4f7a-9d6d-a558c6cc89eb" },
+  { n = 4, title = "You Comb Her Hair", mbid = "b0a19582-4033-4f0e-b2a6-abe843f5ede4" },
+  { n = 5, title = "She Came From the Mountains", mbid = "f87937a3-9585-4347-94ce-c1a1d6b2c3dc" },
+  { n = 6, title = "For Lovin’ Me", mbid = "4a98aef0-41dd-4cdc-a143-36f33448f24f" },
+  { n = 7, title = "No One Will Ever Know", mbid = "bb19a7c8-f61d-4d8e-b5b3-55d9159cfb1a" },
+  { n = 8, title = "Is This My Destiny", mbid = "c27ea019-80a9-4097-991f-cba5d1215434" },
+  { n = 9, title = "A Wound Time Can’t Erase", mbid = "ed8d9242-84ff-432e-9b1f-983440f56e55" },
+  { n = 10, title = "Happy to Be With You", mbid = "1e2bbe0b-92dc-4a63-86be-2481bda157af" },
+  { n = 11, title = "Wabash Cannonball", mbid = "ba6fc93f-5f06-4043-91bf-6409fc79abe8" },
+]
+
+[[release]]
+mbid = "81fbe654-8d01-4219-bc2f-c84c15b00f07"
+title = "The One on the Right Is on the Left / Cotton Pickin’ Hands"
+type = "single"
+date = "1966-01-17"
+tracks = [
+  { n = 1, title = "The One on the Right Is on the Left", mbid = "8e879d1d-4fbb-4d5a-9a92-48106dfb23b0" },
+  { n = 2, title = "Cotton Pickin’ Hands", mbid = "b1e0cb8e-792f-4f33-925c-e6e384ce5e1d" },
+]
+
+[[release]]
+mbid = "d0de26f2-b70b-47fa-a59b-8381d2842b21"
+title = "Bottom of a Mountain / Boa Constrictor"
+type = "single"
+date = "1966-08-08"
+tracks = [
+  { n = 1, title = "Bottom of a Mountain", mbid = "2a91391a-7564-414e-9898-620d6ba2c05a" },
+  { n = 2, title = "Boa Constrictor", mbid = "903482cf-c137-4800-bec4-662eba723b4c" },
+]
+
+[[release]]
+mbid = "5c9de506-aa68-4f65-9ed6-0f05fa5ff2ff"
+title = "You Beat All I Ever Saw / Put the Sugar to Bed"
+type = "single"
+date = "1966-11-21"
+tracks = [
+  { n = 1, title = "You Beat All I Ever Saw", mbid = "b20bdc8d-8df8-42e3-be47-f4b4bb5ccb65" },
+  { n = 2, title = "Put the Sugar to Bed", mbid = "c8bc6642-affe-447f-8fca-c53cb9d17ae6" },
+]
+
+[[release]]
+mbid = "50031fc5-b480-368a-a7f2-a5db73fd3370"
+title = "Carryin’ On With Johnny Cash & June Carter"
+type = "album"
+date = "1967"
+spotify = "5ZfjQcvHkndkcGsewUeVNM"
+tracks = [
+  { n = 1, title = "Long-Legged Guitar Pickin’ Man", mbid = "57ac9e8b-d23c-40b4-b729-09b518f9f259" },
+  { n = 2, title = "Shantytown", mbid = "b737930c-9a8f-4b40-ae40-6080a68c9181" },
+  { n = 3, title = "It Ain’t Me Babe", mbid = "16b6990c-3627-4c9c-82df-6d5212d23b9a" },
+  { n = 4, title = "Fast Boat to Sydney", mbid = "525ecec4-13e8-4803-8037-703ab4579856" },
+  { n = 5, title = "Pack Up Your Sorrows", mbid = "76560d6b-8c19-486d-a9a3-cc316c70d199" },
+  { n = 6, title = "I Got a Woman", mbid = "3075b2d1-c390-4883-8dc2-95a11626f125" },
+  { n = 7, title = "Jackson", mbid = "98ecfda8-a1fa-4cf9-99ab-0dfd731384bc" },
+  { n = 8, title = "Oh, What a Good Thing We Had", mbid = "2b55d254-97d8-43f3-be8f-705b83f72b08" },
+  { n = 9, title = "You’ll Be All Right", mbid = "1c8b1ad2-d15e-4394-978a-bfb4fb92b79d" },
+  { n = 10, title = "No, No, No", mbid = "1f9014a4-7129-4bf6-a320-72584a3fdc62" },
+  { n = 11, title = "What’d I Say", mbid = "6f950887-decb-4372-ac4b-67a7e7b6951d" },
+]
+
+[[release]]
+mbid = "4be6932c-1966-4f5e-af68-3fc0beb1295f"
+title = "Red Velvet / The Wind Changes"
+type = "single"
+date = "1967-09-12"
+tracks = [
+  { n = 1, title = "Red Velvet", mbid = "0ba4cdfa-86f1-43d5-a203-65e90fe82691" },
+  { n = 2, title = "The Wind Changes", mbid = "86c2f9ae-ae96-4b75-95bf-884c16525218" },
+]
+
+[[release]]
+mbid = "a5e24d05-3741-4027-8cae-26d62147dde3"
+title = "Rosanna’s Going Wild"
+type = "single"
+date = "1967-11-13"
+tracks = [
+  { n = 1, title = "Rosanna’s Going Wild", mbid = "b640e339-9135-47be-9b20-dfcbbb7db5b4" },
+  { n = 2, title = "Roll Call", mbid = "c2c8cede-f06d-4fca-bbd3-81c147a45c24" },
+]
+
+[[release]]
+mbid = "1e896abe-d5d5-348b-ad6e-6c9068793dad"
+title = "From Sea to Shining Sea"
+type = "album"
+date = "1968-01"
+spotify = "0BHutBbxMqEXVQm6pKTooS"
+tracks = [
+  { n = 1, title = "From Sea to Shining Sea", mbid = "033ce41c-f062-416f-87c0-61f12ce5a6df" },
+  { n = 2, title = "The Whirl and the Suck", mbid = "d50de9b1-9867-480d-85e0-8c0ec3a73e73" },
+  { n = 3, title = "Call Daddy From the Mine", mbid = "444369c8-5771-4704-9604-19de766b6a14" },
+  { n = 4, title = "The Frozen Four‐Hundred‐Pound Fair‐to‐Middlin’ Cotton Picker", mbid = "0e465ba1-49ca-40f8-a99f-b9758b108f4a" },
+  { n = 5, title = "The Walls of a Prison", mbid = "d0ed1cad-6a23-460d-956c-bec13d58ea34" },
+  { n = 6, title = "The Masterpiece", mbid = "d525c34d-6afb-4244-8a08-1a9a00a14102" },
+  { n = 7, title = "You and Tennessee", mbid = "1393ea57-c08f-4a9d-9e80-eb58493dde1f" },
+  { n = 8, title = "Another Song to Sing", mbid = "44a3d8de-3086-43d2-9f22-109c51a36958" },
+  { n = 9, title = "The Flint Arrowhead", mbid = "266ad3f1-762b-4d23-a6cc-06b132081879" },
+  { n = 10, title = "Cisco Clifton’s Fillin’ Station", mbid = "1c289391-8b09-4c97-b426-627cff8fade6" },
+  { n = 11, title = "Shrimpin’ Sailin’", mbid = "65cd4955-2901-477a-a2d5-068b8f7df7d7" },
+  { n = 12, title = "From Sea to Shining Sea (finale)", mbid = "098bd761-3076-454f-8606-9895726d53ea" },
+]
+
+[[release]]
+mbid = "620eb8c8-bfbf-45a1-ab7a-fe6ccc1182e4"
+title = "Folsom Prison Blues"
+type = "single"
+date = "1968-04-30"
+tracks = [
+  { n = 1, title = "Folsom Prison Blues", mbid = "f05926b6-95a7-4980-8266-77ebe33343a1" },
+  { n = 2, title = "The Folk Singer", mbid = "3256c0f9-4a8b-4c2a-ac57-d4dc00214036" },
+]
+
+[[release]]
+mbid = "b9415306-0bb1-4136-9c65-b309c1602416"
+title = "Daddy Sang Bass / He Turned the Water Into Wine"
+type = "single"
+date = "1968-11-06"
+tracks = [
+  { n = 1, title = "Daddy Sang Bass", mbid = "b26cc47d-979b-4246-82cb-fdcd9ed0d0df" },
+  { n = 2, title = "He Turned the Water Into Wine", mbid = "659fe0e1-879c-4648-a2c8-eda9204d92c2" },
+]
+
+[[release]]
+mbid = "de0ead03-22a3-3569-9c26-559dd9a059a0"
+title = "The Holy Land"
+type = "album"
+date = "1969-01"
+spotify = "2nydwfDSmSmJaFTNsWK1kG"
+tracks = [
+  { n = 1, title = "Prologue", mbid = "5eeda40c-b079-4f64-a11f-e9816c9c1873" },
+  { n = 2, title = "Land of Israel", mbid = "52a9f7fe-5f97-4842-9dfb-326add3c7299" },
+  { n = 3, title = "A Mother's Love", mbid = "a56e55ce-64fb-4e28-8da7-ea4d9faa22f1" },
+  { n = 4, title = "This Is Nazareth", mbid = "b0ab2e70-2a2f-460a-831f-f31cae04000a" },
+  { n = 5, title = "Nazarene", mbid = "a0423b05-41a0-48f7-8866-56c654211e30" },
+  { n = 6, title = "Town of Cana", mbid = "991dc84e-85fa-42d1-a28c-4a07b2e95f20" },
+  { n = 7, title = "He Turned the Water Into Wine", mbid = "efcad085-9c35-4c00-b2f8-e0a283a30ee8" },
+  { n = 8, title = "My Wife June at Sea of Galilee", mbid = "f95278fb-a2f9-462e-8b59-5a9ced97d0f5" },
+  { n = 9, title = "Beautiful Words", mbid = "64bafbb1-89b0-4a20-94f0-cc78a0b91b49" },
+  { n = 10, title = "Our Guide Jacob at Mount Tabor", mbid = "4d3e8c03-3753-4899-aa2c-9bb4ab32df7b" },
+  { n = 11, title = "The Ten Commandments", mbid = "8411ae00-9510-4640-a2dc-847c9ff904b7" },
+  { n = 12, title = "Daddy Sang Bass", mbid = "b26cc47d-979b-4246-82cb-fdcd9ed0d0df" },
+  { n = 13, title = "At the Wailing Wall", mbid = "1d089d3f-a1d4-4b6e-9b94-53b8786a41cd" },
+  { n = 14, title = "Come to the Wailing Wall", mbid = "a659658e-70ea-434c-89fa-b445ad2b8b14" },
+  { n = 15, title = "In Bethlehem", mbid = "b3d0fe13-91b3-4aa7-a517-9702d3e364da" },
+  { n = 16, title = "In Garden of Gethsemane", mbid = "7ef53759-4fa6-47cd-bd0b-1e35709cdaf0" },
+  { n = 17, title = "The Fourth Man", mbid = "6c3b3379-aaa9-4e6c-9352-19a62ac7a847" },
+  { n = 18, title = "On the Via Dolorosa", mbid = "8268c7bc-ebab-4145-8cc8-3c5d76782122" },
+  { n = 19, title = "Church of the Holy Sepulchre", mbid = "9861b78d-c975-4794-9bc7-9d8b915fc092" },
+  { n = 20, title = "At Calvary", mbid = "8beba9a2-6a11-4f44-9a55-7244ca85bb1f" },
+  { n = 21, title = "God Is Not Dead", mbid = "1ffcbebd-a816-4c93-8bd4-9e0c2c979cf9" },
+]
+
+[[release]]
+mbid = "f12ba68b-abe5-4097-abfc-74b3453e461c"
+title = "A Boy Named Sue / San Quentin"
+type = "single"
+date = "1969-07"
+tracks = [
+  { n = 1, title = "A Boy Named Sue", mbid = "2320c31e-cee7-4a92-a5d3-8cd4fa71890a" },
+  { n = 2, title = "San Quentin", mbid = "a742eaa0-69dc-4121-804d-644cb119bc27" },
+]
+
+[[release]]
+mbid = "10070cee-76b0-4e32-8743-943e656152af"
+title = "Flesh and Blood"
+type = "single"
+date = "1970"
+tracks = [
+  { n = 1, title = "Flesh and Blood", mbid = "0813c1ba-4951-4ddc-be9d-5b2db17d3140" },
+  { n = 2, title = "This Side of the Law", mbid = "f9baaafe-2803-4fd2-a8cd-9395f908f862" },
+]
+
+[[release]]
+mbid = "8953edd2-1e58-3637-9eca-acb0de70c69b"
+title = "Little Fauss and Big Halsy"
+type = "album"
+date = "1970"
+tracks = [
+  { n = 1, title = "Rollin’ Free", mbid = "9efb960f-78a2-400b-9cb2-1540b935c98a" },
+  { n = 2, title = "Ballad of Little Fauss and Big Halsy", mbid = "984305d2-dc4e-4c88-a5c9-fcd5afcc0504" },
+  { n = 3, title = "Ballad of Little Fauss and Big Halsy (instrumental)", mbid = "66ba4c48-98f9-46d0-9e06-39e6aaf87cac" },
+  { n = 4, title = "706 Union (instrumental)", mbid = "433f6130-be53-4c18-bfa4-b2a0ce137f6b" },
+  { n = 5, title = "The Little Man", mbid = "8c47f70b-e004-48ad-87b4-29d96129c060" },
+  { n = 6, title = "The Little Man (instrumental)", mbid = "9b1eada3-fcf7-4393-bbaf-cc3e3f15b6fb" },
+  { n = 7, title = "Wanted Man", mbid = "d1665b7f-321b-48b7-b547-21056042494f" },
+  { n = 8, title = "Rollin’ Free (instrumental)", mbid = "ff10fb4b-d74a-4c98-a0c4-ea438e4b11a3" },
+  { n = 9, title = "True Love Is Greater Than Friendship", mbid = "7d4c5df1-629d-42bc-baae-c658e9ef7c64" },
+  { n = 10, title = "Movin’", mbid = "fcf4eebc-97df-404a-a6e7-92145d9fbadb" },
+]
+
+[[release]]
+mbid = "98cfdc81-c6d5-31be-a63c-ee3ec1a707ec"
+title = "Hello, I’m Johnny Cash"
+type = "album"
+date = "1970-01"
+spotify = "1ET6CG74QlRHqbU1fJ5NhE"
+tracks = [
+  { n = 1, title = "Southwind", mbid = "ce9568f0-b8cb-406f-ae8c-effbd0f1f6a4" },
+  { n = 2, title = "The Devil to Pay", mbid = "e17511b2-4ea0-4d9c-af52-a1dad0c8b0ad" },
+  { n = 3, title = "’Cause I Love You", mbid = "dd71587e-0dd4-49f0-912c-136d320ef67f" },
+  { n = 4, title = "See Ruby Fall", mbid = "38c6007e-b2e1-48cf-b9b5-cd9b28246d9c" },
+  { n = 5, title = "If I Were a Carpenter", mbid = "8ddb36d6-595b-4df3-a7f5-a971b43a5c5c" },
+  { n = 6, title = "Sing a Traveling Song", mbid = "6735e885-084d-4521-8b24-054db465809b" },
+  { n = 7, title = "Route no. 1 Box 144", mbid = "10bc11c7-f8ba-43d1-8ef6-8298f205547f" },
+  { n = 8, title = "To Beat the Devil", mbid = "2820a414-c2ad-4c1d-bb4e-ceb616521d05" },
+  { n = 9, title = "Blistered", mbid = "c3b95ad5-81d1-4a23-9cdd-5c0f30329c87" },
+  { n = 10, title = "Wrinkled, Crinkled, Wadded Dollar Bill", mbid = "70b6d360-d1d1-4120-86a1-9c28e5f71833" },
+  { n = 11, title = "I’ve Got a Thing About Trains", mbid = "7434c364-d364-4f87-b02e-22d9e4f19550" },
+  { n = 12, title = "Jesus Was a Carpenter", mbid = "f4dfaa17-0b40-4391-aa24-4165648c3662" },
+]
+
+[[release]]
+mbid = "886e10a8-52d4-3dab-9e72-ae4193e0ac80"
+title = "What Is Truth / Sing a Traveling Song"
+type = "single"
+date = "1970-03-18"
+tracks = [
+  { n = 1, title = "What Is Truth", mbid = "61a98e22-1ad6-4f65-a654-cea006c8036b" },
+  { n = 2, title = "Sing a Traveling Song", mbid = "6735e885-084d-4521-8b24-054db465809b" },
+]
+
+[[release]]
+mbid = "8acf862a-2797-4135-b754-1fe58274d9c3"
+title = "I Walk the Line: Original Soundtrack Recording"
+type = "album"
+date = "1970-11"
+spotify = "2k8N8D3YBi9Xc9iQEmTARx"
+tracks = [
+  { n = 1, title = "Flesh and Blood", mbid = "096bb8ac-5781-45d3-86ac-e029b2b40efb" },
+  { n = 2, title = "I Walk the Line", mbid = "f6416d44-208e-4066-9658-6decdb396c43" },
+  { n = 3, title = "Hungry", mbid = "e3ec0c9c-e2b6-40c9-b392-40a23bb18eb1" },
+  { n = 4, title = "This Town", mbid = "e5bbad04-9f09-44af-8d77-f2115dcdd488" },
+  { n = 5, title = "This Side of the Law", mbid = "59ed0966-9199-4c77-875b-25a1a138fd6c" },
+  { n = 6, title = "Flesh and Blood (instrumental)", mbid = "9f36d892-3b1b-46e4-b75b-6706a34e39fb" },
+  { n = 7, title = "'Cause I Love You", mbid = "e86ee54a-1d23-417c-8e3e-905210eddff2" },
+  { n = 8, title = "'Cause I Love You (instrumental)", mbid = "26876f91-d19b-40f7-bb90-1de4dcf1a016" },
+  { n = 9, title = "The World's Gonna Fall on You", mbid = "696577c9-02d2-4f12-8fe3-21a29af9d8b5" },
+  { n = 10, title = "Face of Despair", mbid = "ee3cf489-fcb9-4179-b480-927b6a1be361" },
+  { n = 11, title = "Standing on the Promises / Amazing Grace", mbid = "1bf5d43f-5b19-4a73-afca-3ebdb7bf6fa0" },
+]
+
+[[release]]
+mbid = "cdb18a78-c0e6-44e5-bf95-86aad4c9ceb4"
+title = "Man in Black / Little Bit of Yesterday"
+type = "single"
+date = "1971-02-26"
+tracks = [
+  { n = 1, title = "Man in Black", mbid = "1259097a-32a7-457d-b321-a98f57e6edb0" },
+  { n = 2, title = "Little Bit of Yesterday", mbid = "7d1216cf-d87d-4887-abb9-60223caf91d5" },
+]
+
+[[release]]
+mbid = "4c301360-e5ef-3a4c-befc-1ef642de8b50"
+title = "Man in Black"
+type = "album"
+date = "1971-05"
+spotify = "3fH6txVtapyIaCdoJkUNTd"
+tracks = [
+  { n = 1, title = "The Preacher Said, ‘Jesus Said’", mbid = "ca7c022e-f67a-428a-a2f3-9e28d15ff964" },
+  { n = 2, title = "Orphan of the Road", mbid = "e2d597a7-b765-4473-9713-c25becb3115f" },
+  { n = 3, title = "You’ve Got a New Light Shining in Your Eyes", mbid = "7dd7c413-0e65-4544-97ee-24e999f882ee" },
+  { n = 4, title = "If Not for Love", mbid = "c29b23ef-b2b4-4203-af29-20a250b334b0" },
+  { n = 5, title = "Man in Black", mbid = "1259097a-32a7-457d-b321-a98f57e6edb0" },
+  { n = 6, title = "Singin’ in Viet Nam Talkin’ Blues", mbid = "1386a94d-da7b-462f-b2d0-953518b7f078" },
+  { n = 7, title = "Ned Kelly", mbid = "dea528ee-1d13-4c79-9a7f-d04dd5fad9f0" },
+  { n = 8, title = "Look for Me", mbid = "12f99b96-0633-40db-99f2-78b95ee1bd57" },
+  { n = 9, title = "Dear Mrs.", mbid = "2dce344a-ffbb-42ce-97d4-2ad575b54ff3" },
+  { n = 10, title = "I Talk to Jesus Every Day", mbid = "d8935be9-60d5-47a8-a0fd-28cdb793e433" },
+]
+
+[[release]]
+mbid = "bcec6a22-b4ed-4bea-b366-0a56057425eb"
+title = "No Need to Worry"
+type = "single"
+date = "1971-08-05"
+tracks = [
+  { n = 1, title = "No Need to Worry", mbid = "bbe79512-c8ad-40b7-bb88-8c783d45437c" },
+  { n = 2, title = "I’ll Be Loving You", mbid = "4c7980b3-37b2-4794-80d0-793ce2716769" },
+]
+
+[[release]]
+mbid = "7201df58-d4e8-37cc-ba0f-c448cc8bc578"
+title = "America: A 200-Year Salute in Story and Song"
+type = "album"
+date = "1972"
+spotify = "1ijWwpd8P2qOljFRfZMfzm"
+tracks = [
+  { n = 1, title = "Opening Dialogue", mbid = "dd833d5b-2c70-460e-a818-7711cc0eb063" },
+  { n = 2, title = "Paul Revere", mbid = "7ed6eb0c-7e03-4157-97d5-cfa703fc7ebd" },
+  { n = 3, title = "Begin West Movement", mbid = "fb7780c0-bb34-4d76-8a94-a33c4ee950aa" },
+  { n = 4, title = "Road to Kaintuck", mbid = "7cbd8f40-277f-46ca-9fb1-60a04f24e38b" },
+  { n = 5, title = "To the Shining Mountains", mbid = "9971b539-24b7-4686-bebe-84af2b32cf9d" },
+  { n = 6, title = "The Battle of New Orleans", mbid = "676dfc63-32c1-4c97-9c00-0422c232c43b" },
+  { n = 7, title = "Southwestward", mbid = "33fc632f-5b57-45e3-84f0-7d64501f0aab" },
+  { n = 8, title = "Remember the Alamo", mbid = "3f26a990-c2fa-4e4d-8947-dd22be1182ff" },
+  { n = 9, title = "Opening the West", mbid = "b812069d-8340-4a3e-a2b7-9b192ee4e30c" },
+  { n = 10, title = "Lorena", mbid = "b33b938d-187d-4035-af48-b6ab239867bc" },
+  { n = 11, title = "The Gettysburg Address", mbid = "858e8826-d2ea-4790-a8c2-7a5c4e811122" },
+  { n = 12, title = "The West", mbid = "5f563e4d-030f-4587-82df-0c570ec8cbb5" },
+  { n = 13, title = "Big Foot", mbid = "ad696775-ce6a-4757-94c7-6e7975fb85a2" },
+  { n = 14, title = "Like a Young Colt", mbid = "44215550-94b6-4f35-ae43-0fd28dca133a" },
+  { n = 15, title = "Mister Garfield", mbid = "555c2a02-5d76-4f76-aa22-4a73b636141a" },
+  { n = 16, title = "A Proud Land", mbid = "a15f01e0-eb88-40d5-9065-5e9cb375bd8b" },
+  { n = 17, title = "The Big Battle", mbid = "cccc9a1b-7220-4ee8-8e0b-d29c5e80217f" },
+  { n = 18, title = "On Wheels and Wings", mbid = "43180de1-6188-4da1-bed9-64f88f1f282b" },
+  { n = 19, title = "Come Take a Trip in My Airship", mbid = "c0018c4b-efa5-4a1b-979c-13cba5778fe0" },
+  { n = 20, title = "Reaching for the Stars", mbid = "35f03246-3cc8-49f7-8f89-465296212fd6" },
+  { n = 21, title = "These Are My People", mbid = "e2ae85c7-a094-4ead-8291-840b251b6a82" },
+]
+
+[[release]]
+mbid = "79620023-4a8e-3809-b103-37a37fc09dd9"
+title = "A Thing Called Love"
+type = "album"
+date = "1972-04"
+spotify = "27u4epCdDfTiogQolAomAl"
+tracks = [
+  { n = 1, title = "Kate", mbid = "dacd94db-4b60-4edb-8401-07e4db0b5760" },
+  { n = 2, title = "Melva’s Wine", mbid = "5a103f7f-2f16-4f45-9287-6e1fddc52293" },
+  { n = 3, title = "A Thing Called Love", mbid = "8234286f-67f1-4f74-828c-ddc7e523ec42" },
+  { n = 4, title = "I Promise You", mbid = "ca54224b-0d29-478a-9df6-bfac0a178d0a" },
+  { n = 5, title = "Papa Was a Good Man", mbid = "7ebd50d0-960e-497c-ba1e-888abab51fba" },
+  { n = 6, title = "Tear Stained Letter", mbid = "c53ebe2d-5d44-46bf-b2ad-c84411595356" },
+  { n = 7, title = "Mississippi Sand", mbid = "9a965273-219d-40ee-921e-bb9e891ef360" },
+  { n = 8, title = "Daddy", mbid = "ef7a5ffe-6eac-498d-b9c6-5b220a5ea2da" },
+  { n = 9, title = "Arkansas Lovin’ Man", mbid = "1ec61609-b2db-4e1e-8a7c-42dc571fa116" },
+  { n = 10, title = "The Miracle Man", mbid = "36667f6d-b62e-4e69-9cc4-8cdf9f8641eb" },
+]
+
+[[release]]
+mbid = "d19c3fe9-18d6-4a2c-8d50-9c7104425dab"
+title = "The Loving Gift"
+type = "single"
+date = "1972-12-15"
+tracks = [
+  { n = 1, title = "The Loving Gift", mbid = "f8944186-05e8-42f2-88f6-168c3899ccff" },
+  { n = 2, title = "Help Me Make It Through the Night", mbid = "4c8d2d78-132b-4223-9dea-d5baec5ecd03" },
+]
+
+[[release]]
+mbid = "ac7804d4-7c88-358b-b02e-98022495e51e"
+title = "Any Old Wind That Blows"
+type = "album"
+date = "1973"
+spotify = "2ySyO481ooJMsdhPUu2Gsq"
+tracks = [
+  { n = 1, title = "Any Old Wind That Blows", mbid = "d09d9687-c275-4493-8335-72fb29bc8da7" },
+  { n = 2, title = "Kentucky Straight", mbid = "78cacab9-47f2-4ca2-a46e-7ba4807f63a3" },
+  { n = 3, title = "The Loving Gift", mbid = "f8944186-05e8-42f2-88f6-168c3899ccff" },
+  { n = 4, title = "The Good Earth", mbid = "352cf558-d4c5-47fc-87d5-90cf591ca6c3" },
+  { n = 5, title = "Best Friend", mbid = "858d1486-0a49-4902-acd5-e94c49bf4b96" },
+  { n = 6, title = "Oney", mbid = "0b05fc0b-d47f-42b9-b87c-065b9651421b" },
+  { n = 7, title = "The Ballad of Annie Palmer", mbid = "8f2ab330-0048-4063-a68b-fb19090574ae" },
+  { n = 8, title = "Too Little, Too Late", mbid = "9964b13a-0543-481c-8c6b-c117b89b1946" },
+  { n = 9, title = "If I Had a Hammer", mbid = "dc5b4652-8ef2-4970-a34d-f08f62e24cf1" },
+  { n = 10, title = "Country Trash", mbid = "ba540cbf-1ad2-4a23-b4fb-41999fe041f5" },
+  { n = 11, title = "Welcome Back Jesus", mbid = "eec6863d-966e-46a1-b62c-252ea1b5244e" },
+]
+
+[[release]]
+mbid = "5d783581-59e0-4453-8fc0-16680e9365e5"
+title = "Johnny Cash and His Woman"
+type = "album"
+date = "1973"
+spotify = "0u9hPjqxP2OFXFHjQYMj3f"
+tracks = [
+  { n = 1, title = "The Color of Love", mbid = "5b19b1fb-1280-4eff-8b5b-1e24ec19d25c" },
+  { n = 2, title = "Saturday Night in Hickman County", mbid = "1e9602fb-7c25-4606-94e8-ddb1bccf399e" },
+  { n = 3, title = "Allegheny", mbid = "91e611e1-58d8-45b9-acea-83179a3006fe" },
+  { n = 4, title = "Life Has Its Little Ups and Downs", mbid = "6c6bc02e-adcb-4528-8c68-8abd3cd1d5b4" },
+  { n = 5, title = "Matthew 24 (Is Knocking at the Door)", mbid = "f311be24-2b21-4ff7-a026-6889a5fcb057" },
+  { n = 6, title = "The City of New Orleans", mbid = "efdefaa8-a04a-468a-9e95-b0e8fd214d73" },
+  { n = 7, title = "Tony", mbid = "387280a3-e61e-4efd-9620-9c5b5736fb6c" },
+  { n = 8, title = "The Pine Tree", mbid = "b9dede02-4792-4fe5-9d47-5262559ef2e9" },
+  { n = 9, title = "We're for Love", mbid = "2087ab56-b4c8-4ab5-bc97-26270f705277" },
+  { n = 10, title = "Godshine", mbid = "41bd0c6e-3fac-45a3-9306-d63c8110c144" },
+]
+
+[[release]]
+mbid = "a9f9599b-75bc-4267-8cfc-c37a2ca17d5a"
+title = "The Gospel Road"
+type = "album"
+date = "1973"
+tracks = [
+  { n = 1, title = "The Gospel Road (part 1 of 4)", mbid = "a02f23a8-77f7-461d-ac3f-43bb6132aaf9" },
+  { n = 2, title = "The Gospel Road (part 2 of 4)", mbid = "ce1c543b-7567-4a61-9f4c-48a9b3ae2bc3" },
+  { n = 3, title = "The Gospel Road (part 3 of 4)", mbid = "5796672c-890a-4498-a06c-965abcbce0bc" },
+  { n = 4, title = "The Gospel Road (part 4 of 4)", mbid = "fa4100b7-fb19-4106-ba2a-f41664e86adc" },
+]
+
+[[release]]
+mbid = "21a64b07-01f0-457d-910e-079e88a23651"
+title = "Praise the Lord and Pass the Soup"
+type = "single"
+date = "1973-06-22"
+tracks = [
+  { n = 1, title = "Praise the Lord and Pass the Soup", mbid = "d7003e0a-4e56-4741-a6a8-87228d28e8dc" },
+  { n = 2, title = "The Ballad of Barbara", mbid = "7d6e3c29-a386-4623-8bfe-9d78dc7a8d2f" },
+]
+
+[[release]]
+mbid = "b41dee61-34b7-4800-9aad-6961b3d5b054"
+title = "Pick the Wildwood Flower"
+type = "single"
+date = "1973-10-01"
+tracks = [
+  { n = 1, title = "Pick the Wildwood Flower", mbid = "94333ff0-3707-4e69-ad8e-bc719d47e982" },
+  { n = 2, title = "Diamonds in the Rough", mbid = "dfdf9781-7046-45fd-a322-bb25f91a0d1b" },
+]
+
+[[release]]
+mbid = "a7e836c8-88d8-3e70-a235-7d4529eb5304"
+title = "Ragged Old Flag"
+type = "album"
+date = "1974-04-05"
+spotify = "58GuOKcc0ieyCwfPdoxBqQ"
+tracks = [
+  { n = 1, title = "Ragged Old Flag", mbid = "6b00a1fe-618e-4210-b4ba-9903e92b96f3" },
+  { n = 2, title = "Don’t Go Near the Water", mbid = "f075a7a7-f6d1-4759-837a-e78b5817c0a4" },
+  { n = 3, title = "All I Do Is Drive", mbid = "c618c89c-66ec-45b9-8358-bca4dbfc8b79" },
+  { n = 4, title = "Southern Comfort", mbid = "e1a559ce-7e82-4ab1-9cf7-f55ba8a679b7" },
+  { n = 5, title = "King of the Hill", mbid = "a7c23b5e-b3e1-4bc6-b1a5-9371e5f72654" },
+  { n = 6, title = "Pie in the Sky", mbid = "e5754517-4ce2-4a94-b0c7-71a3c66ceb8e" },
+  { n = 7, title = "Lonesome to the Bone", mbid = "69059693-7a82-44b4-85fc-9521e928d925" },
+  { n = 8, title = "While I’ve Got It on My Mind", mbid = "7f1400fc-66e9-4bfa-a13b-76c553595c4b" },
+  { n = 9, title = "Good Morning Friend", mbid = "1b9d1216-9337-4083-8344-c3dab229114b" },
+  { n = 10, title = "I’m a Worried Man", mbid = "646a82fa-01ad-45f6-9a13-c3a37b4bdea9" },
+  { n = 11, title = "Please Don’t Let Me Out", mbid = "95d35211-c13e-45eb-aac7-1a795113ecb1" },
+  { n = 12, title = "What on Earth Will You Do (For Heaven’s Sake)", mbid = "827dd2fe-f941-4f11-9bbc-29829a816929" },
+]
+
+[[release]]
+mbid = "19095126-f289-44ec-89f6-a559bceaff64"
+title = "The Junkie and the Juicehead Minus Me"
+type = "album"
+date = "1974-09-01"
+spotify = "5P3bgn4DnoYEhaHPuLyaWY"
+tracks = [
+  { n = 1, title = "The Junkie and the Juicehead (Minus Me)", mbid = "068fd12e-9431-4ecd-bc5b-614348e02a2c" },
+  { n = 2, title = "Don’t Take Your Guns to Town", mbid = "e15f3387-6324-4ecc-a1d5-5bc6779e45f2" },
+  { n = 3, title = "Broken Freedon Song", mbid = "85f7b4e0-561f-4b5a-8dc9-1f3105abb7d0" },
+  { n = 4, title = "I Do Believe", mbid = "78fe6e5d-910f-4981-a52a-cf78fa898c36" },
+  { n = 5, title = "Ole Stewfoot", mbid = "62adafc7-fa18-4683-ae66-293f3d50b74f" },
+  { n = 6, title = "Keep on the Sunny Side", mbid = "bff8c8f7-ffb2-4716-8212-8ef932ca14fe" },
+  { n = 7, title = "Father and Daughter (Father and Son)", mbid = "a93881ac-273f-4f0f-bb44-f343c57f3010" },
+  { n = 8, title = "Crystal Chandeliers and Burgundy", mbid = "1cf9ed32-161f-4ba4-bc9f-e0f5077bbc95" },
+  { n = 9, title = "Friendly Gates", mbid = "8dc526c8-b61c-44fe-a94e-9cc2cdd24198" },
+  { n = 10, title = "Billy & Rex & Oral & Bob", mbid = "5a8a06b1-b647-46b4-924b-5738b52444a5" },
+  { n = 11, title = "Jesus", mbid = "0d6c8fe3-3fc2-43d3-aa36-a954fbc896c3" },
+  { n = 12, title = "Lay Back Woman", mbid = "02b6d784-04db-4e3d-a0e8-71e5503482b0" },
+]
+
+[[release]]
+mbid = "458e8cad-8269-3961-a7e4-b63a075918b6"
+title = "Johnny Cash Sings Precious Memories"
+type = "album"
+date = "1975-01"
+spotify = "096qohNqDFdmGDDuvdeQEW"
+tracks = [
+  { n = 1, title = "Precious Memories", mbid = "8519cbe6-0b0b-4023-a8d5-e4f17809997c" },
+  { n = 2, title = "Rock of Ages", mbid = "9b95331a-9c66-4558-abed-52e779f62925" },
+  { n = 3, title = "The Old Rugged Cross", mbid = "254e36c2-d0d5-434c-a3aa-87ab74b42709" },
+  { n = 4, title = "Softly and Tenderly", mbid = "703c952c-c4c5-420e-9277-6f3047f2a948" },
+  { n = 5, title = "In the Sweet by and By", mbid = "7e2b6acf-d7ea-4bed-88aa-b93be0421212" },
+  { n = 6, title = "Just as I Am", mbid = "b3ace00a-f221-484c-866e-9ca572e12129" },
+  { n = 7, title = "Farther Along", mbid = "9aa82131-d869-408c-a81c-b715433d6d1a" },
+  { n = 8, title = "When the Roll Is Called Up Yonder", mbid = "e37cf134-a4b2-47c9-994a-d1f765939f8d" },
+  { n = 9, title = "Amazing Grace", mbid = "a3ece4e2-af42-4141-9144-18dc876dc536" },
+  { n = 10, title = "At the Cross", mbid = "009b2a17-fd6e-4859-b42a-84431de9a958" },
+  { n = 11, title = "Have Thine Own Way Lord", mbid = "d6752ab9-fb22-4fc9-8143-a29eaaa56001" },
+]
+
+[[release]]
+mbid = "6f6628d3-1659-33b0-91ae-dd1ee6d24aa5"
+title = "The Johnny Cash Children’s Album"
+type = "album"
+date = "1975-01"
+tracks = [
+  { n = 1, title = "Nasty Dan", mbid = "f71a88bb-1e23-49f4-98d4-fa0e03477422" },
+  { n = 2, title = "One and One Makes Two", mbid = "75a2062a-eced-4bd6-843c-4cd776fe4e5b" },
+  { n = 3, title = "I Got a Boy and His Name Is John", mbid = "14faf69b-0987-448b-bd94-f825b1e46b60" },
+  { n = 4, title = "Little Magic Glasses", mbid = "ad3c4699-fcb6-45bc-a05e-f095ea4bba44" },
+  { n = 5, title = "Miss Tara", mbid = "c6eb54f3-228b-40d4-99d5-1e308d6b3b21" },
+  { n = 6, title = "Dinosaur Song", mbid = "67cafe0b-69ee-4942-a198-c074f6beafc0" },
+  { n = 7, title = "Tiger Whitehead", mbid = "e840822d-96c0-4f1f-8505-67817eef8031" },
+  { n = 8, title = "Call of the Wild", mbid = "48e8ce27-d3e5-40ec-82a2-d3d3c74f6911" },
+  { n = 9, title = "Little Green Fountain", mbid = "ff9942a7-bd61-4cec-b931-2e2ee0514618" },
+  { n = 10, title = "Old Shep", mbid = "ba8376a6-8060-4d10-a5f1-60f78696dd68" },
+  { n = 11, title = "(The) Timber Man", mbid = "c0006f23-b544-42d1-b1fe-5dc04f4bb308" },
+]
+
+[[release]]
+mbid = "c2c96c62-f99a-39db-adb1-9b7114e033d1"
+title = "John R. Cash"
+type = "album"
+date = "1975-03"
+spotify = "05FCZ0HDUFuPTvOU87GnKi"
+tracks = [
+  { n = 1, title = "My Old Kentucky Home (Turpentine and Dandelion Wine)", mbid = "63c4ddce-5943-44d8-97e1-8fb8d8432723" },
+  { n = 2, title = "Hard Times Comin’", mbid = "77a8541f-4b9d-4b1e-a598-41b255375e2a" },
+  { n = 3, title = "The Lady Came From Baltimore", mbid = "6366b491-407f-4fff-893a-1aa550d800ff" },
+  { n = 4, title = "Lonesome to the Bone", mbid = "8e8b5a8f-48b7-474f-a0ac-e5e889443443" },
+  { n = 5, title = "The Night They Drove Old Dixie Down", mbid = "02343504-2384-4461-a42a-472fde89b370" },
+  { n = 6, title = "Clean Your Own Tables", mbid = "16170dd5-8e2c-44d7-a014-c3c96d6d3dc5" },
+  { n = 7, title = "Jesus Was Our Saviour (Cotton Was Our King)", mbid = "2478c6d3-546d-4928-98b0-4e6cbc50380e" },
+  { n = 8, title = "Reason to Believe", mbid = "9a0d50c1-615e-4c95-a044-026b820ad198" },
+  { n = 9, title = "Cocaine Carolina", mbid = "de89150d-6690-4130-be9c-447de631aefa" },
+  { n = 10, title = "Smokey Factory Blues", mbid = "ba085d5a-997e-4707-8116-159d51956aac" },
+]
+
+[[release]]
+mbid = "7fe38ba5-1e2a-3a14-81e5-cae7c8c9520d"
+title = "Look at Them Beans"
+type = "album"
+date = "1975-09"
+spotify = "5Mh8ASVdOSNEZlLMxiYjl3"
+tracks = [
+  { n = 1, title = "Texas – 1947", mbid = "10349fed-4952-4c3e-9a5e-1249c854e57b" },
+  { n = 2, title = "What Have You Got Planned Tonight, Diana", mbid = "34e6a269-876c-46e7-a114-fcca8b46d54f" },
+  { n = 3, title = "Look at Them Beans", mbid = "c2842bfa-9095-419d-b8fb-6c78df275ae2" },
+  { n = 4, title = "No Charge", mbid = "9b274159-484f-42bc-bba3-4727e06974d3" },
+  { n = 5, title = "I Hardly Ever Sing Beer Drinking Songs", mbid = "1c560b22-8ce4-409f-9032-6a75c2da282b" },
+  { n = 6, title = "Down the Road I Go", mbid = "53d6667f-d3c2-4c20-a546-0c3d003a2a88" },
+  { n = 7, title = "I Never Met a Man Like You Before", mbid = "e45703c6-2d50-4c17-8ffc-da4ed8a37752" },
+  { n = 8, title = "All Around Cowboy", mbid = "ba00d3fb-1af8-4192-b246-1d59ee75e282" },
+  { n = 9, title = "Gone", mbid = "e851299f-1dbf-46b8-a10c-308f6ce83bcc" },
+  { n = 10, title = "Down at Drippin’ Springs", mbid = "3bc8d394-0193-4ee1-b7f9-1488750d117a" },
+]
+
+[[release]]
+mbid = "fb232775-b189-3af3-bbcc-47aaf5da0e3f"
+title = "One Piece at a Time"
+type = "album"
+date = "1976-05"
+spotify = "3cvJNkbrztr55SR4hhAw67"
+tracks = [
+  { n = 1, title = "Let There Be Country", mbid = "d3c447a7-8920-4424-9328-eeb9e448ea73" },
+  { n = 2, title = "One Piece at a Time", mbid = "94273c77-41e1-4286-804e-21c714c77a0d" },
+  { n = 3, title = "In a Young Girl’s Mind", mbid = "a91315f5-ddcf-422a-9759-418596a14f7a" },
+  { n = 4, title = "Mountain Lady", mbid = "b0ce5519-aa02-45ca-b2b8-a24ca92acf12" },
+  { n = 5, title = "Michigan City Howdy Do", mbid = "e4e70111-2969-4c4e-bff4-7a6c4086d0d5" },
+  { n = 6, title = "Sold Out of Flag Poles", mbid = "9e7ad7c6-61e0-4308-98ba-b04b74ff1eaf" },
+  { n = 7, title = "Committed to Parkview", mbid = "39300468-e475-4d4e-9504-bb7c501cc858" },
+  { n = 8, title = "Daughter of a Railroad Man", mbid = "484db383-3333-4e81-90ab-48de83b8b137" },
+  { n = 9, title = "Love Has Lost Again", mbid = "580c3251-e790-4aae-861d-cdfe3efcffcc" },
+  { n = 10, title = "Go on Blues", mbid = "e4c57f27-020f-4848-bbf8-45b6d40e0454" },
+]
+
+[[release]]
+mbid = "f13e780c-0076-4f71-85bd-5f7b8f2ac318"
+title = "It’s All Over"
+type = "single"
+date = "1976-09"
+tracks = [
+  { n = 1, title = "It’s All Over", mbid = "5c212b35-9336-4644-b2d2-22ea0eb3b5c8" },
+  { n = 2, title = "Ridin’ on the Cotton Belt", mbid = "d162b0e2-6f4d-4f3a-8dce-9a043f529c31" },
+]
+
+[[release]]
+mbid = "209f8df8-7033-4827-b0d3-097b82d00a8a"
+title = "Old Time Feeling"
+type = "single"
+date = "1976-10"
+tracks = [
+  { n = 1, title = "Old Time Feeling", mbid = "8bf10347-d13f-4ed6-9270-f4764c3f398c" },
+  { n = 2, title = "Far Side Banks of Jordan", mbid = "407ef744-7331-4a72-8aac-19076bf3d3bf" },
+]
+
+[[release]]
+mbid = "7c68f93d-f042-4fae-a4e7-7bcc027df3b6"
+title = "The Last Gunfighter Ballad"
+type = "album"
+date = "1977-01"
+spotify = "1eNBAGa3uMUCSdGb1DG5or"
+tracks = [
+  { n = 1, title = "I Will Dance With You", mbid = "0b31b0e3-1554-41ba-aa47-a6b61c985888" },
+  { n = 2, title = "The Last Gunfighter Ballad", mbid = "f95afade-0808-4d4c-8c2b-93e4928a43b7" },
+  { n = 3, title = "Far Side Banks of Jordan", mbid = "407ef744-7331-4a72-8aac-19076bf3d3bf" },
+  { n = 4, title = "Ridin’ on the Cotton Belt", mbid = "9d3579fa-b0c8-456e-9db7-d71b1156615c" },
+  { n = 5, title = "Give It Away", mbid = "e4d78581-71f6-45c3-802b-dddf39fe9230" },
+  { n = 6, title = "You’re So Close to Me", mbid = "d4161ae0-ce15-4013-828f-8f48e744ac44" },
+  { n = 7, title = "City Jail", mbid = "86877b61-b217-4cb3-9089-ba8f4489b0fc" },
+  { n = 8, title = "Cindy, I Love You", mbid = "dfebd562-ea8c-4278-9d85-8e7dedfca301" },
+  { n = 9, title = "Ballad of Barbara", mbid = "cd5a9e4e-5dc0-40ad-ba0e-4f0874510321" },
+  { n = 10, title = "That Silver Haired Daddy of Mine", mbid = "11a1e48f-72af-4423-b65e-1387cb96538c" },
+]
+
+[[release]]
+mbid = "198fc609-4304-4f0a-94a3-e7a137320fc4"
+title = "The Rambler"
+type = "album"
+date = "1977-07"
+spotify = "4ILt0IpjcGEEpXOotZ7dDY"
+tracks = [
+  { n = 1, title = "Hit the Road and Go", mbid = "84b20bba-86d7-42ef-a351-00d37b787065" },
+  { n = 2, title = "Dialogue #1", mbid = "d04df7b8-3dfb-4228-905e-3253b1b6302e" },
+  { n = 3, title = "If It Wasn’t for the Wabash River", mbid = "0aa5d77c-e579-4e3e-bc10-1d8f106420a6" },
+  { n = 4, title = "Dialogue #2", mbid = "261ddb37-7d64-488b-bf4d-33016443577d" },
+  { n = 5, title = "Lady", mbid = "eeee52b5-4161-46d9-93b7-ae1d4cb81852" },
+  { n = 6, title = "Dialogue #3", mbid = "4047f7ba-32e5-4c28-bf77-f262ef4329d7" },
+  { n = 7, title = "After the Ball", mbid = "e7b35b92-0b04-41a0-aa96-a04ce8f7755b" },
+  { n = 8, title = "Dialogue #4", mbid = "69fe51ee-b1b1-4057-8f5a-df56781d0e38" },
+  { n = 9, title = "No Earthly Good", mbid = "312bdb73-0770-4cf0-b0e3-2fd7ee777fc6" },
+  { n = 10, title = "Dialogue #5", mbid = "6e9d52a2-0365-43b0-92e0-450a6ef71c9a" },
+  { n = 11, title = "A Wednesday Car", mbid = "27e70854-81eb-4a36-91d8-1c261eaa4e58" },
+  { n = 12, title = "Dialogue #6", mbid = "2c0a134c-d7c5-4d0b-91b4-a3cb1236d899" },
+  { n = 13, title = "My Cowboy’s Last Ride", mbid = "a181cdd2-b7f5-4aaa-980c-725739179843" },
+  { n = 14, title = "Dialogue #7", mbid = "fe9dde8f-88c6-489f-9bf6-20b9b47f9c05" },
+  { n = 15, title = "Calilou", mbid = "9ddde0c4-8222-4a4a-9574-198e7ce77592" },
+  { n = 16, title = "Dialogue #8", mbid = "1516bcf3-c7ed-4422-95f3-96864352f9b2" },
+]
+
+[[release]]
+mbid = "c9b1d1fa-c907-46f3-8d7c-fa72f7eea5a2"
+title = "I Will Rock and Roll With You"
+type = "single"
+date = "1978"
+tracks = [
+  { n = 1, title = "I Will Rock and Roll With You", mbid = "3a0d0a6e-2755-4930-836b-063fe30c3df7" },
+  { n = 2, title = "A Song for the Life", mbid = "1e7317b1-fef0-4e88-8a36-4943f176237c" },
+]
+
+[[release]]
+mbid = "7eea0648-3629-4670-99df-f7cd5291d347"
+title = "I Would Like To See You Again / Lately"
+type = "single"
+date = "1978"
+tracks = [
+  { n = 1, title = "I Would Like to See You Again", mbid = "fde250f8-1918-4068-b985-f91d623f62c6" },
+  { n = 2, title = "Lately", mbid = "fc3af4d5-233a-4645-8762-7d741301e4a6" },
+]
+
+[[release]]
+mbid = "5b34c369-8d4e-4d6e-b887-ec23a0dd17e8"
+title = "Gone Girl"
+type = "album"
+date = "1978-01-01"
+spotify = "7z2djJtIKZPZtPeTk2VXFq"
+tracks = [
+  { n = 1, title = "Gone Girl", mbid = "2e0acaed-485f-4ca9-91c4-ccb975ce076c" },
+  { n = 2, title = "I Will Rock and Roll With You", mbid = "590a6282-c95c-41be-840c-6b858b7aeb8a" },
+  { n = 3, title = "The Diplomat", mbid = "a5f88b27-2244-4888-8863-06a80586c2a9" },
+  { n = 4, title = "No Expectations", mbid = "8dfa5927-c0a4-49da-9b4e-a4a29b411247" },
+  { n = 5, title = "It Come and Goes", mbid = "eb494eea-61c9-42e8-aed5-5697d999e368" },
+  { n = 6, title = "It’ll Be Her", mbid = "78bf76b6-a349-4024-a546-c3c569b24d89" },
+  { n = 7, title = "The Gambler", mbid = "e3f1c428-0ee7-4416-b10f-bfea81f5ecde" },
+  { n = 8, title = "Cajun Born", mbid = "cd117766-2621-4d1e-a7a9-be60d1a98453" },
+  { n = 9, title = "You and Me", mbid = "6222a546-7469-4f68-9e59-955be5f8fc5e" },
+  { n = 10, title = "Song for the Life", mbid = "1e7317b1-fef0-4e88-8a36-4943f176237c" },
+]
+
+[[release]]
+mbid = "c6cc5722-1ef3-3e52-838a-91d5f44b584f"
+title = "I Would Like to See You Again"
+type = "album"
+date = "1978-04"
+spotify = "0c8oDDC001AyGiDZCh2EMk"
+tracks = [
+  { n = 1, title = "I Would Like to See You Again", mbid = "fde250f8-1918-4068-b985-f91d623f62c6" },
+  { n = 2, title = "Lately", mbid = "fc3af4d5-233a-4645-8762-7d741301e4a6" },
+  { n = 3, title = "I Wish I Was Crazy Again", mbid = "f0efb6dc-4392-4815-bb1c-cad33dfa0030" },
+  { n = 4, title = "Who’s Gene Autry?", mbid = "91fa4b00-8b15-422f-bbea-fe39d37817a0" },
+  { n = 5, title = "Hurt So Bad", mbid = "adf27367-1b46-4179-8221-caee945f3e09" },
+  { n = 6, title = "I Don’t Think I Could Take You Back Again", mbid = "e8257cda-d1bb-4bbb-84a7-0569c31cd484" },
+  { n = 7, title = "Abner Brown", mbid = "8c1fb5ff-6c7b-4023-a799-c6f0d0a8a55e" },
+  { n = 8, title = "After Taxes", mbid = "c8f82cce-0457-4b87-ac3a-cda3eb36e7a4" },
+  { n = 9, title = "There Ain’t No Good Chain Gang", mbid = "c7ff2b6f-4e82-44a1-a379-fe9855fa0249" },
+  { n = 10, title = "That’s the Way It Is", mbid = "270c9ee6-7bf2-4c87-917b-ba0cd7f47e43" },
+  { n = 11, title = "I’m Alright Now", mbid = "c83b3c0a-ceb2-49c6-91ce-4f533a3ead87" },
+]
+
+[[release]]
+mbid = "de946e55-93a7-4234-9be6-908e6973fa87"
+title = "There Ain’t No Good Chain Gang"
+type = "single"
+date = "1978-06-02"
+tracks = [
+  { n = 1, title = "There Ain't No Good Chain Gang", mbid = "d27a014d-54d1-4ee8-9dfb-c391e68dc97f" },
+  { n = 2, title = "I Wish I Was Crazy Again", mbid = "3be7f27a-1e6b-474c-87db-76c6f706aaf7" },
+]
+
+[[release]]
+mbid = "2ec3dc56-82eb-439f-bc42-0ab6ddc80eb9"
+title = "A Believer Sings the Truth"
+type = "album"
+date = "1979"
+tracks = [
+  { disc = 1, n = 1, title = "Wings in the Morning", mbid = "e0aa8da6-06d2-4fee-832f-c0edf1190b22" },
+  { disc = 1, n = 2, title = "Gospel Boogie (A Wonderful Time Up There)", mbid = "2167576e-1134-4e9f-a0e0-130dc511fc63" },
+  { disc = 1, n = 3, title = "Over the Next Hill", mbid = "d07f48d9-8554-42d0-94a7-e41a477a908d" },
+  { disc = 1, n = 4, title = "He's Alive", mbid = "8837618f-7c9c-4cc8-8fb8-46c0c18e7057" },
+  { disc = 1, n = 5, title = "I've Got Jesus in My Soul", mbid = "ea707201-146d-45f1-bebb-f76815f76619" },
+  { disc = 1, n = 6, title = "When He Comes", mbid = "57f20163-5008-4a3c-ba5e-54fcc32bb447" },
+  { disc = 1, n = 7, title = "I Was There When It Happened (So I Guess I Ought to Know)", mbid = "cfaa43a9-55b2-4e36-bbce-0d7d8ba829fd" },
+  { disc = 1, n = 8, title = "I'm a Newborn Man", mbid = "08d1c2dd-9da7-4fac-8cd7-67ba7f9d50c8" },
+  { disc = 1, n = 9, title = "There Are Strange Things Happening Every Day", mbid = "0ca2cbc5-20ef-4fd5-b5d3-98df1f3c3818" },
+  { disc = 1, n = 10, title = "Children Go Where I Send Thee", mbid = "18764037-53a9-4cbe-be59-ec71bd8cb1ab" },
+  { disc = 2, n = 1, title = "I'm Just an Old Chunk of Coal", mbid = "6e57e20e-cee4-40bf-8bb2-cd64a9dbcffc" },
+  { disc = 2, n = 2, title = "Lay Me Down in Dixie", mbid = "d3c2fcbd-9abc-4c08-9e0c-74e677e52d6f" },
+  { disc = 2, n = 3, title = "Don't Take Everybody for Your Friend", mbid = "20034148-deee-46ec-8410-41a59c0feb87" },
+  { disc = 2, n = 4, title = "You'll Get Yours, I'll Get Mine", mbid = "30dba9a2-ae76-47a9-bafe-2ad4d32ad228" },
+  { disc = 2, n = 5, title = "Oh Come, Angel Band", mbid = "8138e806-05d2-4b0d-8f96-da08087de10e" },
+  { disc = 2, n = 6, title = "This Train Is Bound for Glory", mbid = "5c9fc39c-00f7-40d3-af19-f6f7c4f0fc2c" },
+  { disc = 2, n = 7, title = "I'm Gonna Try to Be That Way", mbid = "6088f059-8e08-4b4b-a38b-c7256efd6061" },
+  { disc = 2, n = 8, title = "What on Earth (Will You Do for Heavens Sake)", mbid = "efd6f71b-8146-445e-a6a1-5c80f4a43837" },
+  { disc = 2, n = 9, title = "That's Enough", mbid = "e79993f1-4f80-47d4-bb11-a26565962811" },
+  { disc = 2, n = 10, title = "The Greatest Cowboy of Them All", mbid = "b44f188f-fc6b-4de2-b4df-838bbd103e15" },
+]
+
+[[release]]
+mbid = "8708fa67-0ce2-351b-bfd7-84aa4e711b75"
+title = "Silver"
+type = "album"
+date = "1979"
+spotify = "5LWsHgqyGqhd6HNBYLb6W7"
+tracks = [
+  { n = 1, title = "The L & N Don’t Stop Here Anymore", mbid = "aa83f8b1-db0b-4c32-a6cf-48c2cd566d34" },
+  { n = 2, title = "Lonesome to the Bone", mbid = "c082090b-7f67-496e-855d-69cbdd016c75" },
+  { n = 3, title = "Bull Rider", mbid = "78e5273a-a9a5-401f-985d-8dd1695e5c71" },
+  { n = 4, title = "I’ll Say It’s True", mbid = "57d91c79-4e16-4c10-ac33-1e3fde023696" },
+  { n = 5, title = "(Ghost) Riders in the Sky", mbid = "441c050b-75bc-48f9-9480-72fed7c4e753" },
+  { n = 6, title = "Cocaine Blues", mbid = "587c8d5f-8e1f-40a1-8ed9-678557b652c3" },
+  { n = 7, title = "Muddy Waters", mbid = "fc9262ef-ffdf-4b1d-8615-e4c08d8c58b4" },
+  { n = 8, title = "West Canterbury Subdivision Blues", mbid = "23def29b-2d53-463f-9d43-46c52fa89153" },
+  { n = 9, title = "Lately I Been Leanin’ Toward the Blues", mbid = "f73c655f-59df-4167-b3f2-7804299dfa41" },
+  { n = 10, title = "I’m Gonna Sit on the Porch and Pick on My Old Guitar", mbid = "90951bdb-c3d0-4f6f-9a22-b3f6411f5401" },
+]
+
+[[release]]
+mbid = "d7cbe9ab-098d-41c3-88a0-6de37dae0d12"
+title = "Classic Christmas"
+type = "album"
+date = "1980"
+spotify = "5sxL8iaivrLZth80bc1SCS"
+tracks = [
+  { n = 1, title = "Joy to the World", mbid = "5fa8dc00-f1d7-4656-bacb-5665c3e58a05" },
+  { n = 2, title = "Away in a Manger", mbid = "31c8b7f0-48e1-4315-a085-34879d3ba6fa" },
+  { n = 3, title = "O Little Town of Bethlehem", mbid = "b8fe04af-7183-46a7-a862-cbba2cac16a6" },
+  { n = 4, title = "Silent Night, Holy Night", mbid = "757029de-bbee-4a30-aef8-55dd1f33d557" },
+  { n = 5, title = "It Came Upon the Midnight Clear", mbid = "19e6a24a-db3e-442d-86c0-b479bce665dc" },
+  { n = 6, title = "Hark! The Herald Angels Sing", mbid = "87b4b57a-cbfc-4f18-9407-a3d9e2a0ccf9" },
+  { n = 7, title = "I Heard the Bells on Christmas Day", mbid = "acf320b5-0d18-45f4-a7ac-bea54d16f613" },
+  { n = 8, title = "O Come All Ye Faithful", mbid = "2a69a3bd-f104-4b17-98f7-8968c25e1ff6" },
+  { n = 9, title = "Little Gray Donkey", mbid = "57d2f284-f72e-4d3a-8e0f-c2c656fa39c3" },
+  { n = 10, title = "The Christmas Guest", mbid = "faf62e92-3c2e-48ea-be52-69f58171dfe8" },
+]
+
+[[release]]
+mbid = "7ee343b6-5c20-3776-8791-c3dc7a65e0fe"
+title = "Rockabilly Blues"
+type = "album"
+date = "1980"
+spotify = "37bIqXYLpE11IpMIBLPLD1"
+tracks = [
+  { n = 1, title = "Cold Lonesome Morning", mbid = "977403f7-cb7f-4363-b032-6cfa3d1417eb" },
+  { n = 2, title = "Without Love", mbid = "c01d02bd-348b-4a43-af4b-1aa8fc50feed" },
+  { n = 3, title = "W‐O‐M‐A‐N", mbid = "e80016f3-50f1-408d-91a5-bcee36ed8ede" },
+  { n = 4, title = "The Cowboy Who Started the Fight", mbid = "65714e40-c28d-4737-8115-0cf4dfe0d256" },
+  { n = 5, title = "The Twentieth Century Is Almost Over", mbid = "d2c4acae-7838-4515-9ad0-7eaa0be4821f" },
+  { n = 6, title = "Rockabilly Blues (Texas 1955)", mbid = "5a3808e0-2952-4bfe-813e-8ec7e3e03b28" },
+  { n = 7, title = "The Last Time", mbid = "e98f86c3-4064-4f3a-b29b-307322296dd0" },
+  { n = 8, title = "She’s a Go‐er", mbid = "88f0e7bd-28b6-49ed-bf5e-2c478b79ffe6" },
+  { n = 9, title = "It Ain’t Nothing New Babe", mbid = "02dacb81-46f3-4b2f-809e-46b9bfd381dc" },
+  { n = 10, title = "One Way Rider", mbid = "a6df8dc6-4e73-4ac4-9406-6d7cc0d014d5" },
+]
+
+[[release]]
+mbid = "7c7716a8-77b3-4d5b-9481-7b8d18e6db3c"
+title = "Sings with the BC Goodpasture Christian School"
+type = "album"
+date = "1980"
+tracks = [
+  { n = 1, title = "An American Trilogy", mbid = "42d567cb-a0d0-4178-9250-9facdd5eb869" },
+  { n = 2, title = "Will the Circle Be Unbroken/Daddy Sang Bass", mbid = "3e510c52-1a68-4658-871b-fa021c231b69" },
+  { n = 3, title = "Everything Is Beautiful", mbid = "5a189945-a9a9-483f-905d-4713e0a36101" },
+  { n = 4, title = "Gospel John", mbid = "db869439-251a-42c5-b2df-58498b29baf7" },
+  { n = 5, title = "Amazing Grace", mbid = "43d295db-a762-4ef8-a4c2-4b9d13510f4e" },
+  { n = 6, title = "In the Sweet Bye and Bye", mbid = "1b365dd0-8ae5-4778-968f-935769732e14" },
+  { n = 7, title = "When the Roll Is Called Up Yonder", mbid = "7b7f6426-c86f-4f4f-aed1-dbba53e67ecb" },
+  { n = 8, title = "Precious Memories", mbid = "62658e8e-bce5-4f3c-b321-7f112e2d1f05" },
+  { n = 9, title = "Old Rugged Cross", mbid = "03c11d40-7f61-4dee-b66b-e65b69de4767" },
+  { n = 10, title = "Rock of Ages", mbid = "301d1201-8ed7-436a-95c9-af8bb1aa9b6b" },
+]
+
+[[release]]
+mbid = "09377a0f-b4b5-4fb9-9bc0-d3c29f51bc95"
+title = "Song of the Patriot / She’s a Go‐er"
+type = "single"
+date = "1980-05"
+tracks = [
+  { n = 1, title = "Song of the Patriot", mbid = "b846fac0-efdc-420c-b4e6-712dff2ea39a" },
+  { n = 2, title = "She’s a Go‐er", mbid = "88f0e7bd-28b6-49ed-bf5e-2c478b79ffe6" },
+]
+
+[[release]]
+mbid = "f884417a-4e14-341a-9913-b9399f3ab9a2"
+title = "The Baron"
+type = "album"
+date = "1981"
+spotify = "76d5Nl4fSrFcnuGNpA1kbc"
+tracks = [
+  { n = 1, title = "The Baron", mbid = "668fcfd8-4ac7-43a5-ad7e-e044d6738660" },
+  { n = 2, title = "Mobile Bay", mbid = "0b04bf61-2891-467d-bd57-b6eeee595bcf" },
+  { n = 3, title = "The Hard Way", mbid = "96e6be2e-3701-474a-88f8-3ad431fa11fc" },
+  { n = 4, title = "A Ceiling, Four Walls and a Floor", mbid = "f8591163-0296-4199-b0c4-7758d733d0a8" },
+  { n = 5, title = "Hey, Hey, Train", mbid = "9e8dff27-4c77-4b81-be03-c9f294c90476" },
+  { n = 6, title = "The Reverend Mr. Black", mbid = "81de3fea-2c67-4eb3-86ae-743eb2dc280b" },
+  { n = 7, title = "The Blues Keep Gettin’ Bluer", mbid = "209d8ad5-682e-4b4e-b8af-cf2ded3ed1e7" },
+  { n = 8, title = "Chattanooga City Limit Sign", mbid = "32df453a-52ff-4caf-abb2-d20babd3058a" },
+  { n = 9, title = "Thanks to You", mbid = "a0909d6a-6340-4c43-a133-0801733d72f0" },
+  { n = 10, title = "The Greatest Love Affair", mbid = "eae135f4-fa3e-4d69-a119-97c6fd8eea50" },
+]
+
+[[release]]
+mbid = "5aa317c4-1e7c-4ba0-93de-6c02f3e88e1c"
+title = "The Baron"
+type = "single"
+date = "1981-03"
+tracks = [
+  { n = 1, title = "The Baron", mbid = "668fcfd8-4ac7-43a5-ad7e-e044d6738660" },
+  { n = 2, title = "I Will Dance With You", mbid = "3d005334-ccd5-4fee-a3e4-b5d352839e6e" },
+]
+
+[[release]]
+mbid = "d11d4c17-8b9f-4cf8-ad0e-596ab26f2f13"
+title = "The General Lee / Duelin' Dukes"
+type = "single"
+date = "1982-03"
+tracks = [
+  { n = 1, title = "The General Lee", mbid = "d5350e05-495d-4777-8695-a89e983e1357" },
+  { n = 2, title = "Duelin' Dukes", mbid = "88c23258-9796-4386-a0fd-ed24cd227d1d" },
+]
+
+[[release]]
+mbid = "9b3f001a-682e-49d9-ab28-cfb23fc7ed5b"
+title = "The Adventures of Johnny Cash"
+type = "album"
+date = "1982-08"
+spotify = "50lpCBXtMNs0AdWXsfWdIb"
+tracks = [
+  { n = 1, title = "Georgia on a Fast Train", mbid = "2c7a588d-921c-44a4-814f-35f4b3cde837" },
+  { n = 2, title = "John’s", mbid = "8933e1e7-da5b-44d4-9a80-f6b4a42d0b12" },
+  { n = 3, title = "Fair Weather Friends", mbid = "e701de85-6021-42d7-8b58-7f44dd824b55" },
+  { n = 4, title = "Paradise", mbid = "05abfeda-4f5a-43ca-9cde-d6b8c76d58d9" },
+  { n = 5, title = "We Must Believe in Magic", mbid = "119191f7-8580-4049-b5b1-6ba8b91a0685" },
+  { n = 6, title = "Only Love", mbid = "4d881d3a-d311-47fd-8d70-fd9cac00d28d" },
+  { n = 7, title = "Good Old American Guest", mbid = "d4c0ade5-97bb-4a4f-a687-a25f26b6ea13" },
+  { n = 8, title = "I’ll Cross Over Jordan Someday", mbid = "ebdf39a2-d7bf-4f2b-9c86-3e7546b30070" },
+  { n = 9, title = "Sing a Song", mbid = "1707dcd9-86f7-449a-bf3e-057ae7bc6eb9" },
+  { n = 10, title = "Ain’t Gonna Hobo No More", mbid = "b49d6751-cd58-4698-9a64-983a913348d9" },
+]
+
+[[release]]
+mbid = "ad4f68e8-59be-35e1-bc92-8d2b42068c5d"
+title = "Johnny 99"
+type = "album"
+date = "1983"
+spotify = "2BWlCOgtbmyGWA7Mh6HHqr"
+tracks = [
+  { n = 1, title = "Highway Patrolman", mbid = "5457616f-77bc-4e84-9e10-8926249222f2" },
+  { n = 2, title = "That’s the Truth", mbid = "3b68f8ea-9ae6-4986-87a4-98158fd60912" },
+  { n = 3, title = "God Bless Robert E Lee", mbid = "6d370d45-98fa-4a01-b1e8-b537fcd79b56" },
+  { n = 4, title = "New Cut Road", mbid = "f00764f6-40ae-40be-957a-1249de80168d" },
+  { n = 5, title = "Johnny 99", mbid = "6826c34a-5ba0-40c8-8326-cc87d83e5d22" },
+  { n = 6, title = "Ballad of the Ark", mbid = "5440f3b3-e2be-4d87-aaac-cd5f114ab0a7" },
+  { n = 7, title = "Joshua Gone Barbados", mbid = "33fc4e4c-0678-4378-ad89-b07c4b76ab73" },
+  { n = 8, title = "Girl From the Canyon", mbid = "ecd44ac3-5b6b-4c04-b2b8-eaba95739d3f" },
+  { n = 9, title = "Brand New Dance", mbid = "b950eb17-b49e-4523-a31a-696af36fa361" },
+  { n = 10, title = "I’m Ragged but I’m Right", mbid = "6209dd7a-8433-480c-997d-185e88773db2" },
+]
+
+[[release]]
+mbid = "9416d86c-e67a-4029-95ee-de4e8d433674"
+title = "Love Me Tender"
+type = "ep"
+date = "1983"
+tracks = [
+  { n = 1, title = "Love Me Tender", mbid = "63dcdafb-1a97-408e-bcca-82e858f16592" },
+  { n = 2, title = "Love Is a Place Where Two People Fall", mbid = "256e89a3-6655-4ea4-8a26-59e2fed955d9" },
+  { n = 3, title = "I Still Miss Someone", mbid = "036c3ba5-df30-47bc-8483-d39592eb255a" },
+]
+
+[[release]]
+mbid = "70a132ec-c387-48f1-b8a4-f0de99c0471a"
+title = "The Chicken in Black"
+type = "single"
+date = "1984-06"
+tracks = [
+  { n = 1, title = "The Chicken in Black", mbid = "680bbda7-8af3-4bef-8fa8-1a7ede3456b9" },
+  { n = 2, title = "Battle of Nashville", mbid = "6098139d-022d-494c-a0bf-6ca69b0a886c" },
+]
+
+[[release]]
+mbid = "580b8f4f-5426-46e9-b6bf-92ac612211b0"
+title = "They Killed Him / The Three Bells"
+type = "single"
+date = "1984-12"
+tracks = [
+  { n = 1, title = "They Killed Him", mbid = "442a1416-c25c-4aae-9bd7-d6db4d5b216b" },
+  { n = 2, title = "The Three Bells", mbid = "efd3d0fd-259a-468f-8b99-7a8d1448ca79" },
+]
+
+[[release]]
+mbid = "e0152bdc-48e3-4ace-a385-8ec8204844ba"
+title = "Rainbow"
+type = "album"
+date = "1985"
+spotify = "27VjtprzLJxn6l6OLM1Cr5"
+tracks = [
+  { n = 1, title = "I’m Leaving Now", mbid = "c85898d2-9de5-4532-bcbe-f37e65028c66" },
+  { n = 2, title = "Here Comes That Rainbow Again", mbid = "74cc031c-28b6-4495-9ce3-d81e70d4bcf3" },
+  { n = 3, title = "They’re All the Same", mbid = "3b6d5c4e-23db-4386-bc42-78a0d069e364" },
+  { n = 4, title = "Easy Street", mbid = "2341202b-d107-4923-826d-c9a9666be9b4" },
+  { n = 5, title = "Have You Ever Seen the Rain?", mbid = "90b4b537-2782-4d44-9243-2ed046219deb" },
+  { n = 6, title = "You Beat All I Ever Saw", mbid = "88632a7d-457a-4204-adea-5eebadcae76e" },
+  { n = 7, title = "Unwed Fathers", mbid = "b1aee1ae-1583-49ce-a2c7-b2246f114fe8" },
+  { n = 8, title = "Love Me Like You Used To", mbid = "2c3d3dee-9bda-492e-b896-6facf23f32ba" },
+  { n = 9, title = "Casey’s Last Ride", mbid = "f6050493-f465-45b4-8479-b39b05e898b8" },
+  { n = 10, title = "Borderline (A Musical Whodunit)", mbid = "88ceb94f-e321-47e2-ae34-13d3043b349a" },
+]
+
+[[release]]
+mbid = "209054b9-2cb1-4a46-94b8-eaa5bfd265a2"
+title = "Believe in Him"
+type = "album"
+date = "1986"
+tracks = [
+  { n = 1, title = "Believe in Him", mbid = "156ecdde-dff5-4fb5-881e-61c201770ffe" },
+  { n = 2, title = "Another Wide River to Cross", mbid = "d30335e9-26f9-4dac-a0c9-d2fbc66fee04" },
+  { n = 3, title = "God Ain't No Stained Glass Window", mbid = "e4edffe7-a58e-4d64-a1e6-4d8e04fbd49a" },
+  { n = 4, title = "Over There", mbid = "9d5585a9-35b7-4ea7-84a5-fb4c15dae175" },
+  { n = 5, title = "The Old Rugged Cross", mbid = "737f9e4a-a8a8-440c-92d6-0155ae0edbdd" },
+  { n = 6, title = "My Children Walk in Truth", mbid = "eb4f348c-53a7-4166-ad03-ed2b2e3f9813" },
+  { n = 7, title = "You're Driftin' Away", mbid = "d15f0f6b-5ac8-4bd6-a508-6f6c04fd27df" },
+  { n = 8, title = "Belshazzar", mbid = "58afaf75-80fb-44d6-b78d-708eef3ac98a" },
+  { n = 9, title = "Half a Mile a Day", mbid = "f58da1b6-46aa-46b7-b742-857d526b0c3c" },
+  { n = 10, title = "One of These Days I'm Gonna Sit Down & Talk to Paul", mbid = "7c1f8819-c673-493d-96d1-47d39ff1e6e3" },
+]
+
+[[release]]
+mbid = "6c3e807d-e89d-4a30-b10b-4d8ddf0b521f"
+title = "Class of ’55 / We Remember the King"
+type = "single"
+date = "1986"
+tracks = [
+  { n = 1, title = "Class of ’55", mbid = "5cb6e4d2-1d02-4afe-899c-2dfe73affea6" },
+  { n = 2, title = "We Remember the King", mbid = "145f02f3-410c-4ac9-9a26-50731ebb3882" },
+]
+
+[[release]]
+mbid = "51d7fe2f-b616-302d-9274-ace06d99b5ae"
+title = "Class of ’55: Memphis Rock & Roll Homecoming"
+type = "album"
+date = "1986"
+spotify = "0CoX8MaTiYtRXcQEyRhHKN"
+tracks = [
+  { n = 1, title = "Birth of Rock and Roll", mbid = "7b4e1b43-b87b-4a58-994c-b947ba450674" },
+  { n = 2, title = "Sixteen Candles", mbid = "dd1732e8-3981-4dbf-8bf7-22e514fddfd9" },
+  { n = 3, title = "Class of '55", mbid = "6286cf68-feeb-4289-85a6-91652ac387b4" },
+  { n = 4, title = "Waymore's Blues", mbid = "1db932f2-009d-4f0a-985b-1b301112138a" },
+  { n = 5, title = "We Remember the King", mbid = "231156b8-750d-487c-abe5-20ba6a2674e9" },
+  { n = 6, title = "Coming Home", mbid = "7561f86d-b220-45be-851a-ca379f11ba20" },
+  { n = 7, title = "Rock and Roll (Fais-Do-Do)", mbid = "bf982607-ff7a-4d45-a547-de15fa9bce8a" },
+  { n = 8, title = "Keep My Motor Running", mbid = "7ce4607c-4f94-41e8-910d-8109edfcc976" },
+  { n = 9, title = "I Will Rock and Roll With You", mbid = "a574c026-edc4-40c5-b0c0-2522629288d2" },
+  { n = 10, title = "Big Train (From Memphis)", mbid = "1f1de58a-10bc-443d-aa47-992785ea5660" },
+]
+
+[[release]]
+mbid = "e5ddb171-79a7-489f-8db5-5e32ab236894"
+title = "Even Cowgirls Get the Blues / American by Birth"
+type = "single"
+date = "1986"
+tracks = [
+  { n = 1, title = "Even Cowgirls Get the Blues", mbid = "cdfbb456-7d92-44a5-9633-4249d4562a7f" },
+  { n = 2, title = "American by Birth", mbid = "cf39ce77-6696-410f-9191-0392dad8c1cb" },
+]
+
+[[release]]
+mbid = "c959dbbe-087f-3a1e-9dd0-6609fc9aded0"
+title = "Heroes"
+type = "album"
+date = "1986"
+spotify = "6hMgnweGhql8JcZ85nq0Mb"
+tracks = [
+  { n = 1, title = "Folks Out on the Road", mbid = "5052e06e-bde9-46d8-b772-e4143fcde952" },
+  { n = 2, title = "I’m Never Gonna Roam Again", mbid = "01855646-f5ba-4e24-b9ff-8e73f7b9d9d7" },
+  { n = 3, title = "American by Birth", mbid = "cf39ce77-6696-410f-9191-0392dad8c1cb" },
+  { n = 4, title = "Field of Diamonds", mbid = "7d5805a7-39bc-4cc3-8464-31da4ff8760b" },
+  { n = 5, title = "Heroes", mbid = "7703a355-00a1-4a82-9602-a697a2012a41" },
+  { n = 6, title = "Even Cowgirls Get the Blues", mbid = "cdfbb456-7d92-44a5-9633-4249d4562a7f" },
+  { n = 7, title = "Love Is the Way", mbid = "569ced2e-aa96-45e8-9c26-b3dc64bdec89" },
+  { n = 8, title = "The Ballad of Forty Dollars", mbid = "53f22b2a-8b39-4e71-8c36-cf3bdcb04fae" },
+  { n = 9, title = "I’ll Always Love You (In My Own Crazy Way)", mbid = "9e18af08-c2ea-4552-b88c-946f41ef93ad" },
+  { n = 10, title = "One Too Many Mornings", mbid = "7bde4bec-494a-41ce-97fe-6b849fb40e43" },
+]
+
+[[release]]
+mbid = "029015f2-4f65-480e-970a-d54996143228"
+title = "Sixteen Candles / Rock and Roll (Fais-Do-Do)"
+type = "single"
+date = "1986"
+tracks = [
+  { n = 1, title = "Sixteen Candles", mbid = "9abdb214-115e-415b-afa8-8fc9be9f0714" },
+  { n = 2, title = "Rock and Roll (Fais‐Do‐Do)", mbid = "44992e9e-7939-4c8b-a2b3-cf453a2d97a7" },
+]
+
+[[release]]
+mbid = "a8f58716-16ad-4e4e-90f7-54147e96c9e9"
+title = "The Ballad of Forty Dollars"
+type = "single"
+date = "1986-09"
+tracks = [
+  { n = 1, title = "The Ballad of Forty Dollars", mbid = "53f22b2a-8b39-4e71-8c36-cf3bdcb04fae" },
+  { n = 2, title = "Field of Diamonds", mbid = "7d5805a7-39bc-4cc3-8464-31da4ff8760b" },
+]
+
+[[release]]
+mbid = "1b96ebf0-de98-31ff-9502-a5426c1e2a9c"
+title = "Johnny Cash Is Coming to Town"
+type = "album"
+date = "1987-04-03"
+spotify = "1l7a6T5CHkOpOqJrBMUtOF"
+tracks = [
+  { n = 1, title = "The Big Light", mbid = "bcef878c-a058-46b9-8aec-2c2c5567efa3" },
+  { n = 2, title = "The Ballad of Barbara", mbid = "acc0505d-dd96-4c53-a376-7b19e2707541" },
+  { n = 3, title = "I’d Rather Have You", mbid = "226a76e9-0346-499c-95ab-b077bd4ab9c5" },
+  { n = 4, title = "Let Him Roll", mbid = "cf5464be-77a8-4992-9be3-b62c9ed8a75e" },
+  { n = 5, title = "The Night Hank Williams Came to Town", mbid = "312a1d6b-cf7d-4ac9-9270-8310b11faff6" },
+  { n = 6, title = "Sixteen Tons", mbid = "0734975e-bf85-4f54-945e-7af7d17c2d3b" },
+  { n = 7, title = "Letters From Home", mbid = "792777ca-c287-4e4c-9136-7aaa66e4bf6f" },
+  { n = 8, title = "W. Lee O Daniel (and the Light Crust Boys)", mbid = "306c9754-da6a-4a53-a037-57284f473ce6" },
+  { n = 9, title = "Heavy Metal (Don’t Mean Rock & Roll to Me)", mbid = "594ba23c-14cb-46bb-8f01-f8a432472f45" },
+  { n = 10, title = "My Ship Will Sail", mbid = "f8a2ffc6-1659-4157-9d7c-2a30a3c3c960" },
+]
+
+[[release]]
+mbid = "113d91cf-f78b-35ba-98d1-840f9d2e44b7"
+title = "Classic Cash: Hall of Fame Series"
+type = "album"
+date = "1988"
+spotify = "3JINVE2eqjKMJVYwczBUOB"
+tracks = [
+  { n = 1, title = "Get Rhythm", mbid = "34dc19c1-8ba4-40e4-bef8-15508ef64104" },
+  { n = 2, title = "Tennessee Flat Top Box", mbid = "1739c552-dba2-4a95-8581-fc358ffbda5e" },
+  { n = 3, title = "The Long Black Veil", mbid = "a8d20dba-c416-4fb3-8922-3c53028989f5" },
+  { n = 4, title = "Thing Called Love", mbid = "45233b57-839a-413a-b367-af88e8424b00" },
+  { n = 5, title = "I Still Miss Someone", mbid = "d16adb67-6847-4a29-842e-8ea228f97583" },
+  { n = 6, title = "Cry! Cry! Cry!", mbid = "80b42b24-c7d3-4126-b8d9-923fe2b39d6f" },
+  { n = 7, title = "Blue Train", mbid = "8d54a115-779a-4cd9-9a06-85e3529db96c" },
+  { n = 8, title = "Sunday Morning Coming Down", mbid = "abb3b058-0a11-411f-8edb-1fdb05eebd30" },
+  { n = 9, title = "Five Feet High and Rising", mbid = "3f9b541c-cbe8-49a2-a64d-85af1ec54bf4" },
+  { n = 10, title = "Peace in the Valley", mbid = "ae0b4c69-e06c-4895-a749-b3ebf5dce146" },
+  { n = 11, title = "Don’t Take Your Guns to Town", mbid = "d5c86e20-dc4f-4ccc-95db-811aff601dcb" },
+  { n = 12, title = "Home of the Blues", mbid = "9b1f954e-d61f-42dc-9d99-749a578beca9" },
+  { n = 13, title = "Guess Things Happen That Way", mbid = "da2a9dcd-0283-402b-8e70-a8f59b59402c" },
+  { n = 14, title = "I Got Stripes", mbid = "660fc685-7bd0-4663-a3c2-419e1cdd3fd6" },
+  { n = 15, title = "I Walk the Line", mbid = "a7fe4f29-d82d-4f75-a97a-e48093307187" },
+  { n = 16, title = "Ring of Fire", mbid = "678faf1f-4789-4aa2-b84e-942b3dacff19" },
+  { n = 17, title = "Ballad of Ira Hayes", mbid = "a2e793bb-2731-4a6b-bfc6-20fc0e09f33e" },
+  { n = 18, title = "The Ways of a Woman in Love", mbid = "a770e29a-63cc-45fe-a1b6-e5201fed31a8" },
+  { n = 19, title = "Folsom Prison Blues", mbid = "c8e939fe-7302-4ca4-a514-421550460bea" },
+  { n = 20, title = "Supper Time", mbid = "fad6c0b0-6b31-46f2-8b79-97b7597df48a" },
+]
+
+[[release]]
+mbid = "d59b78ec-6507-3800-9028-05c8789d0471"
+title = "Water From the Wells of Home"
+type = "album"
+date = "1988-05"
+spotify = "6PEV1kr17F0D2p2b1blE8J"
+tracks = [
+  { n = 1, title = "Ballad of a Teenage Queen", mbid = "1e8595fe-28e8-4c3c-90bc-caf04f3d427a" },
+  { n = 2, title = "As Long as I Live", mbid = "f03fdf8e-c3dd-4310-97ea-63bd098fe693" },
+  { n = 3, title = "Where Did We Go Right", mbid = "5c610f89-a828-4dd4-a5fd-11612c2c0b6f" },
+  { n = 4, title = "The Last of the Drifters", mbid = "25deb094-14f5-495f-956a-f9699d5ed7cb" },
+  { n = 5, title = "Call Me the Breeze", mbid = "7be16ff9-3ee6-41d3-b469-84bf80d88765" },
+  { n = 6, title = "That Old Wheel", mbid = "84f5bcb8-e133-431e-8c76-5d2c721946c8" },
+  { n = 7, title = "Sweeter Than the Flowers", mbid = "5d0ff4c7-6193-4b51-9666-bc726d179830" },
+  { n = 8, title = "A Croft in Clachan (The Ballad of Rob MacDunn)", mbid = "e81a4acf-6f1e-4a17-b172-b3195cc9bbd0" },
+  { n = 9, title = "New Moon Over Jamaica", mbid = "6b7f962e-4db0-4e52-880e-8e39ef524413" },
+  { n = 10, title = "Water From the Wells of Home", mbid = "a1deb7ca-b190-45dc-a373-7514d1f86835" },
+]
+
+[[release]]
+mbid = "96aba043-4897-3a86-a8b9-e23655b63722"
+title = "Boom Chicka Boom"
+type = "album"
+date = "1989"
+spotify = "6GUx0WxW4ZuHkWmoJdvJFw"
+tracks = [
+  { n = 1, title = "A Backstage Pass", mbid = "edb75b2a-6ed8-4fd9-a82f-5cfeb5275a23" },
+  { n = 2, title = "Cat's in the Cradle", mbid = "f8f5d790-2197-418a-abf0-c7a4b3f0185f" },
+  { n = 3, title = "Farmer's Almanac", mbid = "ce1e6472-d803-4a75-a605-a9f8d5c05474" },
+  { n = 4, title = "Don't Go Near the Water", mbid = "f4df8e71-25ef-4d41-adaa-7452a3b9cac1" },
+  { n = 5, title = "Family Bible", mbid = "8ba2de9c-c58f-4267-a85d-3facd1faade1" },
+  { n = 6, title = "Harley", mbid = "069ed2cb-b924-4433-b67d-89721e7f5c59" },
+  { n = 7, title = "I Love You, I Love You", mbid = "4d0304b3-2163-4e4a-b293-58ac9bb3aa14" },
+  { n = 8, title = "Hidden Shame", mbid = "091d60ef-fbac-43ca-bc09-b0bbde24635c" },
+  { n = 9, title = "Monteagle Mountain", mbid = "2263fca1-f3f3-4bb7-829b-43b6ce9203a3" },
+  { n = 10, title = "That's One You Owe Me", mbid = "4483145d-8703-4fea-8c8e-befe0727aa24" },
+]
+
+[[release]]
+mbid = "0d29ae2e-afda-4b13-8295-68a65c60eb9e"
+title = "Country Boy"
+type = "album"
+date = "1990"
+tracks = [
+  { n = 1, title = "Country Boy", mbid = "a11e7b21-282f-482c-9a4d-d2171b8735e3" },
+  { n = 2, title = "Straight A’s in Love", mbid = "44d2592d-433b-4bf1-bd92-bae1d08028e3" },
+  { n = 3, title = "Two Timin’ Woman", mbid = "e3f543db-e997-4f35-ad62-66dd084ed836" },
+  { n = 4, title = "Belshazar", mbid = "cbc9a643-6c1c-47cb-877e-1c3cf1a9add0" },
+  { n = 5, title = "You Tell Me", mbid = "d5316c28-0583-435f-92b9-258325a37850" },
+  { n = 6, title = "It’s Just About Time", mbid = "c8d59e3b-737b-4787-ac8f-b5d3d20ef632" },
+  { n = 7, title = "Rock Island Line", mbid = "f566197d-9814-4c1b-ae53-d8ce42fcc364" },
+  { n = 8, title = "Hey Good Lookin’", mbid = "eeaaca11-e4fb-43c2-8d0a-fa71b27fba86" },
+  { n = 9, title = "Blue Train", mbid = "8fefe304-9c4a-47fe-8506-7af76d6cc396" },
+  { n = 10, title = "Doin’ My Time", mbid = "2595880e-8707-42f6-9111-8802b4527494" },
+  { n = 11, title = "Cold Cold Heart", mbid = "6499245c-de38-4d21-8bb5-4464b962ed3a" },
+  { n = 12, title = "I Could Never Be Ashamed of You", mbid = "ab42fe21-81cf-4993-abc1-fee57ab57b09" },
+  { n = 13, title = "Sugartime", mbid = "72542073-f5bb-4528-b060-f4375bc12079" },
+  { n = 14, title = "If the Good Lord’s Willing", mbid = "74081150-3895-4c19-8669-51aed56e2131" },
+]
+
+[[release]]
+mbid = "6795e81e-69fd-3ff5-8521-57e8371e8bf4"
+title = "Country Christmas"
+type = "album"
+date = "1991-09-20"
+tracks = [
+  { n = 1, title = "Blue Christmas", mbid = "e2b86e6b-860b-4665-a0ee-f098ba8163f5" },
+  { n = 2, title = "Silent Night", mbid = "bbb7835e-0c97-414f-afb4-0747511ebb13" },
+  { n = 3, title = "Figgy Pudding", mbid = "761d72f1-4aec-4337-952b-2244ea56d5f9" },
+  { n = 4, title = "Here Was a Man", mbid = "1e37aa2a-3884-4cbc-9f2c-00ac60fee783" },
+  { n = 5, title = "Joy to the World", mbid = "3f671062-7462-4632-b098-9d3331f1f32a" },
+  { n = 6, title = "O Little Town of Bethlehem", mbid = "f3f8ae44-f683-4566-a31b-b2ef8fa2c90e" },
+  { n = 7, title = "What Child Is This", mbid = "87a478c9-8447-40ac-a7f4-7023c7796385" },
+  { n = 8, title = "The First Noel", mbid = "a202f01e-8d8c-4a58-97a2-03769c991b5c" },
+  { n = 9, title = "Away in a Manger", mbid = "c9f625c7-7932-4393-897e-34bfc335c1ce" },
+  { n = 10, title = "O Christmas Tree", mbid = "a97144f2-3613-4b2d-871c-dbb1fccd3fc1" },
+  { n = 11, title = "O Come All Ye Faithful", mbid = "26eea3d8-928a-4fb8-b1cc-eb93ec32189e" },
+  { n = 12, title = "It Came Upon a Midnight Clear", mbid = "7067c042-ff7d-48a8-ad76-c85ec0727a3c" },
+  { n = 13, title = "Hark! The Herald Angels Sing", mbid = "eafef916-1d7b-42ef-905e-de718d108cbb" },
+]
+
+[[release]]
+mbid = "df7986b0-f387-3b08-9aa0-6c1d4b6bc451"
+title = "The Mystery of Life"
+type = "album"
+date = "1991-09-29"
+spotify = "5JP2dKzcaMzCMGSNdDMiVq"
+tracks = [
+  { n = 1, title = "The Greatest Cowboy of Them All", mbid = "47a971ac-8ed6-4b30-9004-981d436b3362" },
+  { n = 2, title = "I’m an Easy Rider", mbid = "8621b638-1bcd-40bc-a981-4ccabd8e7921" },
+  { n = 3, title = "The Mystery of Life", mbid = "c2338bf8-7c51-43da-abf8-d97a378bba94" },
+  { n = 4, title = "Hey Porter", mbid = "64553042-d9be-4bb6-80bc-d998c2d50094" },
+  { n = 5, title = "Beans for Breakfast", mbid = "0d84a3c8-b1ed-4800-bdc1-bc5df9fdef40" },
+  { n = 6, title = "Goin’ by the Book", mbid = "66cef750-7d81-458c-b131-e506df6f8c3d" },
+  { n = 7, title = "Wanted Man", mbid = "eed470a7-a0a0-4fb9-a9dd-284c27b145f6" },
+  { n = 8, title = "I’ll Go Somewhere and Sing My Songs Again", mbid = "784498a4-3e20-49a0-957f-d322da49668d" },
+  { n = 9, title = "The Hobo Song", mbid = "05e03738-87dc-408f-98ea-49f53292a43f" },
+  { n = 10, title = "Angel and the Badman", mbid = "e9c8fc5f-bf8f-495f-a520-8fcc17bc74ac" },
+]
+
+[[release]]
+mbid = "a4e748bc-d200-3a3d-bd51-d366a0785a40"
+title = "American Recordings"
+type = "album"
+date = "1994-04-26"
+spotify = "19rYWxZfMdEOxTDODFjLyb"
+tracks = [
+  { n = 1, title = "Delia's Gone", mbid = "0d8ea6a3-f625-4ba0-ad9d-042f80088e77" },
+  { n = 2, title = "Let the Train Blow the Whistle", mbid = "6a7ec82c-21fc-4626-a54d-3c1082b2ae01" },
+  { n = 3, title = "The Beast in Me", mbid = "38951602-3226-41b1-9231-48b7356bc850" },
+  { n = 4, title = "Drive On", mbid = "bafc4b83-4ee6-4109-81f5-d7089c96cf05" },
+  { n = 5, title = "Why Me Lord", mbid = "68ea4c8c-490a-4478-9a22-0bb314cf3214" },
+  { n = 6, title = "Thirteen", mbid = "05530938-02ea-49c3-bf33-9ae33c0fe471" },
+  { n = 7, title = "Oh, Bury Me Not (Introduction: A Cowboy's Prayer)", mbid = "829d9a6a-30c6-4818-accf-546ea82a4d1f" },
+  { n = 8, title = "Bird on a Wire", mbid = "0fbe27a1-2c80-49d5-bc18-66b62376f513" },
+  { n = 9, title = "Tennessee Stud", mbid = "23da302f-0618-45bb-af0d-991c5376cb00" },
+  { n = 10, title = "Down There by the Train", mbid = "4dfba608-7bec-4440-b94b-33732cf2208c" },
+  { n = 11, title = "Redemption", mbid = "4445f286-2ebe-4dfd-b976-3d758ab975be" },
+  { n = 12, title = "Like a Soldier", mbid = "04fef129-1f24-4450-970d-799e558c654f" },
+  { n = 13, title = "The Man Who Couldn't Cry", mbid = "67c13094-ec53-464d-aa2f-36078463dbea" },
+]
+
+[[release]]
+mbid = "1492ee9d-663e-4589-92fa-8f457140a255"
+title = "A Thing Called Love"
+type = "single"
+date = "1995"
+tracks = [
+  { n = 1, title = "A Thing Called Love", mbid = "9dea8065-c8f7-462c-aa67-44ec699d8dbe" },
+  { n = 2, title = "A Boy Named Sue", mbid = "bea06bef-7300-4680-90b5-2286371eec4b" },
+]
+
+[[release]]
+mbid = "43a6e420-a2df-3fbe-aec4-2ff6f7da804d"
+title = "Greatest Hits: Best of the Best"
+type = "ep"
+date = "1995"
+tracks = [
+  { n = 1, title = "Get Rhythm (live)", mbid = "8ed6c9f7-5485-453f-ad3b-ea053a4ba708" },
+  { n = 2, title = "#1 Folsom Prison Blues (live)", mbid = "f05926b6-95a7-4980-8266-77ebe33343a1" },
+  { n = 3, title = "I Still Miss Someone (live)", mbid = "7f5dc431-8640-4519-be83-1de06c9d41e7" },
+  { n = 4, title = "Jackson (live)", mbid = "2dcdc1af-d6e1-49c8-bbc2-ce8ad0fe2b55" },
+  { n = 5, title = "Green, Green Grass of Home (live)", mbid = "2a36ffd3-985e-4cfb-91ea-9f4322e0aa5e" },
+  { n = 6, title = "Wanted Man (live)", mbid = "4016fff4-0f27-43fb-bf99-52450f3e74b4" },
+  { n = 7, title = "I Walk the Line (live)", mbid = "e3acdaa2-e570-42cf-b06d-0caa80b96658" },
+  { n = 8, title = "San Quentin (live)", mbid = "94d7f9dc-4c4e-4c46-932d-1226245abc58" },
+  { n = 9, title = "Sunday Morning Coming Down (live)", mbid = "afeeeea6-8bf5-40f2-a132-d8d84f4ce1df" },
+]
+
+[[release]]
+mbid = "ec0eeb48-6221-4571-8aec-90dfb148a879"
+title = "Blue Train"
+type = "album"
+date = "1996"
+tracks = [
+  { n = 1, title = "Hey Porter", mbid = "ac5839c7-8e06-401a-b8c1-a3c4a513d5c5" },
+  { n = 2, title = "Give My Love to Rose", mbid = "82c9edd7-5e17-455d-ae08-c268e5c26bcb" },
+  { n = 3, title = "Guess Things Happen That Way", mbid = "9b543435-9810-4839-a5c5-e77fd8fee269" },
+  { n = 4, title = "Luther’s Boogie", mbid = "db800909-cc8a-48ea-b79a-889c8d88f792" },
+  { n = 5, title = "I Could Never Be Ashamed of You", mbid = "ee915961-e4f5-4467-a11d-78be1befcbe3" },
+  { n = 6, title = "Blue Train", mbid = "8daa7fa9-9304-47c7-a812-d076c1a52b76" },
+  { n = 7, title = "I Walk the Line", mbid = "e7f3859a-2b79-46ad-b1fc-81a2e67281a0" },
+  { n = 8, title = "The Ways of a Woman in Love", mbid = "451ad53b-638e-483c-9376-4233bc93ce3a" },
+  { n = 9, title = "Down the Street to 301", mbid = "2a92edfe-aef3-4067-9eb6-72a7c2ea18d1" },
+  { n = 10, title = "Goodbye Little Darlin’", mbid = "63587dbb-14cd-4870-b59d-fbffb548208a" },
+]
+
+[[release]]
+mbid = "50538762-7373-4818-9610-9f9d2e3fac82"
+title = "Christmas Album"
+type = "album"
+date = "1996"
+tracks = [
+  { n = 1, title = "White Christmas", mbid = "bc39979e-6bfb-4c5f-9e97-25e9f7f33f2b" },
+  { n = 2, title = "Silent Night", mbid = "bbb7835e-0c97-414f-afb4-0747511ebb13" },
+  { n = 3, title = "Blue Christmas", mbid = "e2b86e6b-860b-4665-a0ee-f098ba8163f5" },
+  { n = 4, title = "The First Noel", mbid = "a202f01e-8d8c-4a58-97a2-03769c991b5c" },
+  { n = 5, title = "Joy to the World", mbid = "3f671062-7462-4632-b098-9d3331f1f32a" },
+  { n = 6, title = "Figgy Puddin'", mbid = "d176dec8-e5d1-4bd3-af48-dc68dd8aa600" },
+  { n = 7, title = "Here Was a Man", mbid = "ea74b357-6792-4dc9-8997-dfdc0b80f85c" },
+  { n = 8, title = "O Little Town of Bethlehem", mbid = "487ea98d-5836-4c02-9c17-66ccfc7aef03" },
+  { n = 9, title = "What Child Is This?", mbid = "87a478c9-8447-40ac-a7f4-7023c7796385" },
+  { n = 10, title = "Away in a Manger", mbid = "c9f625c7-7932-4393-897e-34bfc335c1ce" },
+  { n = 11, title = "O Christmas Tree", mbid = "a97144f2-3613-4b2d-871c-dbb1fccd3fc1" },
+  { n = 12, title = "O Come All Ye Faithful", mbid = "26eea3d8-928a-4fb8-b1cc-eb93ec32189e" },
+  { n = 13, title = "It Came Upon a Midnight Clear", mbid = "7067c042-ff7d-48a8-ad76-c85ec0727a3c" },
+  { n = 14, title = "Hark! The Herald Angels Sing", mbid = "eafef916-1d7b-42ef-905e-de718d108cbb" },
+  { n = 15, title = "I'll Be Home for Christmas", mbid = "4d4d8dc6-1a88-4eff-aee0-b62d9df5a522" },
+]
+
+[[release]]
+mbid = "9a8b2078-54db-34f2-bf5d-8dc42df3d896"
+title = "Unchained"
+type = "album"
+date = "1996-11-05"
+spotify = "59RjxVKpH3c80E4a86yP7b"
+tracks = [
+  { n = 1, title = "Rowboat", mbid = "16b3e687-a25b-49ac-8b6e-bf4e6f2eacdf" },
+  { n = 2, title = "Sea of Heartbreak", mbid = "2296b2eb-47ba-43e6-a16a-b24cb807aa9a" },
+  { n = 3, title = "Rusty Cage", mbid = "ab8ad3c8-dd26-4d3e-955b-a69d38861a72" },
+  { n = 4, title = "The One Rose (That’s Left in My Heart)", mbid = "a3db0513-a27c-414c-9e72-4418e29d3a82" },
+  { n = 5, title = "Country Boy", mbid = "4c445b6a-3532-49a1-bd7a-3db408968c8d" },
+  { n = 6, title = "Memories Are Made of This", mbid = "7de3c600-9ed7-45b1-b35d-7257c27f4937" },
+  { n = 7, title = "Spiritual", mbid = "14935e4a-0d32-4c67-906b-96b585aa5176" },
+  { n = 8, title = "The Kneeling Drunkard’s Plea", mbid = "f50655a1-c0ef-4c2c-9be1-ecaa9585483d" },
+  { n = 9, title = "Southern Accents", mbid = "27fa7be3-8480-4aa1-8c65-8f59e67d3092" },
+  { n = 10, title = "Mean Eyed Cat", mbid = "fce207c9-c234-4b2f-bb30-08c75a00e0dc" },
+  { n = 11, title = "Meet Me in Heaven", mbid = "b001e183-f8e2-4cb4-bf13-74d626dd4515" },
+  { n = 12, title = "I Never Picked Cotton", mbid = "22b66b76-b480-4517-99d0-51aa5bb29df6" },
+  { n = 13, title = "Unchained", mbid = "832251ba-db9b-4766-a255-f8a1b86e31c5" },
+  { n = 14, title = "I’ve Been Everywhere", mbid = "b930f210-5172-4f9b-836f-0805f69a7978" },
+]
+
+[[release]]
+mbid = "98dd2686-39cc-31e9-9637-fa4e612e038e"
+title = "American III: Solitary Man"
+type = "album"
+date = "2000-10-16"
+spotify = "2zCyI9fuV5JrQzrO3kMwbw"
+tracks = [
+  { n = 1, title = "I Won't Back Down", mbid = "7e0f67ca-b858-4140-bf78-6f852c8b6561" },
+  { n = 2, title = "Solitary Man", mbid = "091bb8da-9e1c-44f5-ba54-b49af755a755" },
+  { n = 3, title = "That Lucky Old Sun (Just Rolls Around Heaven All Day)", mbid = "d0c43820-033f-43dc-8bfb-a6191f1ddacd" },
+  { n = 4, title = "One", mbid = "43b13bee-bb41-4e28-95ff-57de098a6144" },
+  { n = 5, title = "Nobody", mbid = "68feebd1-5139-45d2-bcb4-fc08da88c041" },
+  { n = 6, title = "I See a Darkness", mbid = "7685acee-e8e5-46c5-842f-1356544fdc6e" },
+  { n = 7, title = "The Mercy Seat", mbid = "a342133f-251e-47b6-b5fd-51b4a895ec81" },
+  { n = 8, title = "Would You Lay With Me (in a Field of Stone)", mbid = "f6337748-79e9-444c-bc3c-832d893dd34f" },
+  { n = 9, title = "Field of Diamonds", mbid = "e4a5ad5a-1620-4aaf-a417-7aa7b154b35d" },
+  { n = 10, title = "Before My Time", mbid = "0dc051bc-78b1-413e-b60b-4f65f9f5b5c2" },
+  { n = 11, title = "Country Trash", mbid = "4caddac2-10cc-44d6-9450-1d057cdcf9a7" },
+  { n = 12, title = "Mary of the Wild Moor", mbid = "be4f9a74-d382-48f1-a7e4-2bd2eb8bd5f6" },
+  { n = 13, title = "I'm Leavin' Now", mbid = "7ec04ad0-821b-41ea-824a-680d8f60f345" },
+  { n = 14, title = "Wayfaring Stranger", mbid = "715aba52-2d3c-48cb-b588-8e2fbb3fc95a" },
+]
+
+[[release]]
+mbid = "aca4ccc8-5d1b-361e-ab21-396b2c6d42d3"
+title = "American IV: The Man Comes Around"
+type = "album"
+date = "2002-11-05"
+spotify = "2BlL4Gv2DLPu8p58Wcmlm9"
+tracks = [
+  { disc = 1, n = 1, title = "The Man Comes Around", mbid = "51df354e-095d-46bd-afd7-afbfc27996c5" },
+  { disc = 1, n = 2, title = "Hurt", mbid = "25d8de5e-3662-4ffd-8dea-511a696ac3e7" },
+  { disc = 1, n = 3, title = "Give My Love to Rose", mbid = "d5812af3-7d52-46da-80c0-01d48c5cb9f5" },
+  { disc = 1, n = 4, title = "Bridge Over Troubled Water", mbid = "fbf8a328-f0bf-46e5-8d1e-7bbfc3ebf289" },
+  { disc = 1, n = 5, title = "I Hung My Head", mbid = "5ccdf1c5-c821-49dc-b30c-1da795300da5" },
+  { disc = 1, n = 6, title = "First Time Ever I Saw Your Face", mbid = "67b34e06-7b8c-455e-b325-2a23a57ed1f0" },
+  { disc = 1, n = 7, title = "Personal Jesus", mbid = "3c28eb47-edbe-49fe-ae24-7102dbda9b96" },
+  { disc = 1, n = 8, title = "In My Life", mbid = "7b047b75-7be0-4890-94b1-680e992f385d" },
+  { disc = 2, n = 1, title = "Sam Hall", mbid = "5b503dd3-5f4f-4391-8567-d1149dc028df" },
+  { disc = 2, n = 2, title = "Danny Boy", mbid = "3f954d3c-1438-4717-b180-307111363d3a" },
+  { disc = 2, n = 3, title = "Desperado", mbid = "64400609-b8d6-4692-ba26-158a45095447" },
+  { disc = 2, n = 4, title = "I’m So Lonesome I Could Cry", mbid = "7e16a2b9-cba9-495e-b52a-56286095f059" },
+  { disc = 2, n = 5, title = "Streets of Laredo", mbid = "bdb9f552-1b87-489b-ba6c-7f973bf9f7ee" },
+  { disc = 2, n = 6, title = "Wichita Lineman", mbid = "d191de85-414f-4c65-8830-9ce2330a0811" },
+  { disc = 2, n = 7, title = "Big Iron", mbid = "4679bc9b-7361-41d9-9782-44cb03917dec" },
+  { disc = 2, n = 8, title = "Tear Stained Letter", mbid = "de883348-13a9-45be-82a6-2f257a304742" },
+  { disc = 2, n = 9, title = "We’ll Meet Again", mbid = "89814c0c-3ead-4d77-9bb8-31be1b615c03" },
+]
+
+[[release]]
+mbid = "a263fc22-cbcc-3530-b11e-137744ce5fb2"
+title = "Hurt / Personal Jesus"
+type = "single"
+date = "2003-11-03"
+spotify = "7by8UwU1OoxRxnxriVq4sK"
+tracks = [
+  { n = 1, title = "Hurt", mbid = "25d8de5e-3662-4ffd-8dea-511a696ac3e7" },
+  { n = 2, title = "Personal Jesus", mbid = "3c28eb47-edbe-49fe-ae24-7102dbda9b96" },
+  { n = 3, title = "Wichita Lineman", mbid = "973d6451-b9a6-4685-8cce-362e429dbecf" },
+]
+
+[[release]]
+mbid = "eb598fe7-0281-3333-8dfb-8f1faaac6bcd"
+title = "My Mother’s Hymn Book"
+type = "album"
+date = "2004-04-06"
+spotify = "5W5ImYrmggt6B4PidNyF2i"
+tracks = [
+  { n = 1, title = "Where We'll Never Grow Old", mbid = "abf4c728-65e8-43c2-bcfb-2141fc66fbc7" },
+  { n = 2, title = "I Shall Not Be Moved", mbid = "cc7085cb-d514-4ac8-a558-045ed0c42665" },
+  { n = 3, title = "I Am a Pilgrim", mbid = "d1cb7f06-56ab-4876-8e62-fc9e95a7cb35" },
+  { n = 4, title = "Do Lord", mbid = "a8c94a32-e285-4db3-8813-10670553357b" },
+  { n = 5, title = "When the Roll Is Called Up Yonder", mbid = "3b88d7d0-69b9-42ec-9135-05b9d535e910" },
+  { n = 6, title = "If We Never Meet Again This Side of Heaven", mbid = "a53897ca-d06b-4136-848b-fcbae6c586da" },
+  { n = 7, title = "I'll Fly Away", mbid = "ee95d851-e425-4f22-94f1-7a3fbf6fac8f" },
+  { n = 8, title = "Where the Soul of Man Never Dies", mbid = "a775ed0a-6e78-489a-a610-7c088361f417" },
+  { n = 9, title = "Let the Lower Lights Be Burning", mbid = "7bf8b306-5cbd-498f-a33f-b1bdf1071ab3" },
+  { n = 10, title = "When He Reached Down", mbid = "475815f0-d4cf-4eca-8d16-8c7dd73ee385" },
+  { n = 11, title = "In the Sweet By and By", mbid = "55328e80-d5c3-4792-92d1-12948a0ca7d4" },
+  { n = 12, title = "I'm Bound for the Promised Land", mbid = "c76c8660-8e10-4f30-8125-d19669abbc15" },
+  { n = 13, title = "In the Garden", mbid = "894651c7-eb16-4084-8a75-17f88a25d722" },
+  { n = 14, title = "Softly and Tenderly", mbid = "eac382b8-32bf-4236-8dc2-8e71d3fc6ac9" },
+  { n = 15, title = "Just As I Am", mbid = "5cbf4b5c-9269-473c-8e1d-1d2b376e4850" },
+]
+
+[[release]]
+mbid = "fe01aaec-4a70-38cc-a173-e95c5d3a372b"
+title = "American V: A Hundred Highways"
+type = "album"
+date = "2006-06-30"
+spotify = "16VJRQuM2mXHkuppi3SNAh"
+tracks = [
+  { n = 1, title = "Help Me", mbid = "f28229ed-ec00-49aa-9f74-68d4c1b3641b" },
+  { n = 2, title = "God’s Gonna Cut You Down", mbid = "44143400-a9cf-4384-801b-16fbcac97f10" },
+  { n = 3, title = "Like the 309", mbid = "4251bb25-6b7c-4cd8-8a8c-34e26d9343cb" },
+  { n = 4, title = "If You Could Read My Mind", mbid = "851877ad-561d-496e-8196-6a52c0ae7a64" },
+  { n = 5, title = "Further on up the Road", mbid = "508da453-eeb1-4072-9331-c8ce2b3a6292" },
+  { n = 6, title = "On the Evening Train", mbid = "ec9b7123-7721-4aff-a283-4064cfd38ff7" },
+  { n = 7, title = "I Came to Believe", mbid = "9ec45e1f-aa6b-4883-9806-a997ba29022d" },
+  { n = 8, title = "Love’s Been Good to Me", mbid = "994af447-8386-411d-b122-51fe6e51c863" },
+  { n = 9, title = "A Legend in My Time", mbid = "1fb73211-7b9f-47d8-8438-cde65f691e41" },
+  { n = 10, title = "Rose of My Heart", mbid = "0da420dc-6e40-4377-995c-4fcf0a9fa42e" },
+  { n = 11, title = "Four Strong Winds", mbid = "6e921c91-53dc-43a6-8650-d49a1fb5ac98" },
+  { n = 12, title = "I’m Free From the Chain Gang Now", mbid = "de6d0962-a79b-492f-a473-8712c6afc346" },
+]
+
+[[release]]
+mbid = "b7c5a261-b7a9-4655-877e-dc2467614964"
+title = "God’s Gonna Cut You Down"
+type = "single"
+date = "2006-12-15"
+spotify = "5l4BBqF84aoSBjK23VcfcB"
+tracks = [
+  { n = 1, title = "God’s Gonna Cut You Down", mbid = "44143400-a9cf-4384-801b-16fbcac97f10" },
+  { n = 2, title = "Help Me", mbid = "f28229ed-ec00-49aa-9f74-68d4c1b3641b" },
+]
+
+[[release]]
+mbid = "157409b1-9135-4a35-98b9-756c6d550ed1"
+title = "More Songs from Johnny’s Personal File"
+type = "album"
+date = "2007"
+tracks = [
+  { n = 1, title = "These Are My People", mbid = "a1e21ec7-2d68-4c38-9130-a6f3e46212b9" },
+  { n = 2, title = "House on the Hill", mbid = "b8bd1ccc-4390-4b84-a0c1-aedb1b622dd3" },
+  { n = 3, title = "Doesn’t Anybody Know My Name", mbid = "662114bb-8861-4d40-8975-8362eacab848" },
+  { n = 4, title = "I Never Got to Know Him Very Well", mbid = "2ecbe4cd-7289-4405-af31-8eee26be3794" },
+  { n = 5, title = "Miller’s Cave", mbid = "4c2c89f7-0d8a-4327-82d1-1628c84ac6e9" },
+  { n = 6, title = "Who’s Gene Autry", mbid = "4921d656-2dc7-4d88-a88d-4e84a0262c5c" },
+  { n = 7, title = "I’m an Old Cow Hand", mbid = "178dcfbd-afea-4e49-aa43-a67cb9e3ca35" },
+  { n = 8, title = "I’m Ragged but I’m Right", mbid = "6db793fe-f7d8-47f1-8b1f-566dc5a6b1c9" },
+  { n = 9, title = "I’m Never Gonna Roam Again", mbid = "fbfd9fa1-54ac-4c36-af7e-329079bdca22" },
+  { n = 10, title = "I’ll Go Somewhere and Sing My Songs Again", mbid = "11480bb4-75b9-4f1a-b959-59bbb81ed7c2" },
+]
+
+[[release]]
+mbid = "7bd15ddc-d8dc-3909-ad8c-796333d311e7"
+title = "Johnny Cash Remixed"
+type = "album"
+date = "2008"
+tracks = [
+  { n = 1, title = "Get Rhythm (Philip Steir remix)", mbid = "a409334a-ef32-4548-99fc-f4134c973c50" },
+  { n = 2, title = "Big River (Count de Money remix)", mbid = "384a76a0-1010-4b55-a64a-39da1e4bd0cf" },
+  { n = 3, title = "Country Boy (Sonny J remix)", mbid = "5885ab01-b8ed-4d7d-a4bf-ea83b1f26dcd" },
+  { n = 4, title = "I Walk the Line (QDT Muzic remix)", mbid = "2b0c3015-a370-477d-b612-1aa572f2dcc6" },
+  { n = 5, title = "Doin' My Time (The Heavy remix)", mbid = "030bc5d1-67c2-4a04-84b4-94a245cf95f2" },
+  { n = 6, title = "Leave That Junk Alone (Alabama 3 remix)", mbid = "2def12ee-7c57-46f9-a25f-95bc4e629ed0" },
+  { n = 7, title = "Port of Lonely Hearts (Midnight Juggernauts remix)", mbid = "6a6ca27c-b436-4ad2-9f8a-95c95668cd25" },
+  { n = 8, title = "Folsom Prison Blues (Pete Rock remix)", mbid = "01b86d75-faf0-437a-b665-36b94357bfb5" },
+  { n = 9, title = "Straight a's in Love (Troublemaker remix)", mbid = "0db0c3d8-d9f3-4a67-a92c-da7d62bf6619" },
+  { n = 10, title = "Sugartime (Kennedy remix)", mbid = "57f3f9bc-2f8f-42d7-aa28-a4b5cdd6560b" },
+  { n = 11, title = "Rock Island Line (Wolf remix)", mbid = "3af10504-4691-48f4-9a36-890d028f926d" },
+  { n = 12, title = "Belshazzar (Machine Drum remix)", mbid = "8ff4d394-dc05-4f12-9ce8-2608685ff2fd" },
+  { n = 13, title = "I Heard That Lonesome Whistle Blow (Apparat remix)", mbid = "c87ea2e2-8b65-48bd-ad3f-d35c49862b78" },
+]
+
+[[release]]
+mbid = "ff2b99e8-52cb-4cfb-a988-b78d54e8ae65"
+title = "The Early Years"
+type = "album"
+date = "2009-02-16"
+spotify = "4y3Jp6SQRnkfI38XBNeUqJ"
+tracks = [
+  { n = 1, title = "I Walk the Line", mbid = "214c3381-73e3-4662-bc6f-7fa33b31478b" },
+  { n = 2, title = "Folsom Prison Blues", mbid = "423bb2b7-d561-4ca8-9065-7a4d927ec34a" },
+  { n = 3, title = "Home of the Blues", mbid = "ea50572a-48d8-441c-96f3-fde4971bb21b" },
+  { n = 4, title = "Guess Things Happen That Way", mbid = "8bd502d7-7cb0-415c-8e77-0799b4ace48d" },
+  { n = 5, title = "The Way Of a Woman In Love", mbid = "13ef2c6c-dd96-409f-abb2-318e51fbb822" },
+  { n = 6, title = "I Got Stripes", mbid = "b2c03811-f896-4268-adac-ef5f23323b0e" },
+  { n = 7, title = "Get Rhythm", mbid = "9a4577f9-c85e-468d-8755-bbbc7e9b6107" },
+  { n = 8, title = "Cry! Cry! Cry!", mbid = "c2823ebc-4d16-46bc-88a9-d7400a0ba7e3" },
+  { n = 9, title = "Hey Porter", mbid = "0aeeabf2-a452-4fea-abee-ef1bba45692e" },
+  { n = 10, title = "Ballad of a Teenage Queen", mbid = "ffe9b1ee-ab7d-4e3e-aaf1-4f1577105bbc" },
+  { n = 11, title = "Five Feet High and Rising", mbid = "3d0d9fda-0a10-4e81-8ffa-af4736e2f21b" },
+  { n = 12, title = "Long Black Veil", mbid = "a80f5995-735d-4947-b1d4-ca346d9f0a05" },
+  { n = 13, title = "(There'll Be) Peace In the Valley For Me", mbid = "51e6e00d-8e44-4ef8-8f49-078331b178ec" },
+  { n = 14, title = "The Night Hank Williams Came to Town", mbid = "7a468a4e-cca1-495e-b660-1c4e105bacd6" },
+  { n = 15, title = "Don’t Take Your Guns to Town", mbid = "0d0f07ec-fe40-480e-98d9-86a37ba83871" },
+]
+
+[[release]]
+mbid = "bd0183ef-8167-4367-975d-852094a5960f"
+title = "I’m a Fishin’ Man"
+type = "single"
+date = "2010"
+tracks = [
+  { n = 1, title = "I’m a Fishin’ Man", mbid = "bd5f2109-6c1d-4860-ae01-7c4a326c9085" },
+  { n = 2, title = "Rock Island Line", mbid = "e414a68d-1bac-4e7b-b4d0-59323b0564b5" },
+  { n = 3, title = "I Just Don’t Like This Kind of Livin’", mbid = "a03d5672-9c6a-410f-ad88-418a4b34674b" },
+]
+
+[[release]]
+mbid = "4cc447fa-4649-4551-8fed-d7d2b4e14632"
+title = "American VI: Ain’t No Grave"
+type = "album"
+date = "2010-02-22"
+spotify = "5PhCQ5zV8DEsMBnyiZbwKd"
+tracks = [
+  { n = 1, title = "Ain't No Grave", mbid = "71857e7e-c3ee-41cd-b699-3feea897c8be" },
+  { n = 2, title = "Redemption Day", mbid = "45eae55f-999b-4565-b160-082ca64616a4" },
+  { n = 3, title = "For the Good Times", mbid = "44bb40fb-209a-483a-b5be-7ce9e35c9c00" },
+  { n = 4, title = "I Corinthians 15:55", mbid = "2dd04119-bf4b-44a4-8677-7c549e5dd138" },
+  { n = 5, title = "Can't Help but Wonder Where I'm Bound", mbid = "097083bf-7d7b-43d8-be5d-4ac186e4bf10" },
+  { n = 6, title = "Satisfied Mind", mbid = "e4f34634-493a-466a-99ae-14039c02cb71" },
+  { n = 7, title = "I Don't Hurt Anymore", mbid = "66913237-c282-4602-a9ec-97c90c1c6b6c" },
+  { n = 8, title = "Cool Water", mbid = "71bfb3aa-acce-40f8-926a-706d9ef7bddc" },
+  { n = 9, title = "Last Night I Had the Strangest Dream", mbid = "aec80cfa-4cf8-433e-957a-2ca7ce998596" },
+  { n = 10, title = "Aloha Oe", mbid = "cac227ff-76f9-472e-b2eb-9c4eeaab5ab2" },
+]
+
+[[release]]
+mbid = "296922b7-fdd7-4e0f-b6d1-3d0c2e05b2a4"
+title = "Legends"
+type = "album"
+date = "2012"
+tracks = [
+  { n = 1, title = "I Walk the Line", mbid = "e88c2c09-42d7-4f21-85df-c0c0fbdb3893" },
+  { n = 2, title = "Don’t Take Your Guns to Town", mbid = "68a29919-827c-4e08-bc60-b313dad7ff1a" },
+  { n = 3, title = "A Boy Named Sue", mbid = "0d86d825-d45a-4944-8aa9-fd284cb1674b" },
+  { n = 4, title = "Daddy Sang Bass", mbid = "1ef099d0-6979-4e2f-9862-e976d44493dd" },
+  { n = 5, title = "Peace in the Valley", mbid = "a40bc6c8-ec3d-4db6-bc0f-bc580bab4d3c" },
+  { n = 6, title = "Darlin’ Companion", mbid = "4b9d3806-1abe-4d2e-979e-e8c9b934f773" },
+  { n = 7, title = "Folsom Prison Blues", mbid = "2e7bca35-cfe9-4cbd-94d2-cd63a518be94" },
+  { n = 8, title = "Get Rhythm", mbid = "747ccb6e-d3b4-4e60-90b8-2f9b83605dfa" },
+  { n = 9, title = "San Quentin", mbid = "92bf49bb-f24e-438e-aed5-9d95d2bc5232" },
+  { n = 10, title = "Sunday Morning Coming Down", mbid = "66115b09-9844-42df-9bb7-eec699e1319b" },
+  { n = 11, title = "Wanted Man", mbid = "2edcf0ce-6da2-43f2-86ab-a1f37fecab52" },
+  { n = 12, title = "Starkville City Jail", mbid = "033d909a-62e2-4cc5-a0e3-9ed1e7ccab27" },
+  { n = 13, title = "Wreck of the Old ’97", mbid = "02c50e41-d29f-4640-b5e9-f01ba2e743eb" },
+  { n = 14, title = "You Win Again", mbid = "235b853f-a0f2-4708-a6eb-73e701ebfe1f" },
+  { n = 15, title = "Big River", mbid = "040ce89d-efb3-4e5c-8e2d-187bb80c5e27" },
+]
+
+[[release]]
+mbid = "58a228c6-3698-445d-ab0a-47c580efe465"
+title = "Lovin' Locomotive Man / I Got Stripes"
+type = "single"
+date = "2012"
+tracks = [
+  { n = 1, title = "Lovin' Locomotive Man", mbid = "10d7eed6-15ba-40c0-8924-d7b536496bab" },
+  { n = 2, title = "I Got Stripes", mbid = "348c139b-2953-47a6-90f1-5481e7c664f6" },
+]
+
+[[release]]
+mbid = "2d944e9c-46a5-4ca3-9714-a12943a231c8"
+title = "Countrypolitan Classics - Johnny Cash (100 Essential Tracks)"
+type = "album"
+date = "2013-12-17"
+tracks = [
+  { n = 1, title = "I Was There When It Happened", mbid = "91e32eb4-02e5-4a25-9150-48ddce06a28c" },
+  { n = 2, title = "I Will Miss You When You Go", mbid = "3fb9d074-b0f7-40dd-ad40-b3d149d93721" },
+  { n = 3, title = "Life Goes On", mbid = "3bbf8793-626e-4fa5-b1cd-7abe9146466d" },
+  { n = 4, title = "Home of the Blues", mbid = "7d44f8de-d045-4c2e-982a-c1014ad4b388" },
+  { n = 5, title = "Second Honeymoon", mbid = "a903b448-1469-4ee2-afd4-c0fddb2dfc11" },
+  { n = 6, title = "Just One More", mbid = "cabf411b-c8c0-4989-b709-c7146d33738a" },
+  { n = 7, title = "My Shoes Keep Walking Back to You", mbid = "56026cdd-b6e2-4173-8815-f7f609b4efa5" },
+  { n = 8, title = "Slow Rider", mbid = "ccf61b80-dfcc-4abf-a398-1b27e428fe9a" },
+  { n = 9, title = "I Got Stripes", mbid = "34affe2e-7e12-4a9d-8303-1c5665c6e102" },
+  { n = 10, title = "I Feel Better All Over", mbid = "6aa1d85a-7bc6-4b7d-801f-05a685b3be33" },
+  { n = 11, title = "It Could Be You (Instead of Him)", mbid = "a6b05308-bfaa-43e6-a9c8-64c8b5d4aa2c" },
+  { n = 12, title = "I'd Just Be Fool Enough (To Fall)", mbid = "f8055115-1755-4156-9e09-8147d323272c" },
+  { n = 13, title = "The Little Drummer Boy", mbid = "f186ccca-7ed5-4ffd-b051-22a213dea12a" },
+  { n = 14, title = "Don't Step on Mother's Roses", mbid = "95a71d0a-c5a2-4d8b-965f-7766dec42188" },
+  { n = 15, title = "When Papa Played the Dobro", mbid = "16da5f92-9448-4080-bf34-9d4a3a9477fc" },
+  { n = 16, title = "I'd Rather Die Young", mbid = "df83b8bd-b080-4300-97d1-1fb95fa619e8" },
+  { n = 17, title = "Boss Jack", mbid = "63fdce41-ad24-463b-a05a-55a51db44fd5" },
+  { n = 18, title = "So Doggone Lonesome", mbid = "c8510f23-314d-4f38-8a85-afb394825695" },
+  { n = 19, title = "Swing Low, Sweet Chariot", mbid = "bb25aac0-a3ce-4317-8cf9-1ce9fc91b6b7" },
+  { n = 20, title = "Lead Me Father", mbid = "ac27e639-cf8a-4d48-ab84-3717c223158c" },
+  { n = 21, title = "I Couldn't Keep from Crying", mbid = "7149e5ab-5dcb-4fb8-af9c-40e36f6b937e" },
+  { n = 22, title = "There You Go", mbid = "0a61370c-eee3-4651-9d9c-de5c338af408" },
+  { n = 23, title = "It's Just About Time", mbid = "4636a8f5-a43a-4d10-85d8-8cef590c59a0" },
+  { n = 24, title = "I Walk the Line", mbid = "78db85f6-53a2-45f5-839a-4ca615338e37" },
+  { n = 25, title = "Next in Line", mbid = "dbf8233a-f778-47f2-b59e-5f2d9994a872" },
+  { n = 26, title = "Doin' My Time", mbid = "f6b385db-41b2-4fbc-82cf-5aae9e9cb8d2" },
+  { n = 27, title = "Wabash Blues", mbid = "4f90e190-f071-430e-9c0f-b5b3b3e2b86b" },
+  { n = 28, title = "What Do I Care", mbid = "d6db1d32-8ec0-468f-82f3-17bd1b8f154b" },
+  { n = 29, title = "Time Changes Everything", mbid = "37361a22-f766-49a7-a633-7fcfdf9fbe51" },
+  { n = 30, title = "That's Enough", mbid = "33c9c565-5e8e-4608-9cd2-72c3b4175163" },
+  { n = 31, title = "That's All Over", mbid = "95348068-6ea2-4b40-8499-6c37f2015fd3" },
+  { n = 32, title = "Goodbye Little Darlin', Goodbye", mbid = "dc17d00c-d8aa-444c-a297-7761874e2f7b" },
+  { n = 33, title = "Run Softly Blue River", mbid = "f5f58e39-553f-46e5-9f64-60e1be6f6fcd" },
+  { n = 34, title = "I'll Remember You", mbid = "840aa7e1-5854-4f75-b8b2-e020a1c5a815" },
+  { n = 35, title = "The Caretaker", mbid = "ba397bde-923e-4200-bb6a-014d1fedf17d" },
+  { n = 36, title = "Pickin' Time", mbid = "6fe8f79c-d412-489b-900f-34e9ca134b87" },
+  { n = 37, title = "You Win Again", mbid = "c56cb7b7-1309-40f2-9234-e684242d49a7" },
+  { n = 38, title = "I Just Thought You'd Like to Know", mbid = "144d3127-a647-4429-8c28-677d5c206385" },
+  { n = 39, title = "You Tell Me", mbid = "c095de28-7403-4ca9-abc6-413245c59ff6" },
+  { n = 40, title = "I Want to Go Home", mbid = "cb432eb8-5e18-499b-948a-e2b24952d016" },
+  { n = 41, title = "Remember Me (I'm the One Who Loves You)", mbid = "633ff954-db0f-446a-b00e-d27de1848cb2" },
+  { n = 42, title = "I Could Never Be Ashamed of You", mbid = "c430370f-1c2e-498a-a9b4-7acaa0f90e69" },
+  { n = 43, title = "Shepherd of My Heart", mbid = "fcbbed3a-baf0-49c8-89bb-07d460929159" },
+  { n = 44, title = "Why Do You Punish Me for Loving You", mbid = "2f6110dc-cb06-47b1-b615-8f61ebd34c15" },
+  { n = 45, title = "Smiling Bill McCall", mbid = "d234864e-191f-426e-85da-d2bef7f367c3" },
+  { n = 46, title = "Straight A's in Love", mbid = "60a68d0b-a51f-4f63-b5ba-87ddbc48f41c" },
+  { n = 47, title = "Honky Tonk Girl", mbid = "88c04cd3-480e-4687-8124-abfe45d713cf" },
+  { n = 48, title = "Luther Played the Boogie", mbid = "e5d1ce14-d3e6-406d-a75a-407f133c1254" },
+  { n = 49, title = "Going to Memphis", mbid = "676e1211-e104-48e9-aa77-8f971d7a2860" },
+  { n = 50, title = "I Forgot to Remember to Forget", mbid = "c4668673-409a-497f-bce4-385b2787741f" },
+  { n = 51, title = "Get Rhythm", mbid = "c3cca13c-d342-425f-8e4a-baec4773e7c7" },
+  { n = 52, title = "Hey Good Lookin'", mbid = "1016bb4f-4774-4234-89b8-2c6fcca1dff4" },
+  { n = 53, title = "I Can't Help It (If I'm Still in Love with You)", mbid = "a9e999a8-82a3-460b-bfd0-0480d2cbaf9c" },
+  { n = 54, title = "The Troubadour", mbid = "60217fca-c4a1-42cc-8dbc-e2048dff4232" },
+  { n = 55, title = "I'm so Lonesome I Could Cry", mbid = "df2abfae-861e-416d-8e47-f6d33e78fe99" },
+  { n = 56, title = "God Will", mbid = "2fb65d9b-3533-4776-91d2-f007dd0c72d0" },
+  { n = 57, title = "I Still Miss Someone", mbid = "a58f8e4b-95af-4e8d-b04d-d2e79ad8fcc5" },
+  { n = 58, title = "Seasons of My Heart", mbid = "0e100ce2-6837-49fd-9afc-c5bee12b9af9" },
+  { n = 59, title = "I Saw a Man", mbid = "4b929b29-d8ec-470f-9ec8-39e478b92745" },
+  { n = 60, title = "The Great Speckled Bird", mbid = "d30363c7-03e4-490a-ae91-2f03b0133b9b" },
+  { n = 61, title = "Snow in His Hair", mbid = "e025fd57-33a9-44f5-a87e-f9b3e0dd1f73" },
+  { n = 62, title = "My Grandfather's Clock", mbid = "17933ba0-00b1-4e73-b360-1396be07c4c3" },
+  { n = 63, title = "Remember the Alamo", mbid = "b707e72e-e73f-467a-8f5f-7c9bd27fc747" },
+  { n = 64, title = "Old Apache Squaw", mbid = "d511db2c-757b-4f9c-8cb8-99a3b027ae6b" },
+  { n = 65, title = "The Ballad of Boot Hill", mbid = "c269a0b7-7f86-482a-87bb-e8e22cdd1007" },
+  { n = 66, title = "Rock Island Line", mbid = "f1788614-e546-4ae8-b3d7-da774b1d2396" },
+  { n = 67, title = "Country Boy", mbid = "752e4aee-1ddf-4c2a-8c11-bdeea018e648" },
+  { n = 68, title = "Ballad of a Teenage Queen", mbid = "1ace2647-ff53-4183-965c-c539f9b0d175" },
+  { n = 69, title = "Katy Too", mbid = "e3921608-4f7b-4ef2-aab7-3a9abf5f177e" },
+  { n = 70, title = "The Wreck of the Old '97", mbid = "0307455f-5c8c-43a2-9e61-f5af1e58816b" },
+  { n = 71, title = "Five Feet High and Rising", mbid = "e07af02d-1908-4ea7-a6c0-3b04dd344478" },
+  { n = 72, title = "Guess Things Happen That Way", mbid = "17b446db-1fa9-48b7-bdd2-95f15c62414a" },
+  { n = 73, title = "Dorraine of Ponchartrain", mbid = "1e569a97-19b5-4da3-99ba-92d66ad38b13" },
+  { n = 74, title = "Transfusion Blues", mbid = "4138a804-0337-41a4-a7f8-99401500955b" },
+  { n = 75, title = "Give My Love to Rose", mbid = "28e1c232-717d-49b3-a321-6584b65510b1" },
+  { n = 76, title = "The Man on the Hill", mbid = "c7256d1c-a51b-421f-a96a-2a270d534f1c" },
+  { n = 77, title = "Hey Porter", mbid = "27237318-ee0e-4dfa-b5b9-d240589519b9" },
+  { n = 78, title = "It Was Jesus", mbid = "0aa21a13-00d0-46d8-b959-f96650207cfc" },
+  { n = 79, title = "These Things Shall Pass", mbid = "f24db584-e7d1-4b79-976c-b610392b1bb0" },
+  { n = 80, title = "Sugartime", mbid = "1e77098c-8812-4240-9b69-88314d4d9619" },
+  { n = 81, title = "The Old Account Was Settled Long Ago", mbid = "49e96815-8d6a-42e9-8682-3e1a22fa01ff" },
+  { n = 82, title = "Big River", mbid = "a8632b94-5fef-41a0-a398-2a2289bd1022" },
+  { n = 83, title = "The Ways of a Woman in Love", mbid = "79891859-d4ba-42e9-9073-24425bb929f8" },
+  { n = 84, title = "One More Ride", mbid = "01bcf937-21ff-4211-ad96-505aeaa328d4" },
+  { n = 85, title = "Oh Lonesome Me", mbid = "133dacd8-8a24-4f29-9fd5-7e8bebf5b50f" },
+  { n = 86, title = "Hank and Joe and Me", mbid = "3e21224a-b848-45eb-9e4a-1569cd1cc8a1" },
+  { n = 87, title = "Frankie's Man Johnny", mbid = "26025d94-e0d0-476f-9f6b-c8d535ff7391" },
+  { n = 88, title = "Thanks a Lot", mbid = "1930bb66-6568-4461-a7b7-7d1ce0651318" },
+  { n = 89, title = "Mean Eyed Cat", mbid = "cd078856-2814-4555-82ee-917f3aeabe3b" },
+  { n = 90, title = "Come in Stranger", mbid = "fe266945-673a-4798-a5b1-29f6b39b75d7" },
+  { n = 91, title = "Rock of Ages", mbid = "952aab71-05df-4173-bd19-79524764ee03" },
+  { n = 92, title = "If the Good Lord's Willing", mbid = "4b778800-6d68-44ae-a8f7-2e6fb76e69f6" },
+  { n = 93, title = "Old Doc Brown", mbid = "2e8dc74e-db65-4273-8e8d-ddb29a68e3c8" },
+  { n = 94, title = "Cry Cry Cry", mbid = "051e727d-29f7-4281-b4b7-2762799b8bc2" },
+  { n = 95, title = "Lumberjack", mbid = "23c605b6-fb89-4495-b917-314fe4e27d6e" },
+  { n = 96, title = "The Story of a Broken Heart", mbid = "112ad6a1-2593-4ee1-884e-a332acd6e132" },
+  { n = 97, title = "Folsom Prison Blues", mbid = "b7ab9437-cf81-4910-8b11-e918e520067a" },
+  { n = 98, title = "I Heard That Lonesome Whistle Blow", mbid = "ea8e2b4c-3774-4d48-9c0f-da81ad4cdd36" },
+  { n = 99, title = "I Love You Because", mbid = "2c1ad07f-6833-4066-8b38-93dd5f27f979" },
+  { n = 100, title = "Suppertime", mbid = "6009763d-78a1-4052-ad43-1e084540c63e" },
+]
+
+[[release]]
+mbid = "4bed75c7-b031-45d5-a822-ee1f3046d012"
+title = "I’m Movin’ On"
+type = "single"
+date = "2014-03-07"
+tracks = [
+  { n = 1, title = "I’m Movin’ On", mbid = "0d83154d-56e1-4312-95c9-51811b1bc0db" },
+]
+
+[[release]]
+mbid = "5013fdcb-e87a-47bf-b313-103cd72a70f3"
+title = "Out Among the Stars"
+type = "album"
+date = "2014-03-21"
+spotify = "33jUyJOx4j6BWJ7VkzWoth"
+tracks = [
+  { n = 1, title = "Out Among the Stars", mbid = "3f97816c-451c-4a68-8397-23d6f4854e30" },
+  { n = 2, title = "Baby Ride Easy", mbid = "80e102c6-5d41-49c1-8128-dff3ffe4da70" },
+  { n = 3, title = "She Used to Love Me a Lot", mbid = "35b900fd-9583-4386-bfe8-5d4910e34e24" },
+  { n = 4, title = "After All", mbid = "8f8866d8-5143-4f0c-adbc-229e06c829e3" },
+  { n = 5, title = "I'm Movin' On", mbid = "90cb05d9-cff5-4239-ba1b-c0e88542fff4" },
+  { n = 6, title = "If I Told You Who It Was", mbid = "1b1a6da0-2735-4401-b1a9-a37f24879474" },
+  { n = 7, title = "Call Your Mother", mbid = "dd091d5a-c41d-41e5-986c-61d0abb065d1" },
+  { n = 8, title = "I Drove Her Out of My Mind", mbid = "41cfba87-ffba-486b-972e-6cbb71dd0259" },
+  { n = 9, title = "Tennessee", mbid = "f6293a8e-36c3-4380-9a37-fe9ff6db9a41" },
+  { n = 10, title = "Rock and Roll Shoes", mbid = "6980aa07-204d-4e5c-8ea9-13b769cf1028" },
+  { n = 11, title = "Don't You Think It's Come Our Time", mbid = "57c024f6-6e57-4c59-9b13-c9482aacc499" },
+  { n = 12, title = "I Came to Believe", mbid = "9a5079e2-d16b-4dbf-8dd8-4a2a205795d7" },
+  { n = 13, title = "She Used to Love Me a Lot (The JC/EC version)", mbid = "953d1fa6-3643-4abf-a99d-dc30b980a9c0" },
+]
+
+[[release]]
+mbid = "6a0c69de-8fe8-4246-a2ef-b37917950698"
+title = "The Man Comes Around / Personal Jesus"
+type = "single"
+date = "2014-07-15"
+tracks = [
+  { n = 1, title = "The Man Comes Around", mbid = "51df354e-095d-46bd-afd7-afbfc27996c5" },
+  { n = 2, title = "Personal Jesus", mbid = "3c28eb47-edbe-49fe-ae24-7102dbda9b96" },
+]
+
+[[release]]
+mbid = "f7076964-b40e-42f0-a7ba-580f78371fce"
+title = "I Walk the Line (Mono version)"
+type = "ep"
+date = "2014-09-10"
+tracks = [
+  { n = 1, title = "I Walk the Line", mbid = "b9e8436a-ef5d-4949-af67-f95ce1667f50" },
+  { n = 2, title = "Next in Line", mbid = "06eeaf9b-abb2-4321-948f-9003ebc558b6" },
+  { n = 3, title = "Home of the Blues", mbid = "dfe8cec7-0cce-471d-9305-87ccd461a7b4" },
+  { n = 4, title = "Give My Love to Rose", mbid = "8e10b3b0-686b-4f46-9684-ef0c98121be4" },
+]
+
+[[release]]
+mbid = "85ca4b66-298e-4fe8-8e14-d7d0553c5a8e"
+title = "Five Minutes to Live"
+type = "single"
+date = "2017-04-22"
+tracks = [
+  { n = 1, title = "Five Minutes to Live", mbid = "3c1256c8-a98b-4091-8fd5-b2184d265dfe" },
+  { n = 2, title = "Five Minutes to Live", mbid = "03d91a97-3608-4743-b7d2-5064acc4f117" },
+]
+
+[[release]]
+mbid = "6180b9c6-ec26-4cbc-a12e-2c06d4439310"
+title = "I Love You Because"
+type = "single"
+date = "2018-04-21"
+tracks = [
+  { n = 1, title = "I Love You Because", mbid = "d3f3dc14-0767-411c-81d8-558435042ad7" },
+  { n = 2, title = "You’re the Nearest Thing to Heaven", mbid = "d8ca2f95-afb8-4fdd-9fd8-eb08bab66ae3" },
+]
+
+[[release]]
+mbid = "89f75556-f787-4308-85b3-5bf1d91ce398"
+title = "Canta en Español"
+type = "single"
+date = "2019-04-13"
+tracks = [
+  { n = 1, title = "Fuego d'amor", mbid = "289d7d75-1c68-4298-953b-a8e0e0c4fba5" },
+  { n = 2, title = "El matador", mbid = "330ec06e-7a7c-45e9-a0e0-a04ac29104b0" },
+]
+
+[[release]]
+mbid = "fcb47f40-a502-40f4-8ddd-1604c2c6e8b0"
+title = "Redemption Day"
+type = "single"
+date = "2019-04-19"
+spotify = "2mjpGqs8WoM9cfRnephGK8"
+tracks = [
+  { n = 1, title = "Redemption Day", mbid = "666d78e6-7df5-4e48-9c98-fe6ea06ebe82" },
+]
+
+[[release]]
+mbid = "00de34e2-993c-4703-ae2f-f65700765882"
+title = "Cry! Cry! Cry!"
+type = "single"
+date = "2019-10-18"
+tracks = [
+  { n = 1, title = "Cry! Cry! Cry!", mbid = "9e8b5fb0-4eb3-4584-98f1-7831b59ab611" },
+]
+
+[[release]]
+mbid = "f36d1dfc-dd9b-4918-ad0e-0b079a4f632e"
+title = "The Gift: The Journey of Johnny Cash: Original Score Music From A Film by Thom Zimny"
+type = "album"
+date = "2019-11-08"
+tracks = [
+  { n = 1, title = "The Gift", mbid = "7f90b1bb-3ff6-4d8e-9374-d82a12ffdb68" },
+  { n = 2, title = "A Passing Train", mbid = "ea67dfe6-c4e7-4195-8eb9-b2ea5b846246" },
+  { n = 3, title = "Saturday Night and Sunday Morning", mbid = "46ca9eea-cb02-49f1-931a-6c49b8482448" },
+  { n = 4, title = "Memories of Dyess, Arkansas; A Brother's Loss", mbid = "bd48e9c9-4360-4947-b4dd-13d04c284250" },
+  { n = 5, title = "The Promised Land", mbid = "bc29cc31-6f39-49f0-a266-27001a448fab" },
+  { n = 6, title = "June and the Rambler", mbid = "98495c50-c684-419c-86e9-89afe6d4d1b7" },
+  { n = 7, title = "Forgiveness of Father and Son", mbid = "ae25b5df-12af-4ac2-bf4e-da43ac1b1c01" },
+  { n = 8, title = "Bitter Tears Recalled", mbid = "9db736ce-3ba0-4671-b432-14fb96f2b19c" },
+  { n = 9, title = "The Cave, The Darkness, and the Presence of Light", mbid = "b55f9a9d-ceea-439b-a8fa-0943bdcd71a7" },
+  { n = 10, title = "Matthew 24; Luke 4", mbid = "144077a4-6deb-45a3-af66-fc658a0e4bba" },
+  { n = 11, title = "June and the Carter Family", mbid = "fa93974d-a9ea-49ea-9719-cf77d55f4adf" },
+  { n = 12, title = "Rick Rubin and New Inspiration", mbid = "42f4b09f-7a80-4497-943c-3348ad240507" },
+  { n = 13, title = "Hopes of Heaven", mbid = "6f31b347-40c6-4fed-9cb2-4bf3bf1daa3e" },
+]
+
+[[release]]
+mbid = "b0b3cea3-370f-48eb-be73-1ecfc6c2f09a"
+title = "Honey Don’t!"
+type = "single"
+date = "2019-11-29"
+tracks = [
+  { disc = 1, n = 1, title = "Honey, Don’t!", mbid = "218636ae-c7f4-4499-b52e-f332a40b515f" },
+  { disc = 1, n = 2, title = "Great Balls of Fire", mbid = "e03ac863-7758-4b5b-86c7-d35c79e3f6b4" },
+  { disc = 2, n = 1, title = "Devil Doll", mbid = "492d007e-a1d0-4078-8254-d34e698c0777" },
+  { disc = 2, n = 2, title = "Cry! Cry! Cry!", mbid = "f5512a7a-f394-4fc2-a112-f8ddbc7d3180" },
+]
+
+[[release]]
+mbid = "f8572b9e-79b6-4803-86d8-6a6c8ca4a3e8"
+title = "Johnny Cash and the Royal Philharmonic Orchestra"
+type = "album"
+date = "2020-11-13"
+spotify = "5dkglmRYnnvIxZSR5hJcNT"
+tracks = [
+  { n = 1, title = "Man in Black", mbid = "dc61145a-d396-4836-94d1-507af54484f7" },
+  { n = 2, title = "Galway Bay", mbid = "347cc34c-3734-4926-8a4e-bde1d78be216" },
+  { n = 3, title = "Girl From the North Country", mbid = "bb3f4b90-0661-4184-a1d7-6858eb82a811" },
+  { n = 4, title = "I Came to Believe", mbid = "735a033a-c310-4c34-aa03-56c6316b6812" },
+  { n = 5, title = "A Thing Called Love", mbid = "6b8f401d-67ef-463d-b677-9dc5a33976e7" },
+  { n = 6, title = "The Loving Gift", mbid = "6bac3437-1623-4414-bbe7-e9acd2e7ce20" },
+  { n = 7, title = "I Walk the Line", mbid = "211d738d-0bdc-4897-83ff-711d3420a10e" },
+  { n = 8, title = "Farther Along", mbid = "b333b0ed-7452-49fe-9765-295c21ffa70d" },
+  { n = 9, title = "Flesh and Blood", mbid = "4e00a357-f27d-4f8b-b69c-09edf0bc2fb9" },
+  { n = 10, title = "The Gambler", mbid = "46a87016-59f4-47a9-a88b-4d5a803f8490" },
+  { n = 11, title = "Ring of Fire", mbid = "2e2b9b92-5df8-4a05-8bb8-549d48268ead" },
+  { n = 12, title = "The Highway Man", mbid = "831ecbe7-d0df-4f5a-8164-215dd0d47e41" },
+]
+
+[[release]]
+mbid = "95ecd30b-204d-4516-8c39-13dafced5ab0"
+title = "Well Alright"
+type = "single"
+date = "2024-04-23"
+tracks = [
+  { n = 1, title = "Well Alright", mbid = "4505499b-5b74-4c49-80d3-47b78b565fb8" },
+]
+
+[[release]]
+mbid = "a58a5ea9-99ca-4415-a848-745285aa2579"
+title = "Spotlight / Well Alright"
+type = "single"
+date = "2024-06-07"
+spotify = "1kgabmPhKLo4DRLIsFTjFs"
+tracks = [
+  { n = 1, title = "Spotlight", mbid = "a020e86f-70ba-4e28-bc2c-ff183bcb6bd8" },
+  { n = 2, title = "Well Alright", mbid = "4505499b-5b74-4c49-80d3-47b78b565fb8" },
+]
+
+[[release]]
+mbid = "7534d959-215f-42b8-b4db-9d66c39962e8"
+title = "Songwriter"
+type = "album"
+date = "2024-06-28"
+spotify = "4Y58KotkrZ32Nnni8CuXRd"
+tracks = [
+  { n = 1, title = "Hello Out There", mbid = "7ac432a4-d37c-47b0-9560-ef7eb893ca5a" },
+  { n = 2, title = "Spotlight", mbid = "a020e86f-70ba-4e28-bc2c-ff183bcb6bd8" },
+  { n = 3, title = "Drive On", mbid = "089f6093-742f-417c-8549-e4483c567cba" },
+  { n = 4, title = "I Love You Tonite", mbid = "9d14837e-d4d9-4209-9e4b-c6c4320312e3" },
+  { n = 5, title = "Have You Ever Been to Little Rock?", mbid = "301e4425-aa54-4509-8fe8-1a1b338a6b3b" },
+  { n = 6, title = "Well Alright", mbid = "4505499b-5b74-4c49-80d3-47b78b565fb8" },
+  { n = 7, title = "She Sang “Sweet Baby James”", mbid = "f7b832c1-83f3-487c-adf1-0dfd23ed79ec" },
+  { n = 8, title = "Poor Valley Girl", mbid = "2ebdb6ae-432f-4133-ae91-fd339a5904a7" },
+  { n = 9, title = "Soldier Boy", mbid = "551f2deb-d1f5-4281-a7e3-a2f3f101278f" },
+  { n = 10, title = "Sing It Pretty Sue", mbid = "75556c28-d196-4685-8148-28c2eba957dd" },
+  { n = 11, title = "Like a Soldier", mbid = "c734949d-f26f-4356-a7ca-8edcfaec31f5" },
+]

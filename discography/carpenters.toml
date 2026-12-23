@@ -1,0 +1,567 @@
+format = 1
+
+[[release]]
+mbid = "c78466ef-5648-3668-a1a1-f9cb15ac9860"
+title = "Offering"
+type = "album"
+date = "1969-10-09"
+spotify = "5rfv5iWK2p4koT3Icahb4i"
+tracks = [
+  { n = 1, title = "Invocation", mbid = "b6b60120-16be-4457-96c0-b1b1530bcf43" },
+  { n = 2, title = "Your Wonderful Parade", mbid = "17ac440a-2a06-40db-9b40-08b9557df260" },
+  { n = 3, title = "Someday", mbid = "ccffbe08-65d0-4628-89f7-4db7ff051231" },
+  { n = 4, title = "Get Together", mbid = "7300a55c-27fe-49f3-99b4-44583e625e89" },
+  { n = 5, title = "All of My Life", mbid = "b6ded15f-303d-4a3d-8815-e587c018c821" },
+  { n = 6, title = "Turn Away", mbid = "5b3c30a9-8ec2-4048-a8b4-4ba3a80dfae5" },
+  { n = 7, title = "Ticket to Ride", mbid = "5ef55bd6-91dc-446c-8b57-2691e4ca258a" },
+  { n = 8, title = "Don’t Be Afraid", mbid = "5d8c22ed-13b4-434d-9b22-c9bcfeaa361f" },
+  { n = 9, title = "What’s the Use", mbid = "9b5b923e-79bb-4247-a3f1-693b155ef828" },
+  { n = 10, title = "All I Can Do", mbid = "f11d52ad-e239-4ed7-a5be-d0247f50a20b" },
+  { n = 11, title = "Eve", mbid = "99ace14d-7a56-46be-a482-5cc6453a60f8" },
+  { n = 12, title = "Nowadays Clancy Can’t Even Sing", mbid = "cc76a8a0-ee9b-4355-a806-e0c6e54d6b18" },
+  { n = 13, title = "Benediction", mbid = "3a243886-c871-4dc2-b2d3-9080cb9918b5" },
+]
+
+[[release]]
+mbid = "e3e2e639-c089-4381-857b-c89d688f297a"
+title = "Ticket to Ride"
+type = "single"
+date = "1969-11-05"
+tracks = [
+  { n = 1, title = "Ticket to Ride", mbid = "3964c334-ba79-4855-898e-6139492e42d0" },
+  { n = 2, title = "Your Wonderful Parade", mbid = "998fd6d5-4731-453a-82ec-019df384bcb6" },
+]
+
+[[release]]
+mbid = "edff19b2-c81b-4beb-9bf5-59de885ab49f"
+title = "(They Long to Be) Close to You"
+type = "ep"
+date = "1970"
+tracks = [
+  { n = 1, title = "(They Long to Be) Close to You", mbid = "cb806709-ad8f-4f78-8034-2e955d18575b" },
+  { n = 2, title = "I Kept on Lovin’ You", mbid = "5ae80e09-8abb-474b-b23f-fe615e586b39" },
+  { n = 3, title = "Ticket to Ride", mbid = "5ef55bd6-91dc-446c-8b57-2691e4ca258a" },
+  { n = 4, title = "Get Together", mbid = "577170d9-5cdc-4d67-8838-2f0650ccde0a" },
+]
+
+[[release]]
+mbid = "01954992-ae47-4d12-97d4-054bf6e8a592"
+title = "We’ve Only Just Begun"
+type = "ep"
+date = "1970"
+tracks = [
+  { n = 1, title = "We’ve Only Just Begun", mbid = "4e149db2-3ca9-4587-b553-742046cd42dc" },
+  { n = 2, title = "Turn Away", mbid = "1d970ae1-7c73-4e74-9c4c-9b72fd71aacb" },
+  { n = 3, title = "All of My Life", mbid = "b6ded15f-303d-4a3d-8815-e587c018c821" },
+  { n = 4, title = "Eve", mbid = "40ff8c4d-fb6f-4ae2-a4dd-1e29ca831324" },
+]
+
+[[release]]
+mbid = "ca8d0ba2-f227-3665-9104-30e3c09eafae"
+title = "Close to You"
+type = "album"
+date = "1970-02-01"
+spotify = "1CsuCA05y9r7ftG9bGGtWV"
+tracks = [
+  { n = 1, title = "We’ve Only Just Begun", mbid = "61c6184b-88b8-4595-bbe8-2bf93f7f5b15" },
+  { n = 2, title = "Love Is Surrender", mbid = "71c0c5d9-a67d-48d9-9046-df230a063e99" },
+  { n = 3, title = "Maybe It’s You", mbid = "e4d2a5e6-44c6-4059-90fd-ea16ed21c509" },
+  { n = 4, title = "Reason to Believe", mbid = "8f780997-397e-491e-a8fc-753e89d40542" },
+  { n = 5, title = "Help", mbid = "c0307b7c-1d4f-4e45-a9a4-1201ab785437" },
+  { n = 6, title = "(They Long to Be) Close to You", mbid = "7545370d-fa64-4f75-bc5a-731056f7a4a1" },
+  { n = 7, title = "Baby It’s You", mbid = "d8ba0469-7e6e-4850-b4b9-83d871541c92" },
+  { n = 8, title = "I’ll Never Fall in Love Again", mbid = "855f0d38-1e99-4b96-8e0e-d1e53c315c0d" },
+  { n = 9, title = "Crescent Noon", mbid = "9ec27b3f-7c1e-439a-9866-91ddfdc837f7" },
+  { n = 10, title = "Mr. Guder", mbid = "4759b1c1-ca67-426b-b752-017aa78dbed4" },
+  { n = 11, title = "I Kept on Loving You", mbid = "163865ad-19e2-4782-8b70-676fa66d269d" },
+  { n = 12, title = "Another Song", mbid = "acc77bdd-7ae4-4658-bde5-92b50ecff5d3" },
+]
+
+[[release]]
+mbid = "01d011a3-d74c-4857-a218-0457b8163ccc"
+title = "(They Long to Be) Close to You"
+type = "single"
+date = "1970-05-20"
+tracks = [
+  { n = 1, title = "(They Long to Be) Close to You", mbid = "cb806709-ad8f-4f78-8034-2e955d18575b" },
+  { n = 2, title = "I Kept on Loving You", mbid = "5ae80e09-8abb-474b-b23f-fe615e586b39" },
+]
+
+[[release]]
+mbid = "a36d4fbd-7e40-4af1-ad26-58f9cbbaff61"
+title = "We've Only Just Begun"
+type = "single"
+date = "1970-08-21"
+tracks = [
+  { n = 1, title = "We’ve Only Just Begun", mbid = "cbb30ea1-4dcf-4f20-bf0c-9259959cac0e" },
+  { n = 2, title = "All of My Life", mbid = "61f8a1de-6ee9-4e89-b430-836669e0abb8" },
+]
+
+[[release]]
+mbid = "65be65d3-7ae0-4caf-80ef-a1632333440e"
+title = "Merry Christmas Darling"
+type = "single"
+date = "1970-11-20"
+tracks = [
+  { n = 1, title = "Merry Christmas Darling", mbid = "be7bff68-d2ea-4c81-abe5-0d25961839e3" },
+  { n = 2, title = "Mr. Guder", mbid = "2f1a41f0-71c8-4eac-8404-f1fff8027740" },
+]
+
+[[release]]
+mbid = "02c080d8-98ae-4d19-b81e-ff15cb0cca6f"
+title = "Bless the Beasts and Children / Help"
+type = "single"
+date = "1971"
+tracks = [
+  { n = 1, title = "Bless the Beasts and Children", mbid = "6c349e10-e031-47b8-9f91-fad6a3505bb1" },
+  { n = 2, title = "Help", mbid = "372c17e1-b1ba-45bd-a1ae-42cfabacee62" },
+]
+
+[[release]]
+mbid = "e86b3b3a-1d47-4308-8798-eb26f43e2871"
+title = "For All We Know"
+type = "ep"
+date = "1971"
+tracks = [
+  { n = 1, title = "Por Todo Lo Que Sabemos = For All We Know", mbid = "d61c183a-b004-4288-9223-2263ac32e85c" },
+  { n = 2, title = "Tal Vez Seas Tu = Maybe It's You", mbid = "e4d2a5e6-44c6-4059-90fd-ea16ed21c509" },
+  { n = 3, title = "Ayuda = Help", mbid = "c0307b7c-1d4f-4e45-a9a4-1201ab785437" },
+  { n = 4, title = "Mr. Guder", mbid = "b8278b2e-8a9d-494c-93ee-63b462c856b2" },
+]
+
+[[release]]
+mbid = "c881a291-2dab-4eea-a4f3-6a44d6d326b7"
+title = "For All We Know / Don't Be Afraid"
+type = "single"
+date = "1971-01-15"
+tracks = [
+  { n = 1, title = "For All We Know", mbid = "d61c183a-b004-4288-9223-2263ac32e85c" },
+  { n = 2, title = "Don’t Be Afraid", mbid = "5d8c22ed-13b4-434d-9b22-c9bcfeaa361f" },
+]
+
+[[release]]
+mbid = "9dae0804-0bab-41fd-b988-b1a4b8b86039"
+title = "Rainy Days and Mondays / Saturday"
+type = "single"
+date = "1971-04-23"
+tracks = [
+  { n = 1, title = "Rainy Days and Mondays", mbid = "51529ac5-5e1c-4569-9e63-795b25da661c" },
+  { n = 2, title = "Saturday", mbid = "4eb8b9e8-b973-45d6-9b47-3d510fc5f1c6" },
+]
+
+[[release]]
+mbid = "7b643855-d7cb-3177-8288-a9f080934657"
+title = "Carpenters"
+type = "album"
+date = "1971-05-13"
+spotify = "3Br6amYT7sC9y3uvHkfRDI"
+tracks = [
+  { n = 1, title = "Rainy Days and Mondays", mbid = "5198ebd9-1fb4-4fd3-9e5b-bdd0922ce3a5" },
+  { n = 2, title = "Saturday", mbid = "7f4c0e88-7744-4d62-aa5d-1aea4f74237a" },
+  { n = 3, title = "Let Me Be the One", mbid = "19880351-2452-4a47-94f0-0845217e6988" },
+  { n = 4, title = "(A Place to) Hideaway", mbid = "7e0b8c5c-abb2-48a4-beb4-2974a1475baf" },
+  { n = 5, title = "For All We Know", mbid = "3aa61a15-485a-4587-997a-f2dc1145def9" },
+  { n = 6, title = "Superstar", mbid = "5c0fba7b-5b16-402f-bf77-c8d37dc41d3e" },
+  { n = 7, title = "Druscilla Penny", mbid = "7d816011-f47d-4975-980a-d0c74a5f1f27" },
+  { n = 8, title = "One Love", mbid = "a5ed1ec6-898d-448b-add9-dbf164d28d83" },
+  { n = 9, title = "Bacharach/David Medley: Knowing When to Leave / Make It Easy on Yourself / (There’s) Always Something There to Remind Me / I’ll Never Fall in Love Again / Walk On By / Do You Know the Way to San Jose", mbid = "287b23d7-a080-47d9-a74c-bfd1a0a84b77" },
+  { n = 10, title = "Sometimes", mbid = "d9999731-ea39-4884-8da7-d8feecf0e932" },
+]
+
+[[release]]
+mbid = "0012e22d-2a93-427a-ac9b-d7aa316366b3"
+title = "Superstar"
+type = "single"
+date = "1971-08-12"
+tracks = [
+  { n = 1, title = "Superstar", mbid = "2d273c02-2549-4e5e-b7d9-9eae47ee6e8a" },
+  { n = 2, title = "For All We Know", mbid = "3aa61a15-485a-4587-997a-f2dc1145def9" },
+]
+
+[[release]]
+mbid = "b2befda9-254b-4a03-af32-1e415230fe6a"
+title = "Hurting Each Other"
+type = "single"
+date = "1971-12-06"
+tracks = [
+  { n = 1, title = "Hurting Each Other", mbid = "e9751a0d-6525-4115-b160-e967d31c6360" },
+  { n = 2, title = "Another Song", mbid = "9ff2bd74-65d4-478b-95b4-26fec74b24d9" },
+]
+
+[[release]]
+mbid = "1d47f2fc-cc62-3462-8c0d-d9259820953f"
+title = "A Song for You"
+type = "album"
+date = "1972-06-13"
+spotify = "1nA6Exnq2mWD8678q3E4Ov"
+tracks = [
+  { n = 1, title = "A Song for You", mbid = "dbd32bf3-d28f-48ed-af33-fb33b1697496" },
+  { n = 2, title = "Top of the World", mbid = "068a2204-55f5-4bd1-a624-90e5ece2be41" },
+  { n = 3, title = "Hurting Each Other", mbid = "e9751a0d-6525-4115-b160-e967d31c6360" },
+  { n = 4, title = "Flat Baroque", mbid = "3e1c72fd-ff61-473f-a932-e4a0380e38dd" },
+  { n = 5, title = "It’s Going to Take Some Time", mbid = "fc4ad448-7c1b-4963-98dd-698f63d47dbd" },
+  { n = 6, title = "Goodbye to Love", mbid = "c431cb7d-2cca-4056-a78c-f76e9682369c" },
+  { n = 7, title = "Intermission", mbid = "8fdb1061-d8a9-444a-840d-172450c4d453" },
+  { n = 8, title = "Bless the Beasts and Children", mbid = "1eb7deff-4dd6-4db5-86d0-f7c4c4ebaef2" },
+  { n = 9, title = "Piano Picker", mbid = "721a2fbf-97aa-41dd-ba68-63cc7b0907c8" },
+  { n = 10, title = "I Won’t Last a Day Without You", mbid = "a39223e7-6129-4807-b1c2-9f8eef0cb186" },
+  { n = 11, title = "Crystal Lullaby", mbid = "137daaae-40e9-4195-abb2-c19b94f9514a" },
+  { n = 12, title = "Road Ode", mbid = "fe1298f9-4e3a-4862-9731-bb3b41a520a7" },
+  { n = 13, title = "A Song for You (reprise)", mbid = "bca7ea68-65ed-4025-8fb7-000d35ec8cf5" },
+  { n = 14, title = "Intermission", mbid = "8fdb1061-d8a9-444a-840d-172450c4d453" },
+]
+
+[[release]]
+mbid = "a6c4c7b8-599c-3000-aa7b-daecef4d4771"
+title = "Sing"
+type = "single"
+date = "1973"
+tracks = [
+  { n = 1, title = "Sing", mbid = "5f939fb1-3898-43c1-ba17-116765046f95" },
+  { n = 2, title = "Druscilla Penny", mbid = "977c7662-61de-44fc-9bec-7c1975357c2f" },
+]
+
+[[release]]
+mbid = "3e0252d2-f846-39ef-9b38-d6bffddde1c0"
+title = "Top of the World"
+type = "single"
+date = "1973"
+tracks = [
+  { n = 1, title = "Top of the World", mbid = "068a2204-55f5-4bd1-a624-90e5ece2be41" },
+  { n = 2, title = "Your Wonderful Parade", mbid = "998fd6d5-4731-453a-82ec-019df384bcb6" },
+]
+
+[[release]]
+mbid = "c7db7c0c-c36c-4771-89b2-e866a1220d68"
+title = "Yesterday Once More"
+type = "single"
+date = "1973"
+tracks = [
+  { n = 1, title = "Yesterday Once More", mbid = "e5b927de-2283-467b-938c-416d9a823458" },
+  { n = 2, title = "Road Ode", mbid = "29afcf81-8c8d-4733-8ee0-9e221d70d5ef" },
+]
+
+[[release]]
+mbid = "5d10c3a5-71a5-30a4-85a9-ded51054d97c"
+title = "Now & Then"
+type = "album"
+date = "1973-05-09"
+spotify = "0A7WaXRUZ2fkHtUYfeoF73"
+tracks = [
+  { n = 1, title = "Sing", mbid = "5f939fb1-3898-43c1-ba17-116765046f95" },
+  { n = 2, title = "This Masquerade", mbid = "0ae3950f-cc77-4cc4-a48d-823649672086" },
+  { n = 3, title = "Heather", mbid = "fab25320-529b-42aa-aaff-fe8f9da003ce" },
+  { n = 4, title = "Jambalaya (On the Bayou)", mbid = "a2cc7b00-4bc3-4767-babd-0835021c549f" },
+  { n = 5, title = "I Can’t Make Music", mbid = "20a47747-8017-4ee7-a5ae-e2b23690f23e" },
+  { n = 6, title = "Yesterday Once More", mbid = "1598333e-5cf8-499d-9fec-c2fb79a0dd11" },
+  { n = 7, title = "Medley: Fun, Fun, Fun", mbid = "026004f9-0dfc-4786-b74c-a58c63e1d4fb" },
+  { n = 8, title = "The End of the World", mbid = "7c564747-83dd-43d2-b541-bf6a56ae64ac" },
+  { n = 9, title = "Da Doo Ron Ron (When He Walked Me Home)", mbid = "baaf10cf-36b6-45ef-b441-79ac08299f0a" },
+  { n = 10, title = "Deadman’s Curve", mbid = "3e6b6d13-75ae-4327-bd82-1a7c651658ed" },
+  { n = 11, title = "Johnny Angel", mbid = "52e36b11-b27e-4fb5-9065-6c9bfe7edf7e" },
+  { n = 12, title = "The Night Has a Thousand Eyes", mbid = "016cb29d-610f-482d-bac7-15d37151ed06" },
+  { n = 13, title = "Our Day Will Come", mbid = "c2790e4d-9ab0-460f-b254-7e062b5166cd" },
+  { n = 14, title = "One Fine Day", mbid = "867c47d0-9138-4725-86e5-fc4e180e6e4d" },
+  { n = 15, title = "Yesterday Once More (reprise)", mbid = "bc3baccd-91a0-410f-99ca-c24d1db52f05" },
+]
+
+[[release]]
+mbid = "9ab4d8cc-5741-4f26-8b99-27377b71cd3e"
+title = "Please Mr. Postman"
+type = "single"
+date = "1974-11-08"
+tracks = [
+  { n = 1, title = "Please Mr. Postman", mbid = "a7f15085-2fef-4847-bb6c-8b92397b4256" },
+  { n = 2, title = "This Masquerade", mbid = "77d3f2dd-ca60-42da-ba47-f3c3044729f0" },
+]
+
+[[release]]
+mbid = "843bec52-5d32-435a-8a7a-203263db1562"
+title = "Only Yesterday / Happy"
+type = "single"
+date = "1975"
+tracks = [
+  { n = 1, title = "Only Yesterday", mbid = "9911ec40-b0f9-4b99-a99d-b791fb5f9da3" },
+  { n = 2, title = "Happy", mbid = "b7f6d8aa-78f8-49fc-817e-91c2e4f9559f" },
+]
+
+[[release]]
+mbid = "33e96e78-0caf-347c-aa2f-6119ba792be0"
+title = "Horizon"
+type = "album"
+date = "1975-06-06"
+spotify = "0ESCnyuOCpztPojn8m0uqi"
+tracks = [
+  { n = 1, title = "Aurora", mbid = "0c8c2919-38fe-495e-abc1-1211bd9d0178" },
+  { n = 2, title = "Only Yesterday", mbid = "16e1ade9-e2f6-4d29-bc3b-b55bdb36623e" },
+  { n = 3, title = "Desperado", mbid = "8b9392e5-a6cb-4b06-ad50-d19a40a45fd9" },
+  { n = 4, title = "Please Mister Postman", mbid = "a7f15085-2fef-4847-bb6c-8b92397b4256" },
+  { n = 5, title = "I Can Dream Can’t I", mbid = "6b3d6116-60f2-400f-8eff-5f58e06bd527" },
+  { n = 6, title = "Solitaire", mbid = "fffd4236-6b95-4db6-b077-d8228b470ddb" },
+  { n = 7, title = "Happy", mbid = "b7f6d8aa-78f8-49fc-817e-91c2e4f9559f" },
+  { n = 8, title = "(I’m Caught Between) Goodbye and I Love You", mbid = "38d6f785-30d0-499d-9199-58d47fa6c8e6" },
+  { n = 9, title = "Love Me for What I Am", mbid = "d97eb47f-1678-4394-8b36-f96e3c9c9db6" },
+  { n = 10, title = "Eventide", mbid = "11f6883e-3be7-4876-865a-909b4a3058a7" },
+]
+
+[[release]]
+mbid = "c246845e-6de8-453c-a300-92a25394711e"
+title = "Breaking Up Is Hard to Do"
+type = "single"
+date = "1976"
+tracks = [
+  { n = 1, title = "Breaking Up Is Hard to Do", mbid = "d67888f2-2229-4e92-9630-0465b19c8e4e" },
+  { n = 2, title = "I Have You", mbid = "e93b33d4-9be5-4276-b74b-3dc93d1e1fbf" },
+]
+
+[[release]]
+mbid = "e021f4c9-2b85-4d25-996f-8dd5cf25275b"
+title = "Goofus"
+type = "single"
+date = "1976"
+tracks = [
+  { n = 1, title = "Goofus", mbid = "24e4768b-1d22-4237-a832-204fd5eaa2b8" },
+  { n = 2, title = "Breaking Up Is Hard to Do", mbid = "d67888f2-2229-4e92-9630-0465b19c8e4e" },
+]
+
+[[release]]
+mbid = "e92fd3a7-4177-49e4-a18c-c587349dd84d"
+title = "There's a Kind of Hush (All Over the World)"
+type = "single"
+date = "1976"
+tracks = [
+  { n = 1, title = "There's a Kind of Hush (All Over the World)", mbid = "ba1184ff-196a-413a-8bff-16c4f7ab4994" },
+  { n = 2, title = "(I'm Caught Between) Goodbye and I Love You", mbid = "38d6f785-30d0-499d-9199-58d47fa6c8e6" },
+]
+
+[[release]]
+mbid = "0fb5b589-b8d9-4014-a36a-b2e62029ee6a"
+title = "You"
+type = "single"
+date = "1976"
+tracks = [
+  { n = 1, title = "You", mbid = "d5a2ed18-2c3e-40c1-923a-c2b3666a1450" },
+  { n = 2, title = "I Have You", mbid = "e93b33d4-9be5-4276-b74b-3dc93d1e1fbf" },
+]
+
+[[release]]
+mbid = "e57e6075-994a-3f52-b7ba-31175804a37f"
+title = "A Kind of Hush"
+type = "album"
+date = "1976-01-01"
+spotify = "5jUgQdPrsH66Uy7V0f6pE8"
+tracks = [
+  { n = 1, title = "There’s a Kind of Hush", mbid = "2d9d61e9-e42d-463e-aa17-4a5a4774c859" },
+  { n = 2, title = "You", mbid = "d5a2ed18-2c3e-40c1-923a-c2b3666a1450" },
+  { n = 3, title = "Sandy", mbid = "3772912f-64c5-4c1b-956a-4cc74bf9c8a3" },
+  { n = 4, title = "Goofus", mbid = "da648f3c-b589-4a93-b6d3-dfbb42c48fca" },
+  { n = 5, title = "Can’t Smile Without You", mbid = "f67a9135-31d7-4cc3-93b8-c811d964ee26" },
+  { n = 6, title = "I Need to Be in Love", mbid = "d561bf5b-e226-46c8-99bf-7695a3462f52" },
+  { n = 7, title = "One More Time", mbid = "92cc3aa4-4b69-444e-bd6e-b462b387bf02" },
+  { n = 8, title = "Boat to Sail", mbid = "324ece8c-57ef-4df7-b5e6-61d57b765601" },
+  { n = 9, title = "I Have You", mbid = "f25c3cc9-79bf-4ff1-9ae8-b9a7ee767f42" },
+  { n = 10, title = "Breaking Up Is Hard to Do", mbid = "d67888f2-2229-4e92-9630-0465b19c8e4e" },
+]
+
+[[release]]
+mbid = "848b0274-e0b8-4afa-946c-1c2f281a282d"
+title = "I Need to Be in Love"
+type = "single"
+date = "1976-07"
+tracks = [
+  { n = 1, title = "I Need to Be in Love", mbid = "865a13af-d279-4309-aa98-71417e302da7" },
+  { n = 2, title = "Sandy", mbid = "3a3fb7ed-45a1-4e34-8549-367350211296" },
+]
+
+[[release]]
+mbid = "c6d35d11-8bd0-49c1-8668-a05e418376b9"
+title = "Calling Occupants of Interplanetary Craft (The Recognized Anthem of World Contact Day)"
+type = "single"
+date = "1977-09-09"
+tracks = [
+  { n = 1, title = "Calling Occupants Of Interplanetary Craft (The Recognized Anthem Of World Contact Day)", mbid = "d76ca678-f885-49c4-b9ea-3d3113bb8a58" },
+  { n = 2, title = "Can't Smile Without You", mbid = "0db7e186-9d8b-455c-b029-b3ccd407d948" },
+]
+
+[[release]]
+mbid = "0a894864-3a05-301f-a7a4-ac4af8a48b0f"
+title = "Passage"
+type = "album"
+date = "1977-09-23"
+spotify = "6TxgwA13KnRl3Lkoyfd4Tu"
+tracks = [
+  { n = 1, title = "B’Wana She No Home", mbid = "800cfee0-97c0-4d10-b690-84254fbccdb0" },
+  { n = 2, title = "All You Get From Love Is a Love Song", mbid = "df9f84cb-b55f-4564-9d72-f8e184aa0061" },
+  { n = 3, title = "I Just Fall in Love Again", mbid = "71394fb8-ded4-498b-9081-63a137c45c72" },
+  { n = 4, title = "On the Balcony of the Casa Rosada / Don’t Cry for Me Argentina", mbid = "07e30b34-95cd-4561-951c-f1d80a4cd5fe" },
+  { n = 5, title = "Sweet, Sweet Smile", mbid = "6b68dcd8-97db-484d-a42d-60a8d1174be9" },
+  { n = 6, title = "Two Sides", mbid = "a5fc004c-9b61-418d-af17-4a1a5c735f40" },
+  { n = 7, title = "Man Smart, Woman Smarter", mbid = "3696c6bf-c2d9-4f55-9238-b60dbe3fe9f5" },
+  { n = 8, title = "Calling Occupants of Interplanetary Craft", mbid = "d76ca678-f885-49c4-b9ea-3d3113bb8a58" },
+]
+
+[[release]]
+mbid = "b277e529-f8c6-4851-b95a-0c623c379ae3"
+title = "The Christmas Song / Merry Christmas Darling"
+type = "single"
+date = "1977-11"
+tracks = [
+  { n = 1, title = "Christmas Song", mbid = "6aa725e6-d3c3-4c6b-815a-1af3d9ea8213" },
+  { n = 2, title = "Merry Christmas Darling", mbid = "c91eb1c9-4de7-4279-a558-820bbc2d250b" },
+]
+
+[[release]]
+mbid = "a0a79915-33f9-49d0-8d29-aa661d05e810"
+title = "Sweet, Sweet Smile"
+type = "single"
+date = "1978-02-18"
+tracks = [
+  { n = 1, title = "Sweet, Sweet Smile", mbid = "6b68dcd8-97db-484d-a42d-60a8d1174be9" },
+  { n = 2, title = "I Have You", mbid = "f25c3cc9-79bf-4ff1-9ae8-b9a7ee767f42" },
+]
+
+[[release]]
+mbid = "4905efc7-19bf-3c09-8cf4-aa093cb1d2df"
+title = "Christmas Portrait"
+type = "album"
+date = "1978-10-13"
+spotify = "5GMAtv4CU6GYQMo36Uuiqc"
+tracks = [
+  { n = 1, title = "O Come, O Come Immanuel", mbid = "7769963b-c898-484e-b319-6b155efe98fd" },
+  { n = 2, title = "Overture", mbid = "945d07f1-e8b3-4ccf-9238-84a0054abb7c" },
+  { n = 3, title = "Christmas Waltz", mbid = "ce6719e1-6b3c-4e1b-8b13-054332d7defd" },
+  { n = 4, title = "Sleigh Ride", mbid = "b5b3828a-88c7-40d9-acf4-d01fc48c847e" },
+  { n = 5, title = "It's Christmas Time / Sleep Well, Little Children", mbid = "9ae15721-3432-4197-b80f-239317a748a4" },
+  { n = 6, title = "Have Yourself a Merry Little Christmas", mbid = "debd417f-7116-44e7-851a-39539e4e2ac8" },
+  { n = 7, title = "Santa Claus Is Comin' to Town", mbid = "ad14093a-db32-4cda-b2cc-d5afb44ad4bf" },
+  { n = 8, title = "Christmas Song", mbid = "30a6617a-6c8d-4680-a542-5282edfcd024" },
+  { n = 9, title = "Silent Night", mbid = "04d2d707-9d29-456e-96f0-81866556badc" },
+  { n = 10, title = "Jingle Bells", mbid = "c73af3b7-0e62-43fa-8b1b-b070956750d5" },
+  { n = 11, title = "First Snowfall / Let It Snow", mbid = "ece53539-e020-4f85-a841-2cbebb15794a" },
+  { n = 12, title = "Carol of the Bells", mbid = "5b2f66b6-b424-402c-a5dd-be62127c56a1" },
+  { n = 13, title = "Merry Christmas Darling", mbid = "916ce3fe-4f94-460f-9067-dcfcf4f21d65" },
+  { n = 14, title = "I'll Be Home for Christmas", mbid = "f5dce3e0-9ac2-45b4-844f-1f2cebe2b2c3" },
+  { n = 15, title = "Christ Is Born", mbid = "e8027ee4-f1bf-4a30-b2d4-17f8e614e2d9" },
+  { n = 16, title = "Winter Wonderland / Silver Bells / White Christmas", mbid = "8ba818f3-2ed4-493f-951b-875aaa52b68b" },
+  { n = 17, title = "Ave Maria", mbid = "32f63df7-6661-410f-9da5-3ecaadec371f" },
+]
+
+[[release]]
+mbid = "c54a9328-4a5e-3d21-bf72-140be159a710"
+title = "Made in America"
+type = "album"
+date = "1981-01-01"
+spotify = "1FqAKMZw9yexfKjrnsLGAF"
+tracks = [
+  { n = 1, title = "Those Good Old Dreams", mbid = "fc065626-e16d-406c-99d4-56cad7cece5c" },
+  { n = 2, title = "Strength of a Woman", mbid = "53c0e184-b754-4606-bb1b-0cf6ac562256" },
+  { n = 3, title = "(Want You) Back in My Life Again", mbid = "a7f8bd9d-b153-41b4-9c96-e9f2d194ced1" },
+  { n = 4, title = "When You've Got What It Takes", mbid = "abf24449-d382-4281-8bd3-88e8a199be1a" },
+  { n = 5, title = "Somebody's Been Lyin'", mbid = "41ad9c69-787c-46bf-88c4-46b729398dd0" },
+  { n = 6, title = "I Believe You", mbid = "efeac329-9070-4ff0-8de1-02264242c007" },
+  { n = 7, title = "Touch Me When We're Dancing", mbid = "9765f35b-9e8b-4b9c-af6e-8b81d33dd03a" },
+  { n = 8, title = "When It's Gone (It's Just Gone)", mbid = "0946b40a-13ae-42ed-8e8f-d467cf9eb523" },
+  { n = 9, title = "Beechwood 4-5789", mbid = "34c7b991-7aa2-496b-8af3-4afabbf82332" },
+  { n = 10, title = "Because We are in Love (The Wedding Song)", mbid = "f1e11801-57fc-4c4c-b6fd-d74a2eba4321" },
+]
+
+[[release]]
+mbid = "33b1f321-fb87-404f-afd2-998219679d4d"
+title = "Voice of the Heart"
+type = "album"
+date = "1983-10-18"
+spotify = "2j5yTu6hFNO3umXWUfxljE"
+tracks = [
+  { n = 1, title = "Now", mbid = "64141fb8-8f88-474c-a0df-d241f12cf3ae" },
+  { n = 2, title = "Sailing on the Tide", mbid = "f752f6f7-ca84-4668-8bfc-0d25d0df5180" },
+  { n = 3, title = "You’re Enough", mbid = "b491e242-661a-439a-8018-a8ac99dab9e1" },
+  { n = 4, title = "Make Believe It’s Your First Time", mbid = "454296ea-19ce-4eaf-809c-bc37eb45854c" },
+  { n = 5, title = "Two Lives", mbid = "4cbc4c27-e7ba-438b-a8ad-558086419464" },
+  { n = 6, title = "At the End of a Song", mbid = "1dcc959e-7052-43f8-a528-5e65620b4acd" },
+  { n = 7, title = "Ordinary Fool", mbid = "4bb7b2e8-8bea-4cc0-a32f-f4e6438eb8f6" },
+  { n = 8, title = "Prime Time Love", mbid = "2a7eea0f-a175-4d14-b71c-418a89d66a38" },
+  { n = 9, title = "Your Baby Doesn’t Love You Anymore", mbid = "d22ca886-3001-4e89-87a8-b110fbe4f412" },
+  { n = 10, title = "Look to Your Dreams", mbid = "9528363e-a531-4b79-ad14-6ed80d8ad8d5" },
+]
+
+[[release]]
+mbid = "e1475d62-2ab8-361c-a807-e03ac75aefe4"
+title = "An Old‐Fashioned Christmas"
+type = "album"
+date = "1984"
+tracks = [
+  { n = 1, title = "It Came Upon a Midnight Clear", mbid = "80f87bb4-8a97-4c61-b5e6-5ff869b62f84" },
+  { n = 2, title = "Overture: Happy Holiday / The First Noel / March of the Toys / Little Jesus / I Saw Mommy Kissing Santa Claus / O Little Town of Bethlehem / In Dulce Jubilo / Gesu Bambino (The Infant Jesus) / Angels We Have Heard on High", mbid = "49e335cd-ec25-47d7-8cb2-c9ee34cdf80c" },
+  { n = 3, title = "An Old‐Fashioned Christmas", mbid = "94def832-9e9a-4a4a-900f-a2ee720c311c" },
+  { n = 4, title = "O Holy Night", mbid = "758e0618-241a-4371-a650-6d00227f1bcd" },
+  { n = 5, title = "(There’s No Place Like) Home for the Holidays", mbid = "19969153-f725-4d64-b43f-133cc36e0b02" },
+  { n = 6, title = "Medley: Here Comes Santa Claus / Frosty the Snowman / Rudolph the Red‐Nosed Reindeer / Good King Wenceslas", mbid = "60af90a3-20bc-4366-a561-7f5da7c6f515" },
+  { n = 7, title = "Little Altar Boy", mbid = "53eab2f7-a638-47d3-a591-915fd52f2c99" },
+  { n = 8, title = "Do You Hear What I Hear?", mbid = "7f0e5eac-c8e8-49f2-be4a-a09cc6b57605" },
+  { n = 9, title = "My Favorite Things", mbid = "df28ac82-8fbc-48f9-a3cc-b983361da005" },
+  { n = 10, title = "He Came Here for Me", mbid = "f033be2c-452c-48a7-8eb7-c0168fd2dba3" },
+  { n = 11, title = "Santa Claus Is Comin’ to Town", mbid = "69abe1b9-2915-4873-a479-b246c00ea504" },
+  { n = 12, title = "What Are You Doing New Years’ Eve?", mbid = "e4a8b014-665d-4a7d-82c3-d452cc3f82f0" },
+  { n = 13, title = "Selections from ’The Nutcracker’: Overture Miniature / Dance of the Sugar Plum Fairy / Trepak / Valse Des Fleurs", mbid = "04d71892-aaf5-4b5d-88be-0ff7858541f6" },
+  { n = 14, title = "I Heard the Bells on Christmas Day", mbid = "6d31fbe7-6b70-42a0-9f55-1861183f505b" },
+]
+
+[[release]]
+mbid = "5876e711-eec0-30b6-b82d-9689b2e6f864"
+title = "Lovelines"
+type = "album"
+date = "1989-01-01"
+spotify = "3OuTpO5GtM22I1TtXMURTP"
+tracks = [
+  { n = 1, title = "Lovelines", mbid = "76d5c99f-2da5-47dd-ab08-7e3a83f71ab8" },
+  { n = 2, title = "Where Do I Go From Here", mbid = "b83fb495-165a-465d-9dd9-6759e45e2e54" },
+  { n = 3, title = "The Uninvited Guest", mbid = "e9236f97-3bdc-4152-af4a-63b381b2f233" },
+  { n = 4, title = "If We Try", mbid = "99c46c0c-b0ff-4a50-88cf-237b3dad64ab" },
+  { n = 5, title = "When I Fall in Love", mbid = "94fa07fd-19cc-4a31-91e4-e059cc55d7ab" },
+  { n = 6, title = "Kiss Me the Way You Did Last Night", mbid = "6cf183ae-5a6c-4e6a-85a6-028a137bb749" },
+  { n = 7, title = "Remember When Lovin' Took All Night", mbid = "741a986d-e249-48ed-9c67-1d4eab6f1a95" },
+  { n = 8, title = "You're the One", mbid = "6763799c-5b64-413f-b2e6-41bfd4d80b4e" },
+  { n = 9, title = "Honolulu City Lights", mbid = "77b20394-6375-4e41-a514-2ea18acfcb20" },
+  { n = 10, title = "Slow Dance", mbid = "e36ef475-0442-4c42-b024-73ef135f058f" },
+  { n = 11, title = "If I Had You", mbid = "2b20853c-cb8b-438c-bbb2-cefa636ece80" },
+  { n = 12, title = "Little Girl Blue", mbid = "458fe9a8-b72c-420b-b05b-341fe41ade03" },
+]
+
+[[release]]
+mbid = "f0a87ad2-b470-476a-884b-2e70529cd246"
+title = "Superstar / Let Me Be the One"
+type = "single"
+date = "1994"
+tracks = [
+  { n = 1, title = "Superstar", mbid = "af847770-3a91-4ecd-912c-ce154b5fce6a" },
+  { n = 2, title = "Superstar", mbid = "a705ff30-f798-4083-a072-ed346848380a" },
+  { n = 3, title = "Let Me Be the One", mbid = "2ecc6c76-fcdb-499f-b28d-21ffc25bd673" },
+]
+
+[[release]]
+mbid = "2938cdc1-7401-4247-8881-3400cb13f08e"
+title = "青春の輝き"
+type = "single"
+date = "1995-11-03"
+tracks = [
+  { n = 1, title = "青春の輝き", mbid = "c5c8df27-c7a4-4650-bee2-c08a31641129" },
+  { n = 2, title = "TOP OF THE WORLD", mbid = "becb2b1f-0e05-4604-853f-7e862358201d" },
+]
+
+[[release]]
+mbid = "fe330c79-fb40-4395-86fa-7ba869bb8e8a"
+title = "Christmas Song (Chestnuts Roasting on an Open Fire)"
+type = "single"
+date = "1995-11-25"
+tracks = [
+  { n = 1, title = "Christmas Song (Chestnuts Roasting on an Open Fire)", mbid = "30a6617a-6c8d-4680-a542-5282edfcd024" },
+  { n = 2, title = "Winter Wonderland / Silver Bells / White Christmas", mbid = "8ba818f3-2ed4-493f-951b-875aaa52b68b" },
+]
+
+[[release]]
+mbid = "dc43e79a-18de-4f75-9556-a83a47d27579"
+title = "Have Yourself A Merry Little Christmas"
+type = "single"
+tracks = [
+  { n = 1, title = "Have Yourself A Merry Little Christmas", mbid = "bf56eaf3-2a9d-4559-948e-2029ff1318fc" },
+]

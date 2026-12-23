@@ -1,0 +1,41 @@
+format = 1
+
+[[release]]
+mbid = "6329db5a-77c2-30b4-9fa0-aca1151f7e26"
+title = "Call of the Valley"
+type = "album"
+date = "1968"
+tracks = [
+  { n = 1, title = "Ahir-Bhairav", mbid = "685cdb69-e226-4222-a9a3-e464fb1179a4" },
+  { n = 2, title = "Nat-Bhairav – Ek Tala", mbid = "11296d08-ebf1-47e6-960b-38e23c1c2e5f" },
+  { n = 3, title = "Piloo – Teen Tala", mbid = "d9dc32ee-b4d6-4847-9c1e-c48383199e0a" },
+  { n = 4, title = "Bhoop – Jhap Tala", mbid = "993cfbf5-a2f4-4444-b910-74267e304e62" },
+  { n = 5, title = "Des – Dadra Tala", mbid = "9bd84531-ed3f-4b80-aa52-c707d7b4af7d" },
+  { n = 6, title = "Pahadi – Kehrawa Tala", mbid = "0af75109-6819-4473-9711-87469771e017" },
+]
+
+[[release]]
+mbid = "abfe01d2-06b9-4627-b953-0e832728f7ff"
+title = "Exotic Sounds on Guitar"
+type = "album"
+date = "1982"
+tracks = [
+  { n = 1, title = "Raga Multani", mbid = "2bdb533a-8e3b-4947-9a24-dc1cc0dee3e4" },
+  { n = 2, title = "Alap And Jor", mbid = "38218b98-c5d9-41b7-831c-4407bd64b551" },
+  { n = 3, title = "Gat", mbid = "d7169152-2f6f-40eb-9db1-a5c67119b10e" },
+  { n = 4, title = "Teental", mbid = "f0dce680-c10b-424e-995b-4aa821007d8e" },
+  { n = 5, title = "Dhun", mbid = "fc4b36a4-5a1a-4760-9b59-13973896326a" },
+  { n = 6, title = "Keharwa", mbid = "6971e216-428f-417b-9369-c36dbbfdf856" },
+]
+
+[[release]]
+mbid = "4b0905eb-3b10-4741-bcda-2e5ae0aad9e0"
+title = "Jugalbandi - Duet For Violin And Guitar: Raga Bageswari"
+type = "album"
+date = "1988"
+tracks = [
+  { n = 1, title = "Raga Bageswari, Jugalbandi", mbid = "01906cdf-d3b2-4884-b0d4-84a12f80cc91" },
+  { n = 2, title = "Raga Khamaj", mbid = "58c57aa7-b060-4cac-9870-ac0c69b895cf" },
+  { n = 3, title = "Raga Hansadhwani", mbid = "a27e9da8-7124-4146-b77b-874687f62273" },
+  { n = 4, title = "Raga Barwa", mbid = "b7e4b837-c81d-45ae-b7ec-355e886399f6" },
+]

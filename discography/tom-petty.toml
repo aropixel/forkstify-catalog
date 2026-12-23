@@ -1,0 +1,1092 @@
+format = 1
+artists = [
+  "5ca3f318-d028-4151-ac73-78e2b2d6cdcc",  # Tom Petty
+  "f93dbc64-6f08-4033-bcc7-8a0bb4689849",  # Tom Petty and the Heartbreakers
+]
+
+[[release]]
+mbid = "83298947-3ba4-42cc-b891-b931c020b737"
+title = "American Girl"
+type = "single"
+date = "1976"
+tracks = [
+  { n = 1, title = "American Girl", mbid = "a9669ae1-87e3-4487-8f2d-a8d522f8e924" },
+  { n = 2, title = "Fooled Again (I Don’t Like It)", mbid = "1af9470b-2b6d-4d5f-83ac-70906ae082c2" },
+]
+
+[[release]]
+mbid = "eead3e28-69b6-4de6-850f-80b100c18e07"
+title = "Anything That’s Rock ’n’ Roll"
+type = "single"
+date = "1976"
+tracks = [
+  { n = 1, title = "Anything That’s Rock ’n’ Roll", mbid = "98c692e5-8c15-42f6-add6-209be8994ede" },
+  { n = 2, title = "Fooled Again (I Don’t Like It)", mbid = "1af9470b-2b6d-4d5f-83ac-70906ae082c2" },
+]
+
+[[release]]
+mbid = "14d6174e-a79f-4ca3-a23a-afb58176acc4"
+title = "Breakdown"
+type = "single"
+date = "1976"
+tracks = [
+  { n = 1, title = "Breakdown", mbid = "c94ebb20-1a71-4d72-942d-3b32cf18c260" },
+  { n = 2, title = "Fooled Again (I Don’t Like It)", mbid = "1af9470b-2b6d-4d5f-83ac-70906ae082c2" },
+]
+
+[[release]]
+mbid = "59cb1d59-e0c8-37f0-a2af-9bc8df64f6cd"
+title = "Tom Petty and the Heartbreakers"
+type = "album"
+date = "1976-11-09"
+spotify = "0JBy4lxBlQIxMZ8qPMIJER"
+tracks = [
+  { n = 1, title = "Rockin’ Around (With You)", mbid = "1208112c-19db-4b89-bdb9-53f7085b733d" },
+  { n = 2, title = "Breakdown", mbid = "c94ebb20-1a71-4d72-942d-3b32cf18c260" },
+  { n = 3, title = "Hometown Blues", mbid = "3481e3e2-efa5-46dc-a18e-b2d639da8bfa" },
+  { n = 4, title = "The Wild One, Forever", mbid = "19153f31-48cf-4bd9-904b-36218a8d124a" },
+  { n = 5, title = "Anything That’s Rock ’n’ Roll", mbid = "98c692e5-8c15-42f6-add6-209be8994ede" },
+  { n = 6, title = "Strangered in the Night", mbid = "0fb84e09-f63c-435b-ad9e-adc27b508608" },
+  { n = 7, title = "Fooled Again (I Don’t Like It)", mbid = "1af9470b-2b6d-4d5f-83ac-70906ae082c2" },
+  { n = 8, title = "Mystery Man", mbid = "e8c4e3b3-1200-44e9-8944-22beb5d3db28" },
+  { n = 9, title = "Luna", mbid = "8e765491-604f-4c79-a9a1-b6fed9817caa" },
+  { n = 10, title = "American Girl", mbid = "a9669ae1-87e3-4487-8f2d-a8d522f8e924" },
+]
+
+[[release]]
+mbid = "a93a8c59-f090-4da1-be06-8b5408766e6c"
+title = "Rockin’ Around (With You)"
+type = "single"
+date = "1977-08"
+tracks = [
+  { n = 1, title = "Rockin’ Around (With You)", mbid = "1208112c-19db-4b89-bdb9-53f7085b733d" },
+  { n = 2, title = "American Girl", mbid = "a9669ae1-87e3-4487-8f2d-a8d522f8e924" },
+]
+
+[[release]]
+mbid = "e2c01e07-cf71-48f1-88d5-9dbd4a18c938"
+title = "(She’s Gonna) Listen to Her Heart (It’s Gonna Tell Her What to Do)"
+type = "single"
+date = "1978"
+tracks = [
+  { n = 1, title = "(She’s Gonna) Listen to Her Heart (It’s Gonna Tell Her What to Do)", mbid = "df2d2a68-3d4c-4f6a-be59-a951b5672036" },
+  { n = 2, title = "I Fought the Law (live)", mbid = "58c035b2-870a-4359-83ee-be648ab25a79" },
+  { n = 3, title = "Route 66 (live)", mbid = "756ef185-9064-4d29-a082-3d33e959149f" },
+]
+
+[[release]]
+mbid = "8ca549c3-768e-48c8-be95-fac3d9d11c6e"
+title = "I Need to Know"
+type = "single"
+date = "1978"
+tracks = [
+  { n = 1, title = "I Need to Know", mbid = "d16d16b1-9957-4f5f-97fe-309094a587a1" },
+  { n = 2, title = "No Second Thoughts", mbid = "24755459-659a-4e62-9ae8-80b554141514" },
+]
+
+[[release]]
+mbid = "bafdb320-ed58-30f5-aba0-865dda905594"
+title = "You’re Gonna Get It!"
+type = "album"
+date = "1978-05-02"
+spotify = "6q5l0EKkX5ZITkSUy5SObw"
+tracks = [
+  { n = 1, title = "When the Time Comes", mbid = "38353f5b-a14c-4443-b710-6eb9df5ad65a" },
+  { n = 2, title = "You’re Gonna Get It", mbid = "7912c50e-dfbe-4ce6-a883-9d2c137a9ffd" },
+  { n = 3, title = "Hurt", mbid = "c6ed03bd-a16d-48fa-ac3e-d33358a4237a" },
+  { n = 4, title = "Magnolia", mbid = "04fc659a-a43a-4ffd-803f-2f6d13e92af2" },
+  { n = 5, title = "Too Much Ain’t Enough", mbid = "bf4af19e-6fdd-4c5a-8c51-67290018c535" },
+  { n = 6, title = "I Need to Know", mbid = "d16d16b1-9957-4f5f-97fe-309094a587a1" },
+  { n = 7, title = "Listen to Her Heart", mbid = "9f7e1cc6-6941-4c9d-80df-742f8f0b8a3a" },
+  { n = 8, title = "No Second Thoughts", mbid = "24755459-659a-4e62-9ae8-80b554141514" },
+  { n = 9, title = "Restless", mbid = "1cf75c1b-a5bd-4fb1-91e9-e9a1ad8c8e92" },
+  { n = 10, title = "Baby’s a Rock ’n’ Roller", mbid = "033223da-6d5e-4e97-863f-dcd7bcda80e4" },
+]
+
+[[release]]
+mbid = "ff428f8b-5b01-4a4c-9765-a41ca124bd66"
+title = "Here Comes My Girl"
+type = "single"
+date = "1979"
+tracks = [
+  { n = 1, title = "Here Comes My Girl", mbid = "f6c7854a-686d-43db-9190-6cb28d1f756a" },
+  { n = 2, title = "Casa Dega", mbid = "485cd08a-1ea1-4333-9bd3-8d9cdc413aca" },
+  { n = 3, title = "Don’t Bring Me Down (live)", mbid = "905ded54-d835-4b82-9a19-4416901da9ac" },
+]
+
+[[release]]
+mbid = "50651302-54af-406b-895d-324047ab42b3"
+title = "Louisiana Rain"
+type = "single"
+date = "1979"
+tracks = [
+  { n = 1, title = "Louisiana Rain", mbid = "92dd74ff-1a3d-4711-a1dd-0efa8798b03b" },
+  { n = 2, title = "You Tell Me", mbid = "dc6e0ccb-b1e2-40a2-8ddc-23978a83f94a" },
+]
+
+[[release]]
+mbid = "871631b9-651c-3c2e-88ae-3a2491d9eb6b"
+title = "Damn the Torpedoes"
+type = "album"
+date = "1979-10-19"
+spotify = "708Whrc4abJEtqBINv9S2b"
+tracks = [
+  { n = 1, title = "Refugee", mbid = "63379817-a24d-4b56-b561-156d529ead31" },
+  { n = 2, title = "Here Comes My Girl", mbid = "e8239af7-aae5-4ec4-93f8-c681307254c4" },
+  { n = 3, title = "Even the Losers", mbid = "3ad11b12-c9ab-48d5-89ed-03cbb59173e5" },
+  { n = 4, title = "Shadow of a Doubt (A Complex Kid)", mbid = "9c621006-06f7-4fb9-8dcb-88b73103abb1" },
+  { n = 5, title = "Century City", mbid = "4b080855-5cc0-42c9-b196-8f26c1ed4ab0" },
+  { n = 6, title = "Don’t Do Me Like That", mbid = "40538dca-0bbb-4a04-8ef9-cb0720f45742" },
+  { n = 7, title = "You Tell Me", mbid = "dc6e0ccb-b1e2-40a2-8ddc-23978a83f94a" },
+  { n = 8, title = "What Are You Doin’ in My Life?", mbid = "b0ff94e3-4995-408c-b89a-2d1870a4f16f" },
+  { n = 9, title = "Louisiana Rain", mbid = "92dd74ff-1a3d-4711-a1dd-0efa8798b03b" },
+]
+
+[[release]]
+mbid = "3413e717-3cfd-43b1-8c8f-9ada68064132"
+title = "Don’t Do Me Like That"
+type = "single"
+date = "1979-11-05"
+tracks = [
+  { n = 1, title = "Don’t Do Me Like That", mbid = "40538dca-0bbb-4a04-8ef9-cb0720f45742" },
+  { n = 2, title = "Casa Dega", mbid = "44236419-5c6b-4e05-b014-8a3095222554" },
+]
+
+[[release]]
+mbid = "35f7b370-bd61-4fcd-8198-21b7bcb02e63"
+title = "Here Comes My Girl"
+type = "single"
+date = "1980"
+tracks = [
+  { n = 1, title = "Here Comes My Girl", mbid = "f6c7854a-686d-43db-9190-6cb28d1f756a" },
+  { n = 2, title = "Louisiana Rain", mbid = "92dd74ff-1a3d-4711-a1dd-0efa8798b03b" },
+]
+
+[[release]]
+mbid = "5b89cec7-0086-42ff-8542-7270ca5656d8"
+title = "Refugee"
+type = "single"
+date = "1980-01-11"
+tracks = [
+  { n = 1, title = "Refugee", mbid = "63379817-a24d-4b56-b561-156d529ead31" },
+  { n = 2, title = "It’s Rainin’ Again", mbid = "7b2d80f3-a1fe-42cf-ad01-2c1d4073c03d" },
+]
+
+[[release]]
+mbid = "5a57c0fb-b5a9-429d-9944-ff6a51534d92"
+title = "Even the Losers"
+type = "single"
+date = "1980-07"
+tracks = [
+  { n = 1, title = "Even the Losers", mbid = "3ad11b12-c9ab-48d5-89ed-03cbb59173e5" },
+  { n = 2, title = "Somethin’ Else (live)", mbid = "c10f2778-57c4-48f7-aca9-ec18e4e07750" },
+  { n = 3, title = "The Stories We Can Tell (live)", mbid = "49de6f5e-64d2-4e43-b6f5-45be8cc6338f" },
+]
+
+[[release]]
+mbid = "04c92607-0716-4c1f-8936-d0825df8a190"
+title = "A Woman in Love (It’s Not Me)"
+type = "single"
+date = "1981"
+tracks = [
+  { n = 1, title = "A Woman in Love (It’s Not Me)", mbid = "a0adb50a-569b-420a-842c-6141bd937f6d" },
+  { n = 2, title = "Gator on the Lawn", mbid = "ea8d0ee6-1728-4f1d-9112-12522ee342f1" },
+]
+
+[[release]]
+mbid = "c1dfa211-af46-431b-85f9-01a8183d3cd0"
+title = "Something Big"
+type = "single"
+date = "1981"
+tracks = [
+  { n = 1, title = "Something Big", mbid = "c87d79aa-dc41-4283-a9ac-1caed140ed4b" },
+  { n = 2, title = "Letting You Go", mbid = "c6e189e8-0319-4166-8ddc-380fb6974695" },
+]
+
+[[release]]
+mbid = "7b24e08e-bfca-4e90-82a3-9782d55e353a"
+title = "The Waiting"
+type = "single"
+date = "1981"
+tracks = [
+  { n = 1, title = "The Waiting", mbid = "2f729b14-83f9-4b1e-84a6-730829cd4fbe" },
+  { n = 2, title = "Nightwatchman", mbid = "172b4728-ff4d-4139-9e82-9d35565f4bb6" },
+]
+
+[[release]]
+mbid = "0f0eefa6-de67-3af9-8587-1e51c6768ace"
+title = "Hard Promises"
+type = "album"
+date = "1981-05-05"
+spotify = "5OO8oMupaMhIZhMrEM8ja3"
+tracks = [
+  { n = 1, title = "The Waiting", mbid = "2f729b14-83f9-4b1e-84a6-730829cd4fbe" },
+  { n = 2, title = "A Woman in Love (It's Not Me)", mbid = "a0adb50a-569b-420a-842c-6141bd937f6d" },
+  { n = 3, title = "Nightwatchman", mbid = "172b4728-ff4d-4139-9e82-9d35565f4bb6" },
+  { n = 4, title = "Something Big", mbid = "eb6c6af3-aaca-4841-8da4-87f06bfa731b" },
+  { n = 5, title = "Kings Road", mbid = "7d15c7af-8465-4408-b8cd-95c950baeada" },
+  { n = 6, title = "Letting You Go", mbid = "c6e189e8-0319-4166-8ddc-380fb6974695" },
+  { n = 7, title = "A Thing About You", mbid = "51e4f224-b140-4543-a60f-500a8b80be98" },
+  { n = 8, title = "Insider", mbid = "19addceb-7246-487d-a373-e09d913016f1" },
+  { n = 9, title = "The Criminal Kind", mbid = "227f7e59-b0ba-41ca-b051-cb9618519baf" },
+  { n = 10, title = "You Can Still Change Your Mind", mbid = "a3e7a568-3493-4e29-94ec-5903a7092cd1" },
+]
+
+[[release]]
+mbid = "7381a783-dae7-447c-82bc-813bc41852f7"
+title = "Stop Draggin’ My Heart Around"
+type = "single"
+date = "1981-07-08"
+tracks = [
+  { n = 1, title = "Stop Draggin’ My Heart Around", mbid = "8f19b639-5c28-454f-b623-6cfefb03091b" },
+  { n = 2, title = "Kind of Woman", mbid = "2bb9d174-6f8a-4a34-a2c4-6a3b982a3abd" },
+]
+
+[[release]]
+mbid = "1d3adef8-50c4-4ac3-b9de-ccf5e8273f8c"
+title = "You Got Lucky"
+type = "single"
+date = "1982"
+tracks = [
+  { n = 1, title = "You Got Lucky", mbid = "12a01372-a0eb-41ab-a28a-cba6ba809aee" },
+  { n = 2, title = "Between Two Worlds", mbid = "67bcbe11-7dce-48e7-a707-2ff80ca71c94" },
+]
+
+[[release]]
+mbid = "c66bed04-8035-379b-a72e-e526a4a764cf"
+title = "Long After Dark"
+type = "album"
+date = "1982-11"
+spotify = "2ztfSQWXGq5RKDItE9E3oQ"
+tracks = [
+  { n = 1, title = "A One Story Town", mbid = "8c911c0e-f46a-49bc-ae63-1eb72c3e9c52" },
+  { n = 2, title = "You Got Lucky", mbid = "12a01372-a0eb-41ab-a28a-cba6ba809aee" },
+  { n = 3, title = "Deliver Me", mbid = "7afd411f-5275-44cd-8c8b-67fab0be3ea7" },
+  { n = 4, title = "Change of Heart", mbid = "35ff69d1-0324-4e72-92ac-0d1ab3e00071" },
+  { n = 5, title = "Finding Out", mbid = "d3385ca8-8ad9-46be-b488-2f722f128e0b" },
+  { n = 6, title = "We Stand a Chance", mbid = "59fd2cf7-670e-4c44-a981-79e7b3d092f5" },
+  { n = 7, title = "Straight Into Darkness", mbid = "8a27786e-f572-43c9-934a-c3f2d020fc66" },
+  { n = 8, title = "The Same Old You", mbid = "90fe6f3f-ac42-415b-872b-ddba0bfbbd8d" },
+  { n = 9, title = "Between Two Worlds", mbid = "67bcbe11-7dce-48e7-a707-2ff80ca71c94" },
+  { n = 10, title = "A Wasted Life", mbid = "c886de8e-0f9e-4761-ab98-39e819ef35d7" },
+]
+
+[[release]]
+mbid = "515a4db2-f603-42ac-98cb-9efc88d538cb"
+title = "Straight Into Darkness"
+type = "single"
+date = "1982-12-21"
+tracks = [
+  { n = 1, title = "Straight Into Darkness", mbid = "8a27786e-f572-43c9-934a-c3f2d020fc66" },
+  { n = 2, title = "A Wasted Life", mbid = "c886de8e-0f9e-4761-ab98-39e819ef35d7" },
+]
+
+[[release]]
+mbid = "fe6a3d61-323b-43e0-b552-f0de1cedb6d7"
+title = "Change of Heart"
+type = "single"
+date = "1983"
+tracks = [
+  { n = 1, title = "Change of Heart", mbid = "35ff69d1-0324-4e72-92ac-0d1ab3e00071" },
+  { n = 2, title = "Heartbreaker’s Beach Party", mbid = "fe4e0758-5ea1-4f19-87c0-48d2ae71b607" },
+]
+
+[[release]]
+mbid = "506fb300-3d33-4d5c-a5d0-c444323b3757"
+title = "Make It Better (Forget About Me)"
+type = "single"
+date = "1985"
+tracks = [
+  { n = 1, title = "Make It Better (Forget About Me)", mbid = "50561cf9-9ac6-4054-beb0-f742d4469021" },
+  { n = 2, title = "Cracking Up", mbid = "7d9cac25-53a9-4cf5-93fe-1bd167c5ad42" },
+]
+
+[[release]]
+mbid = "903dc9c7-f728-4a79-aa7b-b12d1207884e"
+title = "Don’t Come Around Here No More"
+type = "single"
+date = "1985-03-15"
+tracks = [
+  { n = 1, title = "Don’t Come Around Here No More", mbid = "61435751-da0d-4b41-9045-33630d63cd22" },
+  { n = 2, title = "Trailer", mbid = "99b79706-ddc0-46f5-a171-44f185de8363" },
+]
+
+[[release]]
+mbid = "8ce9a914-7016-37e9-ad80-659a07bd4783"
+title = "Southern Accents"
+type = "album"
+date = "1985-04"
+spotify = "2uslG8GJwri1ewdlK2Uuv4"
+tracks = [
+  { n = 1, title = "Rebels", mbid = "8b419b16-2e4c-4eca-aede-fb9755b3727e" },
+  { n = 2, title = "It Ain’t Nothin’ to Me", mbid = "b3cc0f56-cf27-434c-af04-122d577372d6" },
+  { n = 3, title = "Don’t Come Around Here No More", mbid = "5d7fd617-5a38-4337-a564-2dcb3e8853e9" },
+  { n = 4, title = "Southern Accents", mbid = "63657bdc-b21e-4d54-88af-8913b05afc78" },
+  { n = 5, title = "Make It Better (Forget About Me)", mbid = "50561cf9-9ac6-4054-beb0-f742d4469021" },
+  { n = 6, title = "Spike", mbid = "2de4ea11-7ac0-4e17-8582-fd23299e3c42" },
+  { n = 7, title = "Dogs on the Run", mbid = "ead3edf7-6d86-4bf6-8432-a674657a3f69" },
+  { n = 8, title = "Mary’s New Car", mbid = "79afec55-babf-442d-9149-faf0ca479c0f" },
+  { n = 9, title = "The Best of Everything", mbid = "b4eca290-d2d3-407d-83c9-b995a82833db" },
+]
+
+[[release]]
+mbid = "bfcb2ab3-c739-4942-952f-97e7ae4a5693"
+title = "Rebels"
+type = "single"
+date = "1985-08-17"
+tracks = [
+  { n = 1, title = "Rebels", mbid = "6d7335b2-d68f-4c62-ae1b-112aafa49045" },
+  { n = 2, title = "Southern Accents", mbid = "9a2c56b5-babf-4a5d-ad6c-6dde4453f85b" },
+]
+
+[[release]]
+mbid = "6786cdf5-deba-4006-90f3-45b6f895176e"
+title = "Band of the Hand"
+type = "single"
+date = "1986"
+tracks = [
+  { n = 1, title = "Band of the Hand", mbid = "f12f74fb-1bac-46e1-b6ec-abcfcc61700a" },
+  { n = 2, title = "Theme From Joe’s Death", mbid = "7ef2e7b3-7243-4e20-9870-c2565e52114a" },
+]
+
+[[release]]
+mbid = "666e9940-763a-4b36-8b81-e71c67fa940f"
+title = "All Mixed Up"
+type = "single"
+date = "1987"
+tracks = [
+  { n = 1, title = "All Mixed Up", mbid = "96f17bd4-efaf-481b-9a3b-e2cce4209cfc" },
+  { n = 2, title = "Little Bit o’ Soul", mbid = "68cf06eb-fc8a-4b8c-89d1-be6b07de7c45" },
+  { n = 3, title = "Let Me Up (I’ve Had Enough)", mbid = "94317bc3-59f3-4f10-aad1-9e42385c2243" },
+]
+
+[[release]]
+mbid = "481e8a61-e018-3f09-9f2e-273774d90688"
+title = "Let Me Up (I’ve Had Enough)"
+type = "album"
+date = "1987-04-27"
+spotify = "1jti40LLiMKDuSci8PB2RZ"
+tracks = [
+  { n = 1, title = "Jammin’ Me", mbid = "300b0864-1db2-46c0-9bc3-33a170697255" },
+  { n = 2, title = "Runaway Trains", mbid = "9c528010-5686-4678-9a48-25cd6f429ada" },
+  { n = 3, title = "The Damage You’ve Done", mbid = "86bf09dc-14fe-4cca-a32e-3fa55ed59395" },
+  { n = 4, title = "It’ll All Work Out", mbid = "a0219e95-ab02-4096-9f6d-79b211824e0c" },
+  { n = 5, title = "My Life/Your World", mbid = "d8226d00-0c47-4b74-bd9e-683772bce609" },
+  { n = 6, title = "Think About Me", mbid = "fedb25e0-cbc2-47a2-be43-69857830301d" },
+  { n = 7, title = "All Mixed Up", mbid = "93b20774-a29d-41a5-b0ef-f1f803508506" },
+  { n = 8, title = "A Self‐Made Man", mbid = "790482f3-11f0-4442-90b6-78789c4cdc8a" },
+  { n = 9, title = "Ain’t Love Strange", mbid = "2f868bd8-ee59-4285-9e94-20306890c8d8" },
+  { n = 10, title = "How Many More Days", mbid = "bc1facfa-2d91-43bb-99d6-91a26bdec679" },
+  { n = 11, title = "Let Me Up (I’ve Had Enough)", mbid = "94317bc3-59f3-4f10-aad1-9e42385c2243" },
+]
+
+[[release]]
+mbid = "29eae7fb-b115-4659-87b9-960ec207dd5e"
+title = "Jammin’ Me"
+type = "single"
+date = "1987-08-25"
+tracks = [
+  { n = 1, title = "Jammin’ Me", mbid = "386114e0-4cc5-4237-b17e-7e7e61f20312" },
+  { n = 2, title = "Make That Connection", mbid = "381c64db-f9a6-4363-9ccc-0060c81ea59b" },
+]
+
+[[release]]
+mbid = "08257257-1872-4a3d-b198-c1fa610140d9"
+title = "A Face in the Crowd"
+type = "single"
+date = "1989"
+tracks = [
+  { n = 1, title = "A Face in the Crowd", mbid = "486e3ce1-59ad-40d0-a3f3-2679c8abd2b0" },
+  { n = 2, title = "A Mind With a Heart of It’s Own", mbid = "523d2f9f-9d9f-4f99-9660-4d8499ceb09a" },
+  { n = 3, title = "Refugee (live)", mbid = "938304da-299b-4c09-aee8-eb0b3fc65fff" },
+  { n = 4, title = "So You Want to Be a Rock and Roll Star (live)", mbid = "a58a7fd9-1ddb-4aa2-9823-ac2c3e609450" },
+]
+
+[[release]]
+mbid = "46a47b13-732a-497d-b4d8-f98f4868eb66"
+title = "Free Fallin'"
+type = "single"
+date = "1989"
+tracks = [
+  { n = 1, title = "Free Fallin'", mbid = "1b293a16-dd40-4b0c-8bea-956bb22bf399" },
+  { n = 2, title = "Love Is a Long Road", mbid = "079f8c0b-a2cb-4b6a-8d86-e0b4f27adf46" },
+  { n = 3, title = "Free Fallin' (live)", mbid = "67b76d77-8d32-4859-b9c7-dce056879cff" },
+]
+
+[[release]]
+mbid = "ede497b4-00d7-3119-8d27-d8c3ee9f517c"
+title = "I Won’t Back Down"
+type = "single"
+date = "1989-04-03"
+tracks = [
+  { n = 1, title = "I Won’t Back Down", mbid = "759655a9-b77d-475f-a72f-cc5c2d82d291" },
+  { n = 2, title = "The Apartment Song", mbid = "1427bd46-68bf-447c-b598-487811c4235d" },
+  { n = 3, title = "Don’t Treat Me Like a Stranger", mbid = "d27b8524-6c6e-45b7-a079-aec1b863e538" },
+]
+
+[[release]]
+mbid = "ffbef03e-3651-39db-8a2f-e140dc5aa219"
+title = "Full Moon Fever"
+type = "album"
+date = "1989-04-25"
+spotify = "5d71Imt5CIb7LpQwDMQ093"
+tracks = [
+  { n = 1, title = "Free Fallin’", mbid = "1b293a16-dd40-4b0c-8bea-956bb22bf399" },
+  { n = 2, title = "I Won’t Back Down", mbid = "759655a9-b77d-475f-a72f-cc5c2d82d291" },
+  { n = 3, title = "Love Is a Long Road", mbid = "079f8c0b-a2cb-4b6a-8d86-e0b4f27adf46" },
+  { n = 4, title = "A Face in the Crowd", mbid = "486e3ce1-59ad-40d0-a3f3-2679c8abd2b0" },
+  { n = 5, title = "Runnin’ Down a Dream", mbid = "28ad9682-a88a-4004-b09b-efcc4f019216" },
+  { n = 6, title = "Feel a Whole Lot Better", mbid = "ee03a35a-3d19-495e-b740-4dc3e7ea6a0b" },
+  { n = 7, title = "Yer So Bad", mbid = "5cffd97e-6f94-48ad-9874-c4ab7e594782" },
+  { n = 8, title = "Depending on You", mbid = "9c8d45be-d7a8-49f1-8a12-c19b21f5283d" },
+  { n = 9, title = "The Apartment Song", mbid = "1427bd46-68bf-447c-b598-487811c4235d" },
+  { n = 10, title = "Alright for Now", mbid = "0572f49c-5952-41f4-9d25-40df6682fef6" },
+  { n = 11, title = "A Mind With a Heart of Its Own", mbid = "523d2f9f-9d9f-4f99-9660-4d8499ceb09a" },
+  { n = 12, title = "Zombie Zoo", mbid = "1e672ea7-091c-4418-a1cf-4ea5baeac786" },
+]
+
+[[release]]
+mbid = "048c2a05-6aa6-42d0-915d-bd46c32a6272"
+title = "Runnin’ Down a Dream"
+type = "single"
+date = "1989-07-18"
+tracks = [
+  { n = 1, title = "Runnin’ Down a Dream", mbid = "28ad9682-a88a-4004-b09b-efcc4f019216" },
+  { n = 2, title = "Alright for Now", mbid = "0572f49c-5952-41f4-9d25-40df6682fef6" },
+  { n = 3, title = "Down the Line", mbid = "310faa7b-14be-455a-b1de-985906e629c9" },
+]
+
+[[release]]
+mbid = "9d0afcc9-c2d8-4b98-a91a-f4c3ea69fe03"
+title = "Yer So Bad"
+type = "single"
+date = "1990-06"
+tracks = [
+  { n = 1, title = "Yer So Bad", mbid = "5cffd97e-6f94-48ad-9874-c4ab7e594782" },
+  { n = 2, title = "A Mind With a Heart of Its Own", mbid = "523d2f9f-9d9f-4f99-9660-4d8499ceb09a" },
+  { n = 3, title = "Free Fallin' (live)", mbid = "67b76d77-8d32-4859-b9c7-dce056879cff" },
+]
+
+[[release]]
+mbid = "4dc9fa76-fe25-4f4b-9831-81e6ef97cc39"
+title = "Into the Great Wide Open"
+type = "single"
+date = "1991"
+tracks = [
+  { n = 1, title = "Into the Great Wide Open", mbid = "a0b4e313-a65a-4b24-b681-2730ad150c68" },
+  { n = 2, title = "Makin’ Some Noise", mbid = "8d373c8d-3710-456d-a7b1-b857dc96af78" },
+  { n = 3, title = "Strangered in the Night", mbid = "0fb84e09-f63c-435b-ad9e-adc27b508608" },
+  { n = 4, title = "Listen to Her Heart", mbid = "9f7e1cc6-6941-4c9d-80df-742f8f0b8a3a" },
+]
+
+[[release]]
+mbid = "f5105484-07d2-30e7-9c5a-f4d526dddd0d"
+title = "Learning to Fly"
+type = "single"
+date = "1991"
+tracks = [
+  { n = 1, title = "Learning to Fly", mbid = "8c7ce461-5559-4586-a932-bc0fcbba0dde" },
+  { n = 2, title = "American Girl", mbid = "a9669ae1-87e3-4487-8f2d-a8d522f8e924" },
+  { n = 3, title = "Makin' Some Noise", mbid = "8d373c8d-3710-456d-a7b1-b857dc96af78" },
+]
+
+[[release]]
+mbid = "84c5eeb2-5278-35cb-96d5-85297ca5d964"
+title = "Into the Great Wide Open"
+type = "album"
+date = "1991-07-02"
+spotify = "42G5ULkCRRl3crJMlg6eKd"
+tracks = [
+  { n = 1, title = "Learning to Fly", mbid = "8c7ce461-5559-4586-a932-bc0fcbba0dde" },
+  { n = 2, title = "Kings Highway", mbid = "f2284361-3985-478a-80d3-a06e00faea56" },
+  { n = 3, title = "Into the Great Wide Open", mbid = "a0b4e313-a65a-4b24-b681-2730ad150c68" },
+  { n = 4, title = "Two Gunslingers", mbid = "ced4df24-1b06-4540-911d-b83314398fbc" },
+  { n = 5, title = "The Dark of the Sun", mbid = "fbd68ae0-f92a-473d-a511-4e3adc9eec5a" },
+  { n = 6, title = "All or Nothin’", mbid = "efd760d4-dfed-4f65-9882-c30a1f9c0ffe" },
+  { n = 7, title = "All the Wrong Reasons", mbid = "03633801-8f64-45fd-8e64-aaf47efc76b7" },
+  { n = 8, title = "Too Good to Be True", mbid = "49952dc0-fc38-435b-a805-0f569efb1dbc" },
+  { n = 9, title = "Out in the Cold", mbid = "e52040c9-c551-4eef-9e42-5a3a0707fd4b" },
+  { n = 10, title = "You and I Will Meet Again", mbid = "9d336934-81f5-4163-b4a4-07028c8495f4" },
+  { n = 11, title = "Makin’ Some Noise", mbid = "8d373c8d-3710-456d-a7b1-b857dc96af78" },
+  { n = 12, title = "Built to Last", mbid = "df4d6836-0005-4649-bc00-ad8881c2f270" },
+]
+
+[[release]]
+mbid = "672079f5-058d-43e8-b0bc-14e4e3b856b6"
+title = "All or Nothin’"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "All or Nothin’", mbid = "efd760d4-dfed-4f65-9882-c30a1f9c0ffe" },
+  { n = 2, title = "Psychotic Reaction (live)", mbid = "abb4c5aa-a5ff-4b3a-9f29-c23387dd62ab" },
+  { n = 3, title = "I’m Tired Joey Boy (live)", mbid = "77c71ae9-fb1f-44bc-b2c7-a639c542e43d" },
+  { n = 4, title = "Lonely Weekends (live)", mbid = "89ec0e28-48cd-41b5-b3d8-aabd3f79d878" },
+]
+
+[[release]]
+mbid = "e6993c9d-061c-43a7-b442-d163d6aa15ee"
+title = "King's Highway"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "King's Highway", mbid = "f2284361-3985-478a-80d3-a06e00faea56" },
+  { n = 2, title = "Into the Great Wide Open", mbid = "a0b4e313-a65a-4b24-b681-2730ad150c68" },
+  { n = 3, title = "Learning to Fly", mbid = "8c7ce461-5559-4586-a932-bc0fcbba0dde" },
+  { n = 4, title = "I Won't Back Down", mbid = "759655a9-b77d-475f-a72f-cc5c2d82d291" },
+]
+
+[[release]]
+mbid = "0f431021-fb3f-4787-8ef5-47a14e428cb1"
+title = "Peace in L.A."
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "Peace in L.A.", mbid = "3c762ae0-9f27-4fc3-862b-7d07adfbaee0" },
+  { n = 2, title = "Peace in L.A. (Peace mix)", mbid = "8ac51740-dc2b-4a4e-9c8f-33cf660b39dd" },
+]
+
+[[release]]
+mbid = "5d9d2640-48fb-44ed-895d-eacb084c840e"
+title = "Too Good to Be True"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "Too Good to Be True", mbid = "49952dc0-fc38-435b-a805-0f569efb1dbc" },
+  { n = 2, title = "The Dark of the Sun", mbid = "fbd68ae0-f92a-473d-a511-4e3adc9eec5a" },
+  { n = 3, title = "Hurt", mbid = "85d0179a-1370-405b-9342-57e0f462b0bd" },
+]
+
+[[release]]
+mbid = "9137d7b2-b978-4166-b0b0-b3e550a85472"
+title = "You and I Will Meet Again"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "You and I Will Meet Again", mbid = "9d336934-81f5-4163-b4a4-07028c8495f4" },
+  { n = 2, title = "Psychotic Reaction (live)", mbid = "abb4c5aa-a5ff-4b3a-9f29-c23387dd62ab" },
+  { n = 3, title = "I’m Tired Joey Boy (live)", mbid = "77c71ae9-fb1f-44bc-b2c7-a639c542e43d" },
+  { n = 4, title = "Lonely Weekends (live)", mbid = "89ec0e28-48cd-41b5-b3d8-aabd3f79d878" },
+]
+
+[[release]]
+mbid = "78e8b094-5ef3-499a-a636-910a212af4df"
+title = "Mary Jane’s Last Dance"
+type = "single"
+date = "1993"
+tracks = [
+  { n = 1, title = "Mary Jane’s Last Dance", mbid = "610d8f36-3e85-4130-b2cc-2ad617f54c36" },
+  { n = 2, title = "The Waiting", mbid = "2f729b14-83f9-4b1e-84a6-730829cd4fbe" },
+  { n = 3, title = "American Girl (live)", mbid = "ae8704af-636e-4bfc-b3dc-7f1f1832fd33" },
+]
+
+[[release]]
+mbid = "22f70fc7-e674-3bf3-8792-335cd87a99bf"
+title = "Something in the Air"
+type = "single"
+date = "1993"
+tracks = [
+  { n = 1, title = "Something in the Air", mbid = "56803d14-f458-4c34-9b88-8a02a9ffbfcc" },
+  { n = 2, title = "The Waiting", mbid = "2f729b14-83f9-4b1e-84a6-730829cd4fbe" },
+  { n = 3, title = "American Girl (live)", mbid = "ebac45db-55aa-4497-8a14-c7fa368dbe14" },
+]
+
+[[release]]
+mbid = "12a61a48-d9e7-32b5-9c7e-cf409fddf593"
+title = "You Wreck Me"
+type = "single"
+date = "1994"
+tracks = [
+  { n = 1, title = "You Wreck Me", mbid = "4e11412f-4d9c-4e83-8e14-091b6f95425a" },
+  { n = 2, title = "Cabin Down Below (acoustic)", mbid = "adbc68d5-41d6-4814-ae0c-233e37380805" },
+  { n = 3, title = "Only a Broken Heart (acoustic)", mbid = "4d2ff272-c301-42fc-87ea-735aadfec3e8" },
+]
+
+[[release]]
+mbid = "f420a105-e4f8-48d0-934e-65f01d16fa8f"
+title = "It's Good To Be King"
+type = "single"
+date = "1994-04-04"
+tracks = [
+  { n = 1, title = "It’s Good to Be King", mbid = "f683c6bd-00bc-4d4a-b3bb-e287686ca6f5" },
+  { n = 2, title = "Cabin Down Below (acoustic)", mbid = "adbc68d5-41d6-4814-ae0c-233e37380805" },
+]
+
+[[release]]
+mbid = "00e22da9-5c3e-3ecb-bac2-263d9e8228de"
+title = "You Don't Know How It Feels"
+type = "single"
+date = "1994-10-14"
+tracks = [
+  { n = 1, title = "You Don’t Know How It Feels", mbid = "6d2cdc84-5340-4976-b5be-69f0fc564b62" },
+  { n = 2, title = "Girl on LSD", mbid = "01388448-1b36-4879-8f43-4f01c9c31bd1" },
+]
+
+[[release]]
+mbid = "80a0451a-d135-3517-96e4-3629dc4f66b9"
+title = "Wildflowers"
+type = "album"
+date = "1994-10-31"
+spotify = "2s7jw1QyMFXe1fsSzla8cv"
+tracks = [
+  { disc = 1, n = 1, title = "Wildflowers", mbid = "2eca0f04-261e-4aa7-a83e-0d01d5909d8f" },
+  { disc = 1, n = 2, title = "You Don't Know How It Feels", mbid = "6d2cdc84-5340-4976-b5be-69f0fc564b62" },
+  { disc = 1, n = 3, title = "Time to Move On", mbid = "f955bea8-6a46-40c0-80a2-30d2fbf1dbec" },
+  { disc = 1, n = 4, title = "You Wreck Me", mbid = "4e11412f-4d9c-4e83-8e14-091b6f95425a" },
+  { disc = 1, n = 5, title = "It's Good to Be King", mbid = "f683c6bd-00bc-4d4a-b3bb-e287686ca6f5" },
+  { disc = 1, n = 6, title = "Only a Broken Heart", mbid = "2072e132-7456-4c6f-93c6-e65f39d901f7" },
+  { disc = 1, n = 7, title = "Honey Bee", mbid = "a98f8dfd-c54d-4c1c-baa1-e14b9edfdaef" },
+  { disc = 1, n = 8, title = "Don't Fade on Me", mbid = "116a9c7a-7589-4761-8deb-1b79ad2d4373" },
+  { disc = 2, n = 1, title = "Hard on Me", mbid = "5b6f20df-a3fa-4469-81f5-189bc5dc781e" },
+  { disc = 2, n = 2, title = "Cabin Down Below", mbid = "05e3ed27-303b-48bc-8c35-1a763230b721" },
+  { disc = 2, n = 3, title = "To Find a Friend", mbid = "36d59a3c-a20a-4c75-a841-2c819aeefab0" },
+  { disc = 2, n = 4, title = "A Higher Place", mbid = "97e1b4eb-9346-4ce8-a292-891d77fb8bbe" },
+  { disc = 2, n = 5, title = "House in the Woods", mbid = "f6a2602a-b21c-4fea-9312-ef1e182d01cf" },
+  { disc = 2, n = 6, title = "Crawling Back to You", mbid = "a30043b9-3487-459d-929d-26faf35f8418" },
+  { disc = 2, n = 7, title = "Wake Up Time", mbid = "eea44c2c-66a8-413b-a1db-50e18c6bb18b" },
+]
+
+[[release]]
+mbid = "b386d638-3961-4718-8a5e-88d844afc40a"
+title = "A Higher Place"
+type = "single"
+date = "1995-08-22"
+tracks = [
+  { n = 1, title = "A Higher Place", mbid = "97e1b4eb-9346-4ce8-a292-891d77fb8bbe" },
+  { n = 2, title = "Only a Broken Heart (acoustic)", mbid = "4d2ff272-c301-42fc-87ea-735aadfec3e8" },
+]
+
+[[release]]
+mbid = "ceb41697-7535-333b-890a-87e64e183bcd"
+title = "Songs and Music From the Motion Picture She’s the One"
+type = "album"
+date = "1996-08-06"
+spotify = "0FVwC6leDmim0EO68PjYto"
+tracks = [
+  { n = 1, title = "Walls (Circus)", mbid = "9eb873d9-f48a-4a86-9406-96a24ff001c2" },
+  { n = 2, title = "Grew Up Fast", mbid = "118bd8b0-270e-49b8-8a76-139f8595657f" },
+  { n = 3, title = "Zero From Outer Space", mbid = "af575719-69e9-4ef8-994a-f29b29f3c815" },
+  { n = 4, title = "Climb That Hill", mbid = "7399577d-02ad-43dd-99e7-df58480aa5da" },
+  { n = 5, title = "Change the Locks", mbid = "7113d0f9-8829-41f5-934a-79f02637e418" },
+  { n = 6, title = "Angel Dream (No. 4)", mbid = "a9edda63-35ae-45ea-a5de-46c68f90546a" },
+  { n = 7, title = "Hope You Never", mbid = "4794bb98-5c17-49cd-8280-20e0f95e3a6c" },
+  { n = 8, title = "Asshole", mbid = "80d49855-b9fc-4d79-980e-9e7c88690063" },
+  { n = 9, title = "Supernatural Radio", mbid = "da14f63e-94a0-4974-b770-bec50fbf48a3" },
+  { n = 10, title = "California", mbid = "cbd8230f-c682-4820-b66b-5457a998b698" },
+  { n = 11, title = "Hope on Board", mbid = "9c174cb7-1346-46f7-ae1a-2549e8f0175a" },
+  { n = 12, title = "Walls (No. 3)", mbid = "ced7a913-2f90-456c-8d77-e1eac0e8f883" },
+  { n = 13, title = "Angel Dream (No. 2)", mbid = "9ce59ea4-b2f5-4220-8ad0-415229fb346a" },
+  { n = 14, title = "Hung Up and Overdue", mbid = "0071f676-2270-45b8-bf67-891c6ce1d892" },
+  { n = 15, title = "Airport", mbid = "81017609-b3f2-4e3a-a886-9602f97987d4" },
+]
+
+[[release]]
+mbid = "ef0607a4-2f80-4211-bc0d-89aa3d3cb516"
+title = "Walls"
+type = "single"
+date = "1997-03-18"
+tracks = [
+  { n = 1, title = "Walls (Circus)", mbid = "9eb873d9-f48a-4a86-9406-96a24ff001c2" },
+  { n = 2, title = "Walls (No. 3)", mbid = "ced7a913-2f90-456c-8d77-e1eac0e8f883" },
+  { n = 3, title = "Hung Up and Overdue", mbid = "0071f676-2270-45b8-bf67-891c6ce1d892" },
+]
+
+[[release]]
+mbid = "f243fdff-0ec1-3b4f-936e-ed3b894fca6e"
+title = "Room at the Top"
+type = "single"
+date = "1999"
+tracks = [
+  { n = 1, title = "Room at the Top", mbid = "482321e4-6192-4574-aab0-c88068172f60" },
+  { n = 2, title = "Sweet William", mbid = "8ff73015-c88c-4d8e-83f2-18cb8cc1ba1d" },
+  { n = 3, title = "Angel Dream", mbid = "9ce59ea4-b2f5-4220-8ad0-415229fb346a" },
+]
+
+[[release]]
+mbid = "6ee82fe8-09ba-31b1-a6af-715e7428058a"
+title = "Echo"
+type = "album"
+date = "1999-04-13"
+spotify = "1lsBEh2R9B39hWfEo4iZSW"
+tracks = [
+  { n = 1, title = "Room at the Top", mbid = "482321e4-6192-4574-aab0-c88068172f60" },
+  { n = 2, title = "Counting on You", mbid = "bd397f63-7d15-475e-86d6-ccdec9b907a2" },
+  { n = 3, title = "Free Girl Now", mbid = "a008257e-bc85-4157-8577-678140520eb7" },
+  { n = 4, title = "Lonesome Sundown", mbid = "405e6e5f-c1a1-4de8-a952-ebe906ee4cda" },
+  { n = 5, title = "Swingin’", mbid = "9199e01f-0054-4d46-86c3-c0d643a03e2d" },
+  { n = 6, title = "Accused of Love", mbid = "7275c647-4948-4760-9d63-04cb20494e0f" },
+  { n = 7, title = "Echo", mbid = "4e2c79a7-ce7c-4ce8-90e9-ba615f590c35" },
+  { n = 8, title = "Won’t Last Long", mbid = "b645fcb8-ea9e-466e-9e27-42fd23db8254" },
+  { n = 9, title = "Billy the Kid", mbid = "a2dd610f-8b8f-4f6a-b2fa-15dd5c4e1afa" },
+  { n = 10, title = "I Don’t Wanna Fight", mbid = "7c2ffaa0-e57e-496d-877e-01cf28c9f861" },
+  { n = 11, title = "This One’s for Me", mbid = "dcdb71d0-eac0-47ff-af3a-d17087fa4fd1" },
+  { n = 12, title = "No More", mbid = "7fb36ab1-1274-4087-97d6-9cfddcc94fdc" },
+  { n = 13, title = "About to Give Out", mbid = "deab48b2-e376-4430-8d46-255bad173c37" },
+  { n = 14, title = "Rhino Skin", mbid = "6f73445c-2919-4d80-a477-f4a2453c8937" },
+  { n = 15, title = "One More Day, One More Night", mbid = "312ce5be-7e0c-498c-a05f-2fe50037e1b9" },
+]
+
+[[release]]
+mbid = "0eb944b6-917e-3040-ab90-47becbdc369a"
+title = "The Last DJ"
+type = "album"
+date = "2002-10-08"
+spotify = "3lS4vVIHslBZgLituEQz5i"
+tracks = [
+  { n = 1, title = "The Last DJ", mbid = "7dccc961-8a25-4834-90bb-b3975e23fcab" },
+  { n = 2, title = "Money Becomes King", mbid = "af44144f-713f-4e4f-845f-63c01b9dd7b4" },
+  { n = 3, title = "Dreamville", mbid = "32494062-4ab5-4b0a-93a6-f9af2f6b480d" },
+  { n = 4, title = "Joe", mbid = "e8e0c656-223a-4bfd-ac3c-5f9297539304" },
+  { n = 5, title = "When a Kid Goes Bad", mbid = "380b4359-437a-4955-af9e-47f9639f2f05" },
+  { n = 6, title = "Like a Diamond", mbid = "7998229c-946b-4dca-8b58-f1bd2be5ac58" },
+  { n = 7, title = "Lost Children", mbid = "0ae264ae-8dee-4355-9e9b-1ac8a9c4c1bd" },
+  { n = 8, title = "Blue Sunday", mbid = "5d5178a6-a78d-4148-bca0-47787516e3dd" },
+  { n = 9, title = "You and Me", mbid = "acac4572-a1ee-4401-bbd4-59f714794d92" },
+  { n = 10, title = "The Man Who Loves Women", mbid = "7cfbc368-cd0f-4a1e-8374-f5b64e04b9af" },
+  { n = 11, title = "Have Love Will Travel", mbid = "665a2871-f104-4aa8-9b51-356f796cee3f" },
+  { n = 12, title = "Can’t Stop the Sun", mbid = "a04d8466-6263-414a-9ecc-bacac5902922" },
+]
+
+[[release]]
+mbid = "ea1954d4-4a2c-4444-bd23-df7c237c50cf"
+title = "You and Me"
+type = "single"
+date = "2003"
+spotify = "3Q2viWFEnkjVfr9wGiwqN1"
+tracks = [
+  { n = 1, title = "You and Me (Clubhouse version, 2007)", mbid = "2ea7b36e-72aa-4f16-a6ab-f2bbadc22f5c" },
+]
+
+[[release]]
+mbid = "5bf7de87-69c4-3069-af9d-def0ee223e61"
+title = "Highway Companion"
+type = "album"
+date = "2006-07-24"
+spotify = "1CvE8Bp9CDOArk2aL3NuC4"
+tracks = [
+  { disc = 1, n = 1, title = "Saving Grace", mbid = "e9a03444-0259-4588-bac4-eb6cd1cfdd74" },
+  { disc = 1, n = 2, title = "Square One", mbid = "79949dea-2d1d-4a9f-aa50-9379cf3cd12b" },
+  { disc = 1, n = 3, title = "Flirting With Time", mbid = "958f7c2c-8da0-4736-9662-9790f0d7caf8" },
+  { disc = 1, n = 4, title = "Down South", mbid = "87c527f9-f562-4529-a4c6-729cfdc89999" },
+  { disc = 1, n = 5, title = "Jack", mbid = "6cba534c-011a-49bb-a60e-e743808d484d" },
+  { disc = 1, n = 6, title = "Turn This Car Around", mbid = "292b135c-f828-4936-b3a4-b3bb7b6fc812" },
+  { disc = 2, n = 1, title = "Big Weekend", mbid = "38e13a6c-9e59-42c6-81b1-7695c684f62b" },
+  { disc = 2, n = 2, title = "Night Driver", mbid = "32ebf218-953e-4caf-814a-c3017f6e2cdb" },
+  { disc = 2, n = 3, title = "Damaged by Love", mbid = "893bc388-850e-4837-8315-52bc5c7f8af3" },
+  { disc = 2, n = 4, title = "This Old Town", mbid = "3c761c56-0361-4347-9725-1b931447cbf4" },
+  { disc = 2, n = 5, title = "Ankle Deep", mbid = "b9567a6d-d7d6-47d5-8fbf-52b832516e17" },
+  { disc = 2, n = 6, title = "The Golden Rose", mbid = "257fd655-96ea-49fe-8022-75f11e4e8bf9" },
+]
+
+[[release]]
+mbid = "1b9ddcf6-0137-4b59-8c9b-a7c375b30b31"
+title = "Saving Grace"
+type = "single"
+date = "2006-08-14"
+tracks = [
+  { n = 1, title = "Saving Grace", mbid = "e9a03444-0259-4588-bac4-eb6cd1cfdd74" },
+  { n = 2, title = "Square One (live)", mbid = "8e73f364-7129-496f-bb1d-4d0b5462164b" },
+]
+
+[[release]]
+mbid = "1867bcf9-2afc-41b4-8889-314cebb0f74e"
+title = "Flirting With Time"
+type = "single"
+date = "2006-12-04"
+spotify = "3ebQrGMRtzubjEn04WUT0b"
+tracks = [
+  { n = 1, title = "Flirting With Time", mbid = "958f7c2c-8da0-4736-9662-9790f0d7caf8" },
+]
+
+[[release]]
+mbid = "b7332e98-3807-3ff8-b5c0-da7c5747db15"
+title = "Runnin’ Down a Dream"
+type = "album"
+date = "2007-10-25"
+tracks = [
+  { n = 1, title = "Breakdown (rehearsal '77)", mbid = "11cf88de-6bab-415b-90d3-dac533b0307d" },
+  { n = 2, title = "Anything That's Rock & Roll (Top of the Pops '77)", mbid = "0061094d-4835-4170-9bb4-b266f4d82c2a" },
+  { n = 3, title = "Fooled Again (I Don't Like It) (Old Grey Whistle Test '78)", mbid = "80b7a44c-7ef8-4d26-8ea3-9b76a5010ed4" },
+  { n = 4, title = "American Girl (Fridays ABC-TV '80)", mbid = "f5920e32-98b0-42cc-b2f0-6f75bc00bc0c" },
+  { n = 5, title = "Shadow of a Doubt (A Complex Kid) (Fridays ABC-TV '80)", mbid = "5c01ddd8-d31b-49ac-9350-ab91e3504a09" },
+  { n = 6, title = "Stories We Could Tell (Record Plant, Hollywood '82)", mbid = "e40dafae-870e-47fe-9cc2-08b53f6de0e0" },
+  { n = 7, title = "Keeping Me Alive (Record Plant, Hollywood '82)", mbid = "253da5b4-c10b-45d0-9803-fc993e0369a1" },
+  { n = 8, title = "Honey Bee (SNL '94)", mbid = "4ed30ea7-b500-429b-a06a-a712dfc5954f" },
+  { n = 9, title = "Lost Highway (rehearsal '06)", mbid = "f99acc7a-c26d-4ff5-a3fe-2b9029211396" },
+]
+
+[[release]]
+mbid = "75f6f410-73e6-485b-898d-6fdaea4c0266"
+title = "Mojo"
+type = "album"
+date = "2010-04-21"
+spotify = "1x0nxFkOWytBolK91qkUSJ"
+tracks = [
+  { disc = 1, n = 1, title = "Jefferson Jericho Blues", mbid = "8961ad48-3818-4172-9048-16e8c3de09da" },
+  { disc = 1, n = 2, title = "First Flash of Freedom", mbid = "97febb5f-4d3c-4aba-acc4-28b76c9ee6bc" },
+  { disc = 1, n = 3, title = "Running Man's Bible", mbid = "6cf5e77c-eeea-442e-a5b3-d0bfe6074e47" },
+  { disc = 1, n = 4, title = "The Trip to Pirate's Cove", mbid = "b1e50986-449b-48cb-82a4-0748c7e43776" },
+  { disc = 1, n = 5, title = "Candy", mbid = "e82ebc1c-b6c9-45f8-90c5-0122d688c63b" },
+  { disc = 1, n = 6, title = "No Reason to Cry", mbid = "5310ef78-fb67-488e-ab24-60f25ec0b250" },
+  { disc = 1, n = 7, title = "I Should Have Known It", mbid = "a7759906-4c24-4df6-b745-14da652802d0" },
+  { disc = 2, n = 1, title = "U.S. 41", mbid = "5ec6f6c3-6495-45f5-a7ce-84728d6f0238" },
+  { disc = 2, n = 2, title = "Takin' My Time", mbid = "2ad364a3-268c-4479-8a1e-5df27a2fe27a" },
+  { disc = 2, n = 3, title = "Let Yourself Go", mbid = "dd52d190-8c09-4622-8546-615f6ed8c5c6" },
+  { disc = 2, n = 4, title = "Don't Pull Me Over", mbid = "9f73e617-209c-426d-9d4a-4fb1ca27f357" },
+  { disc = 2, n = 5, title = "Lover's Touch", mbid = "b2a996c0-dfc0-47b6-b89e-bd022b7586a1" },
+  { disc = 2, n = 6, title = "High in the Morning", mbid = "2cb49555-8135-4822-86d7-0496408ca740" },
+  { disc = 2, n = 7, title = "Something Good Coming", mbid = "bc470d33-ed7d-45b7-b533-872b55d15cec" },
+  { disc = 2, n = 8, title = "Good Enough", mbid = "ec758a09-b652-473f-8e8d-fb67bda1cdfd" },
+]
+
+[[release]]
+mbid = "0b3279b6-83e5-4f50-bfbc-6433c8d69363"
+title = "I Should Have Known It"
+type = "single"
+date = "2010-05-25"
+spotify = "483A7IXd8vvhcMrmL2HzXd"
+tracks = [
+  { n = 1, title = "I Should Have Known It", mbid = "a7759906-4c24-4df6-b745-14da652802d0" },
+]
+
+[[release]]
+mbid = "2cf080fd-66c1-4a40-bbfc-d8d8c4e9223a"
+title = "Nowhere / Surrender"
+type = "single"
+date = "2010-11-26"
+tracks = [
+  { n = 1, title = "Nowhere", mbid = "aa5e4c77-7938-439b-95f9-2de6c5b249a6" },
+  { n = 2, title = "Surrender", mbid = "8e2d7d67-53f2-451f-b5fc-a7f67d1560d2" },
+]
+
+[[release]]
+mbid = "0366bfc7-b100-4e44-850e-b92d0d88cad8"
+title = "Red River"
+type = "single"
+date = "2014-06-10"
+spotify = "70zRJisGSqBQhoIUm5RRgE"
+tracks = [
+  { n = 1, title = "Red River", mbid = "743b87d1-5d0b-4151-9b03-87d06da8053a" },
+]
+
+[[release]]
+mbid = "69c9a583-3ace-4517-8233-23b4b8e3cad7"
+title = "U Get Me High"
+type = "single"
+date = "2014-06-10"
+tracks = [
+  { n = 1, title = "U Get Me High", mbid = "2fc24c7e-2ccc-4604-a7e3-3dddbb6167a9" },
+]
+
+[[release]]
+mbid = "90211be0-8e30-4f40-91b2-28b07538465c"
+title = "American Dream Plan B"
+type = "single"
+date = "2014-06-24"
+spotify = "0AjY8O7M2WKrbKRIJlbOQi"
+tracks = [
+  { n = 1, title = "American Dream Plan B", mbid = "14395401-29bc-40d6-b737-9f95faa88575" },
+]
+
+[[release]]
+mbid = "55829bf7-2cda-41ef-a7f7-c9b74b66607b"
+title = "Forgotten Man"
+type = "single"
+date = "2014-06-24"
+spotify = "2aSNahXvY4gtD8vzTzycUC"
+tracks = [
+  { n = 1, title = "Forgotten Man", mbid = "892db500-a1b2-4065-8dc6-313854a168fa" },
+]
+
+[[release]]
+mbid = "1315dd71-8af8-404c-a0f0-35dce1a46adb"
+title = "Fault Lines"
+type = "single"
+date = "2014-07-15"
+spotify = "74CX7xjckNb5bygajdmxO7"
+tracks = [
+  { n = 1, title = "Fault Lines", mbid = "762bc273-8e41-4475-8e31-203c6c4b95c2" },
+]
+
+[[release]]
+mbid = "635898ec-81c7-4b28-90cf-e1ea9e83251b"
+title = "Hypnotic Eye"
+type = "album"
+date = "2014-07-28"
+spotify = "55dSc0Ry199sq95DwnHFFa"
+tracks = [
+  { n = 1, title = "American Dream Plan B", mbid = "14395401-29bc-40d6-b737-9f95faa88575" },
+  { n = 2, title = "Fault Lines", mbid = "762bc273-8e41-4475-8e31-203c6c4b95c2" },
+  { n = 3, title = "Red River", mbid = "743b87d1-5d0b-4151-9b03-87d06da8053a" },
+  { n = 4, title = "Full Grown Boy", mbid = "fa570a39-2069-4797-b2e0-ec5b1521e5c7" },
+  { n = 5, title = "All You Can Carry", mbid = "fb5f1dd2-9f95-490c-b401-e3f731b4f749" },
+  { n = 6, title = "Power Drunk", mbid = "19129b06-8093-4945-a54d-4d52a0ee9cd1" },
+  { n = 7, title = "Forgotten Man", mbid = "892db500-a1b2-4065-8dc6-313854a168fa" },
+  { n = 8, title = "Sins of My Youth", mbid = "6f84525e-cbff-48f9-98a8-27353095390b" },
+  { n = 9, title = "U Get Me High", mbid = "2fc24c7e-2ccc-4604-a7e3-3dddbb6167a9" },
+  { n = 10, title = "Burnt Out Town", mbid = "640edf16-9f15-496f-b530-df0a9207135a" },
+  { n = 11, title = "Shadow People", mbid = "80a3f0b2-549d-449f-a5bf-80937c6f99b4" },
+]
+
+[[release]]
+mbid = "91ae9400-afcb-40c3-b2b3-3b1a7a906014"
+title = "Somewhere Under Heaven"
+type = "single"
+date = "2015-06-02"
+spotify = "01mdqLTNOrWIMRIAJUQZgD"
+tracks = [
+  { n = 1, title = "Somewhere Under Heaven", mbid = "73ce2cc5-ca6d-45a3-a9ad-7944cd6cd1d3" },
+]
+
+[[release]]
+mbid = "743bd7b8-167c-4f2f-888e-aa73d38b6d95"
+title = "Keep a Little Soul"
+type = "single"
+date = "2018-07-11"
+spotify = "073bHtlHVYA30LOv7cyk3V"
+tracks = [
+  { n = 1, title = "Keep a Little Soul (outtake, 1982)", mbid = "369f556d-622a-4724-93ba-8194b175cff2" },
+]
+
+[[release]]
+mbid = "4a5659bc-117b-4cd8-829d-b1a7689828e0"
+title = "Gainesville (outtake, 1998)"
+type = "single"
+date = "2018-09-20"
+spotify = "4F9Q5jC8tPpg7H58FtcKsR"
+tracks = [
+  { n = 1, title = "Gainesville (outtake, 1998)", mbid = "293dfd61-3792-4dc9-9cea-16663c6907f7" },
+]
+
+[[release]]
+mbid = "2bcd2833-f6a5-49e0-b7fa-bda88e47b4b1"
+title = "The Best of Everything"
+type = "single"
+date = "2018-10-05"
+spotify = "2BXkvdaV9op4dUl6ph0XAT"
+tracks = [
+  { n = 1, title = "The Best of Everything (alternate version)", mbid = "ecc3b8a5-f8d4-4118-bba3-e9844b7690b3" },
+]
+
+[[release]]
+mbid = "1b7a667a-fb52-43f1-978e-c967e31e4a56"
+title = "You Don’t Know How It Feels (Home Recording)"
+type = "single"
+date = "2020-06-26"
+tracks = [
+  { n = 1, title = "You Don’t Know How It Feels (Home Recording)", mbid = "13eb94bf-211f-4fdf-8bc4-e8009ef817d9" },
+]
+
+[[release]]
+mbid = "ef6c5c68-4906-4146-b0c5-09b73a962795"
+title = "There Goes Angela (Dream Away) [Home Recording]"
+type = "single"
+date = "2020-08-06"
+spotify = "5RmC7RblZ1iSrvVVfbKv8n"
+tracks = [
+  { n = 1, title = "There Goes Angela (Dream Away) [Home Recording]", mbid = "52d9dee4-1709-4630-85e1-1fee8117a1f1" },
+]
+
+[[release]]
+mbid = "f2be6b05-4155-4d30-a8f9-02bd8711d1f5"
+title = "Wildflowers (Home Recording)"
+type = "single"
+date = "2020-08-20"
+tracks = [
+  { n = 1, title = "Wildflowers (Home Recording)", mbid = "3c5f1d5e-2d28-4dc5-905e-c65b8c4412e5" },
+]
+
+[[release]]
+mbid = "6a853e3f-91ae-4eac-99f9-31907b957cb0"
+title = "Confusion Wheel"
+type = "single"
+date = "2020-09-10"
+tracks = [
+  { n = 1, title = "Confusion Wheel", mbid = "38ddca96-f85f-494e-bdb4-9555db000308" },
+]
+
+[[release]]
+mbid = "8a9dcdc5-61ed-4aac-b9f5-9fa92bd0adc0"
+title = "Leave Virginia Alone"
+type = "single"
+date = "2020-10-01"
+tracks = [
+  { n = 1, title = "Leave Virginia Alone", mbid = "084c9019-414a-43e0-8346-e03ea23ebe70" },
+]
+
+[[release]]
+mbid = "b736bc3a-7bd9-407c-8117-c5d652a9f12d"
+title = "You Saw Me Comin'"
+type = "single"
+date = "2021-03-04"
+tracks = [
+  { n = 1, title = "You Saw Me Comin'", mbid = "3ad70821-95b5-4b17-9cd2-57cff0e3b923" },
+]
+
+[[release]]
+mbid = "df76f9e8-600a-430f-9ac2-7b2820c3affb"
+title = "Angel Dream (No. 2)"
+type = "single"
+date = "2021-06-10"
+spotify = "1UkzONyntcO2nxfk3mvW4Z"
+tracks = [
+  { n = 1, title = "Angel Dream (No. 2)", mbid = "9ce59ea4-b2f5-4220-8ad0-415229fb346a" },
+]
+
+[[release]]
+mbid = "0741b830-8134-4112-af66-37249b6f185f"
+title = "Learning to Fly (Flash Atkins Bootleg Mix)"
+type = "single"
+date = "2022-02-14"
+tracks = [
+  { n = 1, title = "Learning to Fly (Flash Atkins Bootleg mix)", mbid = "41ef53b8-cc2c-4dd0-a0d6-e3acb1e37a59" },
+]
+
+[[release]]
+mbid = "70c812d2-7590-4fec-8958-0e79e11f3d0f"
+title = "Help Me"
+type = "single"
+date = "2023-10-06"
+spotify = "5fQEUm0GyrU0TDezWAR2sL"
+tracks = [
+  { n = 1, title = "Help Me", mbid = "0d263b23-9c61-4544-b4fd-1e5af8b38b4c" },
+]
+
+[[release]]
+mbid = "8cfa8747-077d-428e-9211-d760f5d68dad"
+title = "Last Dance With Mary Jane"
+type = "single"
+date = "2024-12-12"
+spotify = "2wDXSnETIKvMb2tGGR2nYH"
+tracks = [
+  { n = 1, title = "Last Dance With Mary Jane", mbid = "4dba04f4-a0b6-44a4-aae8-e53b39494945" },
+]
+
+[[release]]
+mbid = "e5916cd1-be4a-4c31-95df-1ded45956fb7"
+title = "American Girl (2026 Mix - Extended Version)"
+type = "single"
+date = "2026-06-01"
+spotify = "2UTK5FPKmBFD8g0ggwkaTb"
+tracks = [
+  { n = 1, title = "American Girl (2026 mix) (extended version)", mbid = "1406c1a4-27c6-474a-9ab1-8a5a9a26effe" },
+]
+
+[[release]]
+mbid = "eb7e4545-befb-4314-8663-54299631e7d1"
+title = "Parade of Loons"
+type = "single"
+date = "2026-09-16"
+tracks = [
+  { n = 1, title = "Parade of Loons", mbid = "dea99503-9591-457c-abf1-8191dc7b54c6" },
+]
+
+[[release]]
+mbid = "1d088992-5374-4bff-a2a0-dc34e5e3fc37"
+title = "Fooled Again (I Don’t Like It) (extended version – 2026 mix)"
+type = "single"
+date = "2026-10-16"
+spotify = "11OwaPXIqSKbA5rkXgkRXP"
+tracks = [
+  { n = 1, title = "Fooled Again (I Don’t Like It) (extended version – 2026 mix)", mbid = "d1cad757-3b65-4e73-afa0-ac513d6fd954" },
+  { n = 2, title = "Parade of Loons", mbid = "dea99503-9591-457c-abf1-8191dc7b54c6" },
+]

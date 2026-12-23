@@ -1,0 +1,544 @@
+format = 1
+
+[[release]]
+mbid = "90dea0f7-eb71-4f4c-a056-d74b7334b1f1"
+title = "Prends pas ton flingue"
+type = "single"
+date = "1978-01-09"
+tracks = [
+  { n = 1, title = "Prends pas ton flingue", mbid = "cae8786f-00a6-463c-8c6d-31e71231f96c" },
+  { n = 2, title = "Paris by Night (Love at First Field)", mbid = "bdd8aec0-c6cf-4fd5-a0ec-0191c53391d5" },
+]
+
+[[release]]
+mbid = "463f24f4-95d0-327c-92ef-31aab5af6aca"
+title = "L’Élite"
+type = "album"
+date = "1979"
+tracks = [
+  { n = 1, title = "Préfabriqués", mbid = "eb1016ed-0d83-4f3d-821d-f73d60a75521" },
+  { n = 2, title = "Palace", mbid = "ec57c2d3-4e92-4da9-b099-c463ac2031d3" },
+  { n = 3, title = "Le Matteur", mbid = "bcb764a8-522d-4160-92fa-7ea30d20748f" },
+  { n = 4, title = "Bosser huit heures", mbid = "85db26b9-ed25-48d1-953b-0434583e71f5" },
+  { n = 5, title = "Comme un damné", mbid = "f1b67242-2f0d-412c-8fd1-05791aa4b694" },
+  { n = 6, title = "Dialogue de sourds", mbid = "ecf41b2c-80e0-4b81-af11-d5cb264cf8d6" },
+  { n = 7, title = "L’Élite", mbid = "30ee8f00-7160-42bd-804e-048c94223ff8" },
+  { n = 8, title = "Police‐Milice", mbid = "e72e78b1-27d9-447d-82fc-c87adc7b9721" },
+  { n = 9, title = "H & D", mbid = "6d1c7f48-c1a9-4605-9e60-a4b3554d7f20" },
+  { n = 10, title = "Ride On", mbid = "64cf8c9f-ea59-4d64-a576-f4ddde51fec7" },
+  { n = 11, title = "Toujours pas une tune", mbid = "ae28ed8c-87b2-4c1d-9005-f236188ffac8" },
+]
+
+[[release]]
+mbid = "89ba7ed2-f900-46df-87ea-5e4f9ea292df"
+title = "Le Matteur / Darquier"
+type = "single"
+date = "1979-05-28"
+tracks = [
+  { n = 1, title = "Le Matteur", mbid = "bcb764a8-522d-4160-92fa-7ea30d20748f" },
+  { n = 2, title = "Darquier", mbid = "90560883-29fd-4f69-b33c-4bc193995e9d" },
+]
+
+[[release]]
+mbid = "57a2f7dd-5b1e-4fd7-a5e9-08c8ba699a46"
+title = "Antisocial"
+type = "single"
+date = "1980"
+tracks = [
+  { n = 1, title = "Antisocial", mbid = "93151ada-10f4-4184-87a8-17dea5d4dc7f" },
+  { n = 2, title = "M. Comédie", mbid = "40985b20-db48-4b6d-af01-eb88fdf2a6f0" },
+]
+
+[[release]]
+mbid = "9badc0ed-4cf4-4e23-83a1-62958924a864"
+title = "Fatalité"
+type = "single"
+date = "1980"
+tracks = [
+  { n = 1, title = "Fatalité", mbid = "8d4456da-cc0a-4c87-a4b7-a855a3d7e573" },
+  { n = 2, title = "Passe", mbid = "a8cfe094-486a-4417-b597-5b53e03c619c" },
+]
+
+[[release]]
+mbid = "9844b0f5-0fee-4594-a34c-cc8b7b162d64"
+title = "L’Élite"
+type = "single"
+date = "1980"
+tracks = [
+  { n = 1, title = "L’Élite", mbid = "c5213f24-c65a-4e9a-a9c0-f21e55f006d1" },
+  { n = 2, title = "Toujours pas une tune", mbid = "ae28ed8c-87b2-4c1d-9005-f236188ffac8" },
+]
+
+[[release]]
+mbid = "b0eb0d61-8363-3dfa-98a0-1067bcf08c13"
+title = "Répression"
+type = "album"
+date = "1980"
+tracks = [
+  { n = 1, title = "Antisocial", mbid = "6eb51ff6-7c6b-4dcd-a70f-a4a91eeadd66" },
+  { n = 2, title = "Monsieur Comédie", mbid = "40985b20-db48-4b6d-af01-eb88fdf2a6f0" },
+  { n = 3, title = "Instinct de Mort", mbid = "579400ce-8147-400d-b488-19486ed44e82" },
+  { n = 4, title = "Au Nom de La Race", mbid = "6d7662f0-d87c-4baf-85da-0c6d50f6dbf2" },
+  { n = 5, title = "Passe", mbid = "a8cfe094-486a-4417-b597-5b53e03c619c" },
+  { n = 6, title = "Fatalité", mbid = "8d4456da-cc0a-4c87-a4b7-a855a3d7e573" },
+  { n = 7, title = "Saumur", mbid = "31976cd0-4d22-4023-b939-5194c31be1e1" },
+  { n = 8, title = "Le Mitard", mbid = "b9d29913-385e-47e5-a5cd-3f99803810da" },
+  { n = 9, title = "Sors Tes Griffes", mbid = "02e6707f-7780-4e19-ae85-1faf711916d1" },
+  { n = 10, title = "Les Sectes", mbid = "4662b3e8-12f9-4464-a9e6-83c5277ed7eb" },
+]
+
+[[release]]
+mbid = "5aeb2225-96d4-4c6d-a31b-cb8fafe63157"
+title = "Certitude… Solitude…"
+type = "single"
+date = "1981"
+tracks = [
+  { n = 1, title = "Certitude… Solitude…", mbid = "eacf8599-a594-4514-9c59-03a979c0db28" },
+  { n = 2, title = "Les Templiers", mbid = "a91d1cba-00db-4171-8a38-fcba7ff4777c" },
+]
+
+[[release]]
+mbid = "e4f2092d-3d1f-33a0-ad53-8ecb213ccb14"
+title = "Marche ou crève"
+type = "album"
+date = "1981"
+tracks = [
+  { n = 1, title = "La Grande Illusion", mbid = "c5c10e3b-90d9-42cc-b17f-7f54dccb8817" },
+  { n = 2, title = "Le Sauvage", mbid = "fbd0cb44-a225-4135-975e-ad695f53fb8e" },
+  { n = 3, title = "Répression", mbid = "edde78c4-37c7-48c1-b5c4-d8a3ff237197" },
+  { n = 4, title = "La Junte", mbid = "06f29cb6-562a-4693-a771-c148d1aa2411" },
+  { n = 5, title = "Misère", mbid = "822d056a-b393-4b19-a5d1-4c4c2b2a375f" },
+  { n = 6, title = "Les Brutes", mbid = "1fbd3d8e-5f42-49a5-9eb0-d6c0d8b29909" },
+  { n = 7, title = "Certitude… Solitude…", mbid = "cec62cbc-79bb-45ac-9ef5-952e2b4a8482" },
+  { n = 8, title = "Marche ou crève", mbid = "cb404cee-690f-4812-b7a2-bb3afd1600bf" },
+  { n = 9, title = "Les Templiers", mbid = "59ec1718-ddfd-429c-9022-f89a60384f42" },
+  { n = 10, title = "Ton dernier acte", mbid = "b77b6ea9-604a-4e91-a37c-adc578f6640b" },
+]
+
+[[release]]
+mbid = "158505a7-0acb-453f-9327-7b3d53907301"
+title = "Ton dernier acte"
+type = "single"
+date = "1981"
+tracks = [
+  { n = 1, title = "Ton dernier acte", mbid = "7d63de83-8a1c-415e-adf3-5b5c66f9b457" },
+  { n = 2, title = "Misère", mbid = "9758a121-680d-4db8-905a-1b067a2ba520" },
+]
+
+[[release]]
+mbid = "ebf59ed3-9d0d-4e55-bf49-76dc139d2dfc"
+title = "Savage"
+type = "album"
+date = "1982"
+tracks = [
+  { n = 1, title = "The Big Illusion", mbid = "c0a3fcdb-11c9-4f6f-b34c-da3ba271420e" },
+  { n = 2, title = "The Savage", mbid = "c8ffdb46-8609-4568-ba51-e1c4ff76bbde" },
+  { n = 3, title = "Repression", mbid = "db09b08a-3106-4f7d-ac0c-6c72457e5c5d" },
+  { n = 4, title = "The Junta", mbid = "99dd4b03-4abe-4f9e-acd6-9e48d21c459a" },
+  { n = 5, title = "Mindless", mbid = "4c7c5500-eae2-4a70-89e9-25d937565476" },
+  { n = 6, title = "Loneliness", mbid = "6056e436-1692-42a9-b4da-262c576c54fa" },
+  { n = 7, title = "Work or Die", mbid = "9c9ad068-9315-4923-b76d-b9cd48e13c12" },
+  { n = 8, title = "The Crusades", mbid = "8488b20e-9054-41df-8311-151dfc58e0ac" },
+  { n = 9, title = "Your Final Gig", mbid = "e3251a11-8cad-4a89-aec0-9a4394e289c3" },
+]
+
+[[release]]
+mbid = "06116135-e106-4757-b041-be4b4a304c9f"
+title = "Idéal"
+type = "album"
+date = "1983"
+tracks = [
+  { n = 1, title = "Par Compromission", mbid = "8eb2a047-971a-4d71-95b1-e56b2e9dc0ba" },
+  { n = 2, title = "Varsovie", mbid = "9be2c022-42b0-4f3e-8fc1-763e8b4e1d4a" },
+  { n = 3, title = "Les Armes Aux Yeux", mbid = "b459939c-fbc6-455b-a342-3969c1caa374" },
+  { n = 4, title = "Idéal", mbid = "66d00fef-eb64-4748-b55b-bc5938dce3f3" },
+  { n = 5, title = "Le Pouvoir Et La Gloire", mbid = "0eda3d03-34a8-42b8-bf94-2052a763c41e" },
+  { n = 6, title = "Purgatoire", mbid = "b763596c-8fbd-4cf9-a682-017a449297de" },
+  { n = 7, title = "Le Pacte", mbid = "876db663-a9c3-42af-bcd7-ef9dff250e8c" },
+  { n = 8, title = "La Luxure", mbid = "fb53d9f6-ff49-479b-bca6-6bcfa76849c1" },
+  { n = 9, title = "Jugement Dernier", mbid = "ad9ef9d3-c4a4-48c7-971e-992540d8198c" },
+]
+
+[[release]]
+mbid = "5aacff4c-7a06-44a3-b1db-1ec6393038ac"
+title = "Idéal"
+type = "single"
+date = "1983"
+tracks = [
+  { n = 1, title = "Idéal", mbid = "a7f730a4-bb26-41e4-b888-e93673291f31" },
+  { n = 2, title = "Toutes barricades", mbid = "974fab42-0f5e-4143-ac0c-2963096fcf81" },
+]
+
+[[release]]
+mbid = "b0baefd8-a463-3946-8397-1dcee5c8e7b1"
+title = "Trust IV"
+type = "album"
+date = "1983"
+tracks = [
+  { n = 1, title = "Par compromission", mbid = "89b3e862-a264-4454-97c6-a3c7a6391508" },
+  { n = 2, title = "Varsovie", mbid = "18628cf0-684d-4716-8006-2eeb538d36c2" },
+  { n = 3, title = "Les Armes aux yeux", mbid = "77fced67-b8d6-4dd3-b447-6855c85c1339" },
+  { n = 4, title = "Idéal", mbid = "a7f730a4-bb26-41e4-b888-e93673291f31" },
+  { n = 5, title = "Le Pouvoir et la Gloire", mbid = "cc6d8b01-fc9e-42a8-936b-e943cd846dcb" },
+  { n = 6, title = "Purgatoire", mbid = "8f36dfa4-434c-4cee-958e-c0815404165e" },
+  { n = 7, title = "Le Pacte", mbid = "438d73a2-3c86-4e01-896b-9f888f409e29" },
+  { n = 8, title = "La Luxure", mbid = "d9440d27-02f5-4457-a563-cb1e90e7e108" },
+  { n = 9, title = "Jugement dernier", mbid = "657c7bc2-39a1-4350-80c3-88c55b082074" },
+]
+
+[[release]]
+mbid = "3334d96d-c688-4ea3-b3b9-24efc44bce43"
+title = "Man’s Trap"
+type = "album"
+date = "1984"
+tracks = [
+  { n = 1, title = "Hell on the Seventh", mbid = "8bba5c4c-abab-4a1c-81ed-1fa7b541ee72" },
+  { n = 2, title = "Uptown Martyrs", mbid = "d24344f7-9f2e-4088-985d-c57d69e3f5af" },
+  { n = 3, title = "Have a Care for a Shadow", mbid = "00248940-9f7c-4cf0-97ac-a2b34a173827" },
+  { n = 4, title = "Fireball", mbid = "954ff64a-0305-400b-868a-67ced73316fe" },
+  { n = 5, title = "Power of the Knife", mbid = "a7cb31c2-ee88-45b0-bc19-581c24ad2ca3" },
+  { n = 6, title = "Black Angel", mbid = "af70d92e-a8d8-4ae5-8822-163a370f8254" },
+  { n = 7, title = "Against the Law", mbid = "697f10ce-3527-4648-94e8-85254fde7d74" },
+  { n = 8, title = "Man’s Trap", mbid = "8d4e7ce8-a1e4-4dd5-b18c-fc228107296c" },
+  { n = 9, title = "84", mbid = "da323946-3107-40e1-945e-b901d1d2bc72" },
+]
+
+[[release]]
+mbid = "b08a092d-7d28-3ccb-9117-ba716f3e6631"
+title = "Rock ’n’ Roll"
+type = "album"
+date = "1984"
+tracks = [
+  { n = 1, title = "Chacun sa haine", mbid = "27d1081f-e862-4f83-b0a5-ef03f0b34a9e" },
+  { n = 2, title = "Mongolo’s Land", mbid = "d9d705d9-5ee9-47d5-94bf-6f49653de17b" },
+  { n = 3, title = "Paris", mbid = "15908746-49c2-4f6b-8cc3-91ea2913adbb" },
+  { n = 4, title = "Les Notables", mbid = "9687e2d9-faed-4123-a987-95c0e6b826e6" },
+  { n = 5, title = "Avenir", mbid = "62d99001-c9ee-4e05-94fd-de3c0046b4a8" },
+  { n = 6, title = "Serre les poings", mbid = "c0459a2d-22d6-4346-9a57-adbfda31fdbb" },
+  { n = 7, title = "I Shall Return (je reviendrai)", mbid = "b60471fb-e061-4b67-b18d-f05231b08e34" },
+  { n = 8, title = "Rock ’n’ Roll Star", mbid = "55dd7197-ebe0-49f8-b5eb-156938dec819" },
+  { n = 9, title = "Surveille ton look", mbid = "d8accbd8-dfa9-4865-8ab2-7d0d43a0d5ba" },
+]
+
+[[release]]
+mbid = "0c7e2f27-1c4d-4915-9bf8-1aab2e56ea5d"
+title = "Serre les poings"
+type = "single"
+date = "1984"
+tracks = [
+  { n = 1, title = "Serre les poings", mbid = "c0459a2d-22d6-4346-9a57-adbfda31fdbb" },
+  { n = 2, title = "Show Business", mbid = "cf851d64-2d0f-40e2-8f36-e9c27018a65e" },
+]
+
+[[release]]
+mbid = "b44bb7fd-ad6f-4ca0-9911-304f5ad62797"
+title = "La baston (Bande originale du film de Jean-Claude Missiaen)"
+type = "album"
+date = "1985"
+tracks = [
+  { n = 1, title = "Paris", mbid = "97143603-d1af-45a4-9d60-e71d57b0821f" },
+  { n = 2, title = "René et Denise", mbid = "d40d59e3-f685-448c-9c72-f056c1edbc10" },
+  { n = 3, title = "Le Réveil", mbid = "efec5319-7fc7-4c8e-aa0b-917cd23b1843" },
+  { n = 4, title = "L’Estafette", mbid = "692d7784-59eb-494b-b1cd-a6c02151d974" },
+  { n = 5, title = "Le petit bleu", mbid = "4ccf13ae-0ccb-469f-8a0b-58b89a06c657" },
+  { n = 6, title = "Le Manège", mbid = "7daaa695-aae8-4490-b835-a05c29c6550f" },
+  { n = 7, title = "L’Église", mbid = "e62bd081-a1b6-4f22-a8bc-fc0bb204d13c" },
+  { n = 8, title = "Luc a 10 ans", mbid = "753c7b23-c472-4286-8411-0077305915a4" },
+  { n = 9, title = "Caravaning!", mbid = "d040c0f1-df3f-401b-a314-0c3a68eba9b1" },
+  { n = 10, title = "La Villa", mbid = "363e5947-a428-4690-876e-2c7eb4d90fd4" },
+  { n = 11, title = "La Retraite", mbid = "c1e1fa30-cb8f-41f6-b6dc-0b40444ecf51" },
+  { n = 12, title = "Le Solde", mbid = "0c8b0e56-a5ed-42e1-aa61-fc1231a72db1" },
+  { n = 13, title = "La Traque", mbid = "63411bbc-8f88-4f52-9624-37c04b764366" },
+  { n = 14, title = "Raymond levasseur", mbid = "e96d3579-afa6-448d-9e88-665661bbb321" },
+  { n = 15, title = "Les Adieux", mbid = "22a8c027-c919-4800-9781-be40ab6c1a43" },
+  { n = 16, title = "La baston!", mbid = "568bb2af-9d30-44a0-80b0-fc5d2d86a5cb" },
+]
+
+[[release]]
+mbid = "e03f2292-2cb5-4505-b590-56bcc222993f"
+title = "En attendant (Brouillard en novembre, Noël en décembre)"
+type = "album"
+date = "1988"
+tracks = [
+  { n = 1, title = "Good Time", mbid = "e2952c32-ce81-4a9f-b683-0f6e81d467fa" },
+  { n = 2, title = "Boom Boom", mbid = "6dbb61d1-7aa0-4bc4-ab2d-c50c00bf0c3e" },
+  { n = 3, title = "Allez monnaie blues", mbid = "461ba6b2-0b4a-4221-9ff3-af85402fdceb" },
+  { n = 4, title = "Paint It Black", mbid = "06cf5c82-ea12-43f2-beeb-d90d20e5151e" },
+  { n = 5, title = "Petit Papa Noël", mbid = "eebb28ae-9c7f-40ef-8f30-eaa376da0bf4" },
+  { n = 6, title = "Surveille ton look", mbid = "a48607e7-d41a-4aaf-830c-fb6d9432917a" },
+  { n = 7, title = "Good Time", mbid = "2d06e8e2-48f8-49b6-9ff5-10522cc04954" },
+  { n = 8, title = "Alley Money Blues", mbid = "7d4bc468-1e6c-4cc1-8baf-269727db2d66" },
+]
+
+[[release]]
+mbid = "ae1adf73-75a4-4b2e-8d50-b3be3f52ab6b"
+title = "Live - Paris By Night"
+type = "album"
+date = "1988"
+tracks = [
+  { n = 1, title = "Paris by Night", mbid = "932a6ee2-8145-41fa-bfd4-255656edc9cc" },
+  { n = 2, title = "Sors tes griffes", mbid = "dc936bd9-3b39-428e-a819-225e6679f46f" },
+  { n = 3, title = "Les Templiers", mbid = "ad6ef2e9-cc9d-4df9-81d5-74f1ad7d5a22" },
+  { n = 4, title = "Paris", mbid = "e7b66b50-0e01-46e9-90c7-19bc90fe4738" },
+  { n = 5, title = "Saumur", mbid = "a3f3b66a-5e29-4cb7-823a-f89e6b97c86c" },
+  { n = 6, title = "Instinct de mort", mbid = "36f2265a-42b7-4e41-9b61-c625346587af" },
+  { n = 7, title = "Anti-social", mbid = "ca41d4e8-648e-4c40-b72b-53cb4d92767a" },
+  { n = 8, title = "Par compromission", mbid = "52ee66ab-571a-42e1-8630-39dc47341641" },
+  { n = 9, title = "I Shall Return", mbid = "8c5fe613-6b8e-4562-831c-f93fdbbb238c" },
+  { n = 10, title = "Marche ou crève", mbid = "f7c4d716-19d3-4eca-874c-a623251eddd5" },
+  { n = 11, title = "Fatalité", mbid = "cb84caed-f543-4ad1-8cff-aa2d0274cc74" },
+  { n = 12, title = "Ton dernier acte", mbid = "80ee8e59-9662-4417-abf4-00b1ce7e47aa" },
+  { n = 13, title = "Au nom de la race", mbid = "a8e5dc2c-1090-4e17-90a3-9ccf790e49d0" },
+  { n = 14, title = "L'Élite", mbid = "b4e027f5-c921-47a2-a446-a20a214dbc15" },
+]
+
+[[release]]
+mbid = "5f64ddac-d075-450c-b0a7-11fd83595c79"
+title = "Repression"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Antisocial", mbid = "8e119462-3430-442e-b87f-7b99202c3569" },
+  { n = 2, title = "Mr. Comedy", mbid = "4f106cee-12d0-4704-b0cf-415bcb03ade5" },
+  { n = 3, title = "In the Name of the Race", mbid = "c88cc878-a925-47a5-b879-f1445449c922" },
+  { n = 4, title = "Death Instinct", mbid = "5ebc2c3b-247b-4fca-b616-25d1125dc210" },
+  { n = 5, title = "Walk Alone", mbid = "6eab7c30-8432-4153-95e2-19371604b710" },
+  { n = 6, title = "Paris Is Still Burning", mbid = "84ddd917-10dc-4d34-ac9b-81e53c50dff8" },
+  { n = 7, title = "Pick Me Up, Put Me Down", mbid = "0f9b61bd-f2d7-415c-9832-6511744d8965" },
+  { n = 8, title = "Get Out Your Claws", mbid = "d46c835c-e84f-4c88-8eed-9263e0653ea3" },
+  { n = 9, title = "Sects", mbid = "dde9c5a8-a001-48be-8a6e-048b2e5001a5" },
+  { n = 10, title = "Le Mitard", mbid = "ad75d357-6408-4f40-a4f3-1387812def61" },
+  { n = 11, title = "Antisocial (French version)", mbid = "6eb51ff6-7c6b-4dcd-a70f-a4a91eeadd66" },
+]
+
+[[release]]
+mbid = "cc4407ca-021a-40ac-bc48-018d1bc0d7b3"
+title = "Petit Papa Noël"
+type = "single"
+date = "1990"
+tracks = [
+  { n = 1, title = "Petit Papa Noël", mbid = "eebb28ae-9c7f-40ef-8f30-eaa376da0bf4" },
+  { n = 2, title = "Paint It Black", mbid = "06cf5c82-ea12-43f2-beeb-d90d20e5151e" },
+]
+
+[[release]]
+mbid = "8a7ee0ac-70ef-3fe8-bc78-3ec6a90c0f76"
+title = "The Backsides"
+type = "ep"
+date = "1993-05-17"
+tracks = [
+  { n = 1, title = "Show Business", mbid = "4184663b-a9f3-4083-9b86-ff84fdfa97dd" },
+  { n = 2, title = "Limousine", mbid = "17e82907-8b4b-4cad-8bb4-b73ff5276967" },
+  { n = 3, title = "Toutes barricades", mbid = "6fb618a5-99ec-494a-9634-a724a505fbcb" },
+  { n = 4, title = "Préfabriqués", mbid = "00214a88-9917-40ad-ad1a-4d96c55522d3" },
+  { n = 5, title = "Darquier", mbid = "4ad1b25a-f941-4067-b9a3-d0904ec1fbf8" },
+  { n = 6, title = "Jack le vaillant", mbid = "500f2d78-9c11-4593-b71f-1495eb101eee" },
+]
+
+[[release]]
+mbid = "16674643-989e-4528-9e13-2d5bcaa80d4a"
+title = "On lèche, on lâche, on lynche"
+type = "single"
+date = "1996"
+tracks = [
+  { n = 1, title = "On lèche, on lâche, on lynche", mbid = "8e84d918-1174-491c-8d24-6ab688f2ef67" },
+  { n = 2, title = "Ça vient, ça meurt", mbid = "049af0bc-47c1-4434-bee0-24546ff7db64" },
+]
+
+[[release]]
+mbid = "cbce9926-4e02-37c6-b7dc-2465399e72be"
+title = "Europe et haines"
+type = "album"
+date = "1996-10-11"
+tracks = [
+  { n = 1, title = "On lèche, on lâche, on lynche", mbid = "8e84d918-1174-491c-8d24-6ab688f2ef67" },
+  { n = 2, title = "Tout ce qui est bon est mal", mbid = "15cd67b4-d947-4f6b-b2f8-c561ac3cf9e6" },
+  { n = 3, title = "J’ai vu Dieu", mbid = "8aa3f9e1-6426-4d93-8553-08e3ea2f3812" },
+  { n = 4, title = "Ailleurs", mbid = "d1af06aa-52db-4fe9-8796-6250f4ca2dd6" },
+  { n = 5, title = "Elle disait", mbid = "46bd3c81-bcca-4e44-9474-007b42decca6" },
+  { n = 6, title = "Lutter sans cesse", mbid = "e03439c1-009a-490d-9a94-1fbb98472311" },
+  { n = 7, title = "Merci West", mbid = "c4bdbec8-7027-4502-985d-6b3a5cc398a3" },
+  { n = 8, title = "Fais où on te dit de faire", mbid = "c1608e8a-001a-4d21-ae0d-b398a1f30f61" },
+  { n = 9, title = "Tous ces visages", mbid = "a0d7d51c-6734-4519-a33c-f14a0faeb6e0" },
+  { n = 10, title = "Ça vient, ça meurt", mbid = "049af0bc-47c1-4434-bee0-24546ff7db64" },
+  { n = 11, title = "La Tounga !", mbid = "cce112c3-0ee2-478b-bc9b-142601df56f5" },
+  { n = 12, title = "Réac‐prendre à vivre", mbid = "5e23e8bc-a19c-4832-b529-c817bdad169f" },
+  { n = 13, title = "Tout cela était‐il prévu ?", mbid = "9eca73cd-4b11-4b55-89c5-6b20413353ad" },
+  { n = 14, title = "Princesse Sarah", mbid = "8f2d671c-6a4d-4eca-a625-65a756a2f2b0" },
+  { n = 15, title = "Le Temps efface tout", mbid = "7c3399b2-c0d8-47d8-831b-6ebdef26072d" },
+  { n = 16, title = "Guerre civile", mbid = "0304200f-013f-4f45-adec-9cf8b8a8e8c0" },
+  { n = 17, title = "Europe et haine", mbid = "e73c2881-e681-4eb8-8559-2884757eba33" },
+]
+
+[[release]]
+mbid = "856d6962-ec70-37bf-bba1-912f308211f7"
+title = "Ni dieu ni maître"
+type = "album"
+date = "2000-04-18"
+tracks = [
+  { n = 1, title = "Manque de trop", mbid = "bb8b99c1-fdf3-44dd-8a93-b5b6f606cfe8" },
+  { n = 2, title = "Question d’éthique", mbid = "8bca7549-23a4-4e83-9c4c-e7e963adb2c4" },
+  { n = 3, title = "Fin de siècle", mbid = "64c6ff35-866b-4abc-ba65-dd415a3c554f" },
+  { n = 4, title = "Édouard", mbid = "9dc98c6c-7826-4e1b-8bd7-f9b5d7b1c01a" },
+  { n = 5, title = "Môrice", mbid = "d4f42cd6-02c3-40ab-8419-fedfb1721a69" },
+  { n = 6, title = "Révolutionnaire", mbid = "bfecfdc2-f475-4549-801a-98d9cb5b5098" },
+  { n = 7, title = "Maréchal", mbid = "5d6fe60a-4271-42d8-8adb-d8c27a74b5ec" },
+  { n = 8, title = "Dieu est conservateur, le Diable est libéral", mbid = "9b0f0486-7254-4866-b629-94a499cdc7a7" },
+  { n = 9, title = "Chaque homme", mbid = "6bfb41c2-e248-4b70-90fe-f828e39b7cc8" },
+  { n = 10, title = "Drôles de gens", mbid = "3a6dadcf-5abb-47eb-918a-cc44abaf6809" },
+  { n = 11, title = "Chair & honneur", mbid = "edf78013-0d15-414b-aea5-a025a60afbde" },
+  { n = 12, title = "Pensées", mbid = "48403334-e4f0-4501-b050-5c22e2785a06" },
+]
+
+[[release]]
+mbid = "338a4399-b159-4854-8620-ec4ce0d1c13e"
+title = "Qu’est‐ce qu’on attend pour être antisocial ? (bootleg remix by Loo & Placido)"
+type = "single"
+date = "2007-11-26"
+spotify = "5lj1XbG3998bNCYtg7MtXv"
+tracks = [
+  { n = 1, title = "Qu’est‐ce qu’on attend pour être antisocial ? (bootleg remix by Loo & Placido)", mbid = "ad59d553-2285-4a33-9879-54ada24e26a9" },
+]
+
+[[release]]
+mbid = "4add322f-d3d3-3a67-b88a-f9b2fbc6322a"
+title = "13 à table"
+type = "album"
+date = "2008-09"
+tracks = [
+  { n = 1, title = "Toujours parmi nous", mbid = "abafa2ab-01b8-4ab0-ba2c-0d42ee481417" },
+  { n = 2, title = "Épistémophilique", mbid = "5db65fd7-3c0e-41ff-a9c5-881661ddfa09" },
+  { n = 3, title = "Promesse osée", mbid = "4766a02c-d44b-4209-a37d-10b7203d6c17" },
+  { n = 4, title = "Tout est à tuer", mbid = "7b8f7ff9-cf22-48ca-9d0c-931c4631162b" },
+  { n = 5, title = "Venez", mbid = "6696e123-fa14-410e-886d-62668dc5d651" },
+  { n = 6, title = "Psaume", mbid = "cbb8dd65-feed-4e3a-9dfc-d5f6665306bc" },
+  { n = 7, title = "Vae victis", mbid = "a03cc84d-4702-476c-9d52-c32e3e57e275" },
+  { n = 8, title = "Surveille ton look", mbid = "70953971-f9c8-4279-9528-ca1891ced3b7" },
+  { n = 9, title = "Black blanc beur", mbid = "4e3ff946-8223-4ea1-8ff7-0f66ff0181f9" },
+  { n = 10, title = "La Morsure", mbid = "d93917c2-8edc-419c-b2c0-4ed036450844" },
+  { n = 11, title = "Que serais-je sans moi ?", mbid = "00e37c67-705e-43d9-94a8-7ec7e0205ac9" },
+  { n = 12, title = "Là où je vis", mbid = "cd7bc257-22fc-4c0e-9789-b30141831fca" },
+  { n = 13, title = "Des mots", mbid = "cd866894-1da5-447c-bf0b-18b421b8381c" },
+  { n = 14, title = "Après les hymnes", mbid = "ef3e4d94-1ac7-4e33-90f0-a919f05f98c5" },
+  { n = 15, title = "En apparence", mbid = "347e9e81-4952-403a-9678-81946f426683" },
+]
+
+[[release]]
+mbid = "3777e0ad-92b3-4d55-a49e-490cc6b230cf"
+title = "Dans le même sang"
+type = "album"
+date = "2018-03-30"
+tracks = [
+  { n = 1, title = "Ni Dieu ni maître", mbid = "0c844285-ea9a-487a-bdb3-6115eec2e38c" },
+  { n = 2, title = "Démocrassie", mbid = "142fa339-30f1-4ae9-8b80-6747e39f236d" },
+  { n = 3, title = "Fils de pute, tête de liste", mbid = "fef1bd17-d252-4ca0-9af5-5c38d70fac71" },
+  { n = 4, title = "Déjà servi", mbid = "c1e53db2-6f28-440b-82d6-82561ff285c6" },
+  { n = 5, title = "Le gouvernement comme il respire", mbid = "d890b069-0127-43b5-a4d8-1cfce8f48bdc" },
+  { n = 6, title = "J'm'en fous pas mal", mbid = "47437a16-4022-4d0a-8c85-b714f0a34133" },
+  { n = 7, title = "L'exterminateur", mbid = "a9b6635d-7307-4c88-920b-a79a3ea846e4" },
+  { n = 8, title = "Christique", mbid = "4a531fdf-d8bc-449c-ba42-d928039e2411" },
+  { n = 9, title = "Dans le même sang", mbid = "f6390178-8057-46df-92c3-558a0347df6f" },
+  { n = 10, title = "Caliente", mbid = "784134d0-2e6e-45a6-9b75-fc12d5231e5d" },
+  { n = 11, title = "Demande à ton père, demande à ta mère", mbid = "b5ed1d42-514e-4aaf-84c2-3fc7a9296d15" },
+  { n = 12, title = "F-Haine", mbid = "4705007c-6b74-4aa6-a1f6-8fafedc24b5f" },
+  { n = 13, title = "Où sont passés les anges", mbid = "1d52fdb4-d8a8-4397-b514-7629f96a95aa" },
+]
+
+[[release]]
+mbid = "95db14b2-6084-45d0-87d6-372b12f9704f"
+title = "Fils de lutte"
+type = "album"
+date = "2019-09-27"
+spotify = "0jPSb0B7hGsCSrYTpgWe76"
+tracks = [
+  { n = 1, title = "Portez vos croix", mbid = "e166f4a6-43de-46aa-bd27-6a28b05e31fc" },
+  { n = 2, title = "Les murs finiront par tomber", mbid = "c194a00d-d604-4ba4-8538-184527627573" },
+  { n = 3, title = "Amer Saheb (Massoud l’Afghan)", mbid = "6dc81ae3-3cbb-4557-9053-8a3738e32e4d" },
+  { n = 4, title = "J’ai cessé de compter", mbid = "71da65b2-cfba-46d7-8b2e-5eb659e9784e" },
+  { n = 5, title = "Miss univers", mbid = "bad16c08-c9dd-4063-8777-3044cc74e418" },
+  { n = 6, title = "Tendances", mbid = "65f6adcc-7512-4fd8-98d2-6f0fbe91f9e6" },
+  { n = 7, title = "Le soleil brille pour tous", mbid = "06ae5676-3425-4a27-9a96-30e439cfd670" },
+  { n = 8, title = "Y’a pas le feu, mais faut brûler", mbid = "417d9863-45ac-4f18-8ead-947c9c76b2a0" },
+  { n = 9, title = "On va prendre cher", mbid = "5c610732-6748-463b-be3a-f6a32f398920" },
+  { n = 10, title = "C’n’est pas de ma faute", mbid = "e3edcff3-9f5f-4d23-a8a0-ff6784b730ce" },
+  { n = 11, title = "Ce n’est pas la Corée du Nord", mbid = "6c438b22-2bfc-465e-b8bf-0f2790455c57" },
+  { n = 12, title = "Delenda", mbid = "c09948f6-88d4-473d-804e-da522a5df649" },
+]
+
+[[release]]
+mbid = "7267d8da-08db-46b4-b1b2-77393e7f5e98"
+title = "RE-CI-DIV - Session I (L’Élite)"
+type = "album"
+date = "2020-12-11"
+spotify = "3lhjZgk4AyUyrLQDbN7mRI"
+tracks = [
+  { n = 1, title = "Préfabriqués", mbid = "027c0b5f-f60a-4a0f-ad8f-6dcb962b831a" },
+  { n = 2, title = "Palace", mbid = "e840fc84-1b0f-47f3-bf7f-fbcf17a02280" },
+  { n = 3, title = "Le Matteur", mbid = "b36a8060-a949-4d99-b855-9694c3f5cb93" },
+  { n = 4, title = "Bosser huit heures", mbid = "62434bed-7ca4-41c0-aab1-3aaa1e41600b" },
+  { n = 5, title = "Comme un damné", mbid = "27c7704a-7d9c-44c0-9a6f-a1e21e6b460f" },
+  { n = 6, title = "Dialogue de sourds", mbid = "0bf7ebef-46ff-4b51-b39c-ce36338da411" },
+  { n = 7, title = "L’Élite", mbid = "c046c475-2c0f-4e80-a701-9cfbc963356f" },
+  { n = 8, title = "Police‐milice", mbid = "21173ac8-3e2a-49a2-9099-b206e20c87d3" },
+  { n = 9, title = "H & D", mbid = "adbe491e-06a9-4d72-bd99-3613778e9708" },
+  { n = 10, title = "Ride On", mbid = "d5d9579c-b542-4aaa-8bef-7fa3d0a8ea08" },
+  { n = 11, title = "Toujours pas une tune", mbid = "167dc834-1613-48f2-94e4-d1ab76c154c4" },
+]
+
+[[release]]
+mbid = "17a8965d-08c0-46c7-ad33-1b437f43d984"
+title = "RE-CI-DIV - Session II (Répression)"
+type = "album"
+date = "2020-12-11"
+spotify = "18LFvzWPaiYvWV2iLHCmLP"
+tracks = [
+  { n = 1, title = "Antisocial", mbid = "04febe83-a0e9-4a4c-b6c1-38c8a378fe94" },
+  { n = 2, title = "Monsieur comédie", mbid = "782adb10-30f7-423d-a006-ddf11592c94f" },
+  { n = 3, title = "Instinct de mort", mbid = "e0ea1819-8c9b-42cc-89c0-0cfd3d5d1204" },
+  { n = 4, title = "Au nom de la race", mbid = "2c3b9750-9661-45d8-9ca4-ec7ac850f0cf" },
+  { n = 5, title = "Passe", mbid = "9dee7d93-fe03-43c1-9c2d-dafe5c765a59" },
+  { n = 6, title = "Fatalité", mbid = "c7c641d9-a3e4-4738-b3d4-8b8aed28dc16" },
+  { n = 7, title = "Saumur", mbid = "c10af9a1-af77-4a43-9cc2-1a0591fe3032" },
+  { n = 8, title = "Le Mitard", mbid = "97af3b7a-5407-4a52-a70d-5d922a8ad74c" },
+  { n = 9, title = "Sors tes griffes", mbid = "0d589332-489a-4fc6-9978-a6b1b69ffa45" },
+  { n = 10, title = "Les sectes", mbid = "41adcca9-8b66-4508-ba19-5e602cd74c9a" },
+]
+
+[[release]]
+mbid = "b01b786f-1815-4d46-a9fc-b15ba53d32a0"
+title = "RE-CI-DIV - Session III (Marche ou crève)"
+type = "album"
+date = "2020-12-11"
+spotify = "0lYQnl0ZKPnGCnQrotp03c"
+tracks = [
+  { n = 1, title = "La Grande Illusion", mbid = "54534a7e-6272-4920-acb7-f15ecff4c45f" },
+  { n = 2, title = "Le Sauvage", mbid = "ce12415b-c551-4ba3-b92c-c19e787e3e85" },
+  { n = 3, title = "Répression", mbid = "c808344f-c5bc-4584-9972-aa6f25884fc9" },
+  { n = 4, title = "La Junte", mbid = "222fc972-c94e-40a9-9d37-04e969898fab" },
+  { n = 5, title = "Misère", mbid = "b25eab8c-8ce8-4768-a43d-5d0e9a5ac4c8" },
+  { n = 6, title = "Les Brutes", mbid = "0ec44e4e-7cb2-4e9d-9b7d-72a75cf010a0" },
+  { n = 7, title = "Certitude… Solitude…", mbid = "18b1ac60-3003-4fc7-9fe5-469100a6b0b1" },
+  { n = 8, title = "Marche ou crève", mbid = "589bc853-24e5-4934-883c-c56daff54731" },
+  { n = 9, title = "Les Templiers", mbid = "871015fa-bff7-452b-9579-deedfb3fa396" },
+  { n = 10, title = "Ton dernier acte", mbid = "9caab876-a1f3-453e-b78e-6dd759c37013" },
+]
+
+[[release]]
+mbid = "8f591cd1-5979-4f2f-8780-2f6f093e83dc"
+title = "Propaganda"
+type = "album"
+date = "2022-09-30"
+tracks = [
+  { n = 1, title = "Cette prière sur tes lèvres et ce sang sur tes mains", mbid = "81b3ab06-fe46-4b6e-b3c9-802d50fa052a" },
+  { n = 2, title = "Tout ce qui nous sépare", mbid = "b4bc4502-e670-4031-a853-ea27c969f3db" },
+  { n = 3, title = "La première pierre", mbid = "054d60ad-7feb-49e9-bb42-c6e07a061c19" },
+  { n = 4, title = "Salaud d'pauvre ?", mbid = "59e7c94f-efdd-41f4-b2f8-f07004a2ca7f" },
+  { n = 5, title = "Les vagins impatients", mbid = "f56a63fc-e97e-436f-8781-5e45c8187a70" },
+  { n = 6, title = "Dimanche soir au bord du gouffre", mbid = "09bc767e-5d38-4527-a2bb-f19d29341eb6" },
+  { n = 7, title = "Le jour se lèvera", mbid = "68d2a146-235b-442d-9ae2-7df44d107c97" },
+  { n = 8, title = "Petite elle", mbid = "266a758e-fdbf-49b6-b51b-941af9339188" },
+  { n = 9, title = "Ce que tu donnes", mbid = "1c447330-3c80-4f57-81f2-99f42867a85b" },
+  { n = 10, title = "Le conteur", mbid = "f4880399-8120-478c-b305-97da5e4bbf04" },
+  { n = 11, title = "L'Europe des 27", mbid = "9bd60cdb-5d09-4ca1-b659-2995cd30ee5a" },
+  { n = 12, title = "Ma vie", mbid = "e0db2db8-a426-460a-beb8-4db04d3e1291" },
+]

@@ -1,0 +1,677 @@
+format = 1
+
+[[release]]
+mbid = "ef984c4a-63cf-4995-8093-b7b5b189010c"
+title = "Fall Out Boy"
+type = "ep"
+date = "2001"
+tracks = [
+  { n = 1, title = "Growing Up", mbid = "5c036707-f333-4486-bb86-8661a08e0764" },
+  { n = 2, title = "Switchblades And Infidelity", mbid = "955ca8e7-d99c-410f-bb81-50879e8db639" },
+  { n = 3, title = "A Nice Myth", mbid = "9a6a6e1e-b46f-4921-957d-c961e6d79979" },
+]
+
+[[release]]
+mbid = "366fcd8d-0ad5-3d69-99b7-e6e9e76a0d8a"
+title = "Split EP"
+type = "ep"
+date = "2002-05-28"
+tracks = [
+  { n = 1, title = "Growing Up", mbid = "53915a5c-60f3-4784-b4fa-d80f0b832349" },
+  { n = 2, title = "Switchblades and Infidelity", mbid = "5fe4346c-4da5-4667-b320-dad04a105b3e" },
+  { n = 3, title = "Moving Pictures", mbid = "1f8da1b0-409f-4bbf-9b6d-f279ed2adde3" },
+  { n = 4, title = "Formula for Love", mbid = "0dd11c91-85de-4093-abd8-885dff2c1cfc" },
+  { n = 5, title = "You Charlatan", mbid = "bd9be4ad-7e2f-4310-ae49-e1fe42da212e" },
+  { n = 6, title = "Someday", mbid = "90976ecb-3882-4dfe-b442-e543705178b3" },
+]
+
+[[release]]
+mbid = "e24cc94a-5c9c-32c7-b658-abecae10318d"
+title = "Evening Out With Your Girlfriend"
+type = "ep"
+date = "2003-03-25"
+spotify = "5rprNirXEsfBC4HAjShtJI"
+tracks = [
+  { n = 1, title = "Honorable Mention", mbid = "3011b891-d3e4-4165-8711-1c16e8111c55" },
+  { n = 2, title = "Calm Before the Storm", mbid = "ad79f1b2-62b8-4762-a9cf-677020c6996a" },
+  { n = 3, title = "Switchblades and Infidelity", mbid = "7a3dc910-0a7a-42ac-99f0-9e5491e4e440" },
+  { n = 4, title = "Pretty in Punk", mbid = "8f131545-5629-4c32-b5e4-0ea534e72bd5" },
+  { n = 5, title = "Growing Up", mbid = "5c036707-f333-4486-bb86-8661a08e0764" },
+  { n = 6, title = "The World’s Not Waiting (for Five Tired Boys in a Broken Down Van)", mbid = "78a7e415-44f1-47e1-bf37-3a9e1ec8eb5c" },
+  { n = 7, title = "Short, Fast, and Loud", mbid = "d33a6ecd-9c5f-45b0-bc93-35e28306c05e" },
+  { n = 8, title = "Moving Pictures", mbid = "b3b48530-24c6-4d71-82c2-1615f62e87df" },
+  { n = 9, title = "Parker Lewis Can’t Lose (but I’m Gunna Give It My Best Shot)", mbid = "b4004aea-cd07-467c-8cff-ad25adc54654" },
+]
+
+[[release]]
+mbid = "35c38964-b632-33d2-a30d-59fea09c989d"
+title = "Take This to Your Grave"
+type = "album"
+date = "2003-05-06"
+spotify = "7l4nnHG7upOnUM4WvAjToY"
+tracks = [
+  { n = 1, title = "“Tell That Mick He Just Made My List of Things to Do Today”", mbid = "80678c15-a004-44f4-96fb-0c801d435a9f" },
+  { n = 2, title = "Dead on Arrival", mbid = "2f313157-05b2-4522-b122-fb46dc99310a" },
+  { n = 3, title = "Grand Theft Autumn/Where Is Your Boy", mbid = "8795cabb-505a-4070-b682-7d025d5e000a" },
+  { n = 4, title = "Saturday", mbid = "9d5ce845-1da9-47d1-ab8e-a5dcfad4677d" },
+  { n = 5, title = "Homesick at Space Camp", mbid = "22965110-85a8-4c0f-b5b0-944fc2e144e1" },
+  { n = 6, title = "Sending Postcards From a Plane Crash (Wish You Were Here)", mbid = "98d42da2-36a2-4190-ac79-97d22de5ce2a" },
+  { n = 7, title = "Chicago Is So Two Years Ago", mbid = "feecaf30-f735-48ff-b762-206f59f52333" },
+  { n = 8, title = "The Pros and Cons of Breathing", mbid = "e4b0cfd1-9612-4c47-9291-4df24cc04804" },
+  { n = 9, title = "Grenade Jumper", mbid = "969b858a-80e5-44ae-bf70-919ed19e22b3" },
+  { n = 10, title = "Calm Before the Storm", mbid = "75446547-c120-48ab-9311-676cd2729ad1" },
+  { n = 11, title = "Reinventing the Wheel to Run Myself Over", mbid = "9068c20e-a031-452e-a70a-fd5c39ff1e64" },
+  { n = 12, title = "The Patron Saint of Liars and Fakes", mbid = "b3976f3b-0f27-47ad-bd86-c72959c22c80" },
+]
+
+[[release]]
+mbid = "fcf2c21c-b1e4-382f-b223-719bbcff4a09"
+title = "My Heart Will Always Be the B‐Side to My Tongue"
+type = "ep"
+date = "2004-05-18"
+spotify = "2CrBpjJ4xQUAPSwns8Wi7H"
+tracks = [
+  { n = 1, title = "my heart is the worst kind of weapon", mbid = "2a1002f8-20d1-4dbe-bed2-68a6b74577ff" },
+  { n = 2, title = "\"it's not a side effect of the cocaine, i am thinking it must be love\"", mbid = "a1bd9216-107b-4b09-8139-43aa1f717385" },
+  { n = 3, title = "nobody puts baby in the corner", mbid = "a5d876a2-ba3d-4d4d-9fb3-62026125b559" },
+  { n = 4, title = "love will tear us apart (joy division)", mbid = "ebaf83c2-5c39-4f61-90df-a2db284e4a26" },
+  { n = 5, title = "grand theft autumn / where is your boy (acoustic)", mbid = "3dbd2f71-facf-4528-b164-3cca00f1f828" },
+]
+
+[[release]]
+mbid = "dc35ac33-e8d6-3f58-9d33-0955e2bf9dd6"
+title = "My Awesome Compilation / Fall Out Boy"
+type = "single"
+date = "2005"
+tracks = [
+  { n = 1, title = "As Always", mbid = "967a6bd8-f2b2-4654-b212-62bb3028fb80" },
+  { n = 2, title = "Grand Theft Autumn/Where Is Your Boy", mbid = "8795cabb-505a-4070-b682-7d025d5e000a" },
+]
+
+[[release]]
+mbid = "e848562f-a802-355c-a52c-90ba6aaa91d1"
+title = "From Under the Cork Tree"
+type = "album"
+date = "2005-05-03"
+spotify = "5nkUSlIhtoJZMOUlB0sNCp"
+tracks = [
+  { n = 1, title = "Our Lawyer Made Us Change the Name of This Song So We Wouldn’t Get Sued", mbid = "bc33ca0d-8a71-4bbc-82e5-37ae7ae93188" },
+  { n = 2, title = "Of All the Gin Joints in All the World", mbid = "7e89d271-5e3e-49be-ac86-1714be06fed4" },
+  { n = 3, title = "Dance, Dance", mbid = "786e1009-2663-49e0-873d-f0cf06f51a25" },
+  { n = 4, title = "Sugar, We’re Goin Down", mbid = "51e56798-1613-48ed-a156-0a4f38bfae8c" },
+  { n = 5, title = "Nobody Puts Baby in the Corner", mbid = "ec9192fa-3b45-4b50-b610-3a7f22b6bb1b" },
+  { n = 6, title = "I’ve Got a Dark Alley and a Bad Idea That Says You Should Shut Your Mouth (Summer Song)", mbid = "9b66012f-efa7-470a-a08f-22e24c537164" },
+  { n = 7, title = "7 Minutes in Heaven (Atavan Halen)", mbid = "9d0b1979-14a0-4cd0-b63f-004821217f06" },
+  { n = 8, title = "Sophomore Slump or Comeback of the Year", mbid = "d09f2c66-ab21-4a02-be66-6b2350d60cb8" },
+  { n = 9, title = "Champagne for My Real Friends, Real Pain for My Sham Friends", mbid = "f2fcc5f2-6740-495b-82bd-5c2e7392788d" },
+  { n = 10, title = "I Slept With Someone in Fall Out Boy and All I Got Was This Stupid Song Written About Me", mbid = "e2631e49-7fd8-4531-8bdd-e3787148443c" },
+  { n = 11, title = "A Little Less Sixteen Candles, a Little More “Touch Me”", mbid = "cb1bc23b-2904-42dd-aee6-6d12417e3cdc" },
+  { n = 12, title = "Get Busy Living or Get Busy Dying (Do Your Part to Save the Scene and Stop Going to Shows)", mbid = "e1dbec75-cbc6-4f0b-b735-7e1ca31b2866" },
+  { n = 13, title = "XO", mbid = "9f78db11-6c80-4311-ba95-c278625e836e" },
+]
+
+[[release]]
+mbid = "aa45aae3-9b88-366a-a2f1-39c1bb73b7a1"
+title = "Sugar, We’re Goin Down"
+type = "single"
+date = "2006-02-06"
+spotify = "6lsNOJ3Cjy5lfZK6udbTiu"
+tracks = [
+  { n = 1, title = "Sugar, We’re Goin Down", mbid = "6592dd04-bd8e-4647-b5c3-83c7208b403f" },
+  { n = 2, title = "Nobody Puts Baby in the Corner (acoustic version)", mbid = "a5d876a2-ba3d-4d4d-9fb3-62026125b559" },
+]
+
+[[release]]
+mbid = "04e2beca-342d-3160-bb9f-c6cb2ae6ff19"
+title = "Dance, Dance"
+type = "single"
+date = "2006-04-17"
+tracks = [
+  { n = 1, title = "Dance, Dance", mbid = "786e1009-2663-49e0-873d-f0cf06f51a25" },
+  { n = 2, title = "It's Not a Side Effect of the Cocaine, I Think It Must Be Love", mbid = "a1bd9216-107b-4b09-8139-43aa1f717385" },
+]
+
+[[release]]
+mbid = "41c1fc1a-b479-37e6-a3e6-42a2f54a4fe4"
+title = "A Little Less Sixteen Candles, a Little More “Touch Me”"
+type = "single"
+date = "2006-07-03"
+tracks = [
+  { n = 1, title = "A Little Less Sixteen Candles, a Little More “Touch Me”", mbid = "cb1bc23b-2904-42dd-aee6-6d12417e3cdc" },
+  { n = 2, title = "So Sick (BBC Radio 1 Live Lounge)", mbid = "40be5785-4d7e-40f5-9798-0995df0f769f" },
+]
+
+[[release]]
+mbid = "19b0a283-6047-3e3b-a31f-4ad8032da936"
+title = "This Ain’t a Scene, It’s an Arms Race"
+type = "single"
+date = "2006-11"
+spotify = "4JpJyf63iiOkQoKMt4xFh0"
+tracks = [
+  { n = 1, title = "This Ain’t a Scene, It’s an Arms Race", mbid = "08239d61-762e-44ac-8f68-aed6760c3caf" },
+  { n = 2, title = "The Carpal Tunnel of Love", mbid = "b365847f-a151-40a0-bf0b-2493e1d30e0b" },
+  { n = 3, title = "G.I.N.A.S.F.S.", mbid = "bd50cd6b-d99b-45b4-85ed-7b420abe4709" },
+]
+
+[[release]]
+mbid = "719ebe7d-0b35-467f-bb12-615238f44ac2"
+title = "I'm Like A Lawyer... (Me & You)"
+type = "single"
+date = "2007"
+tracks = [
+  { n = 1, title = "I'm Like a Lawyer With the Way I'm Always Trying to Get You Off (Me + You)", mbid = "2c761688-4736-407b-9113-687f9c6d81b0" },
+  { n = 2, title = "This Ain't a Scene, It's an Arms Race (live From Hammersmith Palais)", mbid = "3dd51cfd-bf00-42f9-b835-badebd7aa470" },
+]
+
+[[release]]
+mbid = "4ccabcf2-1b07-467d-ac4f-31c20f3df068"
+title = "Thnks Fr Th Mmrs Remix EP"
+type = "ep"
+date = "2007-01-01"
+spotify = "0y9B7AohMcwUhbXl0LrOK0"
+tracks = [
+  { n = 1, title = "Thnks fr th Mmrs (The Lindbergh Palace radio edit)", mbid = "c0cea6c0-fb36-49f5-9b29-6847d9027852" },
+  { n = 2, title = "Thnks fr th Mmrs (Lenny B radio edit)", mbid = "b72ff088-36ad-4e7a-9db0-fc3047848036" },
+  { n = 3, title = "Thnks fr th Mmrs (Lenny B short term memory)", mbid = "7119ebaa-a273-4daf-a59f-47643a3bc9d3" },
+  { n = 4, title = "Thnks fr th Mmrs (The Lindbergh Palace remix)", mbid = "44e402fa-8dbc-460a-8c06-cb5a5305288d" },
+  { n = 5, title = "Thnks fr th Mmrs (Lenny B Club remix)", mbid = "4a36d2fd-7bba-4064-9182-3bf594f55dc8" },
+  { n = 6, title = "Thnks fr th Mmrs (Lenny B long term memory)", mbid = "4d329cdb-f50d-4dd0-b240-69d4dd4760fa" },
+]
+
+[[release]]
+mbid = "d8994512-160a-32c1-af0d-d5932f0f59df"
+title = "Infinity on High"
+type = "album"
+date = "2007-02-05"
+spotify = "0hHopYqXhuvYSHtVyrcb1g"
+tracks = [
+  { n = 1, title = "Thriller", mbid = "9fce600b-11f1-4f5d-ba97-e93f285305c7" },
+  { n = 2, title = "“The Take Over, the Breaks Over”", mbid = "97219ded-43e6-4fce-b934-ea88eca5d7cd" },
+  { n = 3, title = "This Ain’t a Scene, It’s an Arms Race", mbid = "08239d61-762e-44ac-8f68-aed6760c3caf" },
+  { n = 4, title = "I’m Like a Lawyer With the Way I’m Always Trying to Get You Off (Me + You)", mbid = "2c761688-4736-407b-9113-687f9c6d81b0" },
+  { n = 5, title = "Hum Hallelujah", mbid = "d87bfaae-99ba-42f5-8b77-7856e0e54148" },
+  { n = 6, title = "Golden", mbid = "4a754ec2-0d2e-4675-8369-e62b0589a3af" },
+  { n = 7, title = "Thnks fr th Mmrs", mbid = "ada26bf1-1a82-4815-9c32-cd7e0efee913" },
+  { n = 8, title = "Don’t You Know Who I Think I Am?", mbid = "a8fb43b2-b936-4ee3-a9d1-e7355b5ce951" },
+  { n = 9, title = "The (After) Life of the Party", mbid = "30e149f0-fcc9-4202-9c2d-3b424de88c8a" },
+  { n = 10, title = "The Carpal Tunnel of Love", mbid = "b365847f-a151-40a0-bf0b-2493e1d30e0b" },
+  { n = 11, title = "Bang the Doldrums", mbid = "76ba666f-40ff-47d8-970f-6b3f2b63a271" },
+  { n = 12, title = "Fame < Infamy", mbid = "7f41ed4a-889a-45ae-8101-265e01e7ac3a" },
+  { n = 13, title = "You’re Crashing, but You’re No Wave", mbid = "8d86b310-0541-4983-aabd-b5a74bd6cdee" },
+  { n = 14, title = "I’ve Got All This Ringing in My Ears and None on My Fingers", mbid = "03a77d5e-847a-4e1f-9ed6-0bc3b0edb08c" },
+  { n = 15, title = "G.I.N.A.S.F.S.", mbid = "bd50cd6b-d99b-45b4-85ed-7b420abe4709" },
+  { n = 16, title = "It’s Hard to Say “I Do”, When I Don’t", mbid = "14da1695-0c16-4698-8be5-a0ad1f9391c2" },
+  { n = 17, title = "Dance, Dance (live)", mbid = "9c40e0cb-18a3-4ae8-8679-579e594d9c41" },
+  { n = 18, title = "Golden (live)", mbid = "3c6406dc-e961-4a4b-9d42-d7b663ccd8d6" },
+  { n = 19, title = "This Ain’t a Scene, It’s an Arms Race (live)", mbid = "3dd51cfd-bf00-42f9-b835-badebd7aa470" },
+  { n = 20, title = "Our Lawyer Made Us Change the Name of This Song So We Wouldn’t Get Sued (live)", mbid = "4d359147-73a8-4f39-92d4-4ec6cacc3b00" },
+  { n = 21, title = "Thriller (live)", mbid = "905e92d7-8f52-49bd-9a17-faa180b46025" },
+]
+
+[[release]]
+mbid = "dc4597d7-4e55-393a-a89a-a3d06530cc22"
+title = "Thnks fr th Mmrs"
+type = "single"
+date = "2007-03-27"
+spotify = "1j7DnEPYMRFink8Wgu2T6C"
+tracks = [
+  { n = 1, title = "Thnks fr th Mmrs", mbid = "ada26bf1-1a82-4815-9c32-cd7e0efee913" },
+  { n = 2, title = "This Ain't a Scene, Its an Arms Race (Kanye West remix)", mbid = "256f7c18-adcb-4045-889f-00c510539ae8" },
+  { n = 3, title = "Dance, Dance (live From Hammersmith Palais)", mbid = "9c40e0cb-18a3-4ae8-8679-579e594d9c41" },
+]
+
+[[release]]
+mbid = "46a35282-8b6b-4b27-b861-7f2090b22e5e"
+title = "“The Take Over, the Breaks Over”"
+type = "single"
+date = "2007-10-01"
+spotify = "1U9TZ5Li97mNkJgJqzY3Xw"
+tracks = [
+  { n = 1, title = "“The Take Over, the Breaks Over”", mbid = "97219ded-43e6-4fce-b934-ea88eca5d7cd" },
+  { n = 2, title = "Thriller (live From AOL Music Sessions)", mbid = "3b1f5460-410f-4242-a9e6-abdedcccd194" },
+]
+
+[[release]]
+mbid = "c03545ff-a418-4878-8ab2-ef3873ad8c43"
+title = "America's Suitehearts"
+type = "single"
+date = "2008-01-01"
+spotify = "1GZKj7UdAfjMLsbGEOxjWr"
+tracks = [
+  { n = 1, title = "America's Suitehearts", mbid = "6a5e0dae-2064-42c3-989f-049bd5b0248e" },
+  { n = 2, title = "I Don't Care (acoustic version)", mbid = "7ef2c542-da20-4055-8e72-1e574b525286" },
+]
+
+[[release]]
+mbid = "a39ef415-6e05-48a1-a23a-a51d80c89a1e"
+title = "Beat It"
+type = "single"
+date = "2008-01-01"
+spotify = "00OTy9XKOJswXZWNmsVBCH"
+tracks = [
+  { n = 1, title = "Beat It", mbid = "8c3924bc-ade2-4cad-b09f-68caf2c4faa0" },
+]
+
+[[release]]
+mbid = "9163c442-3c5e-3f7c-ace2-ddeb32342f80"
+title = "I Don’t Care"
+type = "single"
+date = "2008-09-03"
+spotify = "7IpvIcPhRl89BpAbrVuOk1"
+tracks = [
+  { n = 1, title = "I Don't Care", mbid = "3e249a9b-8144-4d79-9799-b76765b98625" },
+]
+
+[[release]]
+mbid = "42277363-ebc0-34a8-8233-5e6ad9b8f01f"
+title = "Folie à Deux"
+type = "album"
+date = "2008-12-10"
+spotify = "6KOWjVP0mh5rOqmzm4tkPD"
+tracks = [
+  { n = 1, title = "Disloyal Order of Water Buffaloes", mbid = "546b75e9-850d-426b-8d82-4bd87f0f67f5" },
+  { n = 2, title = "I Don’t Care", mbid = "3e249a9b-8144-4d79-9799-b76765b98625" },
+  { n = 3, title = "She’s My Winona", mbid = "c66216b1-53e9-47a3-b08d-0d10f032b0d4" },
+  { n = 4, title = "America’s Suitehearts", mbid = "6a5e0dae-2064-42c3-989f-049bd5b0248e" },
+  { n = 5, title = "Headfirst Slide Into Cooperstown on a Bad Bet", mbid = "b3f6a568-c4fc-4325-ae4d-13ee9664a635" },
+  { n = 6, title = "The (Shipped) Gold Standard", mbid = "7ed6b690-dd2b-4fcb-a6a8-d5908ec6038d" },
+  { n = 7, title = "(Coffee’s for Closers)", mbid = "180e5337-fc37-4694-8ffa-982c9f5a5b18" },
+  { n = 8, title = "What a Catch, Donnie", mbid = "d09a604a-6cc8-4654-bc07-4fce2ad64463" },
+  { n = 9, title = "27", mbid = "6635b26f-2cde-4f32-b17e-75bba735d4de" },
+  { n = 10, title = "Tiffany Blews", mbid = "5ff57c19-67b7-4975-8ab9-b4a446cb8710" },
+  { n = 11, title = "w.a.m.s.", mbid = "966c0c66-7dab-47b4-96ad-950e5d0496a8" },
+  { n = 12, title = "20 Dollar Nose Bleed", mbid = "b900fe02-8868-407e-b318-aa89283c5234" },
+  { n = 13, title = "West Coast Smoker", mbid = "e58fcc39-7aa5-4cf1-9668-70c7e3e348be" },
+]
+
+[[release]]
+mbid = "a1b23821-cea9-362d-b396-fd574d95c45e"
+title = "America's Suitehearts: Remixed, Retouched, Rehabbed and Retoxed"
+type = "ep"
+date = "2009-04-27"
+tracks = [
+  { n = 1, title = "America's Suitehearts (Mark Hoppus remix)", mbid = "56d7fc90-a6b5-48f6-89df-cb0cd5741a87" },
+  { n = 2, title = "America's Suitehearts (acoustic version)", mbid = "eaa340d1-37e9-4540-b9ba-68070ad873d7" },
+  { n = 3, title = "Lullabye", mbid = "9802f7ae-eb5a-49df-ba78-008bc32feca1" },
+]
+
+[[release]]
+mbid = "8165f8b0-cbaa-48ca-8a76-4ba79989fe71"
+title = "Alpha Dog"
+type = "single"
+date = "2009-10-26"
+tracks = [
+  { n = 1, title = "Alpha Dog", mbid = "1ff20eec-cef3-4988-9ef8-dd9038e2bcee" },
+]
+
+[[release]]
+mbid = "64697a9d-e1cc-4038-b5be-c5301505563b"
+title = "Save Rock and Roll"
+type = "album"
+date = "2013-04-12"
+spotify = "06gjziAasFOG25ta53FWm2"
+tracks = [
+  { n = 1, title = "The Phoenix", mbid = "36b02c04-bf13-4d65-ba48-e00dab4a7453" },
+  { n = 2, title = "My Songs Know What You Did in the Dark (Light em Up)", mbid = "8606a66d-cdd8-4dac-ae25-9d574488e050" },
+  { n = 3, title = "Alone Together", mbid = "16052f74-d526-4c06-b696-a968c95e08e1" },
+  { n = 4, title = "Where Did the Party Go", mbid = "ee19ef46-3a2a-4023-8afb-22fc5ac3341c" },
+  { n = 5, title = "Just One Yesterday", mbid = "42d87701-c73a-43a6-ac56-ed08726256a2" },
+  { n = 6, title = "The Mighty Fall", mbid = "1df63641-148a-4037-9f29-17929285a4da" },
+  { n = 7, title = "Miss Missing You", mbid = "11d2c6e4-95ae-4c73-b1fc-7a124facbcdd" },
+  { n = 8, title = "Death Valley", mbid = "f5d65652-23e6-46c7-a4fb-06a60f94f073" },
+  { n = 9, title = "Young Volcanoes", mbid = "ea7c7d2d-ff34-4ec5-9d45-6f0a6e5975b9" },
+  { n = 10, title = "Rat a Tat", mbid = "f917c712-6750-4feb-9467-1781d0e7d1b3" },
+  { n = 11, title = "Save Rock and Roll", mbid = "ac5fd006-18c6-4b61-941d-059f45b767fa" },
+]
+
+[[release]]
+mbid = "128a031a-2413-4271-95e9-f49713d4f022"
+title = "My Songs Know What You Did in the Dark (Light Em Up)"
+type = "single"
+date = "2013-04-16"
+tracks = [
+  { n = 1, title = "My Songs Know What You Did in the Dark (Light Em Up)", mbid = "8606a66d-cdd8-4dac-ae25-9d574488e050" },
+]
+
+[[release]]
+mbid = "b54c8ad3-4fc0-443e-b965-e317057ee4d5"
+title = "The Phoenix"
+type = "single"
+date = "2013-06-16"
+tracks = [
+  { n = 1, title = "The Phoenix", mbid = "36b02c04-bf13-4d65-ba48-e00dab4a7453" },
+]
+
+[[release]]
+mbid = "dce2d70a-8e9b-4bbf-9503-952e74ec1d4c"
+title = "Alone Together"
+type = "single"
+date = "2013-08-06"
+tracks = [
+  { n = 1, title = "Alone Together", mbid = "16052f74-d526-4c06-b696-a968c95e08e1" },
+]
+
+[[release]]
+mbid = "bc25f6a8-5145-4ad3-911e-e7dcc772da02"
+title = "PAX•AM Days"
+type = "ep"
+date = "2013-10-15"
+spotify = "03eAUnVRV8HiocTehgn6fe"
+tracks = [
+  { n = 1, title = "We Were Doomed From the Start (The King Is Dead)", mbid = "851fd7f5-61d2-4498-99a4-f00f707d31d4" },
+  { n = 2, title = "Art of Keeping Up Disappearances", mbid = "82e04c0a-9ef0-43d5-b96f-beeec739e92c" },
+  { n = 3, title = "Hot to the Touch, Cold on the Inside", mbid = "dfed6f9c-b660-44f3-a2fb-836d53f90a90" },
+  { n = 4, title = "Love, Sex, Death", mbid = "a1c89da9-22fe-45b5-a884-7e6fc82fdec8" },
+  { n = 5, title = "Eternal Summer", mbid = "6146056e-a049-4c9f-8bf6-67c841c75efc" },
+  { n = 6, title = "Demigods", mbid = "71ec2b50-d6a6-43b1-8116-02e41dbdfdc1" },
+  { n = 7, title = "American Made", mbid = "208361b8-2178-4e70-a787-dced01e20638" },
+  { n = 8, title = "Caffeine Cold", mbid = "8133b44f-de18-4c46-b1f2-e0009aacfcfc" },
+]
+
+[[release]]
+mbid = "2e238fb6-174b-4a9b-bae1-81b4ddbeb025"
+title = "Young Volcanoes"
+type = "single"
+date = "2013-11-04"
+tracks = [
+  { n = 1, title = "Young Volcanoes", mbid = "ea7c7d2d-ff34-4ec5-9d45-6f0a6e5975b9" },
+]
+
+[[release]]
+mbid = "a542d4a1-6211-4f6a-b2ea-4e70c0296cbc"
+title = "Immortals"
+type = "single"
+date = "2014-10-14"
+spotify = "4wcocwnq44bcDCe1M1dtVG"
+tracks = [
+  { n = 1, title = "Immortals", mbid = "fe68feb5-e3b2-448e-836e-d04f19d7e910" },
+]
+
+[[release]]
+mbid = "984ad29d-c7ef-47b1-90ea-1f1e4eabc337"
+title = "American Beauty/American Psycho"
+type = "single"
+date = "2014-12-15"
+tracks = [
+  { n = 1, title = "American Beauty/American Psycho", mbid = "4e3e7e52-4fbe-459f-b5d3-87238fd56349" },
+]
+
+[[release]]
+mbid = "cfb3b8ca-c583-4cee-a570-52bb8d61c2e2"
+title = "Irresistible"
+type = "single"
+date = "2015-01-12"
+tracks = [
+  { n = 1, title = "Irresistible", mbid = "4ca9ba77-5a62-4fa7-ab76-760f62373c3c" },
+]
+
+[[release]]
+mbid = "32583a8d-bc9d-4408-a144-0958110e00e5"
+title = "American Beauty/American Psycho"
+type = "album"
+date = "2015-01-16"
+spotify = "022DrG7Wp2PSCwzuD0bSzT"
+tracks = [
+  { n = 1, title = "Irresistible", mbid = "4ca9ba77-5a62-4fa7-ab76-760f62373c3c" },
+  { n = 2, title = "American Beauty/American Psycho", mbid = "4e3e7e52-4fbe-459f-b5d3-87238fd56349" },
+  { n = 3, title = "Centuries", mbid = "a210a0dc-1e81-4a62-9d89-f80c43aa0de5" },
+  { n = 4, title = "The Kids Aren’t Alright", mbid = "5b06ce56-eb29-47ad-b079-1ce87f919abc" },
+  { n = 5, title = "Uma Thurman", mbid = "a6ef09c1-dd20-4ce6-b253-16a31f0c6831" },
+  { n = 6, title = "Jet Pack Blues", mbid = "87aaba86-6022-4d1c-85aa-8f122a8f6044" },
+  { n = 7, title = "Novocaine", mbid = "4b8f58b2-00e9-49c0-81dc-b005b138c581" },
+  { n = 8, title = "Fourth of July", mbid = "c32b25c0-5db2-4f71-825c-8505912cf86b" },
+  { n = 9, title = "Favorite Record", mbid = "62cebe3c-aaa6-491a-9db2-fd7859ac8ba9" },
+  { n = 10, title = "Immortals", mbid = "07e7a779-443e-4b0b-b047-b86bd51da4f4" },
+  { n = 11, title = "Twin Skeleton’s (Hotel in NYC)", mbid = "a21d06e7-f6ab-400b-82d1-fa3becb425e9" },
+]
+
+[[release]]
+mbid = "582d40d3-ca4b-4ef1-833e-8fef19e0b59a"
+title = "Uma Thurman"
+type = "single"
+date = "2015-02-15"
+spotify = "2iKmaQUEctOX6aI8oVLslp"
+tracks = [
+  { n = 1, title = "Uma Thurman", mbid = "a6ef09c1-dd20-4ce6-b253-16a31f0c6831" },
+]
+
+[[release]]
+mbid = "5f4e5ace-125e-4aa3-b6f8-76f47a56e4a5"
+title = "Make America Psycho Again"
+type = "album"
+date = "2015-10-15"
+spotify = "6oJ0SrvNRQMBgUAlJfoYa4"
+tracks = [
+  { n = 1, title = "Irresistible", mbid = "4cd95ec4-37b4-44a5-b1fd-19e0ae8fcc4b" },
+  { n = 2, title = "American Beauty/American Psycho", mbid = "afc3dfcd-634a-489c-8976-736fe8919d19" },
+  { n = 3, title = "Centuries", mbid = "11541feb-67cb-420b-a1cc-bf879f508b7f" },
+  { n = 4, title = "The Kids Aren’t Alright", mbid = "295dadfa-da30-4cba-b24f-3793e4c7cfe2" },
+  { n = 5, title = "Uma Thurman", mbid = "423ef6f3-d86a-4027-99b1-724964eb244f" },
+  { n = 6, title = "Jet Pack Blues", mbid = "7b21e6d2-a26a-492e-b337-776fae8e138d" },
+  { n = 7, title = "Novocaine", mbid = "d8bfd649-a635-4308-90fb-0385ece68f42" },
+  { n = 8, title = "Fourth of July", mbid = "aea8c051-2d8f-49c7-a75e-9488416233ea" },
+  { n = 9, title = "Favorite Record", mbid = "b1b59e04-62d7-499f-b85f-58db1aa29219" },
+  { n = 10, title = "Immortals", mbid = "356796a3-64f6-4a7a-bb8a-173e3c0f2a94" },
+  { n = 11, title = "Twin Skeleton’s (Hotel in NYC)", mbid = "66752475-9162-4083-9bf0-20b73371d538" },
+  { n = 12, title = "Uma Thurman (extended version)", mbid = "eb5c4593-f632-4deb-ad5e-0d50b535fb08" },
+  { n = 13, title = "Irresistible", mbid = "253245fc-641f-4276-b1ef-49c5073dadf8" },
+]
+
+[[release]]
+mbid = "f9d3ada2-6885-443b-b416-20728e4408cd"
+title = "Ghostbusters (I'm Not Afraid) (Theme from ''Ghostbusters'')"
+type = "single"
+date = "2016-06-23"
+spotify = "40z2tjC9qh39QUzyiIhAyz"
+tracks = [
+  { n = 1, title = "Ghostbusters (I'M Not Afraid) (Theme from ''Ghostbusters'')", mbid = "9af89a48-dba5-4d59-939e-db6624452505" },
+]
+
+[[release]]
+mbid = "221ebfe7-7f21-4530-a68a-c2a4d4ba6744"
+title = "Young and Menace"
+type = "single"
+date = "2017-04-27"
+spotify = "3k8oWwaXZ0b6lOVqemu2r7"
+tracks = [
+  { n = 1, title = "Young and Menace", mbid = "163b0b78-6013-4fd9-95cf-3d55bad89058" },
+]
+
+[[release]]
+mbid = "149bf795-db99-4214-918f-a1e584eab377"
+title = "Champion"
+type = "single"
+date = "2017-06-22"
+tracks = [
+  { n = 1, title = "Champion", mbid = "fd77a467-1d39-4514-8bde-1dd1670fc0e0" },
+]
+
+[[release]]
+mbid = "ce4c6bd1-d88b-4e0c-aec6-e91de197bcf8"
+title = "The Last of the Real Ones"
+type = "single"
+date = "2017-09-14"
+spotify = "7MTEOCo4QA48Sv7ZphPxwF"
+tracks = [
+  { n = 1, title = "The Last of the Real Ones", mbid = "7cfa3a92-1ce6-45a1-89de-a4f240ca19ee" },
+]
+
+[[release]]
+mbid = "85343961-d128-44f0-b34d-92e2c9a10249"
+title = "M A N I A"
+type = "album"
+date = "2018-01-19"
+spotify = "16xtTZvPH6PXcwSqYqJHHG"
+tracks = [
+  { n = 1, title = "Stay Frosty Royal Milk Tea", mbid = "5e87a560-e5e6-4f82-9184-d0cf90421fa3" },
+  { n = 2, title = "The Last of the Real Ones", mbid = "7cfa3a92-1ce6-45a1-89de-a4f240ca19ee" },
+  { n = 3, title = "HOLD ME TIGHT OR DON’T", mbid = "f784daf1-d8aa-441b-8bfd-d0903ac21069" },
+  { n = 4, title = "Wilson (Expensive Mistakes)", mbid = "a222875f-d1bd-4f6b-875c-b8e7427fd3a2" },
+  { n = 5, title = "Church", mbid = "3afc3f4c-1b63-4e24-a0ca-c6acdc9a6812" },
+  { n = 6, title = "Heaven’s Gate", mbid = "3a8f532d-9aa0-4b99-881d-399e66c1c2ed" },
+  { n = 7, title = "Champion", mbid = "fd77a467-1d39-4514-8bde-1dd1670fc0e0" },
+  { n = 8, title = "Sunshine Riptide", mbid = "d6ba22b8-aadc-4a92-b58c-b7d3e4c2a9e0" },
+  { n = 9, title = "Young and Menace", mbid = "163b0b78-6013-4fd9-95cf-3d55bad89058" },
+  { n = 10, title = "Bishops Knife Trick", mbid = "3ce9e090-0412-4497-ba46-12c5b8b1f31d" },
+]
+
+[[release]]
+mbid = "c33707b3-be18-4791-b0a1-c42f93cf15c7"
+title = "Spotify Singles"
+type = "single"
+date = "2018-02-21"
+spotify = "7ll3Cf5KaoLl6toqeSlClH"
+tracks = [
+  { n = 1, title = "HOLD ME TIGHT OR DON’T", mbid = "00d22ea2-e32b-49ec-b021-372b068440a4" },
+  { n = 2, title = "I Wanna Dance With Somebody (Who Loves Me)", mbid = "34975dc9-656e-40d8-aa43-81723c04342b" },
+]
+
+[[release]]
+mbid = "9a1b8afd-2987-481c-a93d-b006c365d42d"
+title = "Lake Effect Kid"
+type = "ep"
+date = "2018-08-22"
+spotify = "6yG6X7Oedj9au8nL20wqwR"
+tracks = [
+  { n = 1, title = "Lake Effect Kid", mbid = "f51e4e0b-9cbf-41ed-91ef-29922f5275ca" },
+  { n = 2, title = "City in a Garden", mbid = "ed4956e3-a265-42e6-bcbd-f3a80c315a14" },
+  { n = 3, title = "Super Fade", mbid = "a68ec20e-b331-4835-bba2-beb6401ae3fe" },
+]
+
+[[release]]
+mbid = "a5847337-5afd-42a1-b45a-be47f28c67df"
+title = "I’ve Been Waiting"
+type = "single"
+date = "2019-01-31"
+spotify = "3CjVNnT7REHzkVKcIFMQE4"
+tracks = [
+  { n = 1, title = "I’ve Been Waiting", mbid = "e4b22eb7-58ab-4572-afaa-0b198b4bde9d" },
+]
+
+[[release]]
+mbid = "5b6a8c1f-a68d-40ce-b5e2-61d272e4fe98"
+title = "Dear Future Self (Hands Up)"
+type = "single"
+date = "2019-09-09"
+spotify = "7u4VcQQ0tr36gfYmwdtF9K"
+tracks = [
+  { n = 1, title = "Dear Future Self (Hands Up)", mbid = "cec80352-406d-4f49-85c5-11269c1411a3" },
+]
+
+[[release]]
+mbid = "5111b48a-8a48-477b-84f6-301264a88661"
+title = "Love From the Other Side"
+type = "single"
+date = "2023-01-18"
+spotify = "6zhsE8Z0CfH68FSjxJn0dD"
+tracks = [
+  { n = 1, title = "Love From the Other Side", mbid = "f08631f4-78c7-4fef-99e3-b915c6ecafa1" },
+  { n = 2, title = "Love From the Other Side (edit)", mbid = "b804cf01-38a5-4b45-a6e9-30b5278a9c36" },
+]
+
+[[release]]
+mbid = "60dee88e-611c-4bff-8cf3-a7d36a068839"
+title = "Heartbreak Feels So Good"
+type = "single"
+date = "2023-01-25"
+spotify = "5GwtecGz0FCy9onGWtrVRS"
+tracks = [
+  { n = 1, title = "Heartbreak Feels So Good", mbid = "d95d02e2-1a42-4716-802d-7868ee9b375a" },
+  { n = 2, title = "Love From the Other Side", mbid = "f08631f4-78c7-4fef-99e3-b915c6ecafa1" },
+  { n = 3, title = "Love From the Other Side (edit)", mbid = "b804cf01-38a5-4b45-a6e9-30b5278a9c36" },
+]
+
+[[release]]
+mbid = "6d5c87ec-d76f-4f4f-ab95-2cfd407a7512"
+title = "So Much (for) Stardust"
+type = "album"
+date = "2023-03-24"
+spotify = "5mWnMYLnfcnkDOCojHW6O1"
+tracks = [
+  { n = 1, title = "Love From the Other Side", mbid = "f08631f4-78c7-4fef-99e3-b915c6ecafa1" },
+  { n = 2, title = "Heartbreak Feels So Good", mbid = "d95d02e2-1a42-4716-802d-7868ee9b375a" },
+  { n = 3, title = "Hold Me Like a Grudge", mbid = "11ba7160-aa35-4bbc-93ad-b7efbe38b39b" },
+  { n = 4, title = "Fake Out", mbid = "64158a23-4b06-43fc-8f76-7cb6279b6ef4" },
+  { n = 5, title = "Heaven, Iowa", mbid = "a33709bd-fe28-4400-b324-7db0f29a8fb6" },
+  { n = 6, title = "So Good Right Now", mbid = "cae25d8d-bcff-4e36-ab90-580364090ff5" },
+  { n = 7, title = "The Pink Seashell", mbid = "6b8a39af-8f3d-4960-b598-c8890e068c3d" },
+  { n = 8, title = "I Am My Own Muse", mbid = "0b021dc4-a40b-4388-970c-22c783bab759" },
+  { n = 9, title = "Flu Game", mbid = "6c493a1a-ed9d-42c0-b935-88528cf03a56" },
+  { n = 10, title = "Baby Annihilation", mbid = "8eaae0e3-c63a-4610-93fa-033af34267bf" },
+  { n = 11, title = "The Kintsugi Kid (Ten Years)", mbid = "53fd986b-5a00-4dcd-99c3-912528d55639" },
+  { n = 12, title = "What a Time To Be Alive", mbid = "0a1855ce-c9e8-4943-aba3-902c0a9613d2" },
+  { n = 13, title = "So Much (For) Stardust", mbid = "0cce5a15-bbe7-4cd8-892e-a14886a98151" },
+]
+
+[[release]]
+mbid = "4ff963b1-5f0b-4fe9-8ae8-d8f68849ee9d"
+title = "We Didn’t Start the Fire"
+type = "single"
+date = "2023-06-28"
+spotify = "1PWKDjoZgljWTZJ7HCL4Ja"
+tracks = [
+  { n = 1, title = "We Didn’t Start the Fire", mbid = "6d16f5a0-cc2a-4107-9a50-d9764b6abdb4" },
+  { n = 2, title = "Hold Me Like a Grudge", mbid = "11ba7160-aa35-4bbc-93ad-b7efbe38b39b" },
+  { n = 3, title = "Love From the Other Side", mbid = "f08631f4-78c7-4fef-99e3-b915c6ecafa1" },
+]
+
+[[release]]
+mbid = "4b421206-9140-49d4-b7e1-814adf23028a"
+title = "So Much (for) Stardust"
+type = "single"
+date = "2024-02-01"
+spotify = "2iUM65V96tt0d1J5IfRQzH"
+tracks = [
+  { n = 1, title = "So Much (for) Stardust (edit)", mbid = "da769266-6300-4a41-8aca-43ba6ccb5307" },
+]
+
+[[release]]
+mbid = "237a2ef7-b97b-4ef4-b8cd-9309cf257ccd"
+title = "Best Friend"
+type = "single"
+date = "2024-11-28"
+spotify = "0rAqivu4OF9KDvqFcVdrpE"
+tracks = [
+  { n = 1, title = "Best Friend", mbid = "fc729d46-8b0c-4954-8201-307f40e7a814" },
+]
+
+[[release]]
+mbid = "4ab32ced-cdf4-45f5-a756-6d9621479160"
+title = "Start Today"
+type = "single"
+date = "2025-08-27"
+spotify = "7yj4Fc4cus1NY80wfIcSf0"
+tracks = [
+  { n = 1, title = "Start Today", mbid = "1ef6a1eb-28e6-4fff-9f5d-a7f1148744ad" },
+]
+
+[[release]]
+mbid = "29c2a083-69c7-4d46-a555-21e91c5bad65"
+title = "It Feels Like Christmas"
+type = "single"
+date = "2025-10-15"
+spotify = "00rjYYXmDIrf2SlTBU2vCn"
+tracks = [
+  { n = 1, title = "It Feels Like Christmas", mbid = "0df595db-2d4c-4c3b-a064-8a615f53894c" },
+]
+
+[[release]]
+mbid = "5f56456e-8352-4c87-af89-c16ca6eb3889"
+title = "ACES"
+type = "single"
+date = "2026-11-09"
+spotify = "6T9ZMACdVbFDmk22nZLpzH"
+tracks = [
+  { n = 1, title = "ACES", mbid = "252de983-2f16-4f46-9a87-8e5ff205b4e6" },
+]
+
+[[release]]
+mbid = "6862290c-d645-4c9a-990a-015d7e173af3"
+title = "Doomsday Generation (Slacker for the Ages)"
+type = "single"
+date = "2026-11-13"
+spotify = "32mFfN6xpbIBnwXl4m48fj"
+tracks = [
+  { n = 1, title = "Doomsday Generation (Slacker for the Ages)", mbid = "1427d99e-09fd-4aa8-9963-564181b71b99" },
+  { n = 2, title = "ACES", mbid = "252de983-2f16-4f46-9a87-8e5ff205b4e6" },
+]

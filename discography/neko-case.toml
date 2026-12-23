@@ -1,0 +1,308 @@
+format = 1
+artists = [
+  "e13d2935-8c42-4c0a-96d7-654062acf106",  # Neko Case
+  "4763e116-5ba5-4ad2-b2b6-95c3179e6904",  # Neko Case & Her Boyfriends
+]
+
+[[release]]
+mbid = "3b9ddd3f-8f18-3041-bc11-e708f4005b48"
+title = "The Virginian"
+type = "album"
+date = "1997-07-15"
+spotify = "2Y8PCXqNXcKyvoeYZdlayU"
+tracks = [
+  { n = 1, title = "Timber", mbid = "4520ab91-af78-459b-b5db-34af415bbe94" },
+  { n = 2, title = "Bowling Green", mbid = "06a527c7-b505-43a3-a642-fb7bdf911fcf" },
+  { n = 3, title = "Jettison", mbid = "29cfe4b9-3559-480d-aff7-3892fa0825b5" },
+  { n = 4, title = "High on Cruel", mbid = "5737ef73-155f-44f5-a08a-4d26fa8fc5b4" },
+  { n = 5, title = "Karoline", mbid = "babe48dd-9c87-410a-ab2c-50ad63a3b452" },
+  { n = 6, title = "Lonely Old Lies", mbid = "fd703795-2332-488b-b155-f4f90d908b88" },
+  { n = 7, title = "Honky Tonk Hiccups", mbid = "6a265d83-5c04-4d6f-80dd-2b672ebed007" },
+  { n = 8, title = "The Virginian", mbid = "7ce28ebe-81f2-4397-9536-f8a8948ceafa" },
+  { n = 9, title = "Duchess", mbid = "c177d714-bef1-48bf-b825-58c10b98b75c" },
+  { n = 10, title = "Thanks a Lot", mbid = "fb96553f-800b-42c6-be5c-83875924f32c" },
+  { n = 11, title = "Somebody Led Me Away", mbid = "e65c4f5a-2ed8-441d-9f44-4e199dbd2c74" },
+  { n = 12, title = "Misfire", mbid = "e3cc3f5d-8275-4f38-bc3c-08f28a7ac48f" },
+]
+
+[[release]]
+mbid = "5207db16-a424-349c-852e-dabbfde86763"
+title = "Car Songs"
+type = "single"
+date = "1998"
+tracks = [
+  { n = 1, title = "Highway 145", mbid = "3c7041cf-7111-48b5-923c-077cc46d1579" },
+  { n = 2, title = "My '63", mbid = "863135b1-7d8d-46e9-b32d-4932f5311258" },
+]
+
+[[release]]
+mbid = "cebc7e80-0e28-4a29-8636-512d6bae3254"
+title = "Murder Ballads"
+type = "single"
+date = "1998"
+tracks = [
+  { n = 1, title = "Make Your Bed", mbid = "fafc3e5d-9162-4dec-af32-379671ca76cd" },
+  { n = 2, title = "Gunspeak", mbid = "319ff3e9-57d3-4e10-81bd-20cab2758e20" },
+  { n = 3, title = "Little Sadie", mbid = "41d2d16d-f187-455c-9031-13715ff53fa5" },
+]
+
+[[release]]
+mbid = "b7e5be50-d98b-4ae2-b738-4fccf5c2772b"
+title = "The Shortening Sessions: Loretta Lynn Tribute"
+type = "single"
+date = "1999"
+tracks = [
+  { n = 1, title = "Rated X", mbid = "5ece8496-5fe4-4b6c-aa3f-21a0c3251189" },
+  { n = 2, title = "Hanky Panky Woman", mbid = "3fe9bfe8-84ce-497f-8f16-e3911e815a5e" },
+]
+
+[[release]]
+mbid = "92a43465-a989-3f99-aa3b-9facdd9c683d"
+title = "Furnace Room Lullaby"
+type = "album"
+date = "2000-02-22"
+spotify = "5UiyS9gHzIJ0kiI0E0kEpR"
+tracks = [
+  { n = 1, title = "Set Out Running", mbid = "7aaaf093-f1d9-4b11-bfaf-402cd76615bf" },
+  { n = 2, title = "Guided by Wire", mbid = "4e169595-ecdc-4692-9032-8e25451c7960" },
+  { n = 3, title = "Porchlight", mbid = "fc9f3ad5-75bd-4938-9fd4-abfbca3f7c9e" },
+  { n = 4, title = "Mood to Burn Bridges", mbid = "828f5605-24a4-47a5-aafe-7aee28e227d8" },
+  { n = 5, title = "No Need to Cry", mbid = "40dfb768-4728-41e9-aaac-de789c1b95b3" },
+  { n = 6, title = "Twist the Knife", mbid = "b2890ff1-8a2f-40eb-9721-d92e27fb3471" },
+  { n = 7, title = "Thrice All American", mbid = "06f1939b-59ee-49f0-8f6e-35c7cf4fba3b" },
+  { n = 8, title = "We've Never Met", mbid = "2e70a5fc-e7a2-4810-b94d-7a4f89d03866" },
+  { n = 9, title = "Whip the Blankets", mbid = "371e750e-5388-436d-9ac9-451e20aca513" },
+  { n = 10, title = "South Tacoma Way", mbid = "cd04084c-793d-4f13-a884-6b9793520718" },
+  { n = 11, title = "Bought and Sold", mbid = "79bab9b9-3e91-4cef-89c9-56ff36ce91dd" },
+  { n = 12, title = "Furnace Room Lullaby", mbid = "b96febe7-3068-4609-852b-cf841b605952" },
+]
+
+[[release]]
+mbid = "0ef8602a-acb3-385b-ac3c-61cd35c36025"
+title = "Canadian Amp"
+type = "ep"
+date = "2001"
+tracks = [
+  { n = 1, title = "Andy", mbid = "09c67c15-742d-4047-abf2-7dc84c333a4b" },
+  { n = 2, title = "Dreaming Man", mbid = "4043371a-9ace-485a-b671-2037fa6e7e7d" },
+  { n = 3, title = "Knock Loud", mbid = "e0e3cfda-70e6-44ac-967f-ea6871f68ada" },
+  { n = 4, title = "Make Your Bed", mbid = "0ddb62ab-e9a3-4aa1-be0b-b9357b263a8b" },
+  { n = 5, title = "Poor Ellen Smith", mbid = "094fdcf8-c986-4387-8d6b-474b43760d40" },
+  { n = 6, title = "In California", mbid = "ff85b24b-b4fe-4e19-9491-084014d4136e" },
+  { n = 7, title = "Alone and Forsaken", mbid = "72ac07bc-8648-4a75-b3c2-6219a874380b" },
+  { n = 8, title = "Favorite", mbid = "08dcc7e0-5ebb-4691-b02e-c0edac0aee13" },
+]
+
+[[release]]
+mbid = "ec08962a-433c-3071-9978-488e44a25a3b"
+title = "Blacklisted"
+type = "album"
+date = "2002-08-20"
+spotify = "76PyfjqUSplsygzK6lcbcU"
+tracks = [
+  { n = 1, title = "Things That Scare Me", mbid = "bbfd8451-6f0f-4c05-860e-33793c4a6a88" },
+  { n = 2, title = "Deep Red Bells", mbid = "74a939b9-995b-4bc6-8393-1c52aae295d9" },
+  { n = 3, title = "Outro With Bees", mbid = "a7242ca8-5e80-4a65-bfe5-46550bf72e26" },
+  { n = 4, title = "Lady Pilot", mbid = "82dff61c-b3a4-4fad-b5b1-a318a0b8ec56" },
+  { n = 5, title = "Tightly", mbid = "36f2c00d-3b09-4547-b3d2-998d1c051c4d" },
+  { n = 6, title = "Look for Me (I’ll Be Around)", mbid = "3ad99d35-eb31-4514-8bd7-ddfb21d93f2d" },
+  { n = 7, title = "Stinging Velvet", mbid = "256e569a-0c34-4c20-ab0c-31802f8c4851" },
+  { n = 8, title = "Pretty Girls", mbid = "65da4c5d-8bda-4b8b-8c75-968af32258e2" },
+  { n = 9, title = "I Missed the Point", mbid = "383a9243-98a0-47b5-9c86-6c5df1c4f22d" },
+  { n = 10, title = "Blacklisted", mbid = "03597fd9-9e28-4932-a5c5-3b503578e7c3" },
+  { n = 11, title = "I Wish I Was the Moon", mbid = "14e0f69c-1159-4b32-9d4c-b9039d8e4927" },
+  { n = 12, title = "Runnin’ Out of Fools", mbid = "fbb87ad1-8418-4537-a7c7-7b55a6bde4b4" },
+  { n = 13, title = "Ghost Wiring", mbid = "da2a9a06-7ad2-410d-9475-68ed02352756" },
+  { n = 14, title = "Outro With Bees (reprise)", mbid = "b7d137e0-a5a7-41c0-bc2b-c13c0bb076e2" },
+]
+
+[[release]]
+mbid = "7813c6a9-36fd-3541-8099-f877a6c72766"
+title = "Fox Confessor Brings the Flood"
+type = "album"
+date = "2006-03-07"
+spotify = "5yIiFmVkza1N3ddMtftxIZ"
+tracks = [
+  { n = 1, title = "Margaret vs. Pauline", mbid = "a23e2330-1f0a-46a4-b39c-36b8b4c21542" },
+  { n = 2, title = "Star Witness", mbid = "25a42084-d7c9-426a-bbbb-cfa70d658ab5" },
+  { n = 3, title = "Hold On, Hold On", mbid = "e6f9b456-c3f6-489d-892a-8eefe8125b07" },
+  { n = 4, title = "A Widow’s Toast", mbid = "61978cc9-fcd1-4493-8ac7-a523d7853a52" },
+  { n = 5, title = "That Teenage Feeling", mbid = "a8620244-2b37-4c2e-9796-66df240e7c7a" },
+  { n = 6, title = "Fox Confessor Brings the Flood", mbid = "eb8729c3-627d-44df-bdb6-37735c5ee17f" },
+  { n = 7, title = "John Saw That Number", mbid = "197ae3cc-963f-43b8-ae2b-aba9e55787a3" },
+  { n = 8, title = "Dirty Knife", mbid = "289840fa-3260-41b0-be67-86a192679e06" },
+  { n = 9, title = "Lion’s Jaws", mbid = "ff9436a9-96ac-4af8-bb9f-39b4d6363e5b" },
+  { n = 10, title = "Maybe Sparrow", mbid = "d6de1837-3e25-4e81-b940-42d4331906ef" },
+  { n = 11, title = "At Last", mbid = "b4366654-8dbd-4e6f-86d9-2f1ea4fdd508" },
+  { n = 12, title = "The Needle Has Landed", mbid = "39d0ce81-e7a9-4fa1-aee1-c28e1bc266a2" },
+]
+
+[[release]]
+mbid = "fef2dc05-87da-4dd3-86ac-ddb49d5a89b4"
+title = "People Got A Lotta Nerve"
+type = "single"
+date = "2009-01-20"
+tracks = [
+  { n = 1, title = "People Got A Lotta Nerve", mbid = "1b17abee-455b-4e8e-b1d5-ad412f4fc814" },
+]
+
+[[release]]
+mbid = "e6121883-381e-3315-a2ef-f502de736dc4"
+title = "Middle Cyclone"
+type = "album"
+date = "2009-02-28"
+tracks = [
+  { n = 1, title = "This Tornado Loves You", mbid = "fe8c3043-a785-4a23-b814-f894b1ae18fe" },
+  { n = 2, title = "The Next Time You Say Forever", mbid = "c9d70350-96c0-4449-9242-afba020eda88" },
+  { n = 3, title = "People Got a Lotta Nerve", mbid = "456133fb-97d3-4572-b7b8-e4d57a8fa175" },
+  { n = 4, title = "Polar Nettles", mbid = "26847300-adea-4ddb-b5f6-2cc984e67209" },
+  { n = 5, title = "Vengeance Is Sleeping", mbid = "2f40a025-0470-48a4-bd3b-66901e0ca547" },
+  { n = 6, title = "Never Turn Your Back on Mother Earth", mbid = "a99ecc19-6808-4459-9c56-73b1cb170a3d" },
+  { n = 7, title = "Middle Cyclone", mbid = "49db4028-c13d-42f7-9690-993dc13be633" },
+  { n = 8, title = "Fever", mbid = "650a4900-60e1-4480-bf34-c83c70bcfd79" },
+  { n = 9, title = "Magpie to the Morning", mbid = "57217726-f36a-4903-ab54-fe47e16b66bd" },
+  { n = 10, title = "I’m an Animal", mbid = "15dc02e8-6c94-4337-9da8-92b4e98aec14" },
+  { n = 11, title = "Prison Girls", mbid = "e2ba908f-fc6a-4223-b98f-d03c4a6c5b4d" },
+  { n = 12, title = "Don’t Forget Me", mbid = "a60cfa91-8f4c-41fd-8287-90e5aa0e9f0c" },
+  { n = 13, title = "The Pharaohs", mbid = "911814a2-5d26-4db3-bd7e-c1db16402581" },
+  { n = 14, title = "Red Tide", mbid = "18f93e2a-41dc-4335-87a2-d2c32441c9e7" },
+  { n = 15, title = "Marais la nuit", mbid = "c6c1e6b3-28cb-4f9f-bff2-96514a11ce6c" },
+]
+
+[[release]]
+mbid = "7e8d2bcd-3263-4f18-978a-1043ec8b3eba"
+title = "She’s Not There"
+type = "single"
+date = "2011-06-26"
+tracks = [
+  { n = 1, title = "She’s Not There", mbid = "84655b1b-2fb0-4126-b74a-84ee266de681" },
+]
+
+[[release]]
+mbid = "ca1a5ebf-e8cd-4ffe-b40b-26160fe8d20a"
+title = "Man"
+type = "single"
+date = "2013-06-11"
+tracks = [
+  { n = 1, title = "Man", mbid = "d41f8400-bb57-484c-b416-8794633fb648" },
+]
+
+[[release]]
+mbid = "0af749b4-b364-494c-b517-61c369a1889b"
+title = "The Worse Things Get, the Harder I Fight, the Harder I Fight, the More I Love You"
+type = "album"
+date = "2013-09-03"
+tracks = [
+  { n = 1, title = "Wild Creatures", mbid = "dfc5a5a1-3529-4170-868d-fc9162954f34" },
+  { n = 2, title = "Night Still Comes", mbid = "685e30d0-6ae7-4ab0-857c-3c0afdacfb43" },
+  { n = 3, title = "Man", mbid = "0074fcd3-4641-42de-87b1-2aefa82514ba" },
+  { n = 4, title = "I’m From Nowhere", mbid = "7e20f6ce-6fad-4ca5-96b8-602a86fe7793" },
+  { n = 5, title = "Bracing for Sunday", mbid = "40355a9d-82c4-4b45-b95b-a6306d73f1d0" },
+  { n = 6, title = "Nearly Midnight, Honolulu", mbid = "fa586c5f-4a2f-4dfd-ac04-f9db87c79bde" },
+  { n = 7, title = "Calling Cards", mbid = "3d2607e7-b3d8-49d0-9394-660085351cd4" },
+  { n = 8, title = "City Swans", mbid = "db56aaed-db70-473c-9f4b-c208f751c893" },
+  { n = 9, title = "Afraid", mbid = "5ee934d8-031c-4e20-9f59-ce1e57cc5efc" },
+  { n = 10, title = "Local Girl", mbid = "7059a952-23bc-4513-90f4-4b5689ff69cc" },
+  { n = 11, title = "Where Did I Leave That Fire", mbid = "4f060258-249f-4069-8803-b8d55e5c3094" },
+  { n = 12, title = "Ragtime", mbid = "0a14cb45-ed71-4030-9792-81f817278697" },
+]
+
+[[release]]
+mbid = "4b1dd705-afb8-4eef-b1a7-51c509c01688"
+title = "Hell‐On"
+type = "album"
+date = "2018-06-01"
+spotify = "7I141P48NQw206up7jBezG"
+tracks = [
+  { n = 1, title = "Hell‐On", mbid = "7f734bc5-cd47-48eb-b58c-6cb88af2e8bc" },
+  { n = 2, title = "Last Lion of Albion", mbid = "e78765e8-ce5a-4369-a401-1c99265a0325" },
+  { n = 3, title = "Halls of Sarah", mbid = "64445ed9-fa74-4679-8924-f8437788864c" },
+  { n = 4, title = "Bad Luck", mbid = "127183ce-d7d7-4b65-9c6b-f7162b036775" },
+  { n = 5, title = "Curse of the I‐5 Corridor", mbid = "0e0b9a45-3a03-4034-8c56-aecd3bc90e1b" },
+  { n = 6, title = "Gumball Blue", mbid = "60e4f282-2927-4c6b-aa08-70c8ea9b42bf" },
+  { n = 7, title = "Dirty Diamond", mbid = "fa94f031-dd6f-4e8b-953f-738974993df5" },
+  { n = 8, title = "Oracle of the Maritimes", mbid = "38efcbcd-0352-445f-8eb6-0a6ce2cc15ce" },
+  { n = 9, title = "Winnie", mbid = "6c085cc4-e485-44c6-bc11-6fabfd3bd845" },
+  { n = 10, title = "Sleep All Summer", mbid = "28748c9d-3a23-49e8-ae78-09d95d79a295" },
+  { n = 11, title = "My Uncle’s Navy", mbid = "2abdef27-5657-4282-b6cd-72e44aa7b40f" },
+  { n = 12, title = "Pitch or Honey", mbid = "89fae096-c58b-498e-95d1-a1d25ede0c13" },
+]
+
+[[release]]
+mbid = "9032fbe4-6e7b-495d-8b37-a2fef202576a"
+title = "Halls of Sarah (RAC mix)"
+type = "single"
+date = "2021-06-03"
+tracks = [
+  { n = 1, title = "Halls of Sarah (RAC mix)", mbid = "9a4d5798-75bc-4168-a3e9-44d4ec03cba1" },
+]
+
+[[release]]
+mbid = "fa6f50d7-d4cc-4dda-baf8-12d9d6cc969d"
+title = "Be and Bring Me Home"
+type = "single"
+date = "2021-06-23"
+spotify = "5dDgrfM50UH0DLcjNGM42r"
+tracks = [
+  { n = 1, title = "Be and Bring Me Home", mbid = "7f359fe6-2592-4f6d-baf7-1c1cef547e2f" },
+]
+
+[[release]]
+mbid = "0b469e39-6b63-493c-ba9a-20b7362e9f82"
+title = "Wreck"
+type = "single"
+date = "2025-07-08"
+tracks = [
+  { n = 1, title = "Wreck", mbid = "b9427b04-5978-4719-85f4-073c1a3270cb" },
+]
+
+[[release]]
+mbid = "84222e6a-e6e6-4a7d-bf6e-126cd6de72c1"
+title = "Rusty Mountain"
+type = "single"
+date = "2025-09-22"
+spotify = "0M3LgLBdZhaDu8ucfjechl"
+tracks = [
+  { n = 1, title = "Rusty Mountain", mbid = "1146fdab-1704-4722-8253-71df97b9c18e" },
+  { n = 2, title = "Winchester Mansion of Sound", mbid = "429f789d-268a-41a1-b56d-4081428e6a04" },
+  { n = 3, title = "Wreck", mbid = "b9427b04-5978-4719-85f4-073c1a3270cb" },
+]
+
+[[release]]
+mbid = "7a243c26-f7f8-4200-97f4-9bf93ccf63da"
+title = "Neon Grey Midnight Green"
+type = "album"
+date = "2025-09-26"
+tracks = [
+  { n = 1, title = "Destination", mbid = "0483c1d9-c4f6-4885-a532-98dc6de1f89c" },
+  { n = 2, title = "Tomboy Gold", mbid = "b6eeb237-0854-471c-9d77-da7dad391cf0" },
+  { n = 3, title = "Wreck", mbid = "b9427b04-5978-4719-85f4-073c1a3270cb" },
+  { n = 4, title = "Winchester Mansion of Sound", mbid = "429f789d-268a-41a1-b56d-4081428e6a04" },
+  { n = 5, title = "An Ice Age", mbid = "985e3136-a8a6-434e-93e4-7bf3b6545c52" },
+  { n = 6, title = "Neon Grey Midnight Green", mbid = "4b074a7e-ec11-4ad7-ad8d-59913dc8f1d5" },
+  { n = 7, title = "Oh, Neglect...", mbid = "a74670fe-3fb7-4325-9dee-e4b7bf8bcb53" },
+  { n = 8, title = "Louise", mbid = "d16293c0-e3a4-4ad2-b402-26d6072b6763" },
+  { n = 9, title = "Rusty Mountain", mbid = "1146fdab-1704-4722-8253-71df97b9c18e" },
+  { n = 10, title = "Little Gears", mbid = "c0e02494-44a3-4d48-9158-b18dda6f75f5" },
+  { n = 11, title = "Baby, I’m Not (a Werewolf)", mbid = "30e0b14a-8000-4d1a-b69d-388fdb6f99e7" },
+  { n = 12, title = "Match-Lit", mbid = "2a5029d1-b7fc-46fb-86a3-cc18bbdaf80e" },
+]
+
+[[release]]
+mbid = "c05f1aaa-d301-4440-a211-381256a37a17"
+title = "Cool Boys"
+type = "single"
+date = "2026-04-18"
+tracks = [
+  { n = 1, title = "Cool Boys", mbid = "91130805-b94c-4479-a658-158619658440" },
+  { n = 2, title = "Winchester Mansion of Sound", mbid = "75afa965-06d5-48b4-9d39-76af5c65c807" },
+]
+
+[[release]]
+mbid = "3a696332-5a1e-4996-a5ac-5dcd3eac4fcc"
+title = "Catch as Catch Can"
+type = "single"
+date = "2026-08-26"
+tracks = [
+  { n = 1, title = "Catch as Catch Can", mbid = "1a98e73b-b3d6-4cac-9f04-efe449498eb1" },
+]

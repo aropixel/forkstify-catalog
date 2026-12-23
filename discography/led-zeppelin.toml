@@ -1,0 +1,401 @@
+format = 1
+
+[[release]]
+mbid = "29b7150e-0c3b-37e4-b051-41f9df6006e1"
+title = "Good Times Bad Times / Communication Breakdown"
+type = "single"
+date = "1969"
+tracks = [
+  { n = 1, title = "Good Times Bad Times", mbid = "c282e90a-474f-4707-b049-69c60118dd05" },
+  { n = 2, title = "Communication Breakdown", mbid = "1a10c3d7-438e-4f6c-b10f-b02c4e9bad6e" },
+]
+
+[[release]]
+mbid = "2a581f1f-20bf-3797-803c-ec3ac1a7c6c5"
+title = "Whole Lotta Love / Living Loving Maid"
+type = "single"
+date = "1969"
+tracks = [
+  { n = 1, title = "Whole Lotta Love", mbid = "9d9c8206-8b4c-45fc-8f12-ffc1940b2b7f" },
+  { n = 2, title = "Living Loving Maid", mbid = "9d6f9da2-ac88-4f6e-bcc9-d2ca9676d44e" },
+]
+
+[[release]]
+mbid = "0f18ec88-aa87-38a9-8a65-f03d81763560"
+title = "Led Zeppelin"
+type = "album"
+date = "1969-01-12"
+spotify = "22BzOOZKYZ2jYYKLpOlnET"
+tracks = [
+  { n = 1, title = "Good Times Bad Times", mbid = "3f7e04ef-822a-412a-8fc7-669dcee6dbfa" },
+  { n = 2, title = "Babe I'm Gonna Leave You", mbid = "7c5a7d3b-fcc0-4c88-8798-5f34fe2be0f3" },
+  { n = 3, title = "You Shook Me", mbid = "b75129df-a8bb-47e1-9bca-3d5c04eceb1a" },
+  { n = 4, title = "Dazed and Confused", mbid = "553510ce-68dd-4e85-9e8c-eafb23d43bab" },
+  { n = 5, title = "Your Time Is Gonna Come", mbid = "500207e6-60cc-4272-af6a-74716e9d0608" },
+  { n = 6, title = "Black Mountain Side", mbid = "b6993ace-4af4-4bb7-959b-afb3b6719c3d" },
+  { n = 7, title = "Communication Breakdown", mbid = "1a10c3d7-438e-4f6c-b10f-b02c4e9bad6e" },
+  { n = 8, title = "I Can't Quit You Baby", mbid = "c7b621be-68bb-4061-9c35-30b177f0eb67" },
+  { n = 9, title = "How Many More Times", mbid = "812dc552-2045-4f02-960c-840eadc27db7" },
+]
+
+[[release]]
+mbid = "33b4653d-006e-3cc1-8afb-386b15a6cd6e"
+title = "Led Zeppelin II"
+type = "album"
+date = "1969-10-22"
+spotify = "70lQYZtypdCALtFVlQAcvx"
+tracks = [
+  { n = 1, title = "Whole Lotta Love", mbid = "9d9c8206-8b4c-45fc-8f12-ffc1940b2b7f" },
+  { n = 2, title = "What Is and What Should Never Be", mbid = "edf5afb6-7c9b-403d-aad9-6e5323711cc9" },
+  { n = 3, title = "The Lemon Song", mbid = "d79553cf-a4f5-494f-adb5-be841567e6d2" },
+  { n = 4, title = "Thank You", mbid = "e21defb3-82b7-481a-a457-63ce2329feaa" },
+  { n = 5, title = "Heartbreaker", mbid = "a642c527-692e-4466-a734-bf30d0170ece" },
+  { n = 6, title = "Living Loving Maid (She’s Just a Woman)", mbid = "7895202a-b37a-4d54-8bcb-1678a6e3ec23" },
+  { n = 7, title = "Ramble On", mbid = "01c2ce15-bc8b-4629-825d-03d0f24d90bb" },
+  { n = 8, title = "Moby Dick", mbid = "dce2ef42-e12c-4c0f-ab27-b69495c3a41e" },
+  { n = 9, title = "Bring It On Home", mbid = "71c2acbb-c5ff-4677-ab7b-525ee2f70c66" },
+]
+
+[[release]]
+mbid = "9213bdf2-caeb-3236-be5b-b99b3fdf2c5a"
+title = "Whole Lotta Love"
+type = "ep"
+date = "1970"
+tracks = [
+  { n = 1, title = "Whole Lotta Love", mbid = "858e0ab1-6088-4cab-b515-af994957dfe9" },
+  { n = 2, title = "Black Mountain Side", mbid = "a2c9e8ba-5051-4fed-86b8-d38054288324" },
+  { n = 3, title = "Good Times Bad Times", mbid = "8cb2ba7b-4bfd-4f1f-b597-a06375f168b3" },
+  { n = 4, title = "Communication Breakdown", mbid = "00ca3938-8d93-4e38-87dc-f2298a6739a0" },
+]
+
+[[release]]
+mbid = "7eb5ecf9-c8e3-4577-990e-017963ad49e2"
+title = "Living Loving Maid (She’s Just a Woman) / Bring It On Home"
+type = "single"
+date = "1970-04"
+tracks = [
+  { n = 1, title = "Living Loving Maid (She’s Just a Woman)", mbid = "aa69ebbf-f3a6-4c49-93c2-cf9d9dd23d4e" },
+  { n = 2, title = "Bring It On Home", mbid = "95933e6c-7a2e-4274-aef3-5c78c09ca633" },
+]
+
+[[release]]
+mbid = "ae7eab8d-f6c7-40d6-83e4-fc819d7428f2"
+title = "Heartbreaker / Bring It On Home"
+type = "single"
+date = "1970-05"
+tracks = [
+  { n = 1, title = "Heartbreaker", mbid = "a642c527-692e-4466-a734-bf30d0170ece" },
+  { n = 2, title = "Bring It On Home", mbid = "71c2acbb-c5ff-4677-ab7b-525ee2f70c66" },
+]
+
+[[release]]
+mbid = "adf7dc8b-97fb-45fa-9597-f7ec2a8002de"
+title = "Bron‐Y‐Aur‐Stomp / Out on the Tiles"
+type = "single"
+date = "1970-10"
+tracks = [
+  { n = 1, title = "Bron‐Y‐Aur‐Stomp", mbid = "7919d2a5-1d66-4e31-9a65-ee16a79329aa" },
+  { n = 2, title = "Out on the Tiles", mbid = "2782ba4b-010d-415a-be9c-8bdd91266705" },
+]
+
+[[release]]
+mbid = "f05d39f1-a50c-424a-ad16-da7a1ac90bc2"
+title = "Bron‐Y‐Aur Stomp / Immigrant Song"
+type = "single"
+date = "1970-10-05"
+tracks = [
+  { n = 1, title = "Bron‐Y‐Aur Stomp", mbid = "d79f0e57-61f0-4c9f-8f35-a078170a61b1" },
+  { n = 2, title = "Immigrant Song", mbid = "07fc4f71-5e4c-4904-9342-003c654d0756" },
+]
+
+[[release]]
+mbid = "53f80f76-f8af-3558-bfd5-e7221e055c75"
+title = "Led Zeppelin III"
+type = "album"
+date = "1970-10-05"
+spotify = "3EaQYGDFE96xbOPxkJNXfX"
+tracks = [
+  { n = 1, title = "Immigrant Song", mbid = "2cfad207-3f55-4aec-8120-86cf66e34d59" },
+  { n = 2, title = "Friends", mbid = "c3af47c6-0731-4d48-9460-5388536af4f2" },
+  { n = 3, title = "Celebration Day", mbid = "b7715ccb-5a99-4fab-bd56-065d50ec8de0" },
+  { n = 4, title = "Since I’ve Been Loving You", mbid = "d9c83399-5c8a-4c66-804b-95ad757c8f1b" },
+  { n = 5, title = "Out on the Tiles", mbid = "f204cea2-3378-49b2-97f6-b4a6133caeea" },
+  { n = 6, title = "Gallows Pole", mbid = "32735fcb-3c8b-4bdd-80da-8e134815805d" },
+  { n = 7, title = "Tangerine", mbid = "fb4fb393-c05d-41fb-a303-c8a8f228e58e" },
+  { n = 8, title = "That’s the Way", mbid = "f51ca7d1-5339-4c59-a827-1b651e216812" },
+  { n = 9, title = "Bron‐Yr‐Aur Stomp", mbid = "3cb9fc23-e3b0-4c56-8936-0aaa4973e8e7" },
+  { n = 10, title = "Hats Off to (Roy) Harper", mbid = "dc7dc185-0f78-4422-841e-0c381826e0f2" },
+]
+
+[[release]]
+mbid = "94ddbbd4-2724-3a0d-97f5-d7e4dfca0bad"
+title = "Immigrant Song / Hey, Hey, What Can I Do"
+type = "single"
+date = "1970-12"
+tracks = [
+  { n = 1, title = "Immigrant Song", mbid = "2cfad207-3f55-4aec-8120-86cf66e34d59" },
+  { n = 2, title = "Hey, Hey, What Can I Do", mbid = "8552eb2c-7321-40af-a11c-a67086c92573" },
+]
+
+[[release]]
+mbid = "ed7f7abe-1dec-4ed4-a90b-c55205fdfa1f"
+title = "Black Dog"
+type = "single"
+date = "1971"
+tracks = [
+  { n = 1, title = "Black Dog (stereo)", mbid = "a26ad2f9-e3f1-4ed9-bd07-5db6fb24ec96" },
+  { n = 2, title = "Black Dog (mono)", mbid = "230bdebe-9049-47a6-a3c0-29bc16621d52" },
+]
+
+[[release]]
+mbid = "9ddada68-98ec-3f76-b3ec-373a4141798b"
+title = "Black Dog / Misty Mountain Hop"
+type = "single"
+date = "1971"
+tracks = [
+  { n = 1, title = "Black Dog", mbid = "f8f0e1c4-310b-4107-bed2-f4394d37b033" },
+  { n = 2, title = "Misty Mountain Hop", mbid = "f4595b31-2ff3-4ccf-b472-6c2eb9d7597c" },
+]
+
+[[release]]
+mbid = "ffeb9258-4101-360b-8a84-69b2b1a10c22"
+title = "This Is Led Zeppelin"
+type = "ep"
+date = "1971"
+tracks = [
+  { n = 1, title = "Whole Lotta Love", mbid = "9d9c8206-8b4c-45fc-8f12-ffc1940b2b7f" },
+  { n = 2, title = "Good Times, Bad Times", mbid = "3f7e04ef-822a-412a-8fc7-669dcee6dbfa" },
+  { n = 3, title = "Immigrant Song", mbid = "2cfad207-3f55-4aec-8120-86cf66e34d59" },
+  { n = 4, title = "Hey, Hey What Can I Do", mbid = "8552eb2c-7321-40af-a11c-a67086c92573" },
+]
+
+[[release]]
+mbid = "2e61da88-39e9-3473-81d2-c964cb394952"
+title = "[Led Zeppelin IV]"
+type = "album"
+date = "1971-11-08"
+spotify = "44Ig8dzqOkvkGDzaUof9lK"
+tracks = [
+  { n = 1, title = "Black Dog", mbid = "f8f0e1c4-310b-4107-bed2-f4394d37b033" },
+  { n = 2, title = "Rock and Roll", mbid = "dd2e50c0-e6e5-4566-a47b-daf32cc8c18b" },
+  { n = 3, title = "The Battle of Evermore", mbid = "f5e3a2d9-29c9-4684-bf38-178c4ce76e3c" },
+  { n = 4, title = "Stairway to Heaven", mbid = "ccfdd180-22e1-49b9-bd81-b5fcf2c6474e" },
+  { n = 5, title = "Misty Mountain Hop", mbid = "2ff06d14-7e70-4713-94e9-5fb44de6f036" },
+  { n = 6, title = "Four Sticks", mbid = "c5da2d84-c7d2-4bee-9416-a94394b11af1" },
+  { n = 7, title = "Going to California", mbid = "f0fb5510-32d0-4276-9072-5a208b07d4e8" },
+  { n = 8, title = "When the Levee Breaks", mbid = "3d4edbbd-8cd1-4c8a-be02-d19ded65e00f" },
+]
+
+[[release]]
+mbid = "d1d2ae34-08e6-31f9-a576-52c02bdd892a"
+title = "Acoustically"
+type = "ep"
+date = "1972"
+tracks = [
+  { n = 1, title = "That’s the Way", mbid = "7117af52-d5a9-4b97-9e86-f87a5b4620e2" },
+  { n = 2, title = "Going to California", mbid = "06494943-b2fb-4b94-b127-7a0fd42c0c90" },
+  { n = 3, title = "Stairway to Heaven", mbid = "4deff8bc-3216-4ee9-b9e4-9e84a32872c6" },
+]
+
+[[release]]
+mbid = "f9eedac9-abd9-3450-9b7d-1bb619062b50"
+title = "Rock and Roll / Four Sticks"
+type = "single"
+date = "1972"
+tracks = [
+  { n = 1, title = "Rock and Roll", mbid = "41826ae1-d48f-4a3f-9471-c75ca0f64f8f" },
+  { n = 2, title = "Four Sticks", mbid = "0e042b35-83ae-4248-8132-2cb8fb7dcb94" },
+]
+
+[[release]]
+mbid = "8a6ff02c-e8e0-4b81-a8a6-6bb4b4ed5976"
+title = "Whole Lotta Love / Immigrant Song"
+type = "single"
+date = "1972"
+tracks = [
+  { n = 1, title = "Whole Lotta Love", mbid = "c80f8a35-e8a7-4083-abd7-8731abb38297" },
+  { n = 2, title = "Immigrant Song", mbid = "2f9b0cff-eadd-4f0f-982b-975e1401a50c" },
+  { n = 3, title = "Bron‐Y‐Aur Stomp", mbid = "1f560b05-1250-4f2d-a7dd-2c7665e6f9dc" },
+]
+
+[[release]]
+mbid = "5e257f73-ebb8-32b1-ba72-598e30f4881c"
+title = "D'yer Mak'er / The Crunge"
+type = "single"
+date = "1973"
+tracks = [
+  { n = 1, title = "D'yer Mak'er", mbid = "75a46ac2-11ec-47e6-85ac-3953225a997d" },
+  { n = 2, title = "The Crunge", mbid = "0e1c4dd2-7ee7-4973-8335-ffe3c919d60c" },
+]
+
+[[release]]
+mbid = "239f0d2d-4a2b-3402-83a0-2ee06e22025a"
+title = "Dancing Days / Over the Hills and Far Away"
+type = "single"
+date = "1973"
+tracks = [
+  { n = 1, title = "Over the Hills and Far Away", mbid = "a5efb7d8-8ccd-40c8-9a8f-df0a9fc0c534" },
+  { n = 2, title = "Dancing Days", mbid = "ecf9727d-ffa7-49f6-83db-149e6a97fa65" },
+]
+
+[[release]]
+mbid = "fd5d71f2-d6e3-4bf0-b3ee-38b27efbdccf"
+title = "The Ocean"
+type = "single"
+date = "1973"
+tracks = [
+  { n = 1, title = "The Ocean", mbid = "9868d850-a37b-4e03-b097-8e2b5d26429c" },
+  { n = 2, title = "Dancing Days", mbid = "f6603ffa-54c7-4e5b-a744-70a13a1c9dc3" },
+]
+
+[[release]]
+mbid = "9b5006e5-b276-3a05-bcdd-8d986842320b"
+title = "Houses of the Holy"
+type = "album"
+date = "1973-03-28"
+spotify = "0GqpoHJREPp0iuXK3HzrHk"
+tracks = [
+  { n = 1, title = "The Song Remains the Same", mbid = "0d16494f-2ba4-4f4f-adf9-ae1f3ee1673d" },
+  { n = 2, title = "The Rain Song", mbid = "ff650e55-0136-4bb5-bbe5-dc429edae5c5" },
+  { n = 3, title = "Over the Hills and Far Away", mbid = "f52edb9a-aff7-4ff9-ba76-85b84399ff9b" },
+  { n = 4, title = "The Crunge", mbid = "8b8216e5-137b-4ebd-a94f-a29fb7a3f014" },
+  { n = 5, title = "Dancing Days", mbid = "f6603ffa-54c7-4e5b-a744-70a13a1c9dc3" },
+  { n = 6, title = "D’yer Mak’er", mbid = "0cfbca12-01e1-4014-932e-e634293ba770" },
+  { n = 7, title = "No Quarter", mbid = "2822a034-283d-4082-8464-6189ff29fbb9" },
+  { n = 8, title = "The Ocean", mbid = "9868d850-a37b-4e03-b097-8e2b5d26429c" },
+]
+
+[[release]]
+mbid = "116c9490-6af4-3827-8261-2d5b1f508fe7"
+title = "Physical Graffiti"
+type = "album"
+date = "1975-02-24"
+spotify = "1lZahjeu4AhPkg9JARZr5F"
+tracks = [
+  { disc = 1, n = 1, title = "Custard Pie", mbid = "a113d682-a6b1-41c1-a69e-d6b3afdda185" },
+  { disc = 1, n = 2, title = "The Rover", mbid = "9dc19ed4-7505-4dba-be33-b304521ed610" },
+  { disc = 1, n = 3, title = "In My Time of Dying", mbid = "4b3b1445-9c36-4b9f-a38a-9ffa40671857" },
+  { disc = 1, n = 4, title = "Houses of the Holy", mbid = "3e0cc204-4d17-484f-bec3-7c2a9727db36" },
+  { disc = 1, n = 5, title = "Trampled Under Foot", mbid = "f1339272-693e-4946-9779-9fc32a1f1c3f" },
+  { disc = 1, n = 6, title = "Kashmir", mbid = "a1fdb787-067e-4777-b379-ded5d652346e" },
+  { disc = 2, n = 1, title = "In the Light", mbid = "19595942-7585-4172-8997-c77568161383" },
+  { disc = 2, n = 2, title = "Bron‐Yr‐Aur", mbid = "677cf0a2-a7cc-4581-931b-2b0b7d095b0c" },
+  { disc = 2, n = 3, title = "Down by the Seaside", mbid = "be3ccb5a-c43a-4c57-b73f-16791160fe7d" },
+  { disc = 2, n = 4, title = "Ten Years Gone", mbid = "f9c860b8-076e-45d3-9799-05bc41ca97df" },
+  { disc = 2, n = 5, title = "Night Flight", mbid = "9fb4b64f-5b54-4bb4-87c7-b347e09e7860" },
+  { disc = 2, n = 6, title = "The Wanton Song", mbid = "849b0027-0cc9-4add-98fa-c5d470bbf8e1" },
+  { disc = 2, n = 7, title = "Boogie With Stu", mbid = "9657d67a-c597-4ec8-849a-b7d3806b4b80" },
+  { disc = 2, n = 8, title = "Black Country Woman", mbid = "082d4d32-9237-479c-8c56-bee5c1ae4b3a" },
+  { disc = 2, n = 9, title = "Sick Again", mbid = "edcdffc8-6875-4872-bda5-c61e1ea6913f" },
+]
+
+[[release]]
+mbid = "421d8343-6144-33cf-8197-02e8ea324951"
+title = "Trampled Under Foot / Black Country Woman"
+type = "single"
+date = "1975-04"
+tracks = [
+  { n = 1, title = "Trampled Under Foot", mbid = "250df080-74ce-4f23-bdda-b24d4a22fc9b" },
+  { n = 2, title = "Black Country Woman", mbid = "cefb22aa-2bde-479c-96e8-c1374dc0992a" },
+]
+
+[[release]]
+mbid = "e470c1be-07e0-3aed-9f91-118b4970eb5d"
+title = "Candy Store Rock / Royal Orleans"
+type = "single"
+date = "1976"
+tracks = [
+  { n = 1, title = "Candy Store Rock", mbid = "160fcf70-52f3-4c51-a7a3-f07b7a7918f9" },
+  { n = 2, title = "Royal Orleans", mbid = "1ca78e80-e26c-4df7-8460-70fca4077283" },
+]
+
+[[release]]
+mbid = "612475c3-b4fa-4d0a-bf0d-62f8cd9b4e8f"
+title = "Friends / Celebration Days"
+type = "single"
+date = "1976"
+tracks = [
+  { n = 1, title = "Friends", mbid = "c3af47c6-0731-4d48-9460-5388536af4f2" },
+  { n = 2, title = "Celebration Days", mbid = "b7715ccb-5a99-4fab-bd56-065d50ec8de0" },
+  { n = 3, title = "Since I've Been Loving You", mbid = "d9c83399-5c8a-4c66-804b-95ad757c8f1b" },
+]
+
+[[release]]
+mbid = "42f8acce-90fc-3471-a4cd-ace1ab816276"
+title = "Presence"
+type = "album"
+date = "1976-03-31"
+spotify = "3uhD8hNpb0m3iIZ18RHH5u"
+tracks = [
+  { n = 1, title = "Achilles Last Stand", mbid = "3af0b49d-842e-4a80-8714-7d46775682fa" },
+  { n = 2, title = "For Your Life", mbid = "decb7c06-25a5-42ad-9fc2-4b84dd7d2a0f" },
+  { n = 3, title = "Royal Orleans", mbid = "5b10d8f3-519b-4236-bb0f-1a841b0c3a4d" },
+  { n = 4, title = "Nobody’s Fault but Mine", mbid = "280319a6-8f6a-4296-80e6-78151dcd55fb" },
+  { n = 5, title = "Candy Store Rock", mbid = "b6fc3b0c-144d-4767-af7e-693e08a69ae7" },
+  { n = 6, title = "Hots On for Nowhere", mbid = "1a91facf-fe2f-4a35-ae53-c82095a9f11b" },
+  { n = 7, title = "Tea for One", mbid = "39898b55-5bfa-4eb8-9880-900e995f80d8" },
+]
+
+[[release]]
+mbid = "859287da-a879-3917-bb34-7614732d8e31"
+title = "Fool in the Rain / Hot Dog"
+type = "single"
+date = "1979"
+tracks = [
+  { n = 1, title = "Fool in the Rain", mbid = "2ca181b6-0183-4813-baf7-b549b8cd455f" },
+  { n = 2, title = "Hot Dog", mbid = "82c0ea72-6ec7-4185-a092-ed7223d4bf71" },
+]
+
+[[release]]
+mbid = "2fbf4c3e-09e5-38f0-ae59-fbdc9ea16b87"
+title = "In Through the Out Door"
+type = "album"
+date = "1979-08-15"
+spotify = "1W5CtQ7Ng0kP3lXyz7PIT2"
+tracks = [
+  { n = 1, title = "In the Evening", mbid = "cc36789b-c48d-49aa-883a-f6f65880be5e" },
+  { n = 2, title = "South Bound Saurez", mbid = "b0986a94-f1e8-4156-9bca-4e3600588d34" },
+  { n = 3, title = "Fool in the Rain", mbid = "b59a4c6c-ba92-4d33-a218-c15152b63604" },
+  { n = 4, title = "Hot Dog", mbid = "9e7423c0-3eb1-4ca1-a32a-023b69ef2810" },
+  { n = 5, title = "Carouselambra", mbid = "ed5dbb68-b187-4429-8434-fc1d2a62ed3e" },
+  { n = 6, title = "All My Love", mbid = "65223e52-b792-4924-817e-6a30c32aafcb" },
+  { n = 7, title = "I’m Gonna Crawl", mbid = "79b675dd-f7c4-4bef-a924-0b18cf449535" },
+]
+
+[[release]]
+mbid = "61de0438-6c34-363f-904e-b4d6267c79b9"
+title = "Coda"
+type = "album"
+date = "1982-11-19"
+spotify = "56G9UnPmRifbubzPDJfAyd"
+tracks = [
+  { n = 1, title = "We’re Gonna Groove", mbid = "d6665d9f-feea-4fb3-9d1d-2b78104b1a12" },
+  { n = 2, title = "Poor Tom", mbid = "e53a33b8-d1fc-46d8-bac0-324ab0e5f0da" },
+  { n = 3, title = "I Can’t Quit You Baby", mbid = "92d4a5e2-9b1c-499f-ae77-6bb6a899b96b" },
+  { n = 4, title = "Walter’s Walk", mbid = "a5eab4b9-e03d-46c3-8b53-42243cf57c05" },
+  { n = 5, title = "Ozone Baby", mbid = "3b079c2b-14ac-4959-b52d-ee45c7d6e6f4" },
+  { n = 6, title = "Darlene", mbid = "53da5713-afcd-47bd-bbd1-522f5239bfdd" },
+  { n = 7, title = "Bonzo’s Montreux", mbid = "316f1a27-0631-4c27-b559-19b552b40227" },
+  { n = 8, title = "Wearing and Tearing", mbid = "6747eaa6-461b-4179-8614-5ae829f119ca" },
+]
+
+[[release]]
+mbid = "43b94b18-8f98-3771-8fa8-afa412f4c6ff"
+title = "Whole Lotta Love"
+type = "single"
+date = "1997-08"
+tracks = [
+  { n = 1, title = "Whole Lotta Love (edit)", mbid = "68350e80-c0f8-46e8-b5a8-9d829b215494" },
+  { n = 2, title = "Baby Come On Home", mbid = "73f4a5cd-9604-469a-af06-2af9dadda929" },
+  { n = 3, title = "Travelling Riverside Blues", mbid = "fa0cba60-d5d2-472b-90f2-86f6eb05931c" },
+]
+
+[[release]]
+mbid = "5983b6c6-acf3-414e-9f25-a5fed97bb58b"
+title = "Rock and Roll / Friends"
+type = "single"
+date = "2018-04-21"
+tracks = [
+  { n = 1, title = "Rock and Roll (Sunset Sound mix)", mbid = "d47ecdc2-1857-4cb3-8b83-d146e4db520d" },
+  { n = 2, title = "Friends (Olympic Studios mix)", mbid = "51eb9966-2d9a-45dc-b96d-931e5aea9048" },
+]

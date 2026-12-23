@@ -1,0 +1,542 @@
+format = 1
+artists = [
+  "aef5b6b3-c1f3-4dbb-9755-50842da36a63",  # Laurel Aitken
+  "1fec8bf5-5a5f-4d69-bea1-5178e2753e08",  # Laurel Aitken Band
+  "2c42cfe4-b5b3-4380-b2d3-6af7f456e697",  # Laurel Aitken & His Calypso Band
+]
+
+[[release]]
+mbid = "e202ec5f-fd89-4bc0-ad3e-2e9a59229e8f"
+title = "Heavenly Angel / Boogie Rock"
+type = "single"
+date = "1959"
+tracks = [
+  { n = 1, title = "Heavenly Angel", mbid = "8ea443c8-df83-4627-9161-427924ebc15e" },
+  { n = 2, title = "Boogie Rock", mbid = "4154d948-07b9-4d48-b85f-9767c7e03f17" },
+]
+
+[[release]]
+mbid = "e2ca55d9-4d1b-3613-8499-3f788a1ff662"
+title = "Boogie in My Bones / Little Sheila"
+type = "single"
+date = "1960"
+tracks = [
+  { n = 1, title = "Boogie in My Bones", mbid = "6c123d5a-9729-40fa-a8a4-974e620c5113" },
+  { n = 2, title = "Little Sheila", mbid = "5447ed9e-f76a-40ed-8861-1f14c40f25c5" },
+]
+
+[[release]]
+mbid = "5d8c9837-9a04-4844-8365-cf13d2eb0cb9"
+title = "Ska With Laurel"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "Streets of Glory", mbid = "23246cde-48d3-4818-bb09-93dce7dea1db" },
+  { n = 2, title = "Lonesome Traveller", mbid = "80542121-a8cb-4487-8703-036b55c46ede" },
+  { n = 3, title = "Madame Sorosie", mbid = "0f6f69a1-f68a-45b7-b03e-b3f48dbe6fba" },
+  { n = 4, title = "We Shall Overcome", mbid = "790f8ebd-e9eb-47e4-ae58-0a4de209b3b4" },
+  { n = 5, title = "Call the Doctor", mbid = "7e4aca6c-e55a-452d-b02b-223eb85176a4" },
+  { n = 6, title = "Freedom", mbid = "fb85d2c1-e809-4e73-9d11-f1d87de95f9f" },
+  { n = 7, title = "Hallelujah Train", mbid = "5d74fa24-8b15-4d6d-9f27-ff1e1a4f1502" },
+  { n = 8, title = "Looking for My Baby", mbid = "02e1cfa2-ac63-4b4d-af58-ef48afc25894" },
+  { n = 9, title = "Woman Is Sweeter Than Man", mbid = "5daaf1ef-677d-401d-b669-9e3a380ca360" },
+  { n = 10, title = "It's Coming Down", mbid = "c5e0b824-8370-4511-97ad-1d122e66fb0c" },
+  { n = 11, title = "Take Off My Pyjamas", mbid = "4f9e1124-0d5d-44bb-8828-1c812179a03a" },
+  { n = 12, title = "Leave My Woman Alone", mbid = "82655976-0257-4f42-ada8-4e8d815d22a1" },
+]
+
+[[release]]
+mbid = "e1889e76-a48a-4e13-80d8-3efdd414a948"
+title = "Says Fire"
+type = "album"
+date = "1969"
+tracks = [
+  { n = 1, title = "Fire", mbid = "1989370b-01eb-4ebe-b341-2dcea5692e82" },
+  { n = 2, title = "Worried Over Me", mbid = "516474c4-b862-44af-a203-e2eaf14efeee" },
+  { n = 3, title = "Halfway to Paradise", mbid = "1a9bf225-467e-40cf-b3da-b12b159899a8" },
+  { n = 4, title = "Coconut", mbid = "0ef25db4-0d85-48c0-97bc-f871e904f40a" },
+  { n = 5, title = "Quando Quando", mbid = "3a0d5102-5503-482d-b66c-aca8e7822bb4" },
+  { n = 6, title = "If You Need Me", mbid = "03457da5-cdf3-4bd5-b333-c17f32cbf43b" },
+  { n = 7, title = "La La La", mbid = "1d16b9d5-f464-46e6-85f9-1daf992a7226" },
+  { n = 8, title = "Rice & Peas", mbid = "58ff2dbe-5e24-4dbf-ba55-9c880516bd72" },
+  { n = 9, title = "Stand by Me", mbid = "e5e8ea22-0562-44c8-839b-de2e03c911cd" },
+  { n = 10, title = "Sunnyside", mbid = "0e0530c0-2cd1-4a41-8592-6758ef95a076" },
+  { n = 11, title = "Mr. Lee", mbid = "059ab00e-f295-4fe6-aede-54be3d8d7547" },
+  { n = 12, title = "Gonna Get Married", mbid = "9dc4c092-d31e-41f8-9352-d13d87b29b65" },
+]
+
+[[release]]
+mbid = "0298a981-a695-4e73-8dd4-82d7c9d0dc89"
+title = "Scandal in a Brixton Market"
+type = "album"
+date = "1969"
+tracks = [
+  { n = 1, title = "Scandal in a Brixton Market", mbid = "8d64d8cd-b36b-4ded-853b-fce174d67b92" },
+  { n = 2, title = "Madame Stragge", mbid = "f7d7b7b8-df9d-4b63-90f1-7afe15f77437" },
+  { n = 3, title = "Stupid Married Man", mbid = "74baa0b8-dfdd-4a4c-a25c-db63069b78f0" },
+  { n = 4, title = "Tammering", mbid = "42dd4420-5ea4-4be9-815a-9e85328558ac" },
+  { n = 5, title = "Have Mercy", mbid = "b3f146cd-d7b7-4814-a1d7-7236889b1bf9" },
+  { n = 6, title = "Night Cricket", mbid = "9935e849-5a38-45dc-8394-d4f4139bdeab" },
+  { n = 7, title = "Run Powell Run", mbid = "dbbcbd60-30e8-43f1-8c5a-9b3efbf8e125" },
+  { n = 8, title = "Teddy Bear", mbid = "66cb43d5-7cf3-49ce-b3df-b09b196a3f0d" },
+  { n = 9, title = "Mr. Soul", mbid = "ca6fbd08-66ac-47fa-9b36-35abe0a5e107" },
+  { n = 10, title = "Woke Up This Morning", mbid = "fe6791a6-6d5b-4331-be22-0935a59c13a2" },
+  { n = 11, title = "Babylon", mbid = "2d2bb501-b92e-4c68-93ff-6e7624ad8d91" },
+  { n = 12, title = "Stop the War in Vietnam", mbid = "6308a530-d796-44c2-b346-29f78066ad53" },
+]
+
+[[release]]
+mbid = "950f8ec7-4888-44d4-aa97-e6a8ece9ad26"
+title = "Woppi King"
+type = "single"
+date = "1969"
+tracks = [
+  { n = 1, title = "Woppi King", mbid = "aab81186-9520-40b6-9a91-d4f39583f0ad" },
+  { n = 2, title = "Mr. Soul", mbid = "86854c5a-2b5e-47fe-a340-7407dcff8b69" },
+]
+
+[[release]]
+mbid = "f89ef399-3dc5-4fd3-9f36-2750a7595c2e"
+title = "The High Priest of Reggae"
+type = "album"
+date = "1970"
+tracks = [
+  { n = 1, title = "Jesse James", mbid = "208aca03-f865-47ab-9402-00f53ac11fc3" },
+  { n = 2, title = "Mr. Popcorn", mbid = "38147c4d-db08-4c17-ad86-a620e27eb27a" },
+  { n = 3, title = "I Got to Have Your Love", mbid = "0a9b2eb3-80b5-490f-92d4-b94a04dab211" },
+  { n = 4, title = "John B", mbid = "326bb28d-a95e-4867-9027-0b73715364e0" },
+  { n = 5, title = "Shoo Bee Shoo Bee", mbid = "0b34cd5f-d83c-4d11-a57c-7f32854bde46" },
+  { n = 6, title = "Hailes Selaise", mbid = "d5a8b625-ba02-4057-b630-cbf36f351a8c" },
+  { n = 7, title = "Landlords & Tenants", mbid = "137b6f2d-bd90-498f-8031-71fe64b6194e" },
+  { n = 8, title = "Save the Last Dance", mbid = "87b0c13d-e96a-463c-a516-4465ad0cfd36" },
+  { n = 9, title = "Walk Right Back", mbid = "38e82d2e-c3a8-4371-ac93-3d5478c33b5f" },
+  { n = 10, title = "Don't Be Cruel", mbid = "bef02266-1918-4a5c-b176-fcc6e2560b3e" },
+  { n = 11, title = "Woppi King", mbid = "8555d759-e430-4f18-bdf8-7a5d85c12f78" },
+  { n = 12, title = "Suffering Still", mbid = "d3ecf4cf-8ab7-40ba-a6a4-257a49b991c7" },
+]
+
+[[release]]
+mbid = "77469b15-9711-4ad9-ab8f-629766a8a673"
+title = "The Fantastic Laurel Aitken"
+type = "album"
+date = "1972"
+tracks = [
+  { n = 1, title = "Baby Please Don't Go", mbid = "87b9ee5a-f016-4fdc-8186-3c3457cf658c" },
+  { n = 2, title = "Sex Machine", mbid = "7c82ee6b-aee6-4b31-964f-4fca212403b6" },
+  { n = 3, title = "Heile Heile", mbid = "c6d864a5-a398-4c7e-aa73-44d5839f2b7f" },
+  { n = 4, title = "Chop Chop Rock", mbid = "276b82d3-f6bb-4c8d-a62e-b1cda7bf99dd" },
+  { n = 5, title = "Can't Turn Your Back On Me", mbid = "bd8b1b76-183e-4f2c-9a62-32566dc36cbb" },
+  { n = 6, title = "Since You Left", mbid = "ad88e3d8-8a95-4109-ba8d-b57e2f394cb3" },
+  { n = 7, title = "Do the Boogaloo", mbid = "bd0429f2-07b3-48ed-bc41-aec2ec3d9229" },
+  { n = 8, title = "Soul of Africa", mbid = "e4819d82-d66e-4e18-8c4c-772e757f7884" },
+  { n = 9, title = "Dancing With My Baby", mbid = "3c102d60-ca95-4ec0-af3d-14394a0e50ae" },
+  { n = 10, title = "Dallas Texas", mbid = "fda4af25-5558-42db-855f-d9c7bcf9d6d4" },
+  { n = 11, title = "Rock Steady", mbid = "28a9e60c-1eb4-4c57-96b2-da869fab8824" },
+  { n = 12, title = "Reggae Mood", mbid = "3918d0eb-4f83-4679-bdfe-d7d3f889d81f" },
+]
+
+[[release]]
+mbid = "681cfdcf-e7b5-35fb-8320-ab4bb0cc705d"
+title = "Ringo the Gringo"
+type = "album"
+date = "1990"
+tracks = [
+  { n = 1, title = "I Love You, Yes I Do", mbid = "dc21e564-9d9b-49d3-a3e6-5003cfc5346e" },
+  { n = 2, title = "Lookin' in the Mirror", mbid = "e902f46c-f4b4-49b3-8099-b23fc996f216" },
+  { n = 3, title = "Night Train to Tokyo", mbid = "50643212-8c9f-4ed2-a079-96aae6471d83" },
+  { n = 4, title = "Don't Turn Your Back", mbid = "138cf1b8-7d07-47b1-af86-7bba7362e3f4" },
+  { n = 5, title = "Rock With You Tonight", mbid = "ac3b447c-5959-4b8d-89ee-daba47e868a8" },
+  { n = 6, title = "Ringo the Gringo", mbid = "be706c6b-55ce-4e41-988c-00436e2fad5e" },
+  { n = 7, title = "Peggy Sue", mbid = "68068159-097e-45ab-8fd3-fcd6532389e3" },
+  { n = 8, title = "Going Back to the Frontline", mbid = "1169cdf6-12fb-4cb7-af7b-89388196ee15" },
+  { n = 9, title = "Rude Boy Dream", mbid = "e19f96d5-6da8-4246-b92a-1131d1883b57" },
+  { n = 10, title = "Hitchhike", mbid = "8e68f55f-8b1d-4311-a173-f2e7fad4ffdd" },
+  { n = 11, title = "Hey Little Girl", mbid = "b41a0f22-fd41-4d99-93da-76ed6417508c" },
+  { n = 12, title = "Sally Brown", mbid = "2c48cbeb-d1b1-41a0-9ef1-20f16e78354c" },
+  { n = 13, title = "Since You Went Away", mbid = "9cd2525c-6aaa-4cab-b049-75e3bf23a754" },
+  { n = 14, title = "Je T'Aimerai Toujours", mbid = "6ad375d4-693e-4c70-8d3e-b5c846459138" },
+  { n = 15, title = "Eh Mon Amour", mbid = "9d771b8a-997c-456e-a6bf-e5ab50fdfad5" },
+]
+
+[[release]]
+mbid = "64b551a8-b201-312a-96dd-bfc872f190f0"
+title = "The Long Hot Summer"
+type = "album"
+date = "1991-10-10"
+tracks = [
+  { n = 1, title = "Bad Minded Woman", mbid = "3e928b63-576d-44aa-8932-06fb7a3959fd" },
+  { n = 2, title = "Adam and Eve", mbid = "0dc9bd37-2df9-418d-b488-6d344f3c1fe0" },
+  { n = 3, title = "Hometown", mbid = "e907c728-a799-4641-a646-a46486bc8dce" },
+  { n = 4, title = "Devil or Angel", mbid = "7ffd81b8-c93c-48a7-90a4-3ed99ce74ea5" },
+  { n = 5, title = "Sunshine", mbid = "4a30af7b-0854-4265-82f9-41eb4d6d88d1" },
+  { n = 6, title = "Freedom Train", mbid = "26eb1040-0342-404e-9b57-a312b2e79b6d" },
+  { n = 7, title = "Life", mbid = "2de7040a-7b0e-43d7-86af-468797f9b1a9" },
+  { n = 8, title = "Fire", mbid = "41d36238-bde5-4be9-bd42-06287a06c131" },
+  { n = 9, title = "The Saint", mbid = "6f7ae239-1c7d-4471-9056-a26b61dae052" },
+  { n = 10, title = "Mary", mbid = "964e99cb-bf93-48c5-82c0-efa756317b80" },
+  { n = 11, title = "Peace Perfect Peace", mbid = "7843575c-5401-4325-bd7f-e96cc6f9a773" },
+  { n = 12, title = "Lion of Judah", mbid = "017c129a-abd7-4f91-b1da-eafba0698a21" },
+]
+
+[[release]]
+mbid = "811901dd-d41f-3081-9fab-f11e7d0e7860"
+title = "The Story So Far"
+type = "album"
+date = "1995"
+tracks = [
+  { n = 1, title = "Roll Jordan Roll", mbid = "158ba5a4-d0dc-4073-9b41-69aae118d104" },
+  { n = 2, title = "Little Sheila", mbid = "f7e0e8ea-0094-45d2-bf2c-1758eebc4a6d" },
+  { n = 3, title = "Boogie in My Bones", mbid = "f3ccd924-e165-4cf2-847c-bcea8447b321" },
+  { n = 4, title = "Bartender", mbid = "65dddb09-9e3b-4afe-9829-a01be5b98438" },
+  { n = 5, title = "Its Too Late", mbid = "f895f7d0-72d9-49ae-9576-22c371bd8fb6" },
+  { n = 6, title = "Zion City", mbid = "bb0ef86e-4cda-4e12-aacf-5368ed54fd2e" },
+  { n = 7, title = "Sugar Sugar", mbid = "c26e7966-d5c5-470f-89bb-078626aaabc0" },
+  { n = 8, title = "Bad Minded Woman", mbid = "3101d539-3ce6-4b2a-b29a-1d46aeb9772f" },
+  { n = 9, title = "Rudi Got Married", mbid = "edc3c669-c849-411b-973c-bcd3d90173d0" },
+  { n = 10, title = "Sally Brown", mbid = "085b7b2c-d848-498a-a8f0-e6881a67bbd5" },
+  { n = 11, title = "Mad About You", mbid = "c4bdd0e2-eadf-4796-bf22-72f0585dd928" },
+  { n = 12, title = "Sahara", mbid = "53551250-c7bc-4de8-9d0a-d48ac6de4e48" },
+  { n = 13, title = "Boogie With the Bartender", mbid = "8edee6a6-b7e8-456a-9ca8-17eb76e94342" },
+]
+
+[[release]]
+mbid = "1ce89fe9-0f4b-3f06-8248-b144b3dd2309"
+title = "Woppi King"
+type = "album"
+date = "1997"
+tracks = [
+  { n = 1, title = "Woppi King", mbid = "275f2dc3-cfe4-46eb-bfcd-f3e9714b936b" },
+  { n = 2, title = "Everybody Suffering", mbid = "52a080e8-e04c-438d-b4bb-074f5833a4e3" },
+  { n = 3, title = "Deliverance Will Come", mbid = "02a165d7-3d07-4da3-8ca8-ebb3262365f4" },
+  { n = 4, title = "Babylon", mbid = "8afe6eed-4459-4352-bcf9-d5220b8cfbb9" },
+  { n = 5, title = "Big Fight In Hell Stadium", mbid = "6563e634-b365-4402-b3e3-0174539bdf69" },
+  { n = 6, title = "Pussy Price", mbid = "65debfa5-521f-4738-8fd5-97257355273c" },
+  { n = 7, title = "Gimme Back Me Dollar", mbid = "6cad26c4-cca9-4cc6-8f62-94afc5fef647" },
+  { n = 8, title = "Have Mercy", mbid = "0b3711cf-15e1-44da-9298-b43699e9f05b" },
+  { n = 9, title = "Hailes Selassie", mbid = "ec6ff374-3037-4a42-ad90-756c1ad2f4d2" },
+  { n = 10, title = "Heile Heile (The Lion)", mbid = "608a9b4d-df17-43cd-ac9a-9efae540af68" },
+  { n = 11, title = "Freedom", mbid = "dcb855af-e56b-41b2-ba29-ba8343032119" },
+  { n = 12, title = "Babylon Gone", mbid = "866d780d-f307-4b3e-8482-f0994cd501f8" },
+  { n = 13, title = "Suffering Still", mbid = "efb365fb-158f-45b6-b0b8-4c4b877a72f0" },
+  { n = 14, title = "Landlords & Tenants", mbid = "14c1d5ea-c977-40e6-b746-fb1a17215984" },
+  { n = 15, title = "Jesse James", mbid = "e46cb68d-c8ad-40fd-ba5b-207525b5e6f3" },
+  { n = 16, title = "Stop The War In Vietnam", mbid = "ee74b8e7-a13c-443e-8a4d-fbd81d2f911d" },
+  { n = 17, title = "Run Powell Run", mbid = "9e412295-d572-4425-8abd-0acb35b8dc90" },
+  { n = 18, title = "Tammering", mbid = "91bbcf4a-aada-41f2-9c31-848c7a1f1a88" },
+  { n = 19, title = "Blues Dance", mbid = "9d6695b3-8b5a-4f7d-a74e-029d8e9adf0d" },
+  { n = 20, title = "Reggae Prayer", mbid = "742b8489-1fe1-4471-9d97-337a5573a0fd" },
+]
+
+[[release]]
+mbid = "922721a6-bf6a-3225-9276-ccc97da42842"
+title = "The Pama Years"
+type = "album"
+date = "1998"
+tracks = [
+  { n = 1, title = "Apollo 12", mbid = "848bb0f0-f196-4c6b-8b38-b4b0ca7be5da" },
+  { n = 2, title = "Donkey Man", mbid = "99ad6d8d-46a3-46c3-bffe-370a64374e32" },
+  { n = 3, title = "John B", mbid = "3a85ebea-267d-457c-8bba-dc87fc9984f3" },
+  { n = 4, title = "Walk Right Back", mbid = "043ad1d8-a965-4b9d-aa85-3fa930e0ba03" },
+  { n = 5, title = "Scandal In Brixton Market", mbid = "a441f4ef-4d23-4d20-a221-95fa69900352" },
+  { n = 6, title = "Don't Be Cruel", mbid = "8918dfac-b82f-4c91-a62f-aa143bcd33f7" },
+  { n = 7, title = "Benwood Dick", mbid = "66c988b5-80ee-4d7e-bced-45ea547296f8" },
+  { n = 8, title = "Blue Mink", mbid = "1d31ad22-f7a2-4fe1-a543-8977b9458bf0" },
+  { n = 9, title = "Soul Jerker", mbid = "3394b9ea-9c14-4464-ae8b-17cd33783102" },
+  { n = 10, title = "Reggae 69", mbid = "c063a41b-cdfa-4835-919e-5fe775328d56" },
+  { n = 11, title = "I Got To Have Your Loving", mbid = "148977a5-ae35-4942-9735-3aa1c12b87ff" },
+  { n = 12, title = "I Will Never Let You Down", mbid = "5b64ec54-4c2c-4518-93ef-1aa68a07790a" },
+  { n = 13, title = "Baby Please Don't Go", mbid = "797cd793-8c4e-4a2e-a3c3-e453bb70a7b5" },
+  { n = 14, title = "Reggae Popcorn", mbid = "a13e42ba-315c-450d-9cf6-42950eada868" },
+  { n = 15, title = "I'll Never Love Any Girl", mbid = "fc9c8a24-35b7-430b-8b8d-e05512cb3624" },
+  { n = 16, title = "The Best I Can", mbid = "36139856-ba02-4eef-b333-8dcebb7135c4" },
+  { n = 17, title = "True Love", mbid = "75ecdcb8-f4a1-49ef-a7f7-14c1148e7821" },
+  { n = 18, title = "Save The Last Dance", mbid = "9e87fd98-8378-4dcc-b6f7-f43691f6bbc4" },
+]
+
+[[release]]
+mbid = "2327b813-4452-3a40-a277-5ccdf10cbcd3"
+title = "En español"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "La paloma", mbid = "eb9eb01b-5d9e-4077-ab5a-9a76f8b22380" },
+  { n = 2, title = "Negro", mbid = "7f423422-2423-4f71-be9f-440955115dac" },
+  { n = 3, title = "Médico brujo", mbid = "c876cb24-3836-4b5f-8da5-9210682f817d" },
+  { n = 4, title = "Quizás quizás", mbid = "15fd9972-df80-44a8-b1e4-66b761aeb1a8" },
+  { n = 5, title = "Auge y caida", mbid = "c622eb87-a587-4236-9c8a-c8d015247943" },
+  { n = 6, title = "Niña niña", mbid = "c0f13cd1-c32d-4673-8449-de1044bb7245" },
+  { n = 7, title = "Ojos sexys", mbid = "5aefda5f-63be-4182-9886-d5f5496c2b27" },
+  { n = 8, title = "Perfidia", mbid = "12ffa37e-c3f0-4d34-8e57-f7d613cff3bf" },
+  { n = 9, title = "Sahara", mbid = "bf3a60bc-cb68-48e7-847d-2d00c12d9d7c" },
+  { n = 10, title = "Mi vida sin tu amor", mbid = "cdc158e8-6c9c-44e9-ab11-d86994edea7b" },
+]
+
+[[release]]
+mbid = "adf42bfa-5d70-314d-bcc2-be69e4741c2b"
+title = "Ska Titans"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "Mood for Ska", mbid = "37fb145c-0c26-4376-804b-36dc609ef1f4" },
+  { n = 2, title = "It's Too Late", mbid = "d16007fe-a89d-4bba-813a-3e6b26e7df04" },
+  { n = 3, title = "Same Old Song", mbid = "0a2c69fd-decc-46f5-b451-e703e8b1b4c3" },
+  { n = 4, title = "I Love You", mbid = "8ac4a970-880b-4ca8-b0f1-6760155344b5" },
+  { n = 5, title = "Come Down", mbid = "f29b971d-89de-4d0c-8c65-cb85a28f719a" },
+  { n = 6, title = "Summertime", mbid = "f8868fab-6143-49e7-a771-2087d8f078c1" },
+  { n = 7, title = "Rude Boy Dreams", mbid = "96e37604-3f91-4e48-8945-5776e1a4053f" },
+  { n = 8, title = "Bad Minded Woman", mbid = "083dbb1f-124b-4d68-9d3d-39509083af42" },
+  { n = 9, title = "Come Down (Live)", mbid = "3766de26-6c91-489e-8317-baba6061a878" },
+  { n = 10, title = "Sugar Sugar (Live)", mbid = "37411f8b-5de1-467f-b85e-d68715b3ce76" },
+]
+
+[[release]]
+mbid = "2af5396d-c2ce-34fe-8105-d45facf253d2"
+title = "Jamboree"
+type = "album"
+date = "2000"
+tracks = [
+  { n = 1, title = "Jamboree", mbid = "6ff141ff-a3e9-4285-9bc3-a7abb81590a4" },
+  { n = 2, title = "Dance Wid’ Me, Baby", mbid = "a3ba24c7-d431-4494-ad82-3844db124b74" },
+  { n = 3, title = "Get Ready Rock Steady", mbid = "6be7ec7b-1e1c-4c7f-8eaf-927a548d3d63" },
+  { n = 4, title = "Brown Eyed Girl", mbid = "baa52c8a-6c05-4e52-a1e7-0d110f7b0e6d" },
+  { n = 5, title = "Rudeboy Is Back in Town", mbid = "01038cd0-b66c-406f-a7b1-c2a670840129" },
+  { n = 6, title = "We People", mbid = "76494769-0cd9-410f-ac33-376282470f39" },
+  { n = 7, title = "Woman Is Sweeter Than Man", mbid = "02434fd2-f181-4008-a97a-773a6a364f70" },
+  { n = 8, title = "Pretty Baby", mbid = "046e5b51-ec51-4364-b273-b31fc41c8cb5" },
+  { n = 9, title = "Fulfillment", mbid = "19ae12db-c78b-4360-a5c6-8198fd47148b" },
+  { n = 10, title = "Cockroach", mbid = "bae21649-31f2-432f-8d52-1a3e05a407ee" },
+  { n = 11, title = "Rudeboy Dream", mbid = "0bb7d8b7-f72a-4e66-b219-bd30e668ac2e" },
+  { n = 12, title = "I’m Still in Love With You, Girl", mbid = "d19e1b92-7f67-4f09-b14d-4b3803a5cf85" },
+]
+
+[[release]]
+mbid = "8465ea28-61d2-40f0-abde-00d87a48be0e"
+title = "Laurel Aitken Meets Floyd Lloyd & The Potato 5"
+type = "album"
+date = "2000"
+tracks = [
+  { n = 1, title = "Tear Up", mbid = "d46a25af-92c0-4e06-837e-83de34e43854" },
+  { n = 2, title = "Jesse Jackson", mbid = "9e95e3e9-051b-4316-ba25-5869bea019cf" },
+  { n = 3, title = "Spin on Your Head", mbid = "fd56e29e-31f3-4652-92e4-3a5e35884e25" },
+  { n = 4, title = "Big City", mbid = "2e010f9a-db48-4e5c-85a7-3302e517c31e" },
+  { n = 5, title = "Western Special", mbid = "69706dd4-0bdb-4bd3-b1e9-1a784e857111" },
+  { n = 6, title = "Sally Brown", mbid = "73ed1d99-557e-46b2-8260-66c8634a674b" },
+  { n = 7, title = "Mad About You", mbid = "211d7271-8ef6-47db-945c-5d0554d1c8d5" },
+  { n = 8, title = "Sahara", mbid = "105c5c94-1cb5-4f32-8fcd-948033b43ae8" },
+  { n = 9, title = "Long Time (I've Been Watching You)", mbid = "31c9a97c-e0f3-4a0c-bd87-591fa8ef67ae" },
+]
+
+[[release]]
+mbid = "775149e4-00a2-4816-9ef3-7acd639edf4f"
+title = "Rocksteady Party"
+type = "album"
+date = "2001"
+tracks = [
+  { n = 1, title = "Rocksteady Party", mbid = "2a6bd592-0999-4a08-8d54-6d3104cf6c6b" },
+  { n = 2, title = "That Was Then", mbid = "3dd19bee-a863-4bdb-8175-b60e664bf5f2" },
+  { n = 3, title = "Do the Jerk", mbid = "aa650feb-2d58-4db2-a167-520157721148" },
+  { n = 4, title = "Burnin' Fire", mbid = "08bb6484-dc83-4c04-83cf-aeec3d17aa8a" },
+  { n = 5, title = "Pancho the Mexican Bandit", mbid = "a8c1c83c-51f0-4b68-9651-17e8d337ac7e" },
+  { n = 6, title = "Bluebeat Suit", mbid = "6910c0e3-de23-4eb6-9f9f-77d0c5dff842" },
+  { n = 7, title = "Things That I Do", mbid = "95407ba6-7779-46d0-9771-6abb7bd396ed" },
+  { n = 8, title = "Dial M for Murder", mbid = "d66ca841-1f85-4bf4-892a-fe5b0d55dd82" },
+  { n = 9, title = "Reburial", mbid = "976154a6-2dab-466d-b698-16f69c17a7ae" },
+  { n = 10, title = "Car Chase", mbid = "3966120c-e6f9-4d4d-83c8-7080ad9b041c" },
+  { n = 11, title = "Got to Go", mbid = "95f6631f-37fe-41f5-8b9a-635a33c48c6f" },
+  { n = 12, title = "He Man Versus Skeletor", mbid = "a20f491a-802b-4732-95d5-db4ecc073b33" },
+]
+
+[[release]]
+mbid = "68e10e65-c5ee-31dc-bc75-c19bee68c9b4"
+title = "Rudi Got Married"
+type = "album"
+date = "2004-07-18"
+tracks = [
+  { n = 1, title = "Rudi Got Married", mbid = "0e113d2d-c6aa-4aac-bbd9-60b327e76b05" },
+  { n = 2, title = "Honey Come Back to Me", mbid = "f5989b77-51e7-4adc-91ec-a178559a3e3f" },
+  { n = 3, title = "Big Fat Man", mbid = "1d1e6026-702a-420c-bc46-0fda5c6e804e" },
+  { n = 4, title = "It's Too Late", mbid = "5ca76e4c-99e6-47ed-a459-6229c6fb00bb" },
+  { n = 5, title = "Mad About You", mbid = "48c195cd-d0c6-4d71-97c4-48e46b06eeae" },
+  { n = 6, title = "Sahara", mbid = "323b6ed1-bc21-47f0-ab2c-c74d8dbe5e4a" },
+  { n = 7, title = "Skinhead", mbid = "5c7f8b11-7f9e-4e37-b0ef-c381355efd54" },
+  { n = 8, title = "Hey Little Girl", mbid = "c66cd8d5-0bee-4ce7-ac1d-80b4ebec47ca" },
+  { n = 9, title = "Sally Brown", mbid = "c151208d-1c5d-4ed6-ac87-210b03836d1c" },
+  { n = 10, title = "Je T'aimerai Toujours", mbid = "524ef9d2-1e93-4b4c-aadd-daa8c0483906" },
+  { n = 11, title = "Eh Mon Amour", mbid = "b67ac296-8b75-449a-83c9-f6af9e9fcce0" },
+  { n = 12, title = "Don't Turn Your Back", mbid = "bc591e06-6903-45f0-9a5b-a764b775e09d" },
+  { n = 13, title = "I Love You, Yes I Do", mbid = "f0c8d07a-e641-4f16-bd85-0c67ef62e963" },
+  { n = 14, title = "Peggy Sue", mbid = "88edcbf7-5117-478e-8ec7-db21d95e7a66" },
+  { n = 15, title = "Rude Boy Dream", mbid = "46311738-891c-4023-bee1-49bee6279583" },
+  { n = 16, title = "Hitchhike", mbid = "7789ab34-2d0d-41ea-9c3a-b15c1d722f1d" },
+  { n = 17, title = "Ringo the Gringo", mbid = "3643640f-3379-44ce-9578-0cf5c2249b69" },
+  { n = 18, title = "Skinhead (12\" edit)", mbid = "ec9793c6-3a86-40fb-add1-d6e7048659d7" },
+]
+
+[[release]]
+mbid = "02b99039-d1e3-4ac8-8af3-7ecebaf72625"
+title = "Superstar"
+type = "album"
+date = "2005"
+tracks = [
+  { n = 1, title = "Superstar", mbid = "353fd52d-7c5b-4e69-9ec1-87f0b990cdf1" },
+  { n = 2, title = "If You Need Good Loving Tonight", mbid = "c136cb3c-babd-4627-823c-e61e4ab4e363" },
+  { n = 3, title = "Rum & Coconut Water", mbid = "8573cb63-4b1d-4c74-bb17-fe2504530d5a" },
+  { n = 4, title = "Something's Got to Be Wrong", mbid = "d3139819-8e52-47e0-82ff-8b2623c115a9" },
+  { n = 5, title = "Oooh Baby", mbid = "b56d5102-1f2e-48aa-8590-b15d0d8ea3ea" },
+  { n = 6, title = "Dance to the Music", mbid = "657feacd-2446-49ac-b606-73826c0bfa27" },
+  { n = 7, title = "Gloria", mbid = "00557ed5-b062-4eaf-ae99-0602b3a7b59d" },
+  { n = 8, title = "People of the World Unite", mbid = "920ff16d-117b-4a21-9569-32d122bbb828" },
+  { n = 9, title = "Down in Africa", mbid = "cdebd544-907f-4dbe-b516-2a4031b3f64e" },
+  { n = 10, title = "Maria", mbid = "2f39c0b0-1bf3-42e7-9b8b-fde449f15d2a" },
+  { n = 11, title = "Who Say", mbid = "739636e0-0eff-4074-8c28-b6e9a8861523" },
+]
+
+[[release]]
+mbid = "7a009738-a322-3cb3-8f6e-8819e348f926"
+title = "The Clash of the Ska Titans"
+type = "album"
+date = "2005"
+tracks = [
+  { n = 1, title = "In the Mood for Ska", mbid = "eb0f56e2-9f7a-43e3-9552-db9e1f6bb912" },
+  { n = 2, title = "It’s Too Late", mbid = "068bf3f5-6823-4408-94ed-02e9f82c290c" },
+  { n = 3, title = "Same Old Song", mbid = "cfe3c33d-d86a-4118-9977-aa88d6dea78d" },
+  { n = 4, title = "I Love You", mbid = "4256f4ac-1f81-463d-9503-1df4fd9716bf" },
+  { n = 5, title = "Come Down", mbid = "32dca0cd-d589-42f7-a043-58c3910246c6" },
+  { n = 6, title = "Summertime", mbid = "f8868fab-6143-49e7-a771-2087d8f078c1" },
+  { n = 7, title = "Rode Boy Dreams", mbid = "13063dfd-678a-47fa-9948-98bbe8bf63ea" },
+  { n = 8, title = "Bad Minded Woman", mbid = "bc694677-2122-4f6f-b2e5-c45314deb1e7" },
+  { n = 9, title = "Come Down (live)", mbid = "365ba90e-f3e1-4f7b-9ae2-b9438a8a7ec2" },
+  { n = 10, title = "Sugar Sugar (live)", mbid = "536d012a-1f00-4288-8a1e-9c54a5022434" },
+  { n = 11, title = "Confucious (live)", mbid = "b390cb56-ae8d-418c-a471-3cc17319e946" },
+]
+
+[[release]]
+mbid = "6899ea59-5106-4a2b-ab4f-a30b11417764"
+title = "Original Cool Jamaican Ska"
+type = "album"
+date = "2009"
+tracks = [
+  { n = 1, title = "Fire", mbid = "798eea94-96d2-4a58-bed7-26f0e004bcec" },
+  { n = 2, title = "Freedom Train", mbid = "1fa5feb7-d4aa-4ce8-906d-9a7355aad2c8" },
+  { n = 3, title = "Peace Perfect Peace", mbid = "7000794e-9722-497b-9e43-cb37bfdea49f" },
+  { n = 4, title = "Bad Minded Woman", mbid = "a1710ed2-15c4-4ae3-82c6-abd1490cd1c8" },
+  { n = 5, title = "Devil or Angel", mbid = "59596b3a-88f7-4bd4-9f9e-7ba95a816cff" },
+  { n = 6, title = "You Are My Sunshine", mbid = "94a8a331-2eea-4ef9-b528-4092fb49fa90" },
+  { n = 7, title = "Hometown", mbid = "936f1925-b60c-405b-a8f0-db471c9d80de" },
+  { n = 8, title = "Life", mbid = "b9ecc25a-74e2-4a75-b7a4-8db034254d96" },
+  { n = 9, title = "Adam and Eve", mbid = "14fcd967-d333-49c2-b7fe-2339bb092ee8" },
+  { n = 10, title = "Mary", mbid = "6c2de7c7-4b38-40e8-a0bc-c18463ede369" },
+  { n = 11, title = "I Shall Remove", mbid = "8fcf1084-4201-46fc-ba83-f6ead130f7bc" },
+  { n = 12, title = "We Got to Move", mbid = "b9ebccd9-40fe-41dc-aa19-e6c6b9040d95" },
+  { n = 13, title = "What a Weeping", mbid = "4429bb46-52c8-470c-9242-21002697fc4d" },
+  { n = 14, title = "Zion City Wall", mbid = "9fc90faf-f85b-458a-b747-afd0cee1cdac" },
+  { n = 15, title = "One More River to Cross", mbid = "6d2a0a87-9a9c-4352-9784-20123b9bf9d2" },
+  { n = 16, title = "Lion of Judah", mbid = "ed147881-27e9-4431-af71-ff4fe0b323df" },
+  { n = 17, title = "Remember My Darling", mbid = "40334c26-3eec-48ec-a77e-91baee2b0589" },
+  { n = 18, title = "The Saint", mbid = "6bb3da9b-65e2-4e10-b5c4-722f14e3c499" },
+  { n = 19, title = "Go Gal Go", mbid = "d9878ca2-ac5f-4c78-8f5b-ca92fa5f048b" },
+  { n = 20, title = "Rock of Ages", mbid = "5a1893d8-6f61-49e7-827e-bed314c6ee48" },
+  { n = 21, title = "You Left Me Standing", mbid = "25a682b3-405e-4566-b358-a8ffd578fd34" },
+  { n = 22, title = "Bag a Boo", mbid = "64e4626a-9c47-4182-a783-a6261e43eef0" },
+  { n = 23, title = "Jericho", mbid = "162bfbb4-9c89-4654-b1fa-e0b49b9be114" },
+  { n = 24, title = "Yes Indeed", mbid = "1608e02f-4c65-4f7c-b160-b8e33a374839" },
+  { n = 25, title = "Let My People Go", mbid = "df7250ed-3709-4397-8b0c-dedd82b4698d" },
+  { n = 26, title = "Bachelor Life", mbid = "f391cf24-e8b3-4d8a-8321-f6c70df93b78" },
+  { n = 27, title = "You Was Up", mbid = "2a80823b-20be-4a2f-9a8e-cd6cddb07797" },
+  { n = 28, title = "Don't Stay Out Late", mbid = "8e6ba9e2-25f5-4526-a370-96929b7ee6a8" },
+  { n = 29, title = "Be Mine", mbid = "ff6cbff3-5374-4d9a-8813-6ee333d5c0ab" },
+]
+
+[[release]]
+mbid = "a3a038c9-b405-4de9-b705-cf1836742a59"
+title = "Ska Elite: Laurel Aitken"
+type = "album"
+date = "2015"
+spotify = "3i9jGed9tpl9qV3IDLwihp"
+tracks = [
+  { n = 1, title = "Brother David", mbid = "b4c36522-0322-414e-a183-ccea4dea1c63" },
+  { n = 2, title = "If It's Money You Need", mbid = "c3812b36-918c-40ed-bff9-20c5e4972f71" },
+  { n = 3, title = "I'll Love You More Everyday", mbid = "16a18713-3b83-4de5-b6e2-561372815c68" },
+  { n = 4, title = "Nebuchadnezzar", mbid = "d94907a1-487f-48a1-a9ef-d376eeac9512" },
+  { n = 5, title = "Rege Dege Ding", mbid = "08b5784a-5b7c-49b4-9991-e41f93ddd1ee" },
+  { n = 6, title = "Nightfall in Zion (aka Roll River Jordan)", mbid = "a143fec3-d065-407f-b981-f646e8fc35af" },
+  { n = 7, title = "Sweet Chariot", mbid = "7d14b732-32fb-4b69-b365-972284d773c9" },
+]
+
+[[release]]
+mbid = "f014efed-2892-4dd1-bdbb-ef4b80f29da3"
+title = "Skinhead Train / Kent People"
+type = "single"
+date = "2015-07-18"
+tracks = [
+  { n = 1, title = "Skinhead Train", mbid = "6ec2d9f7-44c6-4aa3-a705-6aaa16a3b28e" },
+  { n = 2, title = "Kent People", mbid = "a064957b-07c0-4ed8-ac1d-16035daf1f02" },
+]
+
+[[release]]
+mbid = "67b0772e-6814-4852-97b8-68a4308296a5"
+title = "Suffering Still / Reggae 69"
+type = "single"
+date = "2016-01-06"
+tracks = [
+  { n = 1, title = "Suffering Still", mbid = "5284481b-27e1-4bd1-b19e-97588ab600f1" },
+  { n = 2, title = "Reggae 69", mbid = "c9c2aac6-bece-498d-ae6d-c636400794df" },
+]
+
+[[release]]
+mbid = "94534ee9-519d-4710-9598-8339fc886b55"
+title = "Lawd Doctor / Big Fight in Hell Stadium"
+type = "single"
+date = "2017"
+tracks = [
+  { n = 1, title = "Lawd Doctor", mbid = "9ee34529-e4ff-4c38-ad21-3fb4a642c6e3" },
+  { n = 2, title = "Big Fight in Hell Stadium", mbid = "0233b345-21fe-4b1b-bc3c-85e8521d6e88" },
+]
+
+[[release]]
+mbid = "7fbf6a84-871b-4f05-9928-59df6cd37ad4"
+title = "Scandal in Brixton Market / Soul Jerker"
+type = "single"
+date = "2017"
+tracks = [
+  { n = 1, title = "Scandal in Brixton Market", mbid = "8d64d8cd-b36b-4ded-853b-fce174d67b92" },
+  { n = 2, title = "Soul Jerker", mbid = "137ecfef-1984-4c00-ae46-49b8d616de9b" },
+]
+
+[[release]]
+mbid = "9b53a9f0-25c7-4dab-87c3-faca8cf67a61"
+title = "Laurel Aitken & Friends"
+type = "album"
+date = "2018-05-11"
+spotify = "4ErYRVK4K2sKCY3CEV6QiY"
+tracks = [
+  { n = 1, title = "Outlaw", mbid = "47a17bcf-5e30-41ff-ab2f-35e6ddfdfce7" },
+  { n = 2, title = "Thief a Dollar", mbid = "ff4b3f7d-b20d-4053-887e-a8c8845e3627" },
+  { n = 3, title = "That Mink Is Blue", mbid = "1a6cb762-d01e-4eea-9f54-ca4fc4b89559" },
+  { n = 4, title = "Cost Rising", mbid = "63b01da5-c1cd-42bb-b452-081dbfea9d63" },
+  { n = 5, title = "Need Your Love", mbid = "2eeba36c-3b88-4551-89dc-81394f9957d7" },
+  { n = 6, title = "Pure Suffering", mbid = "b6a9526d-fcfa-49dc-aaf8-b39b4ebe4e0f" },
+  { n = 7, title = "Tearful Valley", mbid = "b21f774b-962f-4b51-920d-06308fd17f44" },
+  { n = 8, title = "Corner Where I'm Standing", mbid = "ef1235ae-37e4-4d1d-a2b9-78910990a11f" },
+  { n = 9, title = "Don't Go", mbid = "ba9b1278-e108-4d84-9f39-9c260161e14b" },
+  { n = 10, title = "Bird Song", mbid = "ac5ac21b-fdd0-4afe-bb70-5983011f2907" },
+  { n = 11, title = "Want to Be Free", mbid = "c0cc7b4f-8d57-43b6-9e1c-b1d7ea691d47" },
+  { n = 12, title = "Be True", mbid = "c8b70369-f987-47df-b2fa-a5ce8c253c2c" },
+  { n = 13, title = "Pop Go the Corn", mbid = "43fe3ba4-8cf6-4dea-87e3-5a758236c9da" },
+  { n = 14, title = "Best You Can", mbid = "63816e93-f4e7-4f42-8b66-ac04235043ef" },
+  { n = 15, title = "Bargain", mbid = "6e62034f-2090-4777-b682-8a1ba80e4f2f" },
+  { n = 16, title = "Groovy One", mbid = "e3fb64e4-1f50-4791-9a45-f6f9fe229f47" },
+  { n = 17, title = "Love Justification", mbid = "12810899-e198-4df2-b7e4-18094861fe69" },
+  { n = 18, title = "Proud Walk", mbid = "8e777d6e-bff9-4855-92c1-b0ad7544b7dc" },
+  { n = 19, title = "Need Love", mbid = "179328ca-81f0-434a-8f90-68dfac157e9f" },
+]
+
+[[release]]
+mbid = "d8b46bab-ce1e-46c8-8550-32ec3336c140"
+title = "Landlords & Tenants / Everybody Suffering"
+type = "single"
+date = "2021"
+tracks = [
+  { n = 1, title = "Landlords & Tenants", mbid = "a5a35138-f9c2-4575-af15-da3b092db507" },
+  { n = 2, title = "Everybody Suffering", mbid = "eb43a783-beae-4bf2-81af-bca000ea2d84" },
+]

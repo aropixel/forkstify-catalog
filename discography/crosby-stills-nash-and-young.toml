@@ -1,0 +1,126 @@
+format = 1
+
+[[release]]
+mbid = "9cb1ec5f-914b-40c0-acc3-3655f06c2a80"
+title = "Teach Your Children"
+type = "single"
+date = "1970"
+tracks = [
+  { n = 1, title = "Teach Your Children", mbid = "34bf8fd4-8800-4078-8d9c-f79fa5546cbd" },
+  { n = 2, title = "Country Girl", mbid = "529b3196-3355-4ebf-84f3-b78430be5d6a" },
+]
+
+[[release]]
+mbid = "3412fd44-c6e6-3a3b-b91a-964a055192ec"
+title = "Déjà vu"
+type = "album"
+date = "1970-03-11"
+spotify = "2DK35wc5YVGcttwf07f7y1"
+tracks = [
+  { n = 1, title = "Carry On", mbid = "34786ae6-45a8-47c0-b14e-a6620a3016cb" },
+  { n = 2, title = "Teach Your Children", mbid = "545f36d4-9bbc-45a6-9ef9-48069a3c92c9" },
+  { n = 3, title = "Almost Cut My Hair", mbid = "cff2e9ef-c4dc-4ee0-b6f9-90bdb41a915e" },
+  { n = 4, title = "Helpless", mbid = "2d5bd5b4-9d6a-40a0-a708-216da280f837" },
+  { n = 5, title = "Woodstock", mbid = "8a2f0375-f126-4e24-9afc-7aea53cf7932" },
+  { n = 6, title = "Déjà vu", mbid = "121c5dfd-f2e1-40b1-82ce-2c704c23cc09" },
+  { n = 7, title = "Our House", mbid = "69fac423-419e-4142-9beb-5347e608cea3" },
+  { n = 8, title = "4 + 20", mbid = "d9099fba-6236-4238-82c4-4acf774e05b6" },
+  { n = 9, title = "Country Girl: Whiskey Boot Hill – Down, Down, Down – “Country Girl” (I Think You’re Pretty)", mbid = "81ec824e-ae2c-4d34-a43c-f98f02912a9a" },
+  { n = 10, title = "Everybody I Love You", mbid = "16869823-1b0b-42cb-9681-593d8a9dc0d4" },
+]
+
+[[release]]
+mbid = "e4cf2693-da81-3072-a384-9f5d69e86054"
+title = "Ohio / Find the Cost of Freedom"
+type = "single"
+date = "1970-06"
+tracks = [
+  { n = 1, title = "Ohio", mbid = "607cf997-4a91-4f67-865d-0f1c6fa3ac73" },
+  { n = 2, title = "Find the Cost of Freedom", mbid = "40134d1e-d7c9-4c2c-93f9-e9b6507934b6" },
+]
+
+[[release]]
+mbid = "ad4094c9-7613-4387-8bdc-c4cca89f2684"
+title = "Live!"
+type = "ep"
+date = "1973"
+tracks = [
+  { n = 1, title = "Love The One You're With", mbid = "74e8ebe7-6da6-424d-8235-a1ad3e355170" },
+  { n = 2, title = "Teach Your Children", mbid = "60ec35a1-3017-4388-80f1-771035cbb458" },
+  { n = 3, title = "Chicago", mbid = "22bb2250-d06b-412e-9b29-7e48ad114db6" },
+  { n = 4, title = "Ohio", mbid = "c8b6497e-494f-47ea-9667-9f9eee2e20d0" },
+]
+
+[[release]]
+mbid = "08672fc7-60f0-407a-b5d6-21546e129669"
+title = "American Dream"
+type = "single"
+date = "1988"
+tracks = [
+  { n = 1, title = "American Dream (LP-vers.)", mbid = "7b30f253-ab0a-40f0-a16b-bbae59e61880" },
+  { n = 2, title = "Compass (LP-vers.)", mbid = "27a822b1-e70b-412b-af08-bb73084ee867" },
+  { n = 3, title = "Soldiers of Peace (LP-vers.)", mbid = "0cd05bcd-d35b-43cf-85f6-295e2ecf8c6c" },
+]
+
+[[release]]
+mbid = "c6156273-c3ff-3d0c-98df-b2f85787b668"
+title = "American Dream"
+type = "album"
+date = "1988-11-18"
+spotify = "0o3kj09k9lKCisAfkfUSN2"
+tracks = [
+  { n = 1, title = "American Dream", mbid = "7b30f253-ab0a-40f0-a16b-bbae59e61880" },
+  { n = 2, title = "Got It Made", mbid = "7ed5be81-54bb-4d41-a380-4db03d80b63e" },
+  { n = 3, title = "Name of Love", mbid = "67851623-a018-4dd9-a101-216d56e43768" },
+  { n = 4, title = "Don’t Say Good-Bye", mbid = "3f5aa4d7-41d3-4cd7-b860-8b2d86bc6d90" },
+  { n = 5, title = "This Old House", mbid = "d8e42937-390d-4483-8fc8-ea4dfd5f3661" },
+  { n = 6, title = "Nighttime for Generals", mbid = "ce2c507a-3aaa-4c24-9394-da34fc43dfe2" },
+  { n = 7, title = "Shadowland", mbid = "f285a97b-e580-4ad7-8ccf-0d0ec82c7725" },
+  { n = 8, title = "Drivin’ Thunder", mbid = "3bc2dc9e-2bee-4fca-a86b-4d5d00d843ec" },
+  { n = 9, title = "Clear Blue Skies", mbid = "acb1dc28-6f74-4822-a923-f631a4b33fda" },
+  { n = 10, title = "That Girl", mbid = "cdef7ebc-f66e-4b71-8e4c-32b922f4609c" },
+  { n = 11, title = "Compass", mbid = "27a822b1-e70b-412b-af08-bb73084ee867" },
+  { n = 12, title = "Soldiers of Peace", mbid = "0cd05bcd-d35b-43cf-85f6-295e2ecf8c6c" },
+  { n = 13, title = "Feel Your Love", mbid = "c798c93c-1f9c-4a0d-a946-463fa257b8db" },
+  { n = 14, title = "Night Song", mbid = "c96ab1b9-4787-4894-94a7-016eadf3a7f4" },
+]
+
+[[release]]
+mbid = "13edc84b-4951-3727-9337-4f5ab0bdb8f8"
+title = "Looking Forward"
+type = "album"
+date = "1999"
+spotify = "6z0iKmIUIFWtaZe0ar6yS6"
+tracks = [
+  { n = 1, title = "Faith in Me", mbid = "1319e442-c616-45db-aad2-60f0bc5b9965" },
+  { n = 2, title = "Looking Forward", mbid = "3cff8611-0200-490d-a6f0-8bc687aedc6c" },
+  { n = 3, title = "Stand and Be Counted", mbid = "b37a75ea-00c8-44c0-b89c-231fef7952ce" },
+  { n = 4, title = "Heartland", mbid = "241bc9f6-0f3a-4141-8e77-3c67bfa4b5ff" },
+  { n = 5, title = "Seen Enough", mbid = "2a3e6b4b-1198-4023-884b-e293603ee2dd" },
+  { n = 6, title = "Slowpoke", mbid = "95913401-8b03-421c-ba55-b468efdb5319" },
+  { n = 7, title = "Dream for Him", mbid = "5d72d531-fea6-4779-89ca-e142ba33cebe" },
+  { n = 8, title = "No Tears Left", mbid = "ee2ab3ed-6547-4b3e-884e-065836594f9b" },
+  { n = 9, title = "Out of Control", mbid = "16535aaf-b860-45cc-a6c0-69f4d194d16d" },
+  { n = 10, title = "Someday Soon", mbid = "2b0a8dc2-0275-46b6-8aef-1a267f61824d" },
+  { n = 11, title = "Queen of Them All", mbid = "ee9a4459-fc03-4f02-a59c-2296dd99e7a4" },
+  { n = 12, title = "Sanibel", mbid = "76bb84bb-38e5-4cc1-ae96-cdd52caf9ef9" },
+]
+
+[[release]]
+mbid = "2dd1ef61-a8ed-46fc-a9d7-a9a95df9cb23"
+title = "CSNY / Déjà Vu"
+type = "album"
+date = "2008"
+tracks = [
+]
+
+[[release]]
+mbid = "7565a948-ba10-40bb-a4de-9b3469e1e0c2"
+title = "Ivory Tower (outtake)"
+type = "single"
+date = "2021-03-31"
+spotify = "1v8zdJ1skF6Zim0XTEU3Wj"
+tracks = [
+  { n = 1, title = "Ivory Tower (outtake)", mbid = "2b954e2b-7b30-42c1-bd3b-8becf45ddb9a" },
+  { n = 2, title = "Birds (demo)", mbid = "11584b72-2115-45b9-842c-8c4ab525bfb5" },
+]

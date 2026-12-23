@@ -1,0 +1,489 @@
+format = 1
+
+[[release]]
+mbid = "7e5dd42e-240b-4fc6-a160-1ced4241eb7d"
+title = "L’Empereur"
+type = "album"
+date = "2008"
+spotify = "2MuAJZ3llRGD52o0Loef7C"
+tracks = [
+  { n = 1, title = "Ce n'est que moi", mbid = "cc7bfc69-a4c0-4dc6-acec-03ac187b7b37" },
+  { n = 2, title = "L'Empereur", mbid = "fc50426c-8281-4d87-971c-e46537266e56" },
+  { n = 3, title = "Si si si gros", mbid = "fdbb886a-f623-4f16-a673-547814597d06" },
+  { n = 4, title = "Caillera mentalité", mbid = "c373f989-b480-43c8-8942-29f4f2ebd37f" },
+  { n = 5, title = "Le rap c'est un peep-show", mbid = "781d4c44-63af-4f0d-b92d-db482564f065" },
+  { n = 6, title = "Chiennete musique", mbid = "5b1420d9-474e-48fb-8556-52aa563d9bb7" },
+  { n = 7, title = "L'Envahisseur", mbid = "22de7ce3-7aa2-4cc2-8ff5-816b9274b07e" },
+  { n = 8, title = "L'Axe du mal", mbid = "80a87c10-7719-430c-85bd-f075577e5bcd" },
+  { n = 9, title = "Mon histoire", mbid = "1a226d29-c2bd-46d2-98eb-6e8f072c0b73" },
+  { n = 10, title = "Souvenirs du bled", mbid = "99feb550-cba8-4273-b2ee-b701d0332613" },
+  { n = 11, title = "Alerte générale", mbid = "c9f9ae14-238d-4225-b3bc-e4d08778a1d5" },
+  { n = 12, title = "On nique tout", mbid = "e2d5439f-357d-4871-837c-70184819185f" },
+  { n = 13, title = "Y'a pas d'heure", mbid = "2b46a033-f656-41d5-bd01-64dac25de92b" },
+  { n = 14, title = "La Voix d'en bas", mbid = "f64c003e-0a8a-497c-bc13-c75e07b00ca0" },
+  { n = 15, title = "Respect aux femmes", mbid = "230496d8-8248-416f-a714-e18837563177" },
+  { n = 16, title = "3 issues", mbid = "7b643fca-69c2-4dce-8299-cf23b1212585" },
+  { n = 17, title = "Banlieue sud", mbid = "a6cb1b27-39b0-4814-923a-151e0096c585" },
+  { n = 18, title = "Machine à écrire", mbid = "593c956e-8c5d-44de-a1e1-8413551fec7e" },
+  { n = 19, title = "On crève a petit feu", mbid = "664a4298-af1d-45bc-b256-3e3fe7a4119f" },
+  { n = 20, title = "Bande de chiennasses", mbid = "a21d57ff-04b1-4fe3-9117-906ea2320431" },
+  { n = 21, title = "44 mesures de terreur", mbid = "58c0a51a-5208-4b60-9753-9d2d34d7dde5" },
+]
+
+[[release]]
+mbid = "30665df8-a615-4d41-a267-560a49b7e143"
+title = "Alkpote et la crème d’Ile 2 France"
+type = "album"
+date = "2010-04-12"
+tracks = [
+  { disc = 1, n = 1, title = "Chambre de torture", mbid = "f322f08a-2270-4e6b-b613-993b62e0a6d0" },
+  { disc = 1, n = 2, title = "Allez boom", mbid = "ea35c9f5-3e7e-4bb6-af49-4a39f3611ca2" },
+  { disc = 1, n = 3, title = "Bande de putain de sales putes", mbid = "7cc998cc-b58b-46c2-a6ce-e258171d43a6" },
+  { disc = 1, n = 4, title = "La plus belle des crasses", mbid = "0c711dad-b789-4e14-93bb-8dfc745d37f9" },
+  { disc = 1, n = 5, title = "Mise a mort programmée", mbid = "e7bb1649-81fe-4730-acc3-626ee4a78821" },
+  { disc = 1, n = 6, title = "Sous la grisaille", mbid = "a8374653-5775-4ee5-8938-b0a5726736ea" },
+  { disc = 1, n = 7, title = "Kalash et lance pierre", mbid = "47faa6a8-271b-4321-ba65-422c11189aa4" },
+  { disc = 1, n = 8, title = "Musik meurtriere", mbid = "7b16537d-d89c-432f-a0d9-e1ce9a030964" },
+  { disc = 1, n = 9, title = "Prosternation", mbid = "0ce6b3c9-8663-49eb-9d04-6319d31a8fa5" },
+  { disc = 1, n = 10, title = "Parafine", mbid = "4fb631ba-84a1-41b5-a72c-e76cff76cff7" },
+  { disc = 1, n = 11, title = "Instinct meurtrier", mbid = "c63b899c-c1c5-434c-b5ae-733f854782a3" },
+  { disc = 1, n = 12, title = "Hazba", mbid = "80e9bdf8-5047-4760-82df-5c057473b55c" },
+  { disc = 1, n = 13, title = "Les cornes du diable", mbid = "0a80727a-ccc0-4863-bc98-4c6366df682f" },
+  { disc = 1, n = 14, title = "A charge de revanche", mbid = "96feebd6-ecc3-4935-8a4a-69f827e4f1ac" },
+  { disc = 1, n = 15, title = "Nectarine", mbid = "57c5d8c9-8188-4b35-bac1-2300611a4c22" },
+  { disc = 1, n = 16, title = "Le son d'en bas", mbid = "7a2cc0e5-492c-427b-b19c-d33a18bfcf89" },
+  { disc = 1, n = 17, title = "Rai n bolide", mbid = "629da404-1ee4-4354-831b-597aab34d9a8" },
+  { disc = 1, n = 18, title = "Suce mes boules", mbid = "7ae5782e-713f-40ed-9ee5-e430d2e0df57" },
+  { disc = 1, n = 19, title = "Griffe du bitume", mbid = "8d1de5fb-5120-4ac3-bb50-c2b2d642c482" },
+  { disc = 1, n = 20, title = "Je reste fidèle", mbid = "fe5daf1a-a2b7-4357-821d-64f650261dc0" },
+  { disc = 1, n = 21, title = "Issus d'Afrique", mbid = "862527c2-2923-4555-bd13-4226aa5fec0d" },
+  { disc = 2, n = 1, title = "Banlieue sud", mbid = "ea92cd46-bba4-4593-9234-110e01d8f5ff" },
+  { disc = 2, n = 2, title = "Avale", mbid = "333ebd50-df1d-479a-93f2-e5eb02ab07d5" },
+  { disc = 2, n = 3, title = "Devinez", mbid = "6248d59c-a03f-4e75-a572-908c9dedc46b" },
+  { disc = 2, n = 4, title = "Dicidengereux", mbid = "225e8306-c696-449c-897f-a2b00371e104" },
+  { disc = 2, n = 5, title = "Mythomane", mbid = "83bd6102-ba0b-4821-91c6-e5d2becc2ffb" },
+  { disc = 2, n = 6, title = "Sauce tomate", mbid = "3fde5f29-adcd-481e-bb86-5a6b5373fa79" },
+  { disc = 2, n = 7, title = "La meilleure came", mbid = "cb1928cf-4ee5-445a-8c1a-571b53238fa1" },
+  { disc = 2, n = 8, title = "Mega gangbang", mbid = "fbcccae4-a71f-4e20-b41c-f11d4086b4b4" },
+  { disc = 2, n = 9, title = "La résistance", mbid = "271f892e-71eb-46fd-83a2-6af08ca302f2" },
+  { disc = 2, n = 10, title = "L'homme de l'Atlantide", mbid = "565735b9-df7f-4617-9cbd-c225b6a9f4aa" },
+  { disc = 2, n = 11, title = "Charbonneurs", mbid = "08ba12e6-e955-4585-b0b7-f994f8d148bc" },
+  { disc = 2, n = 12, title = "Galactik", mbid = "d2ae5fb6-ff66-44db-9ec2-bd19631642b4" },
+  { disc = 2, n = 13, title = "T.H.U.G.", mbid = "76ae4d94-b83d-40a9-9bc1-7c2e34f867b1" },
+  { disc = 2, n = 14, title = "Il faut de la maille", mbid = "a82d3430-06f7-4f8c-a6eb-371e3b282f69" },
+  { disc = 2, n = 15, title = "Ça arrache", mbid = "4176e355-cb32-48e6-9dc7-0db9b905f073" },
+  { disc = 2, n = 16, title = "J'arrive a pic", mbid = "7598b322-9a41-45cc-a06f-132dcd9b416d" },
+  { disc = 2, n = 17, title = "Les vampires d'Elm street", mbid = "a14066e5-09d7-411c-b315-a15f896e1bff" },
+]
+
+[[release]]
+mbid = "65b6dc53-fc7c-4c0b-a6e4-bb2ffdd7a36b"
+title = "L'empereur contre-attaque"
+type = "album"
+date = "2012-03-19"
+spotify = "5qZZ6UZHkeDe102rztbXEZ"
+tracks = [
+  { n = 1, title = "C'est toujours moi", mbid = "f57c1895-be0c-4499-8ee4-71e80dea8cc8" },
+  { n = 2, title = "Hurlez", mbid = "e60386fd-eecb-44b5-b85a-344fc8456a2e" },
+  { n = 3, title = "Gainzbeur", mbid = "cfed6a60-cfc6-4380-89b9-7e723a792d26" },
+  { n = 4, title = "Solitaire", mbid = "e40cfcd9-b61a-4009-b016-50ce006d33f0" },
+  { n = 5, title = "Amour et loyauté", mbid = "6021ca59-45b0-407a-8270-a2adebaf4026" },
+  { n = 6, title = "Voltaire", mbid = "b666b141-3a87-48d2-b16a-25f97dae9e4c" },
+  { n = 7, title = "Double brochette", mbid = "6b99cabc-62e4-4716-94fb-44a4022894ad" },
+  { n = 8, title = "Eternelle course poursuite", mbid = "717aab89-3908-4349-b552-067fe8fb5b61" },
+  { n = 9, title = "Interlude", mbid = "c931ff86-78a2-4425-9c32-c3310a476e99" },
+  { n = 10, title = "Aigle royal", mbid = "80b34636-eadc-45c5-aa46-f504b6d703a4" },
+  { n = 11, title = "Chien", mbid = "aaf50a0b-4450-4055-a44b-7c4b3fab7fe0" },
+  { n = 12, title = "Enfant terrible", mbid = "ffc72f08-5c9d-479d-98c2-bf996c45d343" },
+  { n = 13, title = "Bourghiba", mbid = "786efbeb-f286-4cdf-98f3-704638152390" },
+  { n = 14, title = "Sans commentaires", mbid = "3f4937af-7f32-4ad5-a862-55ac5a3053ec" },
+  { n = 15, title = "Masterchef", mbid = "09c36c27-cf00-4b0a-8cfb-090b04e9e4ae" },
+  { n = 16, title = "Appel privé", mbid = "735e198e-9af1-42d4-bb9c-a3c434427797" },
+  { n = 17, title = "Bouquet final", mbid = "be240a86-6436-4614-99fd-7dfa4ff02570" },
+]
+
+[[release]]
+mbid = "eb1deb3a-57d0-4373-afe2-149fbb677d16"
+title = "Néochrome Hall Stars Game"
+type = "album"
+date = "2012-11-14"
+spotify = "7ER8c336pkxwVxIoRekIjC"
+tracks = [
+  { n = 1, title = "Néochrome click", mbid = "81508ef7-6298-4b36-8a43-68221f496104" },
+  { n = 2, title = "Le machin", mbid = "e5ab18aa-3154-4c30-9b9e-d7bb0aa5b4f0" },
+  { n = 3, title = "Hypnotize", mbid = "78329d95-a2dd-4b94-95df-989841463d14" },
+  { n = 4, title = "Elles veulent", mbid = "7c3a940d-727d-45bb-b4ce-50d6f6225c6c" },
+  { n = 5, title = "Tiger hood", mbid = "c289b3bf-3d75-48bf-ae48-22e3d6e9cf65" },
+  { n = 6, title = "Buzz l'éclair", mbid = "25752926-a8ce-4bbb-a5b0-617f43a0889e" },
+  { n = 7, title = "J'y arriverai", mbid = "4eb7a73a-65d7-4cee-abee-d1c2b19aa397" },
+  { n = 8, title = "Patong city gang", mbid = "4757e616-e4db-4ff6-b6fb-306e127d2016" },
+  { n = 9, title = "Chaka boom", mbid = "7093b3be-cd39-4017-9a34-8dfce95e4fd6" },
+  { n = 10, title = "La nuit nous appartient", mbid = "19b307d4-5e36-431d-a9bf-d32519556c0e" },
+  { n = 11, title = "J'suis die", mbid = "a7f92533-3a6c-4827-bd01-10e419d4aaa0" },
+  { n = 12, title = "En douceur", mbid = "715b200d-c16a-4f90-83b3-eda6d6c5f3a2" },
+  { n = 13, title = "Juste à côté", mbid = "ca094dc8-64a4-4c04-a7c1-a2fe9ba36ad3" },
+  { n = 14, title = "Monsieur le président", mbid = "57897f9d-95af-4d61-b6d0-921f192f143d" },
+  { n = 15, title = "Walkman cassette", mbid = "ce7d255a-1cd3-4472-be4b-cdf3157c7908" },
+  { n = 16, title = "Néo' come back", mbid = "160720d9-855d-497e-a29e-01ac074f9cae" },
+  { n = 17, title = "Perfect (outro)", mbid = "c4d0a81d-c501-42aa-8a00-ae7df1cadd84" },
+]
+
+[[release]]
+mbid = "31ba3053-8d16-4a0e-8794-637ed99186a4"
+title = "Ténébreuse Musique"
+type = "album"
+date = "2016-01-20"
+spotify = "7JL3UtFhemQzaTsYZsl7VW"
+tracks = [
+  { n = 1, title = "Intro", mbid = "7a49a94e-c53b-4484-a155-b2185ce455a2" },
+  { n = 2, title = "32 PPK", mbid = "3bc2242f-b084-40d6-8879-cbc0c437778e" },
+  { n = 3, title = "La Qualité du produit", mbid = "0d23ea62-aab3-4cb5-89d3-f5d6378b2435" },
+  { n = 4, title = "Patrick", mbid = "c16be663-570a-45da-8cad-ba15df0836a5" },
+  { n = 5, title = "Préférence", mbid = "bbbf6cfa-0b90-4e90-be92-8cb1a11656a7" },
+  { n = 6, title = "Interludela I", mbid = "3abf0b2e-eb80-4a41-9a11-cd188a45f67c" },
+  { n = 7, title = "No Limit", mbid = "858524a9-fafb-451a-b5ac-1e886802c269" },
+  { n = 8, title = "Déjà mort", mbid = "17144a28-25d9-4f9b-b40d-393b6a21f759" },
+  { n = 9, title = "Petit Cœur", mbid = "01ae0977-5093-41db-a1fc-e8227dc69d02" },
+  { n = 10, title = "Interludela II", mbid = "eac62af8-ee34-4c05-a345-b0c18842ef6d" },
+  { n = 11, title = "Méga Pute", mbid = "0ed59244-704f-48d7-9970-5d3f9584ed8e" },
+  { n = 12, title = "Cette année", mbid = "5840f39c-0331-4a09-a37c-1a5ea779c3fb" },
+  { n = 13, title = "Rimes atroces", mbid = "98029a47-892e-4552-84c2-db2e76f75cce" },
+  { n = 14, title = "L’Île de l’incantation", mbid = "f79508fa-e2b8-4de4-b37a-a8a47360854e" },
+]
+
+[[release]]
+mbid = "651f3c7b-1d73-4332-ade3-ec7035209204"
+title = "Sadisme et Perversion"
+type = "album"
+date = "2016-06-24"
+spotify = "7wHEChJjhnyrbvnk0TWCHy"
+tracks = [
+  { n = 1, title = "Intro", mbid = "c6e6249f-ac6c-4359-a0eb-cc436475fb07" },
+  { n = 2, title = "Pyramides", mbid = "e2daa700-7ed7-4364-a02e-98b5120fb984" },
+  { n = 3, title = "Skit Squirt", mbid = "c3137f61-0789-46c1-a6fb-4a2ec0cf4e6e" },
+  { n = 4, title = "Sadisme et Perversion", mbid = "ad29e83d-7867-44d9-ba3b-2c2fcc6e9e86" },
+  { n = 5, title = "Alksimodo", mbid = "4bf9909d-e990-4823-852b-0162b303eed5" },
+  { n = 6, title = "BHO", mbid = "8a03e8b4-d8b0-4c76-adda-36925eda4a43" },
+  { n = 7, title = "Amsterdam City Gang", mbid = "c81134a2-8fc4-4424-8a03-22e7d59244ce" },
+  { n = 8, title = "Renifle", mbid = "2eaf9d91-fdef-47c8-b79c-dbf47be70d5d" },
+  { n = 9, title = "Survivant de l’enfer", mbid = "13af0f4b-028f-44b9-b02e-05b7011478e6" },
+  { n = 10, title = "Super Fluxxx", mbid = "2bfab86d-4f06-4974-9fcd-c3bba0e62842" },
+  { n = 11, title = "Plus pure", mbid = "980e84a9-9061-4317-9cd3-16e1e01681f1" },
+  { n = 12, title = "Zone mortuaire", mbid = "de5b589f-01b5-402e-acc2-7b7090682ccf" },
+  { n = 13, title = "Skit mon mille-feuille", mbid = "0fc3fd8f-b785-4efe-988d-ffd929d6170a" },
+  { n = 14, title = "Plan à dix", mbid = "cd55a3c6-ed3e-4e10-bda1-f4aa82b201a9" },
+  { n = 15, title = "Outro", mbid = "20ba5846-8d4d-47ab-a9f9-ebb44b64a0db" },
+]
+
+[[release]]
+mbid = "6762521c-ad74-418d-93ef-4916a636b2a0"
+title = "Les Marches de l’empereur"
+type = "album"
+date = "2017-07-07"
+tracks = [
+  { n = 1, title = "Mange mes groseilles", mbid = "ecda619c-1dbd-47fd-9940-957ff6b382e7" },
+  { n = 2, title = "Le grand aigle", mbid = "c8f48c4e-6ef9-48e7-b95c-bc1a70fb3a21" },
+  { n = 3, title = "Simple pute", mbid = "139a6638-3f18-44e5-95cc-a18c1fb75d1b" },
+  { n = 4, title = "Jeune Igo", mbid = "ea73147f-3fec-46a2-a0d0-21fe667f7aaf" },
+  { n = 5, title = "Ultrapute", mbid = "b09e6802-afe8-41e5-992f-27b4f7f2e4f0" },
+  { n = 6, title = "String 2 Cougar", mbid = "a03a8ff1-36e8-4b73-8157-78d68d6de53d" },
+  { n = 7, title = "Trafiquants", mbid = "7e8d9fe9-b88b-40fd-84da-ae0054220657" },
+  { n = 8, title = "Candyman", mbid = "5b695e72-49f9-491a-ada1-93309c7428f4" },
+  { n = 9, title = "Fantomas", mbid = "31861d0e-1e34-440e-96b7-9c19c00dc522" },
+  { n = 10, title = "Tricératops", mbid = "ef28f690-eec6-4a33-a21b-6438bd53c8c9" },
+  { n = 11, title = "Les putains de narches", mbid = "d258d3b7-9e69-43f6-a770-2bc24824f6ee" },
+  { n = 12, title = "Pyramides (remix / version info)", mbid = "8a5093c6-1b93-49a8-8032-8aada6a45b6e" },
+]
+
+[[release]]
+mbid = "ee3e19b6-37fd-4bc1-88b6-348f286fd4fb"
+title = "Plus haut"
+type = "single"
+date = "2018-02-09"
+tracks = [
+  { n = 1, title = "Plus haut (Les marches de l’empereur Saison 3 / épisode 1)", mbid = "4bc34894-a4d1-4f14-b2ec-d81c44fcb08e" },
+]
+
+[[release]]
+mbid = "1d457a8e-957c-45fc-addd-b7e826dce84a"
+title = "Inferno"
+type = "album"
+date = "2018-04-27"
+spotify = "6DsqdyGS7UeF5lLb6yjKc1"
+tracks = [
+  { n = 1, title = "Trapézistes", mbid = "530a64bd-09ec-4f3f-9e5d-29b9d5bd3c7c" },
+  { n = 2, title = "Survet’ Noir", mbid = "d34806a0-a9fa-4d32-9d72-7f6046b06e51" },
+  { n = 3, title = "Traquenard", mbid = "122b62de-649e-4092-8637-7ba534aa979a" },
+  { n = 4, title = "Inferno", mbid = "39f36505-15d8-4e8c-8b6d-1e257a0a6c18" },
+  { n = 5, title = "Eau de Javel", mbid = "b9b34b9a-b4ce-49b1-8bc2-0516df4de777" },
+  { n = 6, title = "Pdlp", mbid = "06012ccb-acbb-4ba3-8490-46f9a284af4c" },
+  { n = 7, title = "La Cour des miracles", mbid = "96e7bad3-43ea-4aec-a05c-f10e0b95e6dc" },
+  { n = 8, title = "Interlude Maths", mbid = "3271e156-4df0-4c56-b93c-4c80f35b2550" },
+  { n = 9, title = "Écailles de poisson", mbid = "143d94b7-7230-489f-85c1-33e2339a224d" },
+  { n = 10, title = "Le Nouveau Doc", mbid = "580e13ae-2b56-4fc3-8f81-4aa64c446841" },
+  { n = 11, title = "Rachid Taha", mbid = "78760ba2-cbd5-4532-bc7e-2c163521cb74" },
+  { n = 12, title = "John H. Snow", mbid = "c47bbc31-26dc-44d0-a541-075e2486ad25" },
+]
+
+[[release]]
+mbid = "b112403c-1dd6-4ed9-92d6-db6be6045910"
+title = "Mariah"
+type = "ep"
+date = "2018-12-21"
+tracks = [
+  { n = 1, title = "Real Racks", mbid = "285ddd29-49ea-4521-bb53-98e2d991a669" },
+  { n = 2, title = "Like Yeah", mbid = "11a1fe77-7528-4b5e-aa0c-5939446974d0" },
+  { n = 3, title = "Dard velu", mbid = "0a75b5af-3676-4e8d-a108-d1b0cc1bb5d7" },
+  { n = 4, title = "Mariah", mbid = "5da8868d-dc4b-46ce-94af-04bebe1f1c49" },
+  { n = 5, title = "Rockstar", mbid = "8f5c2a1e-0d44-407a-ac19-cbeb625dc0d4" },
+]
+
+[[release]]
+mbid = "b19096bb-c748-4515-8320-37c69ec7bcb1"
+title = "Purification (Les marches de l'empereur Saison 3 / Episode 9)"
+type = "single"
+date = "2019-01-25"
+tracks = [
+  { n = 1, title = "Purification", mbid = "8034d9a1-2bcd-497e-9f50-6536a23e6c82" },
+]
+
+[[release]]
+mbid = "de479ac0-2ba6-4a82-9302-73f60b2398be"
+title = "Amour"
+type = "single"
+date = "2019-05-26"
+tracks = [
+  { n = 1, title = "Amour", mbid = "a9c74d73-2f2d-483e-b498-95ffb276ef3e" },
+]
+
+[[release]]
+mbid = "af4a851f-7096-4c25-9155-1010f41bd966"
+title = "Hybride Exo"
+type = "single"
+date = "2019-10-06"
+spotify = "7vKjY8Gs0yYWcnAD9aimbi"
+tracks = [
+  { n = 1, title = "Hybride Exo", mbid = "9c3e1a40-3db7-40ee-8a82-4d6c8e0cf823" },
+]
+
+[[release]]
+mbid = "a0943bd8-97e8-49c9-a2f6-704bcf833655"
+title = "Monument"
+type = "album"
+date = "2019-11-08"
+spotify = "4k8ipeHghHmjwTqu67HxF2"
+tracks = [
+  { n = 1, title = "Cicatrices", mbid = "99f638a8-049d-40dd-a86e-989adb3351bc" },
+  { n = 2, title = "Flamme", mbid = "6f851fbb-ee5f-4c1e-94b7-7a031974ca9a" },
+  { n = 3, title = "Amour", mbid = "8b474ba0-c3b0-4c6b-bf9b-d0247e53241e" },
+  { n = 4, title = "Revolver", mbid = "4c6df00c-01dc-433b-adf8-4b691b92ee0b" },
+  { n = 5, title = "Aigle", mbid = "55d211ad-aafb-401d-8ddc-9f2a2529a854" },
+  { n = 6, title = "Jamais", mbid = "e9c69e9a-7a6a-46fb-988b-3f8e2b426ab3" },
+  { n = 7, title = "Béni", mbid = "d7cf6773-2cb5-476f-862a-fc0367359537" },
+  { n = 8, title = "Nautilus", mbid = "757ff801-c56d-4e88-9d41-9c26360781e2" },
+  { n = 9, title = "Piment", mbid = "ebe866df-eb95-4849-9bd3-f6693d4a817d" },
+  { n = 10, title = "Récital", mbid = "bb78f61d-5c65-41b1-a370-9ba8fd209acf" },
+  { n = 11, title = "Patek", mbid = "433a94ab-d38a-438a-bc00-3dc9a4614768" },
+  { n = 12, title = "Saltimbanque", mbid = "ce693b58-5e2d-456e-b8c4-042415e66943" },
+  { n = 13, title = "Pactole", mbid = "7508ea93-d2b9-41aa-bf0e-66674f653e55" },
+  { n = 14, title = "Splash", mbid = "cb45229d-7277-485e-be5d-7ed1ec3e2850" },
+  { n = 15, title = "Sablier", mbid = "7fef0d0c-57be-470e-bb7e-f4d2beabb0b7" },
+  { n = 16, title = "Digestif", mbid = "d4e6e63e-4422-44d9-9266-60c0583be986" },
+]
+
+[[release]]
+mbid = "3917d850-b2bc-4c96-b43e-aec3a47e143e"
+title = "Vie rapide"
+type = "ep"
+date = "2020-07-03"
+spotify = "2IOict285HxQ7KaVAGsVVo"
+tracks = [
+  { n = 1, title = "Intro putréfaction", mbid = "5fe74e42-416f-4996-af6a-ab98de0be270" },
+  { n = 2, title = "Pharaon", mbid = "82d35fa3-9878-48e3-8ba0-916f2a8789c1" },
+  { n = 3, title = "Nouvelle vieillasse", mbid = "44cb1420-3172-4278-b781-0b7aa068c587" },
+  { n = 4, title = "Technologie sèche", mbid = "46d01766-1950-4c37-ba96-a90837c4916d" },
+  { n = 5, title = "Sucepute", mbid = "8fb2ec5f-7994-4a63-8cda-98a6cccf0825" },
+  { n = 6, title = "Noix de Saint-Jacques", mbid = "8466baad-278b-4bd2-aab3-2baeda87f344" },
+  { n = 7, title = "Hennessy", mbid = "dba2d2c2-3e3d-4d75-ba55-4581931d1ea0" },
+]
+
+[[release]]
+mbid = "d1b099ff-e813-4c1c-8f23-c2e845f0c4dc"
+title = "Ogre"
+type = "album"
+date = "2021-07-09"
+spotify = "71Kp3Tos6DIdG2heahRoZA"
+tracks = [
+  { n = 1, title = "Ogre", mbid = "22b22706-5afe-49ba-a704-1fe02b7e9fdc" },
+  { n = 2, title = "Ennemi public", mbid = "585e65d7-e0cc-4e5d-b381-e25d445fbdb3" },
+  { n = 3, title = "Scrutum", mbid = "948d93fb-499c-4194-8471-6b18a24a1c49" },
+  { n = 4, title = "Langouste", mbid = "6a519aab-937e-42a0-97ef-239df7fee00d" },
+  { n = 5, title = "Numéro de série", mbid = "f5f76211-aa94-412e-9c54-81af5889f343" },
+  { n = 6, title = "Pas de vacances", mbid = "6266b6cf-e850-4bf3-b4c3-ee0a77dc6396" },
+  { n = 7, title = "Que du buzz", mbid = "24095225-73fd-4629-9494-df2a4b98aa92" },
+  { n = 8, title = "Uranus", mbid = "a15c2a65-b96d-4bc4-986f-fce7c55c2ced" },
+  { n = 9, title = "Diana Ross", mbid = "f132a672-adfa-467b-a0e1-584f5277c59b" },
+  { n = 10, title = "Fontaine de jouvence", mbid = "9a4baa48-1b97-4a72-80ab-aff09248353a" },
+  { n = 11, title = "Lunettes Cartier", mbid = "0274aebc-0995-4028-ae96-1888b21f6a77" },
+  { n = 12, title = "Belles", mbid = "b2b4b09b-8857-4d67-91a5-34c33ae21521" },
+  { n = 13, title = "Oh zut", mbid = "19afb1b0-5874-437b-9057-aba175bd4de3" },
+  { n = 14, title = "Dilemme", mbid = "a60f3305-345f-41d4-a45a-a94c7d3dd82c" },
+  { n = 15, title = "Essouflé", mbid = "5e46dc56-adba-474e-bb1e-ff3c61bba114" },
+]
+
+[[release]]
+mbid = "b2461253-e6b5-4b30-8fb0-2b567a4c4d8c"
+title = "Violette & citronnelle"
+type = "single"
+date = "2022"
+spotify = "4tIRcf3cQsFsOApBpnn4B0"
+tracks = [
+  { n = 1, title = "Violette & citronnelle", mbid = "a7f9f0d7-b516-4a43-895d-bf3efb268edb" },
+]
+
+[[release]]
+mbid = "db5a312e-fc39-4d4f-bda2-c3eb22e215a0"
+title = "Éteins la lumière"
+type = "single"
+date = "2022-01-14"
+tracks = [
+  { n = 1, title = "Eteins la lumière", mbid = "a0dc8427-f4b0-4aba-8fd9-15adf0d695e2" },
+]
+
+[[release]]
+mbid = "bf353d21-efee-4a07-87d2-1d41a1a679ec"
+title = "LSDC"
+type = "album"
+date = "2023-02-03"
+spotify = "0iRttcYS2Ogvvz7qk8esUo"
+tracks = [
+  { n = 1, title = "Remboursement", mbid = "5b7cc895-044a-4d31-9868-320903e58023" },
+  { n = 2, title = "Eau de vie", mbid = "b3cf076a-dc8d-417e-8d63-3da740d20ee7" },
+  { n = 3, title = "Urine fluo", mbid = "74404817-471b-4a42-bab7-0c7357b95574" },
+  { n = 4, title = "Maison piégée", mbid = "3131c76b-f3df-43cd-8097-fcdb2851e7f0" },
+  { n = 5, title = "Cendres et poussières", mbid = "bacd3fc5-293a-4b4a-9405-e9db1d77eae3" },
+  { n = 6, title = "Génocide", mbid = "5d3d5c46-5d60-43b6-a081-b62f22ba67ac" },
+  { n = 7, title = "Chargé", mbid = "2b76f21f-e455-4349-a27b-b9b8dbc2cb24" },
+  { n = 8, title = "Draps en sang", mbid = "8c32d2d9-c8f4-45b5-94f1-e4e927060b36" },
+  { n = 9, title = "Design cauchemardesque", mbid = "89f06b80-8188-48fe-a979-6e956cc1e50f" },
+  { n = 10, title = "CryptoPute", mbid = "f03d644e-b499-4b5f-9c2d-15843d2a8502" },
+  { n = 11, title = "Tamissage à sec", mbid = "541b50ec-0ea6-4975-aaae-c2592653a069" },
+  { n = 12, title = "Perfect", mbid = "bca7e1a7-bf41-4d4d-8ecc-4fb2f326049e" },
+  { n = 13, title = "Alk2000", mbid = "02228059-3705-44d3-adc4-b341534a6452" },
+  { n = 14, title = "Sang chaud", mbid = "aa0aed3e-682a-44a0-8d0d-b0ea894c2383" },
+]
+
+[[release]]
+mbid = "d5015f78-ae7d-411e-9996-2000147bbc22"
+title = "Cyber criminels"
+type = "single"
+date = "2023-09-17"
+spotify = "4dccOb9iCcElfgsM71fjkL"
+tracks = [
+  { n = 1, title = "Cyber criminels", mbid = "6922bc45-8631-4256-b75c-78c50563210c" },
+]
+
+[[release]]
+mbid = "59697e5f-8ded-47ed-b76d-b62ede24b74b"
+title = "RÉJOUISSANCES"
+type = "ep"
+date = "2025-05-23"
+spotify = "1x3JdQyUCAL5Bssfhm3bYA"
+tracks = [
+  { n = 1, title = "PETROVILLE", mbid = "a4059257-0051-476d-9532-a7e015abc157" },
+  { n = 2, title = "SAVEUR EXOTIQUE", mbid = "0c2d1fe7-dcd8-4e03-a95a-5b713f7b1bfa" },
+  { n = 3, title = "INSANITÉ", mbid = "db0fc816-1af5-494f-9f89-c60e074a57ba" },
+  { n = 4, title = "MOULIN À BALLES", mbid = "fa2ac09f-cc6e-42e4-871e-fc6774d1c07e" },
+  { n = 5, title = "PROSPÉRITÉ", mbid = "b4ce2460-0a33-4fef-9b06-62132f84c794" },
+  { n = 6, title = "RIEN À BRANLER", mbid = "1883af2e-b127-4831-9d3e-8facb9656a0f" },
+  { n = 7, title = "CITADELLE", mbid = "57dbba86-6616-4ddd-93c0-b0df22552ffb" },
+]
+
+[[release]]
+mbid = "e75f9c7e-7d43-4241-8708-31150e59ebac"
+title = "Cypher"
+type = "single"
+date = "2025-09-26"
+spotify = "4cUSb7guVTsQnQhFgCIerp"
+tracks = [
+  { n = 1, title = "Cypher", mbid = "301b6cfc-94f6-49b3-92a2-32e300b74467" },
+]
+
+[[release]]
+mbid = "a7e05482-d52a-4154-bb5f-473d07e0fd8c"
+title = "Aquanaut - Les Ultimes Marches de l'Empereur #4"
+type = "single"
+date = "2025-12-19"
+spotify = "6GFoyaO3CfVKAXaHq5KZne"
+tracks = [
+  { n = 1, title = "Aquanaut - Les Ultimes Marches de l'Empereur #4", mbid = "f046ff6b-221f-48bc-bf44-f6926b297a68" },
+]
+
+[[release]]
+mbid = "8c100840-8e6f-4770-934a-87bf6f862504"
+title = "Plus loin"
+type = "single"
+date = "2026-02-11"
+spotify = "50yHAbwkOXmrcofmCPWTJb"
+tracks = [
+  { n = 1, title = "Plus loin", mbid = "a9284230-db1f-47fb-a7e4-79306d29e4b0" },
+]
+
+[[release]]
+mbid = "9d727c87-f838-4d62-ae00-ea71d8bdc43c"
+title = "Les Ultimes Marches de l'Empereur"
+type = "album"
+date = "2026-02-12"
+spotify = "383FrnWa8a1MX7foDHtAQB"
+tracks = [
+  { n = 1, title = "Cypher", mbid = "301b6cfc-94f6-49b3-92a2-32e300b74467" },
+  { n = 2, title = "BIG FLEX", mbid = "1556a6d2-4986-4582-9b37-dd0301f4c2d4" },
+  { n = 3, title = "Ping Pong", mbid = "553de4cd-bfdb-41df-9f09-58295b09e8ad" },
+  { n = 4, title = "Aquanaut", mbid = "f046ff6b-221f-48bc-bf44-f6926b297a68" },
+  { n = 5, title = "Plus loin", mbid = "a9284230-db1f-47fb-a7e4-79306d29e4b0" },
+  { n = 6, title = "Le monde en grand", mbid = "493a3121-44db-4f26-8aec-6daf9d87d23e" },
+  { n = 7, title = "Masque à gaz", mbid = "51f6fcea-65e7-4a01-8e19-1c8baa56aac7" },
+  { n = 8, title = "Madrassa", mbid = "1ac53a14-1917-4764-9d58-43fe57adc788" },
+  { n = 9, title = "Le haut du tableau", mbid = "9d6300a4-ba52-43f7-9c69-74f74fa22820" },
+  { n = 10, title = "La grande croisade", mbid = "fd8b322a-ebc3-4415-bc4e-cac4d9575c44" },
+  { n = 11, title = "Mafiano", mbid = "2513c8c5-929d-4cf6-ac7f-2f08fc0e31d8" },
+  { n = 12, title = "Pollueur", mbid = "bdedb037-ae24-4ffa-bc75-c15d6e75d235" },
+  { n = 13, title = "Dôme de fer", mbid = "63d4a400-7ae4-4f18-9bfa-e597c97f7969" },
+  { n = 14, title = "Mauvais garnements", mbid = "99602739-04bd-44c5-82d5-54b66b9492ff" },
+  { n = 15, title = "Retraité", mbid = "8b944e12-f66d-4601-96a6-ea39b836c446" },
+  { n = 16, title = "Munitions", mbid = "0973ee72-405d-4bf2-838a-e2d5f786193b" },
+  { n = 17, title = "Camouflage militaire", mbid = "4de7ad6e-c95a-45b4-a161-06cc15746f00" },
+  { n = 18, title = "Plus haut Reloaded", mbid = "552c262b-ba96-4879-b347-0d2ba4eb284a" },
+]
+
+[[release]]
+mbid = "46c9e9a7-9774-4316-be73-ec2a4ca11bef"
+title = "Jugement dernier"
+type = "album"
+date = "2026-05-06"
+tracks = [
+  { n = 1, title = "Jugement dernier", mbid = "1779ed66-80bd-4336-b5da-35260382c63b" },
+  { n = 2, title = "Marcus Aurelius", mbid = "80c72187-af9a-4f54-bb19-02fbefcec22d" },
+  { n = 3, title = "Tracto Mafia", mbid = "4b0a2cf8-04bb-4dca-b072-370250bdec6c" },
+  { n = 4, title = "Guy Savoy", mbid = "7cec2599-c8e5-4a3b-acbf-0b1519b52e4d" },
+  { n = 5, title = "Tracto Scam", mbid = "75127156-4d7e-41d5-94f7-a11e09887ed4" },
+  { n = 6, title = "La vie de Silvio", mbid = "f7d0f905-7e23-49f7-b117-309a09b30d5d" },
+  { n = 7, title = "Tracto sentimental", mbid = "e112c426-897d-49d2-9c1f-7734e38ac58b" },
+  { n = 8, title = "Neufchâtel", mbid = "b913a9dc-7a9c-443a-bb8b-32137bbf4c53" },
+  { n = 9, title = "Rdv à minuit", mbid = "8f710ae7-3ca9-47a0-b58c-5e42004bea95" },
+  { n = 10, title = "Sueg à la soprano", mbid = "169f11aa-eff1-49aa-9cff-32a06934ed68" },
+  { n = 11, title = "Finie la crise", mbid = "45079d9d-a61d-482f-9dd0-418a78baf42e" },
+  { n = 12, title = "Amour sale", mbid = "a20feb69-2861-4025-8b4e-029eaf5d6f3d" },
+  { n = 13, title = "Débardeur", mbid = "1fa48524-0caf-48b7-be87-1241837a3609" },
+  { n = 14, title = "VPDP", mbid = "0e6334c2-5b13-4452-a9fc-17caf7fc5acf" },
+]
+
+[[release]]
+mbid = "92324fc4-3081-4888-b388-14fb12f1f0da"
+title = "Confiance"
+type = "single"
+date = "2026-12-03"
+spotify = "4cTqsEngPK6hWtIWTdhHOc"
+tracks = [
+  { n = 1, title = "Confiance", mbid = "6f1b8c23-4c2a-4c7c-a164-bdb35356f6f6" },
+]

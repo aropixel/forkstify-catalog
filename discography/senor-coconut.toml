@@ -1,0 +1,208 @@
+format = 1
+artists = [
+  "ba07ae41-8e41-4411-bcf6-e37e4864d821",  # Señor Coconut
+  "bf8ef2b1-c3c5-42cd-9dee-871340699a45",  # Señor Coconut and His Orchestra
+]
+
+[[release]]
+mbid = "9df55c92-bf2c-3af4-8d2b-1d55e5a6c2e4"
+title = "Gran baile con…"
+type = "album"
+date = "1997-05-15"
+spotify = "1JDCv52YmIBM9uxr11nESg"
+tracks = [
+  { n = 1, title = "El Coco Baile (Nova Raro)", mbid = "676eea95-1037-4947-bd6f-6577c493178d" },
+  { n = 2, title = "Supertropical (Neo Tradicional)", mbid = "23f2d2d8-3e43-4e7f-aef8-cc46b6a598f1" },
+  { n = 3, title = "Chocolatina (Guaguanco Libre)", mbid = "c83969c7-c734-4d21-83c2-4917186e4773" },
+  { n = 4, title = "Upper Mambo / Lower Funk (Mezcla Sentimental)", mbid = "49e80357-d549-443e-b6f7-65415b9ef99f" },
+  { n = 5, title = "Pisco Control (Jive Eclectico)", mbid = "fe1e086a-9d9d-430a-82eb-87505c4fa6b5" },
+  { n = 6, title = "Mambo.Val (Revival Cabezón Latino)", mbid = "e50afefe-39be-43fb-9f6f-9d736f6e8f88" },
+  { n = 7, title = "La Noche Cool (Cha Chambiento)", mbid = "5d18782c-e540-4b4a-b543-af7b4b87b720" },
+  { n = 8, title = "Suavito (Jive Eclectico)", mbid = "d68d5a0b-962b-4deb-b915-ca139df9d543" },
+  { n = 9, title = "Musica Moderna (Samba Virtual)", mbid = "fca9a11f-6798-4319-9bce-730a526ebf3d" },
+  { n = 10, title = "Diarios Clave (Rumba Funk)", mbid = "83219841-14c3-4e13-a29d-e7a825fcde98" },
+]
+
+[[release]]
+mbid = "f2b6d433-09e2-3f5f-9348-53021cb1fdb3"
+title = "El Baile Alemán"
+type = "album"
+date = "2000-01-26"
+spotify = "3Ccq6HKwk0Wpc5O9Edi70H"
+tracks = [
+  { n = 1, title = "Introducción", mbid = "10eeb7c5-a7dc-4bee-9e9d-057a27e3c2a6" },
+  { n = 2, title = "Showroom Dummies", mbid = "2c17fa5a-85df-4fa7-bf2c-384510cd0a84" },
+  { n = 3, title = "Trans Europe Express", mbid = "c81e16b9-492d-4203-b396-5324a295e2ee" },
+  { n = 4, title = "The Robots", mbid = "54f70fcd-66c9-4c01-b9e6-5b7783e7ef8f" },
+  { n = 5, title = "Neon Lights", mbid = "c1ac7d88-b2b1-4b00-b75e-12f6536ca68f" },
+  { n = 6, title = "Autobahn", mbid = "92c0af96-8126-49fe-9b3d-9e4908ba2730" },
+  { n = 7, title = "Homecomputer", mbid = "8012cb0b-1a0a-4747-8ae6-cf7ed0055be4" },
+  { n = 8, title = "Tour de France", mbid = "9f33b66f-b468-4ef3-a32c-24fa08fcc72c" },
+  { n = 9, title = "The Man Machine", mbid = "f3b32ae8-b2c4-4be3-bcf9-03af92a58949" },
+  { n = 10, title = "Music Non Stop", mbid = "faba13c3-c8c9-4bc1-abf3-f39ff6c0c955" },
+]
+
+[[release]]
+mbid = "4e69e73d-6587-3b07-bc7b-41a9cf8485b5"
+title = "Tour de France"
+type = "single"
+date = "2000-06"
+tracks = [
+  { n = 1, title = "Tour de France (Merengue) (radio edit)", mbid = "44c4b011-ad44-4771-9656-c6e27b91800c" },
+  { n = 2, title = "Expo2000 (Mambo)", mbid = "2413c0fd-cc37-4662-b4e6-0770322c2594" },
+  { n = 3, title = "Tour de France (Merengue)", mbid = "9f33b66f-b468-4ef3-a32c-24fa08fcc72c" },
+  { n = 4, title = "Expo2000 (Mambo instrumental)", mbid = "fb60e9f6-7807-4ec5-be62-9d5f061c4c55" },
+]
+
+[[release]]
+mbid = "b82d5b17-a1c0-3b12-bcb9-8c201cf73f00"
+title = "Trans Europe Express"
+type = "single"
+date = "2000-07-20"
+tracks = [
+  { n = 1, title = "Trans Europe Express (Cumbia)", mbid = "68b2b57c-b23c-4844-818c-7f720f12e219" },
+  { n = 2, title = "Expo2000 (Mambo)", mbid = "bcd10b53-9700-4866-ab26-b577880d5f11" },
+  { n = 3, title = "Trans Europe Express (Cumbia instrumental)", mbid = "12894435-78cd-4811-ab9a-b8fcd849eae7" },
+  { n = 4, title = "Expo2000 (Mambo instrumental)", mbid = "28148c35-2247-4415-8862-4fc7af638190" },
+]
+
+[[release]]
+mbid = "4e2eca14-8922-37a3-8d3a-f9330f1e9280"
+title = "Showroom Dummies"
+type = "single"
+date = "2000-10-13"
+tracks = [
+  { n = 1, title = "Showroom Dummies (radio edit)", mbid = "8391eada-e403-4f34-99f6-8b9c7f0d65bd" },
+  { n = 2, title = "Musica Moderna", mbid = "3d5fc1de-3f10-4f2f-9993-de34d5e27867" },
+  { n = 3, title = "Showroom Dummies (album version)", mbid = "2c17fa5a-85df-4fa7-bf2c-384510cd0a84" },
+]
+
+[[release]]
+mbid = "92783c64-c377-3807-8ed5-04a221b5e6d8"
+title = "Smooth Operator"
+type = "single"
+date = "2003"
+tracks = [
+  { n = 1, title = "Smooth Operator (original radio edit)", mbid = "abf6e940-6f1a-4567-9b4d-0e73418e8509" },
+  { n = 2, title = "Smooth Operator (Good Groove remix edit)", mbid = "b98e6562-1f9d-4a71-967a-1bd8adf1833b" },
+  { n = 3, title = "Smooth Operator (In-Disguise remix)", mbid = "f3115229-92b5-48ca-968a-5d571423b1a1" },
+  { n = 4, title = "Smooth Operator (version Suave)", mbid = "9322ec47-0306-4661-84ed-c493930dd274" },
+]
+
+[[release]]
+mbid = "c2e5c264-bf03-3a56-ae65-569ae8912bdb"
+title = "Fiesta Songs"
+type = "album"
+date = "2003-04-09"
+tracks = [
+  { n = 1, title = "Smoke on the Water (Chachachá)", mbid = "7afab19d-f795-43b3-bd7f-e0d751335a6c" },
+  { n = 2, title = "Negra Mi ChaChaCha (Chachachá)", mbid = "54880e6c-e8ed-447e-9700-67d64662530d" },
+  { n = 3, title = "Riders on the Storm (Merengue)", mbid = "5286dd86-9bc9-4476-a606-bc0b1680c240" },
+  { n = 4, title = "Smooth Operator (Mambo Chachachá)", mbid = "1e45491d-add6-4c3d-b762-df3b2b2373f4" },
+  { n = 5, title = "El Rey de Las Galletas (Guaguancó)", mbid = "a6f4319c-3773-4872-a96f-dd7e2e45a6b5" },
+  { n = 6, title = "Oxygene, Part II (Mambo Chachachá)", mbid = "1f473d05-5883-431a-823d-cf1f49764838" },
+  { n = 7, title = "Blue Eyes (Bolero)", mbid = "5d9e98a9-b699-46b2-9323-08b11d067982" },
+  { n = 8, title = "Las Maracas de Machin (Chachachá)", mbid = "47430892-0502-4708-a0fc-506ec79904f3" },
+  { n = 9, title = "Beat It (Merengue)", mbid = "900b74ab-6152-43f6-b8e2-e28163e68b94" },
+  { n = 10, title = "Electrolatino (Mambo Chachachá)", mbid = "9a5f9156-616f-424f-a279-fc38e2aa778b" },
+  { n = 11, title = "Humo En El Agua (Chachachá)", mbid = "7afab19d-f795-43b3-bd7f-e0d751335a6c" },
+]
+
+[[release]]
+mbid = "3aa5f75c-bae9-3380-b4ed-588951b12572"
+title = "Smoke on the Water"
+type = "single"
+date = "2003-05-15"
+tracks = [
+  { n = 1, title = "Smoke on the Water", mbid = "9c39fee4-7a1e-4a26-86fe-ca7fc7e815f9" },
+  { n = 2, title = "Smoke on the Water (Sieg über die Sonne remix)", mbid = "e52dc15e-bbe3-4ea4-a0f1-7f2ca250538e" },
+  { n = 3, title = "Smoke on the Water (King Britt Funke mix)", mbid = "89c25391-e962-4998-9d87-070818199c69" },
+]
+
+[[release]]
+mbid = "182d1255-944c-30e9-b21b-5cd3b5ece117"
+title = "Yellow Fever!"
+type = "album"
+date = "2005"
+tracks = [
+  { n = 1, title = "My Name Is Coco", mbid = "3eb48b42-7b93-4396-81dd-f730e85d0e28" },
+  { n = 2, title = "Yellow Magic (Tong Poo)", mbid = "2a4ddaf5-f8d9-4bef-91ff-382946bbd41b" },
+  { n = 3, title = "Coco Agogo", mbid = "98dff5aa-c2cb-4baf-ad18-4602fcc33561" },
+  { n = 4, title = "Limbo", mbid = "2f2a2c6b-d066-4818-9489-660d7e09b8fa" },
+  { n = 5, title = "What Is Coconut", mbid = "9c685919-3c14-457c-8e4d-23fbf38862e3" },
+  { n = 6, title = "Behind the Mask", mbid = "6b08e72a-de28-4f3e-a246-635fa799ec25" },
+  { n = 7, title = "El Coco Rallado", mbid = "0002f80f-204d-4d0c-83ad-1cd1278f9841" },
+  { n = 8, title = "Pure Jam", mbid = "afe38d5f-d823-4134-9456-8fb36d5fce9e" },
+  { n = 9, title = "Mambo Numerique", mbid = "725c2f03-01e4-4d20-8eb9-3bd8edb86b19" },
+  { n = 10, title = "Simoon", mbid = "e552c8b6-1d7d-4907-8099-6785496a2757" },
+  { n = 11, title = "Coconut AM", mbid = "16a8716b-4f52-48ae-aa3a-0f054a99dd21" },
+  { n = 12, title = "The Madmen", mbid = "4415f543-468b-4cea-8fd2-652cf53044ad" },
+  { n = 13, title = "What Is Coconut?", mbid = "bba9458b-24cc-4434-acf0-e81a184b18bd" },
+  { n = 14, title = "Music Plans", mbid = "7a1c1647-bb5c-41d3-ac3f-50264e980316" },
+  { n = 15, title = "Breaking Music", mbid = "c01bb6a3-7336-41d3-b6ba-66dddfc71b03" },
+  { n = 16, title = "Rydeen", mbid = "4ff7c181-af0b-43e9-b5eb-50ab81e52474" },
+  { n = 17, title = "El Coco Roto", mbid = "7f383fc9-cd19-4731-8d4c-4d671dc8fed2" },
+  { n = 18, title = "Ongaku", mbid = "576e842b-093f-4148-a362-8dde19ad6f4a" },
+  { n = 19, title = "What Is Coconut?", mbid = "54e86196-cd58-4692-b813-f32cbad48587" },
+  { n = 20, title = "Firecracker", mbid = "ba8890c3-6447-4f83-92f1-2b4ef52a27a0" },
+]
+
+[[release]]
+mbid = "0c5161bb-cd56-39a0-965d-da0ffc30a248"
+title = "Around the World With Señor Coconut and His Orchestra"
+type = "album"
+date = "2008"
+tracks = [
+  { n = 1, title = "Around the World (Intro)", mbid = "486745bb-dfc8-4013-9c2e-fb6be13c5d08" },
+  { n = 2, title = "Sweet Dreams", mbid = "4451ecad-c503-4160-add5-0b594a9b9a73" },
+  { n = 3, title = "Da Da Da Ich Lieb Dich Nicht Du Liebst Mich Nicht", mbid = "b5433b5c-34be-4e3b-afdc-9c28905748bb" },
+  { n = 4, title = "Kiss", mbid = "fd7dc975-6551-4ea5-9076-7c0d45a4480e" },
+  { n = 5, title = "Corcovado (Quiet Nights of Quiet Stars)", mbid = "40e5b1ac-3b76-4182-acbd-259c49e70b7a" },
+  { n = 6, title = "Around the World (Interlude)", mbid = "078595ec-1e9f-443e-a4db-44a37bb696a8" },
+  { n = 7, title = "Que Rico El Mambo", mbid = "c013baf8-1f37-42d2-be21-c5c813a1e686" },
+  { n = 8, title = "Pinball Chacha", mbid = "fe5ff8ae-5c11-421b-af9d-3244615d5520" },
+  { n = 9, title = "White Horse", mbid = "21522aee-9bed-4230-8522-d92ebee2849b" },
+  { n = 10, title = "La Vida Es Llena De Cables", mbid = "b1431a61-f159-47df-b94e-ece0bf00ee9f" },
+  { n = 11, title = "Moscow Discow", mbid = "d401c53f-827c-4e10-898b-5ff401676190" },
+  { n = 12, title = "Around the World (Outro)", mbid = "278c18df-b313-4701-beba-8cc30eca60d9" },
+  { n = 13, title = "Dreams Are My Reality (Full Version)", mbid = "00521674-c606-474f-a00d-5579f0a09a7a" },
+  { n = 14, title = "Voodoo Dreams (Atom Remix)", mbid = "cc2d2bd1-9c19-489f-a89b-255641e94c6e" },
+]
+
+[[release]]
+mbid = "b23f781a-d2de-4233-b9d3-874a65a1714b"
+title = "Around the World"
+type = "album"
+date = "2008-07-01"
+spotify = "5Quy3OyoVEHMhoEp30GUGd"
+tracks = [
+  { n = 1, title = "Around the World (intro)", mbid = "c90c1207-5735-4062-b022-38c5450fe7c3" },
+  { n = 2, title = "Sweet Dreams", mbid = "5773e3db-7c9f-4fac-a812-dfc43d7773c3" },
+  { n = 3, title = "Da Da Da Ich lieb dich nicht du liebst mich nicht", mbid = "f745e4e9-1103-4af3-a088-85160c6a2bbf" },
+  { n = 4, title = "Kiss", mbid = "3734fdc7-249a-4005-8cfe-a7eff48ec428" },
+  { n = 5, title = "Corcovado (Quiet Nights of Quiet Stars)", mbid = "4c6ac6b7-12bc-42b7-a406-8d3cafec25c7" },
+  { n = 6, title = "Around the World (interlude)", mbid = "bd7ed093-5bdb-40ae-9448-a463a157e4ae" },
+  { n = 7, title = "Que Rico el Mambo", mbid = "dcf4517a-d8ba-4350-a49a-0636ee754472" },
+  { n = 8, title = "Pinball Cha Cha", mbid = "b68600ff-86b1-401e-93bb-50cd12597f9f" },
+  { n = 9, title = "White Horse", mbid = "7bef8c17-0e46-43d9-8a23-781120dfa144" },
+  { n = 10, title = "La Vida es Llena de Cables", mbid = "88c58c34-747b-4827-9831-583f4f0ba3bd" },
+  { n = 11, title = "Moscow Discow", mbid = "fc89d713-aa42-4768-a622-85352c59e85d" },
+  { n = 12, title = "Around the World (Outro)", mbid = "e981e83b-d75c-48ea-8c34-29452e29b990" },
+  { n = 13, title = "Dreams Are My Reality (full version)", mbid = "9bfebdf3-61a0-4ef7-be09-9fe9b2085da7" },
+  { n = 14, title = "Beso", mbid = "33562c39-9e7a-409c-bae6-3b8a838fb134" },
+  { n = 15, title = "Voodoo Dreams (Atom remix)", mbid = "a3e69c00-e90c-4433-affa-dfe35df04578" },
+  { n = 16, title = "Around the World (single version)", mbid = "7cee9715-1bdb-453e-a6cb-83256f76183b" },
+  { n = 17, title = "Da Da Da no te quiero a ti y tu no a mi", mbid = "1bba39a4-84fb-483e-9cc7-e630588de524" },
+  { n = 18, title = "Kiss (Louie's version)", mbid = "ebfa3c44-b9fd-4704-81f2-6016600b3d4a" },
+  { n = 19, title = "Sweet Dreams (instrumental version)", mbid = "725a0d2d-1af7-404e-bd21-0a39846bc9f2" },
+  { n = 20, title = "Da da Da (instrumental version)", mbid = "d0b89e8a-77d3-4021-8640-b102feb0c467" },
+  { n = 21, title = "Kiss (instrumental version)", mbid = "ad261b0d-da9f-494f-ab63-3076b8057c5a" },
+  { n = 22, title = "Corcovado (Quiet Nights of Quiet Stars) (instrumental version)", mbid = "5aa92475-1741-4116-ae4b-2aee5089eed4" },
+  { n = 23, title = "Pinball Cha Cha (instrumental version)", mbid = "7f5765b2-af2b-44a3-b221-04866669b240" },
+  { n = 24, title = "White Horse (instrumental version)", mbid = "b81539bb-0b03-4094-8252-28d7038fb088" },
+  { n = 25, title = "La Vida Es Llena de Cables (instrumental version)", mbid = "ec7a5cc9-8860-4c5a-9d5a-c83c29996377" },
+  { n = 26, title = "Moscow Discow (instrumental version)", mbid = "25807cdb-24a0-4330-8fd2-88b743ea31ea" },
+  { n = 27, title = "Dreams Are My Reality (single version)", mbid = "00000142-fe17-42d9-ab05-43ef4f047131" },
+  { n = 28, title = "Da da da I Don't Love You You Don't Love Me", mbid = "1d195eb5-4fc3-4fe4-8441-01941107e831" },
+  { n = 29, title = "Around the World (long version)", mbid = "2292ea1c-0f94-4d1c-b6a9-ab2b5a77bd60" },
+]

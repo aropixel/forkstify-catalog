@@ -1,0 +1,677 @@
+format = 1
+
+[[release]]
+mbid = "9bd67ef3-4348-35a2-b6fc-f28ea111bbfd"
+title = "One, Two, Three, Four"
+type = "ep"
+date = "1994"
+tracks = [
+  { n = 1, title = "Look at You", mbid = "d25f799c-4a61-49c5-9826-21b3ec8f513b" },
+  { n = 2, title = "Indecent Exposure", mbid = "bcaeb96a-3dde-4460-9108-f14fe84463d3" },
+  { n = 3, title = "Angst for Joel", mbid = "cd36c686-cf75-4b9c-925e-ec278f8bf76a" },
+  { n = 4, title = "One, Two, Three, Four", mbid = "98a832f8-e606-4cca-b398-80a692157a0c" },
+]
+
+[[release]]
+mbid = "7c0c321a-538b-3080-bcc2-982e8e37bf87"
+title = "Jimmy Eat World"
+type = "album"
+date = "1994-12"
+tracks = [
+  { n = 1, title = "Chachi", mbid = "78700469-2b2d-4630-8b82-7f1143b3cbf9" },
+  { n = 2, title = "Patches", mbid = "1dd3db1a-1755-4133-b966-a858c637d08e" },
+  { n = 3, title = "Amphibious", mbid = "e5afc68b-bce2-4ab2-a915-9b7d258fd6e4" },
+  { n = 4, title = "Splat Out of Luck", mbid = "89530c93-110a-4b02-86e4-ac643b3a8495" },
+  { n = 5, title = "House Arrest", mbid = "6f9204e4-07ac-42ed-ad3b-b01e23dcb850" },
+  { n = 6, title = "Usery", mbid = "f5936d02-8aa5-4b56-839a-f9c4f5a3122e" },
+  { n = 7, title = "Wednesday", mbid = "8c471bfe-54f0-4f04-b5ee-e45be03be2fa" },
+  { n = 8, title = "Crooked", mbid = "e2f34af6-3b42-4b5a-9b92-d6a3880bc1f4" },
+  { n = 9, title = "Reason 346", mbid = "af6b6687-5551-4fa3-91f0-4d70b957c20b" },
+  { n = 10, title = "Scientific", mbid = "8d402ffd-d11c-4024-a856-f470c9c52e21" },
+  { n = 11, title = "Cars", mbid = "f613cf5d-c9bf-485f-893a-f42d542075f5" },
+]
+
+[[release]]
+mbid = "755fc67c-a0c2-4363-a88a-4e899eb65dc0"
+title = "Split"
+type = "single"
+date = "1994-12-25"
+tracks = [
+  { n = 1, title = "Digits", mbid = "c1e09deb-baa9-4b77-92bc-f80ba7a717a0" },
+  { n = 2, title = "Slide", mbid = "1c2452b6-4bc9-484b-8810-4cf7c8b5b107" },
+]
+
+[[release]]
+mbid = "0fd89933-721d-3963-a149-25a4f639bbb2"
+title = "Jimmy Eat World / Emery"
+type = "single"
+date = "1995"
+tracks = [
+  { n = 1, title = "Better Than Oh", mbid = "c32e9714-fd47-4084-ade2-a9f6dbe76163" },
+  { n = 2, title = "Flesher", mbid = "1097d08d-9a08-4c65-87d3-62316d33ca8a" },
+]
+
+[[release]]
+mbid = "b4d3a7e9-a0bc-3f46-8a9d-7ea43a8c0641"
+title = "Jimmy Eat World / Blueprint"
+type = "single"
+date = "1996-01-01"
+tracks = [
+  { n = 1, title = "Christmas Card", mbid = "6e1751dc-fe0b-430b-ac64-125e23525d6b" },
+  { n = 2, title = "Untitled", mbid = "e7e138c0-e60b-45f1-9df8-08369693171a" },
+  { n = 3, title = "In-Between Angels", mbid = "47ff213d-e942-40e8-8062-c1110ddc23b3" },
+]
+
+[[release]]
+mbid = "29de996b-6655-310d-9c00-9b93d6514514"
+title = "Static Prevails"
+type = "album"
+date = "1996-07-23"
+spotify = "08EiadO7jxgjbJJdzX8mem"
+tracks = [
+  { n = 1, title = "Thinking, That’s All", mbid = "4e810288-f3e1-4d84-aec2-f8d5cf71ff70" },
+  { n = 2, title = "Rockstar", mbid = "1773d1eb-0d8c-424e-a757-930bb5cc458f" },
+  { n = 3, title = "Claire", mbid = "e736de69-ddaa-4482-8adf-760cba0c7d58" },
+  { n = 4, title = "Call It in the Air", mbid = "418ff195-31e1-4a18-8167-e6dce706c535" },
+  { n = 5, title = "Seventeen", mbid = "e3cf1f6a-7a84-4cbb-b7ac-8efcc42367ce" },
+  { n = 6, title = "Episode IV", mbid = "dcd5caf9-518b-4c19-95d0-e1b38dc3de1b" },
+  { n = 7, title = "Digits", mbid = "2bb584ae-dba0-4867-95fe-c6d6f1225d98" },
+  { n = 8, title = "Caveman", mbid = "c09a8660-2ea8-4734-8d42-bb595b9f5f8d" },
+  { n = 9, title = "World Is Static", mbid = "e2b5f9d5-9831-4f30-95ee-33d694765b9e" },
+  { n = 10, title = "In the Same Room", mbid = "c29bc394-a380-4cf1-9789-8968fff364c8" },
+  { n = 11, title = "Robot Factory", mbid = "0023ecbd-a74c-42d3-ba59-9572f6682dde" },
+  { n = 12, title = "Anderson Mesa", mbid = "e8414626-053b-4b39-a585-1f4122d0934e" },
+]
+
+[[release]]
+mbid = "dd9ff97d-1003-3cfb-bc85-6c1a933e0feb"
+title = "JeJune / Jimmy Eat World"
+type = "ep"
+date = "1997"
+tracks = [
+  { n = 1, title = "That’s Why She Hates Me", mbid = "348965d8-af27-43ae-b80f-0f688492fb22" },
+  { n = 2, title = "Early Stars", mbid = "3829b2a9-4ca1-4768-bd2f-d6e6fd470729" },
+  { n = 3, title = "What Would I Say to You Now", mbid = "dab4ff7e-85c1-4924-bfce-7827ed5b9a01" },
+  { n = 4, title = "Speed Read", mbid = "31e42be0-89c5-4cba-910b-b571008ecc93" },
+]
+
+[[release]]
+mbid = "cdc6d3e3-9bdb-3916-aa19-6c6e5f33ecb8"
+title = "Mineral / Jimmy Eat World / Sense Field"
+type = "ep"
+date = "1997-03"
+tracks = [
+  { n = 1, title = "Crazy", mbid = "e59ca9cc-b26e-4685-b1aa-00cbc8b82a67" },
+  { n = 2, title = "Crush", mbid = "5adbebdd-cdca-47d6-b288-d2028444405e" },
+  { n = 3, title = "Every Reason", mbid = "e078e39c-9c70-4ea1-8e6d-13405be25f4c" },
+]
+
+[[release]]
+mbid = "d71aab86-da5c-38bd-b69e-eeea5559072c"
+title = "Jimmy Eat World"
+type = "ep"
+date = "1998-12-14"
+tracks = [
+  { n = 1, title = "Lucky Denver Mint", mbid = "8b3dfd5d-51d7-458e-a621-e47e306d9898" },
+  { n = 2, title = "For Me This Is Heaven", mbid = "6cf16455-eb7f-4173-96af-ec2f5dca1bce" },
+  { n = 3, title = "Your New Aesthetic (demo)", mbid = "a83b184d-b980-4ebb-9658-d3c24c12bc31" },
+  { n = 4, title = "Softer", mbid = "e634c2ba-61e0-4404-8e7a-e50df29fa5a8" },
+  { n = 5, title = "Roller Queen", mbid = "422a200c-bec1-420a-ad0a-0982c47fd7a7" },
+]
+
+[[release]]
+mbid = "4a12c3a5-5a5e-3e6f-aee9-1cfb2137da4c"
+title = "Clarity"
+type = "album"
+date = "1999-02-23"
+spotify = "0JfCEzWgcuUxrAUZw5eUT4"
+tracks = [
+  { n = 1, title = "Table for Glasses", mbid = "56d04778-4dca-41d3-bdd0-f4259316b2de" },
+  { n = 2, title = "Lucky Denver Mint", mbid = "8b3dfd5d-51d7-458e-a621-e47e306d9898" },
+  { n = 3, title = "Your New Aesthetic", mbid = "077af633-a5db-4519-a5a9-8d38fbf47d7c" },
+  { n = 4, title = "Believe in What You Want", mbid = "6c25848d-5e9e-48f2-8398-af1bfeb04d6c" },
+  { n = 5, title = "A Sunday", mbid = "4f4b7782-7fcf-44d6-93a3-011aece2e8ad" },
+  { n = 6, title = "Crush", mbid = "45f5fa5a-15b0-4cb7-9508-f464efba76b9" },
+  { n = 7, title = "12.23.95", mbid = "261445c4-7bdc-42f6-9ac2-a60831a61e65" },
+  { n = 8, title = "Ten", mbid = "5caabad4-29ec-4cd3-8814-b4a1215be2e6" },
+  { n = 9, title = "Just Watch the Fireworks", mbid = "47a05e14-8dba-4136-a714-f3b20ae77acf" },
+  { n = 10, title = "For Me This Is Heaven", mbid = "6cf16455-eb7f-4173-96af-ec2f5dca1bce" },
+  { n = 11, title = "Blister", mbid = "b265899a-278b-4d1a-8805-ccd91bd02205" },
+  { n = 12, title = "Clarity", mbid = "fec93932-51af-4f05-8aa1-3457bbc1e3b4" },
+  { n = 13, title = "Goodbye Sky Harbor", mbid = "333838b7-f63f-473c-93b7-b205911a3716" },
+  { n = 14, title = "What I Would Say To You Now", mbid = "dab4ff7e-85c1-4924-bfce-7827ed5b9a01" },
+  { n = 15, title = "Christmas Card", mbid = "6e1751dc-fe0b-430b-ac64-125e23525d6b" },
+]
+
+[[release]]
+mbid = "1f31bae8-c9c8-30e0-ad31-a44b32a77bc9"
+title = "Jebediah & Jimmy Eat World"
+type = "ep"
+date = "2000-08-31"
+tracks = [
+  { n = 1, title = "The Most Beautiful Things", mbid = "c6debcaa-ac41-4da1-afed-72c5acaf5ec9" },
+  { n = 2, title = "No Sensitivity", mbid = "874cabf3-b7f2-4835-8610-c1d9fb0e39f8" },
+  { n = 3, title = "Cautioners", mbid = "58e47e99-724e-463a-b4ff-9d14d03d8430" },
+  { n = 4, title = "Animal", mbid = "894b3e74-51b0-409b-ac5e-d71574885b3c" },
+  { n = 5, title = "The Less Trusted Pain Remover", mbid = "e01bef65-23c3-4b69-906b-8228d92fc202" },
+  { n = 6, title = "Harpoon", mbid = "94f5ce7d-9d00-4213-a482-153d477ec36c" },
+]
+
+[[release]]
+mbid = "462a8503-49b2-4f6a-9047-8c68850796e3"
+title = "Lucky Denver Mint"
+type = "single"
+date = "2001"
+tracks = [
+  { n = 1, title = "Lucky Denver Mint", mbid = "8b3dfd5d-51d7-458e-a621-e47e306d9898" },
+  { n = 2, title = "A Sunday", mbid = "4f4b7782-7fcf-44d6-93a3-011aece2e8ad" },
+  { n = 3, title = "Your New Aesthetic", mbid = "20e08466-79c8-4ed9-a6a2-249566342ee7" },
+]
+
+[[release]]
+mbid = "935880a7-846a-36ff-a6ff-1726071d7645"
+title = "Salt Sweat Sugar"
+type = "single"
+date = "2001"
+tracks = [
+  { n = 1, title = "Salt Sweat Sugar", mbid = "f2ce08fb-84a8-4bf0-be84-25d851c644b8" },
+  { n = 2, title = "Splash, Turn, Twist", mbid = "f288259e-ff5c-4239-b8b8-f41a15069335" },
+  { n = 3, title = "Your House (demo version)", mbid = "1e190fe1-eb96-4fc6-af60-9556f12a8a80" },
+]
+
+[[release]]
+mbid = "523c390e-bd45-3bea-8087-11b223292e20"
+title = "Sweetness"
+type = "single"
+date = "2001"
+tracks = [
+  { n = 1, title = "Sweetness (album version)", mbid = "54bc8ef9-0dcb-4bea-82fe-9eb180fffec2" },
+  { n = 2, title = "Blister (live at La Scala)", mbid = "da633f89-a35f-443a-9fd6-6ce4d937b5ae" },
+  { n = 3, title = "Your New Aesthetic (live at La Scala)", mbid = "14dec7f2-2af5-4609-89d4-051abc065687" },
+]
+
+[[release]]
+mbid = "2f630695-d480-3e05-91e2-13fac328f0a8"
+title = "The Middle"
+type = "single"
+date = "2001"
+tracks = [
+  { n = 1, title = "The Middle", mbid = "e3b7cd96-c41d-497a-b401-dc7494f638db" },
+  { n = 2, title = "If You Don't, Don't (XFM session)", mbid = "b699ca44-6d1b-4f16-aa49-19935fd75cfe" },
+  { n = 3, title = "Game of Pricks (Radio 1 session)", mbid = "3130ad4b-f8ab-4fc2-baa4-83e8bc10f472" },
+]
+
+[[release]]
+mbid = "a92d9f5f-60a3-3e7d-a0a3-e028c29e5ca5"
+title = "Bleed American"
+type = "album"
+date = "2001-07-17"
+spotify = "0UJhhj5bn5AGAjryFnhueP"
+tracks = [
+  { n = 1, title = "Salt Sweat Sugar", mbid = "f2ce08fb-84a8-4bf0-be84-25d851c644b8" },
+  { n = 2, title = "A Praise Chorus", mbid = "e31d49df-39d2-4052-9b5e-9b3c57b8c934" },
+  { n = 3, title = "The Middle", mbid = "e3b7cd96-c41d-497a-b401-dc7494f638db" },
+  { n = 4, title = "Your House", mbid = "dc207ed4-a4fd-49f5-90cc-aa369ea40b85" },
+  { n = 5, title = "Sweetness", mbid = "54bc8ef9-0dcb-4bea-82fe-9eb180fffec2" },
+  { n = 6, title = "Hear You Me", mbid = "751af075-be76-46aa-a21f-200d9541651b" },
+  { n = 7, title = "If You Don't, Don't", mbid = "c17f8b65-c2f8-4bc0-b565-c06156ba4987" },
+  { n = 8, title = "Get It Faster", mbid = "2715d8f7-e4b3-4103-80f5-8e2c3a08f090" },
+  { n = 9, title = "Cautioners", mbid = "0fc19843-9db5-40c9-95f6-4a1c92344265" },
+  { n = 10, title = "The Authority Song", mbid = "9c35e55c-2281-4f44-bfa1-7227c7db8d32" },
+  { n = 11, title = "My Sundown", mbid = "73df3a6c-073b-40a8-bb3e-2c5a5de0d33f" },
+]
+
+[[release]]
+mbid = "af8acdee-6dad-3a72-af0d-a00391bb3639"
+title = "Bleed American"
+type = "single"
+date = "2001-08-06"
+tracks = [
+  { n = 1, title = "Bleed American", mbid = "f2ce08fb-84a8-4bf0-be84-25d851c644b8" },
+  { n = 2, title = "Your House (demo)", mbid = "1e190fe1-eb96-4fc6-af60-9556f12a8a80" },
+]
+
+[[release]]
+mbid = "c7915261-4b7e-379a-a3d8-10d0a744bc50"
+title = "Last Christmas"
+type = "single"
+date = "2001-12-10"
+tracks = [
+  { n = 1, title = "Last Christmas", mbid = "863db0d2-5947-4ae6-8801-d4c1240870f6" },
+  { n = 2, title = "Firestarter", mbid = "5693ed1e-412d-4d27-8217-d69f9bbbac8b" },
+]
+
+[[release]]
+mbid = "46e70d90-be87-333e-9ec1-bbb4245faf2f"
+title = "Good to Go EP"
+type = "ep"
+date = "2002-02-05"
+tracks = [
+  { n = 1, title = "The Middle (acoustic)", mbid = "b96bc9d2-f84c-46df-afb5-c42320bafc1f" },
+  { n = 2, title = "Game of Pricks (BBC Evening session)", mbid = "3130ad4b-f8ab-4fc2-baa4-83e8bc10f472" },
+  { n = 3, title = "The Most Beautiful Things", mbid = "c6debcaa-ac41-4da1-afed-72c5acaf5ec9" },
+  { n = 4, title = "Cautioners (early version)", mbid = "58e47e99-724e-463a-b4ff-9d14d03d8430" },
+  { n = 5, title = "Spangle", mbid = "9f0fb5ab-98e4-403f-9643-38752a9203c1" },
+  { n = 6, title = "A Praise Chorus (live)", mbid = "1deea653-bb96-4627-a9f6-412d80670be5" },
+  { n = 7, title = "Softer (live)", mbid = "d8642c72-561e-424f-b15e-1580774e425d" },
+]
+
+[[release]]
+mbid = "974fcf9e-98d3-37ff-b358-a64fbe67e499"
+title = "Believe in What You Want"
+type = "ep"
+date = "2003"
+tracks = [
+  { n = 1, title = "Bleed American (live)", mbid = "c757a7f5-b5d5-435d-aed5-6a41f7af1099" },
+  { n = 2, title = "Sweetness (live)", mbid = "b7a8209f-bfcb-4d28-bd14-cce9772e79ed" },
+  { n = 3, title = "The Authority Song (live)", mbid = "fa586c1e-8c52-4d22-a5d1-1b702170b498" },
+  { n = 4, title = "Hear You Me", mbid = "751af075-be76-46aa-a21f-200d9541651b" },
+  { n = 5, title = "My Sundown", mbid = "abe6b527-c236-4923-a3f6-0b96978693c3" },
+]
+
+[[release]]
+mbid = "18862b97-6c14-30b4-8d4a-a35aa7a5852f"
+title = "The Middle / A Praise Chorus Tour EP"
+type = "ep"
+date = "2003"
+tracks = [
+  { n = 1, title = "The Middle (album version)", mbid = "e3b7cd96-c41d-497a-b401-dc7494f638db" },
+  { n = 2, title = "A Praise Chorus (album version)", mbid = "e31d49df-39d2-4052-9b5e-9b3c57b8c934" },
+  { n = 3, title = "Bleed American (live)", mbid = "c757a7f5-b5d5-435d-aed5-6a41f7af1099" },
+  { n = 4, title = "Firestarter", mbid = "5693ed1e-412d-4d27-8217-d69f9bbbac8b" },
+  { n = 5, title = "The Middle (acoustic)", mbid = "b96bc9d2-f84c-46df-afb5-c42320bafc1f" },
+]
+
+[[release]]
+mbid = "1e0f1e25-0856-3205-8b2a-eebaf69e3c36"
+title = "Pain"
+type = "single"
+date = "2004"
+tracks = [
+  { n = 1, title = "Pain", mbid = "8c7c5200-0f52-4e6f-9c4c-87861888170f" },
+  { n = 2, title = "Shame (demo)", mbid = "adc9dc8c-3123-4aa0-a1cd-bfa1b5891b81" },
+  { n = 3, title = "Yer Feet", mbid = "70aabdce-21d5-492e-ada3-17d050874260" },
+]
+
+[[release]]
+mbid = "aaa899b3-fbf0-318e-8ced-312e435b978d"
+title = "Firestarter EP"
+type = "ep"
+date = "2004-08-03"
+spotify = "0Upxklpo2K7I5bA8mJKRo9"
+tracks = [
+  { n = 1, title = "Firestarter", mbid = "5693ed1e-412d-4d27-8217-d69f9bbbac8b" },
+  { n = 2, title = "(Splash) Turn Twist", mbid = "f288259e-ff5c-4239-b8b8-f41a15069335" },
+  { n = 3, title = "Hear You Me", mbid = "751af075-be76-46aa-a21f-200d9541651b" },
+  { n = 4, title = "My Sundown", mbid = "abe6b527-c236-4923-a3f6-0b96978693c3" },
+]
+
+[[release]]
+mbid = "2aad83d4-eee8-3616-84d0-d2afa569cc9e"
+title = "Futures"
+type = "album"
+date = "2004-10-11"
+spotify = "58EcHXCjDzwqHiXDo9523u"
+tracks = [
+  { n = 1, title = "Futures", mbid = "287354a5-9ce1-4480-931e-0c1da63b0d97" },
+  { n = 2, title = "Just Tonight…", mbid = "f124623e-a462-4c4d-9b4e-465170fb349a" },
+  { n = 3, title = "Work", mbid = "4c090c89-64e2-40bf-8c88-b649b5c5042d" },
+  { n = 4, title = "Kill", mbid = "f8f9d139-8c27-4588-9e0a-b007f6cca6cb" },
+  { n = 5, title = "The World You Love", mbid = "ffcaba29-797a-425a-a4c1-bbf32b4cbc91" },
+  { n = 6, title = "Pain", mbid = "bd95bfe6-5a0f-4ca2-8a4a-0cd15b1db4c7" },
+  { n = 7, title = "Drugs or Me", mbid = "7ccdc95e-fb3f-4b7a-95fe-c4d5fdd135c1" },
+  { n = 8, title = "Polaris", mbid = "eab4d58f-0a0d-4378-83ed-912d825e8145" },
+  { n = 9, title = "Nothingwrong", mbid = "8ff75358-8e50-41e8-992b-864f8ab8cb5d" },
+  { n = 10, title = "Night Drive", mbid = "f550fd4e-f488-46d2-8116-6f5a16cc9879" },
+  { n = 11, title = "23", mbid = "e241430e-afcc-4855-80d6-3bc76fba1dd0" },
+  { n = 12, title = "Shame", mbid = "adc9dc8c-3123-4aa0-a1cd-bfa1b5891b81" },
+]
+
+[[release]]
+mbid = "77d2c6ef-c075-4a89-8f72-2359ee718bd3"
+title = "Shame"
+type = "single"
+date = "2004-10-19"
+tracks = [
+  { n = 1, title = "Shame", mbid = "dfbab21c-1386-46e5-b3b8-2ef3150e1fe4" },
+]
+
+[[release]]
+mbid = "8f4fc5ff-4e1c-4e3e-a77c-63bb3a531310"
+title = "Christmas EP"
+type = "ep"
+date = "2004-12-07"
+spotify = "62tpubfKDvftUXyrbcRxH5"
+tracks = [
+  { n = 1, title = "If You Were Born Today", mbid = "0d084945-6f3f-4ab9-a211-45f7dce6cb20" },
+  { n = 2, title = "Last Christmas (Studio Version)", mbid = "863db0d2-5947-4ae6-8801-d4c1240870f6" },
+]
+
+[[release]]
+mbid = "feb1e5da-e639-3333-b8c7-f84034a25a90"
+title = "Work"
+type = "single"
+date = "2005"
+spotify = "3b6j59Z9SUCpcpwVv0VR1l"
+tracks = [
+  { n = 1, title = "Work", mbid = "4c090c89-64e2-40bf-8c88-b649b5c5042d" },
+  { n = 2, title = "The Concept", mbid = "9d22a08a-51a8-4034-b740-3af943cf098c" },
+]
+
+[[release]]
+mbid = "232d5d00-221e-4301-9377-71c9e999340b"
+title = "Sparkle"
+type = "single"
+date = "2005-02-08"
+tracks = [
+  { n = 1, title = "Sparkle", mbid = "315060f7-a45c-4e58-93f0-31c863fbc861" },
+]
+
+[[release]]
+mbid = "fe51a0da-c3e7-312f-b951-543fe4346265"
+title = "Stay on My Side Tonight"
+type = "ep"
+date = "2005-10-04"
+spotify = "09fHkrgGyzKYau7SuWsZbj"
+tracks = [
+  { n = 1, title = "Disintegration", mbid = "1deb467a-4b9b-4894-b450-3e2315383a29" },
+  { n = 2, title = "Over", mbid = "0ef662b9-eb72-428d-84e3-df2208f45fac" },
+  { n = 3, title = "Closer", mbid = "9a75bb5f-999f-4f6d-aab3-c81e04341544" },
+  { n = 4, title = "Half Right", mbid = "ad805557-e6a8-492e-b1bd-38363b45bf3d" },
+  { n = 5, title = "Drugs or Me (Styrofoam remix)", mbid = "3f4c03ee-3bb3-4411-b21e-2a640702239e" },
+]
+
+[[release]]
+mbid = "41d76937-75c9-3711-b77e-ab56dee2c441"
+title = "Big Casino"
+type = "single"
+date = "2007-08-28"
+spotify = "0jr6BYHjcp4iBlGLSKJYFq"
+tracks = [
+  { n = 1, title = "Big Casino", mbid = "53682be0-0214-451b-8b54-f6cd462130e2" },
+  { n = 2, title = "Beautiful Is", mbid = "479d790f-1898-4e97-98c3-ca33d5614db1" },
+]
+
+[[release]]
+mbid = "f79d4934-3a54-3446-8d29-ec0f526af171"
+title = "Chase This Light"
+type = "album"
+date = "2007-10-06"
+spotify = "6mybQ4FrVjGiokykJJbcoA"
+tracks = [
+  { n = 1, title = "Big Casino", mbid = "53682be0-0214-451b-8b54-f6cd462130e2" },
+  { n = 2, title = "Let It Happen", mbid = "2d21a3f9-2203-4e5d-aacb-3535401b92d8" },
+  { n = 3, title = "Always Be", mbid = "70d6778f-eae9-4bb7-b6e4-72d8cdebb789" },
+  { n = 4, title = "Carry You", mbid = "c10ac2ae-4bdc-4735-99ec-5000baacffa3" },
+  { n = 5, title = "Electable (Give It Up)", mbid = "f05cd82c-13d1-4d5b-8c3c-12fed837a7e5" },
+  { n = 6, title = "Gotta Be Somebody's Blues", mbid = "d6b4147c-2a9b-4f34-974e-4ef9979442ec" },
+  { n = 7, title = "Feeling Lucky", mbid = "be2accd6-400d-4d7f-a5cd-9dd2d4656595" },
+  { n = 8, title = "Here It Goes", mbid = "b4e16934-c7d7-4960-9d3c-3924353c4740" },
+  { n = 9, title = "Chase This Light", mbid = "5cd84fc9-7c24-4d23-b3bf-5a6f0b961ae7" },
+  { n = 10, title = "Firefight", mbid = "05ccf9e5-cd99-49ea-a104-9e3c92fbb92f" },
+  { n = 11, title = "Dizzy", mbid = "57e6a4ac-a0d6-4a13-b452-2cbb244b842c" },
+  { n = 12, title = "Be Sensible", mbid = "fe69f7b7-8ee8-4b12-98c1-3e8cd5d6c869" },
+]
+
+[[release]]
+mbid = "8026edca-3c42-497f-8d01-227b2fe20bfa"
+title = "Always Be"
+type = "single"
+date = "2008-03-03"
+tracks = [
+  { n = 1, title = "Always Be", mbid = "faf37c3a-aedb-4463-b1ad-ca4f586b4e70" },
+  { n = 2, title = "Firefight (Tempe Sessions)", mbid = "166a874d-b50f-43af-a3ff-097e30abc0a7" },
+]
+
+[[release]]
+mbid = "808fd89f-4ea3-468b-9078-15197e170f74"
+title = "My Best Theory"
+type = "single"
+date = "2010-08-10"
+tracks = [
+  { n = 1, title = "My Best Theory", mbid = "e0819671-329b-4628-b88f-75bc576ff958" },
+]
+
+[[release]]
+mbid = "970ec78b-dcd1-4a1a-a620-328c9dfeda80"
+title = "Invented"
+type = "album"
+date = "2010-09-27"
+spotify = "1TxRb6Hl940xyXG4eL8Tlo"
+tracks = [
+  { n = 1, title = "Heart Is Hard to Find", mbid = "124ddba5-c0d7-4901-a4e3-0bec2a308ef4" },
+  { n = 2, title = "My Best Theory", mbid = "e0819671-329b-4628-b88f-75bc576ff958" },
+  { n = 3, title = "Evidence", mbid = "08fe56a6-edde-4f26-be8c-dcf66ead98ec" },
+  { n = 4, title = "Higher Devotion", mbid = "b559a4a3-241b-446b-bea1-233072723dbb" },
+  { n = 5, title = "Movielike", mbid = "e7f2710c-1d33-474a-9980-e3c862d1a664" },
+  { n = 6, title = "Coffee and Cigarettes", mbid = "23fe6d17-9c2d-4690-aed8-ce5db5e9cdb0" },
+  { n = 7, title = "Stop", mbid = "fdf720aa-6eac-4158-8f2f-56369d60f91b" },
+  { n = 8, title = "Littlething", mbid = "315379b6-ec3a-4bc2-89f5-6ca22401433f" },
+  { n = 9, title = "Cut", mbid = "33bcce9f-ed39-472f-9cb9-fd79206828c3" },
+  { n = 10, title = "Action Needs an Audience", mbid = "da35966c-2cae-4409-8c33-5774541acc49" },
+  { n = 11, title = "Invented", mbid = "0e62ee57-3eec-4638-882f-c9da1017db13" },
+  { n = 12, title = "Mixtape", mbid = "20956b4f-f9fb-4c12-9293-b64b9cc03fa2" },
+  { n = 13, title = "You and I", mbid = "2857cc7b-7d39-4799-b2db-4f7dd357c3de" },
+  { n = 14, title = "Coffee and Cigarettes (acoustic version)", mbid = "e78bce3a-4dfb-4794-9119-b07684642054" },
+  { n = 15, title = "Precision Auto", mbid = "c34c57f8-dd81-435f-a407-44fa1c86c38f" },
+  { n = 16, title = "Anais (demo version)", mbid = "13ddb647-db92-4df2-8b28-5bfa00ec6242" },
+]
+
+[[release]]
+mbid = "388b8f19-7b59-48b5-9292-f2db3a093ec0"
+title = "Damage"
+type = "single"
+date = "2013"
+tracks = [
+  { n = 1, title = "Damage", mbid = "d2e60819-c47b-4152-82d0-c261d959e503" },
+  { n = 2, title = "Stop Whispering", mbid = "e75a5640-32cb-46f3-99df-be33d881434d" },
+]
+
+[[release]]
+mbid = "5b1fae94-1196-4471-8c46-efd7a38912ef"
+title = "Damage"
+type = "album"
+date = "2013-05-07"
+spotify = "3cTKLglWH2XfDfbwqXvaGo"
+tracks = [
+  { n = 1, title = "Appreciation", mbid = "2e28e572-4325-40bc-95d8-3b07feccc229" },
+  { n = 2, title = "Damage", mbid = "baca7f1c-376c-483f-a876-36a7f68c923f" },
+  { n = 3, title = "Lean", mbid = "74304aa9-b801-4771-a2e9-1d650ff6368b" },
+  { n = 4, title = "Book of Love", mbid = "6361e5a5-adb9-42b8-bb78-5cdd2a45cef0" },
+  { n = 5, title = "I Will Steal You Back", mbid = "1d00a5da-05e9-4d15-8f64-9ece58b74ba8" },
+  { n = 6, title = "Please Say No", mbid = "e3e19553-ab62-4146-a4d0-9bd16ec81e43" },
+  { n = 7, title = "How'd You Have Me", mbid = "79a8d421-215f-449a-96ef-1d44366247c1" },
+  { n = 8, title = "No, Never", mbid = "aa58a55f-a2cb-4730-9d02-fd525dad714c" },
+  { n = 9, title = "Byebyelove", mbid = "be5530ca-797f-4634-becd-ddd4a2e6499f" },
+  { n = 10, title = "You Were Good", mbid = "09a01465-d70d-4a26-977b-5e1a5f358aca" },
+]
+
+[[release]]
+mbid = "8223222b-53f9-44dc-92c7-2030e68c2473"
+title = "I Love You All the Time (Play It Forward Campaign)"
+type = "single"
+date = "2015-12-18"
+spotify = "2tRYkprhNPNmuGSzrCLlW5"
+tracks = [
+  { n = 1, title = "I Love You All the Time (Play It Forward Campaign)", mbid = "77f0b50e-93c3-4388-90f0-970f2b307bdc" },
+]
+
+[[release]]
+mbid = "f3ec08ca-b633-4157-a3b8-482f85b38314"
+title = "Get Right"
+type = "single"
+date = "2016-08-22"
+tracks = [
+  { n = 1, title = "Get Right", mbid = "5cc965bb-bdd9-430f-b12f-cfd49e7584bc" },
+]
+
+[[release]]
+mbid = "ca061c81-8b3a-455e-86d8-de43dd1b9ed5"
+title = "Sure and Certain"
+type = "single"
+date = "2016-08-31"
+tracks = [
+  { n = 1, title = "Sure and Certain", mbid = "0dc8afd4-aea8-4a2e-8fad-dae5aeb70280" },
+]
+
+[[release]]
+mbid = "de090b99-c17b-4264-b7f1-097e2d087b65"
+title = "You With Me"
+type = "single"
+date = "2016-10-07"
+tracks = [
+  { n = 1, title = "You With Me", mbid = "f84995b7-46ac-41dd-aa06-3a806fc2875a" },
+]
+
+[[release]]
+mbid = "d9a29743-8fed-471a-824a-bfbf5a83e6a3"
+title = "Integrity Blues"
+type = "album"
+date = "2016-10-21"
+spotify = "03hVtUfmQW3fhMbYoliIod"
+tracks = [
+  { n = 1, title = "You With Me", mbid = "f84995b7-46ac-41dd-aa06-3a806fc2875a" },
+  { n = 2, title = "Sure and Certain", mbid = "0dc8afd4-aea8-4a2e-8fad-dae5aeb70280" },
+  { n = 3, title = "It Matters", mbid = "a257dc56-b705-4bb5-9f89-afd2bd14f21e" },
+  { n = 4, title = "Pretty Grids", mbid = "b64653bc-ff64-4032-a4ac-8605d1ce6713" },
+  { n = 5, title = "Pass the Baby", mbid = "a9a60166-b252-4aff-a172-96e9e67ddd2f" },
+  { n = 6, title = "Get Right", mbid = "5cc965bb-bdd9-430f-b12f-cfd49e7584bc" },
+  { n = 7, title = "You Are Free", mbid = "7dfb24f3-4109-49d2-afe1-efd21fb0774c" },
+  { n = 8, title = "The End Is Beautiful", mbid = "74937c2e-33c4-4cbe-aef5-e032ec30efec" },
+  { n = 9, title = "Through", mbid = "24580373-fbe3-4c2e-a4cd-a690362942ef" },
+  { n = 10, title = "Integrity Blues", mbid = "22227056-737b-4400-9a5b-ac9e49b3caec" },
+  { n = 11, title = "Pol Roger", mbid = "50b3aaa9-d3d9-4ae4-b9c7-67e3026b6ac8" },
+]
+
+[[release]]
+mbid = "52971e7c-ac77-4a17-ac3a-98c9b9e4d345"
+title = "Integrity Blues Acoustic"
+type = "single"
+date = "2017-12-08"
+tracks = [
+  { n = 1, title = "Integrity Blues", mbid = "8be3e46f-24e6-43e4-9a9b-7d70066bc5e4" },
+  { n = 2, title = "Sure and Certain", mbid = "86e2ec4b-962f-45ce-8891-63144d58bb6b" },
+  { n = 3, title = "Get Right", mbid = "f5aebc6c-9f42-4fa9-809d-307a31bb5b36" },
+]
+
+[[release]]
+mbid = "cd865bf9-bde3-4a24-a77b-2fe919b1481a"
+title = "Love Never / Half Heart"
+type = "ep"
+date = "2018-05-04"
+tracks = [
+  { n = 1, title = "Love Never", mbid = "f315d716-6d84-4f5c-af34-d717cfd2101b" },
+  { n = 2, title = "Half Heart", mbid = "caf645ed-7080-443f-94b4-4b56226c8422" },
+]
+
+[[release]]
+mbid = "44f1e392-d85c-4c85-a111-8edc06f98588"
+title = "All the Way (Stay)"
+type = "single"
+date = "2019-09-23"
+spotify = "1nCmHK3wd62FLPSh1F4TfN"
+tracks = [
+  { n = 1, title = "All the Way (Stay)", mbid = "42cc1606-60a7-4207-9224-bfe1db13fa3b" },
+]
+
+[[release]]
+mbid = "c0921041-8577-443e-adbd-bda7292c5d09"
+title = "Surviving"
+type = "album"
+date = "2019-10-18"
+spotify = "1oXiDeNuXr0A4DFQEr3fhI"
+tracks = [
+  { n = 1, title = "Surviving", mbid = "c210fedf-886e-42af-84a9-e26029a4a113" },
+  { n = 2, title = "Criminal Energy", mbid = "357ae68e-fbb1-4f9c-a2e7-4aa7fb1fcc0d" },
+  { n = 3, title = "Delivery", mbid = "6b34db7d-2986-4456-a469-be0088013851" },
+  { n = 4, title = "555", mbid = "00580e89-94c0-4147-a970-e7e0577e6c85" },
+  { n = 5, title = "One Mil", mbid = "7f145c83-3021-4601-9beb-6fd7e014bf89" },
+  { n = 6, title = "All the Way (Stay)", mbid = "42cc1606-60a7-4207-9224-bfe1db13fa3b" },
+  { n = 7, title = "Diamond", mbid = "fa58817b-4a04-4ad1-abf2-13d95f78297c" },
+  { n = 8, title = "Love Never", mbid = "56f94d5d-9a6b-4750-bd7c-fdf235850144" },
+  { n = 9, title = "Recommit", mbid = "ee3d6d85-d7a8-4770-bbea-d33ecd1e9999" },
+  { n = 10, title = "Congratulations", mbid = "e0df5794-8341-432d-907b-7eb1b29033a8" },
+]
+
+[[release]]
+mbid = "3d9623cd-eeae-46b1-89e2-f7b2ff8f8f1d"
+title = "Call to Love"
+type = "single"
+date = "2020-05-01"
+spotify = "6UGZC8aDnj4B1Wxec7vnFL"
+tracks = [
+  { n = 1, title = "Call to Love", mbid = "061a9806-3932-4c10-9984-c5de0063bf06" },
+]
+
+[[release]]
+mbid = "3f7e3958-5c31-4d3c-bb9c-ccd23e218edd"
+title = "Something Loud"
+type = "single"
+date = "2022-06-10"
+spotify = "07jTFwFWX1boeyv2mTmtx1"
+tracks = [
+  { n = 1, title = "Something Loud", mbid = "5b8a884f-ce53-45c9-9c82-7dc6ab485848" },
+]
+
+[[release]]
+mbid = "a9a00416-8513-4880-a838-4cac037ee75d"
+title = "Something Loud (acoustic version)"
+type = "single"
+date = "2022-09-28"
+spotify = "0bKIkXQNlFjYB0axTlR03v"
+tracks = [
+  { n = 1, title = "Something Loud (acoustic version)", mbid = "c60b6dcd-3b41-49fa-b11f-a3a48d96ca61" },
+]
+
+[[release]]
+mbid = "27dee932-c3cc-442f-8f7d-471ef07398e3"
+title = "Place Your Debts"
+type = "single"
+date = "2022-10-19"
+spotify = "3I3kMVNvm0kT9RZGjeyNDl"
+tracks = [
+  { n = 1, title = "Place Your Debts", mbid = "74a491b0-0841-4ff2-9886-0961353cfbf0" },
+]
+
+[[release]]
+mbid = "72aafa32-3483-4319-a051-56e0115443c1"
+title = "Telepath"
+type = "single"
+date = "2023-06-08"
+spotify = "7lunBNydlVI6vDiFQygt6s"
+tracks = [
+  { n = 1, title = "Telepath", mbid = "ecb21487-488b-470e-8ecc-68348727a63b" },
+]
+
+[[release]]
+mbid = "038948ce-fcd7-4cab-976f-e0517e911b8f"
+title = "Failure"
+type = "single"
+date = "2025-11-03"
+spotify = "7nPnPhFc33i7IqDnwsbqpE"
+tracks = [
+  { n = 1, title = "Failure", mbid = "c66c1a74-aac3-4f48-a617-4fa6e86542dc" },
+]
+
+[[release]]
+mbid = "0a5523c1-ae4d-4c4d-8dc9-a5346b31708a"
+title = "Something(s) Loud"
+type = "ep"
+date = "2025-11-14"
+tracks = [
+  { n = 1, title = "Something Loud", mbid = "5b8a884f-ce53-45c9-9c82-7dc6ab485848" },
+  { n = 2, title = "Failure", mbid = "c66c1a74-aac3-4f48-a617-4fa6e86542dc" },
+  { n = 3, title = "Place Your Debts", mbid = "74a491b0-0841-4ff2-9886-0961353cfbf0" },
+  { n = 4, title = "Something Loud (acoustic version)", mbid = "d5d2a7d2-bccc-46c4-973f-f4c21d4a8433" },
+  { n = 5, title = "Call to Love", mbid = "061a9806-3932-4c10-9984-c5de0063bf06" },
+  { n = 6, title = "Place Your Debts (TW Walsh remix)", mbid = "d0d8cd06-b22b-4658-8a84-8cfb85d42f00" },
+]
+
+[[release]]
+mbid = "298680a6-6cd5-3350-a154-05c63581a359"
+title = "The Middle (And More)"
+type = "single"
+tracks = [
+  { n = 1, title = "The Middle (acoustic)", mbid = "b96bc9d2-f84c-46df-afb5-c42320bafc1f" },
+  { n = 2, title = "(Splash) Turn Twist", mbid = "f288259e-ff5c-4239-b8b8-f41a15069335" },
+]

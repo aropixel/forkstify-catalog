@@ -1,0 +1,1277 @@
+format = 1
+artists = [
+  "5d7df598-bb80-4d73-a6f8-9ed1a4374052",  # Earl Hines
+  "47f92138-70a5-40f0-9dda-7767b618f407",  # Earl Hines and His Orchestra
+  "81050130-8139-4db2-b960-b49485f5d7c0",  # Earl Hines Quartet
+]
+
+[[release]]
+mbid = "31fdf6b6-1270-480d-a797-3c0820affe1a"
+title = "Fat Babes / Maple Leaf Rag"
+type = "single"
+date = "1934"
+tracks = [
+  { n = 1, title = "Fat Babes", mbid = "ae16ed6e-91f5-49ef-a954-5643767b8b21" },
+  { n = 2, title = "Maple Leaf Rag", mbid = "3ee7d8cb-f76c-4262-b465-d9912456631d" },
+]
+
+[[release]]
+mbid = "30dbc4f2-af40-4e7e-b3db-044511595f7d"
+title = "Wolverine Blues / Rock And Rye"
+type = "single"
+date = "1935"
+tracks = [
+  { n = 1, title = "Wolverine Blues", mbid = "ad15fe43-367e-4464-9cf0-9c281e3f9a21" },
+  { n = 2, title = "Rock And Rye", mbid = "60ab4320-3593-49f7-9072-924b435cdd24" },
+]
+
+[[release]]
+mbid = "857a26e7-f4ab-4425-9504-6b99f8066a1f"
+title = "Madhouse / Darkness"
+type = "single"
+date = "1937"
+tracks = [
+  { n = 1, title = "Madhouse", mbid = "c4e20ad3-444b-4e5a-94b2-a08a910ba419" },
+  { n = 2, title = "Darkness", mbid = "c1ebcf60-d39e-4484-819e-83f598ad6bfa" },
+]
+
+[[release]]
+mbid = "7b8a6f05-a05f-4dda-ab56-9b04da39f681"
+title = "Ridin' And Jivin' / Grand Terrace Shuffle"
+type = "single"
+date = "1939-07-24"
+tracks = [
+  { n = 1, title = "Ridin' And Jivin'", mbid = "30663743-88c7-4e8f-9681-8f3892745416" },
+  { n = 2, title = "Grand Terrace Shuffle", mbid = "11ba3a68-21d1-40e9-811f-648230162d0a" },
+]
+
+[[release]]
+mbid = "26cf6e7e-ee16-457d-bdc7-19434a1ddbbb"
+title = "Boogie Woogie on St. Louis Blues / Number 19"
+type = "single"
+date = "1940"
+tracks = [
+  { n = 1, title = "Boogie Woogie on St. Louis Blues", mbid = "a1a5062c-410b-477f-9b97-388659a25f55" },
+  { n = 2, title = "Number 19", mbid = "c50a5951-e497-4734-9577-19ca7db4ab34" },
+]
+
+[[release]]
+mbid = "b340e3ab-13dc-44b0-aff0-4b4841602a57"
+title = "You Can Depend on Me / Tantalizing a Cuban"
+type = "single"
+date = "1940"
+tracks = [
+  { n = 1, title = "You Can Depend on Me", mbid = "b6c6152f-240e-44e4-bb33-4852fe55eb79" },
+  { n = 2, title = "Tantalizing a Cuban", mbid = "6dd4334c-820f-45c1-bf4d-92411c886c07" },
+]
+
+[[release]]
+mbid = "ad407935-f42b-419b-b4e2-6f63dfb7cfdf"
+title = "Louis and Earl"
+type = "album"
+date = "1941"
+tracks = [
+  { disc = 1, n = 1, title = "Weather Bird", mbid = "5eb69322-8c5c-4186-afba-3447dba7bebc" },
+  { disc = 1, n = 2, title = "A Monday Date", mbid = "f9ca9bf0-f945-4a1b-90d6-3dac9046ef96" },
+  { disc = 2, n = 1, title = "Chicago Breakdown", mbid = "1015f992-86ee-4a26-94d3-623f6a17a94d" },
+  { disc = 2, n = 2, title = "Don’t Jive Me", mbid = "16c75c2a-f3e4-4f1d-9cb5-77a1814d3d64" },
+  { disc = 3, n = 1, title = "West End Blues", mbid = "18912187-b35f-4bce-b248-e30205a45875" },
+  { disc = 3, n = 2, title = "Muggles", mbid = "49ca1886-d81b-4e22-badb-5b71d2f45a60" },
+  { disc = 4, n = 1, title = "Tight Like This", mbid = "e63d8c9b-df3e-47aa-9acc-af7757b8de94" },
+  { disc = 4, n = 2, title = "Heah Me Talkin’ to Ya?", mbid = "aeb5d52d-fe71-4c7a-bb94-486a186d26a9" },
+]
+
+[[release]]
+mbid = "6016e301-a30e-4223-8947-398430f0db8c"
+title = "Weather Bird / Muggles"
+type = "single"
+date = "1942"
+tracks = [
+  { n = 1, title = "Weather Bird", mbid = "ae1fe15b-21c5-42e9-b435-f240962b8224" },
+  { n = 2, title = "Muggles", mbid = "95475338-4ea7-4b7b-a848-7e2eb07a3505" },
+]
+
+[[release]]
+mbid = "05ffc5ca-8dd8-43f3-9973-957904ef457a"
+title = "Stormy Monday Blues / On the Sunny Side of the Street"
+type = "single"
+date = "1943-10"
+tracks = [
+  { n = 1, title = "Stormy Monday Blues", mbid = "ec3404a7-0e84-448b-a33e-9769efce2d8e" },
+  { n = 2, title = "On the Sunny Side of the Street", mbid = "fbc8d36b-dd64-460d-bf71-e1add94c7c65" },
+]
+
+[[release]]
+mbid = "0bedd546-4469-4f50-808f-c51051622b17"
+title = "Your Feet’s Too Big / All That Meat and No Potatoes / Jelly Jelly"
+type = "ep"
+date = "1944-11"
+tracks = [
+  { n = 1, title = "Your Feet’s Too Big", mbid = "3e727585-a2ac-47dc-b484-77280585d0ac" },
+  { n = 2, title = "All That Meat and No Potatoes", mbid = "6754ba7c-c18d-421f-b6bf-c5ad8cad4614" },
+  { n = 3, title = "Jelly Jelly", mbid = "d8783845-a4bb-4573-8255-eebac7d6e1f2" },
+]
+
+[[release]]
+mbid = "a8eb6582-fc30-3e9d-b3d5-c0ac5ff26107"
+title = "Jazz in Paris: Paris One Night Stand"
+type = "album"
+date = "1958"
+tracks = [
+  { n = 1, title = "Perdido", mbid = "58de10c9-588e-48ca-b484-592ad2e30924" },
+  { n = 2, title = "Save It, Pretty Mama", mbid = "a8a1cd76-1808-4973-9812-d21391f35ac4" },
+  { n = 3, title = "Muskrat Ramble", mbid = "5855f050-54e7-4adf-a35f-db08003d6404" },
+  { n = 4, title = "Moonlight in Vermont", mbid = "771e2927-91b7-4215-b697-9abb0cda70a0" },
+  { n = 5, title = "Nice Work If You Can Get It", mbid = "cf7ff50f-32e2-4237-9815-570c291c00f4" },
+  { n = 6, title = "Am I Wasting My Time", mbid = "b032c9c1-3e07-491f-abc6-07ae19662c2f" },
+  { n = 7, title = "You're Getting to Be a Habit With Me", mbid = "57aac4ce-39b9-4378-a308-3f3d9afdb6a5" },
+  { n = 8, title = "Hallelujah", mbid = "9284dba5-c2f0-45e0-98fc-a7a8ed6b339b" },
+  { n = 9, title = "If I Could Be With You (One Hour Tonight)", mbid = "4164898d-5963-4e03-9ec7-88c5032dbd77" },
+  { n = 10, title = "Walkin' My Baby Back Home", mbid = "404fea41-7261-4110-adef-9fb44b958671" },
+  { n = 11, title = "Makin' Whoopee", mbid = "4a49e7c5-080f-4251-a7ff-5cb7cb88281a" },
+  { n = 12, title = "I Got It Bad (And That Ain't Good)", mbid = "b25e60f6-5784-4b5b-bf75-2cc61498f8c3" },
+]
+
+[[release]]
+mbid = "3a1a42f3-1cde-4ea1-bc4d-484ed33f39a0"
+title = "Spontaneous Explorations"
+type = "album"
+date = "1964"
+tracks = [
+  { n = 1, title = "Undecided", mbid = "033e3672-f2f6-4f7e-8315-ca1d4d159e6e" },
+  { n = 2, title = "Fatha’s Blues", mbid = "0765de88-bc7b-474e-b0de-a8c1e30e9388" },
+  { n = 3, title = "A Sunday Kind of Love", mbid = "7524815b-896c-46b1-ae81-eb282713d73c" },
+  { n = 4, title = "I’ve Found a New Baby", mbid = "c7ef0a92-5e1a-4a76-b0e1-797d6553707c" },
+  { n = 5, title = "Squeeze Me", mbid = "d49b068a-3d89-43b7-bc59-829e6373a657" },
+  { n = 6, title = "Tosca’s Dance", mbid = "356592ae-ec45-48f0-83e1-7c1e05952a8c" },
+  { n = 7, title = "Jim", mbid = "bf6310dd-f58b-4b9d-8ea4-6f51fcf27033" },
+  { n = 8, title = "Black Coffee", mbid = "64d98e7f-4bb7-42df-8eb0-aa1e99dbc1e7" },
+  { n = 9, title = "You Always Hurt the One You Love", mbid = "1877085d-429f-40fe-9b9e-106fb9512965" },
+]
+
+[[release]]
+mbid = "0afadca4-7b4b-4033-90fc-be2b62e5f9a4"
+title = "Paris Session"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "I Surrender Dear", mbid = "b259e2d6-3a59-4ab8-a00c-e54c28806d5e" },
+  { n = 2, title = "I Cover The Waterfront", mbid = "f291e07b-8110-4436-aa3d-b86faee00c8c" },
+  { n = 3, title = "Second Balcony Jump", mbid = "e764fcb7-5b95-4132-86d4-57f51b6cfb7c" },
+  { n = 4, title = "A Pretty Girl Is Like A Melody", mbid = "7ad88f82-82c4-4448-94a3-5fc22ee24039" },
+  { n = 5, title = "I Can't Give You Anything But Love", mbid = "f543423d-0193-410c-8970-2372dcd21ef3" },
+  { n = 6, title = "Blue Because Of You", mbid = "a9fd3d9d-efc1-4cb2-99a3-3978b2a061ee" },
+  { n = 7, title = "Somebody Loves Me", mbid = "8b8dbf04-62d1-4dbc-986e-2a579ff97a20" },
+  { n = 8, title = "Sixty Five Faubourg", mbid = "9d3c68a7-5582-49dd-ba20-6db75bafac8e" },
+  { n = 9, title = "On The Sunny Side Of The Street", mbid = "5a30ac9f-12cb-4942-ac80-6597d2c0672d" },
+  { n = 10, title = "Sweet Sue", mbid = "cb11a033-1800-4a3b-9c86-a598fe3c77b6" },
+]
+
+[[release]]
+mbid = "33436b87-653c-3d1a-90fb-f13b4ce5eeec"
+title = "Once Upon a Time"
+type = "album"
+date = "1966"
+tracks = [
+  { n = 1, title = "Once Upon a Time", mbid = "7e8742b0-43a6-4978-b8dc-fc784b53b736" },
+  { n = 2, title = "Black and Tan Fantasy", mbid = "3d3c1050-28a7-4744-b62d-78c8f34f6df6" },
+  { n = 3, title = "Fantastic, That's You", mbid = "a5cce526-7014-451c-a50d-f03fd7c82cc4" },
+  { n = 4, title = "Cotton Tail", mbid = "7223d551-a70e-4dd2-876c-9e8ea4783a32" },
+  { n = 5, title = "The Blues in My Flat", mbid = "7570be7a-69d3-4fa1-83a8-e0eb9b99f95b" },
+  { n = 6, title = "You Can Depend on Me", mbid = "24baccb5-985c-45e0-9301-73a58e1357ac" },
+  { n = 7, title = "Hash Brown", mbid = "be03822e-a4f2-4c34-94ec-a4d432e3dfd8" },
+]
+
+[[release]]
+mbid = "467c23e0-4329-424b-9218-048a2fcbe9c7"
+title = "Stride Right"
+type = "album"
+date = "1966"
+tracks = [
+  { n = 1, title = "Caution Blues (Blues in 3rds)", mbid = "ea600b49-bbc2-4c21-aa65-ac7c076c036f" },
+  { n = 2, title = "Stride Right", mbid = "4a4d6fe8-9570-4a38-a116-86cc7394a6bf" },
+  { n = 3, title = "Rosetta", mbid = "7aff2eb4-877e-4166-86a1-8032b999dd03" },
+  { n = 4, title = "Perdido", mbid = "3f24c8ca-6a40-4f91-90c3-cec0841a319a" },
+  { n = 5, title = "Fantastic - That's You", mbid = "29dfd17a-55e2-4c68-a4b5-380a69fdf9ad" },
+  { n = 6, title = "Tale of the Fox", mbid = "fd629385-77d4-4f9b-9cb2-b8890f3a36b0" },
+  { n = 7, title = "I'm Beginning to See the Light", mbid = "791854bb-2cd4-4300-9b51-598832f032da" },
+  { n = 8, title = "C Jam Blues", mbid = "83e19be9-0bfd-4839-8d8a-8ba6d312134f" },
+  { n = 9, title = "Tippin' In", mbid = "752c1c7d-ad27-4098-a0f7-b831a5c87b6e" },
+]
+
+[[release]]
+mbid = "8ab1cfc6-43c7-4cf2-90c1-e3466a4937ef"
+title = "At The Apex Club Volume 1 (1928)"
+type = "album"
+date = "1967"
+tracks = [
+  { n = 1, title = "I Know That You Know", mbid = "cbafc8fe-40fd-40cc-a62d-e0d2df0d4fd6" },
+  { n = 2, title = "Sweet Sue Just You", mbid = "d36e1edb-29ef-457f-8a11-c957df97f4ce" },
+  { n = 3, title = "Four or Five Times", mbid = "338e7812-4f75-4996-b99d-b26683f16748" },
+  { n = 4, title = "Every Evening", mbid = "eaead702-b79a-4adf-b851-98178ee2103d" },
+  { n = 5, title = "Every Evening", mbid = "4e9e1063-a8f5-4b39-bb6c-c64e04ab202a" },
+  { n = 6, title = "Ready for the River", mbid = "0a98a160-d454-4717-9406-98496724a288" },
+  { n = 7, title = "Forevermore", mbid = "355fb6c1-65fc-4311-bb29-928156ce4eb9" },
+  { n = 8, title = "Apex Blues", mbid = "abf57797-3a66-432c-bda7-77ed77536eb8" },
+  { n = 9, title = "My Monday Date", mbid = "57ce9d0f-e967-45b3-89d2-d18aaf4af0cf" },
+  { n = 10, title = "Blues My Naughty Sweety Gives to Me", mbid = "290fa66f-3ffe-4531-9a54-d71652a9768b" },
+  { n = 11, title = "Oh Sister Ain't That Hot", mbid = "92058092-f885-4a0e-9778-f771b3039362" },
+  { n = 12, title = "King Joe", mbid = "622464b0-7847-4aed-9010-05c8286cd4c7" },
+  { n = 13, title = "Sweet Lorraine", mbid = "1e39ed22-c62e-4b15-8deb-bc6e37b75de9" },
+  { n = 14, title = "Sweet Lorraine", mbid = "654f260f-d8ef-4dcc-bfb7-329b87d157a4" },
+]
+
+[[release]]
+mbid = "49f4fd1f-3709-447b-b25a-cd504a445d85"
+title = "Blues and Things"
+type = "album"
+date = "1968"
+tracks = [
+  { n = 1, title = "Exactly Like You", mbid = "590f0278-04ca-4182-8b62-c0061aaf3823" },
+  { n = 2, title = "Louisiana", mbid = "90d4c9d8-afc3-4e4d-99de-fb4f9f7159c4" },
+  { n = 3, title = "Am I Blue", mbid = "3e9d894d-3cfb-4030-b5ed-8d92a09ff24b" },
+  { n = 4, title = "Summertime", mbid = "caad7493-0480-470f-a97d-2476a8f37f74" },
+  { n = 5, title = "Changin' the Blues", mbid = "8a917848-ab01-42e9-9111-0cd9ddb9a77d" },
+  { n = 6, title = "Save It, Pretty Mama / If It's True", mbid = "328d06cb-af16-48d6-8f01-9376c448d9c2" },
+  { n = 7, title = "Please Don't Talk About Me When I'm Gone", mbid = "deba6161-ddf3-4794-b181-c5026af1ad83" },
+  { n = 8, title = "One Night in Trinidad", mbid = "b54843ad-9fc3-4639-9ecd-4af7d334057c" },
+  { n = 9, title = "St. Louis Blues", mbid = "c7ba0abe-0d48-47fc-8059-d42640f4c4d3" },
+]
+
+[[release]]
+mbid = "001e1b3f-0644-4153-9f15-d6182debb0bb"
+title = "\"Fatha\" Blows Best"
+type = "album"
+date = "1968-11"
+tracks = [
+  { n = 1, title = "The One I Love", mbid = "b38d3706-d50b-492f-8073-950745af474b" },
+  { n = 2, title = "I Love My Baby", mbid = "52614c0c-7e36-450c-91fd-90a9775285de" },
+  { n = 3, title = "Nobody Knows", mbid = "9b3c09d3-2e9d-4ee3-8a05-2fdb8f939add" },
+  { n = 4, title = "Saturday", mbid = "6e9e284c-6dae-4b75-ab06-bf39f05ec9be" },
+  { n = 5, title = "You're Mine, You!", mbid = "348b0401-247a-44ad-bb09-761effe4cf42" },
+  { n = 6, title = "Thinking of You", mbid = "fab8c0f9-3915-41d6-8dcb-433152ec26db" },
+  { n = 7, title = "For Me and My Gal", mbid = "15187c8f-5d3d-425a-a252-8f05e4265d73" },
+  { n = 8, title = "Shine on Harvest Moon", mbid = "d1b16416-bff1-4b2e-891f-c8b8151e8979" },
+  { n = 9, title = "Back in Your Own Backyard", mbid = "4819e251-2657-4173-9ccb-906588547d6d" },
+  { n = 10, title = "Everything Depends on You", mbid = "19aa3833-44c0-4f67-a0ea-75e32d72dcdd" },
+  { n = 11, title = "Rhythm Sundae", mbid = "47c84378-cdd3-4d18-ac6b-365c46f47a44" },
+]
+
+[[release]]
+mbid = "b9504114-d6f4-4655-b4f0-68c12b2061c3"
+title = "The Quintessential Recording Session"
+type = "album"
+date = "1970"
+tracks = [
+  { n = 1, title = "My Monday Date", mbid = "485426e2-5048-46bb-9265-6e98836ad221" },
+  { n = 2, title = "Off Time Blues", mbid = "a29359cc-f437-424a-9cfb-0868c11c953e" },
+  { n = 3, title = "Just Too Soon", mbid = "442dcda2-4b66-4a28-a22c-e9da0f5985bd" },
+  { n = 4, title = "Chimes In Blues", mbid = "7ebc6db7-146b-41b9-a679-8421534080ef" },
+  { n = 5, title = "Chicago High Life", mbid = "895bd434-36dc-44d9-aa23-cac41ecb0e79" },
+  { n = 6, title = "Blues In Thirds", mbid = "f9924c05-ab69-4150-874f-85dbfaac334b" },
+  { n = 7, title = "Stow Away", mbid = "1b2979c2-ead2-4f92-83f0-8a2d42a46f59" },
+  { n = 8, title = "Panther Rag", mbid = "a9cedadf-3033-489f-8e3e-e74e2a36f78e" },
+]
+
+[[release]]
+mbid = "9c003577-c8b6-4654-b261-50abab49c90e"
+title = "Hines Comes In Handy"
+type = "album"
+date = "1971"
+tracks = [
+  { n = 1, title = "St. Louis Blues Introduction", mbid = "c8cb5bfd-4d62-4509-9ef6-a3eada06524e" },
+  { n = 2, title = "Beale Street Blues", mbid = "1850d123-3719-4308-a289-e799cb03d0f6" },
+  { n = 3, title = "Loveless Love", mbid = "a9c0e669-f87a-4896-82e0-b4fe56566028" },
+  { n = 4, title = "Memphis Blues", mbid = "cdb08458-272b-49de-8101-0c9653a7fb8b" },
+  { n = 5, title = "Think Of Me, Little Daddy", mbid = "62e0de10-57a0-491e-a5be-0b9fee0eaef8" },
+  { n = 6, title = "Blues For Madeleine", mbid = "89e348fb-8d17-478f-81db-24ecc4e60b65" },
+  { n = 7, title = "Ole Miss", mbid = "6ec1a654-dc3a-4478-b5cf-4a20dc6945a8" },
+  { n = 8, title = "For The Past Masters", mbid = "18ef9b8f-d89e-40c5-a784-c6cd894501f3" },
+  { n = 9, title = "St. Louis Blues", mbid = "14ef5d01-a5b8-4779-a485-fde94158c3a0" },
+]
+
+[[release]]
+mbid = "98f9cd1d-5b42-4e80-bd72-c4f0007d92fb"
+title = "Jazz in Paris: In Paris"
+type = "album"
+date = "1971"
+tracks = [
+  { n = 1, title = "There Is No Greater Love", mbid = "3b0a9c36-fe8e-4b87-b22e-a9f031256745" },
+  { n = 2, title = "Foggy Day", mbid = "181afa69-f2dc-446d-a2a5-1909ccc079bd" },
+  { n = 3, title = "If It's True", mbid = "a40dc93a-2387-4a1f-86f4-e7f44acdcd4c" },
+  { n = 4, title = "Them There Eyes", mbid = "e64f9867-a7f9-4f5e-baf7-00cbd51e0f47" },
+  { n = 5, title = "Snugly But Ugly", mbid = "802058ce-964a-4d9c-bc5f-3332571f986f" },
+  { n = 6, title = "You're Driving Me Crazy", mbid = "c04d960e-7a2c-4a42-b1fc-0289566fc23c" },
+]
+
+[[release]]
+mbid = "92b27f3f-bf84-43b2-8fdd-38cb66b62479"
+title = "My Tribute To Louis: Piano Solos By Earl Hines"
+type = "album"
+date = "1971"
+tracks = [
+  { n = 1, title = "When It's Sleepy Time Down South", mbid = "6a0966e6-8aab-4b61-9adb-39cb39d5f508" },
+  { n = 2, title = "Struttin' With Some Barbecue", mbid = "c866a2b4-12b6-4c39-9450-00efa7caa8c1" },
+  { n = 3, title = "A Kiss To Build A Dream On", mbid = "926bb917-d6f3-4641-851f-8050712b3655" },
+  { n = 4, title = "Pennies From Heaven", mbid = "75861be0-23cf-48c6-aa63-bee630b31e1e" },
+  { n = 5, title = "Confessin'", mbid = "557aada0-819c-4938-ada6-a9d1d897d915" },
+  { n = 6, title = "Muskrat Ramble", mbid = "e121f0a3-d4cf-4f2b-86da-10c24929ae8b" },
+  { n = 7, title = "Blueberry Hill", mbid = "379940b4-ed2a-4014-8444-76657cd967c4" },
+  { n = 8, title = "Some Day You'll Be Sorry", mbid = "19e93051-4105-4176-a183-7819fd8bcc42" },
+  { n = 9, title = "When It's Sleepy Time Down South", mbid = "9f265162-bb7e-486f-8d1f-b7e7a716cb41" },
+]
+
+[[release]]
+mbid = "16741528-45d4-4126-b02a-1a15985f655e"
+title = "Tea For Two"
+type = "album"
+date = "1971"
+tracks = [
+  { n = 1, title = "Tea for Two", mbid = "cdd0f0ae-2c5e-4f8f-8ed0-bace2bda5ecf" },
+  { n = 2, title = "Velvet Moon", mbid = "72e840bf-01d6-4e12-a9e2-c81eee74bc48" },
+  { n = 3, title = "Blues After Midnight", mbid = "54481a1f-9acb-40ca-a72e-434c5483f218" },
+  { n = 4, title = "Shiny Stockings", mbid = "016ee963-3ef4-4a69-8546-2944559b5e8c" },
+  { n = 5, title = "Blues in Thirds", mbid = "eb7d3897-968d-436a-a34c-7ef74b538b46" },
+  { n = 6, title = "When I Dream of You", mbid = "a4d8a20c-6dab-486d-8068-7fd6d773f8a9" },
+  { n = 7, title = "Sweet Lorraine", mbid = "30a1b78c-4823-4691-b083-2c5e9cb77632" },
+  { n = 8, title = "Stan Dance", mbid = "98a26e0b-872c-43e7-b782-751d34926de3" },
+]
+
+[[release]]
+mbid = "9053c3ce-ad94-4eaa-a015-d8aaff914077"
+title = "Hines Does Hoagy"
+type = "album"
+date = "1971-07-18"
+tracks = [
+  { n = 1, title = "Stardust", mbid = "3251840c-627a-489f-9155-587d694c401e" },
+  { n = 2, title = "Georgia On My Mind", mbid = "e8a0e7c7-da34-474c-983a-2ec93f245b2c" },
+  { n = 3, title = "Judy", mbid = "2964561b-ac6d-4f76-9d0d-4ec221b97dfb" },
+  { n = 4, title = "Lazy Bones", mbid = "b4aebad0-7f16-4e0c-a5cb-bdb77188f0bc" },
+  { n = 5, title = "Old Rockin' Chair's Got Me", mbid = "0cd53643-c5e0-4866-a1fa-34cb65325bea" },
+  { n = 6, title = "The Nearness Of You", mbid = "2fe8dd1c-1c11-4adf-bd44-2e34dff2c730" },
+  { n = 7, title = "Skylark", mbid = "80b71b0e-fb6b-4359-b1aa-c73cc7fab19f" },
+  { n = 8, title = "Old Buttermilk Sky", mbid = "863cc49f-9f93-4aeb-b11e-6d203bef4e5a" },
+]
+
+[[release]]
+mbid = "5467f130-ebd3-4028-bc5f-5a093a937b85"
+title = "Fatha & His Flock on Tour"
+type = "album"
+date = "1972"
+tracks = [
+  { n = 1, title = "I Just Wanna Make Love to You", mbid = "307a02ed-845b-48b2-bcc9-1ec7acbde152" },
+  { n = 2, title = "Second Balcony Jump", mbid = "c0cab509-e757-4e38-93e6-13ce0276bede" },
+  { n = 3, title = "Passion Flower", mbid = "6bd87ab0-11bb-43cc-a779-543a7ef70753" },
+  { n = 4, title = "My Heart Stood Still", mbid = "114c1d1f-b1ea-44ea-85b1-3f2d34fe3339" },
+  { n = 5, title = "I Feel so Smoochy", mbid = "c7a7a898-aa8d-48b9-babd-85342e8edc8f" },
+  { n = 6, title = "All of Me", mbid = "1747efba-5aa2-4949-b68c-8efe8e004d23" },
+  { n = 7, title = "Somebody Loves Me", mbid = "e3c47026-9f09-49a7-903b-50453ae044ca" },
+  { n = 8, title = "One Night in Trinidad", mbid = "2a19a1d4-38d7-48a0-9f55-dad486798fd3" },
+  { n = 9, title = "Cannery Walk", mbid = "2e723fc6-c949-4ded-b5f4-bfdab3b729cf" },
+  { n = 10, title = "Things Ain't What They Used to Be", mbid = "9c65d623-00d4-45fe-8e68-3b064ef154d3" },
+  { n = 11, title = "Yellow Blues Blues", mbid = "540b188f-817a-4b65-b0df-44f2d2938116" },
+  { n = 12, title = "Easy to Love", mbid = "2358809a-efbb-4c80-96c8-41d13d5d4238" },
+]
+
+[[release]]
+mbid = "5f482f29-a96b-449b-a9ee-01fcd8f22b01"
+title = "Quintessential Continued"
+type = "album"
+date = "1973"
+tracks = [
+  { n = 1, title = "Glad Rag Doll", mbid = "c677e442-e79c-4a52-ace6-e1e5ff299099" },
+  { n = 2, title = "Down Among The Sheltering Palms", mbid = "28089939-c196-4662-8132-ba87f0e6b7d3" },
+  { n = 3, title = "Love Me Tonight", mbid = "423094ba-a5dd-42b3-8344-3f5df4a2e4ad" },
+  { n = 4, title = "73 Varieties", mbid = "aabc2aa4-2ed8-43ad-9fa7-097bc4da0938" },
+  { n = 5, title = "Deep Forest", mbid = "4e71d353-f479-4eea-bc72-d27dfa1ee51b" },
+  { n = 6, title = "Cavernism", mbid = "8e25b17c-e632-43c3-916e-aa32dc59809a" },
+  { n = 7, title = "Another Child", mbid = "e787763d-f630-4a2a-9013-8a998b51207d" },
+]
+
+[[release]]
+mbid = "9e800f7b-c3b7-4b0e-858a-bfd294fa5346"
+title = "The Mighty Fatha"
+type = "album"
+date = "1973"
+tracks = [
+  { disc = 1, n = 1, title = "Save It, Pretty Mama", mbid = "ce4b4ca0-cfb2-4b98-82bf-b96c76a9186f" },
+  { disc = 1, n = 2, title = "Bye Bye Baby", mbid = "725d860c-b01c-4c20-a734-8acf68a56d65" },
+  { disc = 1, n = 3, title = "Smoke Rings", mbid = "98b80c20-9104-4df2-bdbd-e624a56ec6d1" },
+  { disc = 1, n = 4, title = "Shoe Shine Boy", mbid = "2ff02530-5ecf-4ef4-951c-6fb52cad44f1" },
+  { disc = 1, n = 5, title = "Stanley Steamer", mbid = "ce9cf5f2-f7fe-4b11-ad4c-93ca47ceede9" },
+  { disc = 1, n = 6, title = "Bernie's Tune", mbid = "6fe69e18-7e49-4390-ad3e-93bfceb1a2e3" },
+  { disc = 1, n = 7, title = "Dream Of You", mbid = "5aaf1c93-38dc-459b-b33f-6895726cb7c0" },
+  { disc = 2, n = 1, title = "Undecided", mbid = "d7a13768-4258-43a3-bbd5-e7f5e69fd595" },
+  { disc = 2, n = 2, title = "Fatha's Blues", mbid = "0c1d85f5-c6e3-4505-b98e-7b8e115671ae" },
+  { disc = 2, n = 3, title = "A Sunday Kind Of Love", mbid = "7b009728-1ebd-47fa-a08a-3e21ab37ac70" },
+  { disc = 2, n = 4, title = "I've Found A New Baby", mbid = "6f640750-01a4-4213-b461-d70eff51cf9a" },
+  { disc = 2, n = 5, title = "Squeeze Me", mbid = "fe6d77e9-7865-4064-baf1-28533a18f958" },
+  { disc = 2, n = 6, title = "Tosca's Dance", mbid = "48e7f893-2316-4f01-b54e-67ef00c8b9da" },
+  { disc = 2, n = 7, title = "Jim", mbid = "17607e1d-7825-415d-b617-9c6a3acc6a14" },
+  { disc = 2, n = 8, title = "Black Coffee", mbid = "ea65290c-c170-4649-bc30-44d3b10a2c93" },
+  { disc = 2, n = 9, title = "You Always Hurt The One You Love", mbid = "b05fca0d-740e-4198-a80c-39e89a21a1a6" },
+]
+
+[[release]]
+mbid = "b74f29e4-02c9-46d4-8a22-33927ed3ef66"
+title = "Another Monday Date"
+type = "album"
+date = "1974"
+tracks = [
+  { disc = 1, n = 1, title = "Jitterbug Waltz", mbid = "bce60ee4-5f2c-492e-8ea0-d272ef327388" },
+  { disc = 1, n = 2, title = "Darktown Strutter's Ball", mbid = "3fc795b3-6b98-46c1-9dac-718a7dccee02" },
+  { disc = 1, n = 3, title = "Black and Blue", mbid = "74c095a2-aaaf-4472-8c0a-f862fd34be62" },
+  { disc = 1, n = 4, title = "Blue Turning Grey Over You", mbid = "58083b32-48af-48ce-bf85-12c030bf12c3" },
+  { disc = 1, n = 5, title = "Honeysuckle Rose", mbid = "370275e2-e9a5-4f5f-ac5e-b73fbc1aba07" },
+  { disc = 1, n = 6, title = "Squeeze Me", mbid = "b24d6d90-cf2c-4826-ad61-cda585396927" },
+  { disc = 1, n = 7, title = "Ain't Misbehavin'", mbid = "b30385b5-cd72-4560-8c33-6e3ea73fbfa2" },
+  { disc = 1, n = 8, title = "Keepin' Out of Mischief Now", mbid = "fe6bb183-78be-4fef-b122-d0f60e638e67" },
+  { disc = 1, n = 9, title = "I Can't Give You Anything but Love", mbid = "4a97f8d1-cf51-4ab9-9e44-e55f0b745489" },
+  { disc = 1, n = 10, title = "I'm Gonna Sit Right Down and Write Myself a Letter", mbid = "42d192b9-89fe-49c1-b824-7a0f82492b77" },
+  { disc = 1, n = 11, title = "Lulu's Back in Town", mbid = "5d0c90bf-5fa9-4cf6-8ad7-fccc5ee4a624" },
+  { disc = 1, n = 12, title = "Two Sleepy People", mbid = "89b3d3a9-decf-422b-839a-1f417a7b0bed" },
+  { disc = 2, n = 1, title = "Deep Forest", mbid = "e0d34e96-db06-4280-9da3-f077a90d8455" },
+  { disc = 2, n = 2, title = "Everything Depends on You", mbid = "578bab8e-360a-44a1-b207-ef758b5ae3bc" },
+  { disc = 2, n = 3, title = "Am I Too Late?", mbid = "686798bd-a1ca-4f0d-9347-dae0f64eaa85" },
+  { disc = 2, n = 4, title = "Blues for Tatum", mbid = "61aafac9-4578-41b2-978c-9c86df3e86a8" },
+  { disc = 2, n = 5, title = "In San Francisco", mbid = "d9f26c5f-f176-4703-bfdd-692788971691" },
+  { disc = 2, n = 6, title = "Ann", mbid = "149e676c-aa33-4056-abd1-59faf7605bed" },
+  { disc = 2, n = 7, title = "You Can Depend on Me", mbid = "1ffec4e6-bff7-4e45-be9e-f523fd5b73e6" },
+  { disc = 2, n = 8, title = "When I Dream of You", mbid = "7d0cc735-6bf5-4dfe-8ce8-c83efc4afc2b" },
+  { disc = 2, n = 9, title = "R. R. Blues", mbid = "7c0f495c-c33e-42ff-b5d9-772960abc257" },
+  { disc = 2, n = 10, title = "Straight to Love", mbid = "342aa4c0-41f8-4fac-a407-4039d0911044" },
+  { disc = 2, n = 11, title = "Piano Man", mbid = "a3365dc9-05e0-46a9-ac23-70ad5c44b4c7" },
+  { disc = 2, n = 12, title = "My Monday Date", mbid = "8d253db7-556b-419f-af70-b24c433936df" },
+]
+
+[[release]]
+mbid = "4d5773f4-6552-469f-9c1f-fc123a55c0a3"
+title = "It Don't Mean A Thing If It Ain't Got That Swing!"
+type = "album"
+date = "1974"
+tracks = [
+  { n = 1, title = "It Don't Mean A Thing If It Ain't Got That Swing!", mbid = "173a1c4b-1955-427e-82b0-610b5c1d5f8c" },
+  { n = 2, title = "Over The Rainbow", mbid = "b1ae10d3-6f9a-4f2e-960b-6b3da4731c9a" },
+  { n = 3, title = "What Am I Here For?", mbid = "6c6549ea-358f-4374-97e9-52468a9a9b5e" },
+  { n = 4, title = "Moten Swing", mbid = "fc6809cd-4c61-4075-a260-67d3c565d451" },
+  { n = 5, title = "Blue Sands", mbid = "803db253-220d-4a75-ac4b-a0b08c77d949" },
+  { n = 6, title = "I Got It Bad And That Ain't Good", mbid = "56ad7e26-095a-4675-b45d-e5fb84aa357e" },
+]
+
+[[release]]
+mbid = "dc29e380-4fea-4a9c-9600-6d778f90e12e"
+title = "Quintessential '74"
+type = "album"
+date = "1974"
+tracks = [
+  { n = 1, title = "Look At Me", mbid = "4efe5e48-9cec-4540-91c4-4d2159290f65" },
+  { n = 2, title = "Jive Sugar", mbid = "0d709e0b-c2b2-4ddf-849d-a8e810f7c8ce" },
+  { n = 3, title = "I Do It Better At Night", mbid = "7dbacd61-7b7d-4b0e-b73f-f99a0c567bf0" },
+  { n = 4, title = "I'll Never Be Alone", mbid = "baf0bd8d-5816-4a58-bf10-919a8439f8c7" },
+]
+
+[[release]]
+mbid = "301e1ccb-9305-46f3-b213-279dadc4f6ee"
+title = "The Dirty Old Men"
+type = "album"
+date = "1974"
+tracks = [
+  { n = 1, title = "Blues For Sale", mbid = "a1143551-8764-4c8a-8000-688ec2d25432" },
+  { n = 2, title = "Gone With The Wind", mbid = "cdce3969-23b5-4888-a19a-94ba020c4ef9" },
+  { n = 3, title = "If You Were Mine", mbid = "459e3d8f-cf25-4e82-a366-1e162d45fc12" },
+  { n = 4, title = "Am I Waisting My Time", mbid = "d96eff7b-6a8d-478b-90e4-c7538eafcf99" },
+  { n = 5, title = "The Dirty Old Man", mbid = "6642c6e7-315c-4b41-bf51-5750f385fec9" },
+  { n = 6, title = "Linger Awhile", mbid = "41776b8d-dcd7-49ac-839c-0782529be1a2" },
+]
+
+[[release]]
+mbid = "2b3f2c54-b803-4b70-86db-47ddf00c5347"
+title = "Hines' 74"
+type = "album"
+date = "1974-07-16"
+tracks = [
+  { n = 1, title = "Tangerine", mbid = "0dfd31b7-b933-47af-a21e-6314f7b1e98f" },
+  { n = 2, title = "There Will Be Some Changes Made", mbid = "024d2eff-86f5-4ccc-8b37-b8a7576962fa" },
+  { n = 3, title = "You Are Driving Me Crazy", mbid = "d3b1edcd-592a-4b1e-977a-e9b44b3d4527" },
+  { n = 4, title = "Makin' Whoopee", mbid = "9512b79b-0dd1-4e71-b9a0-5ce7447375af" },
+  { n = 5, title = "My Buddy", mbid = "481d783f-ae58-41bb-88b0-48d51fb47254" },
+]
+
+[[release]]
+mbid = "f2bb8092-7b80-49c1-bc7f-7dc28d315646"
+title = "I Giganti Del Jazz Vol. 95"
+type = "album"
+date = "1982"
+tracks = [
+  { n = 1, title = "Gimme Some", mbid = "60e5ce00-1dd2-425d-83b2-4201f42c60aa" },
+  { n = 2, title = "There Is No Greater Love", mbid = "992fc4ae-d888-4d22-8f77-296066a35e6e" },
+  { n = 3, title = "My Old Flame", mbid = "16db1a8c-81bf-4257-9d75-149ba36d0680" },
+  { n = 4, title = "Super", mbid = "cd3d82d9-1981-42dc-9414-6d2d7c4c43e0" },
+  { n = 5, title = "Tangerine", mbid = "0dfd31b7-b933-47af-a21e-6314f7b1e98f" },
+  { n = 6, title = "There Will Be Some Changes Made", mbid = "024d2eff-86f5-4ccc-8b37-b8a7576962fa" },
+  { n = 7, title = "You Are Driving Me Crazy", mbid = "d3b1edcd-592a-4b1e-977a-e9b44b3d4527" },
+]
+
+[[release]]
+mbid = "48a62af5-23a9-4cad-a902-64d237126b89"
+title = "Texas Ruby Red"
+type = "album"
+date = "1983"
+tracks = [
+  { n = 1, title = "Cavernism", mbid = "2fc66da7-311f-47fc-854a-53a41409eca0" },
+  { n = 2, title = "Coquette", mbid = "fa66ebf5-d589-4c2f-9445-780c66b4ee54" },
+  { n = 3, title = "Sometimes I'm Happy", mbid = "046127c2-2100-449d-b214-31abb68e574f" },
+  { n = 4, title = "Ramona", mbid = "236681ef-b3b4-432a-ab9c-045f3b05cf80" },
+  { n = 5, title = "More Than You Know", mbid = "c75075e9-2e59-47ec-baf7-308e4d7ca7a4" },
+  { n = 6, title = "Texas Ruby Red", mbid = "ca6b2c96-6c0a-4fbc-8c75-fedb5e99516f" },
+  { n = 7, title = "Little Girl", mbid = "8961702a-d397-44ec-9fc4-7994dc17235f" },
+  { n = 8, title = "You're Mine You", mbid = "85698328-16ff-4734-977b-53939300bfeb" },
+]
+
+[[release]]
+mbid = "a9a0574f-6036-36dc-b388-dc541897b88d"
+title = "St. Louis Blues"
+type = "album"
+date = "1988"
+tracks = [
+  { n = 1, title = "Earl’s Pearl", mbid = "ffdd936f-3b88-40a9-8593-d8efc6389bec" },
+  { n = 2, title = "If It’s True", mbid = "9efc0f91-a2be-47bf-be9c-d0008119ca94" },
+  { n = 3, title = "Rosetta", mbid = "21b45532-1501-43c6-833c-2de67d810ba7" },
+  { n = 4, title = "One Night in Trinidad", mbid = "7b24fab0-7e47-4992-8dfc-810ce27d1335" },
+  { n = 5, title = "I Know That You Know", mbid = "c5f754cf-b228-4276-b836-ad3f4dc6aff5" },
+  { n = 6, title = "If I Had You", mbid = "84c60bc8-4525-4109-acec-8b0151df7586" },
+  { n = 7, title = "St. Louis Blues", mbid = "59a98673-ad23-459d-a317-973bfba259ed" },
+  { n = 8, title = "Chicago", mbid = "01f435a4-4de6-4145-a0b2-fb0844a54a5a" },
+]
+
+[[release]]
+mbid = "807cb9c0-2c99-4c38-a72d-38e7d30bcbf2"
+title = "Up to Date"
+type = "album"
+date = "1988"
+tracks = [
+  { n = 1, title = "Linger Awhile", mbid = "bede5e5b-8542-4032-ae1e-7725f3917873" },
+  { n = 2, title = "Wrap Your Troubles in Dreams", mbid = "ff088f20-e04e-4d27-bd19-d1d117da09e9" },
+  { n = 3, title = "It's a Pity to Say Goodnight", mbid = "c6fa4c3c-0d4f-4eca-bdeb-426b06ec131b" },
+  { n = 4, title = "I've Got the World on a String", mbid = "01add38c-b1ee-4b13-8cf1-9e1b4d192df5" },
+  { n = 5, title = "Sunday", mbid = "a1ac7e20-01b1-43c3-a383-7433c3a3d5e1" },
+  { n = 6, title = "It Had to Be You", mbid = "0f8db4eb-90af-456a-8bcf-91b8fb56247c" },
+  { n = 7, title = "A Cottage for Sale", mbid = "de6c3bfe-abf8-464e-887e-2bcce93b78ed" },
+  { n = 8, title = "Father's Freeway", mbid = "d063cc77-612e-4726-9df2-bc17db95665f" },
+  { n = 9, title = "The Man With the Horn", mbid = "aa4c7c72-cd73-4d55-8fe4-f1fcfe316c36" },
+  { n = 10, title = "But Not for Me", mbid = "1efe5a0e-7a8c-4d59-8498-354fdac0f806" },
+  { n = 11, title = "Everything Depends on You", mbid = "4163e7bf-38b5-4e41-82c8-280149e9ba92" },
+  { n = 12, title = "The Hour of Parting", mbid = "cbf1f23f-788c-4552-8f27-b47b264e1e52" },
+  { n = 13, title = "Linger Awhile (alt take)", mbid = "7a076956-2321-416d-bac2-1082f756ff67" },
+  { n = 14, title = "Wrap Your Troubles in Dreams (alt take)", mbid = "efe39580-531a-43ba-a63d-c54e1520a1eb" },
+  { n = 15, title = "It's a Pity to Say Goodnight (alt take)", mbid = "8c13aba0-2668-4d44-8bbb-9be0c45a005c" },
+  { n = 16, title = "Sunday (alt take)", mbid = "8f9f7dd0-e21b-4133-8540-6841a0c97505" },
+  { n = 17, title = "A Cottage for Sale (alt take)", mbid = "fb50f897-b45a-4b73-9906-c176da965ba3" },
+  { n = 18, title = "The Hour of Parting (alt take)", mbid = "c2b4f86f-faa4-4e67-803a-1ba755d202a3" },
+]
+
+[[release]]
+mbid = "9116ee75-e947-420d-b533-f4cddac5c6dc"
+title = "Harlem Lament"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Rosetta", mbid = "95acf5a2-f82d-412e-b1ee-14ab03341c31" },
+  { n = 2, title = "Cavernism", mbid = "7a403f70-84df-40e5-9f3f-a855f740afa3" },
+  { n = 3, title = "Harlem Lament", mbid = "aa8827a8-93ca-4ee7-b3b6-ca6c6e6a7640" },
+  { n = 4, title = "Mad House", mbid = "a3dac7e8-461e-4b29-a3c9-177cf98af25a" },
+  { n = 5, title = "Darkness", mbid = "1530290c-fc03-44b3-91fe-9e13c5812628" },
+  { n = 6, title = "Swingin' Down", mbid = "b0b0976d-f744-49f1-907e-c06122444554" },
+  { n = 7, title = "Flany Doodle Swing", mbid = "e479542a-cf82-4b65-8aaf-eaa3af479e4e" },
+  { n = 8, title = "Pianology", mbid = "fbaa0d00-a38b-443e-a26b-77b3f73865b0" },
+  { n = 9, title = "Rhythm Sundae", mbid = "0eee83b3-e9c3-4ccd-96c7-bdf948f1242b" },
+  { n = 10, title = "Inspiration", mbid = "bee4eb1a-811b-4f22-b643-241807b728b0" },
+  { n = 11, title = "Honeysuckle Rose", mbid = "272854c4-215c-46b1-b3f1-9f46ac6b7ad9" },
+  { n = 12, title = "Hines Rhythm", mbid = "b8d42617-9d35-48e2-9c6a-4155f137867c" },
+  { n = 13, title = "Rhythm Rhapsody", mbid = "0fd7f6e1-55dc-4b68-b58a-f71f68ee97bf" },
+  { n = 14, title = "Ridin' a Riff", mbid = "1e1c3ffd-5c7a-46ef-9b02-84b8f5cecc8a" },
+  { n = 15, title = "Solid Mama", mbid = "308cbbcb-29c5-48ea-ad40-ca8b2c8d04eb" },
+  { n = 16, title = "Goodnight, Sweet Dreams, Goodnight", mbid = "fa239d6b-ab10-4026-b103-ee28c9c748b7" },
+]
+
+[[release]]
+mbid = "f49b1009-9958-4e7a-9c5b-4179ea8e7611"
+title = "Harlem Lament"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Rosetta", mbid = "95acf5a2-f82d-412e-b1ee-14ab03341c31" },
+  { n = 2, title = "Cavernism", mbid = "7a403f70-84df-40e5-9f3f-a855f740afa3" },
+  { n = 3, title = "Harlem Lament", mbid = "aa8827a8-93ca-4ee7-b3b6-ca6c6e6a7640" },
+  { n = 4, title = "Mad House", mbid = "a3dac7e8-461e-4b29-a3c9-177cf98af25a" },
+  { n = 5, title = "Darkness", mbid = "1530290c-fc03-44b3-91fe-9e13c5812628" },
+  { n = 6, title = "Swingin' Down", mbid = "b0b0976d-f744-49f1-907e-c06122444554" },
+  { n = 7, title = "Flany Doodle Swing", mbid = "e479542a-cf82-4b65-8aaf-eaa3af479e4e" },
+  { n = 8, title = "Rhythm Sundae", mbid = "0eee83b3-e9c3-4ccd-96c7-bdf948f1242b" },
+  { n = 9, title = "Inspiration", mbid = "bee4eb1a-811b-4f22-b643-241807b728b0" },
+  { n = 10, title = "Honeysuckle Rose", mbid = "272854c4-215c-46b1-b3f1-9f46ac6b7ad9" },
+  { n = 11, title = "Hines Rhythm", mbid = "b8d42617-9d35-48e2-9c6a-4155f137867c" },
+  { n = 12, title = "Rhythm Rhapsody", mbid = "0fd7f6e1-55dc-4b68-b58a-f71f68ee97bf" },
+  { n = 13, title = "Ridin' a Riff", mbid = "1e1c3ffd-5c7a-46ef-9b02-84b8f5cecc8a" },
+  { n = 14, title = "Solid Mama", mbid = "308cbbcb-29c5-48ea-ad40-ca8b2c8d04eb" },
+  { n = 15, title = "Goodnight, Sweet Dreams, Goodnight", mbid = "fa239d6b-ab10-4026-b103-ee28c9c748b7" },
+]
+
+[[release]]
+mbid = "500e3a73-fb26-4c09-ace1-cb0cf675c9a6"
+title = "Just Friends"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Just Friends", mbid = "f036c3ad-d61f-4c9d-96fb-831117c868ca" },
+  { n = 2, title = "I Cover the Waterfront", mbid = "6fcac427-1b3f-49c0-be18-00626d39db8d" },
+  { n = 3, title = "The One I Love Belongs to Somebody Else", mbid = "ec29cb00-b585-4557-a524-01ba2f6021a6" },
+  { n = 4, title = "East of the Sun", mbid = "a4d20408-ca06-4c8f-b21a-fb7186f2ff07" },
+  { n = 5, title = "Can't We Talk It Over", mbid = "1df13111-90bb-41e2-9c24-2f6703f49541" },
+  { n = 6, title = "Indian Summer", mbid = "4663aaf1-fba0-4934-9ddf-b669bbac7390" },
+  { n = 7, title = "You Made Me Love You", mbid = "cc46f946-a349-4907-9978-77fdc7fb03b5" },
+  { n = 8, title = "If I Had You", mbid = "02896ea2-c120-4a94-bfc9-6969976c48af" },
+  { n = 9, title = "Velvet Moon", mbid = "c7629670-7969-4896-bfe6-9d4427eabe34" },
+]
+
+[[release]]
+mbid = "37471fca-60e4-4b4a-a3a5-bf263053079f"
+title = "Piano Man: Earl Hines, His Piano and His Orchestra"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Rosetta", mbid = "767a1840-c08d-44e4-b89f-d1e4d1aa1bfd" },
+  { n = 2, title = "Body and Soul", mbid = "6b39d08a-4827-49c1-8ed9-2a5dbfe64148" },
+  { n = 3, title = "Child of a Disordered Brain", mbid = "6b65e430-082a-4fe7-ad23-8d11555bd5b3" },
+  { n = 4, title = "On the Sunny Side of the Street", mbid = "c805e517-46b4-46ad-9e80-f66445b9d38a" },
+  { n = 5, title = "My Melancholy Baby", mbid = "ec3296ab-2753-4169-9293-9ccb7a27fa42" },
+  { n = 6, title = "Blues in Thirds", mbid = "c3f1edfb-d1de-451a-b5fc-baf9a366cfbb" },
+  { n = 7, title = "G.T. Stomp", mbid = "1a71f861-7c69-4914-acf1-c0715cd3d982" },
+  { n = 8, title = "Grand Terrace Shuffle", mbid = "c1d418c9-53cb-4733-9486-0f03b3972bf0" },
+  { n = 9, title = "Father Steps In", mbid = "27adff37-9aca-4d4e-b990-583cc23e5f32" },
+  { n = 10, title = "Piano Man", mbid = "c0a8b061-be23-4748-8cfc-9b8770fb7bcd" },
+  { n = 11, title = "Riff Medley", mbid = "55f45605-75e4-48af-8946-cf505aad1525" },
+  { n = 12, title = "Boogie Woogie on St. Louis Blues", mbid = "4f89a8f0-4790-4d53-8660-219baadf8da0" },
+  { n = 13, title = "Deep Forest", mbid = "d7476e71-ef8c-4288-bf98-5d1884955fe6" },
+  { n = 14, title = "Number 19", mbid = "b79f46f1-1f6c-4cbc-86e5-5d6fc0418a51" },
+  { n = 15, title = "Call Me Happy", mbid = "b6495236-3104-4417-8d58-c7091d482aa3" },
+  { n = 16, title = "Tantalizing a Cuban", mbid = "902d221c-6b99-4aa4-a768-726788c7ef52" },
+  { n = 17, title = "Jelly, Jelly", mbid = "ef249ba9-d781-4742-9cf0-fa478aac2f18" },
+  { n = 18, title = "Up Jumped the Devil", mbid = "7593f502-4356-465a-a75e-485c57ad1198" },
+  { n = 19, title = "Windy City Jive", mbid = "4592e676-62a5-4114-b86f-ee9a9bf52710" },
+  { n = 20, title = "The Father Jumps", mbid = "b1bb8a60-24c6-41e8-8a4f-5ae1c3478447" },
+  { n = 21, title = "Second Balcony Jump", mbid = "603d0815-6f94-4239-a7a9-6352042916bf" },
+  { n = 22, title = "Stormy Monday Blues", mbid = "40157b56-e8d5-409d-ba95-53972db85314" },
+]
+
+[[release]]
+mbid = "1554efac-50d3-308f-9733-a6c57e23eb18"
+title = "Tour de Force"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Mack the Knife", mbid = "fd0f0d37-0a74-4f02-b12e-fc49661f2959" },
+  { n = 2, title = "Indian Summer", mbid = "b6296129-54de-4836-a445-58bb14d298c9" },
+  { n = 3, title = "I Gotta Right to Sing the Blues", mbid = "4a2b272b-be4b-4e98-b063-d539f6489844" },
+  { n = 4, title = "I Never Knew (I Could Love Anybody Like I'm Loving You)", mbid = "72d7ef7e-478d-4c30-8225-891acc7cdc36" },
+  { n = 5, title = "When Your Lover Has Gone", mbid = "82f4d151-1f06-43cc-8732-650cc54b1add" },
+  { n = 6, title = "Pretty Baby", mbid = "d06894c5-c239-4876-98b6-12b590b1cabe" },
+  { n = 7, title = "Say It Isn't So", mbid = "66c07395-f240-4ebd-8be1-9ce3c83ec882" },
+  { n = 8, title = "Blue Sands", mbid = "f5e316f7-8173-4205-a0ad-0afae5420f8d" },
+  { n = 9, title = "Lonesome Road", mbid = "1e86dc53-dbea-41e3-a189-f9e85e67fd4f" },
+]
+
+[[release]]
+mbid = "f59ee433-8426-426e-868b-1f58bb8ad9ce"
+title = "Blues in Thirds"
+type = "album"
+date = "1989-05-01"
+tracks = [
+  { n = 1, title = "Blues in Thirds", mbid = "d6874fb9-1b88-4ac1-bff6-30f85ee4e679" },
+  { n = 2, title = "Velvet Moon (take 1)", mbid = "0310be16-b6c3-485d-9612-b4f7f8177161" },
+  { n = 3, title = "Stan Dance", mbid = "b26d06c4-44e8-4d1e-869c-edfbe0da7481" },
+  { n = 4, title = "Sweet Lorraine (take 3)", mbid = "4c8232d2-5549-445d-b6d1-07e373f21357" },
+  { n = 5, title = "Black Lion Blues", mbid = "1b79c361-bb21-4943-a3c8-4b9217e307f5" },
+  { n = 6, title = "Tea for Two", mbid = "06ccb86d-da54-44f9-84c0-ce5fcf08023c" },
+  { n = 7, title = "When I Dream of You", mbid = "5bce4dcb-26a1-4002-9d85-3e685dbe012b" },
+  { n = 8, title = "Blues After Midnight", mbid = "22502c8e-546f-4810-81a4-5c3946a3d582" },
+  { n = 9, title = "Shiny Stockings", mbid = "ad5285f2-77f3-404a-82ec-7ae7f11d90ab" },
+  { n = 10, title = "Sweet Lorraine (take 2)", mbid = "a4c7cc7d-34fb-4e2b-a206-f73080208a5e" },
+  { n = 11, title = "Velvet Moon (take 2)", mbid = "1a426f2c-ea86-42cf-a4f3-5afc301bb35e" },
+]
+
+[[release]]
+mbid = "bef51e6a-dd31-3fe2-9912-23bf3f959adc"
+title = "A Monday Date"
+type = "album"
+date = "1989-12-04"
+tracks = [
+  { n = 1, title = "Monday Date", mbid = "683f9b84-2d1a-4c41-8791-c59f820167e6" },
+  { n = 2, title = "Bill Baley, Won't You Please Come Home", mbid = "95d588e0-9125-4bf0-abb6-4d313350d33c" },
+  { n = 3, title = "Do You Know What It Means to Miss New Orleans?", mbid = "43a161d0-7583-4858-b3f6-d280c1de8972" },
+  { n = 4, title = "Lonesome Road", mbid = "95187142-b6ec-42f2-9c72-f101fd682a9f" },
+  { n = 5, title = "Squeeze Me", mbid = "b1809abd-f848-4f67-ae06-625b7be74035" },
+  { n = 6, title = "Limehouse Blues", mbid = "f56ff41a-d7fa-4d87-b11c-f6fb9e1d019a" },
+  { n = 7, title = "West End Blues", mbid = "e267c572-eeb2-4f6b-a79b-a97bade8cd71" },
+  { n = 8, title = "Yes Sir, That's My Baby", mbid = "137a328d-f8a5-48d5-8bdc-1c07dbe21ca0" },
+  { n = 9, title = "Caution Blues", mbid = "93d60d87-856a-42f2-b410-6d86eb2ecdb0" },
+  { n = 10, title = "Mandy, Make Up Your Mind", mbid = "6a79acbc-ed94-42cb-9039-c4a1ae2e7ae8" },
+  { n = 11, title = "A Closer Walk With Thee", mbid = "a148bc38-40ec-4f7b-9684-69d833a70fa9" },
+  { n = 12, title = "Clarinet Marmalade", mbid = "3fec5ad3-311f-4d29-a070-26a521f0fb3a" },
+]
+
+[[release]]
+mbid = "301d8418-49bb-48a9-9734-5c0856532904"
+title = "Basin Street Blues"
+type = "album"
+date = "1990"
+tracks = [
+  { n = 1, title = "Oh! Lady Be Good", mbid = "01d28ab8-1be8-4097-8a41-772d31f97185" },
+  { n = 2, title = "It Had to Be You", mbid = "8bf5cb2f-1552-435b-b31e-a31ef4679b52" },
+  { n = 3, title = "(What Did I Do to Be So) Black and Blue", mbid = "cf02fa0a-98c7-42f6-a4f1-932119b66a63" },
+  { n = 4, title = "Two Sleepy People", mbid = "6ec6710c-da09-42a7-8d1d-3ec4254a25bd" },
+  { n = 5, title = "Ain't Misbehavin'", mbid = "e339333a-065c-4ae6-9855-17b1ca2a8018" },
+  { n = 6, title = "Jitterbug Waltz", mbid = "1a06d153-4f2f-4d91-b94b-f9f03242c131" },
+  { n = 7, title = "Squeeze Me", mbid = "0c1a203b-27b3-4535-b5a5-6c8c0256b8bd" },
+  { n = 8, title = "Honeysuckle Rose", mbid = "8ae4c103-2f3f-4fb7-b058-8565565a407e" },
+  { n = 9, title = "Epinal Blues", mbid = "5a5ba1f0-1bea-40a2-b06c-0b8daf3522ae" },
+  { n = 10, title = "Birth of a Blues", mbid = "6120c672-b122-44da-9beb-1ebeafdfcc53" },
+  { n = 11, title = "Memphis Blues", mbid = "bfba1029-2254-4b98-ac54-59c1856dbedb" },
+  { n = 12, title = "Basin Street Blues", mbid = "6d1fa962-87f8-41e4-b5cb-328a4e28df26" },
+  { n = 13, title = "Tin Roof Blues", mbid = "7ec276c7-7056-4989-862b-79ca644b5e8a" },
+  { n = 14, title = "Rhapsody Blues", mbid = "400a94aa-a14f-49fd-9eef-8266bfcb8b89" },
+  { n = 15, title = "Shiny Stockings", mbid = "a3b1ec40-cf44-4e8d-9700-f0fc2a60a693" },
+  { n = 16, title = "Sweet Lorraine", mbid = "37808cbf-11e8-4f9b-840b-9006a4d039fd" },
+  { n = 17, title = "St Louis Blues", mbid = "cec9dab7-2160-4545-9846-1c252b6f858b" },
+  { n = 18, title = "I Wish You Love", mbid = "a1f0d016-06e7-434c-8743-691e035a15bd" },
+  { n = 19, title = "It's a Pity to Say Goodnight", mbid = "2138de3d-d63d-45be-bfc5-aa62c9de10ea" },
+]
+
+[[release]]
+mbid = "654071d3-8e7e-4602-b198-d60d0795d6cc"
+title = "Fine / Dandy"
+type = "album"
+date = "1992"
+tracks = [
+  { n = 1, title = "Snappy Rhythm", mbid = "08a27cb3-9a15-45b0-a8c6-7a9fc8dde1cd" },
+  { n = 2, title = "I Never Dreamt", mbid = "8bb0bdb4-bc0c-4bbb-bcf0-4bae886d5149" },
+  { n = 3, title = "Chicago", mbid = "dcd1191b-e1ac-4fdf-927c-6d13ce346945" },
+  { n = 4, title = "Night Life in Pompeii", mbid = "d7c17f39-24dd-4fd7-a3b6-27ee61b69f84" },
+  { n = 5, title = "Night Life in Pompeii", mbid = "b1d46af9-2e97-467e-9ce0-9972fbf6fde3" },
+  { n = 6, title = "Japanese Sandman", mbid = "40f23808-2798-43b7-a35a-1f2a672bc75b" },
+  { n = 7, title = "Rhythm Business", mbid = "cc93bc37-acb6-4b16-b6bf-7b6b32a865c5" },
+  { n = 8, title = "Tea for Two", mbid = "c45da353-df47-4aae-894e-ba0e1def2edf" },
+  { n = 9, title = "Air France Stomp", mbid = "d5e330cf-b0bb-4490-936d-2a5965d66cf8" },
+  { n = 10, title = "Chicken Jump", mbid = "481c739d-5979-4f1b-8010-f2216bc015fc" },
+  { n = 11, title = "Honeysuckle Rose", mbid = "c1f91e93-799f-48e2-83a4-69c842830310" },
+  { n = 12, title = "Honeysuckle Rose", mbid = "229119b5-bf35-4028-9757-9d4df93236b7" },
+  { n = 13, title = "Fine and Dandy", mbid = "bb595700-c7dd-4b48-bb5a-eb77df25f964" },
+  { n = 14, title = "Sugar", mbid = "c91f27ad-b4a8-41f7-8ab5-50200789c701" },
+  { n = 15, title = "Boogie Woogie on St Louis Blues", mbid = "0405e8c3-0312-49ca-a602-0bf5fec9fc92" },
+  { n = 16, title = "Singin' for my French Brother", mbid = "e7eabfcf-67a5-48dd-bbc6-cad3c283cadb" },
+]
+
+[[release]]
+mbid = "e8da8b79-bd03-3fb8-82c4-c39faceb836c"
+title = "Stephane Grappelli Meets Earl Hines"
+type = "album"
+date = "1992"
+tracks = [
+  { n = 1, title = "Fine and Dandy", mbid = "1b209fc6-5c03-4548-b168-68196fbe547e" },
+  { n = 2, title = "Over the Rainbow", mbid = "70ea5e1e-873c-44ce-9183-9ab66d7d8341" },
+  { n = 3, title = "Manhattan", mbid = "ac951ed6-13da-4a27-b73e-053484a802dc" },
+  { n = 4, title = "Moonlight in Vermont", mbid = "35a277f3-c552-4e3e-abab-3d490f8f209d" },
+  { n = 5, title = "Memories of You", mbid = "809446fa-3d3d-4842-a969-a1744ad64714" },
+  { n = 6, title = "There Will Never Be", mbid = "6341a715-cfa8-47a2-b9eb-db056f734d69" },
+  { n = 7, title = "I Can't Get Started", mbid = "e5d99ac0-1cec-45d1-8a58-4a4ad5053c49" },
+  { n = 8, title = "You Took Advantage", mbid = "3bb7ef8f-e129-44c7-ac2e-35123262e2a1" },
+  { n = 9, title = "Sometimes I'm Happy", mbid = "eb95853e-afe9-4124-8f45-24146bae6ef9" },
+]
+
+[[release]]
+mbid = "ed9fae36-a418-358a-973d-87a1b6fcc23a"
+title = "Tour de Force Encore"
+type = "album"
+date = "1992"
+tracks = [
+  { n = 1, title = "Who's Sorry Now", mbid = "c9facfd0-447d-41ba-adfe-06910a416705" },
+  { n = 2, title = "Blue Sands", mbid = "ce0db7ce-fb96-4ddb-bee3-5599b8b1b50a" },
+  { n = 3, title = "I Never Knew", mbid = "a1470d48-b09a-4a55-b2a8-3e0490382389" },
+  { n = 4, title = "I'll See You in My Dreams", mbid = "30dd40de-5d8f-4ddf-9fe9-394b217a39d2" },
+  { n = 5, title = "I'm in the Mood for Love", mbid = "29cb3e93-623e-4fdc-bee2-698ad47bb75a" },
+  { n = 6, title = "There Will Never Be Another You", mbid = "cf153d3b-7fc6-43e4-b2a2-d96389f91bbb" },
+  { n = 7, title = "Stompin' at the Savoy", mbid = "3282bf4e-0a1b-4cb8-9913-0c02566accf3" },
+  { n = 8, title = "The Hour of Parting", mbid = "b3e041ef-14b6-47a5-89ec-4e93efd2747a" },
+  { n = 9, title = "Mack the Knife", mbid = "92a501a4-80bb-4f88-94a3-52c8193a8ffd" },
+]
+
+[[release]]
+mbid = "9179d133-66d4-3bdc-a78c-3a56df9fda60"
+title = "Hines Shines"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "Intermezzo", mbid = "105a3fea-8762-41ef-8d7d-53023281647f" },
+  { n = 2, title = "Dark Eyes", mbid = "27295eaa-447b-46d5-85d6-f99cde004c67" },
+  { n = 3, title = "Blues for Garroway", mbid = "2bf4a2e6-4ac4-4cd0-a74e-59014e1b5587" },
+  { n = 4, title = "Humoresque", mbid = "7c21536f-6f96-4840-bd44-e6d7e8ee9200" },
+  { n = 5, title = "The Web", mbid = "4f30062a-396b-4bf4-a6f3-05a5cf0ec6cd" },
+  { n = 6, title = "Hollywood Hop", mbid = "b3313f45-7252-4d9a-ac33-2c027894770f" },
+  { n = 7, title = "A Jumpin's Something", mbid = "0c632ba6-0239-42a5-b8d1-6c00661a6ba8" },
+  { n = 8, title = "It's Right There for You", mbid = "ebcf2a47-16da-47fb-b41c-657384425f95" },
+  { n = 9, title = "Savoy Blues", mbid = "0b745e94-fb2f-4fe6-967c-70eca9411859" },
+  { n = 10, title = "Apex Blues", mbid = "d9362331-3537-4755-8b0d-0c2bf77cee19" },
+  { n = 11, title = "When the Saints Go Marching In", mbid = "b2fa0878-70d8-4760-890a-871aef4a0278" },
+  { n = 12, title = "Won't You Go Home Bill Bailey", mbid = "38e14d86-28bb-45f7-b978-586eecc12070" },
+  { n = 13, title = "Pop's Blues", mbid = "cb61ac5f-81ce-4801-95ef-4871fb6084a4" },
+]
+
+[[release]]
+mbid = "49f487a7-1f75-3db8-899c-c224fb34086c"
+title = "Paul Gonsalves Meets Earl Hines"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "It Don't Mean a Thing If It Ain't Got That Swing!", mbid = "053ab43b-3ba2-4162-aba6-d6f0641d1d64" },
+  { n = 2, title = "Over the Rainbow", mbid = "a9be2d49-85f2-4353-bf72-3de934ca24e9" },
+  { n = 3, title = "What Am I Here For?", mbid = "7ea142fe-38d8-4f00-845a-2853569dc5da" },
+  { n = 4, title = "Moten Swing", mbid = "cfd89691-0c80-4df7-bf7b-6421ed7c4810" },
+  { n = 5, title = "Blue Sands", mbid = "b721455e-c302-45db-9e0f-288839a43ac2" },
+  { n = 6, title = "I Got It Bad and That Ain't Good", mbid = "f4a40a96-545d-4cf9-91c4-bda281784dd1" },
+]
+
+[[release]]
+mbid = "baa871c8-b545-320b-bc67-b181fc00f499"
+title = "Solo Piano"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "Once in a While", mbid = "84cf3097-1a86-4148-8571-928caa8c1cb9" },
+  { n = 2, title = "Alice Blue Gown", mbid = "0f5ea85a-a57e-4531-a8c4-b036fb8c18c4" },
+  { n = 3, title = "Wrap Up Your Troubles in Dreams (And Dream Your Troubles Away)", mbid = "41df5a41-2536-402a-98a5-4c6f054e1d5c" },
+  { n = 4, title = "I Want a Little Girl", mbid = "7bc2178b-e005-45ef-aa1a-8d33a29a28cc" },
+  { n = 5, title = "Don't Take Your Love From Me", mbid = "732ea3f5-b4c6-4601-b230-0f37339d5fea" },
+  { n = 6, title = "She's Funny That Way", mbid = "7cfcdf5b-b32f-44d4-83fb-9e3f56d8ecfe" },
+  { n = 7, title = "So Can I", mbid = "f4cea760-4454-4a75-85b4-f99562f01458" },
+]
+
+[[release]]
+mbid = "1cfed5bd-147b-4a1d-85cd-d50c9e07a6c9"
+title = "West Side Story"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "West Side Story", mbid = "e94320ed-6ef5-4d12-b314-5b9fd7a207f2" },
+  { n = 2, title = "Close to You", mbid = "c2ed1487-628e-4733-8452-83c83f5f4853" },
+  { n = 3, title = "Why Do I Love Yo?", mbid = "4af718dc-bc4a-4ce2-a267-68d32fa2fbbb" },
+  { n = 4, title = "In My Solitude", mbid = "4e800b59-b258-4a50-95e7-44f633fbfc88" },
+  { n = 5, title = "Dont Get Around Much Anymore", mbid = "30120e16-0ad7-4e7b-954d-8cff701c96e3" },
+]
+
+[[release]]
+mbid = "88ff2f5f-53df-4c17-9d8e-2abd7922173c"
+title = "Honor Thy Fatha"
+type = "album"
+date = "1994"
+tracks = [
+  { n = 1, title = "Birdland", mbid = "b770ead5-d378-475b-949a-e98d6f4c7536" },
+  { n = 2, title = "Blue Monk", mbid = "232f4da9-2921-4fbd-8dfa-84f62321d789" },
+  { n = 3, title = "Humoresque", mbid = "9ae79a63-c43a-43e8-b8ef-a9cb9b940eca" },
+  { n = 4, title = "Squeeze Me / Ain't Misbehavin'", mbid = "eefb27ec-5608-4583-850b-c400d3c074ae" },
+  { n = 5, title = "Sophisticated Lady", mbid = "4e6f39af-bb25-4594-a5b6-6c9ebf9780cd" },
+  { n = 6, title = "Old-Fashioned Love", mbid = "c1d00650-6fd4-4869-b3a4-359b0fbf7afb" },
+  { n = 7, title = "Misty", mbid = "f47acc57-e22f-44e0-9d46-f6f38a46a0a9" },
+  { n = 8, title = "The Preacher", mbid = "8ad123d2-1afe-430f-b121-113e318013b8" },
+  { n = 9, title = "Birdland (alt. take 3)", mbid = "dd16d059-b40b-45f9-9dbd-34df042dfa9e" },
+  { n = 10, title = "Blue Monk (alt. take 3)", mbid = "ca3b4ced-9133-47dd-9510-62f98ba627cf" },
+]
+
+[[release]]
+mbid = "56614f84-7b6e-4576-948b-433ce36a19c8"
+title = "One For My Baby"
+type = "album"
+date = "1994"
+tracks = [
+  { n = 1, title = "It's Only a Paper Moon", mbid = "e06b207c-e3fe-4dc4-aed9-593c16c27a2c" },
+  { n = 2, title = "One for My Baby", mbid = "8cf93d02-bbfd-4158-9c93-f787e93fa589" },
+  { n = 3, title = "Ill Wind", mbid = "8e03df4b-2005-40a1-a740-e917dad938fb" },
+  { n = 4, title = "Blues in the Night", mbid = "f4cf32b6-5250-4556-bc8c-183458032319" },
+  { n = 5, title = "Stormy Weather", mbid = "cefe9e12-b9b7-4adf-abbe-f7262de9adad" },
+  { n = 6, title = "I've Got a Right to Sing the Blues", mbid = "9145e1e8-83b4-41ce-a67d-df139df8dc64" },
+  { n = 7, title = "As Long As I Live", mbid = "2eb786d9-9fce-4e41-9c42-d185ba958a93" },
+]
+
+[[release]]
+mbid = "5329ea72-62fb-4802-851b-72b5871fb8c9"
+title = "At Sundown"
+type = "album"
+date = "1995"
+tracks = [
+  { n = 1, title = "At Sundown", mbid = "cc4b8c12-f908-4214-ab93-4f817b0aa170" },
+  { n = 2, title = "There Will Never Be Another You", mbid = "b0828b80-e4de-40d6-802a-0363c5d5cd7c" },
+  { n = 3, title = "You're Driving Me Crazy", mbid = "798293dc-74f9-4a34-9db7-b743f8506c7d" },
+  { n = 4, title = "Love Me Or Leave Me", mbid = "0d253f4f-13b6-4900-9e2f-96de5585da43" },
+  { n = 5, title = "Makin' Whoopee", mbid = "7fa40c8b-f635-4435-82ef-b074ab8d32be" },
+  { n = 6, title = "Just In Time", mbid = "804a5d40-4bc1-4763-af2d-ad17d435410b" },
+  { n = 7, title = "My Buddy", mbid = "8ecd8c72-a254-4457-986b-7de4e90725e4" },
+]
+
+[[release]]
+mbid = "fd0da632-98c6-494c-8818-92e55613369e"
+title = "Back on the Street"
+type = "album"
+date = "1995-09-19"
+tracks = [
+  { n = 1, title = "I'm in the Market for You", mbid = "9ea2221a-1062-4533-9fcf-6016d020d6fa" },
+  { n = 2, title = "Back on the Street", mbid = "48d6c270-988a-493f-988e-ed5445ed7cab" },
+  { n = 3, title = "You Can Depend on Me", mbid = "a435271d-b4b0-4bd6-853b-d2b8be3d0e48" },
+  { n = 4, title = "A Very Slow Blues", mbid = "8b4f4ce7-271f-4beb-8b78-7b4323520bbc" },
+  { n = 5, title = "Rose Room", mbid = "5dc97033-337e-4d2b-96a2-f91311b1bae3" },
+  { n = 6, title = "Sleepy Time Gal", mbid = "a1023fd5-1199-4de8-a094-12f04a9e345a" },
+  { n = 7, title = "Pennies From Heaven", mbid = "f3096538-9e3a-450e-9544-cc830b1bdc1d" },
+  { n = 8, title = "Somebody Else Is Taking My Place", mbid = "3a0e81cc-efbe-482c-820f-dc416c174480" },
+  { n = 9, title = "Won't You Come Home Bill Bailey", mbid = "90c461c6-92d6-40f4-ad91-ab34a43f1f2a" },
+  { n = 10, title = "Wailing With Jonah", mbid = "b3000532-22d5-42ed-8038-b4ac554eecc5" },
+]
+
+[[release]]
+mbid = "a9d8b380-2c64-31ee-9153-317c35e8dae4"
+title = "Earl Hines Plays Cole Porter"
+type = "album"
+date = "1996"
+tracks = [
+  { n = 1, title = "You Do Something to Me", mbid = "a761c6c9-84ea-45b2-af3a-3ef76562d895" },
+  { n = 2, title = "Night and Day", mbid = "e3160f29-d3ee-45fb-bb99-2360aafd4c69" },
+  { n = 3, title = "Rosalie", mbid = "bad12e22-193d-4088-83db-769c339ab15f" },
+  { n = 4, title = "I've Got You Under My Skin", mbid = "c739c8e6-204b-4b06-9ac8-5946b99d58f0" },
+  { n = 5, title = "I Get a Kick Out of You", mbid = "7cdc567a-478a-415c-a470-760a3e273f2a" },
+  { n = 6, title = "What Is This Thing Called Love", mbid = "d159f1d4-c01c-48ac-90a6-ca2bce4fa9bc" },
+  { n = 7, title = "Easy to Love", mbid = "82d41150-9b7a-4a58-abfc-231a76c2966d" },
+]
+
+[[release]]
+mbid = "809c223e-ff1f-3d42-b12f-ae4137b1dd3a"
+title = "Earl Hines Plays Duke Ellington"
+type = "album"
+date = "1996-06-18"
+tracks = [
+  { disc = 1, n = 1, title = "Love You Madly", mbid = "61815d32-a763-499b-a420-d80392397872" },
+  { disc = 1, n = 2, title = "Sophisticated Lady", mbid = "ffaf7215-1677-4f8f-9aaa-18322761f35e" },
+  { disc = 1, n = 3, title = "I'm Beginning to See the Light", mbid = "5125d7d3-0b72-4c64-bf9d-c180826b9f4a" },
+  { disc = 1, n = 4, title = "Black and Tan Fantasy", mbid = "4f961af3-f33b-4436-bb00-83fcbaf68f5c" },
+  { disc = 1, n = 5, title = "Warm Valley", mbid = "32042cc4-5181-4f3f-b97b-a67dd0a6275b" },
+  { disc = 1, n = 6, title = "Do Nothin' Till You Hear From Me", mbid = "14111e5f-fc11-4898-bede-38f8b96417fd" },
+  { disc = 1, n = 7, title = "\"C\" Jam Blues", mbid = "cafbea8b-cd2c-4190-be14-794dbed8a795" },
+  { disc = 1, n = 8, title = "Caravan", mbid = "7e614878-a1cf-4f8a-8458-db626e4eca28" },
+  { disc = 1, n = 9, title = "Everything but You", mbid = "f5eab5b5-ccc1-403b-a3d8-1ed4d4c70957" },
+  { disc = 1, n = 10, title = "Mood Indigo", mbid = "55adbd02-17a6-496f-a4a1-c133a17a4165" },
+  { disc = 1, n = 11, title = "Just Squeeze Me", mbid = "b0d7fa13-d9ba-40c1-9c8a-0026d51d74fe" },
+  { disc = 1, n = 12, title = "Come Sunday", mbid = "f1c538d3-02a0-4cd2-9a56-eee3bbc58fae" },
+  { disc = 2, n = 1, title = "The Creole Love Call", mbid = "479cabc3-26f1-4bd7-8582-e5b90ec647a5" },
+  { disc = 2, n = 2, title = "I Ain't Got Nothin' But The Blues", mbid = "5a52cb4b-aa44-472e-a5fd-70cd32aad42f" },
+  { disc = 2, n = 3, title = "The Shepherd", mbid = "643d0334-b60e-486c-b7f7-a69a82423fb6" },
+  { disc = 2, n = 4, title = "Don't Get Around Much Anymore", mbid = "562a457a-02fa-46fd-804b-9b1ed81f73f2" },
+  { disc = 2, n = 5, title = "Black Butterfly", mbid = "ce675fe4-33e8-4fcb-b136-feb531016055" },
+  { disc = 2, n = 6, title = "Take Love Easy", mbid = "0a42d8b3-b330-43db-8777-fe87cfdc1263" },
+  { disc = 2, n = 7, title = "The Jeep Is Jumping", mbid = "77e16cee-167c-4b68-82da-a3585a68144e" },
+  { disc = 2, n = 8, title = "Heaven", mbid = "f19ed1d6-ae65-4076-92eb-fdfa265d30c6" },
+]
+
+[[release]]
+mbid = "929a9576-b2f7-4dc1-baf2-bc52eee0f111"
+title = "Earl Hines in New Orleans"
+type = "album"
+date = "1998"
+tracks = [
+  { n = 1, title = "My Monday Date, Parts 1 & 2 (Hines)", mbid = "f76019fe-528e-46a6-a7a0-c803ce8e1f66" },
+  { n = 2, title = "Song of the Islands (King)", mbid = "3f0a090e-03c2-408d-9ed9-a5fcb4cc150d" },
+  { n = 3, title = "There'll Be Some Changes Made (Donaldson, Overstreet)", mbid = "6cd92f27-a3bf-49a3-b013-2522958e014b" },
+  { n = 4, title = "Jelly Roll (Williams)", mbid = "9cd26f02-f281-4afd-89ca-e7056c13f441" },
+  { n = 5, title = "Tishomingo Blues (Williams)", mbid = "e63646ff-8172-44d2-8cc8-fb2954522243" },
+  { n = 6, title = "The One I Love (Belongs to Somebody Else) (Jones, Kahn)", mbid = "f537bdc2-f457-41c4-9a40-4b8f40b2e2c2" },
+  { n = 7, title = "Rosetta (Hines, Woode)", mbid = "3ff9e20e-c282-4b61-907e-f60466a5b416" },
+  { n = 8, title = "Way Down Yonder in New Orleans (Creamer, Layton)", mbid = "218d3e4b-3137-4220-96ef-b9e45273c9dd" },
+  { n = 9, title = "Someday, Sweetheart (Spikes, Spikes)", mbid = "2ed535c9-c0c0-45e9-b2c5-44eccdb0987f" },
+  { n = 10, title = "Playing With Fire (Kellin)", mbid = "1b3877af-c32b-41c9-91a0-ff307ffaa264" },
+  { n = 11, title = "Do You Know What It Means to Miss New Orleans? (Alter, DeLange)", mbid = "8eaea7ab-2b86-4e0c-b6ce-13d3b9cdce9b" },
+  { n = 12, title = "Bouncing for Panassie (Davenport)", mbid = "90b21896-cf31-4121-adfa-bca69328a5f4" },
+  { n = 13, title = "Blues My Naughty Sweetie Gives to Me (McCarron, Morgan, Swanstrom)", mbid = "ebe3ca0e-1424-4df5-ba5e-da8884b693f1" },
+  { n = 14, title = "Sugar Babe (Melrose)", mbid = "4eb771eb-f611-4de6-9cb6-b3ae5d28aab9" },
+  { n = 15, title = "If I Could Be With You (One Hour Tonight) (Creamer, Johnson)", mbid = "7abacba1-72ab-468a-9801-b076e20720b5" },
+  { n = 16, title = "Someday You'll Be Sorry (Armstrong)", mbid = "913a93e7-bc93-4cc2-a9d9-e44f3d367121" },
+  { n = 17, title = "Moonglow (DeLange, Hudson, Mills)", mbid = "2de48058-16f4-4ba0-997a-bdc228e11b0c" },
+  { n = 18, title = "Elephant Stomp (Minerbi)", mbid = "ed65c33a-671b-48ec-bb35-7174a8413d28" },
+]
+
+[[release]]
+mbid = "1a4a441c-3d9e-439b-a83b-83b3166037b0"
+title = "Hot Sonatas"
+type = "album"
+date = "1998"
+tracks = [
+  { n = 1, title = "Hot Sonatas", mbid = "8fa579d1-da5e-4498-b0df-d6a7dc8848ba" },
+  { n = 2, title = "She's Funny That Way", mbid = "d0d69936-2145-451c-811e-e12a42600dee" },
+  { n = 3, title = "The One I Love Belongs to Somebody Else", mbid = "4ded94e6-3517-4ded-9307-2f77b83fd19f" },
+  { n = 4, title = "Rosetta", mbid = "8a79bb90-9527-41ce-9a59-5f07c7eaabfc" },
+  { n = 5, title = "Blues in Thirds", mbid = "c07109e7-16cb-4f7a-bb0e-beedb1387ee1" },
+  { n = 6, title = "C Jam Blues", mbid = "53bb9bc5-4678-44c3-815f-a63976d598a8" },
+  { n = 7, title = "Easy to Love", mbid = "79a48f07-2198-4e82-b0e2-5c4f00d53a6e" },
+  { n = 8, title = "Fascinating Rhythm", mbid = "e52206f8-04d4-40d5-aee4-befc400d40da" },
+  { n = 9, title = "East of the Sun", mbid = "188ce78b-82bd-40be-94d0-708452684c86" },
+  { n = 10, title = "Love for Sale", mbid = "02df5840-7a8c-4d17-aa5e-d3ce14605bdc" },
+  { n = 11, title = "You Can Depend on Me", mbid = "20aaf637-d79c-4539-91eb-95193ee4eabc" },
+  { n = 12, title = "Easy to Love", mbid = "40d05453-f7cd-489a-8bcf-cc983da9cd28" },
+  { n = 13, title = "Fascinating Rhythm", mbid = "6b0eee11-08f5-4e9c-99f0-6f9ed78be207" },
+  { n = 14, title = "East of the Sun", mbid = "0fbd6e94-b1db-4b78-aa04-a697d3a3251f" },
+  { n = 15, title = "Love for Sale", mbid = "15d2c05b-5b5b-47a4-b7c6-d009950e68a4" },
+  { n = 16, title = "C Jam Blues", mbid = "49687209-e2e6-4192-8968-78fe5e08fb5b" },
+]
+
+[[release]]
+mbid = "37a86796-7abb-47dc-9146-72c5072b15b5"
+title = "Up to Date With Earl Hines"
+type = "album"
+date = "1999-08-21"
+tracks = [
+  { n = 1, title = "Linger Awile", mbid = "bede5e5b-8542-4032-ae1e-7725f3917873" },
+  { n = 2, title = "Wrap Your Troubles in Dreams", mbid = "ff088f20-e04e-4d27-bd19-d1d117da09e9" },
+  { n = 3, title = "It's a Pity to Say Goodnight", mbid = "c6fa4c3c-0d4f-4eca-bdeb-426b06ec131b" },
+  { n = 4, title = "I've Got the Whole World on a String", mbid = "01add38c-b1ee-4b13-8cf1-9e1b4d192df5" },
+  { n = 5, title = "Sunday", mbid = "a1ac7e20-01b1-43c3-a383-7433c3a3d5e1" },
+  { n = 6, title = "It Had to Be You", mbid = "0f8db4eb-90af-456a-8bcf-91b8fb56247c" },
+  { n = 7, title = "A Cottage for Sale", mbid = "de6c3bfe-abf8-464e-887e-2bcce93b78ed" },
+  { n = 8, title = "Father's Freeway", mbid = "d063cc77-612e-4726-9df2-bc17db95665f" },
+  { n = 9, title = "The Man With the Horn", mbid = "aa4c7c72-cd73-4d55-8fe4-f1fcfe316c36" },
+  { n = 10, title = "But Not for Me", mbid = "1efe5a0e-7a8c-4d59-8498-354fdac0f806" },
+  { n = 11, title = "Everything Depends on You", mbid = "4163e7bf-38b5-4e41-82c8-280149e9ba92" },
+  { n = 12, title = "The Hour of Parting", mbid = "cbf1f23f-788c-4552-8f27-b47b264e1e52" },
+]
+
+[[release]]
+mbid = "cf90da1e-7088-472a-be53-e378c4a9d67c"
+title = "Just You, Just Me"
+type = "album"
+date = "2002-07-01"
+tracks = [
+  { n = 1, title = "I Cover The Waterfront", mbid = "ac73fa61-683f-4b69-b311-e9fbbd7be2d2" },
+  { n = 2, title = "Just Squeeze Me", mbid = "c99ecca8-3c51-41c2-b02f-0d503ff990a9" },
+  { n = 3, title = "But Not For Me", mbid = "4b736b82-e30c-4b7d-a678-5b1358fb5533" },
+  { n = 4, title = "Just You, Just Me", mbid = "859086da-9913-49f9-97a2-40cee77c1cd4" },
+  { n = 5, title = "Mean To Me", mbid = "faa95e45-3859-4fa9-8b3a-8ddbc960ae07" },
+  { n = 6, title = "I Surrender Dear", mbid = "400dfd47-d496-4fee-aa93-4ef3d9fe458e" },
+  { n = 7, title = "The One I Love Belongs To Somebody Else", mbid = "c90194a9-904c-4cd8-aabf-6833fc8efa74" },
+]
+
+[[release]]
+mbid = "285da7c8-7435-3b1d-86af-6d74babe358e"
+title = "Earl 'Fatha' Hines"
+type = "album"
+date = "2003"
+tracks = [
+  { n = 1, title = "Jazz Is His Old Lady", mbid = "ce3f7652-99ed-4b7f-a4fb-7280ae0ab4fb" },
+  { n = 2, title = "Just Squeeze Me (But Don't Tease Me)", mbid = "e9d0b4fa-f70b-4f41-95f4-1d4b1f2931cd" },
+  { n = 3, title = "Yellow Days", mbid = "e3d27415-cffa-4911-b6dc-36eeb7adbeb1" },
+  { n = 4, title = "'Deed I Do", mbid = "dc57823c-c8eb-4202-834a-0893f5907705" },
+  { n = 5, title = "There'll Be Some Changes Made", mbid = "1f8d371a-4555-46ea-ad7c-5a1acab5cc0c" },
+  { n = 6, title = "Blue Skies", mbid = "79ba555b-ef54-4475-9343-b63967f2bf96" },
+  { n = 7, title = "Hey Love", mbid = "7bb810e2-05f3-4848-a7f5-5a6d4305907e" },
+  { n = 8, title = "Make It Easy on Yourself", mbid = "da9c4d90-e556-4b4a-b08a-c0fbdd062c93" },
+  { n = 9, title = "Feelings", mbid = "7616c8e3-85c4-4ef1-a26d-5b118943ddd8" },
+  { n = 10, title = "Candy", mbid = "495146fb-e78e-4224-810a-7dbab3b4b946" },
+]
+
+[[release]]
+mbid = "655fef49-cd1f-47c8-b346-619946cfc710"
+title = "Earl Hines Plays George Gershwin"
+type = "album"
+date = "2008"
+tracks = [
+  { n = 1, title = "Medley: Rhapsody in Blue / A Foggy Day", mbid = "96cd53f5-89cc-4f8e-87f1-78ef0fa0a221" },
+  { n = 2, title = "Love Is Here to Stay", mbid = "a6b42bea-6f48-4468-bf95-0b1ba1483297" },
+  { n = 3, title = "They All Laughed", mbid = "28a12e43-0487-4dd3-aa28-e920fa594d4e" },
+  { n = 4, title = "Somebody Loves Me", mbid = "4c7201fa-8a71-49aa-9a93-95198d641c11" },
+  { n = 5, title = "Embraceable You", mbid = "f5e5492b-f42f-49fe-933f-2288769f5486" },
+  { n = 6, title = "Let's Call the Whole Thing Off", mbid = "20136db6-21f8-409a-aef7-81ab1113268f" },
+  { n = 7, title = "They Can't Take That Away From Me", mbid = "d5de14f3-6a8b-4807-a72a-1d2df7756778" },
+  { n = 8, title = "Love Walked In", mbid = "ae005e81-933f-4394-8bcf-a069bdf826f8" },
+  { n = 9, title = "Medley: Summertime / Rhapsody in Blue", mbid = "8fa641a8-be91-46ba-bfe7-5b13097951b3" },
+]
+
+[[release]]
+mbid = "917ff5b9-db7a-4046-813a-a5c0dd04e12d"
+title = "Fatha"
+type = "album"
+date = "2014-07-18"
+tracks = [
+  { n = 1, title = "Frankie and Johnnie", mbid = "c66075cb-7707-48b4-99c7-d5bc0e914fdf" },
+  { n = 2, title = "The Girl from Ipanema", mbid = "9c923c56-344c-4874-8f51-bd1b280c4330" },
+  { n = 3, title = "Believe It Beloved", mbid = "9eeb9076-dd5b-4213-b4d0-d77483242f19" },
+  { n = 4, title = "Louise", mbid = "045ed092-6e48-456f-a832-92fecbad13af" },
+  { n = 5, title = "St. James Infirmary Blues", mbid = "6ac7a4b5-c654-4387-8a84-7bacb107491a" },
+  { n = 6, title = "Avalon", mbid = "c6d7197d-46b6-445c-8225-7a7f9720bfa9" },
+  { n = 7, title = "Breezin' Along with the Breeze", mbid = "d041554c-87a1-4f50-93f0-7fdf84d735cc" },
+  { n = 8, title = "Frenesi", mbid = "997f5613-6e61-4908-9a8a-4f71bb750957" },
+  { n = 9, title = "Broadway", mbid = "2855ab37-209f-45c1-965e-1200bb3fc714" },
+  { n = 10, title = "Trav'lin All Alone", mbid = "d4135efe-40df-4b19-88b4-9e20090a20c8" },
+  { n = 11, title = "At Sundown", mbid = "09afccd7-af5e-4ff6-b83a-fd752bedb764" },
+  { n = 12, title = "Runnin' Wild", mbid = "d07b0695-0dad-4444-8b5f-132777c6eaca" },
+]
+
+[[release]]
+mbid = "83be619a-cba4-4000-bd95-de3d44db6126"
+title = "Duet!"
+type = "album"
+date = "2015-11-20"
+tracks = [
+  { n = 1, title = "A Toodle-Do, Toodle-Do", mbid = "7b65a4a0-5717-4ad4-8fc5-462ab6e035f0" },
+  { n = 2, title = "This Is Always", mbid = "68d6e652-43be-45fa-94da-5daf34664c95" },
+  { n = 3, title = "Rosetta", mbid = "1a8f7a2c-597c-4ff7-943b-f892008b8e7e" },
+  { n = 4, title = "I Can't Trust Myself Alone", mbid = "a702f379-ecdf-4279-ad90-d375f3a03531" },
+  { n = 5, title = "Sweet Georgia Brown", mbid = "cdd783b9-7215-4b13-ac2e-16ef694e757d" },
+  { n = 6, title = "As Long as I Live", mbid = "e37ba375-cbd6-4854-994f-4d3c6437a9dc" },
+  { n = 7, title = "Genoa to Pescara", mbid = "f5fbb166-4d1c-4726-b718-c6f23188aee2" },
+  { n = 8, title = "La Rosita", mbid = "cf9056b8-3958-4150-9db9-f2d3610732f7" },
+]
+
+[[release]]
+mbid = "e27e21d2-2015-4b24-9412-a4fb393b0b6d"
+title = "Fatha Plays Classics"
+type = "album"
+tracks = [
+  { n = 1, title = "Indian Summer", mbid = "2d91cabd-15b2-48d1-879d-d208cd491419" },
+  { n = 2, title = "You Made Me Love You", mbid = "eb10cea1-fae6-4b49-b965-963611182a78" },
+  { n = 3, title = "If I Had You", mbid = "157b6bc7-4f13-43a1-a988-b9e79106d65f" },
+  { n = 4, title = "Just Friends", mbid = "523ac5d4-3bd7-4d24-acc8-70f7ee0d955e" },
+  { n = 5, title = "I Cover the Waterfront", mbid = "21d310bd-a05f-4696-a7fd-bace8b4e7e18" },
+  { n = 6, title = "The One I Love Belongs to Someone Else", mbid = "d37693ad-e746-4aff-aab0-de13dd129252" },
+  { n = 7, title = "East of the Sun", mbid = "e952c553-b0a6-4b4e-95e7-5d9c5916b181" },
+  { n = 8, title = "Can't We Talk It Over", mbid = "0a25ccb8-a38e-4f32-a372-f9ac738a859d" },
+]
+
+[[release]]
+mbid = "89038011-1691-41a4-ad56-c400d41f4849"
+title = "Hines '65"
+type = "album"
+tracks = [
+  { n = 1, title = "My Blue Heaven", mbid = "2e93a037-979f-429a-9d61-45c2e51ea167" },
+  { n = 2, title = "I Know A Little Bit About A Lot Of Things But I Don't Know Enough About You", mbid = "1bbbcbcf-6977-45bb-85dd-ab6df6c27b29" },
+  { n = 3, title = "Serenade In Blue", mbid = "0fa3c3ba-db01-4b72-81a7-0f4dd7f91dc4" },
+  { n = 4, title = "I Know That You Know", mbid = "ade6fff7-7d2d-42f8-8d62-0ffcaf711061" },
+  { n = 5, title = "If I Could Be With You", mbid = "b0b0fe75-95ec-4413-94b6-c9e6900ce251" },
+  { n = 6, title = "Hunting", mbid = "95e75587-1d27-45f9-bdfb-f97c185af16c" },
+  { n = 7, title = "Hines '65", mbid = "1febc22f-13f1-40ed-aa56-969fc13422c0" },
+  { n = 8, title = "The Midnight Sun Will Never Set", mbid = "5ece4e5a-36f2-4982-ac03-04616d2fa7ae" },
+]
+
+[[release]]
+mbid = "15f40f6c-2e1f-4f99-b8c8-1257674cad0a"
+title = "Hines Plays Hines"
+type = "album"
+tracks = [
+  { n = 1, title = "My Monday Date", mbid = "68a6d327-7fcd-42fa-a9c1-59637e134799" },
+  { n = 2, title = "Chimes Blues", mbid = "c2282cb7-8f18-4d33-95a9-ff9848b31b3a" },
+  { n = 3, title = "Piano Man", mbid = "435b41a1-17d4-43c0-bdad-58a32d89f146" },
+  { n = 4, title = "I Can't Trust Myself Alone", mbid = "dd352a40-5ef7-4cd1-91a2-b342a6aa899b" },
+  { n = 5, title = "When I Dream Of You", mbid = "a95aea92-aac8-494a-a54c-96d550d3412d" },
+  { n = 6, title = "Ann", mbid = "6babeac7-e064-4c4f-afb8-ed061fb5550a" },
+  { n = 7, title = "So Can I", mbid = "1ce6f693-c022-4074-8163-96d68e7de3f9" },
+  { n = 8, title = "Tosca's Dance", mbid = "e0c92cef-96a3-4cbe-b0ae-082ef29ff31f" },
+  { n = 9, title = "Everything Depends On You", mbid = "a5480dc4-2ee7-4497-a549-430f75ddcb43" },
+  { n = 10, title = "You Can Depend On Me", mbid = "23151829-5b33-410a-a430-cfec239bbe11" },
+]
+
+[[release]]
+mbid = "809f71a9-9fce-4a9e-b769-988c38024616"
+title = "Ol' Man River / A Monday Date"
+type = "single"
+tracks = [
+  { n = 1, title = "Ol' Man River", mbid = "05630133-748c-4faf-bc53-06495c602dc0" },
+  { n = 2, title = "A Monday Date", mbid = "e533742d-8eea-4ae9-9233-f35e37db41fd" },
+]
+
+[[release]]
+mbid = "10a01f5e-94aa-48b1-82ce-0d62e0bbb5b8"
+title = "Piano Man"
+type = "album"
+tracks = [
+  { n = 1, title = "Angry", mbid = "ab167559-2fbb-4a97-be0d-f92fb3643f84" },
+  { n = 2, title = "Grand Terrace Shuffle", mbid = "8730a365-0f02-4cba-aaec-4e5b770865b9" },
+  { n = 3, title = "Piano Man", mbid = "b5258e1b-50ba-4844-8b51-6e74befbcdda" },
+  { n = 4, title = "G. T. Stomp", mbid = "33e74e46-e4d7-4ab8-95f7-babe79e9dbdd" },
+  { n = 5, title = "Child Of A Disordered Brain", mbid = "9db3f93f-49e4-42ba-b979-e9709a31e249" },
+  { n = 6, title = "Rosetta", mbid = "98a6fa60-5e71-4d11-a15f-56e6e42a016d" },
+  { n = 7, title = "Deep Forest", mbid = "ca2f7406-9142-430c-97b9-fd330ad7c2dd" },
+  { n = 8, title = "Number 19", mbid = "11236487-9f48-4a44-a075-a8edeee988b9" },
+  { n = 9, title = "Body And Soul", mbid = "8ec350c8-811c-45dc-8aa0-87d566858d59" },
+  { n = 10, title = "Father Steps In", mbid = "5fe37e98-86ff-46c0-ae0e-b1ef6ac6270c" },
+  { n = 11, title = "Tantalizing A Cuban", mbid = "0b932168-4ce5-4934-8e00-d6bd4260dfd5" },
+  { n = 12, title = "Blues In Thirds", mbid = "2f3dcdaa-7170-425e-9b4e-0290a5247a4b" },
+  { n = 13, title = "Up Jumped The Devil", mbid = "fba99ad8-f963-439e-9aaa-5df98fcb2410" },
+  { n = 14, title = "On The Sunny Side Of The Street", mbid = "ba34e15e-f760-4ec3-8b5b-f356e9aef39c" },
+  { n = 15, title = "My Melancholy Baby", mbid = "d93f82af-6942-4c9a-b955-005551a8157e" },
+  { n = 16, title = "Windy City Jive", mbid = "e391c0a3-9fce-4645-b9c3-f7ce6e8222fe" },
+  { n = 17, title = "The Earl", mbid = "186d768c-f07a-4662-8ae4-d19ba6533d93" },
+  { n = 18, title = "Second Balcony Jump", mbid = "42f7070d-07f0-4c37-9f10-d66e29d39083" },
+]
+
+[[release]]
+mbid = "50d7b068-9af9-3384-9b1f-c2a331e86e9d"
+title = "Piano Man"
+type = "album"
+tracks = [
+  { n = 1, title = "Chicago High Life", mbid = "95d9bc7b-9d7f-4ca9-929c-c7649c0bf0c1" },
+  { n = 2, title = "Stowaway", mbid = "2e909c8a-7b38-44ef-abb1-26cc74b22b27" },
+  { n = 3, title = "Panther Rag", mbid = "54c2e6fb-e54d-4029-8058-12074b0ee7ef" },
+  { n = 4, title = "Just Too Soon", mbid = "6275fd81-61c5-4023-a68b-000c86f488c7" },
+  { n = 5, title = "Caution Blues", mbid = "d0816842-8c2f-4a1b-884e-086afff14ba4" },
+  { n = 6, title = "A Monday Date", mbid = "8802180d-2d7a-4298-b326-2e7cd1c8ad49" },
+  { n = 7, title = "I Ain't Got Nobody", mbid = "62c97e47-38ea-4bf6-a1f7-d2bba1b9526e" },
+  { n = 8, title = "Fifty-Seven Varieties", mbid = "0932fe96-d732-4157-8a21-bbd477563e1f" },
+  { n = 9, title = "Glad Rag Doll", mbid = "744d908b-6823-4a20-8e40-9b20330f8380" },
+  { n = 10, title = "Love Me Tonight", mbid = "ef78d76b-1df3-479e-ad68-49006c7ce6a6" },
+  { n = 11, title = "Down Among the Sheltering Palms", mbid = "d75868f0-f275-4f44-8b63-5648f9c9007a" },
+  { n = 12, title = "Rhythm Sundae", mbid = "e4cc95d1-880e-4e4c-86d8-6756ae9c3122" },
+  { n = 13, title = "Pianology", mbid = "c398dfbf-4c83-4ca3-85dd-abb69f53d8ed" },
+  { n = 14, title = "Rosetta", mbid = "6260dfcc-0a82-47d8-ac43-edf8d38ab8ae" },
+  { n = 15, title = "Piano Man", mbid = "b5258e1b-50ba-4844-8b51-6e74befbcdda" },
+  { n = 16, title = "Body and Soul", mbid = "8ec350c8-811c-45dc-8aa0-87d566858d59" },
+  { n = 17, title = "Tantalizing a Cuban", mbid = "bd73e31b-5dd8-4155-ae75-0ad8e1e2ad74" },
+  { n = 18, title = "Blues in Thirds", mbid = "75d466f5-4775-4734-9380-519d9d73e0d1" },
+  { n = 19, title = "G. T. Stomp", mbid = "33e74e46-e4d7-4ab8-95f7-babe79e9dbdd" },
+  { n = 20, title = "On the Sunny Side of the Street", mbid = "1da139bb-a7be-4875-b7f2-ea18a891319c" },
+  { n = 21, title = "Blue Keys", mbid = "442eee66-5e43-4514-bd30-f773313d87ff" },
+  { n = 22, title = "My Melancholy", mbid = "7be84c01-a777-4706-b610-14b029142a66" },
+  { n = 23, title = "The Earl", mbid = "d3788498-2b55-4c07-8f21-62c9c77f9cbf" },
+]
+
+[[release]]
+mbid = "b0a24b86-876d-4043-b85c-fb6269ad6e92"
+title = "The Blues"
+type = "album"
+tracks = [
+  { n = 1, title = "I've Got the World on a String", mbid = "27949ccf-3850-4fa5-9c56-d07a00c59a78" },
+  { n = 2, title = "Over the Rainbow", mbid = "76ad19fb-c79d-47b8-a26d-64ca2d113954" },
+  { n = 3, title = "Between the Devil and the Deep Blue Sea", mbid = "042a8dcb-2ce2-4991-b1c2-dbb57d4dafe7" },
+  { n = 4, title = "Come Rain or Come Shine", mbid = "edd144e8-7980-42a4-b99d-bfb92dedd8b4" },
+  { n = 5, title = "My Shining Hour", mbid = "50bbe6a7-b042-40e3-a3ba-9a3893e58357" },
+  { n = 6, title = "As Long as I Live", mbid = "0863a548-5528-47d9-9107-407e95b3aec3" },
+]
+
+[[release]]
+mbid = "64db4b5f-3e6b-427a-9dd8-f0ec1cdcd733"
+title = "The Incomparable Earl \"Fatha\" Hines"
+type = "album"
+tracks = [
+  { n = 1, title = "Hollywood Hop", mbid = "36ddd8d0-ee1b-4b28-9ae5-8a2db03755f5" },
+  { n = 2, title = "If I Had You", mbid = "7a7f5903-5b90-4075-a744-c72ed0da70ae" },
+  { n = 3, title = "I Can't Believe You're in Love With Me", mbid = "3375678d-928a-44b9-accb-714677b3d3a6" },
+  { n = 4, title = "Nice Work If You Can Get It", mbid = "071c6e48-ad75-4aee-873d-01cc338c53e3" },
+  { n = 5, title = "Almost Like Being in Love", mbid = "1751d40a-102b-4ce2-81fc-87b87d9a4b03" },
+  { n = 6, title = "The Web", mbid = "bbda5198-4477-4022-b65d-3fa00b72a6bb" },
+  { n = 7, title = "A Jumping Something", mbid = "909b4cc5-9ec3-4779-a9a0-85d43a4b4be2" },
+  { n = 8, title = "I'm a Little Brown Bird Looking for a Bluebird", mbid = "32277a8f-e032-41de-bf9a-dc65023648f8" },
+  { n = 9, title = "Humoresque", mbid = "7144373a-7ce2-4ff4-a465-37863a7df367" },
+  { n = 10, title = "Pennies From Heaven", mbid = "892e6437-ffad-4030-9bbc-e4dfbeaeecaf" },
+  { n = 11, title = "Do You Know What It Means to Miss New Orleans", mbid = "5079afe2-0e48-4c43-b1e3-2eb9f8ea09f4" },
+  { n = 12, title = "Gone With the Wind", mbid = "d7e97178-aed5-430d-badb-c023536a7e4b" },
+]

@@ -1,0 +1,1068 @@
+format = 1
+artists = [
+  "401c3991-b76b-499d-8082-9f2df958ef78",  # Phil Collins
+  "caf21b73-bba5-4da4-82fe-b05139b8fbe9",  # Phil Collins & The Serious Band
+]
+
+[[release]]
+mbid = "d036ddbc-8cc0-4754-a407-0e55e1c8f94b"
+title = "This Must Be Love"
+type = "single"
+date = "1981"
+tracks = [
+  { n = 1, title = "This Must Be Love", mbid = "b0a47196-7339-4f96-a59e-2a842c272c74" },
+  { n = 2, title = "Thunder and Lightning", mbid = "94efe5c4-6730-4b61-a073-585be434c6d6" },
+]
+
+[[release]]
+mbid = "e5f60d10-2f5d-3890-9e78-453f9b66c22e"
+title = "In the Air Tonight"
+type = "single"
+date = "1981-01-05"
+tracks = [
+  { n = 1, title = "In the Air Tonight", mbid = "f2ebbe23-b153-4340-8090-22df019a94b7" },
+  { n = 2, title = "The Roof Is Leaking", mbid = "2bcd9c61-ceaa-4d3c-92e2-c465946c7814" },
+]
+
+[[release]]
+mbid = "1cbc1a5a-5512-3f8e-997b-d9281b83722b"
+title = "Face Value"
+type = "album"
+date = "1981-02-13"
+spotify = "7gUgpwRHL95RLPi2WmqxgU"
+tracks = [
+  { n = 1, title = "In the Air Tonight", mbid = "03b5bad2-47c5-45c3-ad34-53135f3ec4cc" },
+  { n = 2, title = "This Must Be Love", mbid = "b0a47196-7339-4f96-a59e-2a842c272c74" },
+  { n = 3, title = "Behind the Lines", mbid = "3d405759-5985-4320-925f-23bad0320516" },
+  { n = 4, title = "The Roof Is Leaking", mbid = "6ca2d2c8-51dc-47c4-b8a8-0c5089967f89" },
+  { n = 5, title = "Droned", mbid = "21820bb0-1358-462a-8eef-ce1a1dd7cb0d" },
+  { n = 6, title = "Hand in Hand", mbid = "a31d54fe-b5f8-4a34-8a09-df84f9bbaf82" },
+  { n = 7, title = "I Missed Again", mbid = "555d6685-d81a-42d5-8338-801c09c901f1" },
+  { n = 8, title = "You Know What I Mean", mbid = "df579ce2-dcf8-413f-901f-a0a0a6154586" },
+  { n = 9, title = "Thunder and Lightning", mbid = "94efe5c4-6730-4b61-a073-585be434c6d6" },
+  { n = 10, title = "I'm Not Moving", mbid = "99dce3cd-d1bd-4be1-ac50-bfdb27f3d394" },
+  { n = 11, title = "If Leaving Me Is Easy", mbid = "bf86d5a6-4e8b-4c73-a680-ed4835b15c9d" },
+  { n = 12, title = "Tomorrow Never Knows", mbid = "fab587af-ce44-4f3f-a3a5-c3d970d37bae" },
+]
+
+[[release]]
+mbid = "8b5b61b5-a577-4446-8b70-b6b33a2dd4cf"
+title = "I Missed Again"
+type = "single"
+date = "1981-03-07"
+tracks = [
+  { n = 1, title = "I Missed Again", mbid = "939d6e4e-85ed-487f-83d6-5dd6b8777930" },
+  { n = 2, title = "I’m Not Moving", mbid = "74f49516-81da-41e5-87d6-2786ac4af095" },
+]
+
+[[release]]
+mbid = "f4d1ded5-aaaa-4805-9253-2df1239cd61f"
+title = "If Leaving Me Is Easy"
+type = "single"
+date = "1981-05"
+tracks = [
+  { n = 1, title = "If Leaving Me Is Easy", mbid = "cb4a7d59-6143-4d2f-91c8-f0b1fe892c8c" },
+  { n = 2, title = "In the Air Tonight (demo)", mbid = "1da8ba82-df79-4e82-a00e-075c6d0c8506" },
+  { n = 3, title = "I Missed Again (demo)", mbid = "f705a6c6-3f01-4701-9f42-8aab4d7e8aef" },
+  { n = 4, title = "If Leaving Me Is Easy (demo)", mbid = "ee145d0f-6d49-4600-bcdd-70c55c333f72" },
+]
+
+[[release]]
+mbid = "0bebde86-3ebf-414e-bee3-7cef0da26460"
+title = "Thunder and Lightning"
+type = "single"
+date = "1981-11"
+tracks = [
+  { n = 1, title = "Thunder and Lightning", mbid = "94efe5c4-6730-4b61-a073-585be434c6d6" },
+  { n = 2, title = "This Must Be Love", mbid = "b0a47196-7339-4f96-a59e-2a842c272c74" },
+]
+
+[[release]]
+mbid = "b3c78bf6-c1ae-4a00-9d9b-4927f5ce951d"
+title = "Thru’ These Walls"
+type = "single"
+date = "1982"
+tracks = [
+  { n = 1, title = "Thru’ These Walls", mbid = "126db47d-50de-480a-b4c3-d79b801d415d" },
+  { n = 2, title = "Do You Know, Do You Care", mbid = "961abe72-0a6b-4a56-b2ab-1a89577bd285" },
+]
+
+[[release]]
+mbid = "fa078f7f-d777-47bf-9ef4-ce76fd0311b3"
+title = "You Can’t Hurry Love"
+type = "single"
+date = "1982"
+tracks = [
+  { n = 1, title = "You Can’t Hurry Love", mbid = "4010de72-311f-4868-b955-2940f3da433c" },
+  { n = 2, title = "I Cannot Believe It’s True", mbid = "59fc4b07-7cd2-40b8-b3e4-e6827a671fc5" },
+]
+
+[[release]]
+mbid = "5143705a-f34a-3e92-96e9-cff32308a508"
+title = "Hello, I Must Be Going!"
+type = "album"
+date = "1982-11-01"
+spotify = "3aeLqENnhYFdDuK9d3yHrv"
+tracks = [
+  { n = 1, title = "I Don’t Care Anymore", mbid = "dfa5cfce-f430-4fd6-a90d-3022489326f8" },
+  { n = 2, title = "I Cannot Believe It’s True", mbid = "5ebbdecd-ee4a-401f-b8e6-5d40255ea757" },
+  { n = 3, title = "Like China", mbid = "f5a58956-ef3b-45b8-b6a5-552dd7584768" },
+  { n = 4, title = "Do You Know, Do You Care?", mbid = "961abe72-0a6b-4a56-b2ab-1a89577bd285" },
+  { n = 5, title = "You Can’t Hurry Love", mbid = "4010de72-311f-4868-b955-2940f3da433c" },
+  { n = 6, title = "It Don’t Matter to Me", mbid = "5d8cb90c-47b8-4f10-85fb-92ae3935094f" },
+  { n = 7, title = "Thru These Walls", mbid = "126db47d-50de-480a-b4c3-d79b801d415d" },
+  { n = 8, title = "Don’t Let Him Steal Your Heart Away", mbid = "ddb7b462-d874-410b-a4f4-3c0a14b92d46" },
+  { n = 9, title = "The West Side", mbid = "7a8049bf-c0d2-42da-8309-2a46fe91eacb" },
+  { n = 10, title = "Why Can’t It Wait ’Til Morning", mbid = "7af79f14-9ba8-4c96-b8f0-bbebf268076e" },
+]
+
+[[release]]
+mbid = "b4f9d3f8-64ac-4fc4-96ea-03d33c278ead"
+title = "I Don’t Care Anymore"
+type = "single"
+date = "1983-02-12"
+tracks = [
+  { n = 1, title = "I Don’t Care Anymore", mbid = "dfa5cfce-f430-4fd6-a90d-3022489326f8" },
+  { n = 2, title = "The West Side", mbid = "7a8049bf-c0d2-42da-8309-2a46fe91eacb" },
+]
+
+[[release]]
+mbid = "a975335d-e69e-42d4-8434-ca8880ab5599"
+title = "Don’t Let Him Steal Your Heart Away"
+type = "single"
+date = "1983-03"
+tracks = [
+  { n = 1, title = "Don’t Let Him Steal Your Heart Away", mbid = "4ce7f4ac-13a1-4a36-8dd4-5c98f18a723c" },
+  { n = 2, title = "Thunder and Lightning", mbid = "94efe5c4-6730-4b61-a073-585be434c6d6" },
+]
+
+[[release]]
+mbid = "e513a816-fc5a-48d5-8026-a4c6b0714296"
+title = "I Cannot Believe It’s True"
+type = "single"
+date = "1983-04"
+tracks = [
+  { n = 1, title = "I Cannot Believe It’s True", mbid = "5ebbdecd-ee4a-401f-b8e6-5d40255ea757" },
+  { n = 2, title = "Thru These Walls", mbid = "126db47d-50de-480a-b4c3-d79b801d415d" },
+]
+
+[[release]]
+mbid = "30ffd692-9abc-4067-b301-4c5df1762e21"
+title = "Why Can’t It Wait ’Til Morning"
+type = "single"
+date = "1983-05"
+tracks = [
+  { n = 1, title = "Why Can’t It Wait ’Til Morning", mbid = "7af79f14-9ba8-4c96-b8f0-bbebf268076e" },
+  { n = 2, title = "Like China", mbid = "f5a58956-ef3b-45b8-b6a5-552dd7584768" },
+]
+
+[[release]]
+mbid = "105d24b5-7790-43ed-aa6c-a030ea123626"
+title = "Against All Odds (Take a Look at Me Now)"
+type = "single"
+date = "1984"
+tracks = [
+  { n = 1, title = "Against All Odds (Take a Look at Me Now)", mbid = "9250097b-6449-4926-acfd-d591d95b3f60" },
+  { n = 2, title = "The Search", mbid = "28648161-48a0-491a-ab6e-f7a2c3337e2e" },
+]
+
+[[release]]
+mbid = "e8c675f2-1c49-47e4-84aa-c32644c4f75e"
+title = "Easy Lover"
+type = "single"
+date = "1984-11"
+tracks = [
+  { n = 1, title = "Easy Lover", mbid = "eda1872e-29bb-4cde-a122-df137c2fbe1b" },
+  { n = 2, title = "Woman", mbid = "9a816c1b-2ee6-41fa-be7d-bcdb7ca3f5a2" },
+]
+
+[[release]]
+mbid = "cb293d7e-144a-4b8e-94e0-f3917210a553"
+title = "Don’t Lose My Number / We Said Hello Goodbye"
+type = "single"
+date = "1985"
+tracks = [
+  { n = 1, title = "Don’t Lose My Number (edit)", mbid = "3499aa5d-34d5-4c50-90b2-9a78fca5064e" },
+  { n = 2, title = "We Said Hello Goodbye", mbid = "2d4a6363-333d-43b7-a50f-123066b570da" },
+]
+
+[[release]]
+mbid = "ca3cba08-8f69-4e4b-879d-022fe1f884ca"
+title = "Separate Lives"
+type = "single"
+date = "1985"
+tracks = [
+  { n = 1, title = "Separate Lives (Love Theme From White Nights)", mbid = "20e4141e-9dfd-4a42-a963-50a7262e0e1d" },
+  { n = 2, title = "Only You and I Know (album version)", mbid = "10caea12-6105-44fb-bb07-f3a801646f70" },
+]
+
+[[release]]
+mbid = "f4ac0b83-401f-4fc6-8055-45872afea83f"
+title = "Take Me Home"
+type = "single"
+date = "1985"
+tracks = [
+  { n = 1, title = "Take Me Home", mbid = "e1b5e3d1-e03c-4255-b05e-237f69872f28" },
+  { n = 2, title = "We Said Hello Goodbye", mbid = "a7913d37-6780-4f26-99d0-8846574186eb" },
+]
+
+[[release]]
+mbid = "95f7d427-b7ed-4c69-969e-b5e3b09ae6f3"
+title = "Sussudio"
+type = "single"
+date = "1985-01-21"
+tracks = [
+  { n = 1, title = "Sussudio (extended remix)", mbid = "2e846a17-b411-4066-b3c1-a019f055bf41" },
+  { n = 2, title = "Sussudio", mbid = "17720dfe-9f3f-4761-be56-04f7f269968c" },
+  { n = 3, title = "The Man With the Horn", mbid = "830a125c-0b71-4090-a52d-3236cb635dd8" },
+]
+
+[[release]]
+mbid = "86b4651b-a6ea-3ac2-ba99-dcac079938d2"
+title = "No Jacket Required"
+type = "album"
+date = "1985-01-25"
+spotify = "7avlHipAwnKsxcXwC9Wpin"
+tracks = [
+  { n = 1, title = "Sussudio", mbid = "17720dfe-9f3f-4761-be56-04f7f269968c" },
+  { n = 2, title = "Only You Know and I Know", mbid = "10caea12-6105-44fb-bb07-f3a801646f70" },
+  { n = 3, title = "Long Long Way to Go", mbid = "63899841-2e72-4810-b8e6-db71c467cb90" },
+  { n = 4, title = "I Don’t Wanna Know", mbid = "577f6059-017e-4932-9b59-83fff90d5ce1" },
+  { n = 5, title = "One More Night", mbid = "631c12f0-acee-469c-bfc8-9f0a43ec5902" },
+  { n = 6, title = "Don’t Lose My Number", mbid = "89e7ffa8-932d-4dce-8067-d17af2f170f5" },
+  { n = 7, title = "Who Said I Would", mbid = "dad2815b-0569-45cc-bc4f-3e24d88c33f1" },
+  { n = 8, title = "Doesn’t Anybody Stay Together Anymore", mbid = "357b9ae6-c3fc-441f-ad63-b7a331068002" },
+  { n = 9, title = "Inside Out", mbid = "960d78dd-2334-4980-92bc-3843d4636c13" },
+  { n = 10, title = "Take Me Home", mbid = "e1b5e3d1-e03c-4255-b05e-237f69872f28" },
+  { n = 11, title = "We Said Hello Goodbye", mbid = "a7913d37-6780-4f26-99d0-8846574186eb" },
+]
+
+[[release]]
+mbid = "cef7820e-c745-49dd-b7e2-af03ef5a532a"
+title = "One More Night"
+type = "single"
+date = "1985-04-06"
+tracks = [
+  { n = 1, title = "One More Night (extended mix)", mbid = "7f2661b0-8b10-4add-9397-8fc31f892d91" },
+  { n = 2, title = "I Like the Way", mbid = "335a7953-9b84-4061-962e-b9182bb45a61" },
+]
+
+[[release]]
+mbid = "af8de5ab-0baa-46b8-9e36-f89449523eeb"
+title = "Don’t Lose My Number"
+type = "single"
+date = "1985-07"
+tracks = [
+  { n = 1, title = "Don’t Lose My Number (extended version)", mbid = "347b5a53-de56-4f26-8068-e3c281817ccb" },
+  { n = 2, title = "Don’t Lose My Number", mbid = "89e7ffa8-932d-4dce-8067-d17af2f170f5" },
+  { n = 3, title = "We Said Hello Goodbye", mbid = "37cd7ac5-dfd6-4866-b733-7b9552ecdf71" },
+]
+
+[[release]]
+mbid = "65bae821-a242-43d0-ba70-e5f16369cc31"
+title = "Two Hearts"
+type = "single"
+date = "1988"
+tracks = [
+  { n = 1, title = "Two Hearts", mbid = "3fb0dabb-c57d-4541-94fb-d777e79a09d2" },
+  { n = 2, title = "The Robbery", mbid = "df82f58c-962c-4b1d-bc2c-8ac010d704a9" },
+]
+
+[[release]]
+mbid = "af48083a-a106-42a3-90c7-a9d87c241e90"
+title = "A Groovy Kind of Love"
+type = "single"
+date = "1988-08-22"
+tracks = [
+  { n = 1, title = "A Groovy Kind of Love", mbid = "e8f7fbdc-ddbd-4ebc-aaef-78d97f237e2e" },
+  { n = 2, title = "Big Noise (instrumental)", mbid = "56393fa8-d487-4c8a-be27-e6f43707647e" },
+  { n = 3, title = "Will You Still Be Waiting?", mbid = "aa424eb7-ac52-4421-826a-a03da8c19d57" },
+]
+
+[[release]]
+mbid = "4f2e9695-245c-3024-87ac-32c18c1a427f"
+title = "Another Day in Paradise"
+type = "single"
+date = "1989-10-30"
+tracks = [
+  { n = 1, title = "Another Day in Paradise", mbid = "4777b119-4892-4cfc-8def-b6ec76a2e0f6" },
+  { n = 2, title = "Saturday Night and Sunday Morning", mbid = "f8abe1dd-8c91-46a8-bd51-9809acdc1f5c" },
+  { n = 3, title = "Heat on the Street", mbid = "ca1a9222-5cf6-4606-a662-68e1e44bfdf9" },
+]
+
+[[release]]
+mbid = "822d9247-6059-3716-b1f9-f7b95526f721"
+title = "…But Seriously"
+type = "album"
+date = "1989-11-07"
+spotify = "1t89giOgPycfALwe2NuVf8"
+tracks = [
+  { n = 1, title = "Hang In Long Enough", mbid = "3f086f8d-141b-41ed-80a3-4c5a7c8603c6" },
+  { n = 2, title = "That’s Just the Way It Is", mbid = "d363b732-caf6-4fa0-a554-e3c2b98e5ff1" },
+  { n = 3, title = "Find a Way to My Heart", mbid = "bc478e85-d0ab-4b86-bf37-3123bdb6005d" },
+  { n = 4, title = "Colours", mbid = "245c69c0-d43f-4f7e-beb5-b70b148ec7b0" },
+  { n = 5, title = "Father to Son", mbid = "eb91eef9-c190-4218-9289-5c71bc79fbe9" },
+  { n = 6, title = "Another Day in Paradise", mbid = "4777b119-4892-4cfc-8def-b6ec76a2e0f6" },
+  { n = 7, title = "All of My Life", mbid = "48e62837-8a7d-4f1e-989d-d2aea1f7f296" },
+  { n = 8, title = "Something Happened on the Way to Heaven", mbid = "5de12918-4e37-433d-b2bd-7e72ec8ad4c9" },
+  { n = 9, title = "Do You Remember?", mbid = "50d0289f-5a71-41b6-a80c-c1ebe23d7e50" },
+  { n = 10, title = "I Wish It Would Rain Down", mbid = "d2c133c4-9bd6-4d22-99d7-df84e7dcba79" },
+]
+
+[[release]]
+mbid = "2a59d1a5-db97-4c71-b97a-5cc9d9b3846f"
+title = "Do You Remember?"
+type = "single"
+date = "1990"
+tracks = [
+  { n = 1, title = "Do You Remember? (live)", mbid = "b893a142-01bc-4e71-a65b-1bb229cb96bd" },
+  { n = 2, title = "Against All Odds (Take a Look at Me Now) (live)", mbid = "161eac8b-ab29-4b8e-b7f1-e2a0631ae660" },
+  { n = 3, title = "Doesn't Anybody Stay Together Anymore (live)", mbid = "eebdd5c6-e56a-4b6a-a65c-29e54d3cea65" },
+  { n = 4, title = "Inside Out (live)", mbid = "c63282ba-c5df-4c8f-99a1-69fc4297510b" },
+]
+
+[[release]]
+mbid = "86dfe9b3-1ce3-49d0-9ac8-7055a5dd816f"
+title = "Something Happened on the Way to Heaven"
+type = "single"
+date = "1990"
+tracks = [
+  { n = 1, title = "Something Happened on the Way to Heaven (edit)", mbid = "9a93b535-b195-4aa3-b1d7-97e8b6f55a76" },
+  { n = 2, title = "Something Happened on the Way to Heaven (One World remix)", mbid = "d1857c19-4781-4ca2-bbf4-32860bcf89ff" },
+  { n = 3, title = "I Wish It Would Rain Down (demo)", mbid = "33689812-b9bb-45cd-80ac-d8aa01fad415" },
+]
+
+[[release]]
+mbid = "96b3f51d-b271-46f5-ae59-bb16c645bd2d"
+title = "That’s Just the Way It Is"
+type = "single"
+date = "1990"
+tracks = [
+  { n = 1, title = "That’s Just the Way It Is", mbid = "d363b732-caf6-4fa0-a554-e3c2b98e5ff1" },
+  { n = 2, title = "Broadway Chorus (“Something Happened on the Way to Heaven” – home demo)", mbid = "64f3d985-1316-411b-819f-fdc146503fa7" },
+  { n = 3, title = "In the Air Tonight (extended version)", mbid = "4c3ba5bd-8a0c-4c26-ae97-c18985ecbe49" },
+]
+
+[[release]]
+mbid = "f5a97af7-41cb-38e8-8289-ae1e60c4e6ec"
+title = "I Wish It Would Rain Down"
+type = "single"
+date = "1990-01-15"
+tracks = [
+  { n = 1, title = "I Wish It Would Rain Down", mbid = "d2c133c4-9bd6-4d22-99d7-df84e7dcba79" },
+  { n = 2, title = "Homeless (Another Day in Paradise demo)", mbid = "fc643164-27fc-4941-b71a-ae0afc3dff9b" },
+  { n = 3, title = "You’ve Been in Love (That Little Bit Too Long)", mbid = "4aef5b70-324c-48aa-b00c-719a88096caa" },
+]
+
+[[release]]
+mbid = "6c3566e4-dc5b-4171-82dd-04b6b1a16e14"
+title = "Hang In Long Enough"
+type = "single"
+date = "1990-09-17"
+tracks = [
+  { n = 1, title = "Hang In Long Enough", mbid = "3f086f8d-141b-41ed-80a3-4c5a7c8603c6" },
+  { n = 2, title = "That’s How I Feel", mbid = "22202aa0-84c6-42d9-ac79-121e4a4f6f64" },
+  { n = 3, title = "Hang In Long Enough (Pettibone dub mix)", mbid = "cc5d8500-8612-4430-8515-03eae4389f58" },
+]
+
+[[release]]
+mbid = "1dce0f92-8dbb-346e-ba83-6fe1a1dfb171"
+title = "Both Sides of the Story"
+type = "single"
+date = "1993"
+tracks = [
+  { n = 1, title = "Both Sides of the Story", mbid = "b021ee1c-8c5d-4a6d-84ea-acb9a5615095" },
+  { n = 2, title = "Always (live)", mbid = "c7ff65bd-b08d-4f2c-b8f8-1d8c6a8b7b5d" },
+]
+
+[[release]]
+mbid = "6d0f9a9b-e014-3cdf-a1bb-b4f5c6bd26f5"
+title = "Everyday"
+type = "single"
+date = "1993"
+tracks = [
+  { n = 1, title = "Everyday", mbid = "041f4cb0-49aa-45e4-861f-e01b79e38b3a" },
+  { n = 2, title = "Don’t Call Me Ashley", mbid = "fee7927f-99c8-497c-b8cc-95b75c72f1ec" },
+  { n = 3, title = "Everyday (early demo)", mbid = "7a4aa1e4-83a5-455f-9ca2-e7100102ec46" },
+  { n = 4, title = "Hang In Long Enough (live)", mbid = "317e3cad-aa7d-488f-9e75-11f1ba6e8107" },
+  { n = 5, title = "Hand in Hand (live)", mbid = "2f07b417-4510-4102-8266-dc487831cdae" },
+]
+
+[[release]]
+mbid = "87231edb-b271-385b-8aeb-fa10590935ef"
+title = "Hero"
+type = "single"
+date = "1993-04-15"
+tracks = [
+  { n = 1, title = "Hero", mbid = "207ac631-7737-4538-abb3-b252ba7732ae" },
+  { n = 2, title = "Coverage", mbid = "2f16f4b6-e75a-4619-b4fe-6f586e8421bb" },
+]
+
+[[release]]
+mbid = "777aecbd-a9d4-3751-babf-fafd590e16f8"
+title = "Both Sides"
+type = "album"
+date = "1993-11-08"
+spotify = "6ZqIHdXihVs8ZTaENaN7nZ"
+tracks = [
+  { n = 1, title = "Both Sides of the Story", mbid = "b021ee1c-8c5d-4a6d-84ea-acb9a5615095" },
+  { n = 2, title = "Can’t Turn Back the Years", mbid = "a575c41d-a262-45d5-902d-619f9546685f" },
+  { n = 3, title = "Everyday", mbid = "2b47ef0c-bf70-4f48-9f92-12924ae8973c" },
+  { n = 4, title = "I’ve Forgotten Everything", mbid = "964ca540-1a51-420c-9cf2-1e4d197786bc" },
+  { n = 5, title = "We’re Sons of Our Fathers", mbid = "9df837f7-be95-4fff-9946-1b2f2def4251" },
+  { n = 6, title = "Can’t Find My Way", mbid = "7b650751-55a4-489f-94be-85f8feafc3de" },
+  { n = 7, title = "Survivors", mbid = "133ef50f-d6ee-4e7b-bd4b-f3e68e837a5a" },
+  { n = 8, title = "We Fly So Close", mbid = "4965ce30-5883-4241-abfc-c3818ac698f4" },
+  { n = 9, title = "There’s a Place for Us", mbid = "dac4d4b2-9fd3-42f6-9bf6-e778c22c6fdb" },
+  { n = 10, title = "We Wait and We Wonder", mbid = "14035235-5742-403c-9b82-d7e8b2e7863b" },
+  { n = 11, title = "Please Come Out Tonight", mbid = "c80ad2a5-6232-45a0-b9de-b8cd274f1fa1" },
+]
+
+[[release]]
+mbid = "737e2a75-70b2-30e4-a807-5a666753f828"
+title = "We Wait and We Wonder"
+type = "single"
+date = "1994"
+tracks = [
+  { n = 1, title = "We Wait and We Wonder (edit)", mbid = "d1e5cc6f-03ee-46ec-a018-4dd8ff6d924f" },
+  { n = 2, title = "Take Me With You", mbid = "216a3813-ffe3-4a5b-ae00-c4f6a9245bd0" },
+  { n = 3, title = "Stevies Blues (“There’s a Place for Us” instrumental)", mbid = "2f77a5f0-d9a6-46c9-b59b-f7251316ef76" },
+]
+
+[[release]]
+mbid = "8630764c-8ac1-3942-a73e-a6c8b2ea1817"
+title = "It’s in Your Eyes"
+type = "single"
+date = "1996"
+tracks = [
+  { n = 1, title = "It’s in Your Eyes", mbid = "d1ac9192-146c-4b23-83b4-102be5709de4" },
+  { n = 2, title = "Always (Big Band)", mbid = "5a351d7c-d5e1-409f-b67b-5f7f6a89ff0c" },
+  { n = 3, title = "I Don’t Want to Go", mbid = "746826f2-8036-46ee-be4a-ae77db4b17bb" },
+]
+
+[[release]]
+mbid = "e5a37308-54a7-30f2-92dc-a045aaed090b"
+title = "Dance Into the Light"
+type = "single"
+date = "1996-09-13"
+tracks = [
+  { n = 1, title = "Dance Into the Light", mbid = "33781ef6-51be-45f6-b0c7-dda851150278" },
+  { n = 2, title = "Take Me Down", mbid = "226bb020-7211-48b3-8c76-9bb9a142642a" },
+  { n = 3, title = "It’s Over (home demo)", mbid = "d292f5de-99a8-4bb8-bf5f-3c46c1837ab5" },
+]
+
+[[release]]
+mbid = "364ced42-7450-3b3c-9c74-86835df39290"
+title = "Dance Into the Light"
+type = "album"
+date = "1996-10-08"
+spotify = "3zF6LLIEyniyaJnmk3SA8x"
+tracks = [
+  { n = 1, title = "Dance Into the Light", mbid = "33781ef6-51be-45f6-b0c7-dda851150278" },
+  { n = 2, title = "That's What You Said", mbid = "02195170-31fd-4740-ad0c-dd7d4f200f14" },
+  { n = 3, title = "Lorenzo", mbid = "e6b3ded3-83a5-4c6f-bdcc-2061528d0904" },
+  { n = 4, title = "Just Another Story", mbid = "b75d2fda-9407-4bc4-b86d-603b8bc68aa2" },
+  { n = 5, title = "Love Police", mbid = "7dc90708-0d6a-4b94-99b0-ddacec738ec4" },
+  { n = 6, title = "Wear My Hat", mbid = "5201789c-ae72-4f66-b070-4285796902cc" },
+  { n = 7, title = "It's in Your Eyes", mbid = "d1ac9192-146c-4b23-83b4-102be5709de4" },
+  { n = 8, title = "Oughta Know by Now", mbid = "c314b3d4-5fd5-4a9b-840d-54a83fc188eb" },
+  { n = 9, title = "Take Me Down", mbid = "226bb020-7211-48b3-8c76-9bb9a142642a" },
+  { n = 10, title = "The Same Moon", mbid = "1ddb9ab8-2770-43ff-935d-5476767920b9" },
+  { n = 11, title = "River So Wide", mbid = "3e81759c-793c-46dd-9450-8a79b00ecf5f" },
+  { n = 12, title = "No Matter Who", mbid = "e5a81e0e-5c3a-406a-b24b-b450b823dc6a" },
+  { n = 13, title = "The Times They Are A-Changin'", mbid = "cbf944c5-1ad8-4249-8aec-33e51778ebea" },
+]
+
+[[release]]
+mbid = "ed592959-f57f-4c89-a4df-91bd559ce9a1"
+title = "No Matter Who"
+type = "single"
+date = "1997-01-31"
+tracks = [
+  { n = 1, title = "No Matter Who", mbid = "e5a81e0e-5c3a-406a-b24b-b450b823dc6a" },
+  { n = 2, title = "In the Air Tonight (MTV Europe Unplugged)", mbid = "df9d9cdb-2384-48bb-814f-5080ed4b4d3a" },
+  { n = 3, title = "Both Sides of the Story (MTV Europe Unplugged)", mbid = "763f9361-8af3-4233-a9c1-edfd5220ad14" },
+]
+
+[[release]]
+mbid = "8cd96d02-b434-46ec-9311-53a816b2169b"
+title = "Wear My Hat"
+type = "single"
+date = "1997-05-27"
+tracks = [
+  { n = 1, title = "Wear My Hat", mbid = "5201789c-ae72-4f66-b070-4285796902cc" },
+  { n = 2, title = "Wear My Hat (Edited Hat dance mix)", mbid = "b36705b7-6111-466b-9109-41c31d89d215" },
+  { n = 3, title = "Wear My Hat (Hat dance mix)", mbid = "d87a0ba8-29d2-49f9-a820-0f016ff8ed82" },
+  { n = 4, title = "Wear My Hat (Wear My dub)", mbid = "b6b79396-90a8-4f22-abf6-0c2245386a6c" },
+]
+
+[[release]]
+mbid = "fbfa23b5-0f36-4ec7-b6b0-9170e699673d"
+title = "The Same Moon"
+type = "single"
+date = "1997-10-27"
+tracks = [
+  { n = 1, title = "The Same Moon", mbid = "1ddb9ab8-2770-43ff-935d-5476767920b9" },
+  { n = 2, title = "Always (live at Montreux Jazz Festival)", mbid = "574b2396-9a81-4533-8219-984a527f8387" },
+  { n = 3, title = "I Don’t Want to Go", mbid = "746826f2-8036-46ee-be4a-ae77db4b17bb" },
+]
+
+[[release]]
+mbid = "7a61ddb4-768e-3a29-a8e1-14d0e33c85e1"
+title = "True Colors"
+type = "single"
+date = "1998-09-21"
+tracks = [
+  { n = 1, title = "True Colors", mbid = "a0c42d2a-7d1d-4ee0-88c7-fceaf939eeca" },
+  { n = 2, title = "Don’t Lose My Number", mbid = "89e7ffa8-932d-4dce-8067-d17af2f170f5" },
+  { n = 3, title = "Take Me Home", mbid = "e1b5e3d1-e03c-4255-b05e-237f69872f28" },
+]
+
+[[release]]
+mbid = "d71daffc-8da2-312d-9148-d734b580a9a7"
+title = "Son of Man"
+type = "ep"
+date = "1999"
+tracks = [
+  { n = 1, title = "Son of Man (single version)", mbid = "102dc598-3575-40a4-97c5-a67d01cdf321" },
+  { n = 2, title = "Dir gehört mein Herz (You’ll Be in My Heart)", mbid = "9e052342-a287-47f9-810b-81a4c1d92fa5" },
+  { n = 3, title = "En mi corazón estarás (You’ll Be in My Heart)", mbid = "0f5033c8-e5b3-476c-a732-486de93eeb07" },
+  { n = 4, title = "Sei dentro me (You’ll Be in My Heart)", mbid = "edfeee92-4ee7-47e8-8c1b-d66c6cb61a99" },
+]
+
+[[release]]
+mbid = "4e34b2d5-3187-4a9d-910d-3142750b813b"
+title = "Tarzan"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "Kaksi maailmaa", mbid = "1ab80c8b-394e-4993-80ee-38d2329e8173" },
+  { n = 2, title = "Sä oot sielussain", mbid = "eb9f0ff2-5496-46c4-8703-ad4b6b3af111" },
+  { n = 3, title = "Aikamies", mbid = "4f61cb33-b1e5-4763-8f66-50908e17ae5e" },
+  { n = 4, title = "Leirin hajoitus", mbid = "1dbec2de-06b9-4050-b3ec-244c497da9b0" },
+  { n = 5, title = "Sano pois", mbid = "86707de3-e841-4280-a423-7032faf71902" },
+  { n = 6, title = "Kaksi maailmaa (reprise)", mbid = "40b9f0d3-fe45-4d90-88ca-722ceeef7fc5" },
+  { n = 7, title = "You'll Be in My Heart", mbid = "ffd7bf84-e67b-47e5-b143-c49404fd2cac" },
+  { n = 8, title = "Trashin' the Camp", mbid = "79b64f15-7de1-4a6e-a66c-edc50671ac90" },
+  { n = 9, title = "Strangers Like Me", mbid = "27dac015-870e-4c38-83ca-83e7522909c0" },
+  { n = 10, title = "Son of Man", mbid = "102dc598-3575-40a4-97c5-a67d01cdf321" },
+  { n = 11, title = "Two Worlds", mbid = "2a00758d-b3eb-4bfa-97a5-1f40f0061705" },
+  { n = 12, title = "Ihana paikka", mbid = "ae61a5e2-e800-440f-909c-b1538f5bf3dc" },
+  { n = 13, title = "Liikkuu kuin apina, näyttää mieheltä", mbid = "03b5fd4e-1af8-49f6-ad83-9bef13ea88e4" },
+  { n = 14, title = "Gorillat", mbid = "7fdc5c6c-d6cc-4a75-8c48-da060a5c2d1f" },
+  { n = 15, title = "Yksi perhe", mbid = "e59b85e7-25e4-4663-bd2e-a5b6ac395b8a" },
+  { n = 16, title = "Kaksi maailmaa (Finale)", mbid = "415c96a1-2c91-4f0b-a113-49d908661bcf" },
+]
+
+[[release]]
+mbid = "7fb3d47f-8316-4186-9dd8-1f9a786a89ce"
+title = "Tarzan"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "Zwei Welten", mbid = "f17cc814-d27b-486e-a27b-97cbc644bd03" },
+  { n = 2, title = "Dir gehört mein Herz", mbid = "8bd59d31-050d-46f8-ae5e-218a66d00f4f" },
+  { n = 3, title = "So ein Mann", mbid = "b0cde2c3-6ff2-406d-840a-2f1ccf05d2c1" },
+  { n = 4, title = "Krach im Lager", mbid = "1fac3ffa-c29b-4384-8b8e-92eeabab6638" },
+  { n = 5, title = "Fremde wie ich", mbid = "a620ef94-8429-4ce0-96a9-3cc95e2d3204" },
+  { n = 6, title = "Zwei Welten (reprise)", mbid = "4132d75b-8477-4fe2-9a11-287afbb862fa" },
+  { n = 7, title = "You'll Be in My Heart", mbid = "ffd7bf84-e67b-47e5-b143-c49404fd2cac" },
+  { n = 8, title = "Trashin' the Camp", mbid = "79b64f15-7de1-4a6e-a66c-edc50671ac90" },
+  { n = 9, title = "Strangers Like Me", mbid = "27dac015-870e-4c38-83ca-83e7522909c0" },
+  { n = 10, title = "Son of Man", mbid = "102dc598-3575-40a4-97c5-a67d01cdf321" },
+  { n = 11, title = "Two Worlds", mbid = "2a00758d-b3eb-4bfa-97a5-1f40f0061705" },
+  { n = 12, title = "Ein wundersamer Ort", mbid = "c5a56fdf-4355-4012-9788-a04a9ae0f112" },
+  { n = 13, title = "Ein Mensch, der sich wie ein Affe bewegt", mbid = "57ebfab3-96a7-493d-abf0-7a63b8c21dbc" },
+  { n = 14, title = "Die Gorillas", mbid = "7fdc5c6c-d6cc-4a75-8c48-da060a5c2d1f" },
+  { n = 15, title = "Eine Familie", mbid = "4275c801-9254-45da-9482-a1d79e3ec90b" },
+  { n = 16, title = "Zwei Welten (Finale)", mbid = "0777ac80-b906-41eb-979e-4b8522b173fe" },
+]
+
+[[release]]
+mbid = "6917e142-4513-47aa-936f-0f0a9ebf8a17"
+title = "Tarzan: Az eredeti film zenéje magyarul"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "Kát vágy", mbid = "9470f252-d369-4b9d-b65b-7b6a8c0a9c05" },
+  { n = 2, title = "Szívem vigyáz rád", mbid = "0ff84770-bd53-4ee2-8abf-887a3c0c2b47" },
+  { n = 3, title = "Gyermekember", mbid = "cf52aed3-a689-4fcd-b042-ee0c66217803" },
+  { n = 4, title = "Tábori muri", mbid = "0aca6fd7-98fa-4e27-b1d9-4997d7399bc2" },
+  { n = 5, title = "Idegen érzés", mbid = "13f2735e-0ff7-4c1e-8c0c-e831f507cbc4" },
+  { n = 6, title = "Két vágy (reprise)", mbid = "c102cab1-0968-420d-9f47-0ad1ec178460" },
+  { n = 7, title = "You’ll Be in My Heart (single version)", mbid = "e942f888-1a0c-4922-9dd6-3f71d451bac3" },
+  { n = 8, title = "Trashin’ the Camp (Phil and ’N Sync version)", mbid = "59c03558-083f-48cc-9158-0d9aa7e6b4d8" },
+  { n = 9, title = "Strangers Like Me (Top 40 mix)", mbid = "9eeb7882-30a4-4f7a-9c80-0fff88a57d1a" },
+  { n = 10, title = "Son of Man (single version)", mbid = "a26ec2cc-6af0-4fc2-a18a-9b661171cd1b" },
+  { n = 11, title = "Two Worlds (Phil version)", mbid = "f2573f83-2320-4ef9-b978-f4a63206da4e" },
+  { n = 12, title = "Mesés táj", mbid = "f1757cba-6486-4292-9cf4-73c532846874" },
+  { n = 13, title = "Félig majom, félig ember", mbid = "5188ef98-202b-4a92-9a77-f55b5453e270" },
+  { n = 14, title = "A gorillák", mbid = "0c87a272-5ccd-4d2d-b402-2f9dcf0c40f6" },
+  { n = 15, title = "Egy család", mbid = "49c95416-bef8-4f58-af39-7c25a246e1bd" },
+  { n = 16, title = "Két vágy (finálé)", mbid = "a96700ee-9c7c-4d08-8794-84910c103ffe" },
+]
+
+[[release]]
+mbid = "42f99152-862c-4370-af7e-f71a0fa1b72f"
+title = "Tarzán"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "Dos mundos", mbid = "5816a135-2df5-44db-95ea-8fe49b835974" },
+  { n = 2, title = "En mi corazón vivirás", mbid = "66096696-f517-441a-ba99-736d9bd16e79" },
+  { n = 3, title = "Hijo de hombre", mbid = "b48945b1-a11c-4361-8973-614faf35827d" },
+  { n = 4, title = "Desbaratando el campamento", mbid = "3f4cc035-fd86-4c06-a603-8f3d0713132e" },
+  { n = 5, title = "Lo extraño que soy", mbid = "c53c8860-0dd0-4d80-ad5c-781ae815d4cc" },
+  { n = 6, title = "Dos mundos (repetición)", mbid = "251fb481-8720-453d-82c8-5a0b4e66b701" },
+  { n = 7, title = "Desbaratando el campamento (versión de Phil y N-Sync)", mbid = "f163bcb5-c54a-426e-b3ba-f2247338bc20" },
+  { n = 8, title = "En mi corazón viviras (versión de Phil)", mbid = "11c00001-5f63-440e-953a-181984913392" },
+  { n = 9, title = "Dos mundos (versión de Phil)", mbid = "de49509b-7c8d-4b0b-bfaa-98f467a4b66b" },
+  { n = 10, title = "Un lugar maravilloso (partitura)", mbid = "50085639-3914-4bd5-bebd-bc2e4a31644e" },
+  { n = 11, title = "Se mueve como un simio, se mueve como un humano (partitura)", mbid = "53c4fcc4-e74c-4126-85cc-db7d4256f383" },
+  { n = 12, title = "Los gorilas (partitura)", mbid = "6d35a0bd-9e2a-4348-977d-b8c739086c23" },
+  { n = 13, title = "Una sola familia (partitura)", mbid = "534e037c-be62-441e-afc4-68f77e799b60" },
+  { n = 14, title = "Dos mundos (final)", mbid = "a5134647-02ea-48aa-ba7a-ffd2e0f86ea0" },
+]
+
+[[release]]
+mbid = "6d2ba1ab-fc0c-341b-99d0-c33eba4a08e9"
+title = "Tarzan: An Original Walt Disney Records Soundtrack"
+type = "album"
+date = "1999-05-18"
+tracks = [
+  { n = 1, title = "Two Worlds", mbid = "603faa37-6132-452b-a45d-da0ac98e6d5b" },
+  { n = 2, title = "You'll Be in My Heart", mbid = "88540b12-1970-49bd-b417-2c4831992833" },
+  { n = 3, title = "Son of Man", mbid = "102dc598-3575-40a4-97c5-a67d01cdf321" },
+  { n = 4, title = "Trashin' the Camp", mbid = "443ffff9-ba2b-49f4-9c78-f07a773255c2" },
+  { n = 5, title = "Strangers Like Me", mbid = "77193bbb-95b2-4e5d-a957-ad6934f446e6" },
+  { n = 6, title = "Two Worlds (reprise)", mbid = "fef8a457-4082-4268-a054-fd2b3db77d11" },
+  { n = 7, title = "Trashin' the Camp", mbid = "79b64f15-7de1-4a6e-a66c-edc50671ac90" },
+  { n = 8, title = "You'll Be in My Heart", mbid = "ffd7bf84-e67b-47e5-b143-c49404fd2cac" },
+  { n = 9, title = "Two Worlds", mbid = "2a00758d-b3eb-4bfa-97a5-1f40f0061705" },
+  { n = 10, title = "A Wondrous Place", mbid = "c5a56fdf-4355-4012-9788-a04a9ae0f112" },
+  { n = 11, title = "Moves Like an Ape, Looks Like a Man", mbid = "57ebfab3-96a7-493d-abf0-7a63b8c21dbc" },
+  { n = 12, title = "The Gorillas", mbid = "7fdc5c6c-d6cc-4a75-8c48-da060a5c2d1f" },
+  { n = 13, title = "One Family", mbid = "4275c801-9254-45da-9482-a1d79e3ec90b" },
+  { n = 14, title = "Two Worlds (Finale)", mbid = "ef93858c-2604-4d3c-b299-cdef7daa3056" },
+]
+
+[[release]]
+mbid = "e256e9ea-cbf4-3d9e-ba7d-19c493e7015d"
+title = "You’ll Be in My Heart"
+type = "single"
+date = "1999-06-14"
+tracks = [
+  { n = 1, title = "You’ll Be in My Heart (Phil version)", mbid = "ffd7bf84-e67b-47e5-b143-c49404fd2cac" },
+  { n = 2, title = "You’ll Be in My Heart", mbid = "88540b12-1970-49bd-b417-2c4831992833" },
+  { n = 3, title = "Trashin' the Camp", mbid = "443ffff9-ba2b-49f4-9c78-f07a773255c2" },
+]
+
+[[release]]
+mbid = "2f8221fc-a8f0-4e4f-bb19-71444623ba0f"
+title = "Two Worlds"
+type = "single"
+date = "1999-08-25"
+tracks = [
+  { n = 1, title = "Two Worlds", mbid = "314226e1-c532-4b01-bb53-9714515259bc" },
+  { n = 2, title = "Two Worlds (Spanish version)", mbid = "c32cab1e-f3c3-4048-82eb-06871c553d6b" },
+  { n = 3, title = "You’ll Be in My Heart (Spanish version)", mbid = "12032d77-a9d8-4fa0-b962-41eba8f100bf" },
+]
+
+[[release]]
+mbid = "b252735a-8cb3-326c-94ad-fc0251e47c03"
+title = "Strangers Like Me"
+type = "single"
+date = "1999-10-25"
+tracks = [
+  { n = 1, title = "Strangers Like Me (Top 40 mix)", mbid = "d0e90caa-3a0d-4786-840c-7de5695fee8a" },
+  { n = 2, title = "Strangers Like Me (A/C mix)", mbid = "33d5f259-e9a3-4480-a8ec-6dad673a913f" },
+]
+
+[[release]]
+mbid = "67b5bd0d-8856-4c4f-bd9a-b29dfd40e8f0"
+title = "Tarzan"
+type = "album"
+date = "1999-11-15"
+spotify = "0YIOflkMNdL5TM1GfkRy7z"
+tracks = [
+  { n = 1, title = "Entre deux mondes", mbid = "2d258dd4-d8a3-414c-9eb0-d0ff2ff24bff" },
+  { n = 2, title = "Toujours dans mon cœur", mbid = "a4ce26f1-f1de-4fd7-9a9e-03d3dda49c45" },
+  { n = 3, title = "Enfant de l’homme", mbid = "182824c5-006e-4aca-a904-e022ecded91a" },
+  { n = 4, title = "Jungle Jazz (instrumental)", mbid = "7def9fce-d858-4a62-a153-233575da7690" },
+  { n = 5, title = "Je veux savoir", mbid = "9ff9715b-d880-481a-ae61-9ade438afe26" },
+  { n = 6, title = "Entre deux mondes (reprise)", mbid = "545c3132-0c91-4abb-80ef-e9758a2be5bd" },
+  { n = 7, title = "You’ll Be in My Heart (edit radio)", mbid = "ffd7bf84-e67b-47e5-b143-c49404fd2cac" },
+  { n = 8, title = "Trashin’ the Camp", mbid = "79b64f15-7de1-4a6e-a66c-edc50671ac90" },
+  { n = 9, title = "Strangers Like Me (Top 40 mix)", mbid = "27dac015-870e-4c38-83ca-83e7522909c0" },
+  { n = 10, title = "Son of Man (edit radio)", mbid = "102dc598-3575-40a4-97c5-a67d01cdf321" },
+  { n = 11, title = "Two Worlds", mbid = "2a00758d-b3eb-4bfa-97a5-1f40f0061705" },
+  { n = 12, title = "Un endroit merveilleux (instrumental)", mbid = "c5a56fdf-4355-4012-9788-a04a9ae0f112" },
+  { n = 13, title = "Le singe est un homme comme les autres (instrumental)", mbid = "57ebfab3-96a7-493d-abf0-7a63b8c21dbc" },
+  { n = 14, title = "Les Gorilles (instrumental)", mbid = "7fdc5c6c-d6cc-4a75-8c48-da060a5c2d1f" },
+  { n = 15, title = "Une grande famille (instrumental)", mbid = "4275c801-9254-45da-9482-a1d79e3ec90b" },
+  { n = 16, title = "Entre deux mondes (final)", mbid = "ee85a55f-0075-42b3-86f5-c1636b66affb" },
+]
+
+[[release]]
+mbid = "d4ccf27d-65b3-43e4-bc73-e076e6fa3d89"
+title = "Can’t Stop Loving You"
+type = "single"
+date = "2001"
+tracks = [
+  { n = 1, title = "Can’t Stop Loving You", mbid = "86e97789-03be-417a-bf47-b7bc8d3111fd" },
+  { n = 2, title = "Easy Lover (Live)", mbid = "29462793-bd27-4dda-971a-81be404ee719" },
+]
+
+[[release]]
+mbid = "2a4acf19-d382-3cee-94ef-4a63bf413e0d"
+title = "In the Air Tonite"
+type = "single"
+date = "2001-07-16"
+tracks = [
+  { n = 1, title = "In the Air Tonite (Boogieman radio version)", mbid = "052ad13c-04e8-425f-9657-eb1255c8c4c6" },
+  { n = 2, title = "In the Air Tonite (Stargate remix)", mbid = "bb6bb5e0-fdef-4d71-bef8-734910aa1766" },
+  { n = 3, title = "In the Air Tonite (Mintman’s Floorfiller mix)", mbid = "4c21c07e-c936-4519-99df-60102eae6187" },
+  { n = 4, title = "In the Air Tonite (Boogieman’s album version)", mbid = "c0faa60d-a41b-4b40-8942-00f31ac07d2f" },
+  { n = 5, title = "In the Air Tonite (True Busyness remix)", mbid = "bf4af1f2-3536-4275-b39a-ff27b510c5a5" },
+]
+
+[[release]]
+mbid = "98e4369b-a492-4378-9392-337bf781cf40"
+title = "Tarzan"
+type = "album"
+date = "2002-04-23"
+tracks = [
+  { n = 1, title = "Se vuoi", mbid = "93334d31-4316-4eb3-a2f8-0f47ea7e73d6" },
+  { n = 2, title = "Sei dentro me", mbid = "edfeee92-4ee7-47e8-8c1b-d66c6cb61a99" },
+  { n = 3, title = "In tuo figlio", mbid = "2a29f12e-7f81-449a-8753-32ddd4ea0a84" },
+  { n = 4, title = "Trashin’ the Camp", mbid = "709b2f12-667b-4f5b-8805-30d09a0f2774" },
+  { n = 5, title = "Al di fuori di me", mbid = "a44b7579-4c7f-441b-a4fa-a68d49bc180a" },
+  { n = 6, title = "Se vuoi (reprise)", mbid = "4e32f2bc-3814-45da-9a23-1b9177739b02" },
+  { n = 7, title = "You'll Be in My Heart (single version)", mbid = "ffd7bf84-e67b-47e5-b143-c49404fd2cac" },
+  { n = 8, title = "Trashin’ the Camp", mbid = "79b64f15-7de1-4a6e-a66c-edc50671ac90" },
+  { n = 9, title = "Strangers Like Me (Top 40 mix)", mbid = "27dac015-870e-4c38-83ca-83e7522909c0" },
+  { n = 10, title = "Son of Man (single version)", mbid = "102dc598-3575-40a4-97c5-a67d01cdf321" },
+  { n = 11, title = "Two Worlds", mbid = "2a00758d-b3eb-4bfa-97a5-1f40f0061705" },
+  { n = 12, title = "Un luogo meraviglioso (score)", mbid = "c5a56fdf-4355-4012-9788-a04a9ae0f112" },
+  { n = 13, title = "Si muove come una scimmia, sembra un uomo (score)", mbid = "57ebfab3-96a7-493d-abf0-7a63b8c21dbc" },
+  { n = 14, title = "I gorilla (score)", mbid = "7fdc5c6c-d6cc-4a75-8c48-da060a5c2d1f" },
+  { n = 15, title = "Una famiglia (score)", mbid = "4275c801-9254-45da-9482-a1d79e3ec90b" },
+  { n = 16, title = "Se vuoi (finale)", mbid = "b058d49b-79e3-4b3f-93a9-88a72bbd72fb" },
+]
+
+[[release]]
+mbid = "b0a928dc-45c3-3735-ad13-82f5c7cd3b04"
+title = "Testify"
+type = "album"
+date = "2002-11-12"
+spotify = "0sDYM6Ku313PAJUur7LrgC"
+tracks = [
+  { n = 1, title = "Wake Up Call", mbid = "bcdcce38-f072-4576-ac93-8934ce007784" },
+  { n = 2, title = "Come With Me", mbid = "600c42ce-39fd-48a1-ac20-7f301443b5f9" },
+  { n = 3, title = "Testify", mbid = "5c85f581-8859-4453-9140-f17b1ed5da85" },
+  { n = 4, title = "Don’t Get Me Started", mbid = "785f25e8-1d9d-4e53-b0aa-4aa173fb8470" },
+  { n = 5, title = "Swing Low", mbid = "80fdde58-4d1b-4c36-a814-50e2f1ee71e0" },
+  { n = 6, title = "It’s Not Too Late", mbid = "80dae7e4-3573-4303-b858-b46ba5c72de6" },
+  { n = 7, title = "This Love This Heart", mbid = "b4a12656-5683-481b-8b9e-22213f148f1b" },
+  { n = 8, title = "Driving Me Crazy", mbid = "4e80d0a3-d87c-440f-8ddc-b7e6c42c5c1a" },
+  { n = 9, title = "The Least You Can Do", mbid = "b6acc570-bc3a-4711-b65b-f7d9e860b003" },
+  { n = 10, title = "Can’t Stop Loving You", mbid = "ff65a288-1b16-4270-a2a0-ec304febe804" },
+  { n = 11, title = "Thru My Eyes", mbid = "a557b325-1501-403c-ba1e-f900172297ad" },
+  { n = 12, title = "You Touch My Heart", mbid = "88ecb723-2329-4b24-a389-c048f5ec7c4f" },
+]
+
+[[release]]
+mbid = "7bac4c28-014d-353a-b4e1-291c9aeedb39"
+title = "Wake Up Call"
+type = "single"
+date = "2003"
+tracks = [
+  { n = 1, title = "Wake Up Call", mbid = "bcdcce38-f072-4576-ac93-8934ce007784" },
+  { n = 2, title = "Tears of a Clown", mbid = "3665a81a-bc75-4e73-b741-2a1169bd88ea" },
+  { n = 3, title = "Hey, Now Sunshine", mbid = "8d242edb-5999-4a66-935d-14f458689a1c" },
+]
+
+[[release]]
+mbid = "49fb374c-4f1e-4552-9f9a-74df0b488ac0"
+title = "The Least You Can Do"
+type = "single"
+date = "2003-03-17"
+tracks = [
+  { n = 1, title = "The Least You Can Do", mbid = "b6acc570-bc3a-4711-b65b-f7d9e860b003" },
+  { n = 2, title = "Hey, Now Sunshine", mbid = "8d242edb-5999-4a66-935d-14f458689a1c" },
+]
+
+[[release]]
+mbid = "2b4b9bbe-46b8-411e-8963-0878b86d7f33"
+title = "Home"
+type = "single"
+date = "2003-05-12"
+tracks = [
+  { n = 1, title = "Home (radio version)", mbid = "c3575a95-66db-4c7e-85cc-7233595cd415" },
+  { n = 2, title = "Tha Crossroads (radio version)", mbid = "fb07d895-3a32-4731-b6b0-16f7b6262801" },
+  { n = 3, title = "1st of the Month (radio version)", mbid = "38bee911-2803-48da-bf90-d1275e16a3a3" },
+]
+
+[[release]]
+mbid = "8d0e0b9a-93f9-4f08-a696-f7a2fd3c0ce2"
+title = "Look Through My Eyes"
+type = "single"
+date = "2003-10-13"
+tracks = [
+  { n = 1, title = "Look Through My Eyes", mbid = "364bad80-f8c1-4835-8c13-677258581458" },
+  { n = 2, title = "Look Through My Eyes (instrumental)", mbid = "5048bfa6-8ad6-4a5c-8ef3-40a6d7e0b266" },
+  { n = 3, title = "Transformation", mbid = "6d4c62eb-9cf3-4152-a12c-a8ddcf0d63f6" },
+]
+
+[[release]]
+mbid = "534fbd78-6df9-420f-9d73-15f356454617"
+title = "Björnbröder"
+type = "album"
+date = "2003-10-21"
+spotify = "4W5Kug4QIkBlg1gmDXDLOr"
+tracks = [
+  { n = 1, title = "No Way Out (Theme from Brother Bear)", mbid = "59653c88-8332-4095-882a-e1fcb995822b" },
+  { n = 2, title = "Krafter", mbid = "1607e38f-4957-47d8-a471-966c33cce6c0" },
+  { n = 3, title = "Transformation", mbid = "932bf0fa-7771-4c73-a9b4-bb1c0e716def" },
+  { n = 4, title = "Är på väg", mbid = "69c606b5-b17d-4a38-98b7-4d24a77d2dd8" },
+  { n = 5, title = "Welcome", mbid = "76009a20-93ce-461d-89ed-5d934562c94a" },
+  { n = 6, title = "Finns ingen utväg", mbid = "2cf61c11-58ef-452a-8f3b-b9f9216664b7" },
+  { n = 7, title = "Look Through My Eyes", mbid = "81d11fec-48c7-4414-8303-86e762092f38" },
+  { n = 8, title = "Transformation (Phil version)", mbid = "69ea0e8f-4670-48cb-8aeb-a8d5c1b5babe" },
+  { n = 9, title = "On My Way", mbid = "a7804999-7adb-4064-8203-915ce36b03e4" },
+  { n = 10, title = "Var med", mbid = "8f6ac5a6-f796-4160-9e5f-7efa5766e8e1" },
+  { n = 11, title = "Tre bröder", mbid = "3481f0e7-edc1-4c4a-ba99-deb7f950e6b9" },
+  { n = 12, title = "Vaknar som björn", mbid = "cb9a182f-a64e-4f10-bd7d-b5e8f6c3132a" },
+  { n = 13, title = "Vildmark, farlig och vacker", mbid = "328c57b0-72c6-4e91-adbf-c0ce23f373d4" },
+]
+
+[[release]]
+mbid = "a48450c8-ba6d-308d-a94b-cf4e9ee83cef"
+title = "Brother Bear: An Original Disney Records Soundtrack"
+type = "album"
+date = "2003-10-21"
+spotify = "0aJ2SqX6w8pJsaFaTiBUgJ"
+tracks = [
+  { n = 1, title = "No Way Out (Theme from Brother Bear)", mbid = "59653c88-8332-4095-882a-e1fcb995822b" },
+  { n = 2, title = "Almægtige Ånder", mbid = "d526647d-da78-41f6-bf4c-12309dd09d5c" },
+  { n = 3, title = "Transformation", mbid = "527b2423-125c-4e0d-b448-8117b4ee6fb2" },
+  { n = 4, title = "Jeg Er på Vej", mbid = "37400afb-87f4-4b4a-b5d1-46958a92d46a" },
+  { n = 5, title = "Welcome", mbid = "76009a20-93ce-461d-89ed-5d934562c94a" },
+  { n = 6, title = "Ingen Vej (Tema fra Bjørne Brødre)", mbid = "3ae1435f-4e1c-476a-aa12-b777b714800d" },
+  { n = 7, title = "Look Through My Eyes", mbid = "b4ec3134-e53d-46be-b87c-59acc1ff6d91" },
+  { n = 8, title = "Transformation", mbid = "37009dbd-ce66-4078-a113-ac71117ceaf5" },
+  { n = 9, title = "On My Way", mbid = "8ccd29d2-04a0-413c-a5c7-e452f4c89e08" },
+  { n = 10, title = "Vel Mødt", mbid = "c02a677b-983d-4074-9149-9ac433f0bee5" },
+  { n = 11, title = "Tre Brødre", mbid = "e81859b0-6c6f-4b82-b9dc-afe64719f6f5" },
+  { n = 12, title = "Vågner Som En Bjørn", mbid = "5da7c196-774a-42bb-8694-6604ec9fa5a0" },
+  { n = 13, title = "Naturens Fare og Skønhed", mbid = "55caaa2c-6a49-472e-af8b-8f333a651b7f" },
+]
+
+[[release]]
+mbid = "110a4e86-10a4-49c7-8bec-b9c88f396fd2"
+title = "On My Way"
+type = "single"
+date = "2004"
+tracks = [
+  { n = 1, title = "On My Way", mbid = "7a5174bd-987d-4f9d-9e5a-da58a101fa67" },
+  { n = 2, title = "On My Way (instrumental)", mbid = "48a5282c-026d-4465-986c-14f220059b60" },
+  { n = 3, title = "Funeral", mbid = "25771372-9531-4094-8e71-baadef9869c1" },
+]
+
+[[release]]
+mbid = "6fda3459-5bf8-4c6a-b795-4a87a44d10b0"
+title = "Bärenbrüder"
+type = "album"
+date = "2004-03-22"
+tracks = [
+  { n = 1, title = "No Way Out", mbid = "59653c88-8332-4095-882a-e1fcb995822b" },
+  { n = 2, title = "Götter der Ewigkeit (Great Spirits)", mbid = "94986192-0e18-441d-8bcf-510926d39d10" },
+  { n = 3, title = "Transformation", mbid = "527b2423-125c-4e0d-b448-8117b4ee6fb2" },
+  { n = 4, title = "Ich bin unterwegs (On My Way)", mbid = "bd6c0c04-5cc7-4574-a270-341378d1bf05" },
+  { n = 5, title = "Welcome", mbid = "76009a20-93ce-461d-89ed-5d934562c94a" },
+  { n = 6, title = "Kein Weg zurück (No Way Out)", mbid = "6884d952-73c8-4e4f-86b2-750a33de97a8" },
+  { n = 7, title = "Look Through My Eyes", mbid = "b4ec3134-e53d-46be-b87c-59acc1ff6d91" },
+  { n = 8, title = "Transformation", mbid = "37009dbd-ce66-4078-a113-ac71117ceaf5" },
+  { n = 9, title = "On My Way", mbid = "8ccd29d2-04a0-413c-a5c7-e452f4c89e08" },
+  { n = 10, title = "Willkommen (Welcome)", mbid = "22f2ad5e-eb6c-4d43-abd1-847ad2d940b8" },
+  { n = 11, title = "Die drei Brüder (Three Brothers)", mbid = "e81859b0-6c6f-4b82-b9dc-afe64719f6f5" },
+  { n = 12, title = "Erwachen als Bär (Awakes as a Bear)", mbid = "5da7c196-774a-42bb-8694-6604ec9fa5a0" },
+  { n = 13, title = "Eine Wildnis voller Schönheit und Gefahr (Wilderness of Danger and Beauty)", mbid = "55caaa2c-6a49-472e-af8b-8f333a651b7f" },
+]
+
+[[release]]
+mbid = "194c2ad3-69bb-468b-a494-cc416738753d"
+title = "True Colours"
+type = "single"
+date = "2004-11-01"
+tracks = [
+  { n = 1, title = "True Colours (rehearsal) (edit)", mbid = "60996a54-979b-4d9c-b984-54da8c9c8f7d" },
+  { n = 2, title = "Can’t Turn Back the Years", mbid = "a575c41d-a262-45d5-902d-619f9546685f" },
+]
+
+[[release]]
+mbid = "2c29f785-6f20-3384-9280-a4d880fb4c9e"
+title = "Tarzan: The Broadway Musical"
+type = "album"
+date = "2006"
+tracks = [
+  { n = 1, title = "Two Worlds", mbid = "89898117-4aff-4f43-af88-303da6a79352" },
+  { n = 2, title = "You’ll Be in My Heart", mbid = "33a3c12c-786a-42e2-9ab5-7e59ae20f8f3" },
+  { n = 3, title = "Who Better Than Me", mbid = "3228cfcb-0ab9-4843-9da1-6b1407ba7750" },
+  { n = 4, title = "No Other Way", mbid = "be6c4e31-5367-4401-9050-c3dc3c203004" },
+  { n = 5, title = "I Need to Know", mbid = "147a27df-5ca9-4eb9-975d-efbbeb324b6b" },
+  { n = 6, title = "Son of Man", mbid = "102dc598-3575-40a4-97c5-a67d01cdf321" },
+  { n = 7, title = "Sure as Sun Turns to Moon", mbid = "073229e4-5349-4fe2-a483-4aa907d979e6" },
+  { n = 8, title = "Waiting for This Moment", mbid = "1bffceb1-116b-459b-a8ab-5fac7de403d7" },
+  { n = 9, title = "Different", mbid = "b72de841-c49f-4059-b192-9e4faa02feca" },
+  { n = 10, title = "Trashin’ the Camp", mbid = "857cb081-355a-44a3-8010-de02c5388836" },
+  { n = 11, title = "Like No Man I’ve Ever Seen", mbid = "03fc35ce-7443-4e0c-b00a-0eef04d74b91" },
+  { n = 12, title = "Strangers Like Me", mbid = "a9ec54cb-6287-468e-a9df-ace044a537e2" },
+  { n = 13, title = "For the First Time", mbid = "c4122602-7568-4e6d-bed0-94533177829f" },
+  { n = 14, title = "Who Better Than Me? (reprise)", mbid = "370ae8d4-1203-41b5-87ef-e8003e4ddbe5" },
+  { n = 15, title = "Everything That I Am", mbid = "7ade4880-9e43-491f-8934-45dd020bb3a2" },
+  { n = 16, title = "You’ll Be in My Heart (reprise)", mbid = "878940f8-22c9-4079-bddb-9c24461a655d" },
+  { n = 17, title = "Sure as Sun Turns to Moon (reprise)", mbid = "182ee267-1e3b-41c4-b53c-21e443f49f11" },
+  { n = 18, title = "Two Worlds (finale)", mbid = "8dca0e5a-90c0-4c48-a1eb-ab2b7da6bf24" },
+  { n = 19, title = "Everything That I Am", mbid = "663b054a-bff2-4aaf-b86e-ef2291c19182" },
+]
+
+[[release]]
+mbid = "d2950120-9809-3eb8-a34d-dfe2b7d7d9e1"
+title = "Tarzan"
+type = "album"
+date = "2007-04-18"
+tracks = [
+  { n = 1, title = "Twee werelden", mbid = "110de16d-9de2-49eb-95d5-54dcd7281283" },
+  { n = 2, title = "Jij woont in mijn hart", mbid = "251dcdf8-731c-47da-b1d3-157a2ca3be80" },
+  { n = 3, title = "Bij mij moet je zijn", mbid = "f33ee65f-5612-4e7a-94cb-d3507bf8239d" },
+  { n = 4, title = "Het moet, het moet", mbid = "b035d441-ed18-4226-80f1-ef57fc23db00" },
+  { n = 5, title = "Maar waar", mbid = "69b73f06-3920-42f4-80ec-4677261c64ff" },
+  { n = 6, title = "Mensenkind", mbid = "a3c7b3d9-bb09-41d0-a62a-24c0321183fd" },
+  { n = 7, title = "Als de maan bij de sterren", mbid = "cd886480-58ee-45df-9fb3-43b554c22b2e" },
+  { n = 8, title = "Van zo ver", mbid = "24f5a8f8-7536-4328-9587-d7b9144bcd20" },
+  { n = 9, title = "Maar wat is het dan", mbid = "246e6e15-e439-4f69-bc74-0a0ffe04d311" },
+  { n = 10, title = "Gestamp in het kamp", mbid = "d00491bb-14f6-4173-809b-2285b745c0ec" },
+  { n = 11, title = "Zou dit het zijn?", mbid = "597a0754-a16f-4f0a-a10b-36b91cc2ebc9" },
+  { n = 12, title = "Het zijn geen vreemden", mbid = "3b5fdfee-2e69-49cc-80b3-66aa26c71cc0" },
+  { n = 13, title = "Voor het eerst", mbid = "01974a61-efc0-49e6-a92c-b9b6bae7dbb3" },
+  { n = 14, title = "Bij mij moet je zijn", mbid = "f54977e5-235c-4271-8702-99053108ac34" },
+  { n = 15, title = "Verloren verleden", mbid = "e1c25978-34c7-4db0-9a3f-539275523af6" },
+  { n = 16, title = "Jij woont in mijn hart", mbid = "b9fce323-8893-4d92-9e6c-13d02922afb9" },
+  { n = 17, title = "Als de maan bij de sterren", mbid = "e927dc63-f03e-4cd0-9fe4-6fb53c7bed17" },
+  { n = 18, title = "Twee werelden", mbid = "991312de-5248-46ab-9e34-82c4a62053f9" },
+  { n = 19, title = "Everything That I Am", mbid = "663b054a-bff2-4aaf-b86e-ef2291c19182" },
+]
+
+[[release]]
+mbid = "f289117a-3755-49b9-8a11-35d9ae2e3fc4"
+title = "Tarzan"
+type = "album"
+date = "2008-10-24"
+tracks = [
+  { n = 1, title = "Zwei Welten", mbid = "e60e5618-167b-4b2c-af33-b99dbcf2e2b0" },
+  { n = 2, title = "Dir gehört mein Herz", mbid = "dc78e2f4-bd3a-4530-a17c-b223cbca0dda" },
+  { n = 3, title = "Du brauchst einen Freund", mbid = "c6617258-7ab5-465b-a09d-beb213f60ccd" },
+  { n = 4, title = "Gar keine Wahl", mbid = "4ab3cc32-26dd-4225-8909-8b3b703f9942" },
+  { n = 5, title = "Warum, wieso?", mbid = "a782a750-bd41-4fa7-b134-6e1145c8b4ee" },
+  { n = 6, title = "So ein Mann", mbid = "a4b50342-326b-4a8e-80fd-05820ba5027a" },
+  { n = 7, title = "Wie Sonne und Mond", mbid = "a380e5eb-dfb3-4867-81f8-528e8c894565" },
+  { n = 8, title = "Auf diesen Tag hab’ ich gewartet", mbid = "fe7af652-29ac-4714-ab38-c3be2b24881c" },
+  { n = 9, title = "Unbekannt", mbid = "9d571a1c-6184-4634-b470-1ddf5a3dc007" },
+  { n = 10, title = "Krach im Lager", mbid = "e9a21d54-b5a9-4f17-8dc4-c4fa3d1fbf14" },
+  { n = 11, title = "Wie kein Mann auf dieser Welt", mbid = "86676c66-078e-4b96-b5f6-25ace0a2093e" },
+  { n = 12, title = "Fremde wie ich", mbid = "e726f025-f4c0-4bfd-96f6-3507e995d978" },
+  { n = 13, title = "Auf einmal", mbid = "3d3d7184-20b1-41ee-993f-05d3ba037d8c" },
+  { n = 14, title = "Du brauchst einen Freund (reprise)", mbid = "e968eb1c-997f-4596-8195-a2bce72d9143" },
+  { n = 15, title = "Wer ich wirklich bin", mbid = "87b033fc-50d4-4b41-a946-ee9ee5c02138" },
+  { n = 16, title = "Dir gehört mein Herz (reprise)", mbid = "ba04451e-3f2f-4e69-8829-ee11af3fa6e0" },
+  { n = 17, title = "Wie Sonne und Mond (reprise)", mbid = "407e44fd-9566-4067-b22b-dd11ca8ae145" },
+  { n = 18, title = "Zwei Welten (finale)", mbid = "61f098b8-c771-49ca-affb-495bbe1253aa" },
+  { n = 19, title = "Dir gehört mein Herz", mbid = "f1f3ce98-4103-4283-b89f-0f67383ecbc8" },
+]
+
+[[release]]
+mbid = "230f6ed6-1d9b-40e5-8b7a-33d18524aa54"
+title = "(Love Is Like a) Heatwave"
+type = "single"
+date = "2010-08-27"
+tracks = [
+  { n = 1, title = "(Love Is Like a) Heatwave", mbid = "0f6072a6-8605-4ecf-8196-4bf299687620" },
+  { n = 2, title = "Never Dreamed You’d Leave in Summer", mbid = "c86061de-e730-41b1-8590-7f571990238c" },
+]
+
+[[release]]
+mbid = "a46a93e0-2eea-4150-9d0d-4fadfe19359b"
+title = "Going Back"
+type = "album"
+date = "2010-09-07"
+spotify = "51YI8SD0GBp3c7cavCD6Zr"
+tracks = [
+  { n = 1, title = "Girl (Why You Wanna Make Me Blue)", mbid = "3d7dc39c-18a7-4e15-a55d-1f866942a698" },
+  { n = 2, title = "(Love Is Like a) Heatwave", mbid = "0f6072a6-8605-4ecf-8196-4bf299687620" },
+  { n = 3, title = "Uptight (Everything’s Alright)", mbid = "6b4ccb93-08b6-417f-9232-4dc25306894c" },
+  { n = 4, title = "Some of Your Lovin’", mbid = "04e093ec-5c21-42b1-bc39-e8fc4797c2e6" },
+  { n = 5, title = "Ain’t Too Proud to Beg", mbid = "3a957441-25a3-423b-8e9d-370a7b89c6a2" },
+  { n = 6, title = "In My Lonely Room", mbid = "949f9a6b-2796-4aba-998d-c8e0865b9644" },
+  { n = 7, title = "Take Me in Your Arms (Rock Me for a Little While)", mbid = "a39a10bb-67ed-40f5-92ea-3ab129c6d37c" },
+  { n = 8, title = "Blame It on the Sun", mbid = "772e9b7d-9c41-4c52-ac32-52ce9c6edbd5" },
+  { n = 9, title = "Papa Was a Rolling Stone", mbid = "6452a7a2-2474-4556-98dd-9a0b130597f6" },
+  { n = 10, title = "Never Dreamed You’d Leave in Summer", mbid = "c86061de-e730-41b1-8590-7f571990238c" },
+  { n = 11, title = "Standing in the Shadows of Love", mbid = "31098169-1eab-478c-b769-e2b1dbd646eb" },
+  { n = 12, title = "You’ve Been Cheatin’", mbid = "c37ed763-6677-4904-8733-66a7ad3748bf" },
+  { n = 13, title = "Don’t Look Back", mbid = "85a4b43d-bfb1-4dab-92bf-f86b4243d025" },
+  { n = 14, title = "You Really Got a Hold on Me", mbid = "f5db8898-d3c0-48a2-a646-052d73a7d41e" },
+  { n = 15, title = "Do I Love You", mbid = "d94f1a5b-0d7c-462c-ba6d-23d191d33e24" },
+  { n = 16, title = "Jimmy Mack", mbid = "0ba587da-6501-400c-ab38-371f0c038b5d" },
+  { n = 17, title = "Something About You", mbid = "89a00a7e-eaef-40cd-b740-1883f4ce4f2a" },
+  { n = 18, title = "Love Is Here and Now You’re Gone", mbid = "c1f4f91c-688f-488e-8541-bab6c4511492" },
+  { n = 19, title = "Loving You Is Sweeter Than Ever", mbid = "ab2bc4c2-5ac3-48ac-877d-589c48b415bd" },
+  { n = 20, title = "Ain’t That Peculiar", mbid = "be25b642-d0ef-4ebf-ae57-c395c701d983" },
+  { n = 21, title = "Going to a Go-Go", mbid = "ab4a709d-a0f4-4d67-8c0e-a273d0132275" },
+  { n = 22, title = "Nowhere to Run", mbid = "f06eac8d-59d6-4e93-9d6f-718b80e7e42a" },
+  { n = 23, title = "Talkin About My Baby", mbid = "922d62ad-d55e-47b2-86a2-ff14c6b795f3" },
+  { n = 24, title = "Dancing in the Street", mbid = "23965bd2-b387-4004-a1d6-800611cf0c8a" },
+  { n = 25, title = "Going Back", mbid = "63474ee2-37fa-4211-8c1e-dec7645ef110" },
+  { n = 26, title = "You Keep Me Hangin' On", mbid = "0cd88ed7-3a39-489e-bef7-527cb44af618" },
+]
+
+[[release]]
+mbid = "6a0887d9-b5fc-4e62-b2f1-86c821e48011"
+title = "Going Back"
+type = "single"
+date = "2010-12-03"
+tracks = [
+  { n = 1, title = "Going Back", mbid = "63474ee2-37fa-4211-8c1e-dec7645ef110" },
+  { n = 2, title = "Papa Was a Rolling Stone", mbid = "6452a7a2-2474-4556-98dd-9a0b130597f6" },
+]
+
+[[release]]
+mbid = "1bece53c-d641-4396-8089-bbf58992ffd6"
+title = "No Way Out"
+type = "single"
+date = "2014"
+tracks = [
+  { n = 1, title = "No Way Out (radio edit) (German/English version)", mbid = "025c991d-a995-42ed-a0ce-f3de626c4a22" },
+  { n = 2, title = "No Way Out (Theme From Brother Bear)", mbid = "59653c88-8332-4095-882a-e1fcb995822b" },
+  { n = 3, title = "No Way Out (instrumental)", mbid = "635b56de-9799-445d-8af2-d57b683e9dd3" },
+]
+
+[[release]]
+mbid = "b26e1da1-92a1-4adc-990f-4a2d66337eb6"
+title = "Sussudio (demo)"
+type = "single"
+date = "2025-08-22"
+tracks = [
+  { n = 1, title = "Sussudio (demo)", mbid = "0e4c75f5-8408-4f5e-a9b0-981db7f123b6" },
+]
+
+[[release]]
+mbid = "ac6a9fe9-21d8-4f90-9cd6-9c73922ff654"
+title = "Tomorrow Never Knows (Outtake)"
+type = "single"
+date = "2026-08-14"
+spotify = "3m2EjQxk9IRrrrlae3MjJj"
+tracks = [
+  { n = 1, title = "Tomorrow Never Knows (Outtake)", mbid = "121ef309-a5a5-499a-8b8a-4bf1bcd95f89" },
+  { n = 2, title = "You Know What I Mean (Live at Perkins Palace, Pasadena, CA, 1982)", mbid = "dced8ca2-b104-4270-95ee-19f394336c00" },
+]

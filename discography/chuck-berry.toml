@@ -1,0 +1,916 @@
+format = 1
+artists = [
+  "592a3b6d-c42b-4567-99c9-ecf63bd66499",  # Chuck Berry
+  "9ed00709-4c9e-4cc2-95b6-1db8b638591d",  # Chuck Berry and His Combo
+]
+
+[[release]]
+mbid = "f1a6fb8e-f3d1-4f13-bf2c-240e660d4a90"
+title = "Maybellene / Wee Wee Hours"
+type = "single"
+date = "1955"
+tracks = [
+  { n = 1, title = "Maybellene", mbid = "00cc00aa-7859-43b3-9293-4766554eeb87" },
+  { n = 2, title = "Wee Wee Hours", mbid = "bb9b0ddb-2b42-4321-9c61-032c1527347e" },
+]
+
+[[release]]
+mbid = "230ac1d5-47ee-3a8e-88af-8968c071e761"
+title = "Maybellene / Wee Wee Hours"
+type = "single"
+date = "1955-07"
+tracks = [
+  { n = 1, title = "Maybellene", mbid = "962c15b1-d894-4a4c-bbf7-f3bcca9261f5" },
+  { n = 2, title = "Wee Wee Hours", mbid = "155637ea-88ae-475f-8284-0b2de2664f97" },
+]
+
+[[release]]
+mbid = "b777e557-08c7-3d96-82f3-e15acd3c575a"
+title = "Thirty Days (to Come Back Home) / Together (We Will Always Be)"
+type = "single"
+date = "1955-09"
+tracks = [
+  { n = 1, title = "Thirty Days (to Come Back Home)", mbid = "09554fdd-ebf1-4057-9382-367db5a1a05a" },
+  { n = 2, title = "Together (We Will Always Be)", mbid = "31af908e-7cbc-4d14-a2fb-cf02e66a7026" },
+]
+
+[[release]]
+mbid = "263e4832-7abc-4078-93e5-f12892911e0c"
+title = "No Money Down / The Downbound Train"
+type = "single"
+date = "1955-12"
+tracks = [
+  { n = 1, title = "No Money Down", mbid = "e71fb639-85a5-4d20-b145-c8ec84357f76" },
+  { n = 2, title = "The Downbound Train", mbid = "4806ff86-5ede-4891-811d-0638989ecec0" },
+]
+
+[[release]]
+mbid = "f2a03fc7-d24c-4ea1-94fd-0413bd9433b2"
+title = "Roll Over Beethoven / Drifting Heart"
+type = "single"
+date = "1956-05"
+tracks = [
+  { n = 1, title = "Roll Over Beethoven", mbid = "5f574686-4d14-4207-aa72-cc8c8549e264" },
+  { n = 2, title = "Drifting Heart", mbid = "66010994-336f-4060-a49e-b8eca99cb3c8" },
+]
+
+[[release]]
+mbid = "f858fdde-aa75-3bff-8d00-fef67bef13cf"
+title = "Roll Over Beethoven / Drifting Heart"
+type = "single"
+date = "1956-05"
+tracks = [
+  { n = 1, title = "Roll Over Beethoven", mbid = "ffe4a448-1b9f-4458-a8ce-7402f5a28130" },
+  { n = 2, title = "Drifting Heart", mbid = "24441053-e793-4324-b58e-a95221e48fb7" },
+]
+
+[[release]]
+mbid = "53ce1d99-2a60-45ee-be64-4a0c31f9e48b"
+title = "Too Much Monkey Business / Brown Eyed Handsome Man"
+type = "single"
+date = "1956-09"
+tracks = [
+  { n = 1, title = "Too Much Monkey Business", mbid = "e2c6b89d-eee7-4e85-9ae5-5226a7ec8a47" },
+  { n = 2, title = "Brown Eyed Handsome Man", mbid = "aaaf83c6-0b0c-4b4c-8ccc-6c2698ee9817" },
+]
+
+[[release]]
+mbid = "192b4c43-167e-4846-9d69-6a7709b2ab2a"
+title = "You Can’t Catch Me / Havana Moon"
+type = "single"
+date = "1956-11"
+tracks = [
+  { n = 1, title = "You Can’t Catch Me", mbid = "9377f686-ff2e-4b62-a763-50dd67ba49e9" },
+  { n = 2, title = "Havana Moon", mbid = "d7b4412b-b951-4be4-a6a6-7211bb2acc13" },
+]
+
+[[release]]
+mbid = "1d89836d-3cd9-3f85-869d-a7bd4034d63e"
+title = "School Day (Ring! Ring! Goes The Bell) / Deep Feeling"
+type = "single"
+date = "1957-03"
+tracks = [
+  { n = 1, title = "School Day (Ring! Ring! Goes The Bell)", mbid = "b93b90df-fe02-4c1a-b13b-f92a34ad3c9a" },
+  { n = 2, title = "Deep Feeling", mbid = "2f8193f3-fcc4-45db-b30a-cd5c764bf9c2" },
+]
+
+[[release]]
+mbid = "5afd7290-cd77-3a52-afac-01043240db5a"
+title = "After School Session"
+type = "album"
+date = "1957-05-01"
+spotify = "2v7zCFsnfuxykZoRkH5zmN"
+tracks = [
+  { n = 1, title = "School Day (Ring Ring Goes the Bell)", mbid = "b93b90df-fe02-4c1a-b13b-f92a34ad3c9a" },
+  { n = 2, title = "Deep Feeling", mbid = "2f8193f3-fcc4-45db-b30a-cd5c764bf9c2" },
+  { n = 3, title = "Too Much Monkey Business", mbid = "e2c6b89d-eee7-4e85-9ae5-5226a7ec8a47" },
+  { n = 4, title = "Wee Wee Hours", mbid = "155637ea-88ae-475f-8284-0b2de2664f97" },
+  { n = 5, title = "Roly Poly", mbid = "e767b234-bac8-4597-a78e-2a1e7253f669" },
+  { n = 6, title = "No Money Down", mbid = "e71fb639-85a5-4d20-b145-c8ec84357f76" },
+  { n = 7, title = "Brown Eyed Handsome Man", mbid = "aaaf83c6-0b0c-4b4c-8ccc-6c2698ee9817" },
+  { n = 8, title = "Berry Pickin’", mbid = "1f7756c2-fc60-4a5d-bcd2-151371654ff5" },
+  { n = 9, title = "Together We Will Always Be", mbid = "31af908e-7cbc-4d14-a2fb-cf02e66a7026" },
+  { n = 10, title = "Havana Moon", mbid = "d7b4412b-b951-4be4-a6a6-7211bb2acc13" },
+  { n = 11, title = "Down Bound Train", mbid = "4806ff86-5ede-4891-811d-0638989ecec0" },
+  { n = 12, title = "Drifting Heart", mbid = "24441053-e793-4324-b58e-a95221e48fb7" },
+]
+
+[[release]]
+mbid = "b91061b2-e0e3-46fb-a494-1461cd6a6566"
+title = "Oh Baby Doll / Lajaunda (espanol)"
+type = "single"
+date = "1957-06"
+tracks = [
+  { n = 1, title = "Oh Baby Doll", mbid = "367587f3-e989-4462-9812-e13e5cd205f0" },
+  { n = 2, title = "Lajaunda (espanol)", mbid = "9612c864-e048-44b1-8428-f1e12b565589" },
+]
+
+[[release]]
+mbid = "e321c651-5f43-40c6-a508-55f4a39e32a8"
+title = "Rock & Roll Music / Blue Feeling"
+type = "single"
+date = "1957-09"
+tracks = [
+  { n = 1, title = "Rock & Roll Music", mbid = "55c25c91-3c31-454b-b010-1d015c99aabc" },
+  { n = 2, title = "Blue Feeling", mbid = "5025ab6f-4610-4224-bbe4-f15ebf3362df" },
+]
+
+[[release]]
+mbid = "16c5db00-cc3c-48cf-8afe-57b7968b9675"
+title = "Rock and Roll Music"
+type = "ep"
+date = "1957-11"
+tracks = [
+  { n = 1, title = "Rock and Roll Music", mbid = "55c25c91-3c31-454b-b010-1d015c99aabc" },
+  { n = 2, title = "Blue Feeling", mbid = "5025ab6f-4610-4224-bbe4-f15ebf3362df" },
+  { n = 3, title = "Oh Baby Doll", mbid = "367587f3-e989-4462-9812-e13e5cd205f0" },
+  { n = 4, title = "La jaunda (espanol)", mbid = "5b072057-9437-4a56-8d27-91ac1315b5d8" },
+]
+
+[[release]]
+mbid = "903b0eb2-5d16-49b3-9078-9cf3ecda5a89"
+title = "Beautiful Delilah / Vacation Time"
+type = "single"
+date = "1958"
+tracks = [
+  { n = 1, title = "Beautiful Delilah", mbid = "e543089f-a60e-46c1-ad87-82431fd199cc" },
+  { n = 2, title = "Vacation Time", mbid = "a36d2882-aa92-4f6d-b7bc-faca47f1f085" },
+]
+
+[[release]]
+mbid = "4c0cd8dc-087a-38d2-bb34-cfef3f0a69c6"
+title = "Run Rudolph Run / Merry Christmas Baby"
+type = "single"
+date = "1958"
+tracks = [
+  { n = 1, title = "Run Rudolph Run", mbid = "caf3ff78-726e-47e9-b43f-c142b3d0cd1a" },
+  { n = 2, title = "Merry Christmas Baby", mbid = "1879046c-01e6-4d6e-ae89-314e8e4edfb4" },
+]
+
+[[release]]
+mbid = "0e5bb33c-90ae-4644-9167-5254a30eac2c"
+title = "Sweet Little 16"
+type = "ep"
+date = "1958"
+tracks = [
+  { n = 1, title = "Sweet Little Sixteen", mbid = "327f55fb-24d5-44b4-abec-50bad6fb073a" },
+  { n = 2, title = "Rock at the Philharmonic", mbid = "7091d727-b38a-4e9a-befc-9219852154f8" },
+  { n = 3, title = "Reelin’ and Rocking", mbid = "519b1f99-4a4c-4df6-b43f-ae7107b0d274" },
+  { n = 4, title = "Guitar Boogie", mbid = "3fb89c15-06b4-418a-9659-646738061f6d" },
+]
+
+[[release]]
+mbid = "253428cd-a0b5-4ce7-a711-21b3563e56e6"
+title = "Sweet Little Rock and Roller"
+type = "ep"
+date = "1958"
+tracks = [
+  { n = 1, title = "Jo Jo Gun", mbid = "50d0802a-0eae-4053-b3d1-0ef032b748d4" },
+  { n = 2, title = "Sweet Little Rock and Roller", mbid = "ad71e5a4-6cca-4e93-ac1a-086ab9446f97" },
+  { n = 3, title = "Johnny B. Goode", mbid = "495ee756-9389-4d7e-b3d3-7d533c78dff8" },
+  { n = 4, title = "Around and Around", mbid = "39620e3b-5313-460d-a40e-820208642a67" },
+]
+
+[[release]]
+mbid = "5a58bdec-5c5c-34b8-ae6e-86e16b37c4b0"
+title = "Sweet Little Sixteen / Reelin' and Rockin'"
+type = "single"
+date = "1958-01"
+tracks = [
+  { n = 1, title = "Sweet Little Sixteen", mbid = "327f55fb-24d5-44b4-abec-50bad6fb073a" },
+  { n = 2, title = "Reelin And Rocking", mbid = "519b1f99-4a4c-4df6-b43f-ae7107b0d274" },
+]
+
+[[release]]
+mbid = "2bd14985-4be9-3e31-936f-70d71ea515fc"
+title = "Johnny B. Goode / Around and Around"
+type = "single"
+date = "1958-03"
+tracks = [
+  { n = 1, title = "Johnny B. Goode", mbid = "21cc39ba-11a1-4cb3-a00b-ab9048fa6cd3" },
+  { n = 2, title = "Around and Around", mbid = "81badfc6-677e-43dd-9b89-7d1666dbd70c" },
+]
+
+[[release]]
+mbid = "9fe02f36-1afd-34b5-bc01-752c614371b4"
+title = "One Dozen Berrys"
+type = "album"
+date = "1958-03-01"
+tracks = [
+  { n = 1, title = "Sweet Little Sixteen", mbid = "be32e99c-1f51-4145-a3da-0e2648854cf7" },
+  { n = 2, title = "Blue Feeling", mbid = "5025ab6f-4610-4224-bbe4-f15ebf3362df" },
+  { n = 3, title = "Lajaunda (española)", mbid = "5b072057-9437-4a56-8d27-91ac1315b5d8" },
+  { n = 4, title = "Rockin at the Philharmonic", mbid = "7091d727-b38a-4e9a-befc-9219852154f8" },
+  { n = 5, title = "Oh Baby Doll", mbid = "367587f3-e989-4462-9812-e13e5cd205f0" },
+  { n = 6, title = "Guitar Boogie", mbid = "3fb89c15-06b4-418a-9659-646738061f6d" },
+  { n = 7, title = "Reelin and Rockin", mbid = "519b1f99-4a4c-4df6-b43f-ae7107b0d274" },
+  { n = 8, title = "Ingo", mbid = "935db5a0-6474-4e3e-98e1-41e2bd613342" },
+  { n = 9, title = "Rock & Roll Music", mbid = "55c25c91-3c31-454b-b010-1d015c99aabc" },
+  { n = 10, title = "How You’ve Changed", mbid = "317b88d4-10b5-4114-b6fb-943a2c691387" },
+  { n = 11, title = "Low Feeling", mbid = "baf65959-5fe5-4a11-9ddb-53c22118d09c" },
+  { n = 12, title = "It Don’t Take but a Few Minutes", mbid = "708c0f0a-0579-4cc2-9298-2c31ff5607c2" },
+]
+
+[[release]]
+mbid = "b996135b-4223-4a68-8e6d-62724971518e"
+title = "Carol / Hey Pedro (Lazy Pedro)"
+type = "single"
+date = "1958-08"
+tracks = [
+  { n = 1, title = "Carol", mbid = "33b1357e-5e96-4c48-b0a0-82cd26d616ce" },
+  { n = 2, title = "Hey Pedro", mbid = "16f69c23-3f05-40b4-a38e-6c08fad9109b" },
+]
+
+[[release]]
+mbid = "af9a8e23-846e-3eb4-bf13-f27074725577"
+title = "Back in the U.S.A. / Memphis, Tennessee"
+type = "single"
+date = "1959"
+tracks = [
+  { n = 1, title = "Back in the U.S.A.", mbid = "e65423f1-5e08-47ca-807e-f48fac555511" },
+  { n = 2, title = "Memphis, Tennessee", mbid = "bd3ae526-0c55-4ee4-98d0-c55cdb78d8ac" },
+]
+
+[[release]]
+mbid = "d7668581-6f3e-4bbf-8ba2-9cbcdee78c14"
+title = "Almost Grown / Little Queenie"
+type = "single"
+date = "1959-03"
+tracks = [
+  { n = 1, title = "Almost Grown", mbid = "73d5db18-a16c-4002-96de-cabdd05982aa" },
+  { n = 2, title = "Little Queenie", mbid = "f8d2bce6-0e99-4089-816e-8a2fe7a8a0ae" },
+]
+
+[[release]]
+mbid = "15a8abc8-5b8d-3152-83b0-f5d791fbfd79"
+title = "Chuck Berry Is on Top"
+type = "album"
+date = "1959-07"
+spotify = "6eedtCtCjibu80yOhylSGL"
+tracks = [
+  { n = 1, title = "Almost Grown", mbid = "73d5db18-a16c-4002-96de-cabdd05982aa" },
+  { n = 2, title = "Carol", mbid = "33b1357e-5e96-4c48-b0a0-82cd26d616ce" },
+  { n = 3, title = "Maybellene", mbid = "962c15b1-d894-4a4c-bbf7-f3bcca9261f5" },
+  { n = 4, title = "Sweet Little Rock & Roller", mbid = "ebaa629e-2b4b-4498-aca8-1a7ab6c43c38" },
+  { n = 5, title = "Anthony Boy", mbid = "1aeb5749-4a3d-4a15-8181-a157151d440d" },
+  { n = 6, title = "Johnny B. Goode", mbid = "21cc39ba-11a1-4cb3-a00b-ab9048fa6cd3" },
+  { n = 7, title = "Little Queenie", mbid = "ab2e518f-a183-41e6-ae7e-6fed2e6f9c0d" },
+  { n = 8, title = "Jo Jo Gunne", mbid = "105707de-ea7e-4cf5-b7f7-c8b9ec294074" },
+  { n = 9, title = "Roll Over Beethoven", mbid = "ffe4a448-1b9f-4458-a8ce-7402f5a28130" },
+  { n = 10, title = "Around and Around", mbid = "81badfc6-677e-43dd-9b89-7d1666dbd70c" },
+  { n = 11, title = "Hey Pedro", mbid = "16f69c23-3f05-40b4-a38e-6c08fad9109b" },
+  { n = 12, title = "Blues for Hawaiians", mbid = "f838a4db-de5d-4d1f-af95-d8a4ab37e07e" },
+]
+
+[[release]]
+mbid = "21cf4a07-223b-34af-920b-a79c28a1f74e"
+title = "Rockin’ at the Hops"
+type = "album"
+date = "1960"
+spotify = "48jzxU4WCz6726keexOGoe"
+tracks = [
+  { n = 1, title = "Bye Bye Johnny", mbid = "ed1d1abc-080a-44a2-922a-2dc6e5f724aa" },
+  { n = 2, title = "Worried Life Blues", mbid = "34b006e7-e643-479e-9daa-8145ed21a3ce" },
+  { n = 3, title = "Down the Road a Piece", mbid = "626c3d1a-54ac-41be-a0ed-1e4fb15ad3ce" },
+  { n = 4, title = "Confessin’ the Blues", mbid = "29da62ec-868b-4c25-8c26-60463ece1cc2" },
+  { n = 5, title = "Too Pooped to Pop", mbid = "6652ed34-f3f0-4715-8bd6-a7e58f404425" },
+  { n = 6, title = "Mad Lad", mbid = "9486ddca-761b-4734-8736-a98ff549ce26" },
+  { n = 7, title = "I Got to Find My Baby", mbid = "effc00a4-f6cf-4bbf-8c9e-27db997b0e86" },
+  { n = 8, title = "Betty Jean", mbid = "e36b151f-80e1-4f58-9a52-96cf57b3fba0" },
+  { n = 9, title = "Childhood Sweetheart", mbid = "0d1ec8d2-731d-4208-8065-b14807b71e20" },
+  { n = 10, title = "Broken Arrow", mbid = "931f7be6-4ace-4a87-a586-742b84cb86f3" },
+  { n = 11, title = "Driftin’ Blues", mbid = "9d72f446-1f32-467d-9251-16563b516986" },
+  { n = 12, title = "Let It Rock", mbid = "56f462b1-af48-4902-a8fe-c434cae40a07" },
+]
+
+[[release]]
+mbid = "1f7f8054-8768-47f2-aa2f-9b47b0465a38"
+title = "Our Little Rendezvous / Jaguar and Thunderbird"
+type = "single"
+date = "1960-10"
+tracks = [
+  { n = 1, title = "Our Little Rendezvous", mbid = "7b3ff836-e244-4780-a3c2-28044cb314cb" },
+  { n = 2, title = "Jaguar and Thunderbird", mbid = "8ea01ae3-5615-477a-8d6f-7c753c632487" },
+]
+
+[[release]]
+mbid = "400770b0-47b0-3f68-aefb-63a8df40bd81"
+title = "Come On / Go Go Go"
+type = "single"
+date = "1961"
+tracks = [
+  { n = 1, title = "Come On", mbid = "a58f74bd-ba46-48a6-808c-ce4543675330" },
+  { n = 2, title = "Go Go Go", mbid = "cdb54efd-370c-4153-8d72-fee5128dd9c6" },
+]
+
+[[release]]
+mbid = "dade40cf-4107-35b4-b1b2-a908909cfba8"
+title = "New Juke Box Hits"
+type = "album"
+date = "1961"
+spotify = "66vytUOJAN0XG0AomrREtH"
+tracks = [
+  { n = 1, title = "I'm Talking About You", mbid = "b2aa07fa-0c5b-4f25-a52b-49a08430b1e4" },
+  { n = 2, title = "Diploma for Two", mbid = "5684e19e-ead4-4f21-a5f4-6b1335ec6cdf" },
+  { n = 3, title = "Thirteen Question Method", mbid = "e4a2c6a9-b763-4934-b810-eaa22190f751" },
+  { n = 4, title = "Away From You", mbid = "0d541357-8ca0-4a79-b877-5571dc527771" },
+  { n = 5, title = "Don't You Lie to Me", mbid = "80a10b48-9006-4e4e-bf06-ecc84d35229f" },
+  { n = 6, title = "Way It Was Before, The", mbid = "c927587a-daf3-48d6-bfa1-c057487767cc" },
+  { n = 7, title = "Little Star", mbid = "9eef3341-d4c0-4e9b-9654-144c6fa6b4f1" },
+  { n = 8, title = "Route 66", mbid = "c69bb8b6-09ef-4d7d-8245-db5882a627bf" },
+  { n = 9, title = "Sweet Sixteen", mbid = "bc817721-8f9f-457d-902d-c361ff0f959e" },
+  { n = 10, title = "Runaround", mbid = "b5f9b5ed-34f1-46e6-89db-fdd19585e4ed" },
+  { n = 11, title = "Stop and Listen", mbid = "98c3f1db-ac01-4b2b-94ab-e4d023604805" },
+  { n = 12, title = "Rip It Up", mbid = "dcf02a3d-16cb-4a46-96c6-20a2d00c941a" },
+]
+
+[[release]]
+mbid = "9dd84869-2629-31d0-abb5-b75abcb57f1b"
+title = "I'm Talking About You"
+type = "single"
+date = "1961-02"
+tracks = [
+  { n = 1, title = "I'm Talking About You", mbid = "71cb5a41-6283-4b4b-ae94-95725990e704" },
+  { n = 2, title = "Little Star", mbid = "dab65cba-cc1c-4b4d-a080-b9d9503510e2" },
+]
+
+[[release]]
+mbid = "3f688ec8-17c4-3066-b647-32e181ddb3be"
+title = "Let It Rock"
+type = "single"
+date = "1963"
+tracks = [
+  { n = 1, title = "Let It Rock", mbid = "3fe3cf48-7e2e-4bf5-b4dc-8015c1f10384" },
+  { n = 2, title = "Memphis, Tennessee", mbid = "06ac601d-215e-4b1b-bda2-50c654fce44a" },
+]
+
+[[release]]
+mbid = "dc36d4d6-6f48-4fad-8f75-3f2698bf44c6"
+title = "Sweet Little Sixteen / Memphis"
+type = "single"
+date = "1963"
+tracks = [
+  { n = 1, title = "Sweet Little Sixteen (Surfin’ U.S.A.)", mbid = "12c8ed83-d32d-49ec-8726-4caac0ac3eb4" },
+  { n = 2, title = "Memphis", mbid = "32dc20b9-5ce0-4310-b981-804a1459e178" },
+]
+
+[[release]]
+mbid = "2fdfd529-f2ba-4aa9-be74-187b85779b86"
+title = "Chuck & Bo, Vol. 3"
+type = "ep"
+date = "1964"
+tracks = [
+  { n = 1, title = "Too Pooped to Pop", mbid = "ec1505e4-4fa2-4985-865a-5f8d89bb14f3" },
+  { n = 2, title = "It Don’t Take but a Few Minutes", mbid = "708c0f0a-0579-4cc2-9298-2c31ff5607c2" },
+  { n = 3, title = "Deed and Deed I Do", mbid = "805994a1-da7b-4c9d-8bc4-88d1f3b34bbb" },
+  { n = 4, title = "Diana", mbid = "19306b77-caf1-4d26-97dd-8a862e74ba9f" },
+]
+
+[[release]]
+mbid = "78fc557e-2d09-4aaf-a245-22e9e3db3067"
+title = "La Paloma"
+type = "ep"
+date = "1964"
+tracks = [
+  { n = 1, title = "La Paloma", mbid = "c25de28a-79d5-4be9-ac8b-2b9fefe240dc" },
+  { n = 2, title = "Tom Cat", mbid = "73af40aa-4f5d-4de9-8ecc-c04698b40b60" },
+  { n = 3, title = "Sibony", mbid = "a581cdf4-a1f5-4315-a920-d970b4905f28" },
+  { n = 4, title = "Too Much Monkey Business", mbid = "5a03d7a4-a0a2-49f1-9657-27df5da8d565" },
+]
+
+[[release]]
+mbid = "2a38b0ac-b039-453c-9c62-d124f18ec4b3"
+title = "No Particular Place to Go / You Two"
+type = "single"
+date = "1964"
+tracks = [
+  { n = 1, title = "No Particular Place to Go", mbid = "b869469b-16f2-474d-9d88-df6082d60de9" },
+  { n = 2, title = "You Two", mbid = "5e66c7fa-4966-4e15-b60e-c81c213c58a1" },
+]
+
+[[release]]
+mbid = "12fe4954-04d0-3b95-b961-b0dbd3518ac6"
+title = "St. Louis to Liverpool"
+type = "album"
+date = "1964"
+tracks = [
+  { n = 1, title = "Little Marie", mbid = "b16ff4a7-561f-47e7-aa3c-11a72bb983ce" },
+  { n = 2, title = "Our Little Rendezvous", mbid = "155f6212-a00f-4ebc-9fb5-2891617fae95" },
+  { n = 3, title = "No Particular Place to Go", mbid = "c970b888-031e-4296-bf49-d50a440d441f" },
+  { n = 4, title = "You Two", mbid = "e7c1a3d7-f76a-43f1-bce4-24f8d31173cc" },
+  { n = 5, title = "Promised Land", mbid = "d82f01c1-0a9e-46a4-b560-0a25616c2f22" },
+  { n = 6, title = "You Never Can Tell", mbid = "2d4be411-58f7-41d2-b7b1-cb86a9284131" },
+  { n = 7, title = "Go Bobby Soxer", mbid = "064b2b9d-ad9e-477a-b37d-7d7fe7e02f64" },
+  { n = 8, title = "The Things I Used to Do", mbid = "fcbbd515-d579-44b2-bd11-f04efa02e83d" },
+  { n = 9, title = "Liverpool Drive", mbid = "ef7fdb9b-2fc2-401b-ba70-da56b59375d7" },
+  { n = 10, title = "Night Beat", mbid = "71ceb2d5-e312-4eb9-8082-962d1b34a6a3" },
+  { n = 11, title = "Merry Christmas, Baby", mbid = "f3839ee0-8182-47a9-9528-e9e67432d54b" },
+  { n = 12, title = "Brenda Lee", mbid = "e6b75fc8-ef5a-4ad7-8701-a1e3b55c445f" },
+]
+
+[[release]]
+mbid = "a77358a2-e46f-3f0a-8034-4903bc83b14d"
+title = "The Promised Land"
+type = "single"
+date = "1964"
+tracks = [
+  { n = 1, title = "The Promised Land", mbid = "de5f61da-ff3e-42f9-9250-744680eb2b26" },
+  { n = 2, title = "Things I Used to Do", mbid = "fcbbd515-d579-44b2-bd11-f04efa02e83d" },
+]
+
+[[release]]
+mbid = "68e37d0a-da3a-4804-bc04-b1baca7607f7"
+title = "Two Great Guitars"
+type = "album"
+date = "1964"
+spotify = "2madYp2umKvIEbINg50sKz"
+tracks = [
+  { n = 1, title = "Liverpool Drive", mbid = "56aaf0e6-9475-4451-9777-53a783fa78e3" },
+  { n = 2, title = "Chuck’s Beat", mbid = "114c26c1-32eb-42f8-81f0-8ec0197568b7" },
+  { n = 3, title = "When the Saints Go Marching In", mbid = "f2902446-47a3-47b2-82d5-69a57ce4da1b" },
+  { n = 4, title = "Bo’s Beat", mbid = "748af4d9-1077-4b96-b9c6-9d7e807d57b1" },
+]
+
+[[release]]
+mbid = "10f06261-a12f-3f5e-bf89-814867d07bcc"
+title = "Nadine (Is It You?) / O Rangutang"
+type = "single"
+date = "1964-02"
+tracks = [
+  { n = 1, title = "Nadine (Is It You?)", mbid = "2eda167f-939c-4b42-86ef-c9f8512fee31" },
+  { n = 2, title = "O Rangutang", mbid = "fd1fc6ac-bdb5-44b9-9579-57390611b70f" },
+]
+
+[[release]]
+mbid = "2eafba41-e560-4258-b3e7-0d636d289f93"
+title = "You Never Can Tell"
+type = "single"
+date = "1964-07"
+tracks = [
+  { n = 1, title = "You Never Can Tell", mbid = "7a7777fa-3a82-4294-a761-49ae43e497b8" },
+  { n = 2, title = "Brenda Lee", mbid = "296211f7-0f37-4cde-a945-15af9b51723d" },
+]
+
+[[release]]
+mbid = "6461234b-fad7-4414-a906-8e81c057d384"
+title = "Chuck Berry in London"
+type = "album"
+date = "1965"
+spotify = "7iSQ8Jg0DA18JCl4SqpDEW"
+tracks = [
+  { n = 1, title = "My Little Love-Light", mbid = "84ec86e5-e76a-4d2a-bc4f-1e73cd65c268" },
+  { n = 2, title = "She Once Was Mine", mbid = "2bc6c36b-fa27-466f-8004-c0d057893b7a" },
+  { n = 3, title = "After It's Over", mbid = "c3a3c635-91d0-4778-b422-ae58aca1ba9f" },
+  { n = 4, title = "I Got a Booking", mbid = "0eef6779-6d9a-4610-b84d-82df101e3428" },
+  { n = 5, title = "Night Beat", mbid = "71ceb2d5-e312-4eb9-8082-962d1b34a6a3" },
+  { n = 6, title = "His Daughter Caroline", mbid = "e39c0621-0c47-4bfe-963b-6ddd09ee4ed3" },
+  { n = 7, title = "You Came a Long Way from St. Louis", mbid = "4cabc3dc-7ca8-42c7-a55c-90bad754ba9b" },
+  { n = 8, title = "St. Louis Blues", mbid = "d3f1e398-32dc-4829-bc96-3b2165cda121" },
+  { n = 9, title = "Jamaica Farewell Song", mbid = "b093b02b-600c-43e6-a55a-15c1bf5fdda8" },
+  { n = 10, title = "Dear Dad", mbid = "db25b6e7-2ce5-4ab4-97dd-3aca15ffdfa1" },
+  { n = 11, title = "Butterscotch", mbid = "ca702ef0-41ba-44e1-8dba-1be9bcc4a9ae" },
+  { n = 12, title = "The Song of My Love", mbid = "b97c1ba2-651c-4521-a161-fccf98cb23d0" },
+  { n = 13, title = "Why Should We End This Way", mbid = "56aa5611-16af-4d5f-9d82-8f72ea479d85" },
+  { n = 14, title = "I Want to Be Your Driver", mbid = "8c49d767-7d26-4fc1-a580-95ce02d1a1f1" },
+]
+
+[[release]]
+mbid = "a31a00f8-4ff3-49a6-9b52-aeaefab96664"
+title = "Fresh Berry’s"
+type = "album"
+date = "1965"
+spotify = "02JS9znmNXHp24jyQaimL6"
+tracks = [
+  { n = 1, title = "It Wasn't Me", mbid = "6e53a002-2c48-4a48-b39d-1766d42ad6fb" },
+  { n = 2, title = "Run, Joe", mbid = "2ce672d4-9af6-447a-a808-3eb1970f0299" },
+  { n = 3, title = "Every Day We Rock & Roll", mbid = "93f2c624-9fb7-4d70-aac1-80101f97fe32" },
+  { n = 4, title = "One for My Baby (And One More for the Road)", mbid = "9c9cda0f-3f06-410a-9ab1-8fe119262f06" },
+  { n = 5, title = "Welcome Back, Pretty Baby", mbid = "2aa91879-97f7-4b86-84ce-d68b6421edf3" },
+  { n = 6, title = "It's My Own Business", mbid = "777e42b2-d1d5-4fda-a89c-2b2cacf09094" },
+  { n = 7, title = "Right Off Rampart Street", mbid = "d91caf5e-57de-48e1-8e08-01ec7c42b95a" },
+  { n = 8, title = "Vaya Con Dios", mbid = "373496f7-8019-465d-b3fa-7fcf99c8cfba" },
+  { n = 9, title = "Merrily We Rock & Roll", mbid = "d4d9c225-b197-43cb-a367-e65011514256" },
+  { n = 10, title = "My Mustang Ford", mbid = "2c8eff77-9d08-431b-b349-7e9fec781ac5" },
+  { n = 11, title = "Ain't That Just Like a Woman", mbid = "2e5136c3-5b36-4c18-9f3b-bfbe45501ef9" },
+  { n = 12, title = "Wee Hour Blues", mbid = "67bd2fb1-eebc-47c6-b7f6-075e5c5d7568" },
+]
+
+[[release]]
+mbid = "36140c41-c240-3bdd-85b0-44f0b7384aac"
+title = "Chuck Berry’s Golden Hits"
+type = "album"
+date = "1967"
+spotify = "2QfRxyO0uxOt7txiXC9cPY"
+tracks = [
+  { n = 1, title = "Sweet Little Sixteen", mbid = "9cfd0b25-73b0-4555-abcc-acda1b44598a" },
+  { n = 2, title = "Memphis", mbid = "e0e20e25-1304-4aa3-a327-f9f618d6b512" },
+  { n = 3, title = "School Days (Ring Ring Goes the Bell)", mbid = "7879cb42-e0cf-49d9-95a4-092181979ff2" },
+  { n = 4, title = "Maybelline", mbid = "98e45fab-e598-41ac-8bf1-a4c9e72ac1cb" },
+  { n = 5, title = "Back in the U.S.A.", mbid = "0c9c1aad-552a-40e2-9f26-7c8fb29d7166" },
+  { n = 6, title = "Johnny B. Goode", mbid = "40a45ece-9891-438d-9024-ff87e1e3ba37" },
+  { n = 7, title = "Rock and Roll Music", mbid = "f8349d65-48e4-4c6d-8a28-45700e78c9ec" },
+  { n = 8, title = "Roll Over Beethoven", mbid = "1ec2dcb5-d0f2-48f6-9532-441038cb0667" },
+  { n = 9, title = "Thirty Days", mbid = "5bfdcae9-47c9-4900-9747-8f1009dbbab0" },
+  { n = 10, title = "Carol", mbid = "4827b7f8-79f6-4e86-b846-b6d742eae239" },
+  { n = 11, title = "Club Nitty Gritty", mbid = "f3657f0d-551b-4f90-9cdb-8b39ec0e343f" },
+]
+
+[[release]]
+mbid = "30ec35a1-93d8-4955-8846-83ebd5273c20"
+title = "Chuck Berry in Memphis"
+type = "album"
+date = "1967-09"
+spotify = "6YcMOYUcy7x4uOg7PasswM"
+tracks = [
+  { n = 1, title = "Back To Memphis", mbid = "9d06cfc7-79bd-4108-81ea-2c2e585aa4c5" },
+  { n = 2, title = "I Do Really Love You", mbid = "2b325ff0-f528-40e0-81a0-a3872ef6b255" },
+  { n = 3, title = "Ramblin´ Rose", mbid = "76fe1f4f-dd79-48ea-90e1-005c33f891b9" },
+  { n = 4, title = "Sweet Little Rock And Roll", mbid = "4999e871-01b9-47ed-801d-2a4912f8abf7" },
+  { n = 5, title = "My Heart Will Always Belong To You", mbid = "bba0e24a-238c-4c44-ba1e-f00c10554db7" },
+  { n = 6, title = "Oh Baby Doll", mbid = "fbaaa91a-fba2-4e44-b819-a9877cbe7e5e" },
+  { n = 7, title = "Check Me Out", mbid = "ce8c7a16-0810-4fe4-9d5e-327d5db89dc6" },
+  { n = 8, title = "It Hurts Me Too", mbid = "f8f290a4-1c29-4076-a3a7-53ac93ac41de" },
+  { n = 9, title = "Bring Another Drink", mbid = "91c07aeb-c623-4889-8679-ecade6c6b264" },
+  { n = 10, title = "So Long", mbid = "8df33b66-936f-45c5-bdc6-23bda50af1f9" },
+  { n = 11, title = "Goodnight Well It´s Time To Go", mbid = "d09f3d20-20c3-48a6-8a14-0eb701f279f2" },
+]
+
+[[release]]
+mbid = "161253d0-46f8-4e8c-bb38-3595e69c0fd1"
+title = "From St. Louie to Frisco"
+type = "album"
+date = "1968-10"
+tracks = [
+  { n = 1, title = "Louie to Frisco", mbid = "63e97c7d-ac90-4abc-b3b4-cf1e21e21856" },
+  { n = 2, title = "Ma Dear", mbid = "21e06b78-987e-4ac6-9b86-c747ae421b5f" },
+  { n = 3, title = "The Love I Lost", mbid = "0a7591aa-7a5f-41f4-a09f-fd75fdd3af5e" },
+  { n = 4, title = "I Love Her, I Love Her", mbid = "5e802e77-030e-4ec2-868b-1b3bd42826e4" },
+  { n = 5, title = "Little Fox", mbid = "724b40e2-8e21-4738-9085-d0752a70ef9d" },
+  { n = 6, title = "Rock Cradle Rock", mbid = "dfa0cc6b-28d5-4a27-b801-b93790b9f4ae" },
+  { n = 7, title = "Soul Rockin", mbid = "3d4d76d1-8eb7-47a9-882b-4f487b51039f" },
+  { n = 8, title = "I Can’t Believe", mbid = "ca3c8ed3-7486-490b-92c6-836ccf0405ae" },
+  { n = 9, title = "Misery", mbid = "b74c2d69-f088-4edb-b16e-b1ae41cab808" },
+  { n = 10, title = "My Tambourine", mbid = "47a9208e-b47b-464a-ba63-8d38c9171e65" },
+  { n = 11, title = "Oh Captain", mbid = "d3d65d64-52dc-4965-b626-c31315a1c164" },
+  { n = 12, title = "Mum’s the Word", mbid = "f4ce13f2-ad1d-45aa-8fb2-48829d831207" },
+]
+
+[[release]]
+mbid = "a8b595a3-3127-36c4-9fad-bc52c1b99584"
+title = "Concerto in “B Goode”"
+type = "album"
+date = "1969-06"
+tracks = [
+  { n = 1, title = "Good Looking Woman", mbid = "e145c757-e256-430e-8f22-0aae7d70c145" },
+  { n = 2, title = "My Woman", mbid = "66ae9fd5-74b2-4c2a-ad48-6fdc674e9ad6" },
+  { n = 3, title = "It's Too Dark In There", mbid = "2e70c339-f0ad-49be-a352-24f0a4e66834" },
+  { n = 4, title = "Put Her Down / Concerto B. Goode (Pressing Error)", mbid = "6bf04792-7235-4014-a203-3e4a20a5ccf0" },
+]
+
+[[release]]
+mbid = "c6bc8069-f2e5-4093-99bb-b5abc210ebe4"
+title = "Back Home"
+type = "album"
+date = "1970-11"
+tracks = [
+  { n = 1, title = "Tulane", mbid = "7f67755c-19a6-4eaa-af97-81c59800df0b" },
+  { n = 2, title = "Have Mercy Judge", mbid = "afcebeb0-e5c8-4337-8764-63250bca367f" },
+  { n = 3, title = "Instrumental", mbid = "06c31ee3-5ec1-4eca-822c-2f956b1ce492" },
+  { n = 4, title = "Christmas", mbid = "4ae28bc2-088a-4320-a89e-569512cf8d5c" },
+  { n = 5, title = "Gun", mbid = "82c6c4f4-1fef-4336-8d96-728b733026c5" },
+  { n = 6, title = "I'm a Rocker", mbid = "73ab2bb0-7585-4da5-bc53-e13b6782024c" },
+  { n = 7, title = "Flyin' Home", mbid = "63e1509f-3469-456b-b195-b427b2aa4c46" },
+  { n = 8, title = "Fish and Chips", mbid = "75d67645-1f74-42e1-997f-7a6c87a7caba" },
+  { n = 9, title = "Some People", mbid = "fd746ac2-6a84-45fd-a73b-776a8b633056" },
+]
+
+[[release]]
+mbid = "e45a90bf-5ec2-4612-a028-21c752816de6"
+title = "San Francisco Dues"
+type = "album"
+date = "1971"
+tracks = [
+  { n = 1, title = "Oh Louisiana", mbid = "3ac2596f-63a2-437f-b8d4-f8c2c365d1e6" },
+  { n = 2, title = "Let’s Do Our Thing Together", mbid = "7eadb143-0cb0-481c-a0e8-840e90dbe558" },
+  { n = 3, title = "Your Lick", mbid = "1d8ea5f3-0b7b-4d2d-926b-cdd482560e9c" },
+  { n = 4, title = "Festival", mbid = "74d330d5-d556-4414-a78b-3b14afc7f289" },
+  { n = 5, title = "Bound to Lose", mbid = "5d9bb98c-9ac7-4e2c-8d63-2141009185f7" },
+  { n = 6, title = "Bordeaux in My Pirogue", mbid = "141f468f-eb2c-4430-af9b-4eb83678f687" },
+  { n = 7, title = "San Francisco Dues", mbid = "7c57089b-3523-4497-968d-684e021aaeea" },
+  { n = 8, title = "Viva Viva Rock ’n’ Roll", mbid = "a8ba13d7-0673-4f7d-a2e7-3180b172c5c3" },
+  { n = 9, title = "My Dream", mbid = "3f348036-02fe-4f9d-b6e4-fbfecc92d920" },
+  { n = 10, title = "Lonely School Days", mbid = "b68c45c8-6c13-4e89-bdef-0ccea160abbc" },
+]
+
+[[release]]
+mbid = "b4a60d16-0f9e-4276-8748-e090104b9ca5"
+title = "Rock and Roll Music"
+type = "single"
+date = "1972"
+tracks = [
+  { n = 1, title = "Rock and Roll Music", mbid = "55c25c91-3c31-454b-b010-1d015c99aabc" },
+  { n = 2, title = "Johnny B Goode", mbid = "21cc39ba-11a1-4cb3-a00b-ab9048fa6cd3" },
+  { n = 3, title = "School Days", mbid = "b93b90df-fe02-4c1a-b13b-f92a34ad3c9a" },
+]
+
+[[release]]
+mbid = "7707d046-2bce-35f6-9db4-59b42db58c35"
+title = "My Ding-A-Ling / Johnny B. Goode"
+type = "single"
+date = "1972-07"
+tracks = [
+  { n = 1, title = "My Ding-A-Ling", mbid = "91da7517-5057-4f34-9f42-69a44012e909" },
+  { n = 2, title = "Johnny B. Goode", mbid = "64a12a12-5987-428f-ae58-bb89cc476b80" },
+]
+
+[[release]]
+mbid = "4247cefb-737f-4576-826d-8e5a30021714"
+title = "Bio"
+type = "album"
+date = "1973"
+tracks = [
+  { n = 1, title = "Bio", mbid = "8c8a2d34-0514-4ec9-a213-d9b6a5795f8d" },
+  { n = 2, title = "Hello Little Girl, Goodbye", mbid = "b3a7c431-f769-4abd-9618-579073b23e5a" },
+  { n = 3, title = "Woodpecker", mbid = "c306cd6c-9575-4b92-9589-28fbc03bcc64" },
+  { n = 4, title = "Rain Eyes", mbid = "4496e8f8-1d37-4abe-96e3-2797f75a0a67" },
+  { n = 5, title = "Aimlessly Driftin’", mbid = "112b6a36-dfa8-4ce3-bdae-b78f932424c3" },
+  { n = 6, title = "Got It and Gone", mbid = "c21d3efd-64cf-431c-8b76-674732d06150" },
+  { n = 7, title = "Talkin’ About My Buddy", mbid = "83b1811e-5831-45e3-be80-790870b3afcd" },
+]
+
+[[release]]
+mbid = "90a39f03-13da-4043-8543-94f965f26896"
+title = "Chuck Berry '75"
+type = "album"
+date = "1975"
+tracks = [
+  { n = 1, title = "Swanee River", mbid = "59d1cb6a-7fc7-43e1-8183-c26d3f0233d7" },
+  { n = 2, title = "I'm Just a Name", mbid = "f124f0f4-99aa-413c-98c6-59f89ce61a91" },
+  { n = 3, title = "I Just Want to Make Love to You", mbid = "d600d02a-7bac-451b-ba69-85866d7830e0" },
+  { n = 4, title = "Too Late", mbid = "65c8d6cf-9c71-4f5a-a572-bd2781362a68" },
+  { n = 5, title = "South of the Border", mbid = "93ff64ac-7d4d-4660-90ba-75b2e1f9293e" },
+  { n = 6, title = "Hi Heel Sneakers", mbid = "8c170cbb-3408-4f84-b45c-5179190b7c10" },
+  { n = 7, title = "You Are My Sunshine", mbid = "5abf43f9-4e16-40ea-9427-94d2b64b25c3" },
+  { n = 8, title = "My Babe", mbid = "8a269ae0-a2e6-48f8-b96e-a68128aa379b" },
+  { n = 9, title = "Baby What You Want Me to Do", mbid = "d33f8733-7898-4e41-99c4-da1377b2f49d" },
+  { n = 10, title = "A Deuce", mbid = "501b4891-84f3-4839-b88f-c182d8cd204b" },
+  { n = 11, title = "Shake, Rattle and Roll", mbid = "f584b6cd-7200-49ce-8db8-8e73caf75890" },
+  { n = 12, title = "Sue Answer", mbid = "861b6d15-53ce-473f-880b-b46cf8c61f28" },
+  { n = 13, title = "Don't Lie to Me", mbid = "69b0dffd-5451-44c0-aacd-6b83d00377a3" },
+]
+
+[[release]]
+mbid = "cb07761a-cbf3-307e-a9da-5252a10c8321"
+title = "Rockit"
+type = "album"
+date = "1979-08"
+tracks = [
+  { n = 1, title = "Move It", mbid = "89a7bfdb-b58b-41db-8eb8-dde44c5c0b0e" },
+  { n = 2, title = "Oh What a Thrill", mbid = "ea3435d9-4826-422d-a5ed-d475837e5417" },
+  { n = 3, title = "I Need You Baby", mbid = "a142d4ba-0e1f-44b2-bfca-346507cb3b9f" },
+  { n = 4, title = "If I Were", mbid = "76dc4176-cd38-4386-8476-1b3624ae5f12" },
+  { n = 5, title = "House Lights", mbid = "587ce8af-de45-4d3d-8486-ff63293aff0c" },
+  { n = 6, title = "I Never Thought", mbid = "5b5299be-7478-44de-b568-47e3da5af164" },
+  { n = 7, title = "Havana Moon", mbid = "3fca299b-1e51-4545-8822-e615911c7375" },
+  { n = 8, title = "Wuden't Me", mbid = "7e16cc93-175f-4031-9815-50cdb53584fa" },
+  { n = 9, title = "California", mbid = "e6cde2a1-58ed-4756-bcce-2e8eff94e828" },
+  { n = 10, title = "Pass Away", mbid = "f13b761f-4a78-47d1-9864-42480c2e04d4" },
+]
+
+[[release]]
+mbid = "a246006c-5061-3967-9b66-46e73198f3a7"
+title = "Hail! Hail! Rock ’n’ Roll: Original Motion Picture Soundtrack"
+type = "album"
+date = "1987-10-09"
+tracks = [
+  { n = 1, title = "Maybellene", mbid = "efa5a3ee-ccfa-4544-b72a-650fde2e6fd2" },
+  { n = 2, title = "Around and Around", mbid = "4b0d3482-fb9a-4012-ae9b-7db83a946d97" },
+  { n = 3, title = "Sweet Little Sixteen", mbid = "8d3a473f-51c3-4701-8294-1fdef2d9ae12" },
+  { n = 4, title = "Brown Eyed Handsome Man", mbid = "bae268bf-dc72-4acb-84c5-a0819466e73d" },
+  { n = 5, title = "Memphis, Tennessee", mbid = "b915e23c-2302-4de1-bc25-324ed4b813b1" },
+  { n = 6, title = "Too Much Monkey Business", mbid = "e2c6b89d-eee7-4e85-9ae5-5226a7ec8a47" },
+  { n = 7, title = "Back in the U.S.A", mbid = "b46ff523-925f-4995-b357-260d40cbee4c" },
+  { n = 8, title = "Wee Wee Hours", mbid = "10078f30-51a8-4a47-80ae-b472de130c4d" },
+  { n = 9, title = "Johnny B. Goode", mbid = "e0bbbb86-ce61-4025-9bca-a506e4eb3772" },
+  { n = 10, title = "Little Queenie", mbid = "8d47f6ac-518e-4d84-9dc2-4990bae9dd37" },
+  { n = 11, title = "Rock and Roll Music", mbid = "f2ea7e4a-71a7-407a-b36e-c98a2588e7cd" },
+  { n = 12, title = "Roll Over Beethoven", mbid = "3a25b24a-91a5-4f46-bb83-fe1094052bf9" },
+  { n = 13, title = "I’m Through With Love", mbid = "ae21a33d-c565-4116-a045-1dbead326b0d" },
+]
+
+[[release]]
+mbid = "046bea36-ebbc-49bf-8615-763a8b1dbba4"
+title = "Go, Go, Go Johnny B. Goode / Time Was"
+type = "single"
+date = "1988"
+tracks = [
+  { n = 1, title = "Go, Go, Go Johnny B. Goode", mbid = "794e6ab3-55f3-43c6-b484-c2f781402890" },
+  { n = 2, title = "Time Was", mbid = "ea989716-13f9-40de-b102-a9d0f0520292" },
+]
+
+[[release]]
+mbid = "65f0244d-6315-4f60-9c48-e94331e0cacb"
+title = "Chuck Berry"
+type = "album"
+date = "2008"
+tracks = [
+  { n = 1, title = "Maybellene", mbid = "15d43e05-6a2f-42e2-a9f9-034abac4109d" },
+  { n = 2, title = "My Ding A Ling", mbid = "e13475a0-56c2-48f7-a2ec-6c5015832c1b" },
+  { n = 3, title = "Too Much Monkey Business", mbid = "e2c6b89d-eee7-4e85-9ae5-5226a7ec8a47" },
+  { n = 4, title = "Johnny B Good", mbid = "6131463d-6c06-4ccf-8fc4-affb3818fa2d" },
+  { n = 5, title = "Hoochie Coochie Man", mbid = "5a49b590-72ce-456f-bd61-dddbd8175b69" },
+  { n = 6, title = "Rock And Roll Music", mbid = "4967b34d-1671-48b5-a1f5-34b99fd8e2d1" },
+  { n = 7, title = "Reelin' And A Rockin'", mbid = "30170b26-fe84-4e7c-b905-d55f69409bb5" },
+  { n = 8, title = "Thirty Days", mbid = "26844254-5e5c-4fcd-b8c2-743ed84ccc02" },
+  { n = 9, title = "Nadine (Is It You)", mbid = "771ecf67-a051-4c8c-8451-f31eada4d72c" },
+  { n = 10, title = "Memphis", mbid = "1e5317c8-7244-4dfb-a9b1-2c02b185ba91" },
+  { n = 11, title = "In The Wee Wee Hours", mbid = "ed8dbff9-2e3d-4ca3-801c-7c6aa730cddc" },
+  { n = 12, title = "Carol", mbid = "df93f255-4811-48eb-ba0c-8c5dfbe1f712" },
+]
+
+[[release]]
+mbid = "890676d5-f2d5-4e6a-932c-fa23cd32610b"
+title = "Icon"
+type = "album"
+date = "2011"
+tracks = [
+  { n = 1, title = "Maybellene", mbid = "46f295fc-9488-4be0-b146-e71e6738f0c6" },
+  { n = 2, title = "Brown Eyed Handsome Man", mbid = "ed2490a2-65e6-459b-9add-4e8697b386f8" },
+  { n = 3, title = "Roll Over Beethoven", mbid = "57f0c3e6-1c20-4c51-a71f-c476f3d180ac" },
+  { n = 4, title = "School Day", mbid = "b93b90df-fe02-4c1a-b13b-f92a34ad3c9a" },
+  { n = 5, title = "Rock and Roll Music", mbid = "55c25c91-3c31-454b-b010-1d015c99aabc" },
+  { n = 6, title = "Sweet Little Sixteen", mbid = "be32e99c-1f51-4145-a3da-0e2648854cf7" },
+  { n = 7, title = "Johnny B. Good", mbid = "21cc39ba-11a1-4cb3-a00b-ab9048fa6cd3" },
+  { n = 8, title = "Carol", mbid = "21a61cbe-8f86-4e67-a5a0-2097baabbe02" },
+  { n = 9, title = "Nadine (Is It You?)", mbid = "05cbd0f8-964c-44db-acc8-d8280a51a0c3" },
+  { n = 10, title = "You Never Can Tell", mbid = "7a7777fa-3a82-4294-a761-49ae43e497b8" },
+  { n = 11, title = "My Ding-A-Ling (live-single edit)", mbid = "d6cead41-e88e-4557-9a08-1df38ed7bb41" },
+  { n = 12, title = "No Particular Place to Go", mbid = "c970b888-031e-4296-bf49-d50a440d441f" },
+]
+
+[[release]]
+mbid = "8fd6875d-cafb-42e0-b792-5ee980fa51f3"
+title = "Six Of The Best - Rock 'n' Roll"
+type = "ep"
+date = "2016-01-01"
+tracks = [
+  { n = 1, title = "Johnny B. Goode (1958 Original Version) (Original 1958 Version Digitally Remastered)", mbid = "3ae2b144-9285-435d-9478-7dafaae1eb1f" },
+  { n = 2, title = "Maybellene (1955 Original Version) (Original 1955 Version Digitally Remastered)", mbid = "9ed7d7ad-2173-4f75-86cb-7f8872aba5b8" },
+  { n = 3, title = "Roll Over Beethoven (1956 Original Version) (Original 1956 Version Digitally Remastered)", mbid = "e944aec3-614e-440b-b2d1-fc1229d6f6cb" },
+  { n = 4, title = "Rock 'n' Roll Music (1957 Original Version) (Original 1957 Version Digitally Remastered)", mbid = "90060b81-b063-46e3-be5a-407a6485929f" },
+  { n = 5, title = "School Days (1957 Original Version) (Original 1957 Version Digitally Remastered)", mbid = "3796e98a-8b83-4f6c-908b-ef4e432fc107" },
+  { n = 6, title = "Sweet Little Sixteen (1958 Original Version) (Original 1958 Version Digitally Remastered)", mbid = "d81c383c-d124-4d59-aa3a-b0b343d8cfc4" },
+]
+
+[[release]]
+mbid = "31af22b9-c194-4224-8c67-86865dd94477"
+title = "CHUCK BERRY - Rock 'N' Roll Great"
+type = "album"
+date = "2017-02-10"
+tracks = [
+  { n = 1, title = "Johnny B. Goode", mbid = "734874f4-9752-46d8-ae0e-4b634bf878c0" },
+  { n = 2, title = "Maybellene", mbid = "835cdf3f-41ba-42a9-bb63-9a52414eb1e8" },
+  { n = 3, title = "Sweet Little Rock and Roller", mbid = "f0aa4ccc-991c-4ad7-8c80-fe93df384577" },
+  { n = 4, title = "Roll Over Beethoven", mbid = "215263c5-f83e-47e1-9168-bba324e7773d" },
+  { n = 5, title = "Rock and Roll Music", mbid = "adef6cc1-97a9-450e-9f75-17d02b087990" },
+  { n = 6, title = "School Days", mbid = "432d097b-20b5-4484-8aad-900c9346732e" },
+  { n = 7, title = "07. Route 66", mbid = "0e3d916e-63a7-4f9c-b51f-dfbac568685e" },
+  { n = 8, title = "08. Run Rudolph Run", mbid = "76f726d6-3aae-4511-8f91-63fae9b4ccf0" },
+  { n = 9, title = "Around and Around", mbid = "a832b034-b9bc-4d60-a87a-23b55348184d" },
+  { n = 10, title = "Memphis", mbid = "00d02759-4868-4135-853e-d12b4c84db72" },
+  { n = 11, title = "Reelin' and Rockin'", mbid = "c65a2b03-d318-4af8-8de0-ae3c682153fd" },
+  { n = 12, title = "Back In The U.S.A.", mbid = "061a9648-43cc-48e6-8a92-ab409fafc5b0" },
+  { n = 13, title = "Too Much Monkey Business", mbid = "7d947c5d-cee9-440c-aa25-1c38e5f829db" },
+  { n = 14, title = "Beautiful Delilah", mbid = "fd9153e4-cca4-4358-be51-1c596bc06241" },
+  { n = 15, title = "Carol", mbid = "59e12085-be66-49d7-bb46-e95ce9c2ef36" },
+  { n = 16, title = "Come On", mbid = "6de19b3b-bf83-410e-ae81-6dfbec9bb09a" },
+  { n = 17, title = "Almost Grown", mbid = "17f9556b-a1dc-4958-8d93-fe7f9d2a8699" },
+  { n = 18, title = "Little Queenie", mbid = "9460cf16-f8ab-4433-9179-89e911464dba" },
+  { n = 19, title = "Sweet Little Sixteen", mbid = "9d93ce73-f6d4-4af8-88c4-92bbd551dfb5" },
+  { n = 20, title = "Brown-eyed Handsome Man", mbid = "d4d6d8e0-3c84-4c2d-accb-b3358da86c0a" },
+  { n = 21, title = "Let It Rock", mbid = "da2500be-774f-453b-bd25-4e108360c8d0" },
+  { n = 22, title = "Anthony Boy", mbid = "6faea10d-ae08-4081-a195-6b9105cd3e45" },
+  { n = 23, title = "Too Pooped To Pop", mbid = "2fca05b1-6aa6-487d-9c16-514b460ecd86" },
+  { n = 24, title = "Confessing the Blues", mbid = "4c700ea3-e932-4367-aa37-e74f97eb68b0" },
+  { n = 25, title = "Bye Bye Johnny", mbid = "cd722d4a-cd1c-4489-ac75-d81e02eef29f" },
+  { n = 26, title = "Thirty Days", mbid = "9256cdcf-f88e-4029-a4ed-70117121d43c" },
+  { n = 27, title = "Jaguar and Thunderbird", mbid = "969c8cb2-2053-44b6-a5ab-f17855760cab" },
+  { n = 28, title = "Jo Jo Gunne", mbid = "d0b439d3-0c38-4117-b5cf-db953ca41ecf" },
+  { n = 29, title = "I'm Talking About You", mbid = "032f01a2-fb70-42ee-8a61-310d26a60cfe" },
+  { n = 30, title = "You Can't Catch Me", mbid = "5fa179df-1784-4a99-82be-19ec4272ed85" },
+]
+
+[[release]]
+mbid = "bcdddc95-613a-4494-ba82-1567ac9f9d7f"
+title = "Chuck"
+type = "album"
+date = "2017-06-09"
+tracks = [
+  { n = 1, title = "Wonderful Woman", mbid = "d8dd04a2-d453-4de3-9fdf-f06a00012b40" },
+  { n = 2, title = "Big Boys", mbid = "ca440577-9240-4bd6-8be0-1ed8ce82fca1" },
+  { n = 3, title = "You Go to My Head", mbid = "3cb9e32b-636f-47a2-bbf6-812dfe231f10" },
+  { n = 4, title = "3/4 Time (Enchiladas)", mbid = "e0e65d78-6926-4657-8d8a-619999b595a3" },
+  { n = 5, title = "Darlin'", mbid = "9f72d09d-6647-4873-a090-b6ebed2a3153" },
+  { n = 6, title = "Lady B. Goode", mbid = "773acf44-427f-49ec-bf05-3afd95b58795" },
+  { n = 7, title = "She Still Loves You", mbid = "cd67f05b-38bd-4bfa-bdb9-bfbbc900e17f" },
+  { n = 8, title = "Jamaica Moon", mbid = "c031f248-e9cb-4bd0-b59a-10a27b482b6c" },
+  { n = 9, title = "Dutchman", mbid = "b7505f1c-621c-4d4f-bbd0-57d07e4fa0a6" },
+  { n = 10, title = "Eyes of Man", mbid = "7609ce92-9790-4f03-9450-e65efede8e98" },
+]
+
+[[release]]
+mbid = "f36633be-ab10-4cf1-bfc6-4df442338c71"
+title = "Run Rudolph Run"
+type = "single"
+date = "2018-02-03"
+tracks = [
+  { n = 1, title = "Run Rudolph Run", mbid = "3ef909e8-73ac-4279-a308-6c16bea6ab5c" },
+]
+
+[[release]]
+mbid = "cf4c75d8-b926-4283-8c42-b3e09484ce78"
+title = "Reelin' And Rockin' - 60 Essential Recordings"
+type = "album"
+date = "2021"
+tracks = [
+  { n = 1, title = "Reelin' And Rockin'", mbid = "b30ce2c3-3510-466a-be78-f098164b92fe" },
+  { n = 2, title = "Maybellene", mbid = "1e3fc745-1298-4a72-bb53-c1f63dc47230" },
+  { n = 3, title = "Too Much Monkey Business", mbid = "a6c75bfe-7f6b-466a-89fb-ba145f3b6520" },
+  { n = 4, title = "Rock And Roll Music", mbid = "c83a0223-b593-407e-b11e-b36d65f354f3" },
+  { n = 5, title = "Carol", mbid = "0d64d3ac-9d5d-443e-80fd-76fcf1522503" },
+  { n = 6, title = "Around And Around", mbid = "d34a4e38-2a35-4df4-aaf9-e7c346c755a5" },
+  { n = 7, title = "Back In The USA", mbid = "daa5a548-127c-474b-9fe6-8a7a7995536c" },
+  { n = 8, title = "Thirty Days (To Come Back Home)", mbid = "904072d2-9b94-4481-ab7c-239aae02631d" },
+  { n = 9, title = "Wee Wee Hours", mbid = "ddd85267-3e18-4346-b82e-418804d683c5" },
+  { n = 10, title = "Havana Moon", mbid = "9d8024c8-5a7a-4ad3-8720-31a985e8a972" },
+  { n = 11, title = "The Downbound Train", mbid = "e9cfc232-0e49-450d-99be-7aee6148ec92" },
+  { n = 12, title = "No Money Down", mbid = "552e977a-0758-4b8a-a53a-8e3bf6416234" },
+  { n = 13, title = "Deep Feeling", mbid = "50628b73-9cca-4978-8347-7cb2a91d4e8a" },
+  { n = 14, title = "Oh Baby Doll", mbid = "49034985-0c61-4dc8-82b4-f87c3316b7f1" },
+  { n = 15, title = "Berry Pickin'", mbid = "9ff8d59b-9e55-46ee-be46-dbf45b0eece4" },
+  { n = 16, title = "Beautiful Delilah", mbid = "b4109048-171b-4c58-837b-0198b6503e75" },
+  { n = 17, title = "Blue Feeling", mbid = "cdd248c7-c194-4b8b-be4d-1a9374e319ad" },
+  { n = 18, title = "It Don't Take But A Few Minutes", mbid = "c36c7c16-aad7-4feb-a9f1-81cb2edf47ea" },
+  { n = 19, title = "Anthony Boy", mbid = "71aabb5e-b250-4354-9f36-2b77913d148a" },
+  { n = 20, title = "Jo Jo Gunne", mbid = "bf1097a7-d9e0-4111-a308-00b9099c00fc" },
+  { n = 21, title = "Johnny B. Goode", mbid = "805b38c1-7f17-4b34-a14f-275b17d7559d" },
+  { n = 22, title = "Brown-Eyed Handsome Man", mbid = "b99d20ae-479b-4acf-9389-3545be1814c3" },
+  { n = 23, title = "Run Rudolph Run", mbid = "06ad1a92-60b1-4bcc-93bf-61fe838d5035" },
+  { n = 24, title = "Almost Grown", mbid = "ab3af9da-9db0-4e6b-b1a5-eee10fc1aadd" },
+  { n = 25, title = "Sweet Little Rock And Roller", mbid = "fa2532e4-c666-47a8-b0c0-6277ca5b942c" },
+  { n = 26, title = "Come On", mbid = "acda1e90-8581-43c4-b5d5-52dfc607da78" },
+  { n = 27, title = "Memphis, Tennessee", mbid = "d4d98fd2-8930-4084-b782-13ef608f8047" },
+  { n = 28, title = "Rockin' At The Philharmonic", mbid = "a285edde-dae9-4e40-a37a-a486e4351737" },
+  { n = 29, title = "Vacation Time", mbid = "18e92713-d631-4d15-ba08-f20f788be565" },
+  { n = 30, title = "Childhood Sweetheart", mbid = "334d5b95-cbef-4e15-83c9-e99e064606e4" },
+  { n = 31, title = "Jaguar And Thunderbird", mbid = "1142d60e-b219-48a4-a2bc-5606b5a73e10" },
+  { n = 32, title = "Bye Bye, Johnny", mbid = "1f68e27c-e180-434e-b3c6-1fa29b7d0132" },
+  { n = 33, title = "Worried Life Blues", mbid = "a1d7c083-4c1e-49e3-8485-85228f053a1e" },
+  { n = 34, title = "Down The Road Apiece", mbid = "50c1d5be-fc6d-4e97-95a6-bf336cee39e2" },
+  { n = 35, title = "Drifting Heart", mbid = "4c8dd6f6-16a4-4590-9a21-7cf4ef0c1051" },
+  { n = 36, title = "In-Go", mbid = "5b90cac2-a784-462d-b002-bf1d5fdf4b7c" },
+  { n = 37, title = "Confessin' The Blues", mbid = "53731f05-89e6-4d28-aa4d-746298727c9a" },
+  { n = 38, title = "Mad Lad", mbid = "b808826f-6cee-4fc5-a751-2cc280baa876" },
+  { n = 39, title = "I Got To Find My Baby", mbid = "c1e7348c-32dd-451d-a90f-88c175073d88" },
+  { n = 40, title = "Roly Poly", mbid = "1a8747f2-2dd9-4704-b2e9-684360a6320d" },
+  { n = 41, title = "Roll Over Beethoven", mbid = "8f518416-468f-4fe5-b272-00738d41e447" },
+  { n = 42, title = "Sweet Little Sixteen", mbid = "88fe0f37-7539-4775-9b1e-f40a026dff28" },
+  { n = 43, title = "You Can't Catch Me", mbid = "4436c1aa-d962-463a-97cc-6cb586dd6260" },
+  { n = 44, title = "School Day (Ring! Ring! Goes The Bell)", mbid = "0e1f290f-1959-4098-b9b6-e7d1dfc9a71e" },
+  { n = 45, title = "Little Queenie", mbid = "ffb56c20-9664-48e4-8e46-a38bfd40e8ef" },
+  { n = 46, title = "Let It Rock", mbid = "34a47d64-703d-49da-80da-e5a5a4dc22af" },
+  { n = 47, title = "I'm Talking About You", mbid = "70a23330-9251-49c8-900a-98e8cdb36b83" },
+  { n = 48, title = "Don't You Lie to Me", mbid = "8e18faff-83ee-431d-abf2-c879924ac27a" },
+  { n = 49, title = "Route 66", mbid = "e54c0f4a-b4d6-4cad-99d6-cc9978657138" },
+  { n = 50, title = "Driftin' Blues", mbid = "07832a6c-5486-441c-96f0-f1b92fa90761" },
+  { n = 51, title = "How You've Changed", mbid = "d0b30833-bd48-4c96-bd0c-301606ccfaad" },
+  { n = 52, title = "Go Go Go", mbid = "5bd99b06-4656-4927-97c4-9e9ea323210d" },
+  { n = 53, title = "Our Little Rendezvous", mbid = "82a5ec1d-0ec6-4cd0-83a1-746312d21aea" },
+  { n = 54, title = "Rip It Up", mbid = "3d138e68-aaa8-4837-b10e-609e0d3bca98" },
+  { n = 55, title = "Betty Jean", mbid = "4dd5d0de-8394-463a-89e2-9dc2565d78fd" },
+  { n = 56, title = "Sweet Sixteen", mbid = "52f456b6-2b99-4ec0-a87d-9e3ef51dd80c" },
+  { n = 57, title = "Run Around", mbid = "9756da48-5843-455a-be8c-4d428236acbf" },
+  { n = 58, title = "Stop And Listen", mbid = "076e3fcc-87e5-4d98-846b-b4210982a235" },
+  { n = 59, title = "Away From You", mbid = "e95bf562-3d72-4923-a310-a80ce96ae135" },
+  { n = 60, title = "Little Star", mbid = "ab6d1bce-2119-420d-b3ec-7bcb73382f7c" },
+]
