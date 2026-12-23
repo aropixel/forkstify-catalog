@@ -5,4 +5,25 @@ spotify = "4znPt0HV6Ik0iR8sR4GAJE"
 begin = "1977"
 origin = "Kiel"
 
-tags = ["de"]
+tags = ["shoegaze", "electronica", "ambient", "dream-pop", "de"]
+
+tops = [
+  "Knuddelmaus",
+  "On My Own",
+  "Gone Forever",
+  "A Letter From Home",
+  "Monday ‐ Paracetamol",
+  "Clear Day",
+  "Blumenthal",
+  "Stars",
+  "Wherever You Are",
+  "A Strangely Isolated Place",
+]
+
+links = [
+  { to = "m83", type = "similar", proximity = 4, note = "Big, hazy synth soundscapes that blend shoegaze with electronica." },
+  { to = "tycho", type = "similar", proximity = 4, note = "Warm, melodic downtempo electronica; he remixed Schnauss." },
+  { to = "slowdive", type = "influence", proximity = 4, note = "Shoegaze band whose dreamy guitar haze his electronic sound draws on." },
+  { to = "robin-guthrie", type = "similar", proximity = 4, note = "Cocteau Twins guitarist with the same ethereal sound; the two remixed each other." },
+  { to = "boards-of-canada", type = "similar", proximity = 3, note = "Nostalgic, washed-out melodic electronica." },
+]

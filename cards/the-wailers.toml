@@ -6,4 +6,25 @@ begin = "1963"
 end = "1974"
 origin = "Kingston"
 
-tags = ["jm", "60s"]
+tags = ["roots-reggae", "ska", "rocksteady", "reggae", "jm", "60s"]
+
+tops = [
+  "Simmer Down",
+  "Stir It Up",
+  "Get Up, Stand Up",
+  "Concrete Jungle",
+  "I Shot the Sheriff",
+  "Small Axe",
+  "Duppy Conqueror",
+  "Burnin’ and Lootin’",
+  "Slave Driver",
+  "One Love",
+]
+
+links = [
+  { to = "toots-and-the-maytals", type = "scene", proximity = 4, note = "Jamaican vocal group that went from ska to reggae at the same time." },
+  { to = "the-heptones", type = "scene", proximity = 4, note = "Kingston harmony trio of the rocksteady and reggae years." },
+  { to = "burning-spear", type = "similar", proximity = 4, note = "Conscious Rasta roots reggae." },
+  { to = "the-abyssinians", type = "similar", proximity = 3, note = "Spiritual Rasta harmony roots reggae." },
+  { to = "the-skatalites", type = "scene", proximity = 3, note = "Studio One ska band of the Wailers' early years." },
+]

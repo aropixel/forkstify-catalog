@@ -5,4 +5,26 @@ spotify = "2Sp19cOHSqAUlE64hekARW"
 begin = "1989"
 origin = "Bellshill"
 
-tags = ["uk", "80s"]
+tags = ["power-pop", "jangle-pop", "indie-rock", "alternative-rock", "uk", "80s"]
+
+tops = [
+  "Everything Flows",
+  "Star Sign",
+  "The Concept",
+  "What You Do to Me",
+  "Sparky's Dream",
+  "Neil Jung",
+  "Ain't That Enough",
+  "I Don't Want Control of You",
+  "Mellow Doubt",
+  "Radio",
+]
+
+links = [
+  { to = "big-star", type = "influence", proximity = 5, note = "Their core blueprint of harmony-laden power pop." },
+  { to = "the-byrds", type = "influence", proximity = 4, note = "Jangling 12-string guitars and close harmonies." },
+  { to = "the-posies", type = "similar", proximity = 4, note = "90s power pop with Big Star harmonies." },
+  { to = "matthew-sweet", type = "similar", proximity = 4, note = "Fuzzy guitar power pop of the early 90s." },
+  { to = "bmx-bandits", type = "scene", proximity = 4, note = "Bellshill/Glasgow indie pop scene with shared members." },
+  { to = "the-vaselines", type = "scene", proximity = 3, note = "Glasgow indie pop scene of the late 80s." },
+]

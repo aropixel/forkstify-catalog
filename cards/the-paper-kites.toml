@@ -4,4 +4,26 @@ mbid = "a9d1d9b5-968c-486d-8a97-6077885f2ab8"
 spotify = "79hrYiudVcFyyxyJW0ipTy"
 begin = "2010"
 
-tags = ["au", "2010s"]
+tags = ["indie-folk", "folk-pop", "indie-pop", "dream-pop", "au", "2010s"]
+
+tops = [
+  "Bloom",
+  "St Clarity",
+  "Featherstone",
+  "Paint",
+  "Electric Indigo",
+  "Revelator Eyes",
+  "Woke Up from a Dream",
+  "Without Your Love",
+  "Deep Burn Blue",
+  "Halcyon",
+]
+
+links = [
+  { to = "novo-amor", type = "similar", proximity = 4, note = "Hushed, atmospheric indie folk with soft falsetto vocals." },
+  { to = "hollow-coves", type = "similar", proximity = 4, note = "Gentle Australian acoustic indie folk." },
+  { to = "angus-and-julia-stone", type = "scene", proximity = 4, note = "Australian folk-pop with intimate boy-girl harmonies." },
+  { to = "bon-iver", type = "influence", proximity = 4, note = "Model for their reverb-heavy, melancholic folk." },
+  { to = "iron-and-wine", type = "similar", proximity = 4, note = "Whispered, delicate folk songwriting." },
+  { to = "gregory-alan-isakov", type = "similar", proximity = 3, note = "Wistful, cinematic folk." },
+]

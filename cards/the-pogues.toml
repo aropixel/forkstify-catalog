@@ -6,4 +6,25 @@ begin = "1982"
 end = "2014"
 origin = "London"
 
-tags = ["uk", "80s"]
+tags = ["celtic-punk", "irish-folk", "folk-punk", "folk-rock", "uk", "80s"]
+
+tops = [
+  "Fairytale of New York",
+  "Dirty Old Town",
+  "A Rainy Night in Soho",
+  "A Pair of Brown Eyes",
+  "Sally MacLennane",
+  "If I Should Fall From Grace With God",
+  "The Irish Rover",
+  "Streams of Whiskey",
+  "Thousands Are Sailing",
+  "The Body of an American",
+]
+
+links = [
+  { to = "dropkick-murphys", type = "influence", proximity = 4, note = "Celtic punk band heavily shaped by the Pogues." },
+  { to = "flogging-molly", type = "influence", proximity = 4, note = "Built their Irish-punk sound on the Pogues' template." },
+  { to = "the-dubliners", type = "influence", proximity = 4, note = "Irish folk tradition the band drew on; they recorded The Irish Rover together." },
+  { to = "the-men-they-couldn-t-hang", type = "scene", proximity = 4, note = "1980s London folk-punk contemporaries." },
+  { to = "the-clash", type = "influence", proximity = 3, note = "London punk spirit behind the band; Joe Strummer later toured with them." },
+]

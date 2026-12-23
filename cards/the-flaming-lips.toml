@@ -5,4 +5,26 @@ spotify = "16eRpMNXSQ15wuJoeqguaB"
 begin = "1983"
 origin = "Oklahoma City"
 
-tags = ["us", "80s"]
+tags = ["neo-psychedelia", "psychedelic-rock", "alternative-rock", "art-rock", "us", "80s"]
+
+tops = [
+  "Do You Realize??",
+  "She Don’t Use Jelly",
+  "Race for the Prize",
+  "Yoshimi Battles the Pink Robots, Part 1",
+  "Waitin' for a Superman",
+  "Fight Test",
+  "The W.A.N.D.",
+  "Bad Days",
+  "The Spark That Bled",
+  "Turn It On",
+]
+
+links = [
+  { to = "mercury-rev", type = "similar", proximity = 5, note = "Lush orchestral neo-psychedelia; the two bands shared members and grew up together." },
+  { to = "spiritualized", type = "similar", proximity = 4, note = "Grand, symphonic space-rock of the same late-90s moment." },
+  { to = "the-beach-boys", type = "influence", proximity = 4, note = "The Soft Bulletin owes a lot to Pet Sounds-era Brian Wilson." },
+  { to = "pink-floyd", type = "influence", proximity = 4, note = "Big psychedelic influence; the Lips even remade The Dark Side of the Moon." },
+  { to = "mgmt", type = "similar", proximity = 3, note = "Playful, colourful psychedelic pop that follows on from the Lips." },
+  { to = "grandaddy", type = "similar", proximity = 3, note = "Wistful, synth-flecked indie rock about technology and longing." },
+]

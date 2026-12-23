@@ -5,4 +5,24 @@ spotify = "4tWFXbJnjC9lM3UzmOpUiR"
 begin = "1996"
 origin = "Detroit"
 
-tags = ["us", "90s"]
+tags = ["garage-rock-revival", "garage-rock", "soul", "garage-punk", "us", "90s"]
+
+tops = [
+  "Cha-Cha Twist",
+  "Putty (In Your Hands)",
+  "Hey Sailor",
+  "Village of Love",
+  "Shout Bama Lama",
+  "Ya Ya Ya (Looking for My Baby)",
+  "Insane Asylum",
+  "Bad Girl",
+  "Laughing at You",
+  "Can't Do Without You",
+]
+
+links = [
+  { to = "the-dirtbombs", type = "scene", proximity = 5, note = "Detroit garage bands mixing soul covers with raw rock'n'roll." },
+  { to = "the-white-stripes", type = "scene", proximity = 4, note = "Part of the late-90s Detroit garage rock revival." },
+  { to = "the-gories", type = "influence", proximity = 4, note = "Detroit garage pioneers who worked raw R&B and soul into their sound." },
+  { to = "the-von-bondies", type = "scene", proximity = 3, note = "Detroit garage rock revival bands of the same era." },
+]

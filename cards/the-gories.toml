@@ -5,4 +5,27 @@ spotify = "5tcr1ujTO3Q0WH2wkY7RWh"
 begin = "1986"
 origin = "Detroit"
 
-tags = ["us", "80s"]
+tags = ["garage-punk", "garage-rock", "punk-blues", "us", "80s"]
+
+tops = [
+  "Nitroglycerine",
+  "Thunderbird ESQ",
+  "Hate",
+  "Smashed",
+  "You Little Nothing",
+  "Charm Bag",
+  "Ghostrider",
+  "Boogie Chillun",
+  "Telepathic",
+  "Baby Say Unh!",
+]
+
+links = [
+  { to = "oblivians", type = "similar", proximity = 5, note = "Raw, bassless, blues-soaked garage punk from the same early-90s underground." },
+  { to = "the-cramps", type = "influence", proximity = 4, note = "Primitive voodoo rock'n'roll that shaped the Gories' trashy sound." },
+  { to = "the-white-stripes", type = "influence", proximity = 4, note = "Detroit garage-blues duo that cited the Gories as a key forerunner." },
+  { to = "pussy-galore", type = "similar", proximity = 4, note = "Bassless, noisy late-80s deconstruction of garage and blues." },
+  { to = "thee-headcoats", type = "similar", proximity = 4, note = "Billy Childish's lo-fi primitive garage rock in the same spirit." },
+  { to = "bo-diddley", type = "influence", proximity = 4, note = "His jungle beat and R&B stomp underpin many Gories songs." },
+  { to = "the-jon-spencer-blues-explosion", type = "similar", proximity = 3, note = "Bassless trio mangling blues into punk." },
+]

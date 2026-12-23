@@ -6,4 +6,26 @@ begin = "1994"
 end = "1999"
 origin = "Raleigh"
 
-tags = ["us", "90s"]
+tags = ["alternative-country", "americana", "country-rock", "us", "90s"]
+
+tops = [
+  "16 Days",
+  "Houses on the Hill",
+  "Excuse Me While I Break My Own Heart Tonight",
+  "Faithless Street",
+  "Avenues",
+  "Don't Wanna Know Why",
+  "Jacksonville Skyline",
+  "Yesterday’s News",
+  "Inn Town",
+  "Hard Luck Story",
+]
+
+links = [
+  { to = "uncle-tupelo", type = "similar", proximity = 5, note = "The founding alt-country band Whiskeytown followed." },
+  { to = "son-volt", type = "similar", proximity = 4, note = "A peer in 90s alt-country." },
+  { to = "wilco", type = "similar", proximity = 4, note = "Another 90s alt-country band, the No Depression generation." },
+  { to = "gram-parsons", type = "influence", proximity = 4, note = "The country-rock template behind their sound." },
+  { to = "the-jayhawks", type = "similar", proximity = 4, note = "Harmony-rich alt-country and Americana." },
+  { to = "old-97-s", type = "similar", proximity = 3, note = "Punky 90s alt-country contemporaries." },
+]

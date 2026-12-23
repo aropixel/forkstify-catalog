@@ -6,4 +6,26 @@ begin = "1963"
 end = "1983"
 origin = "Newcastle upon Tyne"
 
-tags = ["uk", "60s"]
+tags = ["british-rhythm-and-blues", "british-blues", "beat-music", "rock", "uk", "60s"]
+
+tops = [
+  "The House of the Rising Sun",
+  "We’ve Gotta Get Out of This Place",
+  "Don’t Let Me Be Misunderstood",
+  "It’s My Life",
+  "Don’t Bring Me Down",
+  "Boom Boom",
+  "Baby, Let Me Take You Home",
+  "I’m Crying",
+  "Inside Looking Out",
+  "Bring It on Home to Me",
+]
+
+links = [
+  { to = "them", type = "similar", proximity = 5, note = "Gritty British R&B beat group of 1964–66 with a powerful frontman." },
+  { to = "the-rolling-stones", type = "similar", proximity = 4, note = "Fellow British Invasion band built on US blues and R&B." },
+  { to = "the-yardbirds", type = "similar", proximity = 4, note = "British R&B scene of the mid-60s." },
+  { to = "manfred-mann", type = "scene", proximity = 3, note = "R&B-rooted British Invasion hitmakers of the same years." },
+  { to = "the-spencer-davis-group", type = "similar", proximity = 4, note = "Organ-driven British R&B with a soulful singer." },
+  { to = "john-lee-hooker", type = "influence", proximity = 3, note = "The American blues they covered and built on." },
+]

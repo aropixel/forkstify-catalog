@@ -5,4 +5,26 @@ spotify = "47opbYEKDjXnRk9uLscp11"
 begin = "1961"
 origin = "Houston"
 
-tags = ["us"]
+tags = ["contemporary-gospel", "urban-contemporary-gospel", "gospel", "contemporary-r-and-b", "us"]
+
+tops = [
+  "Open My Heart",
+  "Through the Storm",
+  "The Battle Is the Lord's",
+  "Yeah",
+  "I Gotta Believe",
+  "Victory",
+  "Never Give Up",
+  "Be Blessed",
+  "Day by Day",
+  "Someone Watching Over You",
+]
+
+links = [
+  { to = "cece-winans", type = "similar", proximity = 5, note = "Leading female voice of R&B-flavored contemporary gospel." },
+  { to = "kirk-franklin", type = "scene", proximity = 4, note = "Defined urban contemporary gospel in the same 90s–2000s era." },
+  { to = "donnie-mcclurkin", type = "similar", proximity = 4, note = "Polished contemporary gospel that crossed over to the mainstream." },
+  { to = "fred-hammond", type = "similar", proximity = 4, note = "Contemporary gospel and praise music with R&B roots." },
+  { to = "mary-mary", type = "similar", proximity = 3, note = "Gospel with urban R&B production that crossed over to R&B radio." },
+  { to = "shirley-caesar", type = "influence", proximity = 3, note = "Gospel matriarch whose tradition Adams carries on." },
+]

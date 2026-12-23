@@ -5,4 +5,25 @@ spotify = "3AmgGrYHXqgbmZ2yKoIVzO"
 begin = "2004"
 origin = "Los Angeles"
 
-tags = ["us", "2000s"]
+tags = ["indie-rock", "dream-pop", "post-punk", "art-rock", "us", "2000s"]
+
+tops = [
+  "Undertow",
+  "Love Is to Die",
+  "Elephants",
+  "Shadows",
+  "Disco//Very",
+  "New Song",
+  "Billie Holiday",
+  "Bees",
+  "Composure",
+  "Whiteout",
+]
+
+links = [
+  { to = "the-xx", type = "similar", proximity = 4, note = "Minimal, moody, bass-driven indie with hushed vocals." },
+  { to = "beach-house", type = "similar", proximity = 4, note = "Hazy, hypnotic dream pop." },
+  { to = "cocteau-twins", type = "influence", proximity = 4, note = "Ethereal guitar textures and layered female vocals." },
+  { to = "savages", type = "similar", proximity = 3, note = "All-female band with a post-punk drive." },
+  { to = "siouxsie-and-the-banshees", type = "influence", proximity = 3, note = "Dark, rhythmic post-punk lineage." },
+]

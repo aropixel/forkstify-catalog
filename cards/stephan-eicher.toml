@@ -5,4 +5,24 @@ spotify = "29My6ypNwcVp0mjpy3sX2E"
 begin = "1960"
 origin = "Münchenbuchsee"
 
-tags = ["ch"]
+tags = ["chanson-francaise", "pop-rock", "singer-songwriter", "new-wave", "ch"]
+
+tops = [
+  "Déjeuner en paix",
+  "Combien de temps",
+  "Pas d’ami (comme toi)",
+  "Hemmige",
+  "Des hauts, des bas",
+  "Two People in a Room",
+  "Tu ne me dois rien",
+  "Ce peu d’amour",
+  "Guggisberglied",
+  "Rivière",
+]
+
+links = [
+  { to = "alain-bashung", type = "similar", proximity = 4, note = "Arty, rock-leaning French chanson from the same era." },
+  { to = "jean-louis-murat", type = "similar", proximity = 3, note = "Melancholy 80s–90s French pop-rock singer-songwriter." },
+  { to = "etienne-daho", type = "similar", proximity = 3, note = "Francophone new wave turned refined pop chanson." },
+  { to = "zuri-west", type = "scene", proximity = 3, note = "Bernese-dialect rock from the same Swiss scene." },
+]

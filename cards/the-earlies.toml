@@ -4,4 +4,23 @@ mbid = "6c876a81-961e-4841-ae87-8a6b427c32eb"
 spotify = "5TDKWyd5aI3qGguJ8mtrWw"
 origin = "Abilene"
 
-tags = []
+tags = ["psychedelic-pop", "chamber-pop", "neo-psychedelia", "indie-rock"]
+
+tops = [
+  "Morning Wonder",
+  "Bring It Back Again",
+  "One of Us Is Dead",
+  "Slow Man's Dream",
+  "Wayward Song",
+  "Burn the Liars",
+  "Enemy Chorus",
+  "25 Easy Pieces",
+]
+
+links = [
+  { to = "mercury-rev", type = "similar", proximity = 5, note = "Lush, orchestral, dreamy psychedelic pop." },
+  { to = "the-flaming-lips", type = "similar", proximity = 4, note = "Big, symphonic psych-pop with odd electronics." },
+  { to = "grandaddy", type = "similar", proximity = 4, note = "Spacey, wistful indie rock mixing synths and acoustic sounds." },
+  { to = "the-polyphonic-spree", type = "similar", proximity = 3, note = "Large-ensemble Texas symphonic pop from the same years." },
+  { to = "micah-p-hinson", type = "scene", proximity = 3, note = "Abilene songwriter whose early albums the Earlies produced and played on." },
+]

@@ -6,4 +6,26 @@ begin = "1984"
 end = "2017"
 origin = "Manchester"
 
-tags = ["uk", "80s"]
+tags = ["madchester", "alternative-rock", "neo-psychedelia", "jangle-pop", "uk", "80s"]
+
+tops = [
+  "I Wanna Be Adored",
+  "Fools Gold 9.53",
+  "She Bangs the Drums",
+  "Waterfall",
+  "I Am the Resurrection",
+  "Made of Stone",
+  "This Is the One",
+  "Sally Cinnamon",
+  "Love Spreads",
+  "Elephant Stone",
+]
+
+links = [
+  { to = "happy-mondays", type = "scene", proximity = 5, note = "The other leading band of the Madchester scene." },
+  { to = "inspiral-carpets", type = "scene", proximity = 4, note = "Manchester baggy band from the same years." },
+  { to = "the-charlatans", type = "similar", proximity = 4, note = "Baggy indie built on organ and groove, the same sound." },
+  { to = "primal-scream", type = "similar", proximity = 3, note = "Mix of indie rock and dance music from the same period." },
+  { to = "oasis", type = "influence", proximity = 4, note = "Directly inspired by the Roses' swagger and songs." },
+  { to = "the-byrds", type = "influence", proximity = 3, note = "The 1960s jangle and harmonies behind the debut." },
+]

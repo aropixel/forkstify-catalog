@@ -5,8 +5,26 @@ spotify = "2nszamLjZFgu3Yx77mKxuC"
 begin = "1994"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["trip-hop", "electronica", "instrumental-hip-hop", "alternative-rock", "uk", "90s"]
 
 links = [
   { to = "dj-shadow", type = "member", note = "member (…–…)" },
+  { to = "massive-attack", type = "similar", proximity = 4, note = "Dark, cinematic British trip hop with rotating guest vocalists." },
+  { to = "death-in-vegas", type = "similar", proximity = 4, note = "Psychedelic, rock-tinged electronica with guest singers." },
+  { to = "psychonauts", type = "scene", proximity = 4, note = "Mo' Wax labelmates in the same instrumental hip hop scene." },
+  { to = "portishead", type = "similar", proximity = 3, note = "Moody, filmic trip hop; also remixed UNKLE early on." },
+  { to = "dj-krush", type = "scene", proximity = 3, note = "Mo' Wax abstract hip hop beatmaker from the same circle." },
+]
+
+tops = [
+  "Rabbit in Your Headlights",
+  "Lonely Soul",
+  "Guns Blazing (Drums of Death, Part 1)",
+  "Eye for an Eye",
+  "In a State",
+  "Reign",
+  "Burn My Shadow",
+  "Bloodstain",
+  "Hold My Hand",
+  "Natural Selection",
 ]

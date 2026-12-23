@@ -5,4 +5,25 @@ spotify = "18M7pJRsgFVjEBZ5ufmJAp"
 begin = "2018"
 origin = "Dublin"
 
-tags = ["ie", "2010s"]
+tags = ["post-punk-revival", "post-punk", "alternative-rock", "ie", "2010s"]
+
+tops = [
+  "Feeling Fades",
+  "More Is Less",
+  "Green & Blue",
+  "Don't Cling To Life",
+  "On Twisted Ground",
+  "Ethel",
+  "Return My Head",
+  "Only Good Things",
+  "A Thousand Lives",
+  "Words Lost Meaning",
+]
+
+links = [
+  { to = "fontaines-d-c", type = "scene", proximity = 5, note = "Dublin post-punk contemporaries from the same late-2010s wave." },
+  { to = "idles", type = "similar", proximity = 4, note = "Intense post-punk revival band from the same era." },
+  { to = "shame", type = "similar", proximity = 4, note = "Brooding, high-energy post-punk from the same generation." },
+  { to = "joy-division", type = "influence", proximity = 4, note = "Their dark, baritone-led post-punk is a clear model." },
+  { to = "gilla-band", type = "scene", proximity = 3, note = "Noisy Dublin guitar band from the same scene." },
+]

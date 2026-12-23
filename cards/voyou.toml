@@ -5,4 +5,23 @@ spotify = "1nW5xWykLQ3wUUxIDQckex"
 begin = "1989"
 origin = "Lille"
 
-tags = []
+tags = ["indie-pop", "chanson-francaise", "art-pop"]
+
+tops = [
+  "Seul sur ton tandem",
+  "Papillon",
+  "Il neige",
+  "Les humains",
+  "On s'emmène avec toi",
+  "Les bruits de la ville",
+  "Dehors",
+  "L’Hiver",
+  "Les royaumes minuscules",
+]
+
+links = [
+  { to = "flavien-berger", type = "similar", proximity = 4, note = "Dreamy, poetic new French pop with electronic textures." },
+  { to = "henri-salvador", type = "influence", proximity = 4, note = "Voyou devoted a whole tribute album to Salvador's gentle, exotic chanson." },
+  { to = "clea-vincent", type = "scene", proximity = 3, note = "From the same wave of light, Brazil-tinged French pop." },
+  { to = "malik-djoudi", type = "similar", proximity = 3, note = "Soft, delicate contemporary French pop." },
+]

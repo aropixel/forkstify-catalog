@@ -5,4 +5,26 @@ spotify = "3fBmq4xVcd346QvErp6fko"
 begin = "1977"
 origin = "Bristol"
 
-tags = ["70s"]
+tags = ["post-punk", "experimental-rock", "dub", "funk", "70s"]
+
+tops = [
+  "She Is Beyond Good and Evil",
+  "We Are All Prostitutes",
+  "Thief of Fire",
+  "We Are Time",
+  "Where There’s a Will There’s a Way",
+  "Forces of Oppression",
+  "Don't Call Me Pain",
+  "Snow Girl",
+  "Citizen Zombie",
+  "Blood Money",
+]
+
+links = [
+  { to = "the-slits", type = "scene", proximity = 5, note = "Post-punk with dub influences; they shared a split single and were managed by the same people." },
+  { to = "gang-of-four", type = "similar", proximity = 4, note = "Political, funk-driven post-punk." },
+  { to = "public-image-ltd", type = "similar", proximity = 4, note = "Dub-heavy, abrasive late-70s post-punk." },
+  { to = "this-heat", type = "similar", proximity = 3, note = "Radical experimental post-punk from the same years." },
+  { to = "contortions", type = "similar", proximity = 3, note = "Jarring mix of free jazz, funk and punk." },
+  { to = "massive-attack", type = "influence", proximity = 3, note = "The Bristol bass-and-dub lineage the band helped start." },
+]

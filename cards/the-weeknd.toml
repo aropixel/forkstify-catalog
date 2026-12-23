@@ -5,4 +5,26 @@ spotify = "1Xyo4u8uXC1ZmMpatF05PJ"
 begin = "1990"
 origin = "Scarborough"
 
-tags = ["ca"]
+tags = ["alternative-r-and-b", "synth-pop", "contemporary-r-and-b", "pop", "ca"]
+
+tops = [
+  "Blinding Lights",
+  "Starboy",
+  "The Hills",
+  "Save Your Tears",
+  "Can't Feel My Face",
+  "Earned It (Fifty Shades of Grey)",
+  "Die for You",
+  "Wicked Games",
+  "I Feel It Coming",
+  "Call Out My Name",
+]
+
+links = [
+  { to = "drake", type = "scene", proximity = 4, note = "Toronto star who helped launch him; they share the moody OVO-era Toronto R&B sound." },
+  { to = "frank-ocean", type = "similar", proximity = 4, note = "A leading figure of the same early-2010s alternative R&B wave." },
+  { to = "michael-jackson", type = "influence", proximity = 4, note = "His falsetto and 80s pop-funk shaped Starboy and After Hours." },
+  { to = "partynextdoor", type = "similar", proximity = 4, note = "Toronto alternative R&B with the same dark, hazy atmosphere." },
+  { to = "miguel", type = "similar", proximity = 3, note = "Sensual, genre-bending contemporary R&B from the same era." },
+  { to = "bryson-tiller", type = "similar", proximity = 3, note = "Trap-soul R&B that grew out of the sound he helped popularize." },
+]

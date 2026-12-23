@@ -5,4 +5,26 @@ spotify = "1tqZaCwM57UFKjWoYwMLrw"
 begin = "1992"
 origin = "Jönköping"
 
-tags = ["se", "90s"]
+tags = ["indie-pop", "alternative-rock", "pop-rock", "lounge", "se", "90s"]
+
+tops = [
+  "Lovefool",
+  "My Favourite Game",
+  "Erase/Rewind",
+  "Carnival",
+  "For What It's Worth",
+  "Rise & Shine",
+  "I Need Some Fine Wine and You, You Need to Be Nicer",
+  "Hanging Around",
+  "Been It",
+  "Communication",
+]
+
+links = [
+  { to = "komeda", type = "similar", proximity = 4, note = "Swedish retro-flavoured indie pop from the same 1990s wave." },
+  { to = "the-wannadies", type = "scene", proximity = 4, note = "Fellow 1990s Swedish guitar-pop export with similar international breakthrough." },
+  { to = "saint-etienne", type = "similar", proximity = 4, note = "Sixties-tinged, female-fronted indie pop with a lounge sensibility." },
+  { to = "garbage", type = "similar", proximity = 3, note = "Darker, polished female-fronted alt-rock close to the Gran Turismo sound." },
+  { to = "the-concretes", type = "similar", proximity = 3, note = "Later Swedish indie pop drawing on the same sweet retro palette." },
+  { to = "kent", type = "scene", proximity = 3, note = "Leading Swedish alternative rock band of the same era." },
+]

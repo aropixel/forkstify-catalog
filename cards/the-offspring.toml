@@ -5,8 +5,27 @@ spotify = "5LfGQac0EIXyAN8aUwmNAQ"
 begin = "1984"
 origin = "Huntington Beach"
 
-tags = ["us", "80s"]
+tags = ["punk-rock", "pop-punk", "skate-punk", "alternative-rock", "us", "80s"]
 
 links = [
   { to = "rancid", type = "collab" },
+  { to = "bad-religion", type = "similar", proximity = 5, note = "Southern California melodic punk with fast, hook-driven songs; Smash was released on Bad Religion's Epitaph label." },
+  { to = "pennywise", type = "scene", proximity = 5, note = "Fellow South Bay/OC Epitaph skate-punk band from the same era." },
+  { to = "nofx", type = "scene", proximity = 4, note = "Leading figures of the 90s Californian skate-punk scene." },
+  { to = "green-day", type = "similar", proximity = 4, note = "Also broke punk into the mainstream in 1994." },
+  { to = "blink-182", type = "similar", proximity = 4, note = "Southern Californian pop punk with radio hits and humour." },
+  { to = "social-distortion", type = "influence", proximity = 3, note = "Orange County punk pioneers who shaped the band's early sound." },
+]
+
+tops = [
+  "Self Esteem",
+  "Come Out and Play",
+  "Pretty Fly (For a White Guy)",
+  "The Kids Aren't Alright",
+  "Why Don't You Get a Job?",
+  "Gone Away",
+  "You’re Gonna Go Far, Kid",
+  "Want You Bad",
+  "All I Want",
+  "Original Prankster",
 ]

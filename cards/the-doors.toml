@@ -6,4 +6,26 @@ begin = "1965"
 end = "1973"
 origin = "Venice"
 
-tags = ["us", "60s"]
+tags = ["psychedelic-rock", "acid-rock", "blues-rock", "us", "60s"]
+
+tops = [
+  "Light My Fire",
+  "Riders on the Storm",
+  "Break On Through (to the Other Side)",
+  "People Are Strange",
+  "Roadhouse Blues",
+  "The End",
+  "L.A. Woman",
+  "Love Me Two Times",
+  "Hello, I Love You",
+  "Touch Me",
+]
+
+links = [
+  { to = "love", type = "scene", proximity = 4, note = "Fellow LA psychedelic band on Elektra; Morrison wanted the Doors to be as big as Love." },
+  { to = "jefferson-airplane", type = "similar", proximity = 3, note = "Leading 1967 American psychedelic rock band." },
+  { to = "the-velvet-underground", type = "similar", proximity = 3, note = "Dark, literary late-60s rock with droning organ." },
+  { to = "iggy-and-the-stooges", type = "influence", proximity = 4, note = "Iggy Pop built much of his wild stage persona on Morrison's." },
+  { to = "echo-and-the-bunnymen", type = "influence", proximity = 4, note = "Brooding post-punk with Doors-like vocals and mood; Manzarek worked with them." },
+  { to = "the-cult", type = "influence", proximity = 3, note = "Ian Astbury's Morrison-style singing; he later fronted Manzarek and Krieger's revival band." },
+]

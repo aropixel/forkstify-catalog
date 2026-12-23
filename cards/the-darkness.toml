@@ -5,4 +5,25 @@ spotify = "5r1bdqzhgRoHC3YcCV6N5a"
 begin = "2000"
 origin = "Lowestoft"
 
-tags = ["uk", "2000s"]
+tags = ["hard-rock", "glam-metal", "glam-rock", "uk", "2000s"]
+
+tops = [
+  "I Believe in a Thing Called Love",
+  "Love Is Only a Feeling",
+  "Get Your Hands Off My Woman",
+  "Growing on Me",
+  "Christmas Time (Don’t Let the Bells End)",
+  "One Way Ticket",
+  "Friday Night",
+  "Is It Just Me?",
+  "Girlfriend",
+  "Black Shuck",
+]
+
+links = [
+  { to = "queen", type = "influence", proximity = 5, note = "Justin Hawkins' falsetto and the band's over-the-top theatrics come straight from Queen." },
+  { to = "thin-lizzy", type = "influence", proximity = 4, note = "Twin-guitar harmonies and a classic 70s hard rock swagger." },
+  { to = "ac-dc", type = "influence", proximity = 4, note = "Simple, riff-driven hard rock at the core of their sound." },
+  { to = "steel-panther", type = "similar", proximity = 4, note = "Tongue-in-cheek revival of 80s glam hard rock." },
+  { to = "def-leppard", type = "similar", proximity = 3, note = "Big, polished British hard rock with arena-sized hooks." },
+]

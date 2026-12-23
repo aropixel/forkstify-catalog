@@ -5,4 +5,25 @@ spotify = "4fSPtBgFPZzygkY6MehwQ7"
 begin = "1997"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["garage-rock-revival", "indie-rock", "post-punk-revival", "uk", "90s"]
+
+tops = [
+  "Don't Look Back Into the Sun",
+  "Can't Stand Me Now",
+  "What a Waster",
+  "Up the Bracket",
+  "Time for Heroes",
+  "What Became of the Likely Lads",
+  "Boys in the Band",
+  "Death on the Stairs",
+  "Music When the Lights Go Out",
+  "Gunga Din",
+]
+
+links = [
+  { to = "the-strokes", type = "similar", proximity = 4, note = "Leaders of the same early-2000s garage rock revival." },
+  { to = "the-clash", type = "influence", proximity = 4, note = "Model for their ragged punk energy; Mick Jones produced their albums." },
+  { to = "arctic-monkeys", type = "influence", proximity = 4, note = "British indie band they directly inspired." },
+  { to = "the-smiths", type = "influence", proximity = 3, note = "Romantic, very English guitar songwriting." },
+  { to = "the-kinks", type = "influence", proximity = 3, note = "Character-driven songs about English life." },
+]

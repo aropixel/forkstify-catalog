@@ -5,4 +5,26 @@ spotify = "0Sd7X8SxWV0AyDLbvd4uEu"
 begin = "1989"
 origin = "Oxford"
 
-tags = ["uk", "80s"]
+tags = ["shoegaze", "alternative-rock", "space-rock", "uk", "80s"]
+
+tops = [
+  "Son of Mustang Ford",
+  "Duel",
+  "Rave Down",
+  "Never Lose That Feeling",
+  "Last Train to Satansville",
+  "Sandblasted",
+  "Sci-Flyer",
+  "Last Day on Earth",
+  "For Seeking Heat",
+  "99th Dream",
+]
+
+links = [
+  { to = "ride", type = "scene", proximity = 5, note = "Fellow Oxford shoegaze band from the same era, also on Creation Records." },
+  { to = "catherine-wheel", type = "similar", proximity = 4, note = "Heavier, rock-leaning UK shoegaze with big guitar riffs." },
+  { to = "my-bloody-valentine", type = "similar", proximity = 4, note = "Creation labelmates and key names in the swirling-guitar shoegaze sound." },
+  { to = "slowdive", type = "scene", proximity = 3, note = "Thames Valley shoegaze contemporaries on Creation." },
+  { to = "dinosaur-jr", type = "similar", proximity = 4, note = "Loud, fuzzed-out guitar rock with laid-back vocals." },
+  { to = "husker-du", type = "influence", proximity = 3, note = "Their American noisy guitar rock fed Swervedriver's drive." },
+]

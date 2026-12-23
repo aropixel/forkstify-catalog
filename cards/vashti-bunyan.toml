@@ -5,4 +5,26 @@ spotify = "4chuPfKtATDZvbRLExsTp2"
 begin = "1945"
 origin = "Newcastle upon Tyne"
 
-tags = ["uk"]
+tags = ["psychedelic-folk", "folk", "chamber-folk", "freak-folk", "uk"]
+
+tops = [
+  "Diamond Day",
+  "Glow Worms",
+  "Rose Hip November",
+  "Some Things Just Stick in Your Mind",
+  "Train Song",
+  "Lately",
+  "Hidden",
+  "Swallow Song",
+  "Timothy Grub",
+  "Window Over the Bay",
+]
+
+links = [
+  { to = "nick-drake", type = "similar", proximity = 4, note = "Delicate English folk from the Joe Boyd circle with Robert Kirby arrangements, rediscovered years later." },
+  { to = "the-incredible-string-band", type = "scene", proximity = 4, note = "Same Joe Boyd scene; Robin Williamson played on Just Another Diamond Day." },
+  { to = "devendra-banhart", type = "influence", proximity = 4, note = "A leading freak-folk figure who championed her comeback and appeared on Lookaftering." },
+  { to = "joanna-newsom", type = "influence", proximity = 4, note = "New-weird-folk singer in her lineage who sang on Lookaftering." },
+  { to = "anne-briggs", type = "similar", proximity = 3, note = "Reclusive British folk singer with a pure, fragile voice." },
+  { to = "sibylle-baier", type = "similar", proximity = 3, note = "Intimate private-press folk of the 1970s, rediscovered decades later." },
+]

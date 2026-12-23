@@ -5,4 +5,24 @@ spotify = "44TGR1CzjKBxSHsSEy7bi9"
 begin = "1983"
 origin = "Tassin-la-Demi-Lune"
 
-tags = ["fr"]
+tags = ["art-pop", "orchestral", "cinematic-classical", "alternative-pop", "fr"]
+
+tops = [
+  "Run Boy Run",
+  "Iron",
+  "I Love You",
+  "The Golden Age",
+  "Goliath",
+  "Conquest of Spaces",
+  "Volcano",
+  "Pale Yellow",
+  "Guns for Hire (from the series Arcane League of Legends)",
+  "Stabat Mater",
+]
+
+links = [
+  { to = "son-lux", type = "similar", proximity = 4, note = "Cinematic, orchestral art pop full of heavy percussion." },
+  { to = "olafur-arnalds", type = "similar", proximity = 3, note = "Mixes neoclassical strings with electronics, between pop and film music." },
+  { to = "aurora", type = "similar", proximity = 3, note = "Epic, choral art pop with a mythic, cinematic feel." },
+  { to = "florence-the-machine", type = "similar", proximity = 3, note = "Big drums, choirs and an orchestral pop sound." },
+]

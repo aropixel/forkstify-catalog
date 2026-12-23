@@ -5,4 +5,27 @@ spotify = "763V8ZisRsw5kCoquzKTUp"
 begin = "1973"
 origin = "Grenoble"
 
-tags = ["fr"]
+tags = ["electroclash", "techno", "electro", "dark-wave", "fr"]
+
+tops = [
+  "Fadin' Away",
+  "Flesh & Bone",
+  "Dead Zone (original mix)",
+  "Just Play",
+  "Moskow Reise (original mix)",
+  "Radiation",
+  "Traces",
+  "Shockwave",
+  "Mumu (original mix)",
+  "Nothing Lasts",
+]
+
+links = [
+  { to = "david-carretta", type = "similar", proximity = 5, note = "French dark electro and EBM-tinged techno from the same electroclash wave." },
+  { to = "black-strobe", type = "scene", proximity = 4, note = "French dark disco/electroclash peers who remixed his tracks." },
+  { to = "terence-fixmer", type = "similar", proximity = 4, note = "French techno-body music with the same industrial coldness." },
+  { to = "dj-hell", type = "scene", proximity = 4, note = "International DeeJay Gigolos boss at the heart of the electroclash scene that released Hacker material." },
+  { to = "gesaffelstein", type = "influence", proximity = 4, note = "Younger French dark techno producer in the Hacker's lineage who remixed him." },
+  { to = "anthony-rother", type = "similar", proximity = 4, note = "Kraftwerk-inspired dark electro of the same era." },
+  { to = "vitalic", type = "scene", proximity = 3, note = "French electro-techno of the same generation." },
+]

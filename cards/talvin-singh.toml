@@ -5,4 +5,23 @@ spotify = "30Y7JOpiNgAGEhnkYPdI1P"
 begin = "1970"
 origin = "London"
 
-tags = ["uk"]
+tags = ["world-fusion", "drum-and-bass", "electronica", "downtempo", "uk"]
+
+tops = [
+  "Traveller",
+  "OK",
+  "Butterfly",
+  "Vikram the Vampire",
+  "Mombasstic",
+  "Eclipse",
+  "Sway of the Verses",
+  "Jogi",
+]
+
+links = [
+  { to = "nitin-sawhney", type = "scene", proximity = 5, note = "Key figure of London's Asian Underground scene, blending Indian music with electronic music." },
+  { to = "state-of-bengal", type = "scene", proximity = 4, note = "Asian Underground producer from the same late-1990s London club scene." },
+  { to = "karsh-kale", type = "similar", proximity = 4, note = "Tabla player and producer mixing Indian classical music with drum and bass." },
+  { to = "asian-dub-foundation", type = "scene", proximity = 3, note = "London band of the same scene, fusing South Asian sounds with jungle and dub." },
+  { to = "badmarsh-and-shri", type = "scene", proximity = 3, note = "Asian Underground duo mixing bansuri flute and electronic beats." },
+]

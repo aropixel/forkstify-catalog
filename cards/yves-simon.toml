@@ -5,4 +5,25 @@ spotify = "5mO8Od69mGuyF05i5ynaSE"
 begin = "1944"
 origin = "Choiseul"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "singer-songwriter", "fr"]
+
+tops = [
+  "Diabolo menthe",
+  "Au pays des merveilles de Juliet",
+  "J'ai rêvé New-York",
+  "Les Gauloises bleues",
+  "Amazoniaque",
+  "Respirer, chanter",
+  "Les Héros de Barbès",
+  "Raconte-toi",
+  "Nous nous sommes tant aimés",
+  "Manhattan",
+]
+
+links = [
+  { to = "alain-souchon", type = "similar", proximity = 4, note = "Gentle, literate French songwriting of the 1970s." },
+  { to = "michel-jonasz", type = "scene", proximity = 3, note = "A 1970s Paris singer-songwriter of the same generation." },
+  { to = "laurent-voulzy", type = "similar", proximity = 3, note = "Melodic, dreamy French pop-chanson." },
+  { to = "maxime-le-forestier", type = "scene", proximity = 3, note = "Folk-tinged French singer-songwriter of the 1970s." },
+  { to = "alain-chamfort", type = "similar", proximity = 3, note = "A refined, romantic French pop singer of the same era." },
+]

@@ -6,4 +6,24 @@ begin = "1983"
 end = "1988"
 origin = "Kingston upon Hull"
 
-tags = ["uk", "80s"]
+tags = ["jangle-pop", "indie-pop", "uk", "80s"]
+
+tops = [
+  "Happy Hour",
+  "Caravan of Love",
+  "Build",
+  "Me and the Farmer",
+  "Five Get Over Excited",
+  "Think for a Minute",
+  "Sheep",
+  "Flag Day",
+  "There Is Always Something There to Remind Me",
+]
+
+links = [
+  { to = "the-smiths", type = "scene", proximity = 4, note = "1980s British jangle-guitar indie pop with sharp lyrics." },
+  { to = "billy-bragg", type = "scene", proximity = 4, note = "Left-wing 1980s British songwriting with a Christian-socialist streak." },
+  { to = "aztec-camera", type = "similar", proximity = 3, note = "Bright, jangly 1980s indie pop." },
+  { to = "orange-juice", type = "influence", proximity = 3, note = "Soul-tinged jangle pop that led to the Housemartins' sound." },
+  { to = "the-style-council", type = "scene", proximity = 3, note = "Soul-influenced political pop from 1980s Britain." },
+]

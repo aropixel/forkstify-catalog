@@ -3,4 +3,23 @@ name = "Vîrus"
 mbid = "6b0a4168-2164-4370-be8b-d78a87f5e888"
 spotify = "26zKoB7KHmTOTd7qHDO4LL"
 
-tags = ["fr"]
+tags = ["hip-hop", "underground-hip-hop", "hardcore-hip-hop", "fr"]
+
+tops = [
+  "Des fins...",
+  "Champion's League",
+  "Faîtes entrer l’accusé",
+  "Zavatta rigole plus",
+  "Les Risques du sous-métier",
+  "Le Vif du budget",
+  "Navarre (Self Madman)",
+  "Sale défaite",
+  "Marquis de Florimont",
+  "ÉTRETAT",
+]
+
+links = [
+  { to = "klub-des-loosers", type = "similar", proximity = 4, note = "Dark, misanthropic, wordplay-heavy French rap." },
+  { to = "lucio-bukowski", type = "similar", proximity = 4, note = "Literary, gloomy French underground rap." },
+  { to = "casey", type = "similar", proximity = 3, note = "Raw, bleak and uncompromising French rap writing." },
+]

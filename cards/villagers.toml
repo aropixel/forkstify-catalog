@@ -5,4 +5,26 @@ spotify = "2m1l9MLSslzup4vvokKgvQ"
 begin = "2008"
 origin = "Dún Laoghaire"
 
-tags = ["ie", "2000s"]
+tags = ["indie-folk", "chamber-folk", "singer-songwriter", "indie-rock", "ie", "2000s"]
+
+tops = [
+  "Becoming a Jackal",
+  "Nothing Arrived",
+  "The Waves",
+  "Courage",
+  "Ship of Promises",
+  "Home",
+  "The Pact (I'll Be Your Fever)",
+  "Occupy Your Mind",
+  "Fool",
+  "Everything I Am Is Yours",
+]
+
+links = [
+  { to = "bright-eyes", type = "similar", proximity = 4, note = "Both are intense, wordy indie-folk songwriting projects." },
+  { to = "bon-iver", type = "similar", proximity = 4, note = "Both make delicate, falsetto-touched indie folk that sometimes turns electronic." },
+  { to = "fleet-foxes", type = "similar", proximity = 3, note = "Both make lush, harmony-rich indie folk." },
+  { to = "sufjan-stevens", type = "similar", proximity = 4, note = "Both write intimate chamber folk with orchestral flourishes." },
+  { to = "lisa-hannigan", type = "scene", proximity = 3, note = "Both are part of the Irish indie-folk scene of the 2010s." },
+  { to = "damien-rice", type = "scene", proximity = 3, note = "Both are Irish acoustic songwriters with emotionally raw songs." },
+]

@@ -5,4 +5,26 @@ spotify = "2UDplVRprMbazU74Hq8OLl"
 begin = "1985"
 origin = "Minneapolis"
 
-tags = ["us", "80s"]
+tags = ["alternative-country", "americana", "country-rock", "roots-rock", "us", "80s"]
+
+tops = [
+  "Blue",
+  "Waiting For The Sun",
+  "Settled Down Like Rain",
+  "I'd Run Away",
+  "Take Me With You (When You Go)",
+  "Big Star",
+  "Two Angels",
+  "Save It for a Rainy Day",
+  "Smile",
+  "Bad Time",
+]
+
+links = [
+  { to = "uncle-tupelo", type = "similar", proximity = 5, note = "Founders of the alt-country wave together with the Jayhawks." },
+  { to = "gram-parsons", type = "influence", proximity = 5, note = "Model for their harmony-driven country rock." },
+  { to = "wilco", type = "similar", proximity = 4, note = "Alt-country turned melodic Americana." },
+  { to = "son-volt", type = "similar", proximity = 4, note = "Same 90s alt-country movement." },
+  { to = "whiskeytown", type = "similar", proximity = 4, note = "90s alt-country with close vocal harmonies." },
+  { to = "the-byrds", type = "influence", proximity = 4, note = "Jangling guitars and country-rock harmonies." },
+]

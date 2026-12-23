@@ -5,4 +5,25 @@ spotify = "1mbgj8ERPs8lWi7t5cYrdy"
 begin = "1980"
 origin = "Tours"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "gypsy-jazz", "pop", "vocal-jazz", "fr"]
+
+tops = [
+  "Je veux",
+  "Les passants",
+  "La fée",
+  "On ira",
+  "Éblouie par la nuit",
+  "Si",
+  "Paris sera toujours Paris",
+  "Qué vendrá",
+  "Sous le ciel de Paris",
+  "Champs‐Élysées",
+]
+
+links = [
+  { to = "edith-piaf", type = "influence", proximity = 4, note = "Her husky voice and Parisian chanson repertoire point straight back to Piaf." },
+  { to = "olivia-ruiz", type = "similar", proximity = 4, note = "Quirky, acoustic French chanson with folk and swing touches." },
+  { to = "les-ogres-de-barback", type = "similar", proximity = 3, note = "Acoustic French chanson with a street, festive edge." },
+  { to = "indila", type = "scene", proximity = 3, note = "French singer from the same years with a Paris-themed, internationally popular pop chanson." },
+  { to = "christophe-mae", type = "scene", proximity = 3, note = "Acoustic, sunny French pop from the same era." },
+]

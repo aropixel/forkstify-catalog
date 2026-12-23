@@ -5,8 +5,26 @@ spotify = "0Ty63ceoRnnJKVEYP0VQpk"
 begin = "1951"
 origin = "Wallsend"
 
-tags = []
+tags = ["pop-rock", "soft-rock", "sophisti-pop", "jazz-pop"]
 
 links = [
   { to = "the-police", type = "member", note = "member (1977–1986)" },
+  { to = "peter-gabriel", type = "similar", proximity = 4, note = "British rock star turned sophisticated solo artist with world music touches." },
+  { to = "phil-collins", type = "similar", proximity = 4, note = "Band frontman who became a major adult pop solo star in the '80s." },
+  { to = "mark-knopfler", type = "similar", proximity = 3, note = "Refined, adult-oriented British rock songwriter." },
+  { to = "bryan-ferry", type = "similar", proximity = 3, note = "Elegant sophisti-pop crooner." },
+  { to = "paul-simon", type = "similar", proximity = 3, note = "Literate songwriter who blends world and jazz influences." },
+]
+
+tops = [
+  "Englishman in New York",
+  "Fields of Gold",
+  "Shape of My Heart",
+  "Desert Rose",
+  "Fragile",
+  "If You Love Somebody Set Them Free",
+  "Russians",
+  "If I Ever Lose My Faith in You",
+  "Brand New Day",
+  "Fortress Around Your Heart",
 ]

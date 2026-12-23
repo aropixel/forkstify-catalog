@@ -5,4 +5,26 @@ spotify = "38GSybQjdc6sxptciOkxMq"
 begin = "1999"
 origin = "Saint-Nazaire"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "electropop", "synth-pop", "dark-wave", "fr"]
+
+tops = [
+  "La Symphonie des éclairs",
+  "Tristesse",
+  "Les Dormantes",
+  "Aspiration",
+  "Suffisamment",
+  "Dis‐moi que tu m’aimes",
+  "Ne te regarde pas",
+  "Mon corps",
+  "La Fontaine de sang",
+  "Modern Love",
+]
+
+links = [
+  { to = "christine-and-the-queens", type = "similar", proximity = 4, note = "French art-pop that mixes chanson with synths and expressive stage dance." },
+  { to = "jacques-brel", type = "influence", proximity = 4, note = "Her dramatic, intense chanson delivery is often compared to Brel's, and she names him as a major influence." },
+  { to = "barbara", type = "influence", proximity = 3, note = "Piano-led, melancholy French chanson tradition she draws on." },
+  { to = "stromae", type = "similar", proximity = 4, note = "Dark French-language electronic pop with chanson roots and a theatrical side." },
+  { to = "juliette-armanet", type = "scene", proximity = 3, note = "Piano-centred nouvelle chanson from the same recent French scene." },
+  { to = "kraftwerk", type = "influence", proximity = 3, note = "The cold, modular synth sound of her productions comes from German electronic music." },
+]

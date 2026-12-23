@@ -4,4 +4,26 @@ mbid = "53a61b1f-dd88-45e7-b5d8-3e84038aa81a"
 spotify = "7eAF64ZiDwK2rDPSrr97D9"
 begin = "1948"
 
-tags = ["us", "40s"]
+tags = ["vocal-jazz", "close-harmony", "traditional-pop", "us", "40s"]
+
+tops = [
+  "Graduation Day",
+  "It's A Blue World",
+  "Day by Day",
+  "Mam'Selle",
+  "Poinciana",
+  "Charmaine",
+  "Angel Eyes",
+  "Their Hearts Were Full of Spring",
+  "Somebody Loves Me",
+  "Love Is Just Around the Corner",
+]
+
+links = [
+  { to = "the-hi-lo-s", type = "similar", proximity = 5, note = "The other great 1950s jazz harmony quartet with advanced voicings." },
+  { to = "the-beach-boys", type = "influence", proximity = 4, note = "Brian Wilson modelled the Beach Boys' harmonies on the Freshmen." },
+  { to = "the-singers-unlimited", type = "similar", proximity = 4, note = "Dense jazz vocal harmony, with Gene Puerling of the Hi-Lo's." },
+  { to = "the-manhattan-transfer", type = "influence", proximity = 3, note = "Later jazz vocal group that carries on the close-harmony tradition." },
+  { to = "stan-kenton", type = "influence", proximity = 3, note = "Kenton discovered them, and his big-band voicings shaped their sound." },
+  { to = "lambert-hendricks-and-ross", type = "similar", proximity = 3, note = "Modern jazz vocal group of the same period." },
+]

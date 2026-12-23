@@ -5,8 +5,26 @@ spotify = "2cADQgiLMjNhbsfeN52Bf3"
 begin = "1978"
 origin = "South Bronx"
 
-tags = ["us"]
+tags = ["hip-hop", "east-coast-hip-hop", "hardcore-hip-hop", "us"]
 
 links = [
   { to = "alicia-keys", type = "family" },
+  { to = "dmx", type = "scene", proximity = 5, note = "Ruff Ryders flagship rapper; Swizz produced many of his biggest hits." },
+  { to = "timbaland", type = "similar", proximity = 4, note = "Fellow star rap/R&B producer known for a signature beat style; they co-founded Verzuz." },
+  { to = "the-lox", type = "scene", proximity = 4, note = "Ruff Ryders labelmates on many of his late-90s productions." },
+  { to = "eve", type = "scene", proximity = 4, note = "Ruff Ryders rapper whose early hits he produced." },
+  { to = "just-blaze", type = "similar", proximity = 3, note = "East Coast producer of the same era with loud, energetic beats." },
+]
+
+tops = [
+  "It's Me Bitches",
+  "Money in the Bank",
+  "Get It on the Floor",
+  "On to the Next One",
+  "I Can Transform Ya",
+  "Gucci Time",
+  "Top Down",
+  "Lord Lord Lord",
+  "Good Morning",
+  "Runaway",
 ]

@@ -3,4 +3,25 @@ name = "The Juan MacLean"
 mbid = "f8f1220b-1661-42c3-beea-d59e8e00b993"
 spotify = "7gG6LkU3pCSQmCIPR4aSBt"
 
-tags = ["us"]
+tags = ["dance-punk", "nu-disco", "house", "electroclash", "us"]
+
+tops = [
+  "Happy House",
+  "Give Me Every Little Thing",
+  "Tito's Way",
+  "One Day",
+  "A Simple Design",
+  "Feel Like Movin",
+  "The Simple Life",
+  "By the Time I Get to Venus",
+  "Love Is in the Air",
+]
+
+links = [
+  { to = "lcd-soundsystem", type = "scene", proximity = 5, note = "Fellow DFA Records act shaping the same disco-punk sound, and they share singer Nancy Whang." },
+  { to = "hercules-and-love-affair", type = "similar", proximity = 4, note = "New York dance music that revives classic disco and house with a DFA connection." },
+  { to = "shit-robot", type = "scene", proximity = 4, note = "DFA labelmate making similar analog house and disco." },
+  { to = "holy-ghost", type = "scene", proximity = 4, note = "DFA synth-disco act from the same New York circle." },
+  { to = "the-rapture", type = "scene", proximity = 3, note = "Early-2000s DFA dance-punk from New York." },
+  { to = "hot-chip", type = "similar", proximity = 3, note = "Electronic pop-dance band that worked with DFA and sounds alike." },
+]

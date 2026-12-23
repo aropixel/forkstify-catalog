@@ -5,4 +5,26 @@ spotify = "7fh7bwX9qV60tLxxsp9bTe"
 begin = "1978"
 origin = "Manchester"
 
-tags = ["uk", "70s"]
+tags = ["post-punk", "ambient", "experimental-rock", "instrumental-rock", "uk", "70s"]
+
+tops = [
+  "Sketch for Summer",
+  "Otis",
+  "Never Known",
+  "Requiem for a Father",
+  "Jacqueline",
+  "The Missing Boy",
+  "Lips That Would Kiss",
+  "Tomorrow",
+  "Messidor",
+  "Sketch for Winter",
+]
+
+links = [
+  { to = "joy-division", type = "scene", proximity = 4, note = "Factory Records label-mates in Manchester, both produced by Martin Hannett." },
+  { to = "a-certain-ratio", type = "scene", proximity = 3, note = "Also on Factory in Manchester at the same time." },
+  { to = "felt", type = "similar", proximity = 4, note = "Gentle, chiming guitar instrumentals from the British post-punk underground." },
+  { to = "wim-mertens", type = "similar", proximity = 3, note = "Minimalist instrumental music from the Factory/Crépuscule circle." },
+  { to = "cocteau-twins", type = "similar", proximity = 3, note = "Echo-soaked, ethereal guitar textures." },
+  { to = "john-frusciante", type = "influence", proximity = 3, note = "Has named Vini Reilly as a major guitar influence." },
+]

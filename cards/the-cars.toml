@@ -6,4 +6,26 @@ begin = "1976"
 end = "1988"
 origin = "Boston"
 
-tags = ["us", "70s"]
+tags = ["new-wave", "power-pop", "pop-rock", "synth-pop", "us", "70s"]
+
+tops = [
+  "Just What I Needed",
+  "My Best Friend's Girl",
+  "Drive",
+  "You Might Think",
+  "Shake It Up",
+  "Let's Go",
+  "Good Times Roll",
+  "Moving in Stereo",
+  "Magic",
+  "Hello Again",
+]
+
+links = [
+  { to = "blondie", type = "similar", proximity = 4, note = "US new wave hitmakers blending punk energy with pop hooks." },
+  { to = "the-knack", type = "similar", proximity = 4, note = "Late-1970s American power pop with tight, catchy guitar songs." },
+  { to = "cheap-trick", type = "similar", proximity = 3, note = "Hook-driven American power pop and arena rock of the same era." },
+  { to = "roxy-music", type = "influence", proximity = 4, note = "Their art-rock glamour and synths shaped Ocasek's cool new wave style." },
+  { to = "the-modern-lovers", type = "scene", proximity = 3, note = "Boston band that drummer David Robinson came from." },
+  { to = "talking-heads", type = "scene", proximity = 3, note = "Fellow American new wave pioneers of the late 1970s." },
+]

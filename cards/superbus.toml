@@ -5,4 +5,25 @@ spotify = "3Hog7RVQ1lAv1crdfiJPLq"
 begin = "1999"
 origin = "Paris"
 
-tags = ["fr", "90s"]
+tags = ["pop-rock", "pop-punk", "alternative-rock", "fr", "90s"]
+
+tops = [
+  "Butterfly",
+  "Lola",
+  "Tchi-Cum-Bah",
+  "Pop’n’Gum",
+  "Addictions",
+  "Apprends-moi",
+  "Travel the World",
+  "Superstar",
+  "Aéromusical",
+  "All Alone",
+]
+
+links = [
+  { to = "mademoiselle-k", type = "similar", proximity = 4, note = "French female-fronted pop rock with punchy guitars from the same years." },
+  { to = "kyo", type = "scene", proximity = 3, note = "Mainstream French pop rock of the 2000s alongside Superbus." },
+  { to = "no-doubt", type = "influence", proximity = 4, note = "Gwen Stefani-style ska-pop rock is a clear model for Jennifer Ayache's band." },
+  { to = "avril-lavigne", type = "similar", proximity = 3, note = "Catchy female-led pop punk of the same era." },
+  { to = "bb-brunes", type = "scene", proximity = 3, note = "Parisian pop rock acts that got big on French radio in the 2000s." },
+]

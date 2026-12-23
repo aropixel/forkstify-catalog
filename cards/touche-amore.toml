@@ -5,4 +5,26 @@ spotify = "16QCJENzcdhwka9bTKYMVB"
 begin = "2007"
 origin = "Burbank"
 
-tags = ["us", "2000s"]
+tags = ["post-hardcore", "screamo", "melodic-hardcore", "emo", "us", "2000s"]
+
+tops = [
+  "~",
+  "Honest Sleep",
+  "Pathfinder",
+  "Just Exist",
+  "Flowers and You",
+  "Displacement",
+  "New Halloween",
+  "Rapture",
+  "Lament",
+  "Nobody’s",
+]
+
+links = [
+  { to = "la-dispute", type = "similar", proximity = 5, note = "Wave-era post-hardcore with the same spoken-shouted, deeply confessional lyrics." },
+  { to = "pianos-become-the-teeth", type = "similar", proximity = 5, note = "Shared a split EP; emotional screamo that turned more melodic, just as Touché Amoré did." },
+  { to = "defeater", type = "similar", proximity = 4, note = "Part of the same melodic hardcore 'Wave' in the late 2000s." },
+  { to = "make-do-and-mend", type = "scene", proximity = 4, note = "Shared a split EP; same late-2000s melodic hardcore circuit." },
+  { to = "thursday", type = "influence", proximity = 4, note = "Emotional post-hardcore forerunners whose impact Touché Amoré openly acknowledge." },
+  { to = "self-defense-family", type = "scene", proximity = 3, note = "Close peers in the same post-hardcore scene, with frequent shared tours." },
+]

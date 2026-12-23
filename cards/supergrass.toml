@@ -6,4 +6,26 @@ begin = "1993"
 end = "2010"
 origin = "Oxford"
 
-tags = ["uk", "90s"]
+tags = ["britpop", "alternative-rock", "indie-rock", "uk", "90s"]
+
+tops = [
+  "Alright",
+  "Caught by the Fuzz",
+  "Moving",
+  "Pumping on Your Stereo",
+  "Richard III",
+  "Grace",
+  "Sun Hits the Sky",
+  "Late in the Day",
+  "Mansize Rooster",
+  "Lenny",
+]
+
+links = [
+  { to = "ash", type = "similar", proximity = 4, note = "Young, energetic, guitar-pop band of the Britpop years." },
+  { to = "blur", type = "scene", proximity = 4, note = "Leading Britpop band, with the same cheeky, Kinks-style pop." },
+  { to = "the-bluetones", type = "scene", proximity = 3, note = "Mid-'90s Britpop guitar band." },
+  { to = "the-kinks", type = "influence", proximity = 3, note = "Their very English '60s pop shaped Supergrass's songwriting." },
+  { to = "buzzcocks", type = "influence", proximity = 3, note = "Fast punk-pop hooks behind the early singles." },
+  { to = "radiohead", type = "scene", proximity = 3, note = "Came out of the Oxford scene at the same time." },
+]

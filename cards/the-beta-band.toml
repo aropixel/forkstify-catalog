@@ -5,4 +5,25 @@ spotify = "2LMR8u7DOMF0FBseDpTsRa"
 begin = "1996"
 origin = "St Andrews"
 
-tags = ["uk", "90s"]
+tags = ["neo-psychedelia", "alternative-rock", "folktronica", "indietronica", "uk", "90s"]
+
+tops = [
+  "Dry the Rain",
+  "Squares",
+  "Broke",
+  "Human Being",
+  "Assessment",
+  "Dr. Baker",
+  "Inner Meet Me",
+  "She's the One",
+  "Round the Bend",
+  "It’s Not Too Beautiful",
+]
+
+links = [
+  { to = "super-furry-animals", type = "similar", proximity = 4, note = "Playful British psychedelia mixing pop, electronics and odd sounds." },
+  { to = "gorky-s-zygotic-mynci", type = "similar", proximity = 4, note = "Whimsical, folky psychedelic pop from the same late-90s UK scene." },
+  { to = "beck", type = "similar", proximity = 4, note = "Collage-style mix of folk, hip hop beats and samples." },
+  { to = "king-creosote", type = "scene", proximity = 3, note = "Part of Fife's lo-fi folk scene around St Andrews (Fence Collective)." },
+  { to = "primal-scream", type = "similar", proximity = 3, note = "Scottish band mixing rock, dub and dance music." },
+]

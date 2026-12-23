@@ -5,4 +5,25 @@ spotify = "0WbqAlM1WvfUD6dF7omThd"
 begin = "2005"
 origin = "France"
 
-tags = ["fr", "2000s"]
+tags = ["electropop", "synth-pop", "dance-pop", "electroclash", "fr", "2000s"]
+
+tops = [
+  "À cause des garçons",
+  "Je veux te voir",
+  "Ce jeu",
+  "Que veux-tu",
+  "Safari Disco Club",
+  "Complètement fou",
+  "Comme un enfant",
+  "Qui est cette fille ?",
+  "OMG!!!",
+  "Ba$$in",
+]
+
+links = [
+  { to = "uffie", type = "similar", proximity = 4, note = "Playful, French-produced electro-pop from the same late-2000s blog era." },
+  { to = "sexy-sushi", type = "scene", proximity = 3, note = "Provocative French electro-pop from the same period." },
+  { to = "lio", type = "influence", proximity = 3, note = "Cheeky 80s French-language synth-pop that Yelle's style recalls." },
+  { to = "christine-and-the-queens", type = "scene", proximity = 3, note = "Modern French-language synth-pop with international reach." },
+  { to = "robyn", type = "similar", proximity = 3, note = "Bright, emotional electropop made for the dancefloor." },
+]

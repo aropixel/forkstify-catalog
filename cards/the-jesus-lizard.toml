@@ -5,4 +5,26 @@ spotify = "6r26MaDr8bqNALjXgYPXMa"
 begin = "1987"
 origin = "Austin"
 
-tags = ["us", "80s"]
+tags = ["noise-rock", "post-hardcore", "alternative-rock", "us", "80s"]
+
+tops = [
+  "Mouth Breather",
+  "Puss",
+  "Then Comes Dudley",
+  "Seasick",
+  "Boilermaker",
+  "Gladiator",
+  "Nub",
+  "Monkey Trick",
+  "(Fly) On (The Wall)",
+  "Thumper",
+]
+
+links = [
+  { to = "scratch-acid", type = "influence", proximity = 5, note = "Yow and Sims's earlier Austin band, with the same unhinged noise rock." },
+  { to = "shellac", type = "similar", proximity = 4, note = "Albini-recorded noise rock on Touch and Go." },
+  { to = "big-black", type = "similar", proximity = 4, note = "Abrasive Chicago noise rock in the same circle." },
+  { to = "unsane", type = "similar", proximity = 4, note = "Heavy, violent 90s noise rock." },
+  { to = "cows", type = "scene", proximity = 3, note = "Chaotic noise rock on Amphetamine Reptile in the same era." },
+  { to = "butthole-surfers", type = "scene", proximity = 3, note = "Texas noise and post-punk peers." },
+]

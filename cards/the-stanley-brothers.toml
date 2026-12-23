@@ -5,4 +5,26 @@ spotify = "0qqGnmHBX2yVvCITRAvuRD"
 begin = "1945"
 end = "1966"
 
-tags = ["us", "40s"]
+tags = ["bluegrass", "bluegrass-gospel", "old-time", "appalachian-folk", "us", "40s"]
+
+tops = [
+  "Rank Stranger",
+  "I'm a Man of Constant Sorrow",
+  "Angel Band",
+  "How Mountain Girls Can Love",
+  "Clinch Mountain Backstep",
+  "Little Maggie",
+  "White Dove",
+  "Molly And Tenbrook",
+  "The Fields Have Turned Brown",
+  "Oh Death",
+]
+
+links = [
+  { to = "bill-monroe-and-his-blue-grass-boys", type = "influence", proximity = 5, note = "Created the bluegrass sound the Stanleys first followed." },
+  { to = "flatt-and-scruggs", type = "scene", proximity = 4, note = "Leading bluegrass act of the same first generation." },
+  { to = "reno-and-smiley", type = "scene", proximity = 4, note = "Virginia bluegrass duo of the same era." },
+  { to = "the-louvin-brothers", type = "similar", proximity = 4, note = "Brother harmonies and gospel themes." },
+  { to = "jim-and-jesse", type = "scene", proximity = 3, note = "Virginia bluegrass brother duo." },
+  { to = "the-osborne-brothers", type = "scene", proximity = 3, note = "Another early bluegrass brother act." },
+]

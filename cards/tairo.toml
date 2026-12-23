@@ -5,4 +5,26 @@ spotify = "3yTebTUCCcdO6f6RN7vVlY"
 begin = "1978"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["reggae", "dancehall", "ragga", "fr"]
+
+tops = [
+  "Bonne Weed",
+  "Ainsi soit-il",
+  "Jamais eu",
+  "Love Love Love",
+  "Trouve les mots",
+  "Dans cette ville",
+  "Reggae français",
+  "Rastaman chante",
+  "La roue tourne",
+  "Comme les étoiles",
+]
+
+links = [
+  { to = "pierpoljak", type = "scene", proximity = 4, note = "Another leading French-language roots reggae singer from the Paris scene." },
+  { to = "naaman", type = "similar", proximity = 4, note = "Modern French reggae singer with a similarly melodic, lover-friendly style." },
+  { to = "dub-inc", type = "scene", proximity = 3, note = "Major band of the same 2000s–2010s French reggae wave." },
+  { to = "danakil", type = "scene", proximity = 3, note = "French roots reggae band from the same era and festival circuit." },
+  { to = "broussai", type = "similar", proximity = 3, note = "French-language reggae with a similar pop-friendly roots sound." },
+  { to = "admiral-t", type = "similar", proximity = 3, note = "French-language dancehall in the vein of Taïro's early ragga work." },
+]

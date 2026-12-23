@@ -5,4 +5,26 @@ spotify = "5UtQf6Eqewo02lVCo3lImQ"
 begin = "1991"
 origin = "Long Beach"
 
-tags = ["us", "90s"]
+tags = ["g-funk", "gangsta-rap", "west-coast-hip-hop", "us", "90s"]
+
+tops = [
+  "Let's Play House",
+  "New York, New York",
+  "Smooth",
+  "Ridin', Slipin' and Slidin'",
+  "Cyco-Lic-No (Bitch Azz Niggaz)",
+  "Nothin’ but the Cavi Hit (original xplicit)",
+  "Sooo Much Style",
+  "Some Bomb Azz Pussy",
+  "Cali Iz Active",
+  "Big Pimpin 2",
+]
+
+links = [
+  { to = "snoop-dogg", type = "similar", proximity = 5, note = "Closest collaborator on Death Row, making the same Long Beach G-funk." },
+  { to = "dr-dre", type = "influence", proximity = 4, note = "His G-funk production is the blueprint for Dogg Food." },
+  { to = "nate-dogg", type = "scene", proximity = 4, note = "A Long Beach Death Row partner heard all over the DPG catalogue." },
+  { to = "warren-g", type = "scene", proximity = 4, note = "Part of the same Long Beach G-funk circle." },
+  { to = "2pac", type = "scene", proximity = 3, note = "A Death Row labelmate in the mid-90s heyday." },
+  { to = "westside-connection", type = "similar", proximity = 3, note = "West Coast gangsta rap from the same era." },
+]

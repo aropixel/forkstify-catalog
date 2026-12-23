@@ -5,4 +5,26 @@ spotify = "4YjpqCSDD7zwMQgPYJMqb0"
 begin = "1991"
 origin = "Tumwater"
 
-tags = ["90s"]
+tags = ["post-hardcore", "noise-rock", "post-punk", "math-rock", "90s"]
+
+tops = [
+  "Corpse Pose",
+  "Kandy Korn Rituals",
+  "Lucky Acid",
+  "Demolished",
+  "Look a Ghost",
+  "December",
+  "Laugh Track",
+  "Data",
+  "Petals Like Bricks",
+  "New Energy",
+]
+
+links = [
+  { to = "fugazi", type = "similar", proximity = 4, note = "Angular, tense 90s post-hardcore." },
+  { to = "sonic-youth", type = "influence", proximity = 4, note = "Dissonant guitars and noise textures shaped their sound." },
+  { to = "karp", type = "scene", proximity = 4, note = "Same Olympia, Washington noisy punk scene." },
+  { to = "drive-like-jehu", type = "similar", proximity = 4, note = "Jagged, intricate 90s post-hardcore." },
+  { to = "polvo", type = "similar", proximity = 3, note = "Detuned, angular 90s indie and math rock." },
+  { to = "bikini-kill", type = "scene", proximity = 3, note = "Olympia and Kill Rock Stars scene contemporaries." },
+]

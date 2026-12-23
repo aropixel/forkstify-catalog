@@ -5,4 +5,25 @@ spotify = "2fJzcOo1URtFQr5rkF5kC8"
 begin = "1946"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "baroque-pop", "classical-crossover", "contemporary-classical", "fr"]
+
+tops = [
+  "Un homme heureux",
+  "Dans un vieux rock'n'roll",
+  "Les Miroirs dans la boue",
+  "Le carnet à spirale",
+  "Mon dieu que j’l’aime",
+  "Fier et fou de vous",
+  "J’me gênerais pas pour dire que j’t’aime encore",
+  "Excalibur",
+  "Un archet sur mes veines",
+  "Rock’ N’ Dollars",
+]
+
+links = [
+  { to = "michel-polnareff", type = "similar", proximity = 4, note = "Classically trained French pop songwriter with lush orchestral arrangements." },
+  { to = "michel-berger", type = "scene", proximity = 4, note = "Piano-led French pop songwriter of the same years." },
+  { to = "veronique-sanson", type = "scene", proximity = 3, note = "1970s-80s French piano chanson-pop." },
+  { to = "alain-souchon", type = "scene", proximity = 3, note = "Tender, literate French chanson from the same generation." },
+  { to = "benjamin-biolay", type = "influence", proximity = 3, note = "Later orchestral chanson songwriter in Sheller's lineage." },
+]

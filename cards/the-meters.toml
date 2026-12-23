@@ -5,4 +5,25 @@ spotify = "2JRvXPGWiINrnJljNJhG5s"
 begin = "1965"
 origin = "New Orleans"
 
-tags = ["us", "60s"]
+tags = ["funk", "new-orleans-r-and-b", "soul", "us", "60s"]
+
+tops = [
+  "Cissy Strut",
+  "Look‐Ka Py Py",
+  "Hey Pocky A-Way",
+  "Fire on the Bayou",
+  "Just Kissed My Baby",
+  "Sophisticated Cissy",
+  "Ease Back",
+  "People Say",
+  "Chicken Strut",
+  "They All Ask'd for You",
+]
+
+links = [
+  { to = "booker-t-and-the-m-g-s", type = "similar", proximity = 5, note = "The other great instrumental soul house band, with a tight, sparse groove." },
+  { to = "dr-john", type = "scene", proximity = 4, note = "New Orleans funk of the 1970s, often recorded with the Meters." },
+  { to = "lee-dorsey", type = "scene", proximity = 4, note = "New Orleans singer the Meters backed on his Allen Toussaint records." },
+  { to = "professor-longhair", type = "influence", proximity = 4, note = "His second-line piano rhythms underpin the Meters' groove." },
+  { to = "galactic", type = "influence", proximity = 3, note = "Later New Orleans funk band built directly on the Meters' sound." },
+]

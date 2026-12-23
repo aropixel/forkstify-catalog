@@ -5,4 +5,25 @@ spotify = "6ZyV955Ypf3JAKInn1a0dt"
 begin = "1966"
 origin = "Fort Worth"
 
-tags = ["us"]
+tags = ["contemporary-gospel", "urban-contemporary-gospel", "us"]
+
+tops = [
+  "Take Me To The King",
+  "Change Me",
+  "God Provides",
+  "Touch From You",
+  "Best Days",
+  "Speak Lord",
+  "Overcomer",
+  "Help Me",
+  "Here I Am",
+]
+
+links = [
+  { to = "kirk-franklin", type = "influence", proximity = 4, note = "She came up as a singer in his Family choir, and he shaped her sound." },
+  { to = "cece-winans", type = "similar", proximity = 4, note = "Leading female voice of contemporary gospel with similar inspirational ballads." },
+  { to = "yolanda-adams", type = "similar", proximity = 4, note = "Powerful soulful gospel vocalist with a similar urban-gospel style." },
+  { to = "le-andria-johnson", type = "similar", proximity = 3, note = "Big-voiced contemporary gospel singer from the same era." },
+  { to = "marvin-sapp", type = "similar", proximity = 3, note = "Gospel balladeer known for slow, testimony-style worship songs." },
+  { to = "vickie-winans", type = "similar", proximity = 3, note = "Female gospel singer with a similar traditional-meets-contemporary style." },
+]

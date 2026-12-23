@@ -4,4 +4,24 @@ mbid = "cf905ea4-8e81-40d0-9cf9-7aa2af41fa3e"
 spotify = "3kykbzl1m7Jt9Peg9P9COk"
 begin = "1990"
 
-tags = ["us", "90s"]
+tags = ["contemporary-r-and-b", "hip-hop-soul", "new-jack-swing", "us", "90s"]
+
+tops = [
+  "Just Kickin’ It",
+  "Understanding",
+  "Who Can I Run To?",
+  "The Arms of the One Who Loves You",
+  "My Little Secret",
+  "Feels So Good",
+  "Love on My Mind",
+  "Am I Dreamin’",
+]
+
+links = [
+  { to = "swv", type = "similar", proximity = 5, note = "Another 90s R&B girl group with the same hip hop soul harmonies." },
+  { to = "total", type = "similar", proximity = 4, note = "A hip hop soul female trio from the same years." },
+  { to = "jade", type = "similar", proximity = 4, note = "Early-90s new jack girl group with a similar sound." },
+  { to = "tlc", type = "scene", proximity = 4, note = "Atlanta R&B girl group from the same era and scene." },
+  { to = "en-vogue", type = "similar", proximity = 3, note = "Big-harmony 90s female R&B vocal group." },
+  { to = "brownstone", type = "similar", proximity = 3, note = "A 90s R&B trio with lush ballads and a hip hop beat." },
+]

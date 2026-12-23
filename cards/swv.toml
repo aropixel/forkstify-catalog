@@ -5,4 +5,26 @@ spotify = "2NmK5FyrQ18HOPXq1UBzqa"
 begin = "1990"
 origin = "New York"
 
-tags = ["us", "90s"]
+tags = ["new-jack-swing", "contemporary-r-and-b", "hip-hop-soul", "us", "90s"]
+
+tops = [
+  "Weak",
+  "Right Here",
+  "I'm So Into You",
+  "Downtown",
+  "Anything",
+  "You're the One",
+  "Rain",
+  "Can We",
+  "It's All About U",
+  "Use Your Heart",
+]
+
+links = [
+  { to = "en-vogue", type = "similar", proximity = 5, note = "Leading early-90s R&B girl group, singing tight harmonies over new jack beats." },
+  { to = "xscape", type = "similar", proximity = 5, note = "Contemporary R&B girl group with the same hip-hop-soul sound." },
+  { to = "tlc", type = "similar", proximity = 4, note = "90s R&B girl group mixing hip-hop beats with pop hooks." },
+  { to = "jade", type = "similar", proximity = 4, note = "Early-90s R&B trio in the same new jack swing style." },
+  { to = "total", type = "scene", proximity = 4, note = "New York R&B girl trio of the mid-90s hip-hop soul era." },
+  { to = "brownstone", type = "similar", proximity = 4, note = "90s R&B trio known for smooth harmony ballads." },
+]

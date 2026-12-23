@@ -5,8 +5,27 @@ spotify = "0FOcXqJgJ1oq9XfzYTDZmZ"
 begin = "1993"
 origin = "Cardiff"
 
-tags = ["90s"]
+tags = ["neo-psychedelia", "britpop", "psychedelic-pop", "indie-rock", "90s"]
 
 links = [
   { to = "gruff-rhys", type = "member", note = "member (1994–…)" },
+  { to = "gorky-s-zygotic-mynci", type = "scene", proximity = 4, note = "Fellow Welsh bilingual psych-pop band of the 1990s." },
+  { to = "the-flaming-lips", type = "similar", proximity = 4, note = "Playful, ambitious psychedelic pop with electronic touches." },
+  { to = "mercury-rev", type = "similar", proximity = 3, note = "Lush, eccentric late-1990s neo-psychedelia." },
+  { to = "the-beta-band", type = "similar", proximity = 3, note = "Eclectic British psych-pop mixing genres and electronics." },
+  { to = "catatonia", type = "scene", proximity = 3, note = "Part of the same Cool Cymru wave from Cardiff." },
+  { to = "manic-street-preachers", type = "scene", proximity = 3, note = "Leading Welsh rock band of the same 1990s scene." },
+]
+
+tops = [
+  "The Man Don't Give A Fuck",
+  "Something 4 the Weekend",
+  "God! Show Me Magic",
+  "Northern Lites",
+  "Hermann ♥’s Pauline",
+  "Juxtapozed With U",
+  "Golden Retriever",
+  "Hello Sunshine",
+  "Demons",
+  "Hometown Unicorn",
 ]

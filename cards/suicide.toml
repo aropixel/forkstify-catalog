@@ -6,4 +6,25 @@ begin = "1975"
 end = "2016"
 origin = "New York"
 
-tags = ["us", "70s"]
+tags = ["proto-punk", "minimal-synth", "electropunk", "no-wave", "us", "70s"]
+
+tops = [
+  "Ghost Rider",
+  "Frankie Teardrop",
+  "Cheree",
+  "Dream Baby Dream",
+  "Rocket USA",
+  "Girl",
+  "Johnny",
+  "Che",
+  "Diamonds, Fur Coat, Champagne",
+]
+
+links = [
+  { to = "silver-apples", type = "similar", proximity = 4, note = "An earlier New York duo making primitive electronic rock with oscillators and drums." },
+  { to = "soft-cell", type = "influence", proximity = 4, note = "A synth-and-voice duo that openly built on Suicide's template." },
+  { to = "deutsch-amerikanische-freundschaft", type = "similar", proximity = 3, note = "Harsh minimal synth sequences under confrontational vocals." },
+  { to = "cabaret-voltaire", type = "similar", proximity = 3, note = "Abrasive, early electronic post-punk from the same years." },
+  { to = "ramones", type = "scene", proximity = 3, note = "Came out of the same CBGB/Max's Kansas City scene in mid-1970s New York." },
+  { to = "new-york-dolls", type = "scene", proximity = 3, note = "Shared the early-1970s Mercer Arts Center and Max's scene in New York." },
+]

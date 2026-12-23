@@ -5,4 +5,27 @@ spotify = "0EdvGhlC1FkGItLOWQzG4J"
 begin = "1986"
 origin = "Long Beach"
 
-tags = ["us", "80s"]
+tags = ["ska-punk", "reggae-rock", "punk-rock", "dub", "us", "80s"]
+
+tops = [
+  "Santeria",
+  "What I Got",
+  "Doin’ Time",
+  "Badfish",
+  "Wrong Way",
+  "Date Rape",
+  "Garden Grove",
+  "Caress Me Down",
+  "40 oz. to Freedom",
+  "Smoke Two Joints",
+]
+
+links = [
+  { to = "slightly-stoopid", type = "influence", proximity = 5, note = "SoCal reggae-punk band signed by Bradley Nowell and carrying on his sound." },
+  { to = "rebelution", type = "influence", proximity = 4, note = "Laid-back Californian reggae rock that came after Sublime." },
+  { to = "311", type = "similar", proximity = 4, note = "'90s rock mixing reggae, punk and hip hop." },
+  { to = "dirty-heads", type = "influence", proximity = 4, note = "SoCal reggae rock band shaped by Sublime." },
+  { to = "bad-brains", type = "influence", proximity = 4, note = "Pioneered the hardcore-plus-reggae mix that Sublime built on." },
+  { to = "pepper", type = "similar", proximity = 4, note = "Beachy reggae-punk trio in the Sublime mold." },
+  { to = "operation-ivy", type = "similar", proximity = 3, note = "Californian ska punk forerunners." },
+]

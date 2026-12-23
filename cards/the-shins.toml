@@ -5,4 +5,26 @@ spotify = "4LG4Bs1Gadht7TCrMytQUO"
 begin = "1997"
 origin = "Albuquerque"
 
-tags = ["us", "90s"]
+tags = ["indie-rock", "indie-pop", "jangle-pop", "psychedelic-pop", "us", "90s"]
+
+tops = [
+  "New Slang",
+  "Caring Is Creepy",
+  "Phantom Limb",
+  "Australia",
+  "Simple Song",
+  "So Says I",
+  "Kissing the Lipless",
+  "Saint Simon",
+  "Know Your Onion!",
+  "Sleeping Lessons",
+]
+
+links = [
+  { to = "death-cab-for-cutie", type = "similar", proximity = 4, note = "Melodic, literate indie rock that peaked in the 2000s on Sub Pop/Barsuk." },
+  { to = "band-of-horses", type = "similar", proximity = 4, note = "Sub Pop labelmates with soaring, reverb-heavy indie rock." },
+  { to = "modest-mouse", type = "scene", proximity = 3, note = "Portland/Northwest indie mainstays of the same era." },
+  { to = "built-to-spill", type = "similar", proximity = 3, note = "Melodic, guitar-driven American indie rock." },
+  { to = "grandaddy", type = "similar", proximity = 3, note = "Wistful, quirky indie pop of the early 2000s." },
+  { to = "fleet-foxes", type = "similar", proximity = 3, note = "Sub Pop indie with harmony-rich, 1960s-tinged melodies." },
+]

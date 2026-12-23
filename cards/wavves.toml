@@ -5,4 +5,25 @@ spotify = "6bUJpbekaIlq2fT5FMV2mQ"
 begin = "2008"
 origin = "San Diego"
 
-tags = ["us", "2000s"]
+tags = ["noise-pop", "surf-punk", "lo-fi", "indie-rock", "us", "2000s"]
+
+tops = [
+  "So Bored",
+  "King of the Beach",
+  "Post Acid",
+  "California Goths",
+  "Green Eyes",
+  "Demon To Lean On",
+  "Idiot",
+  "Afraid of Heights",
+  "No Hope Kids",
+  "Way Too Much",
+]
+
+links = [
+  { to = "fidlar", type = "similar", proximity = 5, note = "Bratty, slacker California surf punk." },
+  { to = "best-coast", type = "scene", proximity = 4, note = "Same late-2000s California lo-fi beach-pop wave." },
+  { to = "ty-segall", type = "similar", proximity = 4, note = "Fuzzed-out California garage punk." },
+  { to = "no-age", type = "scene", proximity = 3, note = "Noisy SoCal lo-fi punk of the same years." },
+  { to = "japandroids", type = "similar", proximity = 3, note = "Loud, lo-fi noise-pop anthems." },
+]

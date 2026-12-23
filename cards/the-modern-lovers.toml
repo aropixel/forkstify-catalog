@@ -6,8 +6,26 @@ begin = "1970"
 end = "1974"
 origin = "Natick"
 
-tags = ["us", "70s"]
+tags = ["proto-punk", "garage-rock", "rock-and-roll", "us", "70s"]
 
 links = [
   { to = "jonathan-richman", type = "member", note = "member (…–…)" },
+  { to = "the-velvet-underground", type = "influence", proximity = 5, note = "Richman worshipped the Velvets, and their drone and deadpan delivery shape the original Modern Lovers sound." },
+  { to = "the-stooges", type = "similar", proximity = 4, note = "Another raw, minimal early-70s proto-punk band." },
+  { to = "the-feelies", type = "influence", proximity = 4, note = "Their nervous, jangly minimalism comes straight from the Modern Lovers." },
+  { to = "sex-pistols", type = "influence", proximity = 3, note = "They played and recorded 'Roadrunner', which shows how much the song meant to the first punks." },
+  { to = "television", type = "similar", proximity = 3, note = "Fellow pre-punk East Coast guitar band with an artful, stripped-down approach." },
+]
+
+tops = [
+  "Roadrunner",
+  "Pablo Picasso",
+  "She Cracked",
+  "Astral Plane",
+  "Hospital",
+  "Someone I Care About",
+  "Girl Friend",
+  "Old World",
+  "Modern World",
+  "Egyptian Reggae",
 ]

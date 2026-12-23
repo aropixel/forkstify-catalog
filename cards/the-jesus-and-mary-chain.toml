@@ -5,4 +5,26 @@ spotify = "4rjlerN21ygkIhmUv55irs"
 begin = "1984"
 origin = "East Kilbride"
 
-tags = ["uk", "80s"]
+tags = ["noise-pop", "shoegaze", "post-punk", "alternative-rock", "uk", "80s"]
+
+tops = [
+  "Just Like Honey",
+  "April Skies",
+  "Head On",
+  "Never Understand",
+  "Some Candy Talking",
+  "Happy When It Rains",
+  "Darklands",
+  "Sometimes Always",
+  "Upside Down",
+  "Reverence",
+]
+
+links = [
+  { to = "the-velvet-underground", type = "influence", proximity = 5, note = "Drone and feedback laid over simple pop songs." },
+  { to = "my-bloody-valentine", type = "similar", proximity = 4, note = "Pop melodies buried under walls of guitar noise." },
+  { to = "spacemen-3", type = "similar", proximity = 4, note = "80s British drone and fuzz rooted in the Velvets." },
+  { to = "primal-scream", type = "scene", proximity = 4, note = "Glasgow peers on Creation Records who shared Bobby Gillespie." },
+  { to = "the-raveonettes", type = "influence", proximity = 4, note = "Openly modelled on the Mary Chain's fuzz and girl-group pop." },
+  { to = "ride", type = "similar", proximity = 3, note = "Shoegaze band that followed in their wake." },
+]

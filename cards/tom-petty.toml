@@ -6,8 +6,27 @@ begin = "1950"
 end = "2017"
 origin = "Gainesville"
 
-tags = ["us"]
+tags = ["heartland-rock", "rock", "roots-rock", "classic-rock", "us"]
 
 links = [
   { to = "traveling-wilburys", type = "member", note = "member (1988–1990)" },
+  { to = "bruce-springsteen", type = "similar", proximity = 4, note = "American heartland rock storyteller from the same era." },
+  { to = "the-byrds", type = "influence", proximity = 5, note = "Their jangly twelve-string folk rock shaped Petty's sound." },
+  { to = "bob-dylan", type = "influence", proximity = 4, note = "Major songwriting influence; they later toured together and played together in the Traveling Wilburys." },
+  { to = "john-mellencamp", type = "similar", proximity = 4, note = "Plainspoken American heartland rock with roots in the Midwest and South." },
+  { to = "jeff-lynne", type = "influence", proximity = 3, note = "Produced \"Full Moon Fever\" and \"Into the Great Wide Open\", shaping his late-80s sound." },
+  { to = "bob-seger", type = "similar", proximity = 3, note = "Blue-collar American rock songwriter in the same classic rock tradition." },
+]
+
+tops = [
+  "Free Fallin'",
+  "I Won’t Back Down",
+  "American Girl",
+  "Refugee",
+  "Runnin’ Down a Dream",
+  "Learning to Fly",
+  "Mary Jane’s Last Dance",
+  "The Waiting",
+  "Breakdown",
+  "Don’t Come Around Here No More",
 ]

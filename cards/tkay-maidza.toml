@@ -5,4 +5,26 @@ spotify = "1kMPdZQVdUhMDKDWOJM5iK"
 begin = "1995"
 origin = "Harare"
 
-tags = []
+tags = ["alternative-hip-hop", "alternative-r-and-b", "electropop", "hip-hop"]
+
+tops = [
+  "Switch Lanes",
+  "U‐Huh",
+  "Simulation",
+  "Carry On",
+  "Awake",
+  "Shook",
+  "Kim",
+  "Syrup",
+  "Ghost!",
+  "Brontosaurus",
+]
+
+links = [
+  { to = "sampa-the-great", type = "scene", proximity = 4, note = "African-born Australian rapper of the same generation who mixes hip hop, R&B and experimentation." },
+  { to = "santigold", type = "similar", proximity = 4, note = "Genre-hopping mix of rap, electro and pop with a playful edge." },
+  { to = "little-simz", type = "similar", proximity = 4, note = "Inventive alternative rapper who moves between hard rap and soulful R&B." },
+  { to = "m-i-a", type = "influence", proximity = 4, note = "Her early electro-rap bangers clearly owe a lot to M.I.A.'s dancefloor-ready mix of styles." },
+  { to = "doja-cat", type = "similar", proximity = 3, note = "Mixes rap and pop with lots of humour and a strong visual side." },
+  { to = "azealia-banks", type = "similar", proximity = 3, note = "Fast, club-leaning rap over electronic and house beats." },
+]

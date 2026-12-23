@@ -6,4 +6,26 @@ begin = "1921"
 end = "1991"
 origin = "Monsummano Terme"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "chanson-realiste", "fr"]
+
+tops = [
+  "Les Feuilles mortes",
+  "La Bicyclette",
+  "C'est si bon",
+  "Grands Boulevards",
+  "À Paris",
+  "Le Temps des cerises",
+  "Barbara",
+  "Battling Joe",
+  "Les Routiers",
+  "Planter café",
+]
+
+links = [
+  { to = "edith-piaf", type = "influence", proximity = 5, note = "She mentored him and launched his career in the 1940s." },
+  { to = "serge-reggiani", type = "similar", proximity = 4, note = "An actor-singer of poetic French chanson, also of Italian origin." },
+  { to = "charles-trenet", type = "scene", proximity = 4, note = "A defining voice of post-war Paris chanson." },
+  { to = "juliette-greco", type = "scene", proximity = 4, note = "Sang the same Prévert/Kosma repertoire in post-war Paris." },
+  { to = "mouloudji", type = "scene", proximity = 3, note = "Post-war Parisian chanson singer who also sang Prévert." },
+  { to = "charles-aznavour", type = "scene", proximity = 3, note = "A major French chanson star of the same generation." },
+]

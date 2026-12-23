@@ -5,4 +5,25 @@ spotify = "2WRStKp4ihGVUzlzWfv1Qt"
 begin = "1975"
 origin = "Derry"
 
-tags = ["uk", "70s"]
+tags = ["punk-rock", "power-pop", "pop-punk", "new-wave", "uk", "70s"]
+
+tops = [
+  "Teenage Kicks",
+  "My Perfect Cousin",
+  "Here Comes the Summer",
+  "Jimmy Jimmy",
+  "Get Over You",
+  "You’ve Got My Number (Why Don’t You Use It!)",
+  "It’s Going to Happen!",
+  "Julie Ocean",
+  "Wednesday Week",
+  "True Confessions",
+]
+
+links = [
+  { to = "buzzcocks", type = "similar", proximity = 5, note = "Hook-laden punk-pop singles about teenage love." },
+  { to = "ramones", type = "influence", proximity = 4, note = "Short, fast, melodic punk songs that inspired the band." },
+  { to = "stiff-little-fingers", type = "scene", proximity = 4, note = "Leading Northern Irish punk band of the same years." },
+  { to = "the-rezillos", type = "similar", proximity = 3, note = "Fun, poppy UK punk from 1977–79." },
+  { to = "the-undertones-heirs-the-lurkers", type = "similar", proximity = 3, note = "Bubblegum-flavoured UK punk singles." },
+]

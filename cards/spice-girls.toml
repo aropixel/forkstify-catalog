@@ -6,4 +6,26 @@ begin = "1994"
 end = "2019"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["dance-pop", "pop", "teen-pop", "europop", "uk", "90s"]
+
+tops = [
+  "Wannabe",
+  "Say You’ll Be There",
+  "2 Become 1",
+  "Spice Up Your Life",
+  "Stop",
+  "Viva Forever",
+  "Too Much",
+  "Mama",
+  "Who Do You Think You Are",
+  "Goodbye",
+]
+
+links = [
+  { to = "all-saints", type = "scene", proximity = 4, note = "Rival late-90s British girl group." },
+  { to = "girls-aloud", type = "similar", proximity = 4, note = "The next big British girl-group pop act after them." },
+  { to = "little-mix", type = "influence", proximity = 4, note = "British girl group openly modelled on the Spice Girls' girl power." },
+  { to = "steps", type = "scene", proximity = 3, note = "Bright late-90s UK chart pop." },
+  { to = "atomic-kitten", type = "similar", proximity = 3, note = "British girl-group pop of the same wave." },
+  { to = "take-that", type = "scene", proximity = 3, note = "Their boy-band counterpart in 90s British pop." },
+]

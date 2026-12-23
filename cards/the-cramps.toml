@@ -6,4 +6,26 @@ begin = "1976"
 end = "2009"
 origin = "New York"
 
-tags = ["us", "70s"]
+tags = ["psychobilly", "garage-punk", "punk-blues", "rockabilly", "us", "70s"]
+
+tops = [
+  "Human Fly",
+  "Garbageman",
+  "Goo Goo Muck",
+  "Can Your Pussy Do the Dog?",
+  "Bikini Girls With Machine Guns",
+  "I Was a Teenage Werewolf",
+  "Sunglasses After Dark",
+  "TV Set",
+  "Surfin’ Bird",
+  "Tear It Up",
+]
+
+links = [
+  { to = "gun-club", type = "similar", proximity = 4, note = "Dark, wild punk blues from the same US underground, sharing Kid Congo Powers." },
+  { to = "the-meteors", type = "similar", proximity = 4, note = "Pioneers of British psychobilly in the Cramps' wake." },
+  { to = "the-reverend-horton-heat", type = "similar", proximity = 3, note = "High-energy psychobilly and rockabilly revival." },
+  { to = "hasil-adkins", type = "influence", proximity = 4, note = "Unhinged one-man rockabilly that the Cramps worshipped and covered." },
+  { to = "the-trashmen", type = "influence", proximity = 4, note = "Their crazed surf-garage, Surfin' Bird included, shaped the band." },
+  { to = "link-wray", type = "influence", proximity = 3, note = "Raw, distorted rock 'n' roll guitar behind Poison Ivy's style." },
+]

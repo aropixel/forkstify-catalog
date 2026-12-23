@@ -6,8 +6,25 @@ begin = "1939"
 end = "2023"
 origin = "Nutbush"
 
-tags = ["ch"]
+tags = ["pop-rock", "soul", "r-and-b", "rock", "ch"]
 
 links = [
   { to = "frank-zappa", type = "collab" },
+  { to = "bonnie-tyler", type = "similar", proximity = 4, note = "Raspy-voiced 80s pop-rock singer, and the first to record The Best." },
+  { to = "pat-benatar", type = "similar", proximity = 3, note = "Powerful 80s female pop-rock voice on the same radio stations." },
+  { to = "aretha-franklin", type = "similar", proximity = 3, note = "Shares the same roots as a fiery soul singer from the 60s." },
+  { to = "the-rolling-stones", type = "influence", proximity = 3, note = "Ike & Tina toured with them, and Tina and Jagger shaped each other's stage style." },
+]
+
+tops = [
+  "What’s Love Got to Do With It",
+  "The Best",
+  "Private Dancer",
+  "We Don’t Need Another Hero (Thunderdome)",
+  "Proud Mary",
+  "River Deep Mountain High",
+  "Nutbush City Limits",
+  "Let’s Stay Together",
+  "Better Be Good to Me",
+  "Goldeneye",
 ]

@@ -5,4 +5,26 @@ spotify = "4GvOygVQquMaPm8oAc0vXi"
 begin = "1978"
 origin = "Barnet"
 
-tags = ["uk"]
+tags = ["uk-garage", "hip-hop", "grime", "electronic", "uk"]
+
+tops = [
+  "Dry Your Eyes",
+  "Fit but You Know It",
+  "Blinded by the Lights",
+  "Has It Come to This?",
+  "Let’s Push Things Forward",
+  "Weak Become Heroes",
+  "Don’t Mug Yourself",
+  "Never Went to Church",
+  "When You Wasn't Famous",
+  "Turn the Page",
+]
+
+links = [
+  { to = "dizzee-rascal", type = "scene", proximity = 4, note = "Came out of the same early-2000s London garage and grime boom." },
+  { to = "jamie-t", type = "similar", proximity = 4, note = "Talky, witty, very British stories about everyday life over hybrid beats." },
+  { to = "plan-b", type = "similar", proximity = 3, note = "British rapper who also tells stories in his songs and mixes rap with other genres." },
+  { to = "kano", type = "scene", proximity = 3, note = "A peer from the London garage and grime scene of the same years." },
+  { to = "lily-allen", type = "influence", proximity = 3, note = "Her conversational, sharply observed London pop follows the path The Streets opened." },
+  { to = "the-mitchell-brothers", type = "scene", proximity = 3, note = "Signed to Skinner's label The Beats and made similar storytelling rap." },
+]

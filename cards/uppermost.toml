@@ -3,4 +3,22 @@ name = "Uppermost"
 mbid = "166fd628-f034-434d-bcd8-37618db2bbf0"
 spotify = "58UpHBCQ1Jj67DJsR7Qyqg"
 
-tags = ["fr"]
+tags = ["electro-house", "french-electro", "nu-disco", "fr"]
+
+tops = [
+  "Equivalence",
+  "Mirage",
+  "Angels",
+  "Born Limitless",
+  "Life Is A Fight",
+  "Revolution",
+  "Human Lights",
+  "Feel Alive",
+  "Discover Life",
+  "The City",
+]
+
+links = [
+  { to = "lemaitre", type = "similar", proximity = 3, note = "Melodic, funky electro-pop; they remixed Uppermost's Angels." },
+  { to = "madeon", type = "similar", proximity = 3, note = "Bright, melodic French electro house from the same internet-era wave." },
+]

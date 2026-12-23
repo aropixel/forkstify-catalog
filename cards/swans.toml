@@ -5,4 +5,26 @@ spotify = "79S80ZWgVhIPMCHuvl6SkA"
 begin = "1982"
 origin = "New York"
 
-tags = ["us", "80s"]
+tags = ["noise-rock", "experimental-rock", "no-wave", "post-rock", "us", "80s"]
+
+tops = [
+  "The Seer",
+  "Oxygen",
+  "A Little God in My Hands",
+  "Screen Shot",
+  "New Mind",
+  "Time Is Money (Bastard)",
+  "Blood Promise",
+  "Jim",
+  "Children of God",
+  "Love Will Tear Us Apart",
+]
+
+links = [
+  { to = "godflesh", type = "influence", proximity = 4, note = "Their crushing, repetitive early sound shaped Godflesh's industrial metal." },
+  { to = "neurosis", type = "influence", proximity = 4, note = "Long, heavy, ritual-like builds that Neurosis picked up and carried on." },
+  { to = "einsturzende-neubauten", type = "similar", proximity = 4, note = "Brutal, percussive 80s industrial rock that came out of the same no-wave attitude." },
+  { to = "sonic-youth", type = "scene", proximity = 4, note = "Came out of the same early-80s New York no-wave scene." },
+  { to = "lydia-lunch", type = "scene", proximity = 3, note = "A New York no-wave peer who shared their confrontational aesthetic." },
+  { to = "godspeed-you-black-emperor", type = "similar", proximity = 3, note = "Long, slowly building, crescendo-driven pieces like their 2010s work." },
+]

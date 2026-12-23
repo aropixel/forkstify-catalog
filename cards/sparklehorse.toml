@@ -6,4 +6,26 @@ begin = "1995"
 end = "2010"
 origin = "Richmond"
 
-tags = ["us", "90s"]
+tags = ["indie-rock", "lo-fi", "alternative-rock", "alternative-country", "us", "90s"]
+
+tops = [
+  "Someday I Will Treat You Good",
+  "Hammering the Cramps",
+  "Rainmaker",
+  "Sick of Goodbyes",
+  "It’s a Wonderful Life",
+  "Gold Day",
+  "Piano Fire",
+  "Spirit Ditch",
+  "Homecoming Queen",
+  "Ghost in the Sky",
+]
+
+links = [
+  { to = "grandaddy", type = "similar", proximity = 5, note = "Fragile, crackly lo-fi Americana with synths and melancholy." },
+  { to = "mercury-rev", type = "similar", proximity = 4, note = "Dreamy, broken-down psychedelic Americana of the same era." },
+  { to = "vic-chesnutt", type = "similar", proximity = 4, note = "Southern, damaged, intimate songwriting." },
+  { to = "the-flaming-lips", type = "similar", proximity = 4, note = "Warped psychedelic indie rock; Wayne Coyne guested on Sparklehorse records." },
+  { to = "daniel-johnston", type = "influence", proximity = 3, note = "Outsider lo-fi songcraft Linkous admired and recorded with." },
+  { to = "elliott-smith", type = "similar", proximity = 3, note = "Hushed, sad, home-recorded indie songs." },
+]

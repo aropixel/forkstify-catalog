@@ -5,4 +5,26 @@ spotify = "6Xgp2XMz1fhVYe7i6yNAax"
 begin = "1999"
 origin = "Canton"
 
-tags = ["us"]
+tags = ["emo-rap", "trap", "rage", "cloud-rap", "us"]
+
+tops = [
+  "Love Scars",
+  "Dark Knight Dummo",
+  "Topanga",
+  "Miss the Rage",
+  "Taking A Walk",
+  "Wish (Trippie mix)",
+  "Death",
+  "Under Enemy Arms",
+  "Holy Smokes",
+  "How You Feel",
+]
+
+links = [
+  { to = "xxxtentacion", type = "similar", proximity = 5, note = "SoundCloud emo-rap peer and frequent collaborator, mixing melody with aggression." },
+  { to = "juice-wrld", type = "similar", proximity = 5, note = "Melodic, emotional SoundCloud-era rap; the two collaborated often." },
+  { to = "lil-uzi-vert", type = "similar", proximity = 4, note = "Rock-styled melodic trap from the same generation." },
+  { to = "playboi-carti", type = "similar", proximity = 4, note = "Rage-rap pioneer who appears on 'Miss the Rage'." },
+  { to = "lil-peep", type = "similar", proximity = 4, note = "Emo rap built on heartbreak and rock influences." },
+  { to = "ski-mask-the-slump-god", type = "scene", proximity = 3, note = "Part of the same late-2010s SoundCloud rap wave." },
+]

@@ -5,4 +5,25 @@ spotify = "1Ag6UM6dow2OH9V06mxzV5"
 begin = "1976"
 origin = "Leeds"
 
-tags = ["uk", "70s"]
+tags = ["post-punk", "alternative-country", "punk-rock", "cowpunk", "uk", "70s"]
+
+tops = [
+  "Where Were You?",
+  "Never Been in a Riot",
+  "Hard to Be Human Again",
+  "Memphis, Egypt",
+  "Work All Week",
+  "Chivalry",
+  "Ghosts of American Astronauts",
+  "Millionaire",
+  "Last Dance",
+  "Trimdon Grange Explosion",
+]
+
+links = [
+  { to = "gang-of-four", type = "scene", proximity = 4, note = "Left-wing Leeds art-school punk scene of the late 1970s." },
+  { to = "delta-5", type = "scene", proximity = 3, note = "Leeds post-punk band from the same student circle." },
+  { to = "the-pogues", type = "similar", proximity = 3, note = "Punk spirit mixed with folk and drinking songs." },
+  { to = "the-fall", type = "similar", proximity = 3, note = "Northern English post-punk that is shambolic, literate and still going." },
+  { to = "uncle-tupelo", type = "influence", proximity = 3, note = "The Mekons' punk take on country helped prefigure alt-country." },
+]

@@ -5,4 +5,26 @@ spotify = "5xU5wRTlZHVRoo2OxPvqA4"
 begin = "1981"
 origin = "Newport"
 
-tags = ["us", "80s"]
+tags = ["alternative-rock", "indie-rock", "post-punk", "dream-pop", "us", "80s"]
+
+tops = [
+  "Bright Yellow Gun",
+  "Counting Backwards",
+  "Dizzy",
+  "Not Too Soon",
+  "Hate My Way",
+  "Shark",
+  "Call Me",
+  "Fish",
+  "Devil’s Roof",
+  "Soul Soldier",
+]
+
+links = [
+  { to = "belly", type = "similar", proximity = 5, note = "Tanya Donelly's band after leaving, with the same jangly yet edgy sound." },
+  { to = "the-breeders", type = "similar", proximity = 4, note = "4AD alt-rock peers; Donelly co-founded the band." },
+  { to = "pixies", type = "scene", proximity = 4, note = "Boston 4AD labelmates who toured with them in the late '80s." },
+  { to = "kristin-hersh", type = "similar", proximity = 4, note = "Hersh's solo work continues the band's raw, intense songwriting." },
+  { to = "lush", type = "similar", proximity = 3, note = "4AD alt-rock mixing guitar noise and melody." },
+  { to = "cocteau-twins", type = "scene", proximity = 3, note = "4AD labelmates of the same era." },
+]

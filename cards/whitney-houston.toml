@@ -6,4 +6,26 @@ begin = "1963"
 end = "2012"
 origin = "Newark"
 
-tags = ["us"]
+tags = ["pop", "r-and-b", "soul", "dance-pop", "us"]
+
+tops = [
+  "I Will Always Love You",
+  "I Wanna Dance With Somebody (Who Loves Me)",
+  "Greatest Love of All",
+  "How Will I Know",
+  "Saving All My Love for You",
+  "I Have Nothing",
+  "It's Not Right but It's Okay",
+  "I'm Every Woman",
+  "One Moment in Time",
+  "Didn’t We Almost Have It All",
+]
+
+links = [
+  { to = "mariah-carey", type = "similar", proximity = 5, note = "The other great pop-R&B diva voice of the late 80s and 90s." },
+  { to = "celine-dion", type = "similar", proximity = 4, note = "Power ballads and huge vocals in the same era." },
+  { to = "toni-braxton", type = "similar", proximity = 4, note = "Arista R&B balladeer from the same stable and era." },
+  { to = "aretha-franklin", type = "influence", proximity = 4, note = "Gospel-rooted soul singing that shaped Whitney (and her godmother figure)." },
+  { to = "chaka-khan", type = "influence", proximity = 3, note = "Whitney's hit cover of I'm Every Woman shows the debt." },
+  { to = "janet-jackson", type = "scene", proximity = 3, note = "Fellow 80s/90s American pop-R&B chart queen." },
+]

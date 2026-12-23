@@ -6,4 +6,27 @@ begin = "1973"
 end = "2023"
 origin = "New York"
 
-tags = ["us", "70s"]
+tags = ["art-punk", "post-punk", "proto-punk", "art-rock", "us", "70s"]
+
+tops = [
+  "Marquee Moon",
+  "See No Evil",
+  "Venus",
+  "Friction",
+  "Prove It",
+  "Little Johnny Jewel, Part One",
+  "Elevation",
+  "Torn Curtain",
+  "Guiding Light",
+  "Foxhole",
+]
+
+links = [
+  { to = "patti-smith-group", type = "scene", proximity = 4, note = "Fellow CBGB pioneers; Tom Verlaine played with Patti Smith early on." },
+  { to = "richard-hell-and-the-voidoids", type = "scene", proximity = 4, note = "Same mid-70s New York punk scene, led by Television's original bassist." },
+  { to = "talking-heads", type = "scene", proximity = 4, note = "Arty CBGB band from the same 1970s New York scene." },
+  { to = "the-velvet-underground", type = "influence", proximity = 4, note = "The New York art-rock blueprint behind Television's sound." },
+  { to = "the-strokes", type = "influence", proximity = 4, note = "Their interlocking twin guitars come straight from Marquee Moon." },
+  { to = "ramones", type = "scene", proximity = 3, note = "Shared the CBGB stages in 1974–77." },
+  { to = "echo-and-the-bunnymen", type = "influence", proximity = 3, note = "Their guitar post-punk owes a lot to Television." },
+]
