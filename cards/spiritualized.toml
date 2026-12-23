@@ -5,4 +5,26 @@ spotify = "6DKmuXxXASTF6xaJwcTfjv"
 begin = "1990"
 origin = "Rugby"
 
-tags = ["uk", "90s"]
+tags = ["space-rock", "neo-psychedelia", "psychedelic-rock", "drone", "uk", "90s"]
+
+tops = [
+  "Ladies and Gentlemen We Are Floating in Space",
+  "Come Together",
+  "Electricity",
+  "I Think I’m in Love",
+  "Lay Back in the Sun",
+  "Stop Your Crying",
+  "Soul on Fire",
+  "Hey Jane",
+  "Electric Mainline",
+  "Medication",
+]
+
+links = [
+  { to = "mercury-rev", type = "similar", proximity = 4, note = "Orchestral, cosmic psychedelic rock." },
+  { to = "the-verve", type = "similar", proximity = 4, note = "British 90s psych-rock drone and huge strings." },
+  { to = "primal-scream", type = "scene", proximity = 4, note = "British gospel-tinged rock'n'roll psychedelia from the same era." },
+  { to = "the-brian-jonestown-massacre", type = "similar", proximity = 4, note = "Drone-heavy, Velvets-descended psychedelia." },
+  { to = "the-velvet-underground", type = "influence", proximity = 4, note = "The drone and heroin-hymn template at the root of their sound." },
+  { to = "suicide", type = "influence", proximity = 3, note = "Minimal repetitive pulse that Jason Pierce often cites." },
+]

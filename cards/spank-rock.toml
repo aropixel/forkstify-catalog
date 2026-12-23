@@ -5,4 +5,26 @@ spotify = "1LcLsIWOl1Z8vo1wl6bxg2"
 end = "2007"
 origin = "Baltimore"
 
-tags = ["us"]
+tags = ["baltimore-club", "electro-hop", "alternative-hip-hop", "hip-hop", "us"]
+
+tops = [
+  "Backyard Betty",
+  "Rick Rubin",
+  "Sweet Talk",
+  "Bump",
+  "Put That Pussy on Me (original version)",
+  "Coke & Wet",
+  "Competition",
+  "IMC",
+  "What It Look Like",
+  "Touch Me",
+]
+
+links = [
+  { to = "amanda-blank", type = "scene", proximity = 4, note = "Philadelphia/Baltimore club-rap peer, featured on \"Bump\"." },
+  { to = "plastic-little", type = "scene", proximity = 4, note = "Same Philly party-rap crew orbit, Pase Rock appears on their records." },
+  { to = "diplo", type = "scene", proximity = 3, note = "Hollertronix-era Philly scene that pushed Baltimore club into indie dance." },
+  { to = "rye-rye", type = "similar", proximity = 3, note = "Baltimore club rap with the same raunchy, high-tempo energy." },
+  { to = "blaqstarr", type = "influence", proximity = 3, note = "Baltimore club producer whose sound Spank Rock built on." },
+  { to = "kid-sister", type = "similar", proximity = 3, note = "Mid-2000s electro-rap blending club beats and hip hop." },
+]
