@@ -5,4 +5,20 @@ spotify = "0UtqyB9qf6oA6B7SeTjLue"
 begin = "2001"
 origin = "Kidal"
 
-tags = ["ml", "2000s"]
+tags = ["desert-blues", "ml", "2000s"]
+
+tops = [
+  "Akh Issudar",
+  "Aratan N Azawad",
+  "Kel Tamasheq",
+  "Derhan Alkher",
+  "Bismilla",
+  "Imidiwan",
+]
+
+links = [
+  { to = "tinariwen", type = "similar", proximity = 5, note = "The founding Tuareg guitar band, which Terakaft branched off from." },
+  { to = "tamikrest", type = "similar", proximity = 4, note = "A younger Kidal-area band playing the same Tamasheq guitar music." },
+  { to = "bombino", type = "similar", proximity = 4, note = "Tuareg guitar music from Niger in the same style." },
+  { to = "etran-finatawa", type = "similar", proximity = 3, note = "A fellow Saharan nomad blues group." },
+]
