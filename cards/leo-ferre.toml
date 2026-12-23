@@ -6,4 +6,25 @@ begin = "1916"
 end = "1993"
 origin = "Monaco"
 
-tags = ["fr"]
+tags = ["chanson-a-texte", "chanson-francaise", "poetry", "fr"]
+
+tops = [
+  "C’est extra",
+  "Jolie Môme",
+  "Paris canaille",
+  "Ni Dieu ni Maître",
+  "L’Affiche rouge",
+  "Est‐ce ainsi que les hommes vivent ?",
+  "La Solitude",
+  "Le Pont Mirabeau",
+  "Thank You Satan",
+  "Vingt Ans",
+]
+
+links = [
+  { to = "georges-brassens", type = "scene", proximity = 5, note = "One of the great trio of postwar French chanson à texte, also anarchist-leaning." },
+  { to = "jacques-brel", type = "scene", proximity = 5, note = "The third great figure of chanson à texte alongside Ferré and Brassens." },
+  { to = "jean-ferrat", type = "similar", proximity = 4, note = "Committed French chanson singer who also set Aragon's poems to music." },
+  { to = "barbara", type = "scene", proximity = 4, note = "Left Bank cabaret chanson from the same era." },
+  { to = "serge-gainsbourg", type = "scene", proximity = 3, note = "French chanson that pushed into poetry and rock in the same decades." },
+]
