@@ -6,4 +6,26 @@ begin = "1971"
 end = "2010"
 origin = "Memphis"
 
-tags = ["70s"]
+tags = ["power-pop", "jangle-pop", "rock", "70s"]
+
+tops = [
+  "September Gurls",
+  "Thirteen",
+  "The Ballad of El Goodo",
+  "In the Street",
+  "Back of a Car",
+  "Feel",
+  "Holocaust",
+  "Kanga Roo",
+  "Don’t Lie to Me",
+  "Thank You Friends",
+]
+
+links = [
+  { to = "badfinger", type = "similar", proximity = 5, note = "Early-1970s Beatles-rooted power pop with the same melodic sensibility." },
+  { to = "raspberries", type = "similar", proximity = 4, note = "American power pop contemporaries of the early 1970s." },
+  { to = "the-replacements", type = "influence", proximity = 4, note = "Worshipped Big Star, even writing the song 'Alex Chilton'." },
+  { to = "r-e-m", type = "influence", proximity = 4, note = "Jangly college rock heavily shaped by Big Star's records." },
+  { to = "teenage-fanclub", type = "influence", proximity = 4, note = "Scottish power pop band openly modelled on Big Star." },
+  { to = "the-byrds", type = "influence", proximity = 3, note = "Jangling guitars and harmonies Big Star drew on." },
+]

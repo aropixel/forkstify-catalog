@@ -5,4 +5,25 @@ spotify = "5QdyldG4Fl4TPiOIeMNpBZ"
 begin = "2015"
 origin = "Brooklyn"
 
-tags = ["us", "2010s"]
+tags = ["indie-folk", "indie-rock", "folk-rock", "us", "2010s"]
+
+tops = [
+  "Masterpiece",
+  "Paul",
+  "Shark Smile",
+  "Mythological Beauty",
+  "Not",
+  "Cattails",
+  "Change",
+  "Simulation Swarm",
+  "Vampire Empire",
+  "Little Things",
+]
+
+links = [
+  { to = "waxahatchee", type = "similar", proximity = 4, note = "Intimate, country-tinged American indie folk-rock." },
+  { to = "angel-olsen", type = "similar", proximity = 4, note = "Raw, emotional indie folk and rock songwriting." },
+  { to = "florist", type = "similar", proximity = 4, note = "Hushed, nature-focused indie folk from the same Brooklyn circles." },
+  { to = "phoebe-bridgers", type = "similar", proximity = 3, note = "Confessional indie folk of the same generation." },
+  { to = "neil-young", type = "influence", proximity = 4, note = "Ragged folk-rock and loud guitar swells echoed in their sound." },
+]
