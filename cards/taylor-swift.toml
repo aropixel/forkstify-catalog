@@ -5,4 +5,26 @@ spotify = "06HL4z0CvFAxyc27GXpf02"
 begin = "1989"
 origin = "West Reading"
 
-tags = ["us"]
+tags = ["pop", "country-pop", "synth-pop", "indie-folk", "us"]
+
+tops = [
+  "Shake It Off",
+  "Blank Space",
+  "Love Story",
+  "You Belong With Me",
+  "Anti‐Hero",
+  "Cruel Summer",
+  "All Too Well",
+  "cardigan",
+  "Style",
+  "We Are Never Ever Getting Back Together",
+]
+
+links = [
+  { to = "olivia-rodrigo", type = "influence", proximity = 4, note = "Confessional, diaristic pop songwriting directly modeled on Swift." },
+  { to = "gracie-abrams", type = "similar", proximity = 4, note = "Intimate singer-songwriter pop in the same vein; Eras Tour opener." },
+  { to = "shania-twain", type = "influence", proximity = 4, note = "Country-to-pop crossover blueprint Swift followed." },
+  { to = "lorde", type = "similar", proximity = 3, note = "Antonoff-produced, lyric-driven alt-pop of the same era." },
+  { to = "kacey-musgraves", type = "similar", proximity = 3, note = "Nashville-born songwriter who crossed into pop." },
+  { to = "sabrina-carpenter", type = "similar", proximity = 3, note = "Witty, hook-heavy mainstream pop; Eras Tour opener." },
+]

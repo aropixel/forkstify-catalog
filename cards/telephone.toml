@@ -6,8 +6,26 @@ begin = "1976"
 end = "1986"
 origin = "Paris"
 
-tags = ["fr", "70s"]
+tags = ["rock", "punk-rock", "new-wave", "hard-rock", "fr", "70s"]
 
 links = [
   { to = "jean-louis-aubert", type = "member", note = "member (…–…)" },
+  { to = "trust", type = "scene", proximity = 4, note = "Leading French rock band of the same late-70s era." },
+  { to = "noir-desir", type = "influence", proximity = 4, note = "Next generation of French-language rock they inspired." },
+  { to = "the-rolling-stones", type = "influence", proximity = 4, note = "Their riff-driven rock model; Téléphone opened for them." },
+  { to = "indochine", type = "scene", proximity = 3, note = "Major French rock band of the early 80s." },
+  { to = "bijou", type = "scene", proximity = 3, note = "French punk-tinged rock of the late 70s." },
+]
+
+tops = [
+  "Un autre monde",
+  "Ça (c'est vraiment toi)",
+  "La Bombe humaine",
+  "Cendrillon",
+  "New York avec toi",
+  "Hygiaphone",
+  "Argent trop cher",
+  "Le jour s'est levé",
+  "Crache ton venin",
+  "Au cœur de la nuit",
 ]
