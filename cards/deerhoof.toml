@@ -5,4 +5,26 @@ spotify = "7AZwAitWq1KcFoIJhRWb6V"
 begin = "1994"
 origin = "San Francisco"
 
-tags = ["us", "90s"]
+tags = ["noise-pop", "experimental-rock", "art-punk", "indie-rock", "us", "90s"]
+
+tops = [
+  "Milk Man",
+  "Panda Panda Panda",
+  "The Perfect Me",
+  "Desapareceré",
+  "Basket Ball Get Your Groove Back",
+  "Twin Killers",
+  "Dummy Discards a Heart",
+  "Chatterboxes",
+  "+81",
+  "Come See the Duck",
+]
+
+links = [
+  { to = "xiu-xiu", type = "similar", proximity = 4, note = "Experimental indie band that shared splits and collaborations with Deerhoof." },
+  { to = "melt-banana", type = "similar", proximity = 4, note = "Hyperactive noise rock with high-pitched female vocals." },
+  { to = "boredoms", type = "influence", proximity = 4, note = "Playful Japanese noise-rock chaos that Deerhoof's sound draws on." },
+  { to = "hella", type = "similar", proximity = 3, note = "Jittery, drum-driven experimental rock from the same period." },
+  { to = "dirty-projectors", type = "similar", proximity = 3, note = "Angular, unconventional art-pop with fractured arrangements." },
+  { to = "battles", type = "similar", proximity = 3, note = "Precise, playful experimental rock built on complex rhythms." },
+]
