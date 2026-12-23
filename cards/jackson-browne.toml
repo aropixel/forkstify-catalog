@@ -5,4 +5,27 @@ spotify = "5lkiCO9UQ8B23dZ1o0UV4m"
 begin = "1948"
 origin = "Heidelberg"
 
-tags = ["us"]
+tags = ["singer-songwriter", "soft-rock", "folk-rock", "country-rock", "us"]
+
+tops = [
+  "Doctor My Eyes",
+  "Running on Empty",
+  "The Pretender",
+  "Late for the Sky",
+  "These Days",
+  "Somebody's Baby",
+  "The Load-Out",
+  "Stay",
+  "Take It Easy",
+  "Fountain of Sorrow",
+]
+
+links = [
+  { to = "eagles", type = "scene", proximity = 5, note = "Part of the same 70s Laurel Canyon / Asylum Records circle; Browne co-wrote their Take It Easy." },
+  { to = "warren-zevon", type = "scene", proximity = 4, note = "A close friend whose early albums Browne produced, from the same LA songwriter scene." },
+  { to = "j-d-souther", type = "scene", proximity = 4, note = "Fellow Asylum singer-songwriter and roommate in the early LA years." },
+  { to = "linda-ronstadt", type = "scene", proximity = 4, note = "Central figure of the same Southern California country-rock scene." },
+  { to = "james-taylor", type = "similar", proximity = 4, note = "Leading confessional singer-songwriter of the same 70s generation." },
+  { to = "joni-mitchell", type = "scene", proximity = 3, note = "Laurel Canyon peer known for the same introspective songwriting." },
+  { to = "bruce-springsteen", type = "similar", proximity = 3, note = "Shares his socially engaged, heartfelt American rock songwriting." },
+]

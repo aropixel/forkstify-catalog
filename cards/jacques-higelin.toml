@@ -6,8 +6,26 @@ begin = "1940"
 end = "2018"
 origin = "Brou-sur-Chantereine"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "rock", "singer-songwriter", "fr"]
 
 links = [
   { to = "arthur-h", type = "family" },
+  { to = "alain-bashung", type = "scene", proximity = 4, note = "A leading figure of French rock-chanson in the same era, with the same poetic, wild-card spirit." },
+  { to = "bernard-lavilliers", type = "scene", proximity = 3, note = "A rock-leaning French singer-songwriter of the same 70s and 80s generation." },
+  { to = "boris-vian", type = "influence", proximity = 4, note = "Higelin started out singing Vian, and absorbed his jazz-tinged, absurdist humour." },
+  { to = "charles-trenet", type = "influence", proximity = 4, note = "Higelin admired Trenet's joyful, swinging style and later recorded a tribute album to him." },
+  { to = "telephone", type = "scene", proximity = 3, note = "Part of the late-70s wave of French-language rock." },
+]
+
+tops = [
+  "Champagne",
+  "Tombé du ciel",
+  "Pars",
+  "Cet enfant que je t'avais fait",
+  "Alertez les bébés",
+  "Paris New York New York Paris",
+  "Banlieue Boogie Blues",
+  "Denise",
+  "Poil dans la main",
+  "Je veux cette fille",
 ]
