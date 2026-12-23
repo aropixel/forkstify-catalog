@@ -5,4 +5,24 @@ spotify = "5zctI4wO9XSKS8XwcnqEHk"
 begin = "2002"
 origin = "Seattle"
 
-tags = ["us"]
+tags = ["pop-rap", "trap", "us"]
+
+tops = [
+  "Blueberry Faygo",
+  "Noticed",
+  "Pull Up",
+  "G Walk",
+  "Kamikaze",
+  "Rarri",
+  "Jumping Out the Face",
+  "Stuck in a Dream",
+  "Burberry Headband",
+  "Greet Her",
+]
+
+links = [
+  { to = "lil-tecca", type = "similar", proximity = 5, note = "Teen melodic rapper who broke out online in the same year." },
+  { to = "lil-tjay", type = "similar", proximity = 4, note = "Young melodic rapper with a similar sing-song style." },
+  { to = "juice-wrld", type = "similar", proximity = 3, note = "Melodic SoundCloud-era rap aimed at the same audience." },
+  { to = "lil-skies", type = "similar", proximity = 3, note = "Light, melodic trap with a similar feel." },
+]

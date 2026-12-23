@@ -4,4 +4,23 @@ mbid = "ebeb8340-4c6c-417d-b759-339021b78345"
 spotify = "7B7TGqQe7QTVm2U6q8jzk1"
 begin = "1975"
 
-tags = ["us"]
+tags = ["chicano-rap", "west-coast-hip-hop", "us"]
+
+tops = [
+  "Summer Nights",
+  "Neighborhood Music",
+  "Brown Crowd",
+  "Bring Out the Freak in You",
+  "Hey There Ms. Brown",
+  "Crazy Life",
+  "Oh What a Night",
+  "Naughty Boy",
+]
+
+links = [
+  { to = "mr-capone-e", type = "similar", proximity = 4, note = "Fellow Southern California Chicano rapper with smooth oldies-style tracks." },
+  { to = "kid-frost", type = "influence", proximity = 4, note = "Pioneer of the Chicano rap that Lil Rob grew from." },
+  { to = "mr-criminal", type = "similar", proximity = 4, note = "Same West Coast Chicano rap scene." },
+  { to = "baby-bash", type = "similar", proximity = 3, note = "Latino rapper who also mixes rap with laid-back R&B." },
+  { to = "south-park-mexican", type = "similar", proximity = 3, note = "Leading Chicano rapper of the same era." },
+]

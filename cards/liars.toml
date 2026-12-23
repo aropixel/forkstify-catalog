@@ -5,4 +5,25 @@ spotify = "2z78AlkdwE2Ghj9EB50M6z"
 begin = "2000"
 origin = "Brooklyn"
 
-tags = ["us", "2000s"]
+tags = ["art-punk", "dance-punk", "experimental-rock", "noise-rock", "us", "2000s"]
+
+tops = [
+  "Mr. You're on Fire Mr.",
+  "Plaster Casts Of Everything",
+  "Houseclouds",
+  "Scissor",
+  "The Other Side of Mt. Heart Attack",
+  "No 1 Against the Rush",
+  "Mess On a Mission",
+  "Brats",
+  "We Fenced Other Gardens With the Bones of Our Own",
+  "Pro Anti Anti",
+]
+
+links = [
+  { to = "black-dice", type = "scene", proximity = 4, note = "Fellow early-2000s Brooklyn noise and art-punk band." },
+  { to = "yeah-yeah-yeahs", type = "scene", proximity = 3, note = "Came out of the same early-2000s New York art-punk scene." },
+  { to = "animal-collective", type = "similar", proximity = 3, note = "Brooklyn experimentalists that also built songs on tribal drums." },
+  { to = "gang-of-four", type = "influence", proximity = 4, note = "Liars' first album draws heavily on their jagged funk post-punk." },
+  { to = "this-heat", type = "influence", proximity = 3, note = "A model for Liars' drum-heavy, abrasive experimental work." },
+]
