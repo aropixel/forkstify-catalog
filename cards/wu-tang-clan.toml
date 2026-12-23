@@ -5,9 +5,28 @@ spotify = "34EP7KEpOjXcM2TCat1ISk"
 begin = "1992"
 origin = "Staten Island"
 
-tags = ["us", "90s"]
+tags = ["east-coast-hip-hop", "hardcore-hip-hop", "boom-bap", "us", "90s"]
 
 links = [
   { to = "ol-dirty-bastard", type = "member", note = "member (1992–2004)" },
   { to = "method-man", type = "member", note = "member (1992–…)" },
+  { to = "mobb-deep", type = "scene", proximity = 4, note = "Grim mid-90s New York hardcore rap from the same era and the same city." },
+  { to = "nas", type = "scene", proximity = 4, note = "Defined 90s New York boom bap next to the Clan." },
+  { to = "killarmy", type = "similar", proximity = 4, note = "Wu affiliates with RZA-style beats and kung-fu imagery." },
+  { to = "sunz-of-man", type = "similar", proximity = 4, note = "Wu-Tang family group with the same gritty, mystical sound." },
+  { to = "boot-camp-clik", type = "scene", proximity = 3, note = "A big New York rap collective from the same mid-90s underground." },
+  { to = "run-the-jewels", type = "influence", proximity = 3, note = "Their hard, two-MC boom bap owes a lot to the Wu sound." },
+]
+
+tops = [
+  "C.R.E.A.M.",
+  "Protect Ya Neck",
+  "Da Mystery of Chessboxin’",
+  "Method Man",
+  "Triumph",
+  "Bring da Ruckus",
+  "Wu‐Tang Clan Ain’t Nuthing ta F’ Wit",
+  "Can It Be All So Simple / Intermission",
+  "Gravel Pit",
+  "Reunited",
 ]

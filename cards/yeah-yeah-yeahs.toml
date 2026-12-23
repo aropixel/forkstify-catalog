@@ -5,4 +5,26 @@ spotify = "3TNt4aUIxgfy9aoaft5Jj2"
 begin = "2000"
 origin = "New York"
 
-tags = ["us", "2000s"]
+tags = ["indie-rock", "garage-rock-revival", "art-punk", "dance-punk", "us", "2000s"]
+
+tops = [
+  "Maps",
+  "Heads Will Roll",
+  "Zero",
+  "Date With the Night",
+  "Y Control",
+  "Gold Lion",
+  "Pin",
+  "Spitting Off the Edge of the World",
+  "Sacrilege",
+  "Skeletons",
+]
+
+links = [
+  { to = "the-strokes", type = "scene", proximity = 4, note = "Fellow leaders of the early-2000s New York garage rock revival." },
+  { to = "liars", type = "scene", proximity = 4, note = "Arty Brooklyn dance-punk from the same scene." },
+  { to = "tv-on-the-radio", type = "scene", proximity = 4, note = "Brooklyn peers; Dave Sitek produced YYY records." },
+  { to = "the-kills", type = "similar", proximity = 4, note = "Stripped-down garage rock with a magnetic female frontwoman." },
+  { to = "interpol", type = "scene", proximity = 3, note = "Same early-2000s New York post-punk revival." },
+  { to = "siouxsie-and-the-banshees", type = "influence", proximity = 3, note = "Karen O's theatrical, howling style follows Siouxsie's." },
+]

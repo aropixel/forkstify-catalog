@@ -5,4 +5,24 @@ spotify = "0BCkVcs4QEgfHlvZ7rjSNv"
 begin = "1960"
 origin = "Sedan"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "reggae-pop", "pop", "world-fusion", "fr"]
+
+tops = [
+  "Saga Africa (Ambiance Secousse)",
+  "Simon Papa Tara",
+  "Les Lionnes",
+  "La Voix des sages (No More Fighting)",
+  "Si tu savais",
+  "Aux arbres citoyens",
+  "Métis(se)",
+  "Donne-moi une vie",
+  "Ose",
+  "Mon eldorado",
+]
+
+links = [
+  { to = "bob-marley-and-the-wailers", type = "influence", proximity = 4, note = "His main model; he recorded a whole album of Marley covers." },
+  { to = "tryo", type = "similar", proximity = 3, note = "Acoustic reggae-tinged French songs with an activist message." },
+  { to = "pierpoljak", type = "similar", proximity = 3, note = "French reggae-pop from the same 2000s mainstream." },
+  { to = "christophe-mae", type = "similar", proximity = 3, note = "Sunny, feel-good French pop with acoustic grooves." },
+]
