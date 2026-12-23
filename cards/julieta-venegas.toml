@@ -5,4 +5,24 @@ spotify = "2QWIScpFDNxmS6ZEMIUvgm"
 begin = "1970"
 origin = "Long Beach"
 
-tags = ["mx"]
+tags = ["latin-pop", "pop-rock", "latin-rock", "singer-songwriter", "mx"]
+
+tops = [
+  "Me voy",
+  "Andar conmigo",
+  "Lento",
+  "Limón y sal",
+  "Eres para mí",
+  "Algo está cambiando",
+  "Bien o mal",
+  "Sería feliz",
+  "Te voy a mostrar",
+]
+
+links = [
+  { to = "natalia-lafourcade", type = "similar", proximity = 5, note = "Mexican singer-songwriter who also mixes pop with folk and regional roots." },
+  { to = "ely-guerra", type = "scene", proximity = 4, note = "Part of the same late-90s Mexican alternative singer-songwriter wave." },
+  { to = "carla-morrison", type = "similar", proximity = 4, note = "Another Mexican songwriter from the Baja California border, writing intimate pop." },
+  { to = "jorge-drexler", type = "similar", proximity = 4, note = "Gentle Latin singer-songwriter pop with folk textures." },
+  { to = "cafe-tacvba", type = "scene", proximity = 3, note = "Both mix Mexican traditions into rock en español; the two have collaborated." },
+]

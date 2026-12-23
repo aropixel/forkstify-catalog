@@ -5,4 +5,24 @@ spotify = "61CPKXT0bcKj8MKTNTMOXa"
 begin = "1984"
 origin = "Lille"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "disco", "fr"]
+
+tops = [
+  "Le Dernier Jour du Disco",
+  "L’Amour en solitaire",
+  "À la folie",
+  "Manque d’amour",
+  "Alexandre",
+  "Qu’importe",
+  "Brûler le feu",
+  "Imaginer l’Amour",
+  "Sauver ma vie",
+  "L’Indien",
+]
+
+links = [
+  { to = "clara-luciani", type = "similar", proximity = 5, note = "A fellow 2010s French pop singer reviving retro chanson and disco." },
+  { to = "veronique-sanson", type = "influence", proximity = 4, note = "Her piano-led 70s French pop is Armanet's clearest model." },
+  { to = "michel-berger", type = "influence", proximity = 4, note = "Romantic piano pop from the 70s and 80s that she openly draws on." },
+  { to = "pomme", type = "scene", proximity = 3, note = "Part of the same new generation of French female singer-songwriters." },
+]

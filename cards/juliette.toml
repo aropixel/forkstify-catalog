@@ -5,4 +5,24 @@ spotify = "3fbrQzAVyMSC7oyNHjRO9A"
 begin = "1962"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "chanson-a-texte", "cabaret", "fr"]
+
+tops = [
+  "Monsieur Vénus",
+  "Rimes féminines",
+  "Tueuses",
+  "Un ange passe",
+  "La Géante",
+  "Petits métiers",
+  "Le festin de Juliette",
+  "Assassins sans couteaux",
+  "Mémère dans les orties",
+  "Aller sans retour",
+]
+
+links = [
+  { to = "anne-sylvestre", type = "similar", proximity = 4, note = "Witty, literary French chanson sung from a woman's point of view." },
+  { to = "agnes-bihl", type = "similar", proximity = 4, note = "Modern chanson à texte full of satire and humour." },
+  { to = "allain-leprest", type = "scene", proximity = 3, note = "From the same world of French text-driven chanson; she has sung his songs." },
+  { to = "barbara", type = "influence", proximity = 3, note = "A pianist and singer of theatrical chanson, a model for her style." },
+]

@@ -5,4 +5,26 @@ spotify = "59oA5WbbQvomJz2BuRG071"
 begin = "2013"
 origin = "London"
 
-tags = ["uk", "2010s"]
+tags = ["nu-disco", "funk", "neo-soul", "alternative-r-and-b", "uk", "2010s"]
+
+tops = [
+  "Busy Earnin’",
+  "Back on 74",
+  "Casio",
+  "Keep Moving",
+  "Time",
+  "Happy Man",
+  "The Heat",
+  "Candle Flame",
+  "Platoon",
+  "Beat 54 (All Good Now)",
+]
+
+links = [
+  { to = "parcels", type = "similar", proximity = 5, note = "Retro disco-funk grooves with falsetto vocal harmonies." },
+  { to = "breakbot", type = "similar", proximity = 4, note = "Polished modern disco-funk with soulful vocals." },
+  { to = "jamiroquai", type = "influence", proximity = 4, note = "British funk and disco revival with a falsetto lead." },
+  { to = "tom-misch", type = "scene", proximity = 3, note = "From the same London scene of soul, funk and groove music." },
+  { to = "khruangbin", type = "similar", proximity = 3, note = "Laid-back, groove-led retro soul and funk." },
+  { to = "bee-gees", type = "influence", proximity = 3, note = "Disco falsetto harmonies are at the core of Jungle's sound." },
+]
