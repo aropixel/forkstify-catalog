@@ -43,7 +43,7 @@ jobs:
         run: |
           base="${{ github.event.pull_request.base.sha }}"
           head="${{ github.event.pull_request.head.sha }}"
-          changed="$(git diff --name-only "$base" "$head")"
+          changed="$(git diff --name-only "$base"..."$head")"
           echo "$changed"
           outside="$(echo "$changed" | grep -vE '^(cards|discography|patches)/' || true)"
           if [ -n "$outside" ]; then
