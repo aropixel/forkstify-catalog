@@ -5,4 +5,25 @@ spotify = "538TfjnJpRXI80MHYWfKlo"
 begin = "2011"
 origin = "Paris"
 
-tags = ["fr", "2010s"]
+tags = ["chanson-francaise", "art-rock", "alternative-rock", "psychedelic-rock", "fr", "2010s"]
+
+tops = [
+  "La Malinche",
+  "Boeing",
+  "Souvenir",
+  "Monde Nouveau",
+  "Ginger",
+  "Écran Total",
+  "La Mort dans la pinède",
+  "Bic Medium",
+  "Cristaux liquides",
+  "Mille vagues",
+]
+
+links = [
+  { to = "alain-bashung", type = "influence", proximity = 4, note = "Literary, dramatic French rock with poetic lyrics." },
+  { to = "noir-desir", type = "influence", proximity = 4, note = "Intense, lyrical French rock fronted by a theatrical singer." },
+  { to = "la-femme", type = "scene", proximity = 3, note = "Paris bands of the 2010s reviving French rock with a psychedelic edge." },
+  { to = "flora-fishbach", type = "scene", proximity = 3, note = "From the same new French chanson-rock scene; she remixed Écran Total." },
+  { to = "odezenne", type = "scene", proximity = 3, note = "Contemporary French acts with poetic, wordy lyrics over moody rock and electronics." },
+]

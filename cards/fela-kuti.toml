@@ -6,4 +6,26 @@ begin = "1938"
 end = "1997"
 origin = "Ogun"
 
-tags = ["ng"]
+tags = ["afrobeat", "afro-funk", "highlife", "afro-jazz", "ng"]
+
+tops = [
+  "Zombie",
+  "Water No Get Enemy",
+  "Expensive Shit",
+  "Lady",
+  "Shakara Oloje",
+  "Sorrow Tears & Blood",
+  "Coffin for Head of State",
+  "Gentleman",
+  "I.T.T. (International Thief Thief)",
+  "Beasts of No Nation",
+]
+
+links = [
+  { to = "james-brown", type = "influence", proximity = 5, note = "Brown's funk grooves were central to how Fela built Afrobeat." },
+  { to = "orlando-julius", type = "scene", proximity = 4, note = "A Lagos bandleader who mixed highlife, soul and jazz in the same era." },
+  { to = "ebo-taylor", type = "similar", proximity = 4, note = "West African highlife-into-Afrobeat with horn-driven funk." },
+  { to = "geraldo-pino", type = "influence", proximity = 4, note = "His soul-funk band pushed Fela toward the Afrobeat sound." },
+  { to = "antibalas", type = "influence", proximity = 4, note = "A Brooklyn Afrobeat orchestra built directly on Fela's template." },
+  { to = "manu-dibango", type = "similar", proximity = 3, note = "A pan-African saxophonist-bandleader fusing African music with funk and jazz." },
+]
