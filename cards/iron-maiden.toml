@@ -5,4 +5,27 @@ spotify = "6mdiAmATAx73kdxrNrnlao"
 begin = "1975"
 origin = "Leyton"
 
-tags = ["uk", "70s"]
+tags = ["heavy-metal", "nwobhm", "uk", "70s"]
+
+tops = [
+  "The Trooper",
+  "Run to the Hills",
+  "The Number of the Beast",
+  "Hallowed Be Thy Name",
+  "Fear of the Dark",
+  "Aces High",
+  "2 Minutes to Midnight",
+  "Wasted Years",
+  "Phantom of the Opera",
+  "Rime of the Ancient Mariner",
+]
+
+links = [
+  { to = "judas-priest", type = "similar", proximity = 5, note = "The other great British twin-guitar heavy metal institution." },
+  { to = "saxon", type = "scene", proximity = 4, note = "Fellow NWOBHM leaders of the early 1980s." },
+  { to = "angel-witch", type = "scene", proximity = 4, note = "London NWOBHM peers from the same Soundhouse and Metal for Muthas era." },
+  { to = "diamond-head", type = "scene", proximity = 3, note = "NWOBHM contemporaries with similar galloping riffs." },
+  { to = "helloween", type = "influence", proximity = 4, note = "German power metal built on Maiden's melodic gallop and soaring vocals." },
+  { to = "thin-lizzy", type = "influence", proximity = 3, note = "Their harmonised twin leads shaped Maiden's guitar sound." },
+  { to = "metallica", type = "influence", proximity = 3, note = "Early thrash took a lot from Maiden's speed and harmonies." },
+]
