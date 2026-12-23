@@ -6,8 +6,27 @@ begin = "1965"
 end = "2014"
 origin = "London"
 
-tags = ["60s"]
+tags = ["progressive-rock", "psychedelic-rock", "art-rock", "space-rock", "60s"]
 
 links = [
   { to = "david-gilmour", type = "member", note = "member (1968–…)" },
+  { to = "king-crimson", type = "similar", proximity = 4, note = "Fellow pillar of British progressive rock." },
+  { to = "soft-machine", type = "scene", proximity = 4, note = "Shared the late-60s London UFO Club psychedelic underground." },
+  { to = "genesis", type = "similar", proximity = 4, note = "Conceptual, theatrical British prog of the 70s." },
+  { to = "hawkwind", type = "similar", proximity = 3, note = "Long, cosmic space-rock jams." },
+  { to = "yes", type = "similar", proximity = 3, note = "Classic-era British progressive rock giants." },
+  { to = "porcupine-tree", type = "influence", proximity = 4, note = "Steven Wilson's band drew heavily on Floyd's atmospheric prog." },
+]
+
+tops = [
+  "Comfortably Numb",
+  "Wish You Were Here",
+  "Money",
+  "Time",
+  "Another Brick in the Wall, Part 2",
+  "Shine On You Crazy Diamond, Parts 1–5",
+  "Echoes",
+  "See Emily Play",
+  "Us and Them",
+  "Arnold Layne",
 ]

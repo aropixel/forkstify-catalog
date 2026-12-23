@@ -5,4 +5,26 @@ spotify = "6RZUqkomCmb8zCRqc9eznB"
 begin = "1994"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["alternative-rock", "glam-rock", "indie-rock", "uk", "90s"]
+
+tops = [
+  "Pure Morning",
+  "Every You Every Me",
+  "Nancy Boy",
+  "Special K",
+  "Song to Say Goodbye",
+  "The Bitter End",
+  "Without You I’m Nothing",
+  "Running Up That Hill",
+  "This Picture",
+  "Meds",
+]
+
+links = [
+  { to = "suede", type = "scene", proximity = 4, note = "Androgynous 90s British glam-tinged alt rock." },
+  { to = "the-smashing-pumpkins", type = "similar", proximity = 4, note = "Dark, nasal-voiced 90s alternative rock." },
+  { to = "david-bowie", type = "influence", proximity = 4, note = "Glam mentor who toured and recorded with them." },
+  { to = "sonic-youth", type = "influence", proximity = 3, note = "Noisy guitar tunings that shaped their early sound." },
+  { to = "muse", type = "similar", proximity = 3, note = "Dramatic British alt-rock trio of the same generation." },
+  { to = "garbage", type = "similar", proximity = 3, note = "Moody, electronic-edged 90s alt rock." },
+]
