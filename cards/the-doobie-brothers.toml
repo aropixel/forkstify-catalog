@@ -5,4 +5,27 @@ spotify = "39T6qqI0jDtSWWioX8eGJz"
 begin = "1970"
 origin = "San Jose"
 
-tags = ["us", "70s"]
+tags = ["rock", "soft-rock", "yacht-rock", "blue-eyed-soul", "us", "70s"]
+
+tops = [
+  "Listen to the Music",
+  "Long Train Runnin’",
+  "China Grove",
+  "What a Fool Believes",
+  "Black Water",
+  "Takin’ It to the Streets",
+  "Jesus Is Just Alright",
+  "Minute by Minute",
+  "Rockin’ Down the Highway",
+  "It Keeps You Runnin’",
+]
+
+links = [
+  { to = "steely-dan", type = "similar", proximity = 4, note = "Polished 70s California rock with jazz and soul touches; shared Jeff Baxter and Michael McDonald." },
+  { to = "michael-mcdonald", type = "similar", proximity = 4, note = "His solo blue-eyed soul continues the late-70s Doobies sound." },
+  { to = "little-feat", type = "similar", proximity = 4, note = "West Coast boogie rock with funk and roots grooves, played together on the 1975 Warner tour." },
+  { to = "eagles", type = "scene", proximity = 4, note = "Leading 70s California rock bands with big harmonies." },
+  { to = "kenny-loggins", type = "similar", proximity = 4, note = "Late-70s soft rock / yacht rock peer who co-wrote What a Fool Believes." },
+  { to = "toto", type = "similar", proximity = 3, note = "Smooth, slick late-70s West Coast pop-rock." },
+  { to = "creedence-clearwater-revival", type = "influence", proximity = 3, note = "Northern California boogie and roots rock that came before the early Doobies." },
+]
