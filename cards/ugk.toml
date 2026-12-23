@@ -6,4 +6,26 @@ begin = "1987"
 end = "2007"
 origin = "Port Arthur"
 
-tags = ["us", "80s"]
+tags = ["southern-hip-hop", "dirty-south", "gangsta-rap", "houston-sound", "us", "80s"]
+
+tops = [
+  "Int’l Players Anthem (I Choose You)",
+  "One Day",
+  "Pocket Full of Stones",
+  "Diamonds & Wood",
+  "Front, Back & Side to Side",
+  "Tell Me Something Good",
+  "Ridin’ Dirty",
+  "Murder",
+  "Take It Off",
+  "Use Me Up",
+]
+
+links = [
+  { to = "8ball-and-mjg", type = "similar", proximity = 5, note = "Southern rap duo with the same soulful, pimp-themed sound." },
+  { to = "geto-boys", type = "scene", proximity = 4, note = "Pioneers of Texas rap from the same Gulf Coast scene." },
+  { to = "dj-screw", type = "scene", proximity = 4, note = "His Houston chopped and screwed sound is closely tied to UGK's." },
+  { to = "outkast", type = "similar", proximity = 4, note = "Southern duo and frequent collaborators, notably on Int'l Players Anthem." },
+  { to = "three-6-mafia", type = "similar", proximity = 4, note = "Southern rap contemporaries and collaborators." },
+  { to = "scarface", type = "scene", proximity = 3, note = "Texas rap peer from the same era." },
+]

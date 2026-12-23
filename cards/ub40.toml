@@ -5,4 +5,25 @@ spotify = "69MEO1AADKg1IZrq2XLzo5"
 begin = "1978"
 origin = "Birmingham"
 
-tags = ["uk", "70s"]
+tags = ["reggae-pop", "reggae", "lovers-rock", "dub", "uk", "70s"]
+
+tops = [
+  "Red Red Wine",
+  "One in Ten",
+  "Kingston Town",
+  "Can’t Help Falling in Love",
+  "Food for Thought",
+  "King",
+  "I Got You Babe",
+  "Here I Am (Come and Take Me)",
+  "Cherry Oh Baby",
+  "Rat in Me Kitchen",
+]
+
+links = [
+  { to = "steel-pulse", type = "scene", proximity = 4, note = "Birmingham reggae band from the same late-70s scene." },
+  { to = "aswad", type = "similar", proximity = 4, note = "British reggae band that also crossed over to the pop charts." },
+  { to = "maxi-priest", type = "similar", proximity = 4, note = "British lovers-rock and reggae-pop singer who often worked with UB40." },
+  { to = "musical-youth", type = "scene", proximity = 3, note = "Birmingham reggae-pop chart act from the early 80s." },
+  { to = "the-specials", type = "scene", proximity = 3, note = "Political West Midlands 2 tone band from the same era, which helped launch UB40." },
+]

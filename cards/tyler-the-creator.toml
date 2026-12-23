@@ -5,4 +5,26 @@ spotify = "4V8LLVI7PbaPR0K2TGSxFF"
 begin = "1991"
 origin = "Hawthorne"
 
-tags = ["us"]
+tags = ["alternative-hip-hop", "hip-hop", "neo-soul", "horrorcore", "us"]
+
+tops = [
+  "Yonkers",
+  "EARFQUAKE",
+  "See You Again",
+  "WUSYANAME",
+  "NEW MAGIC WAND",
+  "Who Dat Boy",
+  "LUMBERJACK",
+  "Sticky",
+  "St. Chroma",
+  "Tamale",
+]
+
+links = [
+  { to = "earl-sweatshirt", type = "scene", proximity = 5, note = "Odd Future bandmate who came up beside him in the same LA collective." },
+  { to = "frank-ocean", type = "scene", proximity = 4, note = "Odd Future member whose lush R&B is close to Tyler's later sound." },
+  { to = "n-e-r-d", type = "influence", proximity = 5, note = "Pharrell's band is Tyler's main stated influence on production and chords." },
+  { to = "kanye-west", type = "influence", proximity = 4, note = "Genre-crossing auteur rap that shaped Tyler's ambitions." },
+  { to = "steve-lacy", type = "scene", proximity = 4, note = "Frequent collaborator from the same LA alt-R&B and hip hop circle." },
+  { to = "vince-staples", type = "similar", proximity = 3, note = "Left-field LA rapper from the same generation and circle." },
+]

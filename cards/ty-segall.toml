@@ -5,4 +5,26 @@ spotify = "58XGUNsRNu3cVOIOYk5chx"
 begin = "1987"
 origin = "Palo Alto"
 
-tags = ["us"]
+tags = ["garage-rock", "garage-psych", "psychedelic-rock", "garage-rock-revival", "us"]
+
+tops = [
+  "Goodbye Bread",
+  "Girlfriend",
+  "Feel",
+  "Manipulator",
+  "Finger",
+  "The Singer",
+  "Thank God for Sinners",
+  "The Hill",
+  "Caesar",
+  "Sleeper",
+]
+
+links = [
+  { to = "osees", type = "scene", proximity = 5, note = "Core of the same late-2000s San Francisco garage-psych scene, with the same fuzzed-out energy." },
+  { to = "mikal-cronin", type = "scene", proximity = 4, note = "Longtime collaborator and bandmate making melodic fuzz-pop from the same Bay Area circle." },
+  { to = "white-fence", type = "similar", proximity = 4, note = "Lo-fi 60s-style psych; the two made the album Hair together." },
+  { to = "king-gizzard-and-the-lizard-wizard", type = "similar", proximity = 4, note = "Prolific garage-psych band with the same mix of heavy fuzz and 60s psychedelia." },
+  { to = "black-lips", type = "similar", proximity = 3, note = "Scrappy garage rock revival from the same era." },
+  { to = "t-rex", type = "influence", proximity = 4, note = "Glam boogie hero he paid tribute to on the Ty Rex EPs." },
+]
