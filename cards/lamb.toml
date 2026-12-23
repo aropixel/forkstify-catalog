@@ -5,4 +5,26 @@ spotify = "08YvZ2qzFrDSITfHLbPKMP"
 begin = "1996"
 origin = "Manchester"
 
-tags = ["uk", "90s"]
+tags = ["trip-hop", "downtempo", "drum-and-bass", "electronica", "uk", "90s"]
+
+tops = [
+  "Górecki",
+  "Gabriel",
+  "Cotton Wool",
+  "Gold",
+  "God Bless",
+  "B Line",
+  "All in Your Hands",
+  "Trans Fatty Acid",
+  "Wonder",
+  "Sweet",
+]
+
+links = [
+  { to = "portishead", type = "similar", proximity = 5, note = "Melancholy trip hop with a striking female voice." },
+  { to = "hooverphonic", type = "similar", proximity = 4, note = "Cinematic, female-fronted trip hop." },
+  { to = "morcheeba", type = "similar", proximity = 4, note = "British downtempo duo with a female singer." },
+  { to = "massive-attack", type = "influence", proximity = 4, note = "Pioneers of the trip hop sound Lamb built on." },
+  { to = "bjork", type = "similar", proximity = 4, note = "Emotional vocals over adventurous drum-and-bass-inflected electronics." },
+  { to = "sneaker-pimps", type = "similar", proximity = 3, note = "1990s British trip hop with female vocals." },
+]
