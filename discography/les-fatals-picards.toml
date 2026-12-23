@@ -1,0 +1,332 @@
+format = 1
+
+[[release]]
+mbid = "189b1194-25be-3c48-a01e-82d6f5aadb5e"
+title = "Amiens c'est aussi le tien"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "Loin des noeuds loin du beurre", mbid = "90762fe8-956c-4317-8a4b-6a73fcf21b19" },
+  { n = 2, title = "Nadine", mbid = "7a59601a-bb07-4037-9f7b-cf4afb96bf70" },
+  { n = 3, title = "Crache ta rage", mbid = "ec3d183b-03d6-4aa6-a8a3-8ca33a335841" },
+  { n = 4, title = "Mets du gras", mbid = "0221140e-1d8a-4c7c-a87e-ec35f8a086d1" },
+  { n = 5, title = "Le putois", mbid = "17b83f79-1550-4cc1-9fcd-40fa7bf4b4e7" },
+  { n = 6, title = "Lavement", mbid = "2798e802-8a71-444e-bde2-257f1536c542" },
+  { n = 7, title = "Et c'est comme", mbid = "3f04a72d-9c1c-4e70-b7fc-8e27c768aab2" },
+  { n = 8, title = "La caisse à Dédé", mbid = "b8fb3088-ba49-453f-8b50-3d9d142a8f7d" },
+  { n = 9, title = "Il est con Sultan", mbid = "f6225667-c2fa-4a1d-94c8-c2fc1b9e139f" },
+  { n = 10, title = "Va t'en puisque t'es partie", mbid = "c802d579-9082-4c14-bd6e-e23a103652eb" },
+  { n = 11, title = "I live in Picardie", mbid = "9e38b95f-fb96-4fde-9c27-df1df50fc371" },
+  { n = 12, title = "Gisèle et Raymond", mbid = "cc7b7253-30ca-4292-85f8-092563422a89" },
+  { n = 13, title = "Scout", mbid = "f711c74a-c9ea-4e22-97a9-4bdaa75062aa" },
+  { n = 14, title = "L'aventurier", mbid = "11d93207-fb5e-48e0-aee4-5aef9ffdc7bf" },
+  { n = 15, title = "Hasta Fuégo ?", mbid = "1106c50d-e236-4bc7-a68b-9b6a83f18834" },
+  { n = 16, title = "C'est pas bien", mbid = "3a791883-196d-4819-aca1-f4637bf79dc0" },
+  { n = 17, title = "De brie et de fureur", mbid = "584697b4-8eff-485f-bc24-fc4ba8837373" },
+  { n = 18, title = "Toi mon ami le curé", mbid = "3f00f233-7294-4a94-8863-04028dc6f063" },
+  { n = 19, title = "Tony, garagiste et poète", mbid = "44d5bcce-8505-41a1-8d67-8fd284cfea8a" },
+  { n = 20, title = "Cache cache", mbid = "d5cc9904-fa61-47a0-83ba-a93b5ff32fb4" },
+  { n = 21, title = "Plus fort", mbid = "6215fdb5-d125-427b-a76b-3c52005c3e48" },
+  { n = 22, title = "Le p'tit chat", mbid = "0b37c66a-4a41-4679-9579-8745121dd5e6" },
+  { n = 23, title = "Excusez-moi madame", mbid = "6306201d-9b06-49cb-856b-86364dd604ed" },
+]
+
+[[release]]
+mbid = "f666e54c-2e07-3eec-8775-dc099e19479c"
+title = "Navet Maria"
+type = "album"
+date = "2001"
+spotify = "5i8piUqEOd7zCxcsfSB7xx"
+tracks = [
+  { n = 1, title = "Tu danses ?", mbid = "fd74d9ac-f7e7-4660-94d9-b8ae7d69f056" },
+  { n = 2, title = "Nadine", mbid = "e4ec5334-0ef0-4430-b6b9-501c762a9a04" },
+  { n = 3, title = "Marabout", mbid = "2f96c3bc-003f-4df4-89b1-a335fe998a35" },
+  { n = 4, title = "I Live in Picardie", mbid = "0662f1e5-7495-4248-b664-9fbfe10a0c87" },
+  { n = 5, title = "J'suis sale", mbid = "740509e3-7b83-4e06-8015-c5816f45c497" },
+  { n = 6, title = "Tony (Garagiste et poète)", mbid = "c5af9cbd-47b1-419a-81ae-d53abe81c149" },
+  { n = 7, title = "Comme un océan", mbid = "3402cd6f-4691-4c61-a20a-195482780b33" },
+  { n = 8, title = "Han han han", mbid = "8e38b4b0-6d9c-4dbe-8d00-53f16262d29c" },
+  { n = 9, title = "Crache ta rage", mbid = "5c22f073-67b8-4689-9b59-634dab02edf8" },
+  { n = 10, title = "Et c'est comme", mbid = "343876aa-e0db-494c-819f-9beb222fee8a" },
+  { n = 11, title = "Mets du gras", mbid = "abbb93b2-56be-4c35-8dd6-30cbd29bc0b6" },
+  { n = 12, title = "Le Putois", mbid = "7dfe029a-0113-4148-a34b-bec082883214" },
+  { n = 13, title = "Va t'en puisque t'es partie / La Piste cachée secrète", mbid = "d1658007-9bdb-4775-9b59-9571e1fbb2db" },
+]
+
+[[release]]
+mbid = "b800efc4-e397-320c-8f4f-7014e1bb5c41"
+title = "Droit de véto"
+type = "album"
+date = "2003"
+spotify = "2RV7dQWd4AWcOJKZwbbIcD"
+tracks = [
+  { n = 1, title = "Schizophrène (tu vas dans le mur)", mbid = "80ebe893-f7a6-45ec-a3b3-77c424a00f9e" },
+  { n = 2, title = "J’fais du bruit", mbid = "8246c059-b955-432a-b48e-92d85a278add" },
+  { n = 3, title = "Sauvons Vivendi", mbid = "a2e8c4aa-c2b7-4e49-8dbc-f76c5fbe27cd" },
+  { n = 4, title = "Goldorak est mort", mbid = "b1306870-4bb1-406f-b2d1-67abe27602ff" },
+  { n = 5, title = "Raoul et Rosita", mbid = "ee23d272-48f6-4c23-a6fe-fb4839566a45" },
+  { n = 6, title = "J’suis un vaurien", mbid = "97e4c799-c62c-429e-9c45-867e5c6758a8" },
+  { n = 7, title = "Avec un H", mbid = "342658fe-3aac-4c5b-b5a6-3642afedfd70" },
+  { n = 8, title = "Chasse, pêche et biture", mbid = "384dd6a0-ca8e-482e-a004-cab28732058f" },
+  { n = 9, title = "Elle est belle la France", mbid = "41f3ea65-2774-4379-b560-2748bf6ce4d7" },
+  { n = 10, title = "C’est la vie, cuicui", mbid = "4aa1e0c6-f268-4252-9f32-9cb85a531fa3" },
+  { n = 11, title = "Parkinson le glas", mbid = "339e3dfc-e2f2-4aee-91d2-a8ea9be09fb7" },
+  { n = 12, title = "J’aime, j’aime pas", mbid = "289c1f53-e061-46de-b773-ab3457033c20" },
+  { n = 13, title = "J’te raconte mon rêve", mbid = "bbd3da32-22ae-49b1-8d85-6e84bdec593b" },
+  { n = 14, title = "Laissez-moi rêver", mbid = "b1b7342f-491d-42f1-947d-38ad142046f5" },
+  { n = 15, title = "Oublie", mbid = "1c561c3d-2328-44ad-8f61-833af7402fcd" },
+  { n = 16, title = "Environne-mental", mbid = "f9bac662-541b-4698-a60d-58dd09870c74" },
+  { n = 17, title = "La tchiotchiotte", mbid = "e6615a1b-b60e-4426-876f-21e9707c09a2" },
+]
+
+[[release]]
+mbid = "aadcd971-8e8c-343d-b5fe-7574058e5157"
+title = "Picardia independenza"
+type = "album"
+date = "2005-01-27"
+spotify = "2dW3E2SUHIohYYlYRFziBZ"
+tracks = [
+  { n = 1, title = "À l'enterrement de Derrick", mbid = "9f87ca07-3b64-4aea-b8cb-b1feba749f62" },
+  { n = 2, title = "Dors mon fils", mbid = "2b216606-0ea7-4b9b-bb27-275e5fdf47e7" },
+  { n = 3, title = "J'aimerais pas être déjà mort", mbid = "a62b8718-69d5-4f32-96fe-3dad78c51848" },
+  { n = 4, title = "On est des oufs", mbid = "2cb71e64-b608-4c3d-8161-bebc4740d0f1" },
+  { n = 5, title = "Est-ce que tu veux avec moi ?", mbid = "15be0408-3794-4d1e-b7e7-5039861dcb4f" },
+  { n = 6, title = "Non rien ne pourra", mbid = "543c248d-c173-4d6f-a409-b0ac8c3a124b" },
+  { n = 7, title = "La Balade mentale", mbid = "ac97dd15-0b95-4ad0-ba84-68db7ef228d7" },
+  { n = 8, title = "Qu'est-ce qui nous prouve ?", mbid = "a5bb2d44-dec0-47c9-9d2d-5b10ff2e3420" },
+  { n = 9, title = "On a tous des préjugés", mbid = "323a83e8-203d-40f6-ad7e-41f03f70fb28" },
+  { n = 10, title = "Picardia Independenza", mbid = "49472ccb-d8d5-4c8e-8318-959979996784" },
+  { n = 11, title = "C'est sûr on se bougera", mbid = "10984824-e905-4191-976a-b359130b7379" },
+  { n = 12, title = "Dis-moi", mbid = "cf2680d9-9bc1-4ef2-8fcc-7f4e22596d7a" },
+  { n = 13, title = "Les Bourgeois", mbid = "bbbea1ea-7996-473d-ac3b-9dffb17a6dba" },
+  { n = 14, title = "Quoi encore ?", mbid = "aaa0fecc-9829-4cc9-8ba7-017b01757152" },
+  { n = 15, title = "Je ne suis pas cherché à vous", mbid = "9d534973-0bd4-4fc0-ae59-f198c7fa1b62" },
+  { n = 16, title = "Piste mal cachée 1", mbid = "84c2b01d-f388-4929-8a77-95a516c4120d" },
+  { n = 17, title = "Piste mal cachée 2", mbid = "c0969161-3489-4ef1-817f-e6225db191c9" },
+  { n = 18, title = "Piste mal cachée 3", mbid = "733f42bc-fdae-40aa-b3a2-1b765c007b87" },
+  { n = 19, title = "Piste mal cachée 4", mbid = "58753977-43f2-431e-b9f3-f700db7787e1" },
+  { n = 20, title = "Piste mal cachée 5", mbid = "e3f181f9-b8b5-4821-9556-8f982a698446" },
+  { n = 21, title = "Piste mal cachée 6", mbid = "c891e4b0-d60e-4806-80bc-32cae14a26e2" },
+  { n = 22, title = "Piste mal cachée 7", mbid = "5aefada5-a1ff-4bfb-98b5-88a87fdcb6ff" },
+  { n = 23, title = "Piste mal cachée 8", mbid = "c3c9265c-8aa0-471d-b774-9bf917881d0c" },
+  { n = 24, title = "Piste mal cachée 9", mbid = "5b18fa14-50ae-456b-a6d4-4e7543f58c6c" },
+  { n = 25, title = "Piste mal cachée 10", mbid = "d9bfb9ac-4ae8-451e-a31d-29b8b3018aff" },
+  { n = 26, title = "Piste mal cachée 11", mbid = "ee7b5870-e139-4346-9e5c-d0a9137e9d3a" },
+  { n = 27, title = "Piste mal cachée 12", mbid = "9b255555-5048-409f-bb04-b46bf1bdea2d" },
+  { n = 28, title = "Piste mal cachée 13", mbid = "64c70bc5-5698-44b7-ba3f-b00b59f4035b" },
+  { n = 29, title = "Piste mal cachée 14", mbid = "ce0f1aca-4c80-4eae-b9a0-d3a040f4777e" },
+  { n = 30, title = "Piste mal cachée 15", mbid = "04aff080-0da0-4226-a6b9-1efb1edc2201" },
+  { n = 31, title = "Piste mal cachée 16", mbid = "34510a3b-b3cd-403f-8f76-4ae31ae508a2" },
+  { n = 32, title = "Piste mal cachée 17", mbid = "7133466d-6046-4a31-ac55-60a169daeec7" },
+]
+
+[[release]]
+mbid = "33307569-20db-3f40-a0f1-14505e91ce0e"
+title = "Pamplemousse mécanique"
+type = "album"
+date = "2007-02-19"
+spotify = "58SdE4Iofh5Y1jZi5HRDBu"
+tracks = [
+  { n = 1, title = "Bernard Lavilliers", mbid = "20c318e2-f866-44d9-bb25-3ab16a8647e1" },
+  { n = 2, title = "La sécurité de l'emploi", mbid = "703dd8ff-ce24-4578-a339-6fff701d84ce" },
+  { n = 3, title = "Mon père était tellement de gauche", mbid = "b83fda16-9bfe-4e48-bd5c-0a6ad61b9701" },
+  { n = 4, title = "Djembé man", mbid = "6365b8de-73b3-4576-8e14-f9ca803f5f0a" },
+  { n = 5, title = "Seul et célibataire", mbid = "5144de2a-4b26-4966-ae0e-5c3c9c2b5553" },
+  { n = 6, title = "Au mariage de Kevin et de ma sœur", mbid = "461aad54-25a9-4e2b-8af7-0760f1246f5e" },
+  { n = 7, title = "Les dictateurs", mbid = "4015022c-0b65-4a58-81ba-50e1caf362c8" },
+  { n = 8, title = "Moi je vis chez Amélie", mbid = "2bb5c64c-037c-495f-a1b7-ac62e6fb0f32" },
+  { n = 9, title = "Commandante", mbid = "acb754e1-fb32-495c-809f-20300dcf39aa" },
+  { n = 10, title = "Monter le pantalon", mbid = "d1259303-9737-4889-ae38-47fc4be58130" },
+  { n = 11, title = "Cure toujours", mbid = "c3ca89eb-1735-4288-b37e-58a2e9ac18f3" },
+  { n = 12, title = "Je viens d'ici", mbid = "1503af7b-e958-43ff-bff0-4cb40fc316cc" },
+  { n = 13, title = "Partenaire particulier", mbid = "f5ab0cc9-bf92-4860-aa14-7e9d932b6266" },
+  { n = 14, title = "Française des jeux", mbid = "6972bf75-778e-49d3-a4e8-2f1d1c3c437e" },
+  { n = 15, title = "Et puis merde, je vote à droite !", mbid = "f451658b-15b6-4480-bb82-ef8e3d2eb132" },
+  { n = 16, title = "On se demandait (où sont les pistes introuvables ?)", mbid = "04816258-f0ea-4d60-a08d-9a03201c7412" },
+]
+
+[[release]]
+mbid = "91099fad-344e-42f2-86c2-4ff18be14a16"
+title = "Le jour de la mort de Johnny"
+type = "single"
+date = "2009"
+tracks = [
+  { n = 1, title = "Le Jour de la mort de Johnny", mbid = "312eaf83-b648-4623-8034-9f343de820b1" },
+]
+
+[[release]]
+mbid = "e8a720d0-de90-31ba-812a-7e5ce430e9f8"
+title = "Le Sens de la gravité"
+type = "album"
+date = "2009-02-27"
+spotify = "0EVDHTPJSPTKaYlSznV1T1"
+tracks = [
+  { n = 1, title = "Le Combat ordinaire", mbid = "0ccf286a-bc2d-4860-97e0-3ab0429f115c" },
+  { n = 2, title = "Lady Diana", mbid = "fb05e8ef-7001-4d14-be3c-daa68ef29d6d" },
+  { n = 3, title = "Ma baraque aux Bahamas Intro", mbid = "197b736c-42ff-4345-999f-e8f858a15aa0" },
+  { n = 4, title = "Ma baraque aux Bahamas", mbid = "2c1f4a76-8cb0-42a0-b40a-348f2bb7a86d" },
+  { n = 5, title = "Les Princes du parc", mbid = "d41e67ab-35ad-4543-bb18-07d59b73b6ac" },
+  { n = 6, title = "Chinese Democracy (Valse De Chine)", mbid = "7093e3f4-f2bc-4825-afdc-63dc7e66e27d" },
+  { n = 7, title = "Seul et célibataire 2", mbid = "19cc64c3-951e-46a1-8f4d-8dd283f29803" },
+  { n = 8, title = "Boum (Vocal Up)", mbid = "49d090f3-6f92-4be7-989f-546af8a20fca" },
+  { n = 9, title = "C'est l'histoire d'une meuf", mbid = "5a74ccba-cb36-41f5-a63e-f67d39559532" },
+  { n = 10, title = "Mon père était tellement de gauche", mbid = "0b6c339d-9a2a-461c-b31c-b1e5b8b7b705" },
+  { n = 11, title = "Le Jardin", mbid = "96856893-fe9b-4ce1-8eff-9e6f4fae2a86" },
+  { n = 12, title = "Canal St Martin", mbid = "b5d66699-0a32-4fca-8036-f52ac6407720" },
+]
+
+[[release]]
+mbid = "6e763687-2530-4be1-9769-e4fb64746d24"
+title = "Coming Out"
+type = "album"
+date = "2011-03-11"
+tracks = [
+  { n = 1, title = "Coming Out", mbid = "3ac1f3cd-af64-4e35-8833-b7de03e8bb5c" },
+  { n = 2, title = "Dans mon verre", mbid = "c53ce7cb-79d8-477d-b084-6c46ef00a9ef" },
+  { n = 3, title = "Noir(s)", mbid = "dbec1fef-bdf0-415a-b701-7f0aafeb9d0a" },
+  { n = 4, title = "Le Retour à la terre", mbid = "f7169de3-7946-4d1e-bfa3-1c4d0f43524c" },
+  { n = 5, title = "Hasta XXL", mbid = "1ddf2550-f8da-4689-b878-30ccb075eafe" },
+  { n = 6, title = "1983", mbid = "9b36d77e-1561-4301-86ab-5304e640cd15" },
+  { n = 7, title = "Miss France", mbid = "549d2f41-7687-4337-8b93-70a40158fd14" },
+  { n = 8, title = "Poupée gonflée", mbid = "c09f8de9-f81c-4e3d-8069-c9156afc2642" },
+  { n = 9, title = "Premier de la glace", mbid = "aeedf1c8-d1b2-4f1d-8d36-c2b47897c982" },
+  { n = 10, title = "Tonton", mbid = "dc3a4fa7-b4fd-41f8-ac37-afbf284c337f" },
+  { n = 11, title = "Par ici la monnaie", mbid = "de7b2341-9e06-442f-8cf2-5608bade1faa" },
+  { n = 12, title = "La France du Petit Nicolas", mbid = "347816e9-825e-4fed-90ac-10c8b5420d58" },
+  { n = 13, title = "Moonboots", mbid = "a39ca730-16fd-4503-bb08-b6a949e4c8a1" },
+]
+
+[[release]]
+mbid = "cfb8c4fb-2eea-44c8-ab04-11d8589c0c2e"
+title = "Septième Ciel"
+type = "album"
+date = "2013-10-14"
+tracks = [
+  { n = 1, title = "Atomic Twist", mbid = "812e49a9-a162-467c-b0a0-0e6b3861c971" },
+  { n = 2, title = "Gros con", mbid = "ee57aa27-66f6-4b6b-9e64-033ca0bbcdf6" },
+  { n = 3, title = "Punks au Liechtenstein", mbid = "bd1d1421-3411-4df0-a428-c466851fa25e" },
+  { n = 4, title = "De l’amour à revendre", mbid = "1c26154c-ae58-457f-8561-acdecd709cf0" },
+  { n = 5, title = "Manouche", mbid = "04892d78-0f42-4c15-b033-2ef00e500e97" },
+  { n = 6, title = "Robert", mbid = "9fd07078-147a-4ad3-82f1-2ea68eede9ff" },
+  { n = 7, title = "Ernestine", mbid = "730c4359-b65c-487f-a9a2-21a4186f6d8d" },
+  { n = 8, title = "P.P.D.E.", mbid = "af5f0185-6541-4440-a76a-a6c48634386d" },
+  { n = 9, title = "Hortense", mbid = "981ce781-d5b2-4471-9488-077d7129e092" },
+  { n = 10, title = "Sans contrefaçon", mbid = "5045db36-a29d-4881-bd55-de1f1a4f32b9" },
+  { n = 11, title = "Pogo d’amour", mbid = "ec3b6ee2-ac64-4c68-aae3-1d53b1dc8614" },
+  { n = 12, title = "Le Dimanche au soleil", mbid = "17e6fb6b-a03a-4047-ad1a-972e38a66e90" },
+]
+
+[[release]]
+mbid = "9f1d5376-519a-4385-9db3-a6aeb17a686c"
+title = "Country Club"
+type = "album"
+date = "2016-10-14"
+tracks = [
+  { n = 1, title = "Interlude 1 : Le répondeur Fatals Picards Country Club", mbid = "46c73407-71bf-41f6-b05b-ef21e949eac9" },
+  { n = 2, title = "A la vie, à l'Armor", mbid = "281a4e38-1ee3-4ca7-969b-ce14d8813982" },
+  { n = 3, title = "Pourquoi ?", mbid = "7aa24620-c1b1-476e-9e37-0f452457277b" },
+  { n = 4, title = "Le Chanteur", mbid = "912e61e4-8a3e-4a80-b2ee-42fd0926fdcd" },
+  { n = 5, title = "L'amour à la plage", mbid = "10d33882-ac7d-49b2-a869-753a1dddff40" },
+  { n = 6, title = "Interlude 2 : Trouville sur mer", mbid = "4bd35e61-e8f0-44cb-a1da-dd5af953a116" },
+  { n = 7, title = "Tais-toi et creuse", mbid = "8d9b349d-548c-44ac-beee-63533ea31a84" },
+  { n = 8, title = "Interlude 3 : Le Crotoy Beach", mbid = "af8e433b-fbc2-43c0-83a0-90327c65c039" },
+  { n = 9, title = "J'aime, j'aime, j'aime", mbid = "0ad37bc7-453b-487c-80ed-170fca858629" },
+  { n = 10, title = "Fils de P.", mbid = "8f2a2068-d213-490e-81b4-be9ed73f3bfe" },
+  { n = 11, title = "Interlude 4 : Poutinka", mbid = "f925f548-f9ee-4713-9ca5-c0d8248e22fd" },
+  { n = 12, title = "La fête de l'école", mbid = "109fb6d5-d16b-4a02-9a3f-fe95b79732aa" },
+  { n = 13, title = "Le magnet du Jura", mbid = "83f849fa-88da-4acb-be94-538e4446c23b" },
+  { n = 14, title = "Interlude 5 : La magie de Noël", mbid = "5952d4fb-c3b8-451d-96b0-09a7b06ffe24" },
+  { n = 15, title = "Le défibrillateur", mbid = "b4162923-a026-4557-b224-7046b36e1457" },
+  { n = 16, title = "Interlude 6 : Le Club", mbid = "b3cf2e53-00f9-44ac-84f8-5168337172f4" },
+  { n = 17, title = "Le reich des Licornes", mbid = "58d330e5-2c6b-4864-b3bb-ee49eb5cc177" },
+]
+
+[[release]]
+mbid = "e4d58ea8-3d1a-4dfd-9df9-b79c69606fd1"
+title = "Fatals Picards Country Club"
+type = "album"
+date = "2016-10-14"
+tracks = [
+  { n = 1, title = "Interlude 1 : Le répondeur Fatals Picards Country Club", mbid = "ab4deeb9-7a53-482f-a73c-59a7f3c62ecc" },
+  { n = 2, title = "A la vie, à l'Armor (feat. Les 3 Fromages)", mbid = "6d4d12f5-c931-4831-9733-d6f176f51362" },
+  { n = 3, title = "Pourquoi ?", mbid = "e8185b15-08d8-4137-9f9d-b85d5f653448" },
+  { n = 4, title = "Le chanteur", mbid = "166f645a-0f55-4aae-a0fe-fe34e63b6aad" },
+  { n = 5, title = "L'amour à la plage", mbid = "16529ca7-1b7d-42bb-847e-90ced8915d2e" },
+  { n = 6, title = "Interlude 2 : Trouville sur mer", mbid = "35569089-22c0-4167-9d3e-d5072dbd5090" },
+  { n = 7, title = "Tais-toi et creuse", mbid = "411d9dc8-e81f-4a6a-afde-aa7d026939ec" },
+  { n = 8, title = "Interlude 3 : Le Crotoy Beach", mbid = "8b65ac80-62f6-4198-a888-eb375f1fba6b" },
+  { n = 9, title = "J'aime, j'aime, j'aime", mbid = "2a7f1b13-8fcb-4826-a47f-2b9bc4c4ebb9" },
+  { n = 10, title = "Fils de P.", mbid = "b5c570ff-71b2-4c7e-8f30-80dac745a19a" },
+  { n = 11, title = "Interlude 4 : Poutinka", mbid = "389f2bc0-7704-44cf-968e-e936a3a31984" },
+  { n = 12, title = "La fête de l'école", mbid = "0d85c39f-37f9-41f8-bb21-abff4e679a34" },
+  { n = 13, title = "Le magnet du Jura", mbid = "76f62d9e-b1a6-4c76-ade7-c53d18dabc39" },
+  { n = 14, title = "Interlude 5 : La magie de Noël", mbid = "0c7221cd-6acc-40b5-abc9-216150b901b5" },
+  { n = 15, title = "Le défibrillateur", mbid = "ebc0e024-d01b-414b-8427-6e84e650ab58" },
+  { n = 16, title = "Interlude 6 : Le Club", mbid = "a9ed5691-9749-4ce8-af29-665234a07289" },
+  { n = 17, title = "Le Reich des Licornes", mbid = "0894d76a-cf83-42b5-b9d1-c5c9d952df71" },
+]
+
+[[release]]
+mbid = "32e004bf-f3ab-43b4-86db-bed5148e3e6f"
+title = "Banana Split"
+type = "single"
+date = "2018-12-21"
+tracks = [
+  { n = 1, title = "Banana Split", mbid = "9a5130b1-c4cb-4eee-95d3-ae1852381244" },
+]
+
+[[release]]
+mbid = "f1b33476-26df-4817-8fe9-5bc4db6dfb6b"
+title = "Espèces menacées"
+type = "album"
+date = "2019-04-26"
+tracks = [
+  { n = 1, title = "Sucer des cailloux", mbid = "5790ff3d-eb83-443e-b8e0-85c6248b9361" },
+  { n = 2, title = "Rebecca", mbid = "f191a205-e9bf-4a0b-ac32-b5fb4fca1781" },
+  { n = 3, title = "Interlude – Jacques et Martine", mbid = "bd999dc6-bd73-4ffe-963c-653f536ccec0" },
+  { n = 4, title = "Béton armé", mbid = "d2f13e3e-52cf-42ea-af52-b46423755db2" },
+  { n = 5, title = "Angela", mbid = "cdfd2dbc-8f6d-4ae7-8373-9c07df1ddac3" },
+  { n = 6, title = "Banana Split", mbid = "042a04e3-21a3-43f4-997d-5493b3398f9b" },
+  { n = 7, title = "Morflé", mbid = "61e3bd47-4466-41b6-8614-2202071103d4" },
+  { n = 8, title = "Interlude – Les enfants s’ennuient", mbid = "d262c119-8dd2-4051-a78c-d0a0e63a5c94" },
+  { n = 9, title = "C’est la fête médiévale", mbid = "0e12a757-3552-4fe7-b4d6-84096fa6dc7d" },
+  { n = 10, title = "Interlude – Michel est en retard", mbid = "6f21b889-3542-429f-8bd2-2956893f2b7b" },
+  { n = 11, title = "Turlututu", mbid = "0b49c00c-e23d-43f5-a55f-584cf4deb676" },
+  { n = 12, title = "God Save the Kim", mbid = "376d08cd-7858-47d1-9e82-36f979e68b1b" },
+  { n = 13, title = "Dans un ciel de 1er mai", mbid = "0369f23b-cdc3-438b-9a5b-10646f52a099" },
+  { n = 14, title = "Mon arbre", mbid = "75c671fa-f5e7-420a-bc94-5c9d68dff51c" },
+  { n = 15, title = "20 000 lieux sous les polymères", mbid = "1d129000-7567-47d6-8ee3-72b0e94b1036" },
+  { n = 16, title = "Interlude – Faites entrer le complément d’enquête", mbid = "003241b4-fc23-493b-86f4-b2c392ffbd29" },
+  { n = 17, title = "Nouchka", mbid = "a523e775-b9ee-493f-94af-b8f0c66eda5b" },
+]
+
+[[release]]
+mbid = "08d3f38f-b746-4bce-8bf9-d9e51dd6b856"
+title = "Une histoire de fou"
+type = "single"
+date = "2019-06-12"
+spotify = "0P4pjRtGNu6lBFw2zkRZLg"
+tracks = [
+  { n = 1, title = "Une histoire de fou", mbid = "ce127d29-ace4-49ea-a0bd-39db500725d9" },
+]
+
+[[release]]
+mbid = "a575d3b7-4796-4a1d-a115-56de3120a491"
+title = "Le Syndrome de Göteborg"
+type = "album"
+date = "2022-05-27"
+spotify = "4606sQSEdHtFYOr2NHIHD0"
+tracks = [
+  { n = 1, title = "Le Syndrome de Göteborg", mbid = "6c465ccf-32c5-47c2-b935-3ea9c89aeac6" },
+  { n = 2, title = "9 milliards", mbid = "d3e2c614-0650-492c-a0e6-4a966624b8e9" },
+  { n = 3, title = "La Nouille à l'air", mbid = "844139fa-b3cf-4855-8149-e0622fbca930" },
+  { n = 4, title = "Le Chanteur québécois", mbid = "911e9360-780d-4a1b-a6a8-be6b70474d09" },
+  { n = 5, title = "Les Playmobils complotistes", mbid = "bdbc66c7-5e4a-41cd-97b9-79ea5696d76a" },
+  { n = 6, title = "Psycho bunker", mbid = "4b70d413-9044-48c2-9736-dfa315aae68e" },
+  { n = 7, title = "Le Pull moche de Noël", mbid = "2e73b190-4af6-4a7f-b862-44f6d930f416" },
+  { n = 8, title = "Ton portable", mbid = "9c64630d-76d0-4164-812d-df98187927b0" },
+  { n = 9, title = "Sous les tilleuls de Barcelone", mbid = "86668f1c-6faf-4aac-9dae-69354881c140" },
+  { n = 10, title = "La Légende de la forêt domaniale du Ban-d'Uxegney", mbid = "c79fcda7-c689-4505-aea8-a92cc36003a6" },
+  { n = 11, title = "La Prophétie des Vosges", mbid = "0b205360-e3fb-45fc-8988-f799f57624e9" },
+  { n = 12, title = "La Poésie", mbid = "cba23b2e-a669-4408-803e-380a87445497" },
+]

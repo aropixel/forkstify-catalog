@@ -1,0 +1,440 @@
+format = 1
+artists = [
+  "6b064ead-91a4-4ac8-8076-b1febe4f4aac",  # Alison Krauss
+  "b91c664b-5eee-4536-8b70-b1f2be519ac0",  # Alison Krauss & Union Station
+]
+
+[[release]]
+mbid = "a8cd812d-afa6-32b7-b7d6-8549b288e543"
+title = "Too Late to Cry"
+type = "album"
+date = "1987-02-14"
+spotify = "3gKYsnsUhXOWBGiyHqDBtI"
+tracks = [
+  { n = 1, title = "Too Late to Cry", mbid = "b9e8442a-2d7b-42be-8994-f466679e5e5b" },
+  { n = 2, title = "Foolish Heart", mbid = "43d98a30-e501-4725-86c8-2acecfb39b37" },
+  { n = 3, title = "Song for Life", mbid = "c806771a-99ed-43e2-b9b8-9677aeae72f5" },
+  { n = 4, title = "Dusty Miller", mbid = "f89305f0-aa4c-4453-813b-e8c3d5e15ac7" },
+  { n = 5, title = "If I Give My Heart", mbid = "a07c5a55-a99f-49fc-8175-c21729923cb3" },
+  { n = 6, title = "In Your Eyes", mbid = "b55e6462-939f-41c9-9b3f-98b0de7cd1fc" },
+  { n = 7, title = "Don't Follow Me", mbid = "a9de4878-d2cc-4d49-90da-e029e0084899" },
+  { n = 8, title = "Gentle River", mbid = "95ee50f0-3c9a-4433-9b46-fabb7a068410" },
+  { n = 9, title = "On the Borderline", mbid = "24a7a3ec-7ac7-402c-81fd-f43e0de6656e" },
+  { n = 10, title = "Forgotten Pictures", mbid = "2854d1ec-d132-4f80-b844-8eda00d7c559" },
+  { n = 11, title = "Sleep On", mbid = "fa8f72cd-4f86-4a1c-84b7-18b018abd459" },
+]
+
+[[release]]
+mbid = "f3764288-733e-3a37-97ec-924dd7a7dd32"
+title = "Two Highways"
+type = "album"
+date = "1989"
+spotify = "2hbxhQrUcmsJOYxBtTMrTW"
+tracks = [
+  { n = 1, title = "Two Highways", mbid = "1413b540-75d2-4afe-9787-d4787c8a390a" },
+  { n = 2, title = "I'm Alone Again", mbid = "0ecc57df-aadc-42ab-992a-7d9e60af9004" },
+  { n = 3, title = "Wild Bill Jones", mbid = "43e3f697-3c47-4a09-91e8-ccbfae96d6dc" },
+  { n = 4, title = "Beaumont Rag", mbid = "a7c6c103-f227-482e-ac0d-5fd31aad2a50" },
+  { n = 5, title = "Heaven's Bright Shore", mbid = "a9ff24ff-6ae0-48f9-91b8-bdea1b04a19a" },
+  { n = 6, title = "Love You in Vain", mbid = "1868e7da-c214-4f70-9cbb-073aae784130" },
+  { n = 7, title = "Here Comes Goodbye", mbid = "6ca87115-65f4-472a-94fb-e84e3456f07f" },
+  { n = 8, title = "As Lovely as You", mbid = "399b8625-9a4f-4766-afef-9853ebf463c2" },
+  { n = 9, title = "Windy City Rag", mbid = "326016da-724d-4221-896c-a4c335315d63" },
+  { n = 10, title = "Lord Don't Forsake Me", mbid = "1a4e3f4c-7136-41bb-8f35-afefe4e44a88" },
+  { n = 11, title = "Teardrops Will Kiss the Morning Dew", mbid = "7c309492-f2e0-4ff3-981e-c2a02112021a" },
+  { n = 12, title = "Midnight Rider", mbid = "d2d1f23c-28bc-4ef0-8e2b-e038a4a01b7a" },
+]
+
+[[release]]
+mbid = "f96d6087-0c13-3c35-93d4-286351f60b25"
+title = "I’ve Got That Old Feeling"
+type = "album"
+date = "1990-07-01"
+spotify = "1ETt1sfe0PREZLQqsIOAU7"
+tracks = [
+  { n = 1, title = "I’ve Got That Old Feeling", mbid = "80dc426a-28c9-4c3d-90ea-b933a7da1b7c" },
+  { n = 2, title = "Dark Skies", mbid = "89a5aadd-fbb8-4870-85db-c9de4330b45c" },
+  { n = 3, title = "Wish I Still Had You", mbid = "9527cd06-5cfb-48e3-ab5a-de180b081d5d" },
+  { n = 4, title = "Endless Highway", mbid = "63867835-46ef-4aae-acc2-a635a9376fac" },
+  { n = 5, title = "Winter of a Broken Heart", mbid = "c250fffc-2b8b-4bc3-b336-6e8d4686221a" },
+  { n = 6, title = "It’s Over", mbid = "4cad3d1a-8227-4752-98dd-a88655ad7c9b" },
+  { n = 7, title = "Will You Be Leaving", mbid = "fe8dc4a0-1e36-4f0b-b946-f4a7bed7e4cb" },
+  { n = 8, title = "Steel Rails", mbid = "72da8aab-b31f-4df1-b0ab-53290ed5661f" },
+  { n = 9, title = "Tonight I’ll Be Lonely Too", mbid = "672ba818-4d5a-444f-adc3-be578fb0b9c1" },
+  { n = 10, title = "One Good Reason", mbid = "01b1b703-2ae8-4f4c-b371-bb76c9632635" },
+  { n = 11, title = "That Makes One of Us", mbid = "d426749f-7c6b-4436-a4f4-9436e23ab73b" },
+  { n = 12, title = "Longest Highway", mbid = "17d1c6b9-597a-49ad-8ce8-a77b83973a5e" },
+]
+
+[[release]]
+mbid = "9b160d7f-b85f-3dfb-86bd-e66c90d9da9a"
+title = "Every Time You Say Goodbye"
+type = "album"
+date = "1992-02-14"
+tracks = [
+  { n = 1, title = "Every Time You Say Goodbye", mbid = "f198deda-b097-4022-8e18-8532f7cca7c6" },
+  { n = 2, title = "Another Night", mbid = "5882f33c-be4f-4cd8-91e3-9c152009de7a" },
+  { n = 3, title = "Last Love Letter", mbid = "d8aa9751-3a89-4e7b-9c07-3414a068a544" },
+  { n = 4, title = "Cluck Old Hen", mbid = "7b692628-2444-499e-ba05-7ba5806e7986" },
+  { n = 5, title = "Who Can Blame You?", mbid = "959e8182-1ff3-48ee-8842-688f8dee6e22" },
+  { n = 6, title = "It Won’t Work This Time", mbid = "4286d6b2-006e-4398-8164-cff06de2ec61" },
+  { n = 7, title = "Heartstrings", mbid = "55b05bd5-02c1-425c-9723-4e033b8dcc9b" },
+  { n = 8, title = "I Don’t Know Why", mbid = "6b40a532-aacd-485c-a314-ca2ac5516c4d" },
+  { n = 9, title = "Cloudy Days", mbid = "4d883eaf-7c0f-480f-b2ec-c2f507c77691" },
+  { n = 10, title = "New Fool", mbid = "ab3a5fe4-6d08-4113-b12d-6bfe81ba69f0" },
+  { n = 11, title = "Shield of Faith", mbid = "503b9257-edb8-4277-93e6-d5bb71a9c371" },
+  { n = 12, title = "Lose Again", mbid = "5bc5760c-70ca-4056-acd7-d9ee5eae8722" },
+  { n = 13, title = "Another Day, Another Dollar", mbid = "26a0e1ad-47bb-45a1-89f0-7f6dac601d81" },
+  { n = 14, title = "Jesus Help Me to Stand", mbid = "e15bdaa1-6549-4bbf-9314-1a7279842a9a" },
+]
+
+[[release]]
+mbid = "50e2af86-225a-3c44-8b57-db43f3945a52"
+title = "I Know Who Holds Tomorrow"
+type = "album"
+date = "1994-02-04"
+spotify = "75b7CgVmSOp4yuL5XSr0L7"
+tracks = [
+  { n = 1, title = "Walk Over God's Heaven", mbid = "d65d06b0-1df9-48e8-8096-af208de3f27b" },
+  { n = 2, title = "Will There Be Any Stars?", mbid = "7b4f8edf-6888-409a-a4fa-dfde264c935a" },
+  { n = 3, title = "Where No One Stands Alone", mbid = "77678dcb-14a7-4e30-b5a0-38485058d533" },
+  { n = 4, title = "Never Will Give Up", mbid = "e3c8c7e1-258d-4dce-a5ad-c591f906cf5a" },
+  { n = 5, title = "Remind Me, Dear Lord", mbid = "f584938c-6191-4b21-8843-4a34cd3e4130" },
+  { n = 6, title = "I Know Who Holds Tomorrow", mbid = "4b6bf295-78af-4fdd-aab4-33e7ee6a6f58" },
+  { n = 7, title = "Everybody Wants to Go to Heaven", mbid = "621d983e-d2f6-479d-a4a7-aa62cbd3d6b1" },
+  { n = 8, title = "I'd Rather Have Jesus", mbid = "9498dfac-f39d-4932-a5f6-7d75a3b68981" },
+  { n = 9, title = "Far Side Bank of Jordan", mbid = "e6b5c7d1-5911-4242-83c8-27b2b85a6054" },
+  { n = 10, title = "In the Palm of Your Hand", mbid = "de40bd66-cc03-4371-b41f-b2ef0f92c1e6" },
+  { n = 11, title = "Loves Me Like a Rock", mbid = "cbf01de4-08da-4f82-ac00-fbaf4da81e9b" },
+  { n = 12, title = "Jewels", mbid = "823c47a6-347a-42d4-a0bb-b2a21ae2513f" },
+]
+
+[[release]]
+mbid = "6276d84c-69c1-354f-a7ac-a23f59ca6893"
+title = "Baby, Now That I’ve Found You"
+type = "single"
+date = "1995"
+tracks = [
+  { n = 1, title = "Baby, Now That I've Found You", mbid = "ae3d9370-bcfa-4209-abc0-65fa613792ed" },
+  { n = 2, title = "Teardrops Will Kiss the Morning Dew", mbid = "3cd7483a-470c-4426-b45e-d0d2e19d4f75" },
+]
+
+[[release]]
+mbid = "ceda02fd-6fae-49f5-ba10-9db72fa8b304"
+title = "When You Say Nothing At All"
+type = "single"
+date = "1995"
+tracks = [
+  { n = 1, title = "When You Say Nothing At All [Radio Edit]", mbid = "5e94fc84-3c0c-4011-b4db-f52bf26d9ff6" },
+  { n = 2, title = "When You Say Nothing At All", mbid = "08787e72-9562-4ad9-bd0d-b49beb6ebb57" },
+]
+
+[[release]]
+mbid = "ad110492-c397-3fa3-9e91-e3accc7a2ca4"
+title = "When You Say Nothing at All"
+type = "single"
+date = "1995"
+tracks = [
+  { n = 1, title = "When You Say Nothing at All", mbid = "08787e72-9562-4ad9-bd0d-b49beb6ebb57" },
+  { n = 2, title = "Baby, Now That I've Found You", mbid = "ae3d9370-bcfa-4209-abc0-65fa613792ed" },
+  { n = 3, title = "I Will", mbid = "155f8f98-b048-43e4-9f14-dfccaef028ba" },
+]
+
+[[release]]
+mbid = "1b3d1a42-b815-31d0-905e-c67534b6fa3d"
+title = "So Long So Wrong"
+type = "album"
+date = "1997-03-25"
+spotify = "7fNscFnVAEZzQMiRhmQyCd"
+tracks = [
+  { n = 1, title = "So Long, So Wrong (intro)", mbid = "81763672-f4d5-44e8-bb15-61667b7bf113" },
+  { n = 2, title = "So Long, So Wrong", mbid = "83ce804d-c2c8-43c6-a58d-c6bfe32a4dd2" },
+  { n = 3, title = "No Place to Hide", mbid = "3500434d-a8b6-4c17-aaa3-dbb1f400e71b" },
+  { n = 4, title = "Deeper Than Crying", mbid = "f2d93e74-4d17-4139-b0e1-8babad442938" },
+  { n = 5, title = "I Can Let Go Now", mbid = "86471826-1202-428a-b620-043bc4d6bc1a" },
+  { n = 6, title = "The Road Is a Lover", mbid = "d2981b1e-cfd3-4f92-84b7-de38e418d987" },
+  { n = 7, title = "Little Liza Jane", mbid = "2e66a6d0-7c21-4e0a-bacb-89edc3fb55b0" },
+  { n = 8, title = "It Doesn't Matter", mbid = "984c7799-5329-4289-883c-07395edfc308" },
+  { n = 9, title = "Find My Way Back to My Heart", mbid = "74aa6aed-84b9-42ca-bcbf-90b2e4ac1aaa" },
+  { n = 10, title = "I'll Remember You, Love, in My Prayers", mbid = "0e27d8a6-3f54-4a54-a47f-620c8402bc6f" },
+  { n = 11, title = "Looking in the Eyes of Love", mbid = "9ba4bd47-0199-4ea4-8b0b-b50104e2c349" },
+  { n = 12, title = "Pain of a Troubled Life", mbid = "17a1ec02-d6da-435f-845e-c7b155bd1305" },
+  { n = 13, title = "Happiness", mbid = "becb8b72-591b-4ddc-82de-6c55d9ecb6e0" },
+  { n = 14, title = "Blue Trail of Sorrow", mbid = "5dedbc34-14d4-4ab1-93b7-1fdf4edeed0b" },
+  { n = 15, title = "There Is a Reason", mbid = "8bd53ac8-53cc-40e4-b601-a7f83fb67733" },
+]
+
+[[release]]
+mbid = "43b7a3ea-252d-3c1d-9698-352f8b6534da"
+title = "Forget About It"
+type = "single"
+date = "1999"
+tracks = [
+  { n = 1, title = "Forget About It", mbid = "8af9e9b7-c8fe-49a4-82f4-a8a43e64ce05" },
+  { n = 2, title = "Never Got Off the Ground", mbid = "3ff47c4b-78e6-4d89-bdde-afc9290e2234" },
+]
+
+[[release]]
+mbid = "eba6aeeb-7060-3b1e-965c-08b57f5d4fde"
+title = "Forget About It"
+type = "album"
+date = "1999-08-03"
+spotify = "3ER8LVJuLkCCZkVz87RP9M"
+tracks = [
+  { n = 1, title = "Stay", mbid = "09a91cf4-cde5-4d65-9559-8f4857b3d8b7" },
+  { n = 2, title = "Forget About It", mbid = "8af9e9b7-c8fe-49a4-82f4-a8a43e64ce05" },
+  { n = 3, title = "It Wouldn't Have Made Any Difference", mbid = "830eddab-a9d7-4b71-b681-05558641d939" },
+  { n = 4, title = "Maybe", mbid = "012cd7ac-4e58-4672-aeda-b350ab0841ab" },
+  { n = 5, title = "Empty Hearts", mbid = "350b2ae3-f444-4cc8-b6c1-e5a40e3aa631" },
+  { n = 6, title = "Never Got Off the Ground", mbid = "3ff47c4b-78e6-4d89-bdde-afc9290e2234" },
+  { n = 7, title = "Ghost in This House", mbid = "065567a4-a19f-455b-b19f-0f9ccdb5d425" },
+  { n = 8, title = "It Don't Matter Now", mbid = "13c8a483-ef6f-45e9-bbe8-448cf9acb9a6" },
+  { n = 9, title = "That Kind of Love", mbid = "9e905928-16ff-44ce-b23e-0b2315d49a3d" },
+  { n = 10, title = "Could You Lie", mbid = "3046d901-da0f-4be4-b00f-54e4094a9852" },
+  { n = 11, title = "Dreaming My Dreams With You", mbid = "f8752b26-29eb-439a-aa67-817b526786b6" },
+]
+
+[[release]]
+mbid = "eaf7dfc4-da52-3b76-a157-32a8ae9a3793"
+title = "Maybe"
+type = "single"
+date = "2000"
+tracks = [
+  { n = 1, title = "Maybe", mbid = "012cd7ac-4e58-4672-aeda-b350ab0841ab" },
+  { n = 2, title = "That Kind of Love", mbid = "9e905928-16ff-44ce-b23e-0b2315d49a3d" },
+]
+
+[[release]]
+mbid = "626e6701-48fb-30e5-ac09-3d9a05a3481d"
+title = "New Favorite"
+type = "album"
+date = "2001-08-14"
+spotify = "6FfrJoeF2HYdMsMLChPVVM"
+tracks = [
+  { n = 1, title = "Let Me Touch You for Awhile", mbid = "016942d0-46ec-448b-9c6c-b96b3380ed7d" },
+  { n = 2, title = "The Boy Who Wouldn't Hoe Corn", mbid = "3eb5aec4-dca4-4475-a72e-ecffcea1050c" },
+  { n = 3, title = "The Lucky One", mbid = "3aa79138-28a7-4c6c-9adf-0f05db2652ec" },
+  { n = 4, title = "Choctaw Hayride", mbid = "18ec2b73-f7f4-415e-aa89-162675b5a2be" },
+  { n = 5, title = "Crazy Faith", mbid = "69d42f00-8f6a-4311-a806-eecc8d7a2663" },
+  { n = 6, title = "Momma Cried", mbid = "3919864c-6462-4e68-865a-3a278a0c2c3f" },
+  { n = 7, title = "I'm Gone", mbid = "154ef9a2-741a-48e0-be89-b8ed10930356" },
+  { n = 8, title = "Daylight", mbid = "935afa7d-00de-431c-8702-b4cf819715e6" },
+  { n = 9, title = "Bright Sunny South", mbid = "b2d8b59d-f1d1-4f43-8abb-071e9f432000" },
+  { n = 10, title = "Stars", mbid = "78e0d4be-e00a-4666-a4f9-e6a6cfe7bbbe" },
+  { n = 11, title = "It All Comes Down to You", mbid = "d6d0e1fd-5a1b-424b-b33a-2525e355787e" },
+  { n = 12, title = "Take Me for Longing", mbid = "f377d2ef-add9-4284-9c0c-14f52ca8e0f4" },
+  { n = 13, title = "New Favorite", mbid = "e7fb48ea-5570-4ac4-89e1-98d22de7d5b6" },
+]
+
+[[release]]
+mbid = "93c2115d-651d-4bbb-9ca8-14256cf329c6"
+title = "Love Like This"
+type = "single"
+date = "2003"
+tracks = [
+  { n = 1, title = "Love Like This", mbid = "60b7bd1d-af6b-415b-b847-e1599fe4094e" },
+  { n = 2, title = "I’m Missing You", mbid = "2eb897f8-c56b-4627-bff9-c71375a10571" },
+  { n = 3, title = "Daytime Friends", mbid = "0c4b5ed7-3110-4ef0-84a1-b665619cd0ea" },
+]
+
+[[release]]
+mbid = "85c64d41-2fcc-44ab-9be1-d41014a4c2e7"
+title = "Whiskey Lullaby"
+type = "single"
+date = "2003"
+tracks = [
+  { n = 1, title = "Whiskey Lullaby", mbid = "9b808d74-a993-416a-bcff-de9e44b39fe9" },
+]
+
+[[release]]
+mbid = "d107bf27-7d2e-31d5-ba69-a522bfc0776b"
+title = "Restless"
+type = "single"
+date = "2004"
+tracks = [
+  { n = 1, title = "Restless", mbid = "f90cd5b3-f561-483c-81d2-6144a8b39b0a" },
+  { n = 2, title = "Cluck Old Hen", mbid = "44bc6b72-3881-4319-800a-6670606c8b28" },
+]
+
+[[release]]
+mbid = "aff557cf-938e-39be-ba43-0197977e58f7"
+title = "Lonely Runs Both Ways"
+type = "album"
+date = "2004-11-23"
+spotify = "1sCawRvncJDyry18GQ2IgX"
+tracks = [
+  { n = 1, title = "Gravity", mbid = "86fbd42b-36e1-4b16-b843-4b5efedda145" },
+  { n = 2, title = "Restless", mbid = "98e4b36d-2eb8-4135-819a-2ca12762d6c2" },
+  { n = 3, title = "Rain Please Go Away", mbid = "7f9b435e-e7c8-4a72-88b6-b367aab34a6a" },
+  { n = 4, title = "Goodbye Is All We Have", mbid = "dcf31910-e722-4f28-b7d4-99201436607b" },
+  { n = 5, title = "Unionhouse Branch", mbid = "c404bf50-e24d-45a0-ae0c-17fc854d2aeb" },
+  { n = 6, title = "Wouldn't Be So Bad", mbid = "023ade1d-ef43-4361-b96f-44a507a21395" },
+  { n = 7, title = "Pastures of Plenty", mbid = "ab498963-530d-40df-bcb1-cb651d364927" },
+  { n = 8, title = "Crazy as Me", mbid = "89dbaabd-5fc6-4e3a-a3cc-1ca4cc4c1a49" },
+  { n = 9, title = "Borderline", mbid = "00fa607c-2fa6-46c6-b71e-21cd64c7dd3a" },
+  { n = 10, title = "My Poor Old Heart", mbid = "9eae7a90-afc3-49b2-9f06-e85313ae8485" },
+  { n = 11, title = "This Sad Song", mbid = "9b02891a-da87-436e-9344-fe1cd2822ff1" },
+  { n = 12, title = "Doesn't Have to Be This Way", mbid = "78ad305f-38a9-45f1-9468-1ab0d6187be8" },
+  { n = 13, title = "I Don't Have to Live This Way", mbid = "6903e894-71cf-401f-85d4-611a34069a8f" },
+  { n = 14, title = "If I Didn't Know Any Better", mbid = "a87743db-d798-4673-9bd9-5da1b312c4a4" },
+  { n = 15, title = "A Living Prayer", mbid = "f5bb7e38-d593-455b-ba40-4070e561c604" },
+]
+
+[[release]]
+mbid = "ba206204-d8b0-45a3-af2a-55f74e097033"
+title = "Paper Airplane"
+type = "album"
+date = "2011-04-11"
+tracks = [
+  { n = 1, title = "Paper Airplane", mbid = "7a3a0688-28c9-4ef7-81dd-229a35762c1d" },
+  { n = 2, title = "Dust Bowl Children", mbid = "1b6b9b07-06b0-4901-97c1-257a068a2c90" },
+  { n = 3, title = "Lie Awake", mbid = "7b86d948-be74-43f1-a23a-dfb10f1869aa" },
+  { n = 4, title = "Lay My Burden Down", mbid = "97b2f5dc-aff3-492f-9b87-005d037bc2ea" },
+  { n = 5, title = "My Love Follows You Where You Go", mbid = "1748250a-1a30-4757-a0f3-beb5d9c40dd1" },
+  { n = 6, title = "Dimming of the Day", mbid = "d8a5642e-2424-4665-aa15-a8222eac7db8" },
+  { n = 7, title = "On the Outside Looking In", mbid = "62f2642f-73ba-47f0-9ad0-873e34e97143" },
+  { n = 8, title = "Miles to Go", mbid = "c50a5af3-cde9-4f26-98ff-3a782323f1c2" },
+  { n = 9, title = "Sinking Stone", mbid = "e6995dc3-652c-4455-a726-39af226f1c78" },
+  { n = 10, title = "Bonita and Bill Butler", mbid = "2d052d55-c562-4eb0-b7ef-1c8c2b0bc851" },
+  { n = 11, title = "My Opening Farewell", mbid = "7310b7f8-a844-4221-9804-c33fc286f533" },
+]
+
+[[release]]
+mbid = "cdca5417-6a76-4a28-8457-413a10ac34c4"
+title = "Sinking Stone"
+type = "single"
+date = "2011-05-23"
+tracks = [
+  { n = 1, title = "Sinking Stone", mbid = "69401d52-c6a6-4537-ad37-757898504cf3" },
+]
+
+[[release]]
+mbid = "9f4d6df3-f742-4011-8b1c-a3025cc50cd2"
+title = "Windy City"
+type = "album"
+date = "2017-01"
+spotify = "7bOoqE91hZ5X6lXMTr1SAK"
+tracks = [
+  { n = 1, title = "Losing You", mbid = "f808aedd-5b96-4a28-b4b1-5e65b198a1fe" },
+  { n = 2, title = "It’s Goodbye and So Long to You", mbid = "bc9446a9-feb2-4833-901c-2528b72882b7" },
+  { n = 3, title = "Windy City", mbid = "8e2df912-aafb-44d2-a8cc-884aac67ef8d" },
+  { n = 4, title = "I Never Cared for You", mbid = "a4cf7b65-dc7e-4628-a448-5971cfc286f1" },
+  { n = 5, title = "River in the Rain", mbid = "3a444670-47bd-4358-8242-6d4258c44591" },
+  { n = 6, title = "Dream of Me", mbid = "a27ce47c-a3f5-449d-869a-fe90d57a8dc7" },
+  { n = 7, title = "Gentle on My Mind", mbid = "15f52be1-1fbc-448f-9444-5c8c363ef9a5" },
+  { n = 8, title = "All Alone Am I", mbid = "ab0930fb-0047-459a-87ac-8418d98326a3" },
+  { n = 9, title = "Poison Love", mbid = "2cc8d631-031a-433d-b44a-87292fd8d4c1" },
+  { n = 10, title = "You Don’t Know Me", mbid = "93cdc790-4765-4581-8ec8-e4a1c1e9ee7d" },
+  { n = 11, title = "Make the World Go Away", mbid = "eb199e2b-1ce9-4f64-837f-41363190c42a" },
+]
+
+[[release]]
+mbid = "5c30db26-ad69-47d1-a738-603043422e3f"
+title = "The Last Word in Lonesome Is Me"
+type = "single"
+date = "2018-07-27"
+spotify = "3xu9lpBpvV3NiO7zwMWkMe"
+tracks = [
+  { n = 1, title = "The Last Word in Lonesome Is Me", mbid = "537d898a-32e4-486f-af10-4cd1e41c811b" },
+]
+
+[[release]]
+mbid = "f8dfd8ad-2707-462d-970c-2ea1739eb3c1"
+title = "Before the Deluge"
+type = "single"
+date = "2021-11-12"
+spotify = "6t4azpkcZalSyS4m2Bx9wz"
+tracks = [
+  { n = 1, title = "Before the Deluge", mbid = "eaa9a8e9-4ca2-44ce-9414-a31c134b1543" },
+]
+
+[[release]]
+mbid = "e8e86661-b740-413c-90e0-14cd52da9015"
+title = "Telluride Bluegrass Festival (Live 1989)"
+type = "album"
+date = "2022-10-28"
+spotify = "6T1gCX2fo8un2q8KdVaXj0"
+tracks = [
+  { n = 1, title = "Two Highways - Live 1989", mbid = "07bb486a-96fb-4f7c-98c6-c4a67909fb95" },
+  { n = 2, title = "Wild Bill Jones - Live 1989", mbid = "737bb334-420e-47e2-87e0-c5d7da8e9671" },
+  { n = 3, title = "Beaumont Rag - Live 1989", mbid = "a8f4e5e6-6620-43a2-ac59-09960b5505c4" },
+  { n = 4, title = "Livin' in the Name of Love - Live 1989", mbid = "bdbf32e5-60ac-4705-a210-4bca918ac489" },
+  { n = 5, title = "Goin' Gone - Live 1989", mbid = "6d14a8ce-0e58-4363-b143-56c55b6437aa" },
+  { n = 6, title = "Standin' by the Bedside - Live 1989", mbid = "23f79fb9-595c-4d82-bdc3-30a8c232ceb4" },
+  { n = 7, title = "Banjo and Fiddle - Live 1989", mbid = "52fbf855-ed91-4bb7-b175-4eb26030cb13" },
+  { n = 8, title = "There's Nowhere to Hide - Live 1989", mbid = "07e860ec-f890-4aee-86cb-72300395b17c" },
+  { n = 9, title = "Don't Follow Me - Live 1989", mbid = "f092ec0a-e03c-468e-b268-b3394d72ef32" },
+  { n = 10, title = "Standin' on the Outside - Live 1989", mbid = "b770ed85-e77e-41e1-8fcd-7509546f3584" },
+  { n = 11, title = "Sweet Georgia Brown - Live 1989", mbid = "8a08df83-1e5e-48c4-b328-841cafedd645" },
+  { n = 12, title = "Steel Rails - Live 1989", mbid = "2c07122a-cdc0-4a92-8dd6-77151c4c2404" },
+  { n = 13, title = "A Woman in Love - Live 1989", mbid = "508539a4-3d9c-497e-ae56-f9c3ce8b5501" },
+  { n = 14, title = "On the Borderline - Live 1989", mbid = "6e8d350e-a3d8-4ebb-a00b-dbf95d44303f" },
+  { n = 15, title = "Loneliness & Depression - Live 1989", mbid = "2a228367-122b-4eea-9d5b-2fb1026eb626" },
+  { n = 16, title = "Too Late to Cry - Live 1989", mbid = "3138f8e7-2f4b-426a-ad17-8e686c77b92d" },
+  { n = 17, title = "Gentle River - Live 1989", mbid = "3cb30e1b-b087-4c21-af12-571e6d689605" },
+  { n = 18, title = "The Road Is a Lover - Live 1989", mbid = "05e0afad-0c61-4b40-8b88-a0839c7e9b47" },
+  { n = 19, title = "I Can't Get You Off My Mind - Live 1989", mbid = "be406249-8946-4464-bca4-58e109fd9e42" },
+  { n = 20, title = "Bury Me Beneath the Willow - Live 1989", mbid = "ee0270ad-a9c6-45d0-a283-eb7d6063144d" },
+  { n = 21, title = "I'm Goin' On - Live 1989", mbid = "4c19c47c-989e-4b3c-a39b-bfa77b45fcfd" },
+  { n = 22, title = "I Will - Live 1989", mbid = "96545485-cd3e-4c2d-aba4-e6569be7d34c" },
+  { n = 23, title = "Shoppin' for Love - Live 1989", mbid = "a3c5471e-b0e7-4724-9345-a561bc6d6f7d" },
+  { n = 24, title = "Will You Be Leaving - Live 1989", mbid = "2be5b7dd-f177-425a-844d-263e97d62bf0" },
+  { n = 25, title = "Midnight Rider - Live 1989", mbid = "e57f2527-aadb-4d74-8dce-4b984fd31b0b" },
+]
+
+[[release]]
+mbid = "b0ff07bd-38dc-463b-8bac-98aa6060354f"
+title = "Do This Life"
+type = "single"
+date = "2023-01-13"
+tracks = [
+  { n = 1, title = "Do This Life", mbid = "4ed93a10-ee6c-4376-b231-807efdc2a60e" },
+]
+
+[[release]]
+mbid = "c1b58676-12e9-467f-9b69-c5f24090bb67"
+title = "Thankful"
+type = "single"
+date = "2024-11-15"
+tracks = [
+  { n = 1, title = "Thankful", mbid = "f0ea60fb-ce08-41c2-9bd4-84a1af410670" },
+]
+
+[[release]]
+mbid = "76fcf0bc-a7f4-4bd0-b750-17839e96415b"
+title = "Looks Like The End Of The Road"
+type = "single"
+date = "2025-01-29"
+spotify = "1EPAD4QiqoDhh5eWtWrwXV"
+tracks = [
+  { n = 1, title = "Looks Like The End Of The Road", mbid = "e8886995-5c0f-45bc-b283-9248b6edbd0c" },
+]
+
+[[release]]
+mbid = "bfa42948-9167-4d53-b82b-cffcc2052872"
+title = "Granite Mills"
+type = "single"
+date = "2025-02-28"
+tracks = [
+  { n = 1, title = "Granite Mills", mbid = "81df769f-c101-43fb-86ab-9108bcd0b67f" },
+  { n = 2, title = "Looks Like the End of the Road", mbid = "e8886995-5c0f-45bc-b283-9248b6edbd0c" },
+]
+
+[[release]]
+mbid = "48ab0bf8-f7bc-4410-9422-63912b99338b"
+title = "Arcadia"
+type = "album"
+date = "2025-03-28"
+spotify = "4S72Bm1ybpe6pwG2ni2wGH"
+tracks = [
+  { n = 1, title = "Looks Like the End of the Road", mbid = "e8886995-5c0f-45bc-b283-9248b6edbd0c" },
+  { n = 2, title = "The Hangman", mbid = "5021e71e-6be2-4b55-8b85-2e06bf0a2346" },
+  { n = 3, title = "The Wrong Way", mbid = "56bdd79c-4346-4745-b068-a7ee2c70569d" },
+  { n = 4, title = "Granite Mills", mbid = "81df769f-c101-43fb-86ab-9108bcd0b67f" },
+  { n = 5, title = "One Ray of Shine", mbid = "698fd4df-8e60-40be-b5e0-915542e5b62f" },
+  { n = 6, title = "Richmond on the James", mbid = "5e228e19-008f-4535-871a-f1e2052ce7f1" },
+  { n = 7, title = "North Side Gal", mbid = "1e359401-f256-4b2a-89cb-d60c1be3d80e" },
+  { n = 8, title = "Forever", mbid = "ac3c2b9d-c73a-4df0-9aca-4585ec0969d0" },
+  { n = 9, title = "Snow", mbid = "10853f2d-4c40-47b9-9f61-32a7801ffb8d" },
+  { n = 10, title = "There’s a Light Up Ahead", mbid = "0dd07ecb-1c92-4cfc-8784-6f849d453fda" },
+]

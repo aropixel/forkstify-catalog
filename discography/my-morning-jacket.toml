@@ -1,0 +1,556 @@
+format = 1
+
+[[release]]
+mbid = "5d0edd3f-6622-3887-9f05-dcd8423fe476"
+title = "The Tennessee Fire"
+type = "album"
+date = "1999-05-25"
+tracks = [
+  { n = 1, title = "Heartbreakin Man", mbid = "c3f6213c-16fd-4cf7-8054-8e8ccb2b7893" },
+  { n = 2, title = "They Ran", mbid = "26a4058c-bcae-461e-919b-cb5817e2f2e0" },
+  { n = 3, title = "The Bear", mbid = "53862bcf-4107-4b83-a1b1-c9c8d5e7747a" },
+  { n = 4, title = "Nashville to Kentucky", mbid = "86b99612-e71b-4e33-ae50-cf2bdab5a870" },
+  { n = 5, title = "Old Sept Blues", mbid = "8d594b6a-3156-46c5-9d00-ca8e2774bfa8" },
+  { n = 6, title = "If All Else Fails", mbid = "a6b408d2-e347-4888-9ed6-976c2b0f5f1e" },
+  { n = 7, title = "It’s About Twilight Now", mbid = "963b692c-d23a-42d2-996a-9c667052aeab" },
+  { n = 8, title = "Evelyn Is Not Real", mbid = "f27e83fb-c536-4975-8d7b-91d04d9093c6" },
+  { n = 9, title = "War Begun", mbid = "50a750d4-4b83-4909-bd0c-89013ac5e41c" },
+  { n = 10, title = "Picture of You", mbid = "d22631c1-ec25-458b-85b8-bcdf5fdd0767" },
+  { n = 11, title = "I Will Be There When You Die", mbid = "e45e1cbf-ef23-453e-8db3-cc01e68a7987" },
+  { n = 12, title = "The Dark", mbid = "8a8bceb6-b953-4ad4-a8c6-d166a73f10c6" },
+  { n = 13, title = "By My Car", mbid = "93039804-5a8a-4a26-9c20-adc99198bbf2" },
+  { n = 14, title = "Butch Cassidy", mbid = "e7a914ca-b724-4169-834a-ccfc46187ab8" },
+  { n = 15, title = "I Think I’m Going to Hell", mbid = "60e10a8b-3536-497c-b5da-5764743effb0" },
+  { n = 16, title = "[untitled]", mbid = "f6f5f2e1-a6f7-4a4c-b548-3eed394c5069" },
+]
+
+[[release]]
+mbid = "91df39ad-441c-3f04-bbea-f7ddc1a0734a"
+title = "Heartbreakin Man"
+type = "ep"
+date = "2000-05"
+tracks = [
+  { n = 1, title = "Heartbreakin Man", mbid = "c3f6213c-16fd-4cf7-8054-8e8ccb2b7893" },
+  { n = 2, title = "Old Sept. Blues (ga-ed out version)", mbid = "47868160-07fe-47fd-99b9-1805ac29f5ad" },
+  { n = 3, title = "They Ran (acoustic)", mbid = "3eecc83f-0fee-4b47-8c2b-87ca3e57fa22" },
+  { n = 4, title = "Evelyn Is Not Real (be-mixed)", mbid = "ae5fda3f-a4d4-4fa1-8d5e-2e0e82660eee" },
+  { n = 5, title = "R.I.P.V.G.", mbid = "bd800092-2fbc-4011-9131-da7b33692586" },
+  { n = 6, title = "Tonite I Want to Celebrate With You", mbid = "acdf7936-ad47-482c-9dfc-c7538713ace9" },
+]
+
+[[release]]
+mbid = "3dde073e-6dd4-4aed-9e90-dcbd30e2d9e0"
+title = "My Morning Jacket Does Bad Jazz"
+type = "ep"
+date = "2000-07"
+tracks = [
+  { n = 1, title = "Isobella W/ The White Umbrella", mbid = "ef5737e5-1543-4f3f-a959-62aed11dda41" },
+  { n = 2, title = "What Will I Do???", mbid = "0e3bbc8c-33db-4f29-a1ee-f07b6b07fa33" },
+  { n = 3, title = "M. White Rabbitt", mbid = "81623f64-b75f-47fe-b407-084d628e88c3" },
+]
+
+[[release]]
+mbid = "bd3f786d-0e31-382d-b023-6ce46d081cbf"
+title = "Does Xmas Fiasco Style"
+type = "ep"
+date = "2000-10"
+tracks = [
+  { n = 1, title = "Xmas Curtain", mbid = "adaea8b7-4a74-4efc-9135-e065e97d7868" },
+  { n = 2, title = "I Just Wanted to Say", mbid = "5046a581-2564-4214-a71b-f2efab666e62" },
+  { n = 3, title = "Xmas Time Is Here Again", mbid = "8ed0d338-3653-49eb-ad32-824ebb0ffd09" },
+  { n = 4, title = "New Morning", mbid = "00a4440b-95c0-4b22-99bd-6d69ae6a83e7" },
+  { n = 5, title = "Santa Claus Is Back in Town", mbid = "0cdfb16b-b491-4d82-8dbb-4934ff2df6d8" },
+  { n = 6, title = "[untitled]", mbid = "91abd4cd-707d-4e1b-8d7f-c4c8f58edb84" },
+]
+
+[[release]]
+mbid = "c2e82446-4dd1-3d37-b7c1-e496e6fcfa5b"
+title = "Does Gold Hole"
+type = "single"
+date = "2001-01"
+tracks = [
+  { n = 1, title = "Heartbreakin Man", mbid = "bf454e9c-fd14-4425-832e-61946de2583f" },
+  { n = 2, title = "Somebody Cares About the Maestro", mbid = "9fdae69f-ef97-40af-a24a-4d00e3b988b9" },
+  { n = 3, title = "Rocket Man", mbid = "70a01050-7949-4e43-9f5c-9e4ec7ddabc7" },
+]
+
+[[release]]
+mbid = "39deaf5d-3761-33ab-92ae-0d38f35fa64e"
+title = "At Dawn"
+type = "album"
+date = "2001-04-05"
+spotify = "6rBoR8YN4VvCfCSadNqdiX"
+tracks = [
+  { disc = 1, n = 1, title = "At Dawn", mbid = "84852e44-e300-4df6-8460-83ef0035bf31" },
+  { disc = 1, n = 2, title = "Lowdown", mbid = "b3e289bd-9dec-44f7-9497-b2a95c7fcc82" },
+  { disc = 1, n = 3, title = "The Way That He Sings", mbid = "5f69cf7a-1108-41a4-a4c7-82b24bab3a7a" },
+  { disc = 1, n = 4, title = "Death Is the Easy Way", mbid = "e227f8ec-e40a-41a3-89bd-e287ade47417" },
+  { disc = 1, n = 5, title = "Hopefully", mbid = "f10adee6-5cdd-4ce3-be4d-5fcf0b56a16a" },
+  { disc = 1, n = 6, title = "Bermuda Highway", mbid = "a62590e5-3b64-4dcb-b35e-b5264874129d" },
+  { disc = 1, n = 7, title = "Honest Man", mbid = "70bf91ab-c591-4937-bc2d-11e11f2a6829" },
+  { disc = 1, n = 8, title = "X-Mas Curtain", mbid = "69533faf-556d-4a26-81a0-da65ae3d4b78" },
+  { disc = 1, n = 9, title = "Just Because I Do", mbid = "a0a46eba-605e-4757-8fd4-2f531c094129" },
+  { disc = 1, n = 10, title = "If It Smashes Down", mbid = "18287d4d-a60e-4574-9aa1-239da25a6166" },
+  { disc = 1, n = 11, title = "I Needed It Most", mbid = "a3f027ab-f559-4d8a-b247-0227407b9f3c" },
+  { disc = 1, n = 12, title = "Phone Went West", mbid = "1f7aab4a-0613-466d-8e18-7e4c962f97b9" },
+  { disc = 1, n = 13, title = "Strangulation!", mbid = "627ae443-5c98-4c2f-99c9-3b7e96cac59b" },
+  { disc = 1, n = 14, title = "[untitled]", mbid = "67ea35a9-5ce4-42d7-a677-011bbba2b614" },
+  { disc = 2, n = 1, title = "The Way That He Sings", mbid = "810cb653-cee2-46b2-85df-af4c6c3a0f63" },
+  { disc = 2, n = 2, title = "Hopefully", mbid = "727e0dec-a4f1-4315-8a90-3a1c11d19035" },
+  { disc = 2, n = 3, title = "Just Because I Do", mbid = "4998b71d-71cc-461d-bb42-724fe2123cf8" },
+  { disc = 2, n = 4, title = "Bermuda Highway", mbid = "a707827e-54c3-4451-ad66-237d96996ae6" },
+  { disc = 2, n = 5, title = "Lowdown", mbid = "7883f89a-cdae-47f9-8a89-a861ad865670" },
+  { disc = 2, n = 6, title = "Honest Man", mbid = "04dba401-8cf5-4208-878e-0ce35f743b9e" },
+  { disc = 2, n = 7, title = "At Dawn", mbid = "26532ddd-265c-4825-ada6-0643d3d3f9ef" },
+  { disc = 2, n = 8, title = "I Needed It Most", mbid = "993a6524-f3b9-45fc-8e2e-0e35283c55bf" },
+  { disc = 2, n = 9, title = "Lead Me Father", mbid = "91cdd9fb-cacb-4bba-b777-412da26d2aeb" },
+  { disc = 2, n = 10, title = "Phone Went West", mbid = "fc61e353-2f31-4e54-b2b9-e3eadaf6055b" },
+  { disc = 2, n = 11, title = "Chills", mbid = "f8ef93c8-8076-47f3-a39b-0e1b10db212a" },
+]
+
+[[release]]
+mbid = "a908b12e-2442-4bf1-8e3e-fd64a75432da"
+title = "My Morning Jacket / Songs: Ohia"
+type = "ep"
+date = "2002-03-19"
+tracks = [
+  { n = 1, title = "O Is the One That Is Real", mbid = "296c035e-8d01-47fa-a871-7089ea3b0b13" },
+  { n = 2, title = "How Do You Know", mbid = "edcabb82-7a77-46b3-bf0d-985051e79d33" },
+  { n = 3, title = "Come Closer", mbid = "ab6ffa8a-1229-4752-a0e6-c277bd6cc74b" },
+  { n = 4, title = "The Year in Review", mbid = "8e3a82cb-8381-4463-8cf8-aabf386cc498" },
+  { n = 5, title = "Translation", mbid = "b69f6adf-15f1-4f10-ad6f-f9df8ce7d7a3" },
+]
+
+[[release]]
+mbid = "ac668976-4e4f-3a41-b4b6-b2614a9f07aa"
+title = "Chocolate and Ice EP"
+type = "ep"
+date = "2002-04-16"
+tracks = [
+  { n = 1, title = "Can You See the Hard Helmet on My Head?", mbid = "d275dea8-7c7d-4300-8812-9733f6568bb1" },
+  { n = 2, title = "Sooner", mbid = "b9e5df6e-2a53-4a67-95f4-a3a928e96145" },
+  { n = 3, title = "Cobra", mbid = "27313022-dc8e-4961-a806-b755740444db" },
+  { n = 4, title = "It's Been a Great 3 or 4 Years", mbid = "37a9c8b9-efac-4b68-82cd-0a0891d4765e" },
+  { n = 5, title = "Holy", mbid = "8b1b492f-182b-46ea-806f-c2415e0efb40" },
+  { n = 6, title = "Sweetheart", mbid = "e289e60f-5269-4a81-a7bb-a5eb82534936" },
+]
+
+[[release]]
+mbid = "d7454400-9305-3852-94c1-be0f49a4a905"
+title = "Sweatbees"
+type = "ep"
+date = "2002-11-25"
+tracks = [
+  { n = 1, title = "Lowdown", mbid = "b3e289bd-9dec-44f7-9497-b2a95c7fcc82" },
+  { n = 2, title = "The Way That He Sings", mbid = "5f69cf7a-1108-41a4-a4c7-82b24bab3a7a" },
+  { n = 3, title = "O Is the One That Is Real", mbid = "296c035e-8d01-47fa-a871-7089ea3b0b13" },
+  { n = 4, title = "Come Closer", mbid = "ab6ffa8a-1229-4752-a0e6-c277bd6cc74b" },
+  { n = 5, title = "Sooner", mbid = "b9e5df6e-2a53-4a67-95f4-a3a928e96145" },
+]
+
+[[release]]
+mbid = "81cc1ebf-8857-4c21-8aca-986357f3e946"
+title = "Just Because I Do"
+type = "single"
+date = "2003"
+tracks = [
+  { n = 1, title = "Just Because I Do", mbid = "781f599a-32a9-4297-ad24-dbf66da932d3" },
+  { n = 2, title = "The Bear", mbid = "94b4bc81-c327-4266-a814-61477de04a34" },
+]
+
+[[release]]
+mbid = "edc79edc-6c02-33c2-be16-d410ff2c5c5f"
+title = "It Still Moves"
+type = "album"
+date = "2003-08"
+spotify = "2PANAjFiaB53wr0m8oozKZ"
+tracks = [
+  { disc = 1, n = 1, title = "Mahgeetah", mbid = "a261888a-5306-406b-b4df-cc3141de5b16" },
+  { disc = 1, n = 2, title = "Dancefloors", mbid = "45d0b618-5fd8-4c9d-b5e5-98b298ddf801" },
+  { disc = 1, n = 3, title = "Golden", mbid = "e03c24b0-94ea-43e1-a2d2-92b861d874f0" },
+  { disc = 1, n = 4, title = "Master Plan", mbid = "a119ad42-baa3-4ff2-b6ee-12d1bc381453" },
+  { disc = 1, n = 5, title = "One Big Holiday", mbid = "1b5cf19e-65ed-4591-9b28-e396fe60f4fa" },
+  { disc = 1, n = 6, title = "I Will Sing You Songs", mbid = "300640d9-e3c0-43bf-a34e-2f74c79832ca" },
+  { disc = 2, n = 1, title = "Easy Morning Rebel", mbid = "de5fc66d-102a-4db7-a167-3cf52a310ef4" },
+  { disc = 2, n = 2, title = "Run Thru", mbid = "11ced4fb-019c-4db0-9dfd-7102888d17f9" },
+  { disc = 2, n = 3, title = "Rollin Back", mbid = "63814e06-a0ff-4a2a-a525-860db9ae6693" },
+  { disc = 2, n = 4, title = "Just One Thing", mbid = "13017b09-0e85-4db5-9423-1073dc0347da" },
+  { disc = 2, n = 5, title = "Steam Engine", mbid = "f40bcdbc-e3d9-447c-a22e-43e6353761af" },
+  { disc = 2, n = 6, title = "One in the Same", mbid = "e36efa69-5c33-486b-9a44-d3bcc234a621" },
+]
+
+[[release]]
+mbid = "950c4a2b-cbf0-3198-8188-6e664adfa6b2"
+title = "Run Thru"
+type = "single"
+date = "2003-11"
+tracks = [
+  { n = 1, title = "Run Thru", mbid = "11ced4fb-019c-4db0-9dfd-7102888d17f9" },
+  { n = 2, title = "Breathin' (4 Track Recording)", mbid = "93bea009-ea40-44ec-b92e-cbfdebbea1c2" },
+  { n = 3, title = "Old September Blues (acoustic)", mbid = "7f6a2d8b-5684-4479-b61b-b324cab0bd45" },
+]
+
+[[release]]
+mbid = "3e3d75c0-48a4-3def-8dc3-b417b2d6e5e7"
+title = "Z"
+type = "album"
+date = "2005-10-04"
+spotify = "5QnFQ2alIaoD4g5XQXrwWd"
+tracks = [
+  { n = 1, title = "Wordless Chorus", mbid = "22aa338f-4bae-4b0a-bf40-e37c5a66481b" },
+  { n = 2, title = "It Beats 4 U", mbid = "d0980f76-4bed-4a72-8879-61f8e2df7e4a" },
+  { n = 3, title = "Gideon", mbid = "d914639c-700d-46d3-8138-6a6b6ac18f54" },
+  { n = 4, title = "What a Wonderful Man", mbid = "b4197b1b-4864-40ff-a74b-02b408f07248" },
+  { n = 5, title = "Off the Record", mbid = "6a5e9111-42a4-474e-b69f-8cce0bfb1874" },
+  { n = 6, title = "Into the Woods", mbid = "6a2193f0-05e7-4244-8477-ecf1caa1bc59" },
+  { n = 7, title = "Anytime", mbid = "75127471-336d-4565-868f-387ed5fc1f86" },
+  { n = 8, title = "Lay Low", mbid = "3b2537db-1dfe-4aaa-b038-ac199a8cc8fa" },
+  { n = 9, title = "Knot Comes Loose", mbid = "cfb82b23-93bc-49f0-b7c6-dea2b3a64162" },
+  { n = 10, title = "Dondante", mbid = "2620e7ec-ed22-4541-8096-bd186b58bc2b" },
+]
+
+[[release]]
+mbid = "ce9ec655-d72e-3d18-bb41-5f9bd73c7bc9"
+title = "Off the Record"
+type = "single"
+date = "2005-10-10"
+tracks = [
+  { n = 1, title = "Off the Record (single version)", mbid = "45012499-56fc-4d2e-a290-5c7406fa68a0" },
+  { n = 2, title = "How Could I Know", mbid = "78b5523f-8d77-48f0-bc3a-41db63de8f1c" },
+  { n = 3, title = "Chills", mbid = "facb3c94-c2ca-4545-9a16-53daf580f365" },
+  { n = 4, title = "Off the Record", mbid = "6a5e9111-42a4-474e-b69f-8cce0bfb1874" },
+]
+
+[[release]]
+mbid = "b83a6956-0969-45d2-9211-a37970b728f0"
+title = "2006-2007 New Year's Eve Skit"
+type = "single"
+date = "2007-11"
+tracks = [
+  { n = 1, title = "Beginning Skit", mbid = "62de3469-6751-45db-9336-64fb1afff94e" },
+  { n = 2, title = "Ending Skit", mbid = "8a86c733-15f1-4dab-a1a2-a0814c877cd1" },
+]
+
+[[release]]
+mbid = "74a08109-2d79-3431-83e1-147738235fa4"
+title = "Evil Urges"
+type = "album"
+date = "2008-06-09"
+tracks = [
+  { disc = 1, n = 1, title = "Evil Urges", mbid = "279b0d4c-f9ae-4109-86b8-2ee3d05a96a2" },
+  { disc = 1, n = 2, title = "Touch Me I'm Going to Scream, Part 1", mbid = "a844d6f4-9b9a-4e9b-ade3-c311d0fbeb13" },
+  { disc = 1, n = 3, title = "Highly Suspicious", mbid = "f59f27cd-8d64-4d69-a625-d553c496135b" },
+  { disc = 1, n = 4, title = "I'm Amazed", mbid = "1addeca3-0835-47aa-9218-a1a4fa34378c" },
+  { disc = 1, n = 5, title = "Thank You Too!", mbid = "55996551-7de6-42ee-b075-f865c08818e9" },
+  { disc = 1, n = 6, title = "Sec Walkin", mbid = "c62e7484-7745-4283-ac2e-2cbc1c8cf0e8" },
+  { disc = 1, n = 7, title = "Two Halves", mbid = "8eae4e34-2423-447a-ad6b-abecc688a2ad" },
+  { disc = 2, n = 1, title = "Librarian", mbid = "53963f4a-b2b0-41ee-8c83-7844a6ec83c7" },
+  { disc = 2, n = 2, title = "Look at You", mbid = "7d7c66d8-adae-4ff9-bee5-a5648af348fa" },
+  { disc = 2, n = 3, title = "Aluminum Park", mbid = "fb7b131a-dc74-4be1-a5ac-82fd5ea403ad" },
+  { disc = 2, n = 4, title = "Remnants", mbid = "015e4173-a77f-43da-b029-d9ebc27dba34" },
+  { disc = 2, n = 5, title = "Smokin From Shootin", mbid = "4085a482-386c-4dd4-a9c2-b5161e9020ab" },
+  { disc = 2, n = 6, title = "Touch Me I'm Going to Scream, Part 2", mbid = "9b46a5a4-f34c-4ab2-9a7e-7cf8e2f18220" },
+  { disc = 2, n = 7, title = "Good Intentions", mbid = "46829c96-d3ea-4585-bdfb-153c52242142" },
+]
+
+[[release]]
+mbid = "559acb6a-2c48-43ed-8dd0-f9f8e97ce208"
+title = "Holdin On to Black Metal"
+type = "single"
+date = "2011-05-17"
+tracks = [
+  { n = 1, title = "Holdin On to Black Metal", mbid = "d6502729-b89e-46b7-b055-341114db871a" },
+  { n = 2, title = "Butch Cassidy (live at T5)", mbid = "aa3457b7-fe82-4983-b828-ed8086bf1c4d" },
+]
+
+[[release]]
+mbid = "e4e44f9e-a156-4016-b654-055653d39feb"
+title = "Circuital"
+type = "album"
+date = "2011-05-31"
+tracks = [
+  { disc = 1, n = 1, title = "Victory Dance", mbid = "535bbb17-1a72-4230-8672-51a87675434c" },
+  { disc = 1, n = 2, title = "Circuital", mbid = "3fb54303-dac4-4bec-a36a-ff064a128778" },
+  { disc = 1, n = 3, title = "The Day Is Coming", mbid = "bb785bdb-ac74-4765-adb9-20503f6412a9" },
+  { disc = 1, n = 4, title = "Wonderful (The Way I Feel)", mbid = "7b6f95dc-0380-4d3a-ac54-893e4d6a97b3" },
+  { disc = 1, n = 5, title = "Outta My System", mbid = "d26fabe1-93f9-42c6-a1b1-9cb3752d3a2b" },
+  { disc = 1, n = 6, title = "Holdin on to Black Metal", mbid = "d6502729-b89e-46b7-b055-341114db871a" },
+  { disc = 1, n = 7, title = "First Light", mbid = "40dc6315-fb7e-4fa9-b177-3aa997feceae" },
+  { disc = 1, n = 8, title = "You Wanna Freak Out", mbid = "46a8ae21-8025-4781-9534-831b67b8280b" },
+  { disc = 1, n = 9, title = "Slow Slow Tune", mbid = "f2a0604a-9013-48c1-9ce4-e8d1290e5d69" },
+  { disc = 1, n = 10, title = "Movin Away", mbid = "31514a92-7a57-497f-a0f7-811cfa0c5b60" },
+  { disc = 2, n = 1, title = "Circuital (live)", mbid = "c706df91-9503-403c-aec1-d5722c420feb" },
+  { disc = 2, n = 2, title = "Victory Dance (live)", mbid = "995a5f09-2a76-41fd-9997-e6f420e2215f" },
+  { disc = 2, n = 3, title = "The Day Is Coming (live)", mbid = "6646b8f3-2d47-44b6-a405-e550f0ebe5f8" },
+  { disc = 2, n = 4, title = "Slow Slow Tune (live)", mbid = "88164c2b-d203-478e-9aa9-db45b187efae" },
+  { disc = 2, n = 5, title = "You Wanna Freak Out (live)", mbid = "c32a5487-ed4a-4d44-bb0e-7be347a4c4b8" },
+  { disc = 2, n = 6, title = "Full World Café© Program (Featuring Interview by David Dye)", mbid = "191bf9a8-073d-4e80-beb2-0828b54201a1" },
+]
+
+[[release]]
+mbid = "8fdb1546-1024-4231-b29a-5c8bf28b8a7f"
+title = "iTunes Session"
+type = "ep"
+date = "2011-12-06"
+tracks = [
+  { n = 1, title = "I’ll Be Home for Christmas", mbid = "17d52268-c8f6-4857-90a3-92a3b638ae31" },
+  { n = 2, title = "Welcome Home", mbid = "998517f8-588b-40c8-a965-207626ba713c" },
+  { n = 3, title = "Please Come Home for Christmas", mbid = "e83660a4-83bb-40e8-bded-b01f76aa1611" },
+  { n = 4, title = "Christmas Must Be Tonight", mbid = "cf27e6c8-f5e9-423c-9c66-a42fb62a311f" },
+  { n = 5, title = "Have Yourself a Merry Little Christmas", mbid = "c71fc96f-7b05-4353-bc39-6301bba104e5" },
+  { n = 6, title = "Wonderful", mbid = "4311f2a2-ea5d-4912-8eb7-bea21453ee1b" },
+  { n = 7, title = "When the Bells Start Ringing", mbid = "0f2fa3b3-7d83-4de8-967f-5269062fc74c" },
+  { n = 8, title = "Interview", mbid = "4f1b5450-90aa-4ace-b694-ace58226cf0d" },
+]
+
+[[release]]
+mbid = "24e53219-9abf-4906-b89f-74375aec0853"
+title = "Outta My System: Remixez Y Friendz"
+type = "ep"
+date = "2012-08-07"
+tracks = [
+  { n = 1, title = "Outta My System", mbid = "2bd0d9c8-c149-451c-be9f-c6eaab9b831b" },
+  { n = 2, title = "Outta My System (Dave Sitek Remix)", mbid = "f95ea219-92b5-43f0-9a88-d9b56d6bcdf7" },
+  { n = 3, title = "Outta My System (Washed Out Remix)", mbid = "ad2828e8-00b5-4b6b-aa86-b2955abf81f5" },
+  { n = 4, title = "Outta My System (Alternate Universe Remix)", mbid = "081c27a7-1d80-4182-b5bb-1f143b2dc730" },
+  { n = 5, title = "Friends Again", mbid = "81a9216c-200c-46da-9f67-1ad6af10277b" },
+  { n = 6, title = "Outta My System (Dave Sitek Instrumental)", mbid = "864c9436-b8d9-440d-a37a-9999c5d71ddc" },
+  { n = 7, title = "Outta My System (Washed Out Instrumental)", mbid = "2b4f592a-6ec3-435a-919b-95a9798daae1" },
+]
+
+[[release]]
+mbid = "394875d8-79ae-44d7-a951-6128002c0243"
+title = "It Makes No Difference"
+type = "single"
+date = "2012-11-23"
+tracks = [
+  { n = 1, title = "Grab a Body", mbid = "98b236dc-b9c9-424a-8f73-69e2e9e4f8b8" },
+  { n = 2, title = "Honest Man (live)", mbid = "59ae2f73-35ae-46d3-b443-43aad8a89a91" },
+  { n = 3, title = "It Makes No Difference (live)", mbid = "73c1d226-9f79-42e5-988e-3c00b60c40a9" },
+]
+
+[[release]]
+mbid = "bfcfc916-16f5-43f7-a02b-5a426968d509"
+title = "This Land Is Your Land"
+type = "single"
+date = "2014-10"
+tracks = [
+  { n = 1, title = "This Land Is Your Land", mbid = "db1d2328-9c5c-4dbc-a921-4b84558fc290" },
+]
+
+[[release]]
+mbid = "c1adab00-5213-44e5-808e-3a649ee73e9b"
+title = "The Waterfall"
+type = "album"
+date = "2015-05-04"
+spotify = "48HYQ9n3fTvD0n5hIzQzmd"
+tracks = [
+  { n = 1, title = "Believe (Nobody Knows)", mbid = "9aa06b66-de2a-46a0-b11a-5034d32185f7" },
+  { n = 2, title = "Compound Fracture", mbid = "d1dd86e0-8d63-4368-86f4-d7e7faa9bc7a" },
+  { n = 3, title = "Like a River", mbid = "95be6ace-04be-4262-8dce-fd707b794213" },
+  { n = 4, title = "In Its Infancy (The Waterfall)", mbid = "d9a472b0-d1fb-4749-b1a8-4bf5f22e26db" },
+  { n = 5, title = "Get the Point", mbid = "0d237dc5-6bc4-463a-b25d-5e486c32add2" },
+  { n = 6, title = "Spring (Among the Living)", mbid = "4c36f374-de8f-4c66-bd45-a31865de4e58" },
+  { n = 7, title = "Thin Line", mbid = "3b963186-9ccd-4ab8-aea1-773550a7ae71" },
+  { n = 8, title = "Big Decisions", mbid = "a50ccd04-34a5-4229-85fc-2df89d0a1e91" },
+  { n = 9, title = "Tropics (Erase Traces)", mbid = "75e8ffde-9d28-4f5f-821c-02988af37acd" },
+  { n = 10, title = "Only Memories Remain", mbid = "e514b68c-648a-40c2-839e-a53c0254e2f4" },
+  { n = 11, title = "Hillside Song", mbid = "bac4fd76-3d72-4652-8b21-9043846523d5" },
+  { n = 12, title = "Compound Fracture (Miami Jungle Version)", mbid = "95b74b45-c3ed-4f11-8f5a-d76feee17631" },
+  { n = 13, title = "I Can't Wait", mbid = "4b759d0f-5d7f-4d2f-b115-14f1089036ce" },
+  { n = 14, title = "Only Memories Remain (Jim Demo)", mbid = "6537066a-5a5d-4914-8077-15ef9d0a64aa" },
+]
+
+[[release]]
+mbid = "a652db1b-ae18-4b46-89f2-d2b7851f8004"
+title = "3rd Annual Roll Call"
+type = "single"
+date = "2016-01-18"
+tracks = [
+  { n = 1, title = "Down on the Bottom (live in London, England, September 8, 2015)", mbid = "df45f454-ee02-4f00-9522-7245b41280b6" },
+  { n = 2, title = "Nothing to It (live in London, England, September 8, 2015)", mbid = "b27042c4-93bb-4987-9844-403fcf3a301b" },
+]
+
+[[release]]
+mbid = "7587cdfa-9638-40e8-a489-19a2143dd660"
+title = "Magic Bullet"
+type = "single"
+date = "2016-07-09"
+tracks = [
+  { n = 1, title = "Magic Bullet", mbid = "519ef172-56e5-4d5b-a571-9ffd5304b006" },
+]
+
+[[release]]
+mbid = "a64a1915-2883-4f21-95b6-61a57d557851"
+title = "The Waterfall II"
+type = "album"
+date = "2020-07-10"
+tracks = [
+  { n = 1, title = "Spinning My Wheels", mbid = "2102c766-9278-4873-80cd-bd3196829b30" },
+  { n = 2, title = "Still Thinkin", mbid = "7bd18ed2-9f19-4a8c-9a7f-70219f408ab8" },
+  { n = 3, title = "Climbing The Ladder", mbid = "d5b2ab1c-0f50-4147-b1af-7e4a07b4cb1f" },
+  { n = 4, title = "Feel You", mbid = "3c1ada19-5349-49ab-9bab-f9e57d76ad25" },
+  { n = 5, title = "Beautiful Love (Wasn't Enough)", mbid = "263ebfc6-330d-42c3-bab0-bb4f81faaad0" },
+  { n = 6, title = "Magic Bullet", mbid = "51c8e236-9e37-43ce-a46d-fd96b68194aa" },
+  { n = 7, title = "Run It", mbid = "b96abe56-0146-47d8-9e84-6fbab369363e" },
+  { n = 8, title = "Wasted", mbid = "0f57997b-db8c-434e-8d92-0b5a77d2a04f" },
+  { n = 9, title = "Welcome Home", mbid = "775b7422-9ffb-4c86-9b1e-8dc866f1a55a" },
+  { n = 10, title = "The First Time", mbid = "2074e145-c4b9-474e-a1ac-b42463a4dca0" },
+]
+
+[[release]]
+mbid = "5a8528de-dd42-45b6-8138-88dea684d0ed"
+title = "Bring the Power Back Home"
+type = "single"
+date = "2020-09-22"
+tracks = [
+  { n = 1, title = "Bring the Power Back Home (electric version)", mbid = "f451e131-dfca-4b06-af64-8907e46643ff" },
+  { n = 2, title = "Bring the Power Back Home (acoustic version)", mbid = "18bbd3ed-ef4e-41c5-b943-56153d865d31" },
+]
+
+[[release]]
+mbid = "cc551ea9-f8f3-41b2-8f74-2af059c090fa"
+title = "Regularly Scheduled Programming"
+type = "single"
+date = "2021-08-24"
+spotify = "47YYwMdbXI0iwyRwPhfszi"
+tracks = [
+  { n = 1, title = "Regularly Scheduled Programming", mbid = "3706c0ec-8aa8-47e3-b3c2-cba234ecfb13" },
+]
+
+[[release]]
+mbid = "fef0e6a6-3b33-42c6-9ae6-bbbd14dcbe80"
+title = "Love Love Love"
+type = "single"
+date = "2021-09-14"
+spotify = "3AizvY3QpObTZc9tv79TMf"
+tracks = [
+  { n = 1, title = "Love Love Love", mbid = "70c69a42-3c8e-4c09-abde-1016cb6ba5c3" },
+]
+
+[[release]]
+mbid = "2dbf59ee-b48d-4c18-9ff6-db03ef9a42ee"
+title = "My Morning Jacket"
+type = "album"
+date = "2021-10-22"
+spotify = "3L8hsIkIH21xMPiRjalZmH"
+tracks = [
+  { n = 1, title = "Regularly Scheduled Programming", mbid = "3706c0ec-8aa8-47e3-b3c2-cba234ecfb13" },
+  { n = 2, title = "Love Love Love", mbid = "70c69a42-3c8e-4c09-abde-1016cb6ba5c3" },
+  { n = 3, title = "In Color", mbid = "b5202207-40a4-4ba0-b6d4-a20b915edbd6" },
+  { n = 4, title = "Least Expected", mbid = "4e2ad7fa-db15-47c4-aaed-e0d16b1b6635" },
+  { n = 5, title = "Never In The Real World", mbid = "097d1c23-494d-454a-b437-e8753b6ca972" },
+  { n = 6, title = "The Devil’s In The Details", mbid = "45527b4f-0561-4f37-8a28-e391a7cebb54" },
+  { n = 7, title = "Lucky To Be Alive", mbid = "f0f89cff-662f-4645-a7d6-c4c9b9fa178e" },
+  { n = 8, title = "Complex", mbid = "50ebefb2-2cdd-4f11-844b-9e491066aa1b" },
+  { n = 9, title = "Out Of Range, Pt. 2", mbid = "b69830d7-ab32-42a2-b734-121db8393bb1" },
+  { n = 10, title = "Penny For Your Thoughts", mbid = "f4bb5e39-583f-4cc5-a6e2-dcf995edf40f" },
+  { n = 11, title = "I Never Could Get Enough", mbid = "93a8ee98-e3a7-44b8-9a57-e19c2ce1c416" },
+]
+
+[[release]]
+mbid = "caf70aec-a632-46d2-83af-0bd48574c789"
+title = "Happy Holiday!"
+type = "album"
+date = "2023-11-24"
+tracks = [
+  { n = 1, title = "Feelin' Sorry", mbid = "d8a00efd-450c-455f-bb19-2b4d21c36d61" },
+  { n = 2, title = "I’ll Be Home For Christmas", mbid = "17d52268-c8f6-4857-90a3-92a3b638ae31" },
+  { n = 3, title = "Welcome Home (Snowy Version)", mbid = "998517f8-588b-40c8-a965-207626ba713c" },
+  { n = 4, title = "Christmas Must Be Tonight", mbid = "cf27e6c8-f5e9-423c-9c66-a42fb62a311f" },
+  { n = 5, title = "Please Come Home For Christmas", mbid = "e83660a4-83bb-40e8-bded-b01f76aa1611" },
+  { n = 6, title = "Oh My Christmas Tree", mbid = "c5926779-4b9d-4f12-9d4c-98508f2c8072" },
+  { n = 7, title = "Have Yourself a Merry Little Christmas", mbid = "c71fc96f-7b05-4353-bc39-6301bba104e5" },
+  { n = 8, title = "When the Bells Start Ringing", mbid = "0f2fa3b3-7d83-4de8-967f-5269062fc74c" },
+  { n = 9, title = "Wonderful (Snowy Version)", mbid = "88652b4f-1f3e-4964-b4ef-1483a93d17fd" },
+]
+
+[[release]]
+mbid = "0fc633cd-6d8d-4509-9b95-fb25c9253314"
+title = "Aren’t We One?"
+type = "single"
+date = "2024-09-17"
+tracks = [
+  { n = 1, title = "Aren’t We One?", mbid = "0081fad3-b312-481c-9784-522b0b015ce2" },
+]
+
+[[release]]
+mbid = "e5463e1d-bc9d-41f2-961e-d547bf36e634"
+title = "Time Waited"
+type = "single"
+date = "2025-01-15"
+tracks = [
+  { n = 1, title = "Time Waited", mbid = "6e3f821d-cab3-446f-aaa5-e4d857c893a6" },
+]
+
+[[release]]
+mbid = "219c31db-53be-4c0c-80ac-e6518377fa13"
+title = "Squid Ink"
+type = "single"
+date = "2025-02-04"
+tracks = [
+  { n = 1, title = "Squid Ink", mbid = "f70ef057-7372-4253-8f7a-a7fa84061020" },
+  { n = 2, title = "Time Waited", mbid = "6e3f821d-cab3-446f-aaa5-e4d857c893a6" },
+]
+
+[[release]]
+mbid = "fc90e851-b26e-4648-9ff7-e979a336757b"
+title = "is"
+type = "album"
+date = "2025-03-21"
+spotify = "2D7nI0WgwooUvDP9GRLs6V"
+tracks = [
+  { n = 1, title = "Out in the Open", mbid = "62769d0d-b3e1-4281-bca0-6d937b497af0" },
+  { n = 2, title = "Half a Lifetime", mbid = "1583ffa5-2577-41ba-a2ed-594818ea8d32" },
+  { n = 3, title = "Everyday Magic", mbid = "8fa91ba8-89dc-4c71-a5f6-dffe1551f745" },
+  { n = 4, title = "I Can Hear Your Love", mbid = "b1b3313b-3e13-4250-98e6-02d8852f802b" },
+  { n = 5, title = "Time Waited", mbid = "6e3f821d-cab3-446f-aaa5-e4d857c893a6" },
+  { n = 6, title = "Beginning From the Ending", mbid = "e1d0b081-f118-49b5-974a-5328f9acfb1b" },
+  { n = 7, title = "Lemme Know", mbid = "f98ddb41-ab78-41f8-84a9-e0580922d297" },
+  { n = 8, title = "Squid Ink", mbid = "f70ef057-7372-4253-8f7a-a7fa84061020" },
+  { n = 9, title = "Die for It", mbid = "a2f97b99-70f0-4093-b5ce-392cebeabd24" },
+  { n = 10, title = "River Road", mbid = "5577c48a-b0fc-4436-b036-095ea4eb4f1f" },
+]
+
+[[release]]
+mbid = "56a398f7-4d8e-49a0-8c5f-b20dd95ba680"
+title = "The Devil’s Peanut Butter"
+type = "single"
+date = "2025-09-30"
+spotify = "7DbaDEGOkKmIIqwhx0qyF9"
+tracks = [
+  { n = 1, title = "The Devil’s Peanut Butter", mbid = "cbddd9a1-7cf5-44b9-bfd8-f4190403723e" },
+  { n = 2, title = "Where to Begin", mbid = "9704dd94-654a-4172-a861-c05dcd662496" },
+]
+
+[[release]]
+mbid = "03ea2dd9-4d45-4b1b-ba7e-1a0d6fb0d113"
+title = "Peacelands"
+type = "album"
+date = "2026-01-29"
+spotify = "398vnOs4fcTt9u5Hk4gxx4"
+tracks = [
+  { n = 1, title = "Why Can’t We Live Together", mbid = "88409806-e22a-47dd-82a4-a1b1827de56c" },
+  { n = 2, title = "New World Coming", mbid = "db02e53f-5546-44f7-9756-485a0005a4a3" },
+  { n = 3, title = "Love and Mercy", mbid = "3ed73c11-a244-4c8c-9de6-f2a0fb774119" },
+  { n = 4, title = "Here in Spirit", mbid = "177116cc-900b-4da1-9ede-834878f6a078" },
+  { n = 5, title = "Rainbow Power", mbid = "0c77ad69-28f7-4d74-a536-97aa51eaa1a5" },
+  { n = 6, title = "I’m Amazed", mbid = "cfbf60b4-1a56-4aa1-84b1-e3545008f411" },
+  { n = 7, title = "Don’t Lose Your Eye", mbid = "5ed2193c-e354-421b-85d4-eb915a54f809" },
+  { n = 8, title = "Changing World", mbid = "55542f94-67d3-4953-a249-4a39dd6ee6da" },
+  { n = 9, title = "State of the Art", mbid = "423bab5d-1597-4914-b9c3-df36a20347e9" },
+  { n = 10, title = "Blowin in the Wind", mbid = "eab82290-caef-4f2c-9464-56ea5c51034f" },
+  { n = 11, title = "Everything Must Change", mbid = "56702471-1333-4458-add2-290c2a90c78b" },
+  { n = 12, title = "In the Moment", mbid = "9394783d-5d58-44c0-aac6-f3f4fee07df4" },
+  { n = 13, title = "Together Again", mbid = "b04dd9ca-339a-4ea8-aec8-29ae61f674e1" },
+  { n = 14, title = "I Found a Reason", mbid = "b56f3db9-7c8f-4373-9af2-94221a353930" },
+]
+
+[[release]]
+mbid = "c3a4a81c-3de4-4651-8052-939b2b19b392"
+title = "Like a Hurricane"
+type = "single"
+date = "2026-09-11"
+tracks = [
+  { n = 1, title = "Like a Hurricane", mbid = "d494fbb9-182f-4065-8406-b86270f480bc" },
+]

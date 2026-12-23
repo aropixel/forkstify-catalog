@@ -1,0 +1,547 @@
+format = 1
+artists = [
+  "b3a0912a-a62a-4388-9368-7cb21ed5caf9",  # Pharoah Sanders
+  "74580f40-e289-4c66-b3eb-ca19c3187477",  # Pharoah Sanders Quintet
+  "c0bf3151-d1bf-4ae7-9c9d-df87bb90d1be",  # Pharoah Sanders Quartet
+]
+
+[[release]]
+mbid = "4b432e0a-2bdc-415b-ae14-0dfed1508cc2"
+title = "Pharoah Sanders Quintet"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "Seven by Seven", mbid = "a0040e15-3f93-470a-bb77-1af8344545f6" },
+  { n = 2, title = "Bethera", mbid = "2e96f980-11a8-485b-a677-18c0a073f3f8" },
+]
+
+[[release]]
+mbid = "a1ef8ce9-358a-346d-9292-42854c8ea012"
+title = "Pharoah’s First"
+type = "album"
+date = "1965"
+spotify = "0qowVh9C7FOtLI0Cqkoml8"
+tracks = [
+  { n = 1, title = "Seven by Seven", mbid = "a0040e15-3f93-470a-bb77-1af8344545f6" },
+  { n = 2, title = "Bethera", mbid = "2e96f980-11a8-485b-a677-18c0a073f3f8" },
+]
+
+[[release]]
+mbid = "df9090f7-f00e-395e-980b-7ff4166d9f0c"
+title = "Tauhid"
+type = "album"
+date = "1967"
+spotify = "4RTqDJ4oYVxpgd8Hbt73Bt"
+tracks = [
+  { n = 1, title = "Upper Egypt & Lower Egypt", mbid = "fb4a0140-f35b-4967-845f-e6c1d1a2704b" },
+  { n = 2, title = "Japan", mbid = "67f48aab-e389-42cd-aeb4-a538ec419a34" },
+  { n = 3, title = "Aum / Venus / Capricorn Rising", mbid = "a2cdcf8b-f1f1-4aa5-8a34-c02d7598a675" },
+]
+
+[[release]]
+mbid = "59d158bf-c2cd-3cd1-94f5-48ab95b76d82"
+title = "Jewels of Thought"
+type = "album"
+date = "1969"
+spotify = "4eqjbUVRGuA1iM9Gt1UhaV"
+tracks = [
+  { n = 1, title = "Hum-Allah-Hum-Allah-Hum-Allah", mbid = "7f85ef9a-a877-4c84-b332-35a9cca1b0fe" },
+  { n = 2, title = "Sun in Aquarius, Part 1", mbid = "1324113a-a3b4-4c3f-a3a9-cc2b6ad073c2" },
+  { n = 3, title = "Sun in Aquarius, Part 2", mbid = "ec7a9de4-77e6-4dc5-b2ca-f2af10006063" },
+]
+
+[[release]]
+mbid = "22f978cb-26e6-3757-a13a-347970574eec"
+title = "Karma"
+type = "album"
+date = "1969"
+spotify = "04sSPjO9MQFQ6fG4lpBI3G"
+tracks = [
+  { n = 1, title = "The Creator Has a Master Plan, Part I", mbid = "e0b03814-081a-4cd9-a6ae-1b1639e7b71e" },
+  { n = 2, title = "The Creator Has a Master Plan, Part II", mbid = "49e2163f-c83a-4cf0-a3de-5be617fe3fa9" },
+  { n = 3, title = "Colors", mbid = "1de11129-af03-477e-b045-1e42852f58f8" },
+]
+
+[[release]]
+mbid = "0b1387d3-170c-3219-8ddb-9e88c238c7c9"
+title = "Deaf, Dumb, Blind: Summun, Bukmun, Umyun"
+type = "album"
+date = "1970"
+spotify = "6tbunyTzB82iDwTxMYZzco"
+tracks = [
+  { n = 1, title = "Summun, Bukmun, Umyun", mbid = "cea25225-076c-4e9c-811e-f0cd1c2c554c" },
+  { n = 2, title = "Let Us Go Into the House of the Lord", mbid = "004e4bd7-4aa1-464c-b689-90107e5f02f8" },
+]
+
+[[release]]
+mbid = "cf154081-2678-3778-95cf-cd31c4ea5dfe"
+title = "Journey in Satchidananda"
+type = "album"
+date = "1971"
+tracks = [
+  { n = 1, title = "Journey in Satchidananda", mbid = "cc789d0a-8423-45fe-be44-7dc392744592" },
+  { n = 2, title = "Shiva‐Loka", mbid = "38e459bc-ab42-4efd-9958-8bcc906031fd" },
+  { n = 3, title = "Stopover Bombay", mbid = "707223b6-f076-4e49-b643-7efd72de001d" },
+  { n = 4, title = "Something About John Coltrane", mbid = "2044e664-0eae-47e5-8301-c267fccf46aa" },
+  { n = 5, title = "Isis and Osiris", mbid = "a948beea-d6dc-4dde-b053-0ec601373074" },
+]
+
+[[release]]
+mbid = "903b3f54-fb03-4be5-a839-85e523c9e3da"
+title = "Oh! Pharoah Speak"
+type = "album"
+date = "1971"
+tracks = [
+  { n = 1, title = "The Dues Payer", mbid = "bbaf0fac-cdb7-4830-a852-841f60879487" },
+  { n = 2, title = "Daria", mbid = "7a2be87c-2391-4e42-8dfc-1454e25190c5" },
+  { n = 3, title = "Midnight Montuno", mbid = "19b6d404-6565-4dcb-b8b1-a1a51387dcab" },
+  { n = 4, title = "Treasure of Sierra Madre (Gold of the Mother Mountain)", mbid = "7efa17b3-f8dd-4358-a5d0-2fea368171bd" },
+  { n = 5, title = "Shake a Lady", mbid = "72529267-655e-49a7-8612-8498c518585c" },
+  { n = 6, title = "Haarlem", mbid = "0065aca2-8b57-430c-bca0-247e490077da" },
+  { n = 7, title = "P’s and Q’s", mbid = "546dc78f-3b5d-4857-b470-30382054ffb3" },
+  { n = 8, title = "Oh! Pharoah Speak", mbid = "da6c966b-5505-4b83-b224-723ba540a5e8" },
+]
+
+[[release]]
+mbid = "8bd24a5d-b8cb-3610-815f-ac81d95d9fc6"
+title = "Thembi"
+type = "album"
+date = "1971"
+spotify = "4Dz5vD2zfKr8OVtIgpcWOy"
+tracks = [
+  { n = 1, title = "Astral Traveling", mbid = "44f63136-e66b-4f00-8756-1375d10ccc2c" },
+  { n = 2, title = "Red, Black & Green", mbid = "4f9f9cde-4830-49eb-b921-dd5047771cd6" },
+  { n = 3, title = "Thembi", mbid = "8222fc21-9566-470a-839b-15f5d53d2551" },
+  { n = 4, title = "Love", mbid = "1867de96-af86-40e0-8bca-783d4121e17c" },
+  { n = 5, title = "Morning Prayer", mbid = "30bc232b-7c51-4703-abf2-ea0b3a75e7b4" },
+  { n = 6, title = "Bailophone Dance", mbid = "7f505496-c582-483a-a9e5-d73a40f9212e" },
+]
+
+[[release]]
+mbid = "f13253d0-122c-3e29-88d8-343fb569272f"
+title = "Black Unity"
+type = "album"
+date = "1972"
+spotify = "3luFuzmpqNIeQQM485wkI8"
+tracks = [
+  { n = 1, title = "Black Unity, Part I", mbid = "ec78e8b9-f42e-4ce3-8fd4-717d033dca16" },
+  { n = 2, title = "Black Unity, Part II", mbid = "8ad67b5b-ba9f-4f89-a798-e911a8e3a5d0" },
+]
+
+[[release]]
+mbid = "7354cf56-bc3f-3931-af01-512e941ac340"
+title = "Wisdom Through Music"
+type = "album"
+date = "1972"
+spotify = "2qR5kf6jPhN84zcrAHrlme"
+tracks = [
+  { n = 1, title = "High Life", mbid = "e5220511-f115-4ce5-a3b8-7cf9e2433f6e" },
+  { n = 2, title = "Love Is Everywhere", mbid = "842762fa-6083-4138-acaa-cb2f6b783216" },
+  { n = 3, title = "Wisdom Through Music", mbid = "384a4ed0-3c9f-46f2-a70b-5bcc67c4836a" },
+  { n = 4, title = "The Golden Lamp", mbid = "d17f11d3-c3ec-48c3-a2b1-cde0ed6d11f1" },
+  { n = 5, title = "Selflessness", mbid = "bec78997-70bd-4307-88de-2a8bcb588f19" },
+]
+
+[[release]]
+mbid = "24d846fb-28eb-3017-ae41-1b92ba5467bf"
+title = "Elevation"
+type = "album"
+date = "1973"
+spotify = "2YNA5fGD8cE3HqNBCfYzTL"
+tracks = [
+  { n = 1, title = "Elevation", mbid = "c8d52f40-4f03-4418-b9b3-7357d8735a3c" },
+  { n = 2, title = "Greeting to Saud (Brother McCoy Tyner)", mbid = "b1bb38ef-d96f-4915-8e46-8a8c957e44e6" },
+  { n = 3, title = "Ore-Se-Rere (Nigerian Juju HiLife)", mbid = "8e44b7c2-c4ad-47d8-8f0c-9adc452befee" },
+  { n = 4, title = "The Gathering", mbid = "91b13e09-ba03-437f-9858-554236e041c3" },
+  { n = 5, title = "Spiritual Blessing", mbid = "33d5702c-fd5e-4be9-88cd-b015820727e2" },
+]
+
+[[release]]
+mbid = "03eb3f8e-444f-39ec-989e-b3c8dbf2b8f7"
+title = "Izipho Zam (My Gifts)"
+type = "album"
+date = "1973"
+tracks = [
+  { n = 1, title = "Prince of Peace", mbid = "390444bf-074a-42a5-b3cc-2c71871accd8" },
+  { n = 2, title = "Balance", mbid = "6498033e-d865-4fea-9471-733d32c84e9e" },
+  { n = 3, title = "Izipho Zam", mbid = "b607b14a-fe0b-4223-afe4-6675c08ea502" },
+]
+
+[[release]]
+mbid = "368ab47f-2f91-3b94-8f3e-81c810513084"
+title = "Village of the Pharoahs"
+type = "album"
+date = "1973"
+spotify = "4V4QRVWqHRM6cNfSLJ0XLb"
+tracks = [
+  { n = 1, title = "Village of the Pharoahs, Part One", mbid = "079dd035-3864-4882-870a-a5ccafee2d71" },
+  { n = 2, title = "Village of the Pharoahs, Part Two", mbid = "ab308225-564f-40cc-ab68-88b07716fc2c" },
+  { n = 3, title = "Village of the Pharoahs, Part Three", mbid = "03f8d230-0a0f-4e84-b57b-a931dfef8e47" },
+  { n = 4, title = "Myth", mbid = "af6ca815-3cfc-491a-a31b-ad3741d54ed3" },
+  { n = 5, title = "Mansion Worlds", mbid = "7810fac8-9b1b-4763-b6a9-5f07de564a0f" },
+  { n = 6, title = "Memories of Lee Morgan", mbid = "257bc50b-a568-4032-b573-aa5c8ffbb2b8" },
+  { n = 7, title = "Went Like It Came", mbid = "52cbc0e1-0d6f-4533-ae72-291acbb21bca" },
+]
+
+[[release]]
+mbid = "afa53a52-9d7c-3171-894b-a513bab1e738"
+title = "Love in Us All"
+type = "album"
+date = "1974"
+spotify = "1JxLSApMpvU99WyLV03B4e"
+tracks = [
+  { n = 1, title = "Love Is Everywhere", mbid = "c373491f-b6ce-45e4-ae17-52729e2bb655" },
+  { n = 2, title = "To John", mbid = "3d7aa30b-7815-44b3-a69b-89fe208d2ed5" },
+]
+
+[[release]]
+mbid = "49513ec4-1bcf-3780-b8be-935c4491cd59"
+title = "Pharoah"
+type = "album"
+date = "1976"
+spotify = "5Nor1ZxS4eK5NYxszywF6M"
+tracks = [
+  { n = 1, title = "Harvest Time", mbid = "99aeca70-7224-437e-a4d8-9ff731c20faa" },
+  { n = 2, title = "Love Will Find a Way", mbid = "27dc7782-294c-4b0f-9cd7-c13d6163259a" },
+  { n = 3, title = "Memories of Edith Johnson", mbid = "96afc7f5-9515-4a6c-8fbf-642c3b2d7e09" },
+]
+
+[[release]]
+mbid = "b64bcb54-c701-386c-8dea-fd8763e8d958"
+title = "Love Will Find a Way"
+type = "album"
+date = "1978"
+spotify = "3yGMaHmEbnRqsFxaXF1x6M"
+tracks = [
+  { n = 1, title = "Love Will Find a Way", mbid = "8f77c550-5c9f-4a7a-8fd9-80fdefe141a4" },
+  { n = 2, title = "Pharomba", mbid = "0a43b387-5b40-4634-9913-9ce1e759ee8b" },
+  { n = 3, title = "Love Is Here", mbid = "ac82e955-ddc1-4f03-9476-9c5ae8e10125" },
+  { n = 4, title = "Got to Give It Up", mbid = "9fde6beb-e79d-4df6-8d85-d7340a0c37cc" },
+  { n = 5, title = "As You Are", mbid = "6ee08ea2-1f44-4658-a9ca-ff72bf09b9c6" },
+  { n = 6, title = "Answer Me, My Love", mbid = "35ac8b3b-6777-418f-8745-5a0fb44c1af7" },
+  { n = 7, title = "Everything I Have Is Good", mbid = "b017c6a6-4217-4fa9-9561-9a3f7ae21e00" },
+]
+
+[[release]]
+mbid = "cc738040-7830-34dd-a193-446b5a666fe2"
+title = "Journey to the One"
+type = "album"
+date = "1980"
+tracks = [
+  { disc = 1, n = 1, title = "Greetings to Idris", mbid = "e9149f43-a150-434a-8b75-f93c1d706bae" },
+  { disc = 1, n = 2, title = "Doktor Pitt", mbid = "a358b993-b93a-437e-a694-681160aacea6" },
+  { disc = 1, n = 3, title = "Kazuko (Peace Child)", mbid = "b09c35d9-fd07-4c90-91db-34ee7869d0c6" },
+  { disc = 1, n = 4, title = "After the Rain", mbid = "2db7ef4c-9775-4ebd-be40-9fec619abd19" },
+  { disc = 1, n = 5, title = "Soledad", mbid = "08e5bafb-7a83-4f20-aee6-630890b113db" },
+  { disc = 2, n = 1, title = "You’ve Got to Have Freedom", mbid = "e246dc40-a9b0-48da-97c8-eb6eca5ca067" },
+  { disc = 2, n = 2, title = "Yemenja", mbid = "d4c93905-c7f2-4169-875b-1a9ced2f02cd" },
+  { disc = 2, n = 3, title = "Easy to Remember", mbid = "6904de1e-23dc-433c-9602-7aecbd6eef83" },
+  { disc = 2, n = 4, title = "Think About the One", mbid = "1feb2496-3eec-4e08-8e4e-d6813dac0092" },
+  { disc = 2, n = 5, title = "Bedria", mbid = "27636a74-2e70-4719-a772-03def6151b00" },
+]
+
+[[release]]
+mbid = "ab322932-58ab-3dde-ba11-e5626fe6dbb5"
+title = "Rejoice"
+type = "album"
+date = "1981"
+tracks = [
+  { disc = 1, n = 1, title = "Rejoice", mbid = "8ef8930f-0759-47ad-ae3a-60efaf0b5e4f" },
+  { disc = 1, n = 2, title = "Highlife", mbid = "2f5bd357-a849-49c4-892c-99a5ac2d1dba" },
+  { disc = 1, n = 3, title = "Nigerian Juju Hilife", mbid = "6896a709-6cd3-478f-b7cd-830e522d8cc9" },
+  { disc = 2, n = 1, title = "Origin", mbid = "c37de2a2-1c70-4f38-a2b9-a86454bc1990" },
+  { disc = 2, n = 2, title = "When Lights Are Low", mbid = "37eb79ef-b62f-4d4f-9a46-aa63c991f2aa" },
+  { disc = 2, n = 3, title = "Moments Notice", mbid = "b428e597-55e3-4615-9463-83be6a2a2e43" },
+  { disc = 2, n = 4, title = "Central Park West", mbid = "a8b7957f-e11d-4afb-8e50-2bcd81f52f33" },
+  { disc = 2, n = 5, title = "Ntjilo Ntjilo/Bird Song (Lullaby to a Child About a Canary)", mbid = "1e1c48a7-0923-414f-b751-2bb2dbd9eb7f" },
+  { disc = 2, n = 6, title = "Farah", mbid = "2ea5876a-6046-46d6-9255-27fd642f1cba" },
+]
+
+[[release]]
+mbid = "bacd88c8-aec6-35de-83a6-abdb41c0e6c6"
+title = "Shukuru"
+type = "album"
+date = "1985"
+tracks = [
+  { n = 1, title = "Shukuru", mbid = "305f3c12-d7ae-4e25-9e7a-866885c90fc4" },
+  { n = 2, title = "Body and Soul", mbid = "af9db648-4409-474c-a4e4-edf00d6b6d07" },
+  { n = 3, title = "Mas in Brooklyn (Highlife)", mbid = "af0bfbb9-b45e-4f33-bdf3-3aa29fe1042a" },
+  { n = 4, title = "Sun Song", mbid = "1015b8bb-0516-492b-bdd8-e8d0a2d191a3" },
+  { n = 5, title = "Too Young to Go Steady", mbid = "7c106709-d96e-4906-a7b1-0a4fae0ce721" },
+  { n = 6, title = "Jitu", mbid = "6131ac8f-2309-42b1-b60a-aff0c21c88f1" },
+]
+
+[[release]]
+mbid = "70111be0-2071-3017-ad84-330689aecf1a"
+title = "A Prayer Before Dawn"
+type = "album"
+date = "1987"
+tracks = [
+  { n = 1, title = "The Light at the Edge of the World", mbid = "f8dc0441-3416-44f4-a06c-754b79548ee3" },
+  { n = 2, title = "Dedication to James W. Clark", mbid = "8c5db613-861e-4d86-97ee-df5fc76f0b0f" },
+  { n = 3, title = "Softy for Shyla", mbid = "54a39a06-8605-472c-81b3-40209025196e" },
+  { n = 4, title = "After the Rain", mbid = "37897516-9b91-4f2a-8955-0d94806c864e" },
+  { n = 5, title = "The Greatest Love of All", mbid = "e2fb7d9b-6e57-4189-8ace-35478a5d2c49" },
+  { n = 6, title = "Midnight at Yoshi’s", mbid = "341a5023-5ff7-4738-a2fa-ab3511cb1354" },
+  { n = 7, title = "Living Space", mbid = "e2277f99-38e9-4aa1-a3c5-ab3db9e326c6" },
+]
+
+[[release]]
+mbid = "9d8733e3-ea2c-3a02-bf64-ae3311f10064"
+title = "Africa"
+type = "album"
+date = "1987"
+spotify = "7qifK1maQJzbDDLjjiHSIu"
+tracks = [
+  { n = 1, title = "You’ve Got to Have Freedom", mbid = "7d6e58a9-43d1-4014-81ea-28c9e019e24c" },
+  { n = 2, title = "Naima", mbid = "3e994b7c-3d41-4252-b0d6-c43c96043561" },
+  { n = 3, title = "Origin", mbid = "c7646a94-968c-4d97-a3b2-073b819f94c3" },
+  { n = 4, title = "Speak Low", mbid = "39c65e4e-5e7b-4b37-8108-baef0f0357ae" },
+  { n = 5, title = "After the Morning", mbid = "1cef6c34-59c8-4b4c-a8b9-878e23a5aca7" },
+  { n = 6, title = "Africa", mbid = "8093299e-5a52-4bfa-8aec-c76dd62f0fd3" },
+]
+
+[[release]]
+mbid = "410b8c8b-496f-3ebf-a1b1-4437619f60b2"
+title = "Oh Lord, Let Me Do No Wrong"
+type = "album"
+date = "1987"
+tracks = [
+  { n = 1, title = "Oh Lord, Let Me Do No Wrong", mbid = "cbb070e8-9a8a-4e3e-bd4d-9a976e71cf20" },
+  { n = 2, title = "Equinox", mbid = "82fe40ca-da5f-4ed9-acaa-048218c2df1a" },
+  { n = 3, title = "Polka Dots and Moonbeams", mbid = "7c66bb4f-c113-4c87-aa39-3fd425a791c7" },
+  { n = 4, title = "If It Wasn’t for a Woman", mbid = "3a0c2b5c-f841-4228-aedd-f380285e0342" },
+  { n = 5, title = "Clear Out of This World", mbid = "737d46b0-e1b9-4e4b-a3b9-810b110a2bdb" },
+  { n = 6, title = "Next Time You See Me", mbid = "4d7877b4-6b53-4db7-94d8-a8d8ae76f2af" },
+]
+
+[[release]]
+mbid = "c052853a-74a5-4fef-8146-71ebb1db8239"
+title = "This Is for You John"
+type = "album"
+date = "1987"
+tracks = [
+  { n = 1, title = "Jam the Avenue", mbid = "d158c400-a767-47bf-a453-ae24b7b69267" },
+  { n = 2, title = "Greensleeves", mbid = "fc5e2df1-54d9-4fb7-9d86-854bb66923c0" },
+  { n = 3, title = "Origin", mbid = "c8475957-6720-416c-aabf-f579c8cb0e9b" },
+  { n = 4, title = "A Change of Heart", mbid = "803810ef-b8c6-4491-87f1-5c58848fbec9" },
+  { n = 5, title = "Times Past (This Is for You, John)", mbid = "abcfed4f-ff9f-4a23-9d14-c52786acf540" },
+  { n = 6, title = "Page12", mbid = "a9103e1e-2c3b-46f5-9094-7560f14c534a" },
+  { n = 7, title = "Vilia", mbid = "fe49f16c-511b-4881-b788-853f00b4de67" },
+]
+
+[[release]]
+mbid = "985e7bcf-3d7b-3aca-a3a6-3698c3e8874e"
+title = "Moon Child"
+type = "album"
+date = "1990-05-25"
+spotify = "3pAHMgAWchbKdQJuvkDykD"
+tracks = [
+  { n = 1, title = "Moon Child", mbid = "f66941b5-a7d1-48e3-b1d2-410e669ef997" },
+  { n = 2, title = "Moon Rays", mbid = "07c05ed6-e76f-4814-8ab9-ac0f8795a2d7" },
+  { n = 3, title = "The Night Has a Thousand Eyes", mbid = "c424a75a-6e45-4f31-929e-b19a72a54bc6" },
+  { n = 4, title = "All or Nothing at All", mbid = "aee8e998-4f74-4f5c-b534-c9d6a5e50840" },
+  { n = 5, title = "Soon", mbid = "cc858196-a922-4c61-bcd5-ff79ac1dfbb5" },
+  { n = 6, title = "Moniebah", mbid = "eb5cafa0-3255-44a2-a082-c264bef2bc58" },
+]
+
+[[release]]
+mbid = "8861b5ae-3857-3395-a923-b2e12dcfe703"
+title = "Welcome to Love"
+type = "album"
+date = "1991-02-25"
+spotify = "0whNev0NtT4HWILeU4qEsI"
+tracks = [
+  { n = 1, title = "You Don’t Know What Love Is", mbid = "bb56b811-8d24-4221-9489-d4c803fccca5" },
+  { n = 2, title = "The Nearness of You", mbid = "96dba75b-ed88-475e-a8c4-dac701f8d1d7" },
+  { n = 3, title = "My One and Only Love", mbid = "7ffa71b9-828e-49a0-a30e-0be6ebbc8523" },
+  { n = 4, title = "I Want to Talk About You", mbid = "128d1897-7964-454d-a568-5b3b2ab7915f" },
+  { n = 5, title = "Soul Eyes", mbid = "dde2544d-1108-4700-9aed-53d55fcfd99d" },
+  { n = 6, title = "Nancy", mbid = "04114541-b22b-47c2-9248-595b50fa74c4" },
+  { n = 7, title = "Polka Dots and Moonbeams", mbid = "b1dd60f3-58c2-4203-8faf-81b13365b9f2" },
+  { n = 8, title = "Say It", mbid = "240f4abf-7630-47f6-a91b-be34e80d2072" },
+  { n = 9, title = "Lament", mbid = "9573a213-027b-49e3-80b3-659c10726fc0" },
+  { n = 10, title = "The Bird Song", mbid = "5a7946f7-d1bc-4c7e-a9d3-0354d60b43b3" },
+]
+
+[[release]]
+mbid = "3633a3e6-55c3-3497-8d90-c7c97eb87e0e"
+title = "Crescent With Love"
+type = "album"
+date = "1993-04-05"
+tracks = [
+  { disc = 1, n = 1, title = "Lonnie’s Lament", mbid = "7fbc474d-21bb-4782-bd94-423c39e91913" },
+  { disc = 1, n = 2, title = "Misty", mbid = "00a04ede-cb75-40c6-8e3b-57c31d6a8df5" },
+  { disc = 1, n = 3, title = "In a Sentimental Mood", mbid = "82a7f29b-28b7-46c3-afb5-468120589ba5" },
+  { disc = 1, n = 4, title = "Softly for Shyla", mbid = "e2c6858d-93e0-44d7-8a98-8b8787701bbb" },
+  { disc = 1, n = 5, title = "Wise One", mbid = "5b17d897-f807-4480-843b-af35440e7aca" },
+  { disc = 1, n = 6, title = "Too Young to Go Steady", mbid = "93bff89b-7092-44ba-b83e-5b9cd10f6853" },
+  { disc = 2, n = 1, title = "Body and Soul", mbid = "0c3a6d38-af23-46c4-87b1-5abe75c32e0f" },
+  { disc = 2, n = 2, title = "Naima", mbid = "c794ac1a-ca34-4165-ae3a-a6d60127430c" },
+  { disc = 2, n = 3, title = "Feelin’ Good", mbid = "6485862d-413e-40fe-9a0b-4076244921c0" },
+  { disc = 2, n = 4, title = "Light at the Edge of the World", mbid = "4c118589-1ec1-401d-9b3a-d08e38cd6a41" },
+  { disc = 2, n = 5, title = "Crescent", mbid = "9b87d603-5699-46a5-95e1-58c63399bf0c" },
+  { disc = 2, n = 6, title = "After the Rain", mbid = "3af56648-80ae-495e-9db6-afd020d3d0f0" },
+]
+
+[[release]]
+mbid = "be704eec-7fab-430b-8b6b-c0293c22e310"
+title = "Ballads With Love"
+type = "album"
+date = "1994-04-05"
+tracks = [
+  { n = 1, title = "Too Young to Go Steady", mbid = "8fd0b196-3525-4ac4-9e9b-41d88019ff8e" },
+  { n = 2, title = "Feelin’ Good", mbid = "ebbd3aba-1987-4bc6-99b9-2ed70ad36167" },
+  { n = 3, title = "Light at the Edge of the World", mbid = "f39f85bd-a2ec-4e49-aa5c-7b342f05c46e" },
+  { n = 4, title = "Body and Soul", mbid = "f3b40db7-80f4-4333-a3b6-f2a610d5d684" },
+  { n = 5, title = "Misty", mbid = "218c3c19-0aef-4887-9c98-a95b8b4ae6fc" },
+  { n = 6, title = "In a Sentimental Mood", mbid = "99793e6a-1a01-4ac4-9f4a-91e97527eb30" },
+]
+
+[[release]]
+mbid = "561006cd-c48f-3e13-9dae-82b29645fe03"
+title = "The Trance of Seven Colors"
+type = "album"
+date = "1994-09-27"
+tracks = [
+  { n = 1, title = "La Allah Dayim Moulenah", mbid = "b885b943-71b4-4218-bfe4-610953a4a7b9" },
+  { n = 2, title = "Bala Moussaka", mbid = "4a42ac99-d50b-479b-bb85-72d031a93905" },
+  { n = 3, title = "Hamdouchi", mbid = "b492e9b2-6074-493c-ae2e-b48ac047bdea" },
+  { n = 4, title = "Peace in Essaouira (for Sonny Sharrock)", mbid = "dcfe0f03-bfbb-41a8-a513-695b205fccd2" },
+  { n = 5, title = "Boulandi Samawi", mbid = "da24092d-fdbb-4eac-ac0b-3b5af01b6cbe" },
+  { n = 6, title = "Moussa Berkiyo / Koubaliy Beriah La’ Foh", mbid = "b1594485-0d84-4104-afb6-fe466d0f2c81" },
+  { n = 7, title = "Salat Anbi", mbid = "55e0b002-c6ef-450b-9040-9310846858fb" },
+  { n = 8, title = "Casa Casa Atougra", mbid = "74e3a59e-cc7b-4250-b252-63eb96e9d4e2" },
+  { n = 9, title = "Mahraba", mbid = "bf3f7437-a40b-477a-aeb4-87ea2718f89a" },
+]
+
+[[release]]
+mbid = "1c307c68-5dd7-33d1-bd48-cd0f12dfd20f"
+title = "Message From Home"
+type = "album"
+date = "1996-03-19"
+spotify = "441ejOI0L8g6lu6YIZzfAw"
+tracks = [
+  { n = 1, title = "Our Roots (Began in Africa)", mbid = "3f14a396-7fe4-4c51-bc4e-ab3e144294fe" },
+  { n = 2, title = "Nozipho", mbid = "5938e2a3-3949-4a71-9903-da8604c2d018" },
+  { n = 3, title = "Tomoki", mbid = "a2de0977-8ee0-49c9-922d-ef428eac1f1e" },
+  { n = 4, title = "Ocean Song", mbid = "96e8f8f3-3bbd-4cda-9d76-323d28e8b409" },
+  { n = 5, title = "Kumba", mbid = "46ede878-9e6c-4a08-aaaf-3f22bbd8c629" },
+  { n = 6, title = "Country Mile", mbid = "12693888-0aa5-4292-82b8-e0cc56f55f77" },
+]
+
+[[release]]
+mbid = "9a6d4b84-3c1b-3fdb-8f37-2c8074bf5e2c"
+title = "Save Our Children"
+type = "album"
+date = "1999-02-02"
+spotify = "16JNGVc6lwnE5b9DTxnkbX"
+tracks = [
+  { n = 1, title = "Save Our Children", mbid = "5ab1b405-1b03-446e-98cf-0494e8965e2b" },
+  { n = 2, title = "Midnight in Berkeley Square", mbid = "857b8caa-9bb4-4e45-8a71-d67a7541c8b8" },
+  { n = 3, title = "Jewels of Love", mbid = "860e2c99-acf3-44eb-8520-e3c215b5ea98" },
+  { n = 4, title = "Kazuko", mbid = "a511f401-291f-47e5-93c2-a4479cbef70b" },
+  { n = 5, title = "The Ancient Sounds", mbid = "507de7b0-3898-492b-bd80-894acc90275f" },
+  { n = 6, title = "Far Off Sand", mbid = "f3393b29-d5c0-4ec1-a987-1da0c200f094" },
+]
+
+[[release]]
+mbid = "857e39bd-99fb-3d28-bce7-a5c80a9f9985"
+title = "With a Heartbeat"
+type = "album"
+date = "2003"
+spotify = "5JoQBHtsG1kZlpL2q1Tlmm"
+tracks = [
+  { n = 1, title = "Across Time", mbid = "83fd7bde-0ec6-4413-81c7-1edfe0a653f4" },
+  { n = 2, title = "Morning Tala", mbid = "dd3a9a45-3698-4b42-8bbb-545f5603949f" },
+  { n = 3, title = "Alankara (Beats of the Heart)", mbid = "f7392e14-5d11-485b-a9e0-ac0c6fb8e502" },
+  { n = 4, title = "Gamaka", mbid = "43755108-c3ba-4989-b447-43146c44a006" },
+]
+
+[[release]]
+mbid = "f2d8f300-709b-46f6-a44a-5b9d531bda15"
+title = "The Creator Has a Master Plan"
+type = "album"
+date = "2003-08-21"
+spotify = "0Moezp7hwSYokfXda2deso"
+tracks = [
+  { n = 1, title = "I Want to Talk About You", mbid = "38881f0f-424f-419b-b8fb-0f8e9e0c3012" },
+  { n = 2, title = "Moon Rays", mbid = "acdaf665-b7a4-4a66-b869-8f59dddf97a4" },
+  { n = 3, title = "Tokyo Blues", mbid = "26aa31eb-5af8-4c2d-88a7-caae28382310" },
+  { n = 4, title = "Greatest Love of All", mbid = "940da881-5b42-4902-8e20-8242b1f3fa40" },
+  { n = 5, title = "The Creator Has a Master Plan", mbid = "5652107b-27df-406b-92bf-fcfc3e13d537" },
+  { n = 6, title = "Welcome", mbid = "abe2e99c-21c6-4357-b272-643927e4c334" },
+  { n = 7, title = "Tina", mbid = "229d4d6a-f90b-41fb-9783-904300f49864" },
+  { n = 8, title = "It’s Easy to Remember", mbid = "6f0e7380-6078-4af8-910a-084089cf95d5" },
+]
+
+[[release]]
+mbid = "87e0039f-23a8-4a1d-943b-3b0306589a23"
+title = "Sun Ra with Pharoah Sanders and Black Harold"
+type = "album"
+date = "2018-11-15"
+spotify = "6TYhLaa3te4zNjzY6WLRd5"
+tracks = [
+  { n = 1, title = "Cosmic Interpretation", mbid = "5f3252d5-ee56-4488-8855-0ac5a07e06c6" },
+  { n = 2, title = "The Other World", mbid = "f42b19ad-4054-44f1-97ae-cc9cf1637c31" },
+  { n = 3, title = "The Second Stop is Jupiter", mbid = "2312808c-9e1e-44b7-a88c-08e463066e7f" },
+  { n = 4, title = "The Now Tomorrow", mbid = "e063ca00-19d0-4360-a2b8-65195f1c4d4d" },
+  { n = 5, title = "Discipline 9", mbid = "c034fce7-71cd-4c7f-b0b7-04fd5b141eb9" },
+  { n = 6, title = "Gods on a Safari", mbid = "db1b5437-d2a3-4e6e-8a9f-5a2ac9890ab1" },
+  { n = 7, title = "The Shadow World", mbid = "5e6aef51-4e47-47b1-a812-4624c1706e95" },
+  { n = 8, title = "Rocket Number 9", mbid = "35ca401e-0e3c-4ef1-8e7d-e5bb3245efc9" },
+  { n = 9, title = "The Voice of Pan", mbid = "979d23b3-3514-4e4a-92c7-a7182d0f5c78" },
+  { n = 10, title = "Dawn over Israel", mbid = "3f00e14a-4cfd-47ff-b6a2-74efe7461317" },
+  { n = 11, title = "Space Mates", mbid = "9ba4052e-0bf7-466d-8c92-b2fc12affbc7" },
+]
+
+[[release]]
+mbid = "970f689d-1778-4953-b3ed-48d057625724"
+title = "Promises"
+type = "album"
+date = "2020-11-24"
+spotify = "3ShtO5VCYa3ctlR5uzLWBa"
+tracks = [
+  { n = 1, title = "Movements 1–5", mbid = "efcda6da-a3e5-45d3-8238-4071320b4cba" },
+  { n = 2, title = "Movements 6–9", mbid = "440ab669-a760-47ba-9da6-0fcd705b2a16" },
+]
+
+[[release]]
+mbid = "e6079a53-028a-4bce-8057-edbd50bbfec0"
+title = "Bill Laswell Mix-Translations"
+type = "ep"
+date = "2022-11-10"
+tracks = [
+  { n = 1, title = "Save Our Children", mbid = "2e82ad78-54d0-4be1-a83e-576fdb7898ff" },
+  { n = 2, title = "Jewels Of Love", mbid = "96c7aa6e-7fb8-42e0-a060-950274949cf9" },
+  { n = 3, title = "Midnight In Berkeley Square", mbid = "9a489a13-e8b2-4441-91cb-b3e47313f149" },
+]
+
+[[release]]
+mbid = "61608b68-4db6-461c-8386-157d1ee64022"
+title = "Central Park West"
+type = "single"
+date = "2023-01-27"
+spotify = "3MBfvEiTHUOgiIF1O2m0N9"
+tracks = [
+  { n = 1, title = "Central Park West", mbid = "3e1021b3-dc6e-416b-8c23-a346e364d659" },
+]
+
+[[release]]
+mbid = "eaf98e6a-ae2c-46d8-9c44-1207fb131a74"
+title = "Love Will Find a Way"
+type = "ep"
+date = "2023-09-06"
+spotify = "3Ey1JpKnGFLFAwcEUbNhMB"
+tracks = [
+  { n = 1, title = "Love Will Find a Way", mbid = "4ea716b8-f12d-46ee-91bf-3c0e78f5a3ee" },
+]
+
+[[release]]
+mbid = "4cb26dc4-a2e1-48be-a185-14adacb33345"
+title = "Prince of Peace"
+type = "single"
+spotify = "1qkAv5wKp1MTZ76fCM1KuS"
+tracks = [
+  { n = 1, title = "Prince of Peace", mbid = "c86386d5-9215-488f-b70b-465b37340fc0" },
+]

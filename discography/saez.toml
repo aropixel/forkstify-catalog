@@ -1,0 +1,540 @@
+format = 1
+
+[[release]]
+mbid = "49e4b933-b51b-3337-80b2-4b8ab721ef32"
+title = "Jours étranges"
+type = "album"
+date = "1999-10-25"
+tracks = [
+  { n = 1, title = "Jeune et con", mbid = "9c806686-c503-4cb3-bbea-0657ad271e35" },
+  { n = 2, title = "Sauver cette étoile", mbid = "57b7b64f-41d6-461d-9a48-9b5f64e6ed74" },
+  { n = 3, title = "Jours étranges", mbid = "f2327065-df9e-4a78-801a-6d306d163246" },
+  { n = 4, title = "J’veux m’en aller", mbid = "83d9e43e-c34c-4b45-8e72-fef2cff9b1c4" },
+  { n = 5, title = "Hallelujah", mbid = "ca333c1f-f43f-42fa-9db3-9f2b98383d4e" },
+  { n = 6, title = "Crépuscule", mbid = "e98598a5-c05d-4e62-a54e-8501c9761b60" },
+  { n = 7, title = "Soleil 2000", mbid = "eae29e6d-9868-45a6-97d0-c5416c21c27e" },
+  { n = 8, title = "Amandine II", mbid = "bd885598-c107-4e29-8d87-7738b1e9139d" },
+  { n = 9, title = "Rock’n’Roll Star", mbid = "f858a6f9-3e26-4011-a884-31468a986aef" },
+  { n = 10, title = "My Funny Valentine", mbid = "db7b7701-d219-430e-9857-2c1ed9d22ac1" },
+  { n = 11, title = "Montée là‐haut", mbid = "de73b3cf-d1b3-458e-8cb4-1a7b8adb516b" },
+  { n = 12, title = "Petit Prince", mbid = "356f4d36-31c8-48c7-aaae-27b007df572e" },
+]
+
+[[release]]
+mbid = "20a39477-05fa-3acb-8e56-ec1491eb12d9"
+title = "Jeune et con"
+type = "single"
+date = "2000-04-03"
+tracks = [
+  { n = 1, title = "Jeune et con (version edit)", mbid = "4a74d06d-d0e5-4998-b109-d68002b9ea9f" },
+  { n = 2, title = "Amandine II", mbid = "bd885598-c107-4e29-8d87-7738b1e9139d" },
+  { n = 3, title = "Jours étranges (mix Ron St Germain)", mbid = "80218f30-3fc5-41ce-8871-fd0bdfa6ee00" },
+  { n = 4, title = "Jeune et con (version acoustique)", mbid = "7675a75c-84fe-4ce4-b2bc-fada16e1b9a5" },
+]
+
+[[release]]
+mbid = "39b196ff-ee5f-3932-adb5-df5f93cddb20"
+title = "Sauver cette étoile"
+type = "single"
+date = "2000-10-24"
+tracks = [
+  { n = 1, title = "Sauver cette étoile (radio edit)", mbid = "a1ca95e3-6ea0-4132-92c6-508c15e13077" },
+  { n = 2, title = "Amandine II (live)", mbid = "d595b46b-e17c-49d5-9ae1-930a540e184b" },
+  { n = 3, title = "Sauver cette étoile (live)", mbid = "1b94104a-8278-4580-a71f-a5d74f802a86" },
+  { n = 4, title = "Ébauche n°2 (Baudelaire)", mbid = "44939fc4-1295-4b42-b261-46729d0661e7" },
+]
+
+[[release]]
+mbid = "9fc2cd19-ecf0-37c6-ba3d-096998e200a8"
+title = "Katagena"
+type = "ep"
+date = "2001-08-17"
+tracks = [
+  { n = 1, title = "Connection", mbid = "55759363-d9c2-4e44-997a-848740f16a4d" },
+  { n = 2, title = "Introduction", mbid = "ca7ec014-05a3-4f1d-91ed-76478dd5d876" },
+  { n = 3, title = "Neige à Varsovie", mbid = "582fcde5-a9de-4cfa-912a-a99f83a43ec0" },
+  { n = 4, title = "L’Envol", mbid = "80e82da1-907d-4e84-a7d7-c57db8fafcd6" },
+  { n = 5, title = "La Liberté", mbid = "56256d58-921b-4f06-afd7-57e084e86dd5" },
+  { n = 6, title = "La Chute", mbid = "1fa49103-804d-484e-8690-b1f7d608c51c" },
+]
+
+[[release]]
+mbid = "03ddb34e-3ec3-3dee-a0cd-3c89f97430dc"
+title = "God Blesse"
+type = "album"
+date = "2002-03-26"
+tracks = [
+  { disc = 1, n = 1, title = "J’veux du nucléaire", mbid = "c324a77f-148d-4d61-a267-cd99742f9ca0" },
+  { disc = 1, n = 2, title = "Solution", mbid = "4ea57577-3905-464f-8403-5e822eef217f" },
+  { disc = 1, n = 3, title = "So Gorgeous", mbid = "2f81e6aa-45b3-4a14-87f3-2ab3daa4c85e" },
+  { disc = 1, n = 4, title = "No Place for Us", mbid = "afa86377-0035-4256-9ed3-38912f330de5" },
+  { disc = 1, n = 5, title = "Light the Way (interlune)", mbid = "e2bd2679-12c0-417e-82f2-cda2a41ae011" },
+  { disc = 1, n = 6, title = "Isn’t It Love II", mbid = "a1837755-331a-4a20-82c7-f2b87d441ac9" },
+  { disc = 1, n = 7, title = "Sexe", mbid = "c3bf8c03-c227-4908-be11-6731fdeca591" },
+  { disc = 1, n = 8, title = "W T C", mbid = "ae46421f-ec8b-470b-a2e9-043a3388ce7f" },
+  { disc = 1, n = 9, title = "J’veux qu’on baise sur ma tombe", mbid = "f0877dd3-f610-40e9-a905-e96624c667dc" },
+  { disc = 1, n = 10, title = "Route 666", mbid = "2d4ae117-9872-45f6-ab73-74862eda612e" },
+  { disc = 1, n = 11, title = "Ice Cream Trip on an Acid Van", mbid = "68de9053-29d4-44b7-b610-bbbf2c003a21" },
+  { disc = 1, n = 12, title = "Thème II, Partie 1", mbid = "d0d28d47-16d3-44be-80ba-210efeaaadeb" },
+  { disc = 1, n = 13, title = "Be My Princess", mbid = "3e38f3d5-6c7a-4c82-94d6-08cfb011af9f" },
+  { disc = 1, n = 14, title = "Perfect World", mbid = "f11804d9-c235-4025-b15c-f80f10af3149" },
+  { disc = 1, n = 15, title = "Thème II, Partie 2", mbid = "5b398561-72ba-4fb0-bea2-8c2c7461ba93" },
+  { disc = 1, n = 16, title = "Light the Way", mbid = "3809914e-c149-430a-bf8f-40560e167351" },
+  { disc = 2, n = 1, title = "Thème I (intro)", mbid = "f632053a-ecbd-453b-a885-3c130ef9e8d8" },
+  { disc = 2, n = 2, title = "Thème I", mbid = "0008d453-0443-42cb-9767-f7f81cc43b5d" },
+  { disc = 2, n = 3, title = "Isn’t It Love I", mbid = "6ab07a3e-6682-40d5-9f8a-4b6b11f0f1e1" },
+  { disc = 2, n = 4, title = "Les Condamnés", mbid = "8194abb0-6834-443d-8163-3a8258a7ed30" },
+  { disc = 2, n = 5, title = "À ton nom", mbid = "4bb786f0-a310-4050-bb67-3bde2b8e73c1" },
+  { disc = 2, n = 6, title = "Saint‐Petersbourg", mbid = "29f6c246-99f1-4d85-99f6-5c83180ca639" },
+  { disc = 2, n = 7, title = "Massoud", mbid = "bceed88d-7a79-4907-aac8-1df31c1deef5" },
+  { disc = 2, n = 8, title = "Les Hommes", mbid = "2956ac25-05df-4ac0-b8a2-bb35eb64e3c6" },
+  { disc = 2, n = 9, title = "Usé", mbid = "e691e896-a167-4162-b237-79b88afc32ec" },
+  { disc = 2, n = 10, title = "Voici la mort (intro)", mbid = "a86c00fc-54e0-49e0-bcff-828c65293dc7" },
+  { disc = 2, n = 11, title = "Voici la mort", mbid = "73426ac2-7cd6-40d3-8a55-a51c3d022533" },
+  { disc = 2, n = 12, title = "Silence", mbid = "be7d2b83-5b07-40fa-b0bf-c61771db5ed8" },
+  { disc = 2, n = 13, title = "Menacés mais libres", mbid = "fbacb55c-63b3-499f-9fe3-474649eb21fd" },
+]
+
+[[release]]
+mbid = "33224929-34c1-4173-a5b8-7a26e6ccc031"
+title = "Fils de France"
+type = "single"
+date = "2002-04-22"
+tracks = [
+  { n = 1, title = "Fils de France", mbid = "43311f85-75b3-445a-9621-034c1fcd20e2" },
+]
+
+[[release]]
+mbid = "21105162-ec50-3736-959d-b5834d631606"
+title = "Sexe / Solution"
+type = "single"
+date = "2002-05-28"
+tracks = [
+  { n = 1, title = "Sexe", mbid = "af8460be-69d4-49e6-a155-3301971a0d1f" },
+  { n = 2, title = "Solution", mbid = "8d0bf899-e5fb-4c37-9d06-4b097ae4c74d" },
+  { n = 3, title = "Light the Way", mbid = "71621da2-9a55-43ad-bc94-ec28c1d2f7ca" },
+]
+
+[[release]]
+mbid = "15151a6f-3959-3ca4-81a8-152d8783ac2b"
+title = "Debbie"
+type = "album"
+date = "2004-08-31"
+tracks = [
+  { n = 1, title = "Debbie", mbid = "f6dffa0f-b024-456b-88c3-d5f1c21a9638" },
+  { n = 2, title = "En travers les néons", mbid = "b8edfdd4-331a-4309-ad6d-80cfd447bf64" },
+  { n = 3, title = "Céleste", mbid = "eeed6a8b-44e4-4e18-82ed-8b8143c0863b" },
+  { n = 4, title = "Marie ou Marilyn", mbid = "c591f582-45dc-4268-8b95-73a072b42e31" },
+  { n = 5, title = "J’hallucine", mbid = "3192308c-6324-4ccc-a971-cec8212af53e" },
+  { n = 6, title = "Autour de moi les fous", mbid = "603d1076-fb4a-4379-ac16-8a7390f17800" },
+  { n = 7, title = "Dans le bleu de l’absinthe", mbid = "f568575c-1f26-4769-8deb-355b0537d91d" },
+  { n = 8, title = "Comme une ombre", mbid = "48f1de52-5c2c-4a18-b5d6-bfe578d67d94" },
+  { n = 9, title = "Marta", mbid = "14c391ac-55b8-4cb9-87e0-778b84fb4bac" },
+  { n = 10, title = "Clandestins", mbid = "982c38be-6b6e-4ebe-bf8a-48e8e139d5d6" },
+  { n = 11, title = "Tu y crois / Sakura sakura", mbid = "986bd9af-3272-4a51-a69f-579e22ea455d" },
+]
+
+[[release]]
+mbid = "7bc7afdd-e901-4da9-8901-21867129e236"
+title = "Jeunesse lève‐toi"
+type = "single"
+date = "2007-12-08"
+tracks = [
+  { n = 1, title = "Jeunesse lève‐toi (version non‐masterisée)", mbid = "a1a2c7aa-cce7-4d5f-9045-be3d228ca6e9" },
+]
+
+[[release]]
+mbid = "bdf37b99-0743-389b-bedd-4837cfc668df"
+title = "Varsovie / L’Alhambra / Paris"
+type = "album"
+date = "2008-04-21"
+spotify = "43Noaz2o2re0gEJf1Ib0Ia"
+tracks = [
+  { disc = 1, n = 1, title = "Varsovie", mbid = "c6bb6b59-4890-44e5-b2ff-6739ffd173e5" },
+  { disc = 1, n = 2, title = "Ceux qui sont en laisse", mbid = "2612ad8b-d9d8-4a79-b3c0-0b6ac93ae765" },
+  { disc = 1, n = 3, title = "Je suis le Christ", mbid = "57f195c1-36fd-4ee9-b8a2-c3aefc80e709" },
+  { disc = 1, n = 4, title = "Que tout est noir", mbid = "0f65e89b-7f0d-44b2-8674-9837102b065c" },
+  { disc = 1, n = 5, title = "Dis‐moi qui sont ces gens", mbid = "32031bdf-3b0c-42b8-8ff4-dd53bf8f3a7a" },
+  { disc = 1, n = 6, title = "Goraszewska", mbid = "9449c5f8-2f85-4afb-92eb-412b19c79a1d" },
+  { disc = 1, n = 7, title = "Je suis perdu", mbid = "a6099494-c5a1-4057-981f-4112b1383318" },
+  { disc = 1, n = 8, title = "Anéanti", mbid = "a7235bf6-21a2-46e2-939c-9620e4fcff5a" },
+  { disc = 1, n = 9, title = "On meurt de toi", mbid = "264cdc91-917f-4e86-afc3-295095090608" },
+  { disc = 2, n = 1, title = "Chanson pour mon enterrement", mbid = "c9384f72-e629-4b7e-af97-ab5e1a61f9d2" },
+  { disc = 2, n = 2, title = "Au‐delà du brouillard", mbid = "d50f08ea-36d0-4ac1-a9dd-a937ea016fed" },
+  { disc = 2, n = 3, title = "Au‐delà du brouillard (thème)", mbid = "3b800464-6eda-4acb-95f2-a8b15642264d" },
+  { disc = 2, n = 4, title = "Je cherche encore", mbid = "432f98e6-9023-4cde-9cff-c54e3a64089f" },
+  { disc = 2, n = 5, title = "Les Bars du port", mbid = "f07e8a2d-e1f1-4ec5-8719-5c185f03b8bd" },
+  { disc = 2, n = 6, title = "À l’Alhambra", mbid = "0dcabdbd-af42-4fd8-8235-447321fb9ff1" },
+  { disc = 2, n = 7, title = "Quand on perd son amour", mbid = "f7787c6f-2452-4bc5-b2b3-8f1ab6dd4b8d" },
+  { disc = 2, n = 8, title = "L’Abattoir", mbid = "e76294c7-a69b-4c98-9db1-c995c1e8518f" },
+  { disc = 2, n = 9, title = "On s’endort sur des braises", mbid = "1ce8cc77-28c0-40d3-a34e-af4da10f0820" },
+  { disc = 2, n = 10, title = "Tango", mbid = "cefe04bb-32f5-4ec0-bfe5-fdd084547380" },
+  { disc = 3, n = 1, title = "Jeunesse lève‐toi", mbid = "22409861-dabc-4c32-8fe0-42a0bb2ef0cf" },
+  { disc = 3, n = 2, title = "S’en aller", mbid = "ecbc0a57-d930-428a-b5b4-732eb598b7c8" },
+  { disc = 3, n = 3, title = "On a pas la thune", mbid = "87b6698a-1669-4c9a-8b60-b04d7c16187f" },
+  { disc = 3, n = 4, title = "Alice", mbid = "1d698987-3635-4523-9a20-6fd266fc3287" },
+  { disc = 3, n = 5, title = "Le Cavalier sans tête", mbid = "56ad546a-33b9-45d7-9daa-4e8291a6740a" },
+  { disc = 3, n = 6, title = "Putains vous m’aurez plus", mbid = "8880a3f6-0a3e-42a7-ac60-291d6fa57248" },
+  { disc = 3, n = 7, title = "Des marées d’écume", mbid = "b038478e-1127-4944-aba4-e7415a53e447" },
+  { disc = 3, n = 8, title = "Intro", mbid = "9f50a21f-a7ef-422e-b4fb-e7810dd9e68a" },
+  { disc = 3, n = 9, title = "Toi tu dis que t’es bien sans moi", mbid = "ffd3ef13-a3f6-4a99-8174-e4234b7c32cd" },
+  { disc = 3, n = 10, title = "Kasia", mbid = "cfe831be-9bfa-43a3-807e-6d1d785fcf07" },
+]
+
+[[release]]
+mbid = "aeda7bcf-579d-4e2a-90a5-96f612d15fb9"
+title = "Police"
+type = "single"
+date = "2009-11-13"
+tracks = [
+  { n = 1, title = "Police", mbid = "f5e3600e-7d56-4bad-ab9d-56cbbcc5369c" },
+]
+
+[[release]]
+mbid = "49a3a778-e2cb-4aa5-8d89-dffdf38d3e0a"
+title = "J’accuse"
+type = "album"
+date = "2010-03-29"
+tracks = [
+  { n = 1, title = "Les Anarchitectures", mbid = "9dce2e5a-9d16-42a5-8a4b-7fb161b5cb3b" },
+  { n = 2, title = "Pilule", mbid = "4bc78cc6-7195-4380-9e80-3d589c4badd1" },
+  { n = 3, title = "Cigarette", mbid = "632bc2f3-22c7-4a9b-99e0-71c7df861d84" },
+  { n = 4, title = "Des p’tits sous", mbid = "977699a9-de0b-4d66-8873-67dc2941758a" },
+  { n = 5, title = "Sonnez tocsin dans les campagnes", mbid = "57c414c4-1f1e-43fe-b3e9-a16189844fde" },
+  { n = 6, title = "J’accuse", mbid = "5a309d08-0dc3-4bc5-ad89-bc5d74f6dead" },
+  { n = 7, title = "Lula", mbid = "6ae950c9-d8fb-4e8b-bc4d-69af2de60013" },
+  { n = 8, title = "Regarder les filles pleurer", mbid = "e9732c8d-cc9d-4781-bf8b-ffda78ad2fda" },
+  { n = 9, title = "Regarder les filles pleurer (thème)", mbid = "72491550-4f42-429d-9fb6-7428c1e84793" },
+  { n = 10, title = "Les Cours des lycées", mbid = "e0458263-89ea-4241-a4c1-051e4e10be9f" },
+  { n = 11, title = "Les Printemps", mbid = "16d57384-ab4c-42d7-945e-eab701045e80" },
+  { n = 12, title = "Marguerite", mbid = "ba3efdc5-056a-48e6-bbcb-2bdfdf443185" },
+  { n = 13, title = "On a tous une Lula", mbid = "f3f0c7ec-e4c3-4732-95e4-9c44bee8514f" },
+  { n = 14, title = "Tricycle jaune", mbid = "1fa3ac43-6738-4dd6-810d-88081350aec2" },
+]
+
+[[release]]
+mbid = "231e5c2d-d276-455d-bba4-20a525c4a533"
+title = "Ma petite couturière"
+type = "single"
+date = "2010-04-21"
+tracks = [
+  { n = 1, title = "Ma petite couturière", mbid = "621c38a5-c731-4556-a153-0aba5651a47d" },
+]
+
+[[release]]
+mbid = "1683966c-2080-470e-8b5e-2f9f170cbf00"
+title = "Messina"
+type = "album"
+date = "2012-09-17"
+tracks = [
+  { disc = 1, n = 1, title = "Fin des mondes", mbid = "50899f88-e8eb-49b0-8c3b-16ca7fba8507" },
+  { disc = 1, n = 2, title = "Les Échoués", mbid = "1437d7de-d7d4-44d1-a34d-608010d760e1" },
+  { disc = 1, n = 3, title = "Betty", mbid = "42085b64-c78b-47b3-b296-ae07b5d6e192" },
+  { disc = 1, n = 4, title = "Marie", mbid = "372489bb-bf55-4493-9315-0c50002edffd" },
+  { disc = 1, n = 5, title = "Faut s’oublier", mbid = "75dd3802-81ab-4462-b092-e052423f0653" },
+  { disc = 1, n = 6, title = "Les Fils d’Artaud", mbid = "8eec2e2b-e698-4d5d-8a70-6b7b30bc9068" },
+  { disc = 1, n = 7, title = "Le Gaz", mbid = "1296957a-8fa3-41e5-be73-ebd9505318c3" },
+  { disc = 1, n = 8, title = "Into the Wild", mbid = "6fc834e5-d09b-4cb4-a59e-1522ccb6cda1" },
+  { disc = 1, n = 9, title = "À nos amours", mbid = "00da2d3e-e6a9-4b2a-a14c-1cf708dc8000" },
+  { disc = 2, n = 1, title = "Marianne", mbid = "f4dd4ca9-ae59-431c-b36d-cc8c9a31c4fd" },
+  { disc = 2, n = 2, title = "Sur le quai", mbid = "350fa680-756d-4f99-8381-c2d6421af658" },
+  { disc = 2, n = 3, title = "Légionnaire", mbid = "0d6e0e6a-2f57-45f3-a85a-f3987bbe5341" },
+  { disc = 2, n = 4, title = "Webcams de nos amours", mbid = "01d7a327-96c8-4f6c-baff-2e2f6f91cb4c" },
+  { disc = 2, n = 5, title = "Ma petite couturière", mbid = "621c38a5-c731-4556-a153-0aba5651a47d" },
+  { disc = 2, n = 6, title = "Je suis un étranger", mbid = "f4057e69-b7a2-4f17-958f-ab44e9d6e39b" },
+  { disc = 2, n = 7, title = "Planche à roulettes", mbid = "6c18d187-2376-4854-9e08-a74e63abca38" },
+  { disc = 2, n = 8, title = "Rois demain", mbid = "0ecde647-1732-488e-a9cb-3aed705d290d" },
+  { disc = 3, n = 1, title = "Thème Quais de Seine", mbid = "8b7b432d-dea9-4c30-b4a8-d840a045a455" },
+  { disc = 3, n = 2, title = "Aux encres des amours", mbid = "bb8b19a0-3391-461a-99cb-e7e2a7730061" },
+  { disc = 3, n = 3, title = "Messine", mbid = "e0dce2e9-3dac-42a1-9faa-2e8bd9b0bf93" },
+  { disc = 3, n = 4, title = "Les Magnifiques", mbid = "86ae7a65-ecbe-4d0e-a823-3e5c54f6254c" },
+  { disc = 3, n = 5, title = "Les Meurtrières", mbid = "2aa56c0c-711b-44b1-a443-b8ad151def35" },
+  { disc = 3, n = 6, title = "Bouteille à la mer", mbid = "1a290fb0-2f5b-4512-b5e0-8f466d012708" },
+  { disc = 3, n = 7, title = "Ami de Liège", mbid = "23e6c892-3fbf-4a98-950d-d4de82c3e49c" },
+  { disc = 3, n = 8, title = "Le Bal des lycées", mbid = "6d2a0965-c2f3-45ed-9edc-8761ed7e3d86" },
+  { disc = 3, n = 9, title = "Thème Aux encres des amours", mbid = "206676fd-90f5-4a48-a83b-00810052828c" },
+  { disc = 3, n = 10, title = "Châtillon‐sur‐Seine", mbid = "be34e579-5e7d-454e-8a63-9841c839461b" },
+]
+
+[[release]]
+mbid = "1f357a10-cb5e-4fba-96c4-66d4a0388910"
+title = "Miami"
+type = "album"
+date = "2013-03-18"
+tracks = [
+  { n = 1, title = "Pour y voir", mbid = "b39dc6d5-86f1-415a-adb7-b590b3fbf4e7" },
+  { n = 2, title = "Les Infidèles", mbid = "9ebf599a-8abb-43ca-af7c-d74b4fdc512b" },
+  { n = 3, title = "Rochechouart", mbid = "f1e1d6d0-6480-4075-987a-c6f90f13aec3" },
+  { n = 4, title = "Miami", mbid = "3fff0be8-0b8f-445e-9df6-b2db259d183b" },
+  { n = 5, title = "Le Roi", mbid = "e9270b72-d484-4a11-94c9-be5ccc7462af" },
+  { n = 6, title = "Des drogues", mbid = "91e5a2bf-dd48-4d10-bfde-d18dbe7ff0cf" },
+  { n = 7, title = "Cadillac noire", mbid = "da404e00-74ab-4430-bd35-2f2061051ff4" },
+  { n = 8, title = "Rottweiler", mbid = "ea83bb01-0239-464e-850d-fd3891cf6567" },
+  { n = 9, title = "No More", mbid = "b7e20a8d-9d49-4a13-87b1-9854e7900bdc" },
+  { n = 10, title = "Que sont‐elles devenues ?", mbid = "7307ed79-99b0-4ac4-8dfd-85c0a8334a98" },
+]
+
+[[release]]
+mbid = "0d63380c-0329-463a-a3d1-4652c673e6cb"
+title = "Le Manifeste – L’Oiseau Liberté"
+type = "album"
+date = "2016-12-09"
+tracks = [
+  { disc = 1, n = 1, title = "Mon pays je t’écris", mbid = "3cce45fe-70e7-415d-9730-973f8c53c528" },
+  { disc = 1, n = 2, title = "L’Humaniste", mbid = "2c90d242-d3c7-41b3-ae97-c358dbbe80f6" },
+  { disc = 1, n = 3, title = "L’Oiseau Liberté", mbid = "010e1540-6a7b-46a5-a982-29a7ca0d688a" },
+  { disc = 1, n = 4, title = "Les Enfants Lune", mbid = "c8cbe59f-72f5-4a98-bd7f-d10d1afd9337" },
+  { disc = 1, n = 5, title = "Tous les gamins du monde", mbid = "cdb0f57b-392b-404e-8617-cb9bc466b4b6" },
+  { disc = 1, n = 6, title = "Les Enfants Paradis", mbid = "2fa825c1-f88c-4eba-ac23-ac3eca4ab3a3" },
+  { disc = 1, n = 7, title = "Le Dernier Disque", mbid = "67a00044-8891-4004-ae71-cae466be2dd4" },
+  { disc = 2, n = 1, title = "C’est la guerre", mbid = "ac3d3e14-d3ae-415e-9339-afa04a239574" },
+  { disc = 2, n = 2, title = "Mon terroriste", mbid = "ae204d7e-9fbc-4025-a7db-aa024cb1db06" },
+  { disc = 2, n = 3, title = "Je suis", mbid = "a8123e25-af3a-423d-b7d2-754316718b12" },
+]
+
+[[release]]
+mbid = "0e80b721-0949-4d21-9211-c70f93989a04"
+title = "Le Manifeste – Lulu"
+type = "album"
+date = "2017-03-10"
+spotify = "4eJ81qyuA43az0K8x0c1oL"
+tracks = [
+  { disc = 1, n = 1, title = "Guantánamo", mbid = "1e5b2672-7d09-43d9-ac5c-f3eebc438fc9" },
+  { disc = 1, n = 2, title = "Mon Européenne", mbid = "7b2ae530-d0dd-412a-93d3-e7cf2435842b" },
+  { disc = 1, n = 3, title = "Peuple manifestant", mbid = "9cc47c10-fc65-4b0f-a83a-fa0924bc7ef1" },
+  { disc = 1, n = 4, title = "Bonnie", mbid = "cc27f9f6-0ff7-4fb8-8d32-a914e2aa8f2e" },
+  { disc = 1, n = 5, title = "Rue d’la soif", mbid = "d559c42c-fd25-41db-a79a-18c980e28ad2" },
+  { disc = 1, n = 6, title = "Ma putain du show‐biz", mbid = "6dbbdc4c-3628-4a94-bd87-14a2e97215e1" },
+  { disc = 1, n = 7, title = "Je suis", mbid = "a8123e25-af3a-423d-b7d2-754316718b12" },
+  { disc = 1, n = 8, title = "Mon terroriste", mbid = "ae204d7e-9fbc-4025-a7db-aa024cb1db06" },
+  { disc = 1, n = 9, title = "Ma gueule de terroriste", mbid = "df7a4784-3683-49a9-9d85-8e9bed4bd28a" },
+  { disc = 1, n = 10, title = "Pierrot", mbid = "b92b6e34-7ff7-41b7-a4f4-9e875718761a" },
+  { disc = 2, n = 1, title = "L’Humaniste", mbid = "2c90d242-d3c7-41b3-ae97-c358dbbe80f6" },
+  { disc = 2, n = 2, title = "Au cimetière des amours", mbid = "0e7dd2ab-64ac-49d6-8248-29180fea49d8" },
+  { disc = 2, n = 3, title = "P’tit bout d’paradis", mbid = "6362cf6c-26ac-4a1b-83e7-a6c3afed192a" },
+  { disc = 2, n = 4, title = "Les Amours mortes", mbid = "4f759fd9-d186-4c66-90e6-25ecf40759c2" },
+  { disc = 2, n = 5, title = "Thème Paris", mbid = "181d0468-d5e5-4765-830d-35f28fcdf54c" },
+  { disc = 2, n = 6, title = "En sangre", mbid = "3406961d-17c0-409d-b8a6-9066d0c81c4b" },
+  { disc = 2, n = 7, title = "Lulu", mbid = "46feeba2-c9e5-45da-90f9-0a06d43fe997" },
+  { disc = 2, n = 8, title = "Putain ma vie", mbid = "cca95244-dda8-42c1-801d-d18e063d2e0c" },
+  { disc = 2, n = 9, title = "Ma gueule", mbid = "441f442e-a1c9-42b9-a4ed-af51964392da" },
+  { disc = 2, n = 10, title = "Pleure pas bébé", mbid = "f7bf571f-500f-4ce9-863a-d9169fcc4bac" },
+  { disc = 3, n = 1, title = "Tristesse", mbid = "94fc2803-e56f-4960-bb13-14987266c9c8" },
+  { disc = 3, n = 2, title = "La Neige", mbid = "08743c10-dcc4-4788-943e-b008e524fb63" },
+  { disc = 3, n = 3, title = "Thème Mélancolie", mbid = "30ac5e59-eb3b-406f-9573-a80b903bbe6d" },
+  { disc = 3, n = 4, title = "Thème de l’adieu", mbid = "3ea82a38-4ae1-49e2-940f-7582514c0409" },
+  { disc = 3, n = 5, title = "Matins de pluie", mbid = "4c95ec36-8558-492a-bcb6-ddae9c332ca7" },
+  { disc = 3, n = 6, title = "Notre‐Dame Mélancolie", mbid = "6fe4996a-830b-4a9c-96a3-7ceeecdb7a50" },
+  { disc = 3, n = 7, title = "Matins de neige", mbid = "f67b7592-d4c8-4062-a9e0-92c97a659841" },
+  { disc = 3, n = 8, title = "En bords de Seine", mbid = "a87a91ca-2fe4-4847-9fd5-e204ca102b6f" },
+  { disc = 3, n = 9, title = "Si", mbid = "799b44bf-43b1-44e7-bf3d-90cea1c85319" },
+]
+
+[[release]]
+mbid = "7f314d92-58b9-401c-8de8-7a5f12e74861"
+title = "Le Manifeste, Vol. 1 – Mon Européenne"
+type = "album"
+date = "2017-03-20"
+spotify = "4eJ81qyuA43az0K8x0c1oL"
+tracks = [
+  { n = 1, title = "Guantánamo", mbid = "1e5b2672-7d09-43d9-ac5c-f3eebc438fc9" },
+  { n = 2, title = "Mon Européenne", mbid = "7b2ae530-d0dd-412a-93d3-e7cf2435842b" },
+  { n = 3, title = "Peuple manifestant", mbid = "9cc47c10-fc65-4b0f-a83a-fa0924bc7ef1" },
+  { n = 4, title = "Bonnie", mbid = "cc27f9f6-0ff7-4fb8-8d32-a914e2aa8f2e" },
+  { n = 5, title = "Rue d’la soif", mbid = "d559c42c-fd25-41db-a79a-18c980e28ad2" },
+  { n = 6, title = "Ma putain du show‐biz", mbid = "6dbbdc4c-3628-4a94-bd87-14a2e97215e1" },
+  { n = 7, title = "Je suis", mbid = "a8123e25-af3a-423d-b7d2-754316718b12" },
+  { n = 8, title = "Mon terroriste", mbid = "ae204d7e-9fbc-4025-a7db-aa024cb1db06" },
+  { n = 9, title = "Ma gueule de terroriste", mbid = "df7a4784-3683-49a9-9d85-8e9bed4bd28a" },
+  { n = 10, title = "Pierrot", mbid = "b92b6e34-7ff7-41b7-a4f4-9e875718761a" },
+]
+
+[[release]]
+mbid = "9dcb04a7-8a24-461f-ac27-b80583a4660e"
+title = "Le Manifeste, Vol. 2 – Lulu"
+type = "album"
+date = "2017-03-20"
+tracks = [
+  { n = 1, title = "L’Humaniste", mbid = "2c90d242-d3c7-41b3-ae97-c358dbbe80f6" },
+  { n = 2, title = "Au cimetière des amours", mbid = "0e7dd2ab-64ac-49d6-8248-29180fea49d8" },
+  { n = 3, title = "P’tit bout d’paradis", mbid = "6362cf6c-26ac-4a1b-83e7-a6c3afed192a" },
+  { n = 4, title = "Les Amours mortes", mbid = "4f759fd9-d186-4c66-90e6-25ecf40759c2" },
+  { n = 5, title = "Thème Paris", mbid = "181d0468-d5e5-4765-830d-35f28fcdf54c" },
+  { n = 6, title = "En sangre", mbid = "3406961d-17c0-409d-b8a6-9066d0c81c4b" },
+  { n = 7, title = "Lulu", mbid = "46feeba2-c9e5-45da-90f9-0a06d43fe997" },
+  { n = 8, title = "Putain ma vie", mbid = "cca95244-dda8-42c1-801d-d18e063d2e0c" },
+  { n = 9, title = "Ma gueule", mbid = "441f442e-a1c9-42b9-a4ed-af51964392da" },
+  { n = 10, title = "Pleure pas bébé", mbid = "f7bf571f-500f-4ce9-863a-d9169fcc4bac" },
+]
+
+[[release]]
+mbid = "d8d423dc-95f0-429c-90d1-4e79e990d9f2"
+title = "Le Manifeste, Vol. 3 – Les Bords de Seine"
+type = "album"
+date = "2017-03-20"
+tracks = [
+  { n = 1, title = "Tristesse", mbid = "94fc2803-e56f-4960-bb13-14987266c9c8" },
+  { n = 2, title = "La Neige", mbid = "08743c10-dcc4-4788-943e-b008e524fb63" },
+  { n = 3, title = "Thème mélancolie", mbid = "30ac5e59-eb3b-406f-9573-a80b903bbe6d" },
+  { n = 4, title = "Thème de l’adieu", mbid = "3ea82a38-4ae1-49e2-940f-7582514c0409" },
+  { n = 5, title = "Matins de pluie", mbid = "4c95ec36-8558-492a-bcb6-ddae9c332ca7" },
+  { n = 6, title = "Notre‐Dame Mélancolie", mbid = "6fe4996a-830b-4a9c-96a3-7ceeecdb7a50" },
+  { n = 7, title = "Matins de neige", mbid = "f67b7592-d4c8-4062-a9e0-92c97a659841" },
+  { n = 8, title = "En bords de Seine", mbid = "a87a91ca-2fe4-4847-9fd5-e204ca102b6f" },
+  { n = 9, title = "Si", mbid = "799b44bf-43b1-44e7-bf3d-90cea1c85319" },
+]
+
+[[release]]
+mbid = "c4d7dba6-8c37-4ec2-bf58-7713db0ddb4b"
+title = "#Humanité"
+type = "album"
+date = "2018-11-30"
+spotify = "2vT9YhQZSzJcRxmrFpm7xY"
+tracks = [
+  { n = 1, title = "Humanité", mbid = "fd35ebd3-8c16-4208-ba45-a760fe67264d" },
+  { n = 2, title = "Les Guerres des mondes", mbid = "aa79a88f-f2c4-482a-b95a-3aca592b5644" },
+  { n = 3, title = "La Mort", mbid = "f91e26b8-d12b-4eb8-b31e-ce8cf14f9c00" },
+  { n = 4, title = "J’envoie", mbid = "67e3b151-fd15-471b-985c-66b3142793d6" },
+  { n = 5, title = "P’tite pute", mbid = "d2ee32c6-bede-4ba9-b8d4-69e83f6435ae" },
+  { n = 6, title = "La Belle au bois", mbid = "255dd39f-287c-40ab-ab93-949838c044a2" },
+  { n = 7, title = "Amour criminel", mbid = "13b541f6-dc49-45ea-ac47-bb6e8027ddd1" },
+  { n = 8, title = "Elle aimait se faire liker", mbid = "22b5e345-5f98-4c19-9547-74b9273912bc" },
+  { n = 9, title = "L’Attentat", mbid = "f484627a-5ffa-42ee-8da9-aff54a73032c" },
+  { n = 10, title = "Burqa", mbid = "0877f1e5-654b-4bff-a592-23735b06d956" },
+  { n = 11, title = "Ma religieuse", mbid = "efeed0eb-20ae-441e-adc3-154f3f1e3d92" },
+]
+
+[[release]]
+mbid = "f275c84f-c6e8-497f-97d0-c48989b96ea0"
+title = "Germaine, Jojo, Mandela (Extraits de l’album “Le Manifeste 2016 2019 Ni dieu ni maître”)"
+type = "single"
+date = "2019-10-16"
+spotify = "2TGq01aZG3L1ZMzWQuHRHR"
+tracks = [
+  { n = 1, title = "Germaine", mbid = "f03368e3-9574-4640-8b1a-78b0fb111366" },
+  { n = 2, title = "Jojo", mbid = "c651c7e6-3982-40af-8f97-d4afa817e532" },
+  { n = 3, title = "Mandela", mbid = "0f8832cd-01e1-495d-9abe-3f7670bf77d9" },
+]
+
+[[release]]
+mbid = "6ae7050d-b6ee-4d68-8417-7d89ede5ce0f"
+title = "Libertaire"
+type = "ep"
+date = "2019-11-15"
+tracks = [
+  { n = 1, title = "La province", mbid = "73937c04-3247-4809-88e8-243b1bd3c85d" },
+  { n = 2, title = "Libre", mbid = "ac6c63c9-5fe1-4151-95a9-ba6436dc6a96" },
+  { n = 3, title = "Liberté", mbid = "1c8d940a-7eb1-43ae-b273-2a154ea872ea" },
+  { n = 4, title = "Contestataire", mbid = "3723e032-7cc4-4fec-be9f-e3f504fb6528" },
+  { n = 5, title = "Camarade Président", mbid = "2cbf1b89-7dd3-45ed-a3b9-c94152888032" },
+  { n = 6, title = "Manu dans l'cul", mbid = "b58cabe0-b374-43b7-ac33-13bc5ddc8941" },
+  { n = 7, title = "L'enfant de France", mbid = "ce0a6fe7-a652-4286-b883-96d22ce15b64" },
+]
+
+[[release]]
+mbid = "87c0697a-5ed8-4262-b1f5-36ca1f3ac107"
+title = "Le Manifeste 2016 2019 : Ni dieu ni maître"
+type = "album"
+date = "2019-11-22"
+tracks = [
+  { disc = 1, n = 1, title = "Humanité", mbid = "fd35ebd3-8c16-4208-ba45-a760fe67264d" },
+  { disc = 1, n = 2, title = "Mon européenne", mbid = "7b2ae530-d0dd-412a-93d3-e7cf2435842b" },
+  { disc = 1, n = 3, title = "Je suis", mbid = "a8123e25-af3a-423d-b7d2-754316718b12" },
+  { disc = 1, n = 4, title = "Mon terroriste", mbid = "ae204d7e-9fbc-4025-a7db-aa024cb1db06" },
+  { disc = 1, n = 5, title = "Manu dans l’cul", mbid = "95489da0-dfeb-4757-a580-aea3cdac4c5a" },
+  { disc = 1, n = 6, title = "J’envoie", mbid = "67e3b151-fd15-471b-985c-66b3142793d6" },
+  { disc = 1, n = 7, title = "P’tite pute", mbid = "d2ee32c6-bede-4ba9-b8d4-69e83f6435ae" },
+  { disc = 1, n = 8, title = "Camarade président", mbid = "d3326621-57a9-4f57-87d7-942c5751aa7a" },
+  { disc = 2, n = 1, title = "Libre", mbid = "8d8635dc-0999-4734-bdd6-54daf236c969" },
+  { disc = 2, n = 2, title = "Liberté", mbid = "64f523e1-3177-448a-b383-3f596aaaaafa" },
+  { disc = 2, n = 3, title = "Contestataire", mbid = "2272199e-915b-4285-8400-968a40046b3b" },
+  { disc = 2, n = 4, title = "L’enfant de France", mbid = "46a48cbf-e32f-4b50-8b54-959c88029994" },
+  { disc = 2, n = 5, title = "Burqa", mbid = "0877f1e5-654b-4bff-a592-23735b06d956" },
+  { disc = 2, n = 6, title = "Ma religieuse", mbid = "efeed0eb-20ae-441e-adc3-154f3f1e3d92" },
+  { disc = 2, n = 7, title = "Nonne ou putain", mbid = "26ade1c4-558e-43aa-9252-064335223ed5" },
+  { disc = 2, n = 8, title = "Les Enfants paradis", mbid = "2fa825c1-f88c-4eba-ac23-ac3eca4ab3a3" },
+  { disc = 2, n = 9, title = "La Dame en feu (version longue)", mbid = "5d4aebee-422b-4e31-a1d2-56b08864651e" },
+  { disc = 2, n = 10, title = "Tous les gamins du monde", mbid = "cdb0f57b-392b-404e-8617-cb9bc466b4b6" },
+  { disc = 3, n = 1, title = "La Province", mbid = "589b8cee-58ff-4de0-8758-d077332cbe04" },
+  { disc = 3, n = 2, title = "Ma populaire", mbid = "97a48222-7d4e-4c65-a137-93e0d80cab4f" },
+  { disc = 3, n = 3, title = "Germaine", mbid = "47b1f1b5-cf5e-49b3-b855-0d9a5ff74b2c" },
+  { disc = 3, n = 4, title = "À tes côtés", mbid = "55d0d4f7-1568-40de-9eae-59023cbdb7e4" },
+  { disc = 3, n = 5, title = "Bonnie", mbid = "cc27f9f6-0ff7-4fb8-8d32-a914e2aa8f2e" },
+  { disc = 3, n = 6, title = "Lulu", mbid = "46feeba2-c9e5-45da-90f9-0a06d43fe997" },
+  { disc = 3, n = 7, title = "Ma vieille", mbid = "f73a9f9f-5faa-456c-baf4-acfe611be43f" },
+  { disc = 3, n = 8, title = "Jojo", mbid = "286c75fe-8d87-4148-9fc0-269dc1a0d26f" },
+  { disc = 3, n = 9, title = "Ma gueule", mbid = "441f442e-a1c9-42b9-a4ed-af51964392da" },
+  { disc = 3, n = 10, title = "Il s’endort", mbid = "5dd841a8-c97d-47ec-85b5-03b6ca363e4a" },
+  { disc = 4, n = 1, title = "Mohamed", mbid = "adc6540e-45bc-4e2b-a7f8-c0ddf2ff77f8" },
+  { disc = 4, n = 2, title = "Mandela", mbid = "76af9e46-e6aa-475c-919d-fccdebabb1ce" },
+  { disc = 4, n = 3, title = "La Maria", mbid = "f4c4e3bf-b260-4bf8-b5ad-0b067132ab73" },
+  { disc = 4, n = 4, title = "Petrushka", mbid = "2f3f0166-72e5-4071-aecf-c19fc76af347" },
+  { disc = 4, n = 5, title = "Ma magnifique", mbid = "80e787e7-8ec1-4294-bca3-5a54d30a959a" },
+  { disc = 4, n = 6, title = "Anatoline", mbid = "b7fa0669-dc06-4e1d-9ae4-abfb6796f1ff" },
+  { disc = 4, n = 7, title = "Notre‐Dame Mélancolie", mbid = "6fe4996a-830b-4a9c-96a3-7ceeecdb7a50" },
+  { disc = 4, n = 8, title = "La Dame en feu", mbid = "93beebce-ea22-4a73-83ed-4eec85857eca" },
+  { disc = 4, n = 9, title = "Thème introduction à l’œuvre", mbid = "f195c461-5752-4568-b7c2-dc2bb660f130" },
+  { disc = 4, n = 10, title = "S’ils ont eu raison de nous", mbid = "0394a268-a907-4b6f-a4bb-042d84256b8d" },
+  { disc = 4, n = 11, title = "L’Humaniste", mbid = "2c90d242-d3c7-41b3-ae97-c358dbbe80f6" },
+]
+
+[[release]]
+mbid = "56b3d47c-a80f-4709-9b32-44bcfc8e4830"
+title = "Telegram"
+type = "ep"
+date = "2022-12-09"
+spotify = "70EH2JBNO2A6VTAUgmMHXt"
+tracks = [
+  { n = 1, title = "Ievguenia", mbid = "a3f0b7e5-aa43-4015-bde2-da3c7a00d4cf" },
+  { n = 2, title = "Telegram", mbid = "1529d3b4-9d64-4ea0-a8f1-cb325c6294c7" },
+  { n = 3, title = "Dans les métros", mbid = "1e3854bf-41c6-4595-abb7-5975a2bdeec1" },
+  { n = 4, title = "L'enfant des guerres", mbid = "1b0f509b-0dff-4ec4-8595-72e324cbd81a" },
+  { n = 5, title = "La beauté du cœur", mbid = "5b9b085f-c44f-43ae-97bf-dc9ba2f75cd8" },
+]
+
+[[release]]
+mbid = "d9798291-b515-46e0-9d16-2b48dbf59cf2"
+title = "Les Animaouh"
+type = "single"
+date = "2024-12-27"
+spotify = "7h8GoAUKe5OUXeXnowbSjB"
+tracks = [
+  { n = 1, title = "Les Animaouh", mbid = "f2d68a00-fc5e-4508-867e-4a260d513ca3" },
+]
+
+[[release]]
+mbid = "2b9fdc2c-5051-4108-90f6-465282154ab7"
+title = "Apocalypse"
+type = "album"
+date = "2025-03-01"
+spotify = "3lXRMQ3n3bV7ATWwBnmsvd"
+tracks = [
+  { n = 1, title = "Arizona Baby", mbid = "f92b0803-8790-425f-953e-2912c8e365f0" },
+  { n = 2, title = "La route", mbid = "bbdae185-6ba1-4350-ac8e-128c7c7196c6" },
+  { n = 3, title = "Jessie", mbid = "3dcbb7fd-0f0a-4eff-8a55-e21d9d58dbb2" },
+  { n = 4, title = "Je n'ai pas peur de mourir", mbid = "3f2fe903-9d1b-4230-85fc-0153d831caed" },
+  { n = 5, title = "Oppression", mbid = "a807e2ea-6b17-480c-975c-30282536d6a1" },
+  { n = 6, title = "L'étoile", mbid = "f76b68e2-d6f4-44b0-ac24-43cacc2e8aed" },
+  { n = 7, title = "Anticommunautaire", mbid = "81a53fb3-7db7-44d0-8582-f40ef000c34d" },
+  { n = 8, title = "Le requin", mbid = "14759ba8-1b52-49e6-9f38-664a7e33f1d6" },
+  { n = 9, title = "Barbie", mbid = "84c80679-cc76-4c6f-b345-15d47a1c9359" },
+  { n = 10, title = "Nana", mbid = "85fca714-6fad-4af9-85f8-e4ed0d78d027" },
+  { n = 11, title = "Lindsay", mbid = "89264b45-e2b5-46a8-aa05-17854e597529" },
+  { n = 12, title = "Apocalypse", mbid = "37796c6f-5c24-48b2-9c68-073788ba5dd5" },
+  { n = 13, title = "L'humanité", mbid = "bc43d0c9-7998-47a1-b75b-3ead4eb49e85" },
+  { n = 14, title = "Apocalypse Baby", mbid = "610163d9-4900-4807-a657-44abb6e9cb96" },
+  { n = 15, title = "Chanteur démodé", mbid = "60960d40-4dbe-4fd1-ade9-a3d5f6696373" },
+  { n = 16, title = "Comme une bougie dans le vent", mbid = "7b8e7b48-c491-4e7e-a94c-299f63ed1c84" },
+  { n = 17, title = "Nouveau printemps", mbid = "2a18a252-b1c8-4a5b-96c7-b54aaf834505" },
+  { n = 18, title = "C'est toi", mbid = "0473bee4-9efb-4f77-bf80-e943a3f6b8be" },
+  { n = 19, title = "Ma meuf à moi", mbid = "a785be0c-c32f-42d3-92df-228f705a3f4a" },
+  { n = 20, title = "Mon influenceuse", mbid = "e8856d7b-7fe6-4b29-a175-9124d53c71b0" },
+  { n = 21, title = "Fleur iranienne", mbid = "40d762d1-e4f6-4f75-8145-15d9faaac0dc" },
+  { n = 22, title = "Si tu t'en vas", mbid = "a8fefddf-fd82-4be3-8ac9-6714a9804548" },
+  { n = 23, title = "Venise", mbid = "246aebc8-b3ff-4249-8577-12d1bbf46d01" },
+  { n = 24, title = "Aimer c'est se battre pour perdre", mbid = "566af7b1-14ba-4ad7-a991-d05cb6bb33c9" },
+  { n = 25, title = "S.O.S", mbid = "1aa40634-20e2-4b0d-bf92-0c3a2aefd6fa" },
+  { n = 26, title = "Si l'amour était universel", mbid = "287b0a4a-f3db-4e8a-b55d-2815e05a4017" },
+  { n = 27, title = "Frères d'armes", mbid = "d64915c9-ce36-4c11-a6a5-ba842209b754" },
+  { n = 28, title = "Thème Frères d'Armes", mbid = "e30e75c3-582f-43e8-9b51-f1591e8f5b73" },
+]

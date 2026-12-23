@@ -1,0 +1,46 @@
+format = 1
+
+[[release]]
+mbid = "7ce7ecf4-ef86-37ad-abf0-bdf2403cb5af"
+title = "Drive Like Jehu"
+type = "album"
+date = "1991"
+tracks = [
+  { n = 1, title = "Caress", mbid = "0f01823b-e4a5-43e5-ae92-10b2db952897" },
+  { n = 2, title = "Spikes to You", mbid = "2546d335-50c4-490d-8522-0c835c6957a2" },
+  { n = 3, title = "Step on Chameleon", mbid = "d9eda6b9-b889-49b5-ae50-d85bd8f1f287" },
+  { n = 4, title = "O Pencil Sharp", mbid = "3f8a793d-1ced-4bcc-8183-7e56c061e243" },
+  { n = 5, title = "Atom Jack", mbid = "90477cfe-62dd-4fb6-bf08-b74da338db6f" },
+  { n = 6, title = "If It Kills You", mbid = "890c07d4-de65-409d-9a51-083a09d5a4af" },
+  { n = 7, title = "Good Luck in Jail", mbid = "48a89a18-9407-4fb0-9a68-588f2baa1255" },
+  { n = 8, title = "Turn It Off", mbid = "d0c0c05d-8131-4d68-a9e1-c0ef40e3286f" },
+  { n = 9, title = "Future Home of Stucco Monstrosity", mbid = "f0648570-3342-4582-900b-2454b747aa5d" },
+]
+
+[[release]]
+mbid = "ea2a531f-5d4c-4cc1-a4ce-d1c48a3dcfc2"
+title = "Bullet Train to Vegas / Hand Over Fist"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "Bullet Train to Vegas", mbid = "ae954878-792f-460e-88ff-880b85b6afae" },
+  { n = 2, title = "Hand Over Fist", mbid = "64246603-be76-4cd9-928a-966104d71e6a" },
+]
+
+[[release]]
+mbid = "532210d8-5101-3893-a2bb-f9cd8df6e303"
+title = "Yank Crime"
+type = "album"
+date = "1994-04-26"
+spotify = "7AHbaRIYnilUwe981nZpmi"
+tracks = [
+  { disc = 1, n = 1, title = "Here Come the Rome Plows", mbid = "dbce12eb-cfd5-4204-82f5-75f0973ab645" },
+  { disc = 1, n = 2, title = "Do You Compute", mbid = "709c1203-44e9-42cd-9420-5abbfe197300" },
+  { disc = 1, n = 3, title = "Luau", mbid = "2e5d3248-4846-4ef1-81ac-e14eccd32433" },
+  { disc = 1, n = 4, title = "Super Unison", mbid = "272465aa-6054-406b-a151-642f5d7a4a63" },
+  { disc = 1, n = 5, title = "Golden Brown", mbid = "ffb1de9d-8c86-47e9-a2e6-4342341e959f" },
+  { disc = 1, n = 6, title = "Sinews", mbid = "70a8d08f-25e0-4ec1-9d7b-065001c2fa46" },
+  { disc = 2, n = 1, title = "Human Interest", mbid = "64008e86-d962-4ca5-a5dd-8ac6b885fa1e" },
+  { disc = 2, n = 2, title = "New Intro", mbid = "40915554-b7c7-46fd-bc06-48648e33dca6" },
+  { disc = 2, n = 3, title = "New Math", mbid = "6f044953-e4ee-4220-8846-ca1f357d6bea" },
+]

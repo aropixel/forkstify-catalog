@@ -1,0 +1,232 @@
+format = 1
+
+[[release]]
+mbid = "9f2dd9dd-1c3e-4d75-bacf-cc37e35f9254"
+title = "The Trapper’s Pelts"
+type = "single"
+date = "2020-03-18"
+tracks = [
+  { n = 1, title = "The Trapper’s Pelts", mbid = "318c1e5c-7259-4b52-a405-ec169164729a" },
+]
+
+[[release]]
+mbid = "e0f3e505-19de-41fd-b5a8-72600b0f33d0"
+title = "Fixer Upper / The Trapper’s Pelts"
+type = "single"
+date = "2020-07-20"
+tracks = [
+  { n = 1, title = "Fixer Upper", mbid = "35c4e828-2f65-43d6-9255-8eb21cbb6360" },
+  { n = 2, title = "The Trapper’s Pelts", mbid = "318c1e5c-7259-4b52-a405-ec169164729a" },
+]
+
+[[release]]
+mbid = "829b9388-8be3-4098-ba23-07fc2dbb9c7a"
+title = "Peanuts"
+type = "single"
+date = "2020-11-03"
+tracks = [
+  { n = 1, title = "Peanuts", mbid = "159a0d02-0730-468f-9df4-10b964664388" },
+]
+
+[[release]]
+mbid = "7d18622a-0292-4f64-81c0-657ed8410927"
+title = "Dark Days / Peanuts"
+type = "single"
+date = "2021-01-18"
+tracks = [
+  { n = 1, title = "Dark Days", mbid = "d0613ce2-b10b-4496-b40e-1770348bdcf6" },
+  { n = 2, title = "Peanuts", mbid = "159a0d02-0730-468f-9df4-10b964664388" },
+]
+
+[[release]]
+mbid = "160de5e0-c9b1-4053-82a9-1e69aa5c8c78"
+title = "Dark Days"
+type = "ep"
+date = "2021-01-19"
+spotify = "3rcFstqRW02XOXI95Bz6ZK"
+tracks = [
+  { n = 1, title = "Dark Days", mbid = "d0613ce2-b10b-4496-b40e-1770348bdcf6" },
+  { n = 2, title = "Peanuts", mbid = "159a0d02-0730-468f-9df4-10b964664388" },
+  { n = 3, title = "Fixer Upper", mbid = "35c4e828-2f65-43d6-9255-8eb21cbb6360" },
+  { n = 4, title = "The Trapper’s Pelts", mbid = "318c1e5c-7259-4b52-a405-ec169164729a" },
+]
+
+[[release]]
+mbid = "44ac650e-b369-41b5-a968-b42454f3f574"
+title = "The Overload"
+type = "single"
+date = "2021-09-07"
+spotify = "1wjE5wUXDBGwH4BO2nAnpO"
+tracks = [
+  { n = 1, title = "The Overload", mbid = "1d706a0a-6679-4eeb-9e46-c3e6d134cbe9" },
+]
+
+[[release]]
+mbid = "0a3426ac-397d-406a-b452-c882541c12d3"
+title = "Land of the Blind"
+type = "single"
+date = "2021-10-28"
+spotify = "60aNfo1JsJW888pvWVGX9s"
+tracks = [
+  { n = 1, title = "Land of the Blind", mbid = "168de4ad-0c3c-47eb-adde-be091387115b" },
+  { n = 2, title = "The Overload", mbid = "1d706a0a-6679-4eeb-9e46-c3e6d134cbe9" },
+]
+
+[[release]]
+mbid = "e1ad5c82-6c18-49fa-9e01-0a44a13a55ee"
+title = "Rich"
+type = "single"
+date = "2022-01-07"
+spotify = "5iM5HcVvVmh82yc0bEo7D1"
+tracks = [
+  { n = 1, title = "Rich", mbid = "c6be5b5e-8412-45b3-a6d3-f8f8445d5244" },
+  { n = 2, title = "Payday", mbid = "df4a831e-9d94-4e16-b8f6-8231213881a5" },
+  { n = 3, title = "Land of the Blind", mbid = "168de4ad-0c3c-47eb-adde-be091387115b" },
+  { n = 4, title = "The Overload", mbid = "1d706a0a-6679-4eeb-9e46-c3e6d134cbe9" },
+]
+
+[[release]]
+mbid = "c127d9f0-336b-4766-a927-b2eaa8737180"
+title = "The Overload"
+type = "album"
+date = "2022-01-21"
+spotify = "4rXBcuJMRSt4izAwXNrTQu"
+tracks = [
+  { n = 1, title = "The Overload", mbid = "1d706a0a-6679-4eeb-9e46-c3e6d134cbe9" },
+  { n = 2, title = "Dead Horse", mbid = "98c97eff-7f6a-4be9-8b85-73a308923f71" },
+  { n = 3, title = "Payday", mbid = "df4a831e-9d94-4e16-b8f6-8231213881a5" },
+  { n = 4, title = "Rich", mbid = "c6be5b5e-8412-45b3-a6d3-f8f8445d5244" },
+  { n = 5, title = "The Incident", mbid = "d0cb3739-e9d0-4217-8d0d-b993c705979a" },
+  { n = 6, title = "Witness (Can I Get a?)", mbid = "315343c6-0147-477c-8674-6536e28a9069" },
+  { n = 7, title = "Land of the Blind", mbid = "168de4ad-0c3c-47eb-adde-be091387115b" },
+  { n = 8, title = "Quarantine the Sticks", mbid = "a559e7ba-9c97-40ab-ae79-1d8288600330" },
+  { n = 9, title = "Tall Poppies", mbid = "48e030c1-ecd5-4d49-afb7-a2a867d20f99" },
+  { n = 10, title = "Pour Another", mbid = "207605fc-c46d-420b-bda3-18d2c7444020" },
+  { n = 11, title = "100% Endurance", mbid = "87967334-a0cd-4b0f-a80b-06adf373166b" },
+]
+
+[[release]]
+mbid = "20eb0329-b781-49eb-a47c-f83be5c95864"
+title = "100% Endurance (Elton John version)"
+type = "single"
+date = "2022-07-01"
+spotify = "3tVH3CUm7wXEWs13vqYp3I"
+tracks = [
+  { n = 1, title = "100% Endurance (Elton John version)", mbid = "5500dcd9-401b-4267-8c9a-b080eaedbc96" },
+  { n = 2, title = "100% Endurance", mbid = "87967334-a0cd-4b0f-a80b-06adf373166b" },
+  { n = 3, title = "Tiny Dancer", mbid = "90b4bd7c-bcec-49de-a3f6-1ca97d9ba867" },
+]
+
+[[release]]
+mbid = "74e8cc5a-7f69-495b-a83e-f47776af10c8"
+title = "The Trench Coat Museum"
+type = "single"
+date = "2023-07-12"
+spotify = "08m3R76Yfe2weYDQ4sMmtG"
+tracks = [
+  { n = 1, title = "The Trench Coat Museum", mbid = "a57f1d21-84f9-48eb-8234-ff64bee18a60" },
+]
+
+[[release]]
+mbid = "c80b05a8-02f0-41ca-b228-3ddac0a04cc6"
+title = "Dream Job"
+type = "single"
+date = "2023-10-25"
+tracks = [
+  { n = 1, title = "Dream Job", mbid = "bcb7e741-3e5f-4526-9958-77de19cdd1db" },
+]
+
+[[release]]
+mbid = "a6ab6f3d-6773-427c-ac64-30e8bff02fb4"
+title = "Petroleum"
+type = "single"
+date = "2023-11-30"
+tracks = [
+  { n = 1, title = "Petroleum", mbid = "87298b3e-b9a2-47d9-ba5a-b1f0407c14d7" },
+]
+
+[[release]]
+mbid = "90e564ad-3f36-49d5-9aae-285ad5155a07"
+title = "We Make Hits"
+type = "single"
+date = "2024-01-15"
+spotify = "2j1Hg485UzTtxtSGnw5N4v"
+tracks = [
+  { n = 1, title = "We Make Hits", mbid = "e1df2e82-ee55-4a0e-9096-75d5b6338a4a" },
+  { n = 2, title = "Petroleum", mbid = "87298b3e-b9a2-47d9-ba5a-b1f0407c14d7" },
+  { n = 3, title = "Dream Job", mbid = "bcb7e741-3e5f-4526-9958-77de19cdd1db" },
+]
+
+[[release]]
+mbid = "d1cf8ea8-04ad-4c8b-93a0-54078b58bc7b"
+title = "When the Laughter Stops"
+type = "single"
+date = "2024-02-09"
+spotify = "6U7OfgNaW72x04NE9Nugbs"
+tracks = [
+  { n = 1, title = "When the Laughter Stops", mbid = "b83cbbec-3315-41e7-9145-c64b965d0d23" },
+  { n = 2, title = "We Make Hits", mbid = "e1df2e82-ee55-4a0e-9096-75d5b6338a4a" },
+  { n = 3, title = "Petroleum", mbid = "87298b3e-b9a2-47d9-ba5a-b1f0407c14d7" },
+  { n = 4, title = "Dream Job", mbid = "bcb7e741-3e5f-4526-9958-77de19cdd1db" },
+]
+
+[[release]]
+mbid = "ad8aa119-c68a-48c7-97c0-556e17da6279"
+title = "Where’s My Utopia?"
+type = "album"
+date = "2024-03-01"
+spotify = "34UIFF2mDOl7JN0QdmMjPg"
+tracks = [
+  { n = 1, title = "An Illusion", mbid = "94db66ed-70e2-43e9-b672-4a18e35e5dd8" },
+  { n = 2, title = "We Make Hits", mbid = "e1df2e82-ee55-4a0e-9096-75d5b6338a4a" },
+  { n = 3, title = "Down by the Stream", mbid = "dae4402a-a8f6-43f2-9514-5c28edef5d51" },
+  { n = 4, title = "The Undertow", mbid = "dc8b013c-61c8-4faf-b5b5-5a5677dc684c" },
+  { n = 5, title = "Dream Job", mbid = "bcb7e741-3e5f-4526-9958-77de19cdd1db" },
+  { n = 6, title = "Fizzy Fish", mbid = "1566a8a6-930a-4f02-b2b0-0506927ef613" },
+  { n = 7, title = "Petroleum", mbid = "87298b3e-b9a2-47d9-ba5a-b1f0407c14d7" },
+  { n = 8, title = "When the Laughter Stops", mbid = "b83cbbec-3315-41e7-9145-c64b965d0d23" },
+  { n = 9, title = "Grifter’s Grief", mbid = "ec0e87d4-5141-4a8d-a00d-1a3b015055e0" },
+  { n = 10, title = "Blackpool Illuminations", mbid = "acfbea3c-8759-458a-b436-d14a162ff59a" },
+  { n = 11, title = "A Vineyard for the North", mbid = "20fe857e-f957-489b-88d8-d5d6a87a2f64" },
+]
+
+[[release]]
+mbid = "361d1cf4-b1d1-4a3e-9b80-46a075d892e9"
+title = "Redeemer"
+type = "single"
+date = "2026-05-07"
+spotify = "2UejSXZV8wsfHIM47lo2hD"
+tracks = [
+  { n = 1, title = "Redeemer", mbid = "2df58138-09ed-4eb2-bf3f-4915e7a718e1" },
+]
+
+[[release]]
+mbid = "297b7f05-16a6-482d-8494-4bfb95f7ff20"
+title = "New Beginnings"
+type = "single"
+date = "2026-06-23"
+spotify = "1nxl2vB89z0kQIWvh7LZWA"
+tracks = [
+  { n = 1, title = "New Beginnings", mbid = "88b13ce3-a50c-4007-a80c-bcadaf8e2321" },
+  { n = 2, title = "Redeemer", mbid = "2df58138-09ed-4eb2-bf3f-4915e7a718e1" },
+]
+
+[[release]]
+mbid = "0957876f-5bcb-43c7-ae1d-3b094fb56fe7"
+title = "You’re Gonna Need a Little Music"
+type = "album"
+date = "2026-07-17"
+spotify = "3OVsFANxuVt1F4Ja2Vg3bO"
+tracks = [
+  { n = 1, title = "Empty Pledges", mbid = "59d841ac-0940-4b5f-9916-35f4b99b1cdc" },
+  { n = 2, title = "New Beginnings", mbid = "88b13ce3-a50c-4007-a80c-bcadaf8e2321" },
+  { n = 3, title = "Tall Tales", mbid = "b987821e-b8ff-417a-999a-72a2531fb3a6" },
+  { n = 4, title = "Fiction", mbid = "cb5d31b4-2b41-4d4a-bf93-d97a6534bffa" },
+  { n = 5, title = "You’re Gonna Need a Little Music", mbid = "9a09788e-900c-4ed4-a5c5-8257d8862b84" },
+  { n = 6, title = "Cherophobe Rock", mbid = "6fc4f780-79fc-41f1-84d0-cdad2847534b" },
+  { n = 7, title = "Thrill of the Chase", mbid = "2bf640c7-ac04-4bcf-81bf-8a8a9e691e84" },
+  { n = 8, title = "Janey Said", mbid = "a180dfc7-cbce-43b8-a82b-a3b5e8be4e79" },
+  { n = 9, title = "Redeemer", mbid = "2df58138-09ed-4eb2-bf3f-4915e7a718e1" },
+  { n = 10, title = "Talky Talky People", mbid = "bf7fc15e-3655-4c50-83df-f569d0dfff18" },
+  { n = 11, title = "Over the Barrel", mbid = "7b0864fc-1575-4f95-b566-d951964e48fa" },
+]

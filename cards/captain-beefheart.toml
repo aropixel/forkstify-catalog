@@ -1,0 +1,14 @@
+format = 1
+name = "Captain Beefheart"
+mbid = "a1594afa-2f6b-4596-a156-a35853dca691"
+spotify = "2ebK4ueGwhVaXUm060m1BS"
+begin = "1941"
+end = "2010"
+origin = "Glendale"
+
+tags = ["us"]
+
+links = [
+  { to = "frank-zappa", type = "collab" },
+  { to = "captain-beefheart-and-his-magic-band", type = "member", note = "member (…–…)" },
+]

@@ -1,0 +1,655 @@
+format = 1
+artists = [
+  "bae34b81-9abd-416e-a720-fedc359df775",  # Jonathan Richman
+  "8a5dff84-c79f-4898-9e15-e100c53ebb58",  # Jonathan Richman & The Modern Lovers
+]
+
+[[release]]
+mbid = "4bd02671-2d94-3624-9fa8-c4260bbd2c24"
+title = "Jonathan Richman & The Modern Lovers"
+type = "album"
+date = "1976"
+tracks = [
+  { n = 1, title = "Rockin' Shopping Center", mbid = "446aa515-ed61-4b26-bcea-71bc4c4712fe" },
+  { n = 2, title = "Back in the U.S.A.", mbid = "8614d8ff-e01d-4b43-920d-9b61b8409d76" },
+  { n = 3, title = "Important in Your Life", mbid = "4bb42c2a-d421-4047-b34f-dc2b170a7163" },
+  { n = 4, title = "New England", mbid = "03dbe181-c37a-4a13-901f-fa780be1b269" },
+  { n = 5, title = "Lonely Financial Zone", mbid = "19bb3f05-ec34-4827-8d90-504ae966cf74" },
+  { n = 6, title = "Hi Dear", mbid = "3faf1ef4-c35f-41c6-bd54-1cc8340ec062" },
+  { n = 7, title = "Abominable Snowman in the Market", mbid = "0fb63876-cb0e-40fa-bac8-7e4df89ecd32" },
+  { n = 8, title = "Hey There Little Insect", mbid = "c39ca14a-7d73-4349-ae4d-d7b740dd2d0d" },
+  { n = 9, title = "Here Come the Martian Martians", mbid = "b3a68dca-478e-41fb-b94c-40a9fe236d97" },
+  { n = 10, title = "Springtime", mbid = "82cfb9b4-192e-4d3b-b2e7-71fc2be7f582" },
+  { n = 11, title = "Amazing Grace", mbid = "acf41f05-2a3c-4cc7-8eb1-27348c57bf5d" },
+]
+
+[[release]]
+mbid = "7eab6417-7d55-4a09-bf17-8b65e4695f17"
+title = "Egyptian Reggae / Roller Coaster by the Sea"
+type = "single"
+date = "1977"
+tracks = [
+  { n = 1, title = "Egyptian Reggae", mbid = "4d2e1d18-5569-4138-9d6c-5b5cf21f35d2" },
+  { n = 2, title = "Roller Coaster By The Sea", mbid = "dfc1a48c-86a8-4629-99d4-51fc63cc8c0a" },
+]
+
+[[release]]
+mbid = "a7445702-7da2-4457-bd4e-8c627d093e4d"
+title = "Roadrunner"
+type = "single"
+date = "1977"
+tracks = [
+  { n = 1, title = "Roadrunner (Once)", mbid = "51dea81a-7b76-4e1a-930e-6149f59b08f0" },
+  { n = 2, title = "Roadrunner (Twice)", mbid = "f2ca3aa1-6e33-491f-bf6f-08795880d9c4" },
+]
+
+[[release]]
+mbid = "ff8e74fa-a6e9-3d9d-ad6d-4d7cc6fbe191"
+title = "My Little Kookenhaken"
+type = "single"
+date = "1978"
+tracks = [
+  { n = 1, title = "My Little Kookenhaken (live)", mbid = "ce255c7d-a097-4b9f-acb9-ca7792adc3c1" },
+  { n = 2, title = "Roadrunner Thrice (live)", mbid = "a954a4e5-c80a-4b7e-af37-e60850200c58" },
+]
+
+[[release]]
+mbid = "4a98ef6d-ae65-33a0-a0b1-ba1202f35782"
+title = "Back in Your Life"
+type = "album"
+date = "1979"
+tracks = [
+  { n = 1, title = "Abdul and Cleopatra", mbid = "cda323c5-17d5-4563-843c-5098cd2cd2b8" },
+  { n = 2, title = "(She's Gonna) Respect Me", mbid = "48fc03f0-c502-43af-bb4a-c0af7324f05d" },
+  { n = 3, title = "Lover Please", mbid = "ec02ebde-5b5e-44f6-8bb2-ce5c3458899e" },
+  { n = 4, title = "Affection", mbid = "588c9bf8-f3fa-4b04-b341-12135a957613" },
+  { n = 5, title = "Buzz Buzz Buzz", mbid = "11878c5d-45ee-4eec-8f95-cb81c4e73359" },
+  { n = 6, title = "Back in Your Life", mbid = "4a91d8f6-2699-4948-817f-714cbd4e3b36" },
+  { n = 7, title = "Party in the Woods Tonight", mbid = "e6debc37-e2a1-44f7-8dec-bc69abfa570c" },
+  { n = 8, title = "My Love Is a Flower (Just Beginning to Bloom)", mbid = "efc6ac7c-a42c-43ab-9929-aef773190c6b" },
+  { n = 9, title = "I'm Nature's Mosquito", mbid = "e189b1b9-8075-4b32-aa88-d55556a5966b" },
+  { n = 10, title = "Emaline", mbid = "cb1ac544-c356-42a8-801f-cdeebcf84de3" },
+  { n = 11, title = "Lydia", mbid = "0d3ac5cd-8d0e-455a-95f7-b294ccb2424d" },
+  { n = 12, title = "I Hear You Calling Me", mbid = "c31dc618-3655-4521-8722-ade78a6dac8b" },
+]
+
+[[release]]
+mbid = "159ec6e0-1600-390d-82aa-b511b9ae7c74"
+title = "Jonathan Sings!"
+type = "album"
+date = "1983"
+tracks = [
+  { n = 1, title = "That Summer Feeling", mbid = "4a58153f-ef5f-4fa7-aa60-57f8188701b2" },
+  { n = 2, title = "That Kind of Music", mbid = "3e4c278e-d362-44f4-b21a-7c7d28aa8315" },
+  { n = 3, title = "The Neighbors", mbid = "343522ee-9abb-4e72-b7c7-5324622f58cb" },
+  { n = 4, title = "Somebody to Hold Me", mbid = "9739e26e-0acb-4521-867f-abf7bd1a2e30" },
+  { n = 5, title = "Those Conga Drums", mbid = "c765c447-16bb-4bad-9492-77a92d2467ae" },
+  { n = 6, title = "Stop This Car", mbid = "64a8e6a7-8506-466b-9277-6806f1538f2c" },
+  { n = 7, title = "Not Yet Three", mbid = "f6998eb5-a6b7-4ba3-bc57-35ab839e0d12" },
+  { n = 8, title = "Give Paris One More Chance", mbid = "7538a0b0-766d-45bc-b33e-ab8e7c8f68c3" },
+  { n = 9, title = "You're the One for Me", mbid = "8e1314d9-fe7d-4d80-85d4-ce512d96ff1d" },
+  { n = 10, title = "When I'm Walking", mbid = "5d69a5a8-c2fd-4d6c-adf0-d89a9e2d2f92" },
+]
+
+[[release]]
+mbid = "240ef373-6571-441e-9c61-8bab9b5bc941"
+title = "That Summer Feeling"
+type = "ep"
+date = "1984"
+tracks = [
+  { n = 1, title = "That Summer Feeling", mbid = "4a58153f-ef5f-4fa7-aa60-57f8188701b2" },
+  { n = 2, title = "This Kind of Music", mbid = "3e4c278e-d362-44f4-b21a-7c7d28aa8315" },
+  { n = 3, title = "The Tag Game", mbid = "710728e3-17ee-4b80-ab14-51125da90726" },
+]
+
+[[release]]
+mbid = "bccd10c1-ad57-4700-be5a-523674bc60ef"
+title = "I'm Just Beginning to Live"
+type = "single"
+date = "1985"
+tracks = [
+  { n = 1, title = "I'm Just Beginning to Live", mbid = "6511277f-b2f7-4644-ac61-2b20e5474d57" },
+  { n = 2, title = "Circle I", mbid = "163d3040-9a13-4cda-a7db-b2bb6f052479" },
+  { n = 3, title = "Shirin and Fahrad", mbid = "03791068-33b9-4ae9-b80d-f2e23b816677" },
+]
+
+[[release]]
+mbid = "f51a7679-6ee7-30e3-8273-c49c11d46dfd"
+title = "Rockin’ and Romance"
+type = "album"
+date = "1985-07-08"
+tracks = [
+  { n = 1, title = "The Beach", mbid = "c9957d7c-49db-4767-8aad-ad34ea149d77" },
+  { n = 2, title = "My Jeans", mbid = "bc08819d-e5ad-4f53-9b91-5485b4e7fda0" },
+  { n = 3, title = "Down in Bermuda", mbid = "0b3c1aec-54af-41eb-b5b8-61ce185a295e" },
+  { n = 4, title = "The U.F.O. Man", mbid = "fcc79e08-c6fc-4bca-908e-c712c762af40" },
+  { n = 5, title = "I Must Be King", mbid = "a9a01ae9-9db0-4db7-8f54-218467dc8c87" },
+  { n = 6, title = "Vincent Van Gogh", mbid = "af57d59d-205a-42c2-b2eb-7e59c8d410d3" },
+  { n = 7, title = "Walter Johnson", mbid = "b31b6346-d99c-40a1-92bb-33e60b3bd09c" },
+  { n = 8, title = "I’m Just Beginning to Live", mbid = "1b1e1ec0-0cb2-4b14-8aae-505f62b1f28d" },
+  { n = 9, title = "The Fenway", mbid = "51314d20-8758-4f28-a1e2-08f094ee1720" },
+  { n = 10, title = "Chewing Gum Wrapper", mbid = "42e5f072-e19c-4cc6-8904-f193362c119f" },
+  { n = 11, title = "The Baltimores", mbid = "dc63f21e-9d5e-4408-b610-b274a1171281" },
+  { n = 12, title = "Up in the Sky Sometime", mbid = "1a5ab9a6-cf5c-4054-bd68-b543dc342e8e" },
+  { n = 13, title = "Now Is Better Than Before", mbid = "c61afadf-cc9c-4b99-a948-78bf784678f9" },
+]
+
+[[release]]
+mbid = "723ba980-6e74-3ba0-b569-fe16c756845b"
+title = "It's Time For"
+type = "album"
+date = "1986"
+tracks = [
+  { n = 1, title = "It's You", mbid = "48bbedde-8d07-4621-93a0-b87ea4666b04" },
+  { n = 2, title = "Let's Take a Trip", mbid = "7c3dfb85-b100-4302-8627-24d3fa465ef7" },
+  { n = 3, title = "This Love of Mine", mbid = "049f8216-a2ad-4b42-aeb9-06a8dc905f7c" },
+  { n = 4, title = "Neon Sign", mbid = "c835a0bb-d7cc-4647-a30d-f3864d06396d" },
+  { n = 5, title = "Double Chocolate Malted", mbid = "c45226cd-f940-48bf-a735-ab74523e9a5f" },
+  { n = 6, title = "Just About Seventeen", mbid = "03b2523e-3627-4731-b0fe-b6d2a0248f94" },
+  { n = 7, title = "Corner Store", mbid = "ef13a1a8-8554-4e9d-8ef3-9c85178920fb" },
+  { n = 8, title = "The Desert", mbid = "cb39b9e0-0cc5-4cfa-b671-30b91f38052f" },
+  { n = 9, title = "Yo Jo Jo", mbid = "bbc44339-9d9b-4325-b32f-7473c2b82921" },
+  { n = 10, title = "When I Dance", mbid = "9df5ad29-d63c-4cc8-af05-77f4f9d43c5c" },
+  { n = 11, title = "Shirin & Fahrad", mbid = "13505ccb-d051-4c86-8276-caf439b5c666" },
+  { n = 12, title = "Ancient Long Ago", mbid = "486123c3-9220-4905-8777-7724019a4b3d" },
+]
+
+[[release]]
+mbid = "73109248-333f-3545-8ffd-baf1466d762c"
+title = "Modern Lovers 88"
+type = "album"
+date = "1987"
+tracks = [
+  { n = 1, title = "Dancin’ Late at Night", mbid = "f4ae4f40-506c-4465-88a7-0b6cde1964f4" },
+  { n = 2, title = "When Harpo Played His Harp", mbid = "3a5f6f4a-4081-49f4-9ce4-c3f3e9c45687" },
+  { n = 3, title = "Gail Loves Me", mbid = "b7c74d30-1850-42b3-938f-05dba22bdfe9" },
+  { n = 4, title = "New Kind of Neighborhood", mbid = "4c021fb7-b46e-4b94-bb0f-92038b96c673" },
+  { n = 5, title = "African Lady", mbid = "d04b5a8b-317d-4fa6-9d40-6d9acc87c445" },
+  { n = 6, title = "I Love Hot Nights", mbid = "37d37d55-371c-4bc0-b6fb-348b5d7f13a5" },
+  { n = 7, title = "California Desert Party", mbid = "da0b388d-3fea-4af9-a85a-06c663cd785a" },
+  { n = 8, title = "Everything’s Gotta Be Right", mbid = "692e7af1-1a2d-408d-b6dd-607eb1d20c51" },
+  { n = 9, title = "Circle I", mbid = "2f5d007c-550d-458e-ac60-8ac1011d27cd" },
+  { n = 10, title = "I Have Come Out to Play", mbid = "1a9e1a92-85ec-4cd1-88e2-3d41a92348f9" },
+  { n = 11, title = "The Theme From Moulin Rouge", mbid = "51fd644e-a507-4725-ba56-a5c697c5c4ee" },
+]
+
+[[release]]
+mbid = "eb80376e-8095-3f21-8dea-12b3f9cfa6e8"
+title = "Jonathan Richman"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Malagueña de Jojo", mbid = "aae29e8c-4497-4bb7-838b-0e03135333ce" },
+  { n = 2, title = "Action Packed", mbid = "3cf4a74f-3b52-4be3-a779-5dc86e91a4ae" },
+  { n = 3, title = "Everyday Clothes", mbid = "feb33e32-1425-42f1-969b-fd737d20a02d" },
+  { n = 4, title = "Fender Stratocaster", mbid = "2e681990-ff74-45bf-804d-a0384af866e7" },
+  { n = 5, title = "Blue Moon", mbid = "6e58c43c-9c01-447d-870c-45e413a23398" },
+  { n = 6, title = "Closer", mbid = "2fb6f096-7bbf-4b69-ad97-63fd458975a4" },
+  { n = 7, title = "I Eat With Gusto, Damn! You Bet", mbid = "db0dfe82-33b6-41d2-9270-fdcb3ab56bde" },
+  { n = 8, title = "Miracles Will Start to Happen", mbid = "9f6a9dbd-cbb0-40cb-98d8-983e12b69378" },
+  { n = 9, title = "Sleepwalk", mbid = "aa10316c-e9c2-4383-a88e-7d2af544dd46" },
+  { n = 10, title = "Que reste-t-il de nos amours ?", mbid = "228b84b7-72aa-406b-afea-380b598e9839" },
+  { n = 11, title = "A Mistake Today for Me", mbid = "fa42baeb-e3d2-482d-b727-d473dd18dff9" },
+  { n = 12, title = "Cerca", mbid = "312e57f7-367a-45bf-b458-df027f0b11dc" },
+]
+
+[[release]]
+mbid = "848eb9f8-c898-3a65-9528-70d92a601afb"
+title = "Jonathan Goes Country"
+type = "album"
+date = "1990-01-01"
+tracks = [
+  { n = 1, title = "Since She Started to Ride", mbid = "769a8ca5-6870-45ec-b17d-5a43be9e59de" },
+  { n = 2, title = "Reno", mbid = "2b700765-fb90-4143-8815-a4bb02f619f7" },
+  { n = 3, title = "You're the One for Me", mbid = "be677ab2-6f9d-4e22-aeda-93ade7dd3f7c" },
+  { n = 4, title = "Your Good Girl's Gonna Go Bad", mbid = "64546b31-6e21-4f67-a2fb-b209a7d4906f" },
+  { n = 5, title = "I Must Be King", mbid = "7560ac7e-89b6-47f2-b82a-81c3c2b1916e" },
+  { n = 6, title = "You're Crazy for Taking the Bus", mbid = "6f584a76-48dc-4187-9870-83058edd320c" },
+  { n = 7, title = "Rodeo Wind", mbid = "7238dedc-baa2-417e-9874-dd767b9a84aa" },
+  { n = 8, title = "Corner Store", mbid = "a7815bd8-7d52-4907-b5af-7d23fc1ac8a6" },
+  { n = 9, title = "The Neighbors", mbid = "d89a3813-c8e1-41a3-a5dd-1bb8591eb464" },
+  { n = 10, title = "Man Walks Among Us", mbid = "4248aca6-3603-4d7f-bc48-90b75835eddc" },
+  { n = 11, title = "I Can't Stay Mad at You", mbid = "17282264-4ce8-4f7c-ba2e-f2043bb7616b" },
+  { n = 12, title = "Satisfied Mind", mbid = "55661342-5c99-4a68-abf6-d2b8a59cb9b0" },
+]
+
+[[release]]
+mbid = "3cedbcd6-925f-3077-8b13-99c16c7a7599"
+title = "Having a Party With Jonathan Richman"
+type = "album"
+date = "1991-09-20"
+tracks = [
+  { n = 1, title = "The Girl Stands Up to Me Now", mbid = "6f54b15c-1485-41ee-a0f2-479a1b66e294" },
+  { n = 2, title = "Cappuccino Bar", mbid = "7112e4f9-139c-47b0-b326-159b6e9975ad" },
+  { n = 3, title = "My Career as a Homewrecker", mbid = "d9abbb08-df49-4dec-907d-e176be8e8f78" },
+  { n = 4, title = "She Doesn’t Laugh at My Jokes", mbid = "e9c17a43-b375-4435-83cd-782cd29ac6f1" },
+  { n = 5, title = "When She Kisses Me", mbid = "ce9a0f9a-67a2-40c9-9bc9-8d63c0c0d100" },
+  { n = 6, title = "They’re Not Tryin’ on the Dance Floor", mbid = "4574c52e-81ae-4f8d-aaca-dc17a3e6e5e0" },
+  { n = 7, title = "At Night", mbid = "28cc8364-92d8-45a7-95b0-1b27b81396ff" },
+  { n = 8, title = "When I Say Wife", mbid = "9a1a61a3-0fc5-4167-a9b2-df85050cc49f" },
+  { n = 9, title = "1963", mbid = "382b9edf-fe30-4d03-81a0-d5c649c6c28f" },
+  { n = 10, title = "Monologue About Bermuda", mbid = "619ae417-21be-4abf-a8ab-af0eb00fa60e" },
+  { n = 11, title = "Our Swingin’ Pad", mbid = "124e7987-e0c9-4191-872c-e9e7c0e1fdff" },
+  { n = 12, title = "Just for Fun", mbid = "54cfea53-c55c-4cc0-8a61-927d9c5eaa24" },
+]
+
+[[release]]
+mbid = "639ea214-55b9-36f2-8cb7-20d058797e9e"
+title = "I, Jonathan"
+type = "album"
+date = "1992-09-16"
+spotify = "2RtcqYl0VAhDw9DPMEqWF5"
+tracks = [
+  { n = 1, title = "Parties in the U.S.A.", mbid = "9a128aa9-3433-46fa-b56f-260d97443c65" },
+  { n = 2, title = "Tandem Jump", mbid = "8bd27b75-3552-4464-a3da-1f6f313980dd" },
+  { n = 3, title = "You Can’t Talk to the Dude", mbid = "0681f4e4-d5e3-4c81-89e8-36267cb79b04" },
+  { n = 4, title = "Velvet Underground", mbid = "a149ac49-923e-4059-be19-128d3770b231" },
+  { n = 5, title = "I Was Dancing in the Lesbian Bar", mbid = "058eda8c-9973-4e4a-af19-c35b03cf5a10" },
+  { n = 6, title = "Rooming House on Venice Beach", mbid = "20af735e-9427-422b-b4ef-1901419f3b72" },
+  { n = 7, title = "That Summer Feeling", mbid = "1ac5f44d-5adf-4a81-9546-b9f6dfead37a" },
+  { n = 8, title = "Grunion Run", mbid = "1b53607c-e589-46c5-9594-9e4a8cf91a55" },
+  { n = 9, title = "A Higher Power", mbid = "a57b04f2-5a27-4b80-a0a2-793ab68eb1b5" },
+  { n = 10, title = "Twilight in Boston", mbid = "becc5d44-c843-4182-979e-8ed7dd4fd2b2" },
+]
+
+[[release]]
+mbid = "505a6eb8-2bf1-3712-90de-aabe43f945f7"
+title = "¡Jonathan, te vas a emocionar!"
+type = "album"
+date = "1994"
+tracks = [
+  { n = 1, title = "Pantomima de »El amor brujo«", mbid = "eabd1cf2-da9a-4123-95dc-64902bc10078" },
+  { n = 2, title = "Harpo en su harpa", mbid = "55d0eae3-bce5-45f9-9719-0c1a03d8bdfa" },
+  { n = 3, title = "No te oye", mbid = "f6e47993-5ba8-47e0-8b6a-3491b52dd4b4" },
+  { n = 4, title = "No más por fun", mbid = "f74e8825-4de9-48ab-9556-705ed5e78e79" },
+  { n = 5, title = "Papel de chicle", mbid = "7396aa13-e766-4faf-9cbe-9d37de787ac3" },
+  { n = 6, title = "Los vecinos", mbid = "5adc91c7-79af-4d49-a407-153acaa54cae" },
+  { n = 7, title = "Compadrito Corazón", mbid = "d397024b-e03e-4c30-bcb9-01484b7e7ccc" },
+  { n = 8, title = "Melodía tradicional Ecuadoriana", mbid = "84e0b92a-07e5-42cf-a1ea-919ab849a95c" },
+  { n = 9, title = "Shirin y Farad", mbid = "938afb78-37c9-4bc4-9007-3b45893558ee" },
+  { n = 10, title = "Reno", mbid = "e4a04bf0-b45c-477e-8f59-82ee8b91369d" },
+  { n = 11, title = "Cerca", mbid = "67d7148d-b8bc-42ec-ad0c-ecb86b19d397" },
+  { n = 12, title = "El U.F.O. man", mbid = "d00809d4-be31-456d-ad9f-d3e30f58b7a1" },
+  { n = 13, title = "Ahora es mejor", mbid = "5db3d98e-798d-4f44-8d59-43796bae9d78" },
+  { n = 14, title = "Sabor a mí", mbid = "d7f79787-1376-4fb5-8ad9-6a8e902c04af" },
+  { n = 15, title = "Una fuerza allá", mbid = "8b54b366-b644-4bfe-8c62-c2bd6ba3de26" },
+]
+
+[[release]]
+mbid = "0cebbfff-a27a-378f-9bbe-2256e50a101f"
+title = "You Must Ask the Heart"
+type = "album"
+date = "1995"
+tracks = [
+  { n = 1, title = "To Hide a Little Thought", mbid = "c8df04e1-0ae9-4170-95f5-f11588ea9b6a" },
+  { n = 2, title = "The Heart of Saturday Night", mbid = "9a10cefd-ab2b-4a6a-9395-ff5166dbd0b2" },
+  { n = 3, title = "Vampire Girl", mbid = "55c7974c-e52f-42a5-bde8-ee514b9d533b" },
+  { n = 4, title = "Just Because I'm Irish", mbid = "8fb6803f-a0b4-46d8-85b0-61e61344b564" },
+  { n = 5, title = "That's How I Feel", mbid = "19775a99-9acd-484d-871c-39000c5ca816" },
+  { n = 6, title = "Let Her Go Into the Darkness", mbid = "3b2de113-79d7-448b-8115-a2fba20b879b" },
+  { n = 7, title = "The Rose", mbid = "637d1a94-10ac-4926-a04e-bda6196cfce7" },
+  { n = 8, title = "You Must Ask the Heart", mbid = "0e6dd2b0-12c6-4943-b98d-b02e86e0ae48" },
+  { n = 9, title = "Nothing Can Change This Love", mbid = "b1752e35-48c9-4f62-8af3-2ddc8834f5ba" },
+  { n = 10, title = "Amorcito Corazón", mbid = "49b62e70-0d01-4045-9609-ecc808c897d4" },
+  { n = 11, title = "City vs. Country", mbid = "3820e7fd-19eb-4b18-82d1-0593bcddbe74" },
+  { n = 12, title = "Walter Johnson", mbid = "4c553b42-65eb-4fdf-b3b3-fb2772246c48" },
+  { n = 13, title = "Nishi", mbid = "263cae74-630b-4698-93f7-9f8c3627b3cc" },
+]
+
+[[release]]
+mbid = "38e99211-b5bb-3aed-bb87-d223fc2b59cd"
+title = "Surrender to Jonathan!"
+type = "album"
+date = "1996-09-10"
+tracks = [
+  { n = 1, title = "Just Look at Me", mbid = "35937232-74d7-4793-8d7d-d6551f72c6b9" },
+  { n = 2, title = "Not Just a \"Plus One\" on the Guest List Anymore", mbid = "99a2e958-d369-432c-80dc-958f47110a6b" },
+  { n = 3, title = "That Little Sleeper Car", mbid = "79134d85-e313-4d5d-87a9-99cbc2d7c9d1" },
+  { n = 4, title = "French Style", mbid = "77e9d52f-d2f7-463a-afff-ba7296b1b91d" },
+  { n = 5, title = "Surrender", mbid = "98fd63c1-63dd-4ad4-bd25-c2f4d6d010f7" },
+  { n = 6, title = "I Was Dancing in the Lesbian Bar", mbid = "a7253e59-603a-4f30-9e6c-ab660380eab4" },
+  { n = 7, title = "To Hide a Little Thought", mbid = "a04c2294-1a68-4631-a9fb-3ed1534ed102" },
+  { n = 8, title = "Egyptian Reggae", mbid = "78a58fa3-1969-4abc-9cdf-d8ff21e4ab44" },
+  { n = 9, title = "When She Kisses Me", mbid = "b81e39f2-990d-48d1-b6e3-5c34d746d2d5" },
+  { n = 10, title = "Satisfy", mbid = "d53f5f5c-c9fd-4918-a66a-03a0049aaae4" },
+  { n = 11, title = "Rock 'n' Roll Drummer Straight From the Hospy-Tel", mbid = "c3e874e1-24b9-4852-8aa2-641fa847b5d1" },
+  { n = 12, title = "My Little Girl's Got a Full Time Daddy Now", mbid = "e4131b75-af5c-4a5d-a5cd-44c804c06410" },
+  { n = 13, title = "Floatin'", mbid = "75e01713-1baf-4243-a11e-bed2947c31f9" },
+]
+
+[[release]]
+mbid = "5b5af342-af85-3f9e-bf75-6203b1700244"
+title = "I'm So Confused"
+type = "album"
+date = "1998"
+tracks = [
+  { n = 1, title = "When I Dance", mbid = "677d7af4-3e34-426c-939d-f969180e393c" },
+  { n = 2, title = "Nineteen In Naples", mbid = "8863273e-ca4a-45e6-a270-9cd1f212e18e" },
+  { n = 3, title = "I'm So Confused", mbid = "fa330ce1-e65f-407c-8fcf-2c4dfb389576" },
+  { n = 4, title = "True Love Is Not Nice", mbid = "69a9b9df-bf05-4e38-adac-8c11b17df43c" },
+  { n = 5, title = "Love Me Like I Love", mbid = "edc556fb-d5ce-4bf4-b77b-d04f8a1b4740" },
+  { n = 6, title = "Hello From Cupid", mbid = "2a9e0601-2914-45d9-b7d7-6eaa51ee0e67" },
+  { n = 7, title = "If She Don't Love Me", mbid = "e87d67ae-5da3-447b-95cf-ed5dd994fa49" },
+  { n = 8, title = "The Lonely Little Thrift Store", mbid = "0ebb75e4-dcbd-4a35-95a0-c093e5bccd41" },
+  { n = 9, title = "Affection", mbid = "da6246a8-382d-481b-a9f5-d7de3e962de4" },
+  { n = 10, title = "I Can Hear Her Fighting With Herself", mbid = "31f0726a-2a5e-405e-bde2-df4c541b9d75" },
+  { n = 11, title = "The Night Is Still Young", mbid = "a9bbac4f-94d0-45c5-a8cb-82b628651a32" },
+  { n = 12, title = "I Can't Find My Best Friend", mbid = "e21fa076-8e0c-43f9-a1e0-4f60b432b2eb" },
+]
+
+[[release]]
+mbid = "74c308c5-b3ce-40a8-b9a7-32a0c7f496fd"
+title = "Take Me to the Plaza"
+type = "album"
+date = "2001"
+tracks = [
+]
+
+[[release]]
+mbid = "483fbaf0-eca6-394c-a4a5-57959994e78c"
+title = "Her Mystery Not of High Heels and Eye Shadow"
+type = "album"
+date = "2001-10-09"
+tracks = [
+  { n = 1, title = "Her Mystery Not of High Heels and Eye Shadow", mbid = "dd161699-3279-421b-9799-65c18d36281f" },
+  { n = 2, title = "Springtime in New York", mbid = "cea5b734-6d83-4d8a-9357-d7c06279822c" },
+  { n = 3, title = "Me and Her Got a Good Thing Goin’ Baby", mbid = "9de2ae4c-aeb0-4f2e-90a0-71f333d0484d" },
+  { n = 4, title = "Couples Must Fight", mbid = "57376f8c-9801-45ea-8eca-eee26cbcf7a0" },
+  { n = 5, title = "I Took a Chance on Her", mbid = "6c3f5975-43b5-43e5-a351-79ff85aa1fea" },
+  { n = 6, title = "Maybe a Walk Home From Natick High School", mbid = "4389f4f5-fbd7-4afc-9840-09b9636e741a" },
+  { n = 7, title = "Give Paris One More Chance", mbid = "32c1fa73-8ad0-4866-aa07-6fef5eddfba2" },
+  { n = 8, title = "My Love for Her Ain’t Sad", mbid = "8b82c6da-6acc-4596-b1fb-8c822de4c02c" },
+  { n = 9, title = "Leaves on the Sidewalk After the Rain", mbid = "dbfdad1d-3681-47eb-b469-7df040bef13d" },
+  { n = 10, title = "Tonight", mbid = "d21878a3-bd72-49aa-9193-878d38f52088" },
+  { n = 11, title = "Yo tengo una novia", mbid = "b6f314bd-e377-475b-b245-a727b6c4176f" },
+  { n = 12, title = "El joven se estremece", mbid = "78f8db52-7c35-4252-850f-07fc4b42eb60" },
+  { n = 13, title = "Con el merengue", mbid = "7c6a8342-0a79-40fa-b441-977e4e5cfd76" },
+  { n = 14, title = "Vampiresa mujer (Vampir Girl)", mbid = "0ef3a83a-c8cb-4e08-9d6c-f7cdb41500c5" },
+]
+
+[[release]]
+mbid = "720e954e-cc79-3990-9f6d-f54219ee7a54"
+title = "Not So Much to Be Loved as to Love"
+type = "album"
+date = "2004-06-22"
+tracks = [
+  { n = 1, title = "Not So Much to Be Loved as to Love", mbid = "376d005a-c167-4766-a8ba-62ec9646147c" },
+  { n = 2, title = "Sunday Afternoon", mbid = "23b8ac52-e396-4947-8a10-388ece15d91d" },
+  { n = 3, title = "Vincent Van Gogh", mbid = "86af06cc-31ed-4a49-a6e0-19f445a39ad3" },
+  { n = 4, title = "Così Veloce", mbid = "b5584d17-d5cb-4c43-8adb-6646c5a8692b" },
+  { n = 5, title = "He Gave Us the Wine to Taste", mbid = "6422ea9e-cadf-4f00-9bbb-e75072480be3" },
+  { n = 6, title = "Salvador Dalí", mbid = "da34e02b-4772-442a-894c-0a8d8ce01c36" },
+  { n = 7, title = "My Baby Love Love Loves Me", mbid = "b0b0f195-270e-461b-98c4-af4b06b853e4" },
+  { n = 8, title = "In che mondo viviamo", mbid = "14345183-0f56-4757-8ab1-f6c3b966911c" },
+  { n = 9, title = "Behold the Lilies of the Field", mbid = "76a9af61-ab58-438f-9e28-9deb8508f3a9" },
+  { n = 10, title = "Les étoiles", mbid = "eea9b0a6-0ac4-441a-9c34-ab1d1fec99bd" },
+  { n = 11, title = "The World Is Showing Its Hand", mbid = "074ef319-b64a-4516-8cdf-243dedd7bf71" },
+  { n = 12, title = "Abu Jamal", mbid = "8d61e26a-ce3e-40f7-bd9a-3cd5cfc6a45e" },
+  { n = 13, title = "On a du soleil", mbid = "d31883ba-a94c-464e-a519-639dde0ac027" },
+  { n = 14, title = "I Had a Dream That the Sea", mbid = "1a8049fe-164f-4da1-adef-f36ea7f572e6" },
+  { n = 15, title = "Not So Much to Be Loved as to Love (version 2)", mbid = "7889ac35-9882-42dc-a9e6-d9c742253fdd" },
+]
+
+[[release]]
+mbid = "014ebefe-6736-4ea7-9f40-ba014e155a60"
+title = "Revolution Summer"
+type = "album"
+date = "2007"
+tracks = [
+  { n = 1, title = "Weeds Breaking Through The Concrete", mbid = "5a41adb9-496e-4f29-9d93-01874e9ec4cb" },
+  { n = 2, title = "Revolution Summer Theme", mbid = "de7e0714-3060-4165-9f44-f31a1020031a" },
+  { n = 3, title = "Francine's Theme", mbid = "a555d0ee-a539-4f5f-b1ed-05c2ba67bcdb" },
+  { n = 4, title = "A Chill In The Night Air", mbid = "243e8004-8446-4240-b6a7-2949f50a9034" },
+  { n = 5, title = "Music For Next Year's Jukebox", mbid = "f47c2cff-b5e9-4796-aa6f-19aa26cb1fa6" },
+  { n = 6, title = "Hipster Cafe", mbid = "1d63ea9b-588e-483b-83c6-a8c619c3d27a" },
+  { n = 7, title = "Vacant Lot", mbid = "12ce8bd5-6141-4d53-a507-9cd795743b0d" },
+  { n = 8, title = "Hope's Theme", mbid = "cc453d20-1b68-45c6-8751-d2051b817f9d" },
+  { n = 9, title = "Francine's Theme (Reprise)", mbid = "9351a670-82a7-48fc-ac37-d12f7fd38cf1" },
+  { n = 10, title = "Hope's Theme (Reprise)", mbid = "1ef16253-f8c3-4016-bb18-702f0ae99f26" },
+  { n = 11, title = "Weeds Breaking Through The Concrete (Reprise)", mbid = "114d3d87-8320-4176-9ea9-9b88eb79ddda" },
+  { n = 12, title = "Now What?", mbid = "8f555bff-20c4-457f-9839-f7b70775eafc" },
+]
+
+[[release]]
+mbid = "4f13c37c-49b3-4e74-a588-8a989ad90410"
+title = "You Can Have a Cell Phone That's OK but Not Me"
+type = "single"
+date = "2008"
+tracks = [
+  { n = 1, title = "You Can Have a Cell Phone That's OK but Not Me", mbid = "d8c8789f-626e-4a20-9d80-1375de2e389c" },
+  { n = 2, title = "When We Refuse to Suffer (Third version)", mbid = "290a61df-2220-492a-a28c-470a80c4a886" },
+]
+
+[[release]]
+mbid = "2ef789be-2e47-3944-96f7-7351f598efc7"
+title = "Because Her Beauty Is Raw and Wild"
+type = "album"
+date = "2008-03-01"
+spotify = "53fsfAQo2o5WJ1pBQqtt9Q"
+tracks = [
+  { n = 1, title = "Because Her Beauty Is Raw and Wild", mbid = "7f4193ae-d02c-4987-8242-9d9e820632cb" },
+  { n = 2, title = "No One Was Like Vermeer", mbid = "3fe5a841-5bec-4076-9bcb-7295534e30ac" },
+  { n = 3, title = "Time Has Been Going by So Fast", mbid = "d0c68127-bc09-4350-a3f0-71698d6ca66d" },
+  { n = 4, title = "Es Como El Pan", mbid = "b5414acd-5d73-494d-89b8-f8cd09563ec4" },
+  { n = 5, title = "Our Drab Ways", mbid = "ac7a14b0-c83e-434c-b6d7-ae02c71f3b7f" },
+  { n = 6, title = "The Lovers Are Here and They’re Full of Sweat", mbid = "10731615-0bd1-4393-83e1-f88da646c8b7" },
+  { n = 7, title = "Le Printemps Des Amoreux Est Venue", mbid = "4b6e1dbd-0d1d-447b-80f3-a0154252e3e9" },
+  { n = 8, title = "When We Refuse to Suffer", mbid = "9b80d730-6002-4827-bfb5-c6b88441fa5d" },
+  { n = 9, title = "This Romance Will Be Different for Me", mbid = "5fbb0be0-a4b5-4978-886e-760c9d73bd08" },
+  { n = 10, title = "Old World", mbid = "69466998-bab7-48ec-9455-fb44e3ebcffc" },
+  { n = 11, title = "Our Party Will Be on the Beach Tonight", mbid = "59b20e4d-9b9d-4456-974f-4d9d7e371dd5" },
+  { n = 12, title = "When We Refuse to Suffer – Second Version", mbid = "19a55964-65ac-438f-b52e-66edd7a94726" },
+  { n = 13, title = "Here It Is", mbid = "e3094864-5031-4618-ba4f-40c97c309f92" },
+  { n = 14, title = "As My Mother Lay Lying", mbid = "c4912c5a-ac5c-4f14-a621-2c5003565352" },
+]
+
+[[release]]
+mbid = "29ead4f4-f694-479b-ad7c-bead05ac1b7b"
+title = "¿A qué venimos sino a caer?"
+type = "album"
+date = "2009"
+tracks = [
+  { n = 1, title = "¿A qué venimos sino a caer?", mbid = "0407019d-2a47-4d83-8dfe-ff2f4d5d43a9" },
+  { n = 2, title = "Es como el pan", mbid = "93309aee-e3e7-48c8-ac0c-528d1283b9f8" },
+  { n = 3, title = "Vampiresa mujer", mbid = "7a94fc98-b497-4030-a269-f2dfe09bc68b" },
+  { n = 4, title = "Celestial", mbid = "5596085e-8203-46a2-bb01-c7997025ea67" },
+  { n = 5, title = "Le printemps des amoureux est venu", mbid = "509a07c5-79a5-4152-bc11-b685790cdfb1" },
+  { n = 6, title = "Cosi veloce", mbid = "8efc6be3-606b-48e7-b955-c548c636052c" },
+  { n = 7, title = "El joven se estremece", mbid = "45dd6158-b944-4eeb-b7fe-af352df4392b" },
+  { n = 8, title = "Yo tengo una novia", mbid = "ac63b103-5d5b-4f74-b957-6578786dae36" },
+  { n = 9, title = "In che mondo viviamo", mbid = "9f60a3fb-89c5-4afa-a1ca-f362e04f4e4a" },
+  { n = 10, title = "Silence alors, silence", mbid = "8526c290-2440-4956-9367-a71250ae33d9" },
+  { n = 11, title = "My Baby Loves Loves Loves Me", mbid = "4ee30399-7f80-4ca5-8004-a2d18400aa56" },
+  { n = 12, title = "Ha muerto la rosa", mbid = "8cf30d42-a570-499e-bb51-047c16dfb4f3" },
+]
+
+[[release]]
+mbid = "750318c7-9970-4fdb-9879-c949a1ce43e1"
+title = "O Moon, Queen of Night on Earth"
+type = "album"
+date = "2010-11-09"
+tracks = [
+  { n = 1, title = "O Moon, Queen of Night on Earth", mbid = "c7324c3a-aaa7-4ae8-b94c-4da5b266fb1d" },
+  { n = 2, title = "These Bodies That Came to Cavort", mbid = "14ee65e0-992e-40cf-8341-fb850170695f" },
+  { n = 3, title = "If You Want to Leave Our Party Just Go", mbid = "8c45fe95-33d1-4259-bedd-d351cfe1521b" },
+  { n = 4, title = "I Was the One She Came For", mbid = "87b233fb-9591-4dc7-885f-11ebdfee1d9f" },
+  { n = 5, title = "Sa Voix M'Atisse", mbid = "38b84dd7-dd02-4166-9138-ae41dd20a6d6" },
+  { n = 6, title = "We'll Be the Noise, We'll Be the Scandal", mbid = "9817bf84-3997-4516-a6b1-74c8b7e0c741" },
+  { n = 7, title = "The Sea Was Calling Me Home", mbid = "c1c1f159-b4e1-4b39-b595-888d7369d37f" },
+  { n = 8, title = "Winter Afternoon by B.U. in Boston", mbid = "8a24fdc7-d9ae-49a9-8bd9-d19528ea21c7" },
+  { n = 9, title = "The Bitter Herb", mbid = "3a937d5a-b385-420a-9650-3632022f87f6" },
+  { n = 10, title = "Sa Voix M'Atisse (reprise)", mbid = "c22a6eae-854d-40d1-8969-0543b2429597" },
+  { n = 11, title = "My Affected Accent", mbid = "be98d4b7-0384-4935-bf55-c3f23c2f76bb" },
+  { n = 12, title = "Even Though I Know I Am the Wind and the Sun, I", mbid = "7bed165d-5a83-4c17-8bcb-25161fd05c7f" },
+  { n = 13, title = "The Sea Was Calling Me Home - (reprise)", mbid = "a1184b7e-ea5f-4b1c-bb16-e17850f858be" },
+  { n = 14, title = "It Was Time for Me to Be With Her", mbid = "0a839918-b90c-4921-9f2c-989853e49d9f" },
+]
+
+[[release]]
+mbid = "01d2c026-d21f-457f-977d-e27683e3fcf1"
+title = "Keith b/w They Showed Me The Door To Bohemia"
+type = "album"
+date = "2015-03-01"
+tracks = [
+  { n = 1, title = "Keith", mbid = "89b12610-775b-44e7-ba78-44e63a319669" },
+  { n = 2, title = "They Showed Me The Door To Bohemia", mbid = "9cf55269-91a3-481a-8e4c-93abeb55a3c6" },
+]
+
+[[release]]
+mbid = "d13cd62d-7495-4532-83a9-4edcf985a8ae"
+title = "Ishkode! Ishkode!"
+type = "album"
+date = "2016"
+tracks = [
+  { n = 1, title = "Whoa! How Different We All Are!", mbid = "217d201a-5e6e-4a8e-aca1-134f607f21c8" },
+  { n = 2, title = "Ishkode! Ishkode!", mbid = "ca594719-a4b6-4ec5-a301-3a63c72ceb52" },
+  { n = 3, title = "Wait! Wait!", mbid = "bbb59fb8-e099-4f2c-8e83-3dab7a677e91" },
+  { n = 4, title = "O Sun!", mbid = "aadb849a-8220-4d06-a9a4-92f5d19e859d" },
+  { n = 5, title = "Without the Heart for Chaperone", mbid = "3f3b4281-d576-4304-b067-8b5e722f93cf" },
+  { n = 6, title = "'A Nnammurata Mia", mbid = "1c0d8a24-4f57-41c9-858f-005587818209" },
+  { n = 7, title = "Let Me Do This Right!", mbid = "7248ac85-d11f-4eb2-8c87-0940a8c54688" },
+  { n = 8, title = "But Then Ego Went Away", mbid = "fd1dea7d-c1bc-4d2d-9353-383276fad4c4" },
+  { n = 9, title = "Outside O' Duffys", mbid = "e0475b0c-6899-4c9e-bf45-9f31080aa443" },
+  { n = 10, title = "Longtemps", mbid = "d800e2b8-b22b-4cdf-9700-bc15e4d3bbff" },
+  { n = 11, title = "Mother I Give You My Soul Call", mbid = "9a2bf6ed-c665-481e-8aaf-22355f67aaaf" },
+]
+
+[[release]]
+mbid = "4da9729e-47cd-4b74-9241-78d5cdbe7d3d"
+title = "People Are Disgusting"
+type = "single"
+date = "2016-11-12"
+tracks = [
+  { n = 1, title = "People Are Disgusting", mbid = "7b2a378c-0823-4525-b93b-8712eb707a74" },
+]
+
+[[release]]
+mbid = "9347f47f-5cdb-4893-80ac-05884187854c"
+title = "That's All We Need At Our Party"
+type = "album"
+date = "2016-11-15"
+tracks = [
+  { n = 1, title = "That's All We Need At Our Party", mbid = "fa57f867-5106-4ec2-820e-96f47bffc210" },
+  { n = 2, title = "Sad Trumpets Of Afternoon", mbid = "d5cee609-71d6-44f8-a126-58eb906b2084" },
+]
+
+[[release]]
+mbid = "c6fe2de7-b269-4cde-9874-5f6d8c4d62ae"
+title = "She's So From Somewhere Else"
+type = "single"
+date = "2017-05-22"
+tracks = [
+  { n = 1, title = "She's So From Somewhere Else", mbid = "01baf67e-fc01-489f-b1b9-3021fd233a7a" },
+]
+
+[[release]]
+mbid = "50e6a39f-e29e-4222-a92f-be52ecf5dae0"
+title = "Penchant For The Stagnant b/w Not So Much To Be Loved As To Love"
+type = "ep"
+date = "2018-03-01"
+tracks = [
+  { n = 1, title = "Penchant For The Stagnant", mbid = "5c3d5274-f898-49a2-a11c-b6498b05ca70" },
+  { n = 2, title = "Not So Much To Be Loved As To Love", mbid = "631b38ed-31c3-48a5-b0ee-8e1149491de0" },
+]
+
+[[release]]
+mbid = "8a764986-2864-42d3-8aa5-87840109ef55"
+title = "SA!"
+type = "album"
+date = "2018-10-02"
+tracks = [
+  { n = 1, title = "SA", mbid = "dd97f61a-d429-478e-8d02-05a9950da0dd" },
+  { n = 2, title = "My Love She Is From Somewhere Else", mbid = "845273ca-ce66-4e76-b1be-5e3339e4ba79" },
+  { n = 3, title = "The Fading Of An Old World", mbid = "70d7a1f2-525f-4114-a24a-99ad81802adb" },
+  { n = 4, title = "O Mind! Let Us Go Home", mbid = "3ef1b360-f0df-42a7-b4d0-3dd6599ac1d9" },
+  { n = 5, title = "A Penchant For The Stagnant", mbid = "9259e629-10b9-43d9-aff4-cb2e22279885" },
+  { n = 6, title = "O Mind! Just Dance!", mbid = "f41f2726-78f3-4d32-9160-96c5dd55b9e7" },
+  { n = 7, title = "This Lovers' Lane Is Very Narrow", mbid = "944ba271-f663-4956-a16d-f4fbeade1809" },
+  { n = 8, title = "¡Alegre Soy!", mbid = "d7084614-d1e2-4d2d-bc48-7cc8b08a2e40" },
+  { n = 9, title = "Yes, Take Me Home", mbid = "7802ddff-bb85-459f-9dfe-8c4c6c890019" },
+  { n = 10, title = "And Do No Other Thing", mbid = "454c4340-1f88-4872-9a8c-38c0c3e332be" },
+  { n = 11, title = "The Sad Trumpets Of Afternoon", mbid = "b903724e-8037-4e42-ac89-6350f17ac19f" },
+  { n = 12, title = "SA", mbid = "2a51212e-4291-4a2d-8271-f32e7a1e6c08" },
+]
+
+[[release]]
+mbid = "fe077b08-df96-43e8-bb70-2f8d8c124ed4"
+title = "Just a Spark, on Journey From the Dark: First Episode"
+type = "single"
+date = "2020-09-01"
+tracks = [
+  { n = 1, title = "First Episode: Just a Spark, on Journey From the Dark", mbid = "0a846842-55e5-4119-8ddc-e254d5f2f7a1" },
+]
+
+[[release]]
+mbid = "d02add3b-edff-4135-849e-a41a55a7a7bd"
+title = "Just a Spark, on Journey From the Dark: Second Episode, Want to Visit My Inner House?"
+type = "single"
+date = "2020-09-15"
+tracks = [
+  { n = 1, title = "Second Episode: Want to Visit My Inner House?", mbid = "1918bca7-5559-470d-914c-fd102ac3f0f1" },
+]
+
+[[release]]
+mbid = "acee8d80-f235-4437-9c56-3a35bc2d7b7e"
+title = "Want to Visit My Inner House?"
+type = "album"
+date = "2022-01-26"
+tracks = [
+  { n = 1, title = "Want to Visit My Inner House?", mbid = "f3945617-306d-4af0-9e08-c8056a152785" },
+  { n = 2, title = "Me and Her and the Beach", mbid = "2d32cf69-e071-4881-9fba-f7d3d53d8150" },
+  { n = 3, title = "This Is One Sad World", mbid = "41ebd4db-87b0-4b18-a6a5-b5ebdff78efa" },
+  { n = 4, title = "When She Is Walking Up the Street Towards Me", mbid = "2e42a855-dbfc-4091-901e-4b57a917de75" },
+  { n = 5, title = "This Kind of Weather Is for Me", mbid = "b888fb56-48eb-4fbb-b6be-75119657dc8f" },
+  { n = 6, title = "Distant Are the Stars", mbid = "0d8bad97-fdb2-43dc-b7ad-15868026c43c" },
+  { n = 7, title = "I Had to See the Harm I’d Done Before I Could Change", mbid = "421f9273-fd7b-4466-82e1-e40efade6682" },
+  { n = 8, title = "Shameless, Shameless", mbid = "9c6c05c0-ca69-41a7-b1d7-3afc34867df3" },
+  { n = 9, title = "Sento, Sento", mbid = "56868c68-6e75-4cf5-9c53-223e3f6aaf7a" },
+  { n = 10, title = "Want to Visit My Inner House? (reprise)", mbid = "6970ab15-0d12-4d0c-a1e1-37fb2275feb9" },
+]
+
+[[release]]
+mbid = "795ca664-b6fd-41f9-a9ba-974f628a5be3"
+title = "Cold Pizza & Other Hot Stuff EP"
+type = "album"
+date = "2022-03-18"
+tracks = [
+  { n = 1, title = "Cold Pizza", mbid = "1953352f-1533-4cd9-90bb-69e45012eda8" },
+  { n = 2, title = "New Kind of Neighborhood", mbid = "d8aa831b-473e-41d5-9efb-3b6bd2ef44f0" },
+  { n = 3, title = "To Celebrate, to Adore", mbid = "a3557cae-cb33-4dda-9cb1-4dae8355fd65" },
+  { n = 4, title = "La Bamba", mbid = "693fccb3-806f-4d22-8280-2aab695f56ef" },
+  { n = 5, title = "Guitar in Orange Drums in Pale Purple", mbid = "c6bfc8e0-9876-4480-9c9d-c6d3fa59a447" },
+  { n = 6, title = "Everybody Loves Dolly", mbid = "89621e3c-58f6-47a2-a2f3-8e4424658e0e" },
+]
+
+[[release]]
+mbid = "2f842e03-920e-49f0-bea8-85d74ec6a4e0"
+title = "Jonathan Richman / Yatasamaroun EP"
+type = "album"
+date = "2023-03-02"
+tracks = [
+  { n = 1, title = "Yatasamaroun", mbid = "5a68609a-3364-4f34-b2cb-6024497e53b6" },
+  { n = 2, title = "Yatasamaroun - Extended Mix", mbid = "9d057053-bdfe-415d-a6ee-a3ae22d7e22a" },
+  { n = 3, title = "En la Discoteca Reggaeton", mbid = "92b51f8e-4936-4231-b944-2b06aad096c3" },
+  { n = 4, title = "I'm in a Dancing Mood", mbid = "7e2396f7-6c36-49aa-bb60-6ad186364280" },
+]
+
+[[release]]
+mbid = "764a9ba3-9a07-4f05-8e6c-06f4328f9e9c"
+title = "Only Frozen Sky Anyway"
+type = "album"
+date = "2025-07-04"
+tracks = [
+  { n = 1, title = "I Was Just a Piece of Frozen Sky Anyway", mbid = "e82b1122-f43f-481c-bc89-fd6f957276a6" },
+  { n = 2, title = "But We Might Try Weird Stuff", mbid = "0c2c526e-000c-44e6-8198-bc010e376d73" },
+  { n = 3, title = "Night Fever", mbid = "f9e46871-945a-475b-b6df-a718b24df137" },
+  { n = 4, title = "You Need Me Too", mbid = "6723f11f-fc6c-4aa4-b14d-0baf1d1d6da7" },
+  { n = 5, title = "The Dog Star", mbid = "939ff1ea-e652-4f0c-bb0a-a6c5bc0bdc1c" },
+  { n = 6, title = "Se va pa'volver", mbid = "26ffb12e-fef4-4996-b53b-e34e9c1c3954" },
+  { n = 7, title = "That Older Girl", mbid = "23ef5730-ebc9-4e01-bee9-a66a601fe28c" },
+  { n = 8, title = "Little Black Bat", mbid = "e1210c11-3fc8-474e-9b13-5945a3a0a3d5" },
+  { n = 9, title = "O Guitar", mbid = "58e28352-4716-4703-9edb-62bb822d05cd" },
+  { n = 10, title = "David & Goliath", mbid = "f578aad0-5a90-44a1-8fef-6d4dc683ea37" },
+  { n = 11, title = "The Wavelet", mbid = "acc5022f-2e4e-4911-994a-73a87ba59963" },
+  { n = 12, title = "I Am the Sky", mbid = "076e40f5-dd39-4832-b11d-f29d454f1843" },
+]

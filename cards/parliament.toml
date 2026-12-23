@@ -1,0 +1,14 @@
+format = 1
+name = "Parliament"
+mbid = "d1947987-9614-49ae-bd36-8000e6b6f7d0"
+spotify = "5SMVzTJyKFJ7TUb46DglcH"
+begin = "1968"
+end = "1980"
+origin = "Plainfield"
+
+tags = ["us", "60s"]
+
+links = [
+  { to = "george-clinton", type = "member", note = "member (…–…)" },
+  { to = "fred-wesley", type = "member", note = "member (1975–…)" },
+]

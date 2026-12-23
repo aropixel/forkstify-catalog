@@ -1,0 +1,446 @@
+format = 1
+
+[[release]]
+mbid = "df936d57-468d-3ba7-b437-f7b557241635"
+title = "Dust Bowl Ballads"
+type = "album"
+date = "1940-07"
+spotify = "3DNbNDMcZhfVGd0LaGZMEy"
+tracks = [
+  { disc = 1, n = 1, title = "Talkin’ Dust Bowl Blues", mbid = "c98babfb-bdf9-41fc-9476-3367e6b9c55e" },
+  { disc = 1, n = 2, title = "Blowin’ Down This Road", mbid = "6ccecdda-2939-41ae-b263-2db88639d056" },
+  { disc = 2, n = 1, title = "Do Re Mi", mbid = "580f7ebe-a80a-4920-9b81-b64fa1df5c2b" },
+  { disc = 2, n = 2, title = "Dust Cain’t Kill Me", mbid = "e89b27f5-c070-4738-bb5b-32d6c167adc5" },
+  { disc = 3, n = 1, title = "Tom Joad, Part 1", mbid = "538e460a-9775-456b-95b1-b40fe0ad2d01" },
+  { disc = 3, n = 2, title = "Tom Joad, Part 2", mbid = "618b3ffe-8680-4cff-bad8-325d6e977166" },
+]
+
+[[release]]
+mbid = "7327534b-323e-4354-95ac-88d012c94242"
+title = "Dust Bowl Singles"
+type = "single"
+date = "1940-07"
+tracks = [
+  { n = 1, title = "Talkin' Dust Bowl Blues", mbid = "c98babfb-bdf9-41fc-9476-3367e6b9c55e" },
+  { n = 2, title = "Blowin' Down This Road", mbid = "58fdaef2-3525-4605-9feb-6ef5d94deab2" },
+]
+
+[[release]]
+mbid = "fe170dc3-39e3-415f-aead-76aa0b397b18"
+title = "Songs for Victory: Music for Political Action"
+type = "album"
+date = "1944"
+spotify = "5AOan2R8xQycaBv7b7TsZY"
+tracks = [
+  { disc = 1, n = 1, title = "Hold the Fort We Shall Not Be Moved", mbid = "5afec6e7-134c-426d-874c-389814ca8cea" },
+  { disc = 1, n = 2, title = "Hold On", mbid = "3a8fd1b3-440d-43eb-84de-a02b0fb1c500" },
+  { disc = 2, n = 1, title = "UAW-CIO", mbid = "54c252c6-6632-47c2-a0b1-4ed55502e527" },
+  { disc = 2, n = 2, title = "A Dollar Ain't a Dollar Any More", mbid = "eb5f3a1d-22ab-4300-bcbc-8b12e4210c6c" },
+  { disc = 3, n = 1, title = "Sally Don't You Grieve", mbid = "eabe5db8-528b-41f5-8c34-3e842e4fd8c6" },
+  { disc = 3, n = 2, title = "Jim Crow", mbid = "370dce42-d9eb-4881-801e-97040ffcf4b1" },
+]
+
+[[release]]
+mbid = "4d97dcf0-b59e-3515-9bf7-df988e99c758"
+title = "Struggle"
+type = "album"
+date = "1945"
+tracks = [
+  { disc = 1, n = 1, title = "Buffalo Skinners", mbid = "2e335482-48a3-4241-8e51-861a5927bbea" },
+  { disc = 1, n = 2, title = "Pretty Boy Floyd", mbid = "c26055dd-cfb0-4f13-b649-507e48d9acb2" },
+  { disc = 2, n = 1, title = "Ludlow Massacre", mbid = "935ff398-71e6-4179-b582-43267f77461a" },
+  { disc = 2, n = 2, title = "1913 Massacre", mbid = "de030982-5e4a-446c-80eb-ee43571a7f65" },
+  { disc = 3, n = 1, title = "Lost John", mbid = "01ff7f46-490e-49cb-9ffe-5fd77ca1b757" },
+  { disc = 3, n = 2, title = "Union Burying Ground", mbid = "f1342dd9-272d-487f-a196-dfc8ae7e429f" },
+]
+
+[[release]]
+mbid = "c30e848c-17c7-488b-9586-6bd4fc4549e6"
+title = "Songs by Woody Guthrie"
+type = "album"
+date = "1945-01"
+tracks = [
+  { disc = 1, n = 1, title = "Talking Sailor", mbid = "26b5ad38-1f30-4977-b58b-b72fc8671896" },
+  { disc = 1, n = 2, title = "Coolee Dam", mbid = "f95cde71-a4bf-4075-97ef-7990b900e60f" },
+  { disc = 2, n = 1, title = "Ranger's Command", mbid = "6071561e-0a45-41d7-9ebb-6720f65e751e" },
+  { disc = 2, n = 2, title = "Gypsy Davy", mbid = "fbb0ba4c-3c83-41a7-8e33-cca77b237b4f" },
+  { disc = 3, n = 1, title = "Jesus Christ", mbid = "96bb04d0-76ac-4c90-8f20-d260ddd68c90" },
+  { disc = 3, n = 2, title = "N. Y. Town", mbid = "e73b4b7c-77d7-4897-a2a5-a96c20a3847d" },
+]
+
+[[release]]
+mbid = "e4c64658-e48a-3db8-b2ec-797024daa317"
+title = "Nursery Days"
+type = "album"
+date = "1946"
+tracks = [
+  { disc = 1, n = 1, title = "Wake Up", mbid = "b36a4498-2240-4429-afee-0bd4c67a6b82" },
+  { disc = 1, n = 2, title = "Clean-O", mbid = "bfe19628-3123-426f-8f6b-986b650d6f8a" },
+  { disc = 2, n = 1, title = "Dance Around", mbid = "20646258-aaef-4e54-8e0b-f250274eeb79" },
+  { disc = 2, n = 2, title = "Put Your Finger in the Air", mbid = "4d2bcf42-0954-427c-80bc-1ac9a65b8bd7" },
+  { disc = 3, n = 1, title = "Don't You Push Me", mbid = "a7f70d4e-f7ab-406e-acc4-043d8b515023" },
+  { disc = 3, n = 2, title = "Jig Along Home", mbid = "53eec733-d962-4059-87d1-1fd61e95f6ce" },
+]
+
+[[release]]
+mbid = "4ffb7557-ec0e-40cb-957b-d71e446cb53b"
+title = "Midnight Special"
+type = "album"
+date = "1947"
+tracks = [
+  { disc = 1, n = 1, title = "Midnight Special", mbid = "214a7c3a-e8a7-4863-b531-d07062c6e0d8" },
+  { disc = 1, n = 2, title = "Ham & Eggs", mbid = "6d004bbd-8b13-4852-9b43-dffebd2f90b4" },
+  { disc = 2, n = 1, title = "Grey Goose", mbid = "24c93831-37f0-4e63-ab7b-3945be5dad54" },
+  { disc = 2, n = 2, title = "Yellow Gal", mbid = "21caab32-36b7-41a6-b6b5-ea3c61c5d095" },
+  { disc = 3, n = 1, title = "Alabama Bound", mbid = "0f9d6477-76e4-4d89-893a-924dca593dec" },
+  { disc = 3, n = 2, title = "Stewball", mbid = "542e3914-718c-45fd-987d-fa74b91601cf" },
+]
+
+[[release]]
+mbid = "03123763-febe-4bf8-88c6-6fcdbbd21dc8"
+title = "Songs to Grow On (Work Songs)"
+type = "album"
+date = "1947"
+tracks = [
+  { disc = 1, n = 1, title = "Build a House", mbid = "0b2feefc-d624-403b-a292-09016d2f8f97" },
+  { disc = 1, n = 2, title = "Pretty and Shinyo", mbid = "3c1a0230-0a52-401d-b85e-4159d0d755b9" },
+  { disc = 2, n = 1, title = "Needle Sing", mbid = "2548655a-c355-48f4-9d98-842e232f77ba" },
+  { disc = 2, n = 2, title = "Pick It Up", mbid = "69b1dcbb-2a99-492b-a960-cd0ce013630e" },
+  { disc = 3, n = 1, title = "My Little Seed", mbid = "b821b585-c050-45bd-ba17-41330ffdf2ee" },
+  { disc = 3, n = 2, title = "All Work Together", mbid = "be48b723-3e36-42d8-9be0-45f802214e4d" },
+]
+
+[[release]]
+mbid = "39c7cb1e-f279-4499-bd68-5f2245fe4b21"
+title = "Ballads from the Dust Bowl"
+type = "album"
+date = "1948"
+tracks = [
+  { disc = 1, n = 1, title = "Pastures of Plenty", mbid = "3597272e-aa69-4949-927f-328216a3203d" },
+  { disc = 1, n = 2, title = "Hard Traveling", mbid = "574cf115-9526-452a-9949-3d1dd55b428a" },
+  { disc = 2, n = 1, title = "Rambling Blues", mbid = "c71f45a4-fb2d-4981-92f7-970994417116" },
+  { disc = 2, n = 2, title = "When the Curfew Blows", mbid = "56061bac-6b92-4153-8a6e-7634494d3b38" },
+  { disc = 3, n = 1, title = "Talking Columbia Blues", mbid = "265ca943-4b4a-431e-9501-56e7f537beaa" },
+  { disc = 3, n = 2, title = "My New Found Land", mbid = "795441e6-d4c9-424b-983d-1dc094ec31ba" },
+]
+
+[[release]]
+mbid = "98d971d8-348e-430b-a1c0-25e498b59e01"
+title = "Bound for Glory (The Songs and Story of Woody Guthrie)"
+type = "album"
+date = "1956"
+tracks = [
+  { n = 1, title = "Stagolee", mbid = "e38a4d59-9097-4c52-bd0a-6469a816bddb" },
+  { n = 2, title = "Children's Songs: Little Sugar / My Daddy / Swimmy Swim Swim", mbid = "dd9524a8-0d07-4820-bbfe-653a248a04b5" },
+  { n = 3, title = "Vigilante Man", mbid = "de323ded-9227-4fc8-bf1e-134ed8c6abda" },
+  { n = 4, title = "Do Re Mi", mbid = "caaf9493-c793-4532-aad8-450452aedea5" },
+  { n = 5, title = "Pastures of Plenty", mbid = "5c2767f0-87e0-4d48-95fb-0bcf37df3449" },
+  { n = 6, title = "Grand Coulee Dam", mbid = "57561b47-c8f5-491d-b020-25e183b4eb83" },
+  { n = 7, title = "This Is Your Land", mbid = "9c96b62e-798d-4ae9-a266-2131ae6a445e" },
+  { n = 8, title = "Fishing (Talking Blues)", mbid = "d23fb686-05e8-480e-9c65-25b600fafe04" },
+  { n = 9, title = "Reuben James", mbid = "e72f4edb-e783-44d0-8409-c433e6c02a0d" },
+  { n = 10, title = "Jesus Christ", mbid = "9c2062f2-2351-455a-b1b6-97b9e083b234" },
+  { n = 11, title = "There's a Better World A-Coming", mbid = "fb0f5931-6b75-44e7-aff0-bd076be5d24d" },
+]
+
+[[release]]
+mbid = "0e25657d-93cb-38ca-88cd-2d7219d02aba"
+title = "Library of Congress Recordings"
+type = "album"
+date = "1964"
+spotify = "4iivcPAy7rSv4eY2PKOIfz"
+tracks = [
+  { disc = 1, n = 1, title = "Lost Train Blues", mbid = "e6032365-9d3a-4317-95fa-c7bb30bb5547" },
+  { disc = 1, n = 2, title = "Railroad Blues", mbid = "e36c75c9-cf25-447c-bf54-250575f10d1a" },
+  { disc = 1, n = 3, title = "Rye Whiskey", mbid = "1e7d82d1-0959-4129-bde9-a6af1438b454" },
+  { disc = 1, n = 4, title = "Old Joe Clark", mbid = "56b76afc-7cf6-4c57-b556-87795ad77f1c" },
+  { disc = 1, n = 5, title = "Beaumont Rag", mbid = "11b6a72b-2a4b-425e-a15a-5724d3535263" },
+  { disc = 1, n = 6, title = "Texas Oil Field", mbid = "0b4535f9-ce0c-4aea-8c2b-02bcfa5c71a9" },
+  { disc = 1, n = 7, title = "Greenback Dollar", mbid = "08f83499-f885-4e8f-82e5-7a318923371f" },
+  { disc = 1, n = 8, title = "Boll Weevil Song", mbid = "1b95bbfc-52a7-47d6-8d2e-bcb90dfa993e" },
+  { disc = 1, n = 9, title = "So Long, It’s Been Good to Know You", mbid = "4dd2c24d-a311-49ca-b362-5a1611635db6" },
+  { disc = 1, n = 10, title = "Talking Dust Bowl Blues", mbid = "a81b7ea8-fa82-4466-9f82-3d72e3bf7b4f" },
+  { disc = 1, n = 11, title = "Do‐Re‐Mi", mbid = "0808c854-51a9-48ef-bdfd-0d16e9f305f5" },
+  { disc = 2, n = 1, title = "Hard Times", mbid = "fe11bc0d-9767-4523-892b-f692f8528c20" },
+  { disc = 2, n = 2, title = "Pretty Boy Floyd", mbid = "1d1801e5-12d5-4abb-baaf-14c392aa62b1" },
+  { disc = 2, n = 3, title = "They Laid Jesus Christ in His Grave", mbid = "e40970dc-1cfe-47bc-9983-49da5d09e9cc" },
+  { disc = 2, n = 4, title = "Jolly Banker", mbid = "701a5b2d-9a52-47e2-8d0a-a971ac2481d2" },
+  { disc = 2, n = 5, title = "I Ain’t Got No Home", mbid = "2740bacd-cff0-47ab-ad08-409ee8501b45" },
+  { disc = 2, n = 6, title = "Dirty Overalls", mbid = "4f9530de-bc13-4014-bb1f-6a14820b0160" },
+  { disc = 2, n = 7, title = "Chain Around My Leg", mbid = "5ecd1037-5edf-4a35-9ffb-e4e8f5752f48" },
+  { disc = 2, n = 8, title = "Worried Man Blues", mbid = "68767159-b9dd-46d9-adfa-91a561251083" },
+  { disc = 2, n = 9, title = "Lonesome Valley", mbid = "659ff5c4-fd7f-4fad-80a4-3637efd36921" },
+  { disc = 2, n = 10, title = "Walking Down That Railroad Line", mbid = "5818bb5c-c48a-4719-8141-f5449a40ad99" },
+  { disc = 3, n = 1, title = "Goin’ Down That Road Feeling Bad", mbid = "3adafd85-a783-4a4d-99cd-aa4c9e7afc3a" },
+  { disc = 3, n = 2, title = "Dust Storm Disaster", mbid = "2e1cedd5-a4e9-4fda-b714-84031833ecb4" },
+  { disc = 3, n = 3, title = "Foggy Mountain Top", mbid = "f17f5d7b-5990-4aa5-8cfa-ffc7feff5a34" },
+  { disc = 3, n = 4, title = "Dust Pneumonia Blues", mbid = "27aaca62-9aef-4f4e-bda3-9d6fa5d113e9" },
+  { disc = 3, n = 5, title = "California Blues", mbid = "b9da6fdf-c4c6-4a22-a02a-6ae94aaa4233" },
+  { disc = 3, n = 6, title = "Dust Bowl Refugees", mbid = "df391b3c-369e-4a7e-9ee9-8c5a304bc67c" },
+  { disc = 3, n = 7, title = "Will Rogers Highway", mbid = "c56d3a0b-9de1-4587-9221-fc1770d322fb" },
+  { disc = 3, n = 8, title = "Los Angeles New Year’s Flood", mbid = "512d8737-537a-40a0-8880-97349ff2e896" },
+]
+
+[[release]]
+mbid = "a0f84422-41e7-31fc-9c85-693feeb04d79"
+title = "Ballads of Sacco & Vanzetti"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "I Just Want to Sing Your Name", mbid = "3e7c965e-413a-4984-a10c-ad595b650294" },
+  { n = 2, title = "Red Wine", mbid = "b8cf4789-5ad8-4896-8f4f-e621a4536c71" },
+  { n = 3, title = "You Souls of Boston", mbid = "c89c5ed9-f1fd-4d4e-a93f-d4b9ffe3192c" },
+  { n = 4, title = "Suassos Lane", mbid = "ef408deb-3a1c-4c86-897e-b9b23b98635e" },
+  { n = 5, title = "The Flood and the Storm", mbid = "db5e166d-f9c1-4b9f-9224-b6ba40609c49" },
+  { n = 6, title = "Vanzetti's Rock", mbid = "9d1212ff-34ef-4ceb-add4-0b1f6d604825" },
+  { n = 7, title = "Root Hog and Die", mbid = "1004fdb6-7b7f-4a2a-952e-cb27908d96bd" },
+  { n = 8, title = "Old Judge Thayer", mbid = "a73beff6-8943-4b57-a0aa-8a016c50c043" },
+  { n = 9, title = "We Welcome to Heaven", mbid = "73f7b9e7-2a24-4166-ba88-8eeb7eaa2fb0" },
+  { n = 10, title = "Vanzetti's Letter", mbid = "ae9cd2c9-7ba4-4647-9d3f-fc4c0fd2107d" },
+  { n = 11, title = "Two Good Men", mbid = "3bfba674-0aff-4064-8bd7-0f16ff310bc3" },
+  { n = 12, title = "Sacco's Letter to His Son", mbid = "5634bcfe-708e-4c53-ab69-4e606a56797b" },
+]
+
+[[release]]
+mbid = "f7e2782c-c238-4875-8f88-9a92fef3b448"
+title = "This Land Is Your Land"
+type = "album"
+date = "1967"
+tracks = [
+  { n = 1, title = "Talking Columbia", mbid = "10baa7d8-7cad-4934-afba-840bf49484f6" },
+  { n = 2, title = "Pastures of Plenty", mbid = "4368ef0e-93fe-4066-a7ce-625414c73bed" },
+  { n = 3, title = "New Found Land", mbid = "f91473c8-d0bb-49ff-aac6-b3db06d67d27" },
+  { n = 4, title = "Oregon Trail", mbid = "b61fd59d-5aa4-4523-bf18-01429a43ff80" },
+  { n = 5, title = "End of My Line", mbid = "50bd5ec2-af7f-479f-9cbc-00127b782382" },
+  { n = 6, title = "This Land Is Your Land", mbid = "9c96b62e-798d-4ae9-a266-2131ae6a445e" },
+  { n = 7, title = "The Grand Coulee Dam", mbid = "c74174ea-fa14-4652-b7b0-d14de0c5d2d0" },
+  { n = 8, title = "Ramblin' Round", mbid = "17c79ef4-c399-4fca-93f9-5a6a4e3edb50" },
+  { n = 9, title = "Goin' Down the Road", mbid = "adfcd90b-b9d4-4f2b-b4b4-af1a38768297" },
+]
+
+[[release]]
+mbid = "67309672-4550-42e3-9de7-8443e4ea1878"
+title = "Original Recordings Made By Woody Guthrie 1940-1946"
+type = "album"
+date = "1977"
+tracks = [
+  { n = 1, title = "Gypsy Davey", mbid = "2058d502-153c-4adb-bff5-c9d358b1ea1b" },
+  { n = 2, title = "Jesus Christ", mbid = "28efced8-0bad-40ae-a74b-c5337cbe8076" },
+  { n = 3, title = "Pastures of Plenty", mbid = "9c332142-4c78-40be-ba19-2395635daf8b" },
+  { n = 4, title = "Columbus Georgia Stockade", mbid = "bf27ec16-6c4b-4051-949b-8dfc9fab12d0" },
+  { n = 5, title = "So Long (It's Been Good to Know Yuh) (Dusty Old Dust)", mbid = "bc35eef5-d839-481d-920a-a9976ad0afbc" },
+  { n = 6, title = "Howdido", mbid = "2043e68a-976e-41c4-a883-587088532884" },
+  { n = 7, title = "Pretty Boy Floyd", mbid = "1cc827ac-62bf-4c03-a1a5-a6a0219d1817" },
+  { n = 8, title = "Hard Travelin'", mbid = "cdd95060-576f-4ee4-8d83-f2771d245219" },
+  { n = 9, title = "Better World", mbid = "e1843b50-91ac-466c-ae6c-0c6e3d04dd30" },
+  { n = 10, title = "This Land Is Your Land", mbid = "80215c0f-f85f-497f-b170-d037c1d41ceb" },
+]
+
+[[release]]
+mbid = "3b544734-f64c-4da0-97f1-92a03d9167e5"
+title = "One of a Kind"
+type = "album"
+date = "1991"
+tracks = [
+  { n = 1, title = "Worried Man Blues", mbid = "e344a2c2-8e78-4614-a94d-8ba495b3e76c" },
+  { n = 2, title = "More Pretty Girls Than One", mbid = "b3abbe7c-2cd2-49b1-ba54-db3a1b305859" },
+  { n = 3, title = "John Henry", mbid = "1a45672f-18f7-4e82-bfad-a532473da9b3" },
+  { n = 4, title = "Ain't Gonna Be Treated This Way", mbid = "00060ff9-74b5-45ac-b38b-55c2e0874307" },
+  { n = 5, title = "Hard, Ain't it Hard", mbid = "e8745283-2a32-40f4-8dd6-2637a0fb0c65" },
+  { n = 6, title = "Pretty Boy Floyd", mbid = "e5a782f3-144e-4752-a2a5-3d0569ce11d5" },
+  { n = 7, title = "Black Jack Davies", mbid = "8a23e102-aabd-42fb-81a5-0d464096d775" },
+  { n = 8, title = "Buffalo Skinners", mbid = "51ec862a-5f27-4494-9be9-a93f3f0a4419" },
+  { n = 9, title = "Rangers Command", mbid = "f56e746c-344b-4e1f-b251-9334a7a14e0b" },
+  { n = 10, title = "Cumberland Gap", mbid = "b342a500-dc86-4991-886a-241eb3142d9e" },
+  { n = 11, title = "Ezekiel Saw The Wheel", mbid = "db4aa931-cb02-42d1-9a0d-f5b9acc9e5c3" },
+  { n = 12, title = "Sourwood Mountain", mbid = "eb5f7865-1bb2-40ff-adcb-e000a97d03a8" },
+  { n = 13, title = "Stack-O-Lee", mbid = "0681c645-2f93-4225-86ad-a5148f875f74" },
+  { n = 14, title = "Lost John", mbid = "0fbd9ccb-14e6-4a40-926a-748812459850" },
+  { n = 15, title = "Chain Gang Special", mbid = "7c5b36fd-5c01-427d-bcae-21eaaac8d6c8" },
+  { n = 16, title = "Hey Lolly Lolly", mbid = "1fb0ce42-89bc-459c-a8c0-b53abfd79ad5" },
+  { n = 17, title = "Bury Me Beneath The Willow", mbid = "dcfeab7f-c49f-460f-acfb-da056f3b1197" },
+  { n = 18, title = "Columbus Stockade Blues", mbid = "6d94b49a-9702-4549-a99a-a56c9b023495" },
+]
+
+[[release]]
+mbid = "05f3bb1f-d796-3330-9db0-a8c9c58b5a62"
+title = "Songs to Grow On for Mother and Child"
+type = "album"
+date = "1991"
+tracks = [
+  { n = 1, title = "Grassy Grass Grass (Grow, Grow, Grow)", mbid = "aefc25eb-16a8-4b90-ac5b-358e60da1c5b" },
+  { n = 2, title = "Swimmy Swim", mbid = "272f86cb-3eb5-457f-9533-ff0b42bf3ed9" },
+  { n = 3, title = "Little Sugar (Little Saka Sugar)", mbid = "8576cad0-506b-482a-9edc-b46816dd0609" },
+  { n = 4, title = "Rattle My Rattle", mbid = "9ab746e3-d0ab-4c17-9b42-b5f69f1efa02" },
+  { n = 5, title = "I Want My Milk (I Want It Now)", mbid = "c5045f9c-090b-433a-841d-7372f006b4cf" },
+  { n = 6, title = "1, 2, 3, 4, 5, 6, 7, 8", mbid = "5d94cc51-a2bf-437c-8a21-398142c7ee32" },
+  { n = 7, title = "One Day Old", mbid = "5bd04f7a-ae81-471a-981e-2a380684fdbc" },
+  { n = 8, title = "Wash‐y Wash Wash (Warshy Little Tootsy)", mbid = "f25ce557-cb73-481a-b025-6c3a5db6d68a" },
+  { n = 9, title = "I’ll Eat You, I’ll Drink You", mbid = "3211b39d-f94c-42b4-b151-2f02f42fecfc" },
+  { n = 10, title = "Make a Bobble", mbid = "b1aad101-85e9-4e24-8439-0ae9f3f19b8e" },
+  { n = 11, title = "Who’s My Pretty Baby (Hey Pretty Baby)", mbid = "07815fa2-f3e5-4367-82ab-1a49bcdb4968" },
+  { n = 12, title = "I’ll Write and I’ll Draw", mbid = "f32f2926-e454-4bdc-a3ef-6116ac71fb35" },
+  { n = 13, title = "Why, Oh Why", mbid = "e5f49103-5b78-4fd4-8f81-3e3c1e90e726" },
+  { n = 14, title = "Pick It Up", mbid = "69b1dcbb-2a99-492b-a960-cd0ce013630e" },
+  { n = 15, title = "Pretty and Shiny‐O", mbid = "3c1a0230-0a52-401d-b85e-4159d0d755b9" },
+  { n = 16, title = "Needle Sing", mbid = "2548655a-c355-48f4-9d98-842e232f77ba" },
+  { n = 17, title = "Bling‐Blang", mbid = "9cb749b0-44a5-40ac-b4a1-4f8a6dcb8ae1" },
+  { n = 18, title = "Goodnight Little Arlo (Goodnight Little Darlin’)", mbid = "06588d9b-9e86-4a00-99ec-1ff4b2df96a5" },
+]
+
+[[release]]
+mbid = "1332cd4d-8717-4adb-af9b-6923d23f6f5b"
+title = "Woody's 20 Grow Big Songs"
+type = "album"
+date = "1992"
+tracks = [
+  { n = 1, title = "Wake Up", mbid = "e97edf26-c3e7-41e2-b933-5688fff54927" },
+  { n = 2, title = "Clean-o", mbid = "96962006-e950-439f-ad6b-f76765d3a6a7" },
+  { n = 3, title = "All Work Together", mbid = "461412ab-949e-4c8a-84fc-77acd2b52306" },
+  { n = 4, title = "Dance Around", mbid = "ba01553c-fe4b-4efb-9028-fbfc9bfcf057" },
+  { n = 5, title = "Pretty and Shiny-O", mbid = "3c1a0230-0a52-401d-b85e-4159d0d755b9" },
+  { n = 6, title = "Don't You Push Me Down", mbid = "fc17fd02-17b7-44d1-80e7-04a67d389854" },
+  { n = 7, title = "Little Seed", mbid = "c37ac6d2-ab92-4d4f-abb3-fd0ae5fe18da" },
+  { n = 8, title = "Needle Sing", mbid = "391254b2-8ad3-4705-be7b-cad4381e9556" },
+  { n = 9, title = "Merry Go Round", mbid = "ad35ba94-890e-4a7e-9ae6-b3f12e8f38f5" },
+  { n = 10, title = "Howdy Doo", mbid = "020c29db-707a-4b29-900b-ecda3fad0a02" },
+  { n = 11, title = "Mailman", mbid = "7b5eb6c8-4600-4883-b1c5-9cef2a339dce" },
+  { n = 12, title = "Riding In My Car", mbid = "229da988-fe9c-44c2-9360-d8eedc1ec084" },
+  { n = 13, title = "Bling Blang", mbid = "4e716a56-bc73-4425-8bb1-a7462d383279" },
+  { n = 14, title = "Pick It Up", mbid = "a3449b53-19bc-4adf-a952-11b4299cd61d" },
+  { n = 15, title = "My Dolly", mbid = "16b65bd4-70df-465c-9a5e-81f8f9e8f415" },
+  { n = 16, title = "Put Your Finger in the Air", mbid = "1d011636-a993-4419-ac87-5c460c4ccd6f" },
+  { n = 17, title = "Race You Down The Mountain", mbid = "f7c4c868-a4d1-4ee9-8867-ea77e159f279" },
+  { n = 18, title = "Jig Along Home", mbid = "2854e777-f0b3-4eca-bea6-362e74412a02" },
+  { n = 19, title = "Little Bird", mbid = "4a56d09a-966d-4e8b-ae4d-9d1250ccfcfa" },
+  { n = 20, title = "Sleep Eye", mbid = "98a88053-a29a-4214-98c5-45e59773a91e" },
+]
+
+[[release]]
+mbid = "32f8fb2c-c2a5-3f4b-8634-2baeee7a2983"
+title = "Woody Guthrie's American Song: Cast Album"
+type = "album"
+date = "1994"
+tracks = [
+  { n = 1, title = "Hard Travelin'", mbid = "98219598-0827-4894-a6c9-0b6ff6009a6f" },
+  { n = 2, title = "So Long It's Been Good To Know You", mbid = "8ff30c23-4195-412a-b7d3-a0c527e8a647" },
+  { n = 3, title = "Oklahoma Hills", mbid = "020d7f08-1354-48a5-90b3-9fbef360be3a" },
+  { n = 4, title = "Dust Storm Disaster", mbid = "2f20fc20-9dc5-405e-9066-8aa55e218a7a" },
+  { n = 5, title = "I Ain't Got No Home", mbid = "05fe1ec5-7a91-4e61-a7cc-0c3c9f6ef832" },
+  { n = 6, title = "Bound for Glory", mbid = "5be0ee40-be3d-47f7-996a-101e3f130ca6" },
+  { n = 7, title = "Do Re Mi", mbid = "043f5e00-6129-40d6-8368-7f2b79060fbc" },
+  { n = 8, title = "Worried Man", mbid = "24b805a1-5e28-42b0-b66b-2ec571bbd392" },
+  { n = 9, title = "End of My Line", mbid = "44277c95-3d14-4ada-ad89-5a3af56378c8" },
+  { n = 10, title = "Grand Coulee Dam", mbid = "7dd4d036-184d-44f5-aee0-a8127463a4a6" },
+  { n = 11, title = "Pastures of Plenty", mbid = "c008e866-592d-45b7-a214-50a17af4562a" },
+  { n = 12, title = "I Ain't Got No Home", mbid = "bcf83371-6edc-479e-a63c-48c56e23103b" },
+  { n = 13, title = "Act II Introduction", mbid = "28582b2d-a4bf-4dc8-90d5-f0e17fd43777" },
+  { n = 14, title = "Hard, Ain't It Hard", mbid = "f3e58943-9f64-44d6-b9af-22f3047b89e5" },
+  { n = 15, title = "I Don't Feel at Home on the Bowery", mbid = "e6bc5504-5e3b-4060-99c1-7bc2d30fcd62" },
+  { n = 16, title = "Talkin' Subway", mbid = "32705df5-4bef-4544-b252-1a54a9699dcb" },
+  { n = 17, title = "Union Made", mbid = "c310998f-3ee2-45c5-bdb8-595fd20aab3c" },
+  { n = 18, title = "The Reuben James", mbid = "79149852-0268-481c-acbb-c7ada19cf50b" },
+  { n = 19, title = "Nine Hundred Miles", mbid = "310ab305-b0ea-428b-b12b-ad68ab806f16" },
+  { n = 20, title = "Deportee", mbid = "bd018cc7-d101-4c26-bced-9e5bb1f9a6b4" },
+  { n = 21, title = "Better World A Comin' Lonesome Valley", mbid = "8fd7edd8-1751-4f0b-ba6b-c41f6e5a7e9f" },
+  { n = 22, title = "This Land Is Your Land", mbid = "80b16fc7-b85e-4403-9c3f-293a533fe265" },
+]
+
+[[release]]
+mbid = "981c4709-c546-3a20-b372-2c19c202bd6d"
+title = "Long Ways to Travel: The Unreleased Folkways Masters, 1944-1949"
+type = "album"
+date = "1994-05-01"
+tracks = [
+  { n = 1, title = "Hard Travelin'", mbid = "6f15ad36-1445-4b68-bd58-aa844a86c568" },
+  { n = 2, title = "Talking Centralia", mbid = "d4a148aa-c86a-4237-b2a6-ed732b7ba231" },
+  { n = 3, title = "Farmer-Labor Train", mbid = "178b8889-df66-4d07-81d4-06d79c7ffe7f" },
+  { n = 4, title = "Harriet Tubman's Ballad", mbid = "69b79c21-7d3c-49df-83ad-8800f3f9538b" },
+  { n = 5, title = "Warden in the Sky", mbid = "7045863c-7ba3-4f1c-9e02-551657cd92fb" },
+  { n = 6, title = "Train Narration", mbid = "faee4dd4-70bd-466a-a823-dd522ce2f975" },
+  { n = 7, title = "Seattle to Chicago", mbid = "7a339438-065f-4d3d-acec-4c232ce29b33" },
+  { n = 8, title = "Rain Crow Bill", mbid = "4e761c4e-e258-44ce-92e6-5f88a940b1ef" },
+  { n = 9, title = "Along in the Sun and the Rain", mbid = "877b5882-ef9b-41ac-9f65-7b2b2d520a3b" },
+  { n = 10, title = "Budded Roses", mbid = "09248b5b-b7e2-486b-9c03-79d290b0f977" },
+  { n = 11, title = "Train Ride Medley, Part 1", mbid = "03810f53-7081-4220-88a2-d17a064e3977" },
+  { n = 12, title = "Girl I Left Behind Me", mbid = "3c738c63-5dbc-4bdb-8720-5bbc7721ee54" },
+  { n = 13, title = "Wiggledy Giggledy", mbid = "cb2c13e8-cfd4-406d-8843-c1af8fad634a" },
+  { n = 14, title = "Kissin' On", mbid = "b4e0a82a-9ea9-4e0d-af93-713206b2fc74" },
+  { n = 15, title = "Rocky Mountain Slim and Desert Rat Shorty", mbid = "888cba06-2cb1-468f-abe2-e5599ba54532" },
+  { n = 16, title = "Train Ride Medley, Part 2", mbid = "5d8bd9a6-23a3-42ba-97ab-c23ac81e75d2" },
+  { n = 17, title = "Long Ways to Travel", mbid = "18b764e6-aca9-4022-a33f-8c04768f49f7" },
+]
+
+[[release]]
+mbid = "0b7b876a-8f26-48c6-9602-3f71e48bf8f0"
+title = "Woody Guthrie - The folk Collection Disc 1"
+type = "album"
+date = "2003"
+tracks = [
+  { n = 1, title = "Gypsy Davy", mbid = "60335964-e2ba-462c-b9e2-051978ccdf8e" },
+  { n = 2, title = "More Pretty Girls Than One", mbid = "a57eed97-2f24-46e9-9f1b-cd4671940453" },
+  { n = 3, title = "Pretty Boy Floyd", mbid = "08be6e42-26fd-4a56-b0ef-d8ac6624121c" },
+  { n = 4, title = "Poor Boy", mbid = "7ea76ad6-6e93-4481-976f-e0401bca6b9d" },
+  { n = 5, title = "Hey Lolly Lolly", mbid = "81d26f18-28c1-4a62-bf84-5d61f0787bd9" },
+  { n = 6, title = "Lonesome Day", mbid = "489933a1-dab0-45df-b750-ad42a91f4ba1" },
+  { n = 7, title = "John Henry", mbid = "e71058b4-cda6-495d-8cc0-f38875d0b0c7" },
+  { n = 8, title = "Rangers Command", mbid = "040a85ab-d30c-4f5b-bea6-fc699a90204d" },
+  { n = 9, title = "Ain't Gonna be Treated this Way", mbid = "cd536213-97aa-4c1d-be61-ffe3115fe916" },
+  { n = 10, title = "Bullalo Skinners", mbid = "1444eda8-420f-4294-bf95-d7ba926bf67f" },
+  { n = 11, title = "Hard, Ain't it Hard", mbid = "ad63d448-ebd2-4bd6-993d-b02f9339795d" },
+  { n = 12, title = "Worried Man Blues", mbid = "b6c0c8da-16ed-4938-ab09-010bd5119d2f" },
+]
+
+[[release]]
+mbid = "9e91c0ef-d933-4ab1-99e6-fd4ff32d17f4"
+title = "Bound for Glory"
+type = "album"
+date = "2012-09-17"
+tracks = [
+  { n = 1, title = "Hard Travelin' (Woody Guthrie)", mbid = "538b0d75-98e8-4427-bc04-30f19f6a5148" },
+  { n = 2, title = "This Train Is Bound For Glory / The Drifters / Ain't Got No Home / So Long It's Been Good To Know Yuh (Dusty Old Dust)", mbid = "119ba8af-24a6-446c-a4f6-b737e40fb265" },
+  { n = 3, title = "Hobo's Lullaby", mbid = "8d8a917c-f2c7-42ad-8231-a4f6b9b0f1fb" },
+  { n = 4, title = "Dust Storm / Pastures Of Plenty", mbid = "aeb08576-c781-4e0e-9059-f269b45c0235" },
+  { n = 5, title = "Do Re Mi", mbid = "235ad05e-8e31-49dc-9322-b1120ffaf183" },
+  { n = 6, title = "Running For The Train / So Long It's Been Good To Know Yuh / This Train Is Bound For Glory / Arrival In Los Angeles", mbid = "3fbae87b-9d2a-4583-8542-ba1e563ad2c1" },
+  { n = 7, title = "Oklahoma Hills", mbid = "2b522d8d-0b0b-4b36-9a19-7814204ab153" },
+  { n = 8, title = "So Long It's Been Good To Know Yuh (Dusty Old Dust) / Howdido", mbid = "90cda02c-937d-4449-a3af-c5d8825e4235" },
+  { n = 9, title = "So Long It's Been Good To Know Yuh (Dusty Old Dust) / Pastures Of Plenty / Hitchhiking / Ramshackle", mbid = "997105f4-6796-4f93-aec4-a2d5c074b9bc" },
+  { n = 10, title = "Pastures Of Plenty", mbid = "fd0e8d2f-dfdc-4771-bcac-a989cf25f4b8" },
+  { n = 11, title = "Curly Headed Baby / Talking Dust Bowl Blues / This Land Is Your Land", mbid = "fe9e10ad-eef2-487c-ba61-fc754ac46fd2" },
+  { n = 12, title = "Deportee (Plane Wreck At Los Gatos)", mbid = "7285b9a8-9f75-47ff-8314-833f03c2d4fb" },
+  { n = 13, title = "Hobo's Lullaby / On The Road Again / Going Down The Road (I Ain't Going To Be Treated This Way)", mbid = "84d4beb0-4c32-4431-92d2-fef2947cb84b" },
+  { n = 14, title = "This Land Is Your Land", mbid = "73d24dab-cd52-4965-a6d7-831ca6544a23" },
+  { n = 15, title = "Suite No. 1", mbid = "4ca78e89-00fd-40b1-84cc-999bf4cf06ad" },
+  { n = 16, title = "Suite No. 2", mbid = "e8cc7d77-99ab-4de6-b766-7a88f1b709e0" },
+  { n = 17, title = "Suite No. 3", mbid = "23ba47af-b70e-4f30-8f6a-e3467a2c0f30" },
+  { n = 18, title = "This Land Is Your Land / Coda", mbid = "036baa75-088f-4697-8790-cd1cf9c9bc33" },
+]
+
+[[release]]
+mbid = "7dda66c7-0a42-42f8-b091-f36f07c05eb9"
+title = "Ballads Of A Hard Travelling Singer"
+type = "album"
+date = "2026-01-08"
+tracks = [
+  { n = 1, title = "House of the Rising Sun (2026 remaster)", mbid = "f10e3787-4a05-4ef2-8da6-4e070fd0d0ce" },
+  { n = 2, title = "Oregon Trail (2026 remaster)", mbid = "e2733435-ae2b-499c-b93b-fc02286f05a5" },
+  { n = 3, title = "Brown Eyes (2026 remaster)", mbid = "05ada37a-87e5-4a1f-9024-8d2de0190d5f" },
+  { n = 4, title = "Do-Re-Mi (2026 remaster)", mbid = "95a442f9-ee22-4ee0-9557-43896c0305ef" },
+  { n = 5, title = "Dirty Overhalls (2026 remaster)", mbid = "108a9f28-cc93-4079-84c0-b2fe2973f47d" },
+  { n = 6, title = "Dusty Old Dust (2026 remaster)", mbid = "c4793bcc-e5de-4533-b2ef-6f6ce752ff61" },
+  { n = 7, title = "Hard Travelling (2026 remaster)", mbid = "eeaef002-0b19-4ef0-8ff4-14c34162beff" },
+  { n = 8, title = "Springfield Mountain (2026 remaster)", mbid = "7e058cbe-2def-4907-ae88-3cd4a9242923" },
+  { n = 9, title = "Greenback Dollar (2026 remaster)", mbid = "2f905427-a830-4820-955c-af240b905f62" },
+  { n = 10, title = "John Henry (2026 remaster)", mbid = "6c0ded09-41e0-4b59-816e-265dcd35c5ba" },
+  { n = 11, title = "Dust Storm Disaster of 1935 (2026 remaster)", mbid = "cdcca714-6695-436d-8636-4291819caabc" },
+  { n = 12, title = "What Did the Deep Sea Say? (2026 remaster)", mbid = "27474956-fb79-4e53-aba7-f4d1c55ddd3a" },
+  { n = 13, title = "I Ain't Got No Home (2026 remaster)", mbid = "4b5ccae6-b620-4443-8515-f592e9434fe9" },
+  { n = 14, title = "Old Joe Clark (2026 remaster)", mbid = "61f31782-8fd5-492a-8c47-995a66d15f8d" },
+  { n = 15, title = "The Grapes of Wrath (2026 remaster)", mbid = "d790c58e-1cfe-4cd9-bca9-9d182b983d8c" },
+  { n = 16, title = "Dust Pneumonia (2026 remaster)", mbid = "44825e7c-bc45-4afb-b589-c6470464b116" },
+  { n = 17, title = "Will You Miss Me When I'm Gone? (2026 remaster)", mbid = "4d63195e-6a61-4efa-b3e0-756a0415b189" },
+  { n = 18, title = "We Shall Be Free (2026 remaster)", mbid = "53939868-8ba3-4add-a831-099f48fd0015" },
+  { n = 19, title = "Boll Weevil (2026 remaster)", mbid = "d8880bc4-ec60-42ed-9989-9e777f17358a" },
+  { n = 20, title = "Jackhammer Blues (2026 remaster)", mbid = "bd436f06-da2a-4365-beaa-fc36e0d86f4e" },
+]

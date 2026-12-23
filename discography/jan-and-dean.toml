@@ -1,0 +1,466 @@
+format = 1
+
+[[release]]
+mbid = "2615b4b2-43fe-4328-ae04-3f6468ced8ac"
+title = "The Jan & Dean Sound"
+type = "album"
+date = "1960"
+tracks = [
+  { n = 1, title = "Clementine", mbid = "a241bbe4-0a6c-42ce-9762-822c69cb13b0" },
+  { n = 2, title = "Judy", mbid = "d4c0166c-5f4f-4420-9d07-d45508cf22d9" },
+  { n = 3, title = "My Heart Sings", mbid = "539f938c-79e6-4d3f-af8f-5deaeb0d418a" },
+  { n = 4, title = "Rosi Lane", mbid = "509bf951-5e31-4bf9-863f-c1e2963b8808" },
+  { n = 5, title = "Oh Julie", mbid = "24f74dc2-7812-4ae7-a366-9339d3e9bea9" },
+  { n = 6, title = "Baby Talk", mbid = "fce37ef9-8a3b-4080-97c9-5a1f11253571" },
+  { n = 7, title = "You’re on My Mind", mbid = "75dce336-964f-4b6d-b9e2-e1cd7b7d0273" },
+  { n = 8, title = "There’s a Girl", mbid = "5b202615-ddbc-4315-8c12-3366781e70e0" },
+  { n = 9, title = "Jeanette", mbid = "93b644ec-737b-43fb-9dae-ed39f4f1f33f" },
+  { n = 10, title = "Cindy", mbid = "d51fb3cb-8ef8-491d-9281-7dbf26551575" },
+  { n = 11, title = "Don’t Fly Away", mbid = "5aa8eaa4-729d-47f3-b77e-bae729062f5b" },
+  { n = 12, title = "White Tennis Sneakers", mbid = "ed11709a-4a3e-4593-8cf6-fb7fa16a6080" },
+]
+
+[[release]]
+mbid = "7f63497b-235e-42cc-b768-904a1e6eed73"
+title = "Heart and Soul / Midsummer Night’s Dream"
+type = "single"
+date = "1961"
+tracks = [
+  { n = 1, title = "Heart and Soul", mbid = "e5ec5af9-7c80-4fcd-baa5-10a3c782f2c3" },
+  { n = 2, title = "Midsummer Night’s Dream", mbid = "0cc32886-2623-4f58-b9b8-55ed7acda336" },
+]
+
+[[release]]
+mbid = "fa196889-8ae9-370f-805a-6b80a9b58fc7"
+title = "Drag City"
+type = "album"
+date = "1963"
+tracks = [
+  { n = 1, title = "Drag City", mbid = "67b40734-f77f-4f20-a069-533370cf6c65" },
+  { n = 2, title = "I Gotta Drive", mbid = "df151d07-e9bc-4aea-bb3d-fe92f2ae9f98" },
+  { n = 3, title = "Drag Strip Girl", mbid = "f838fdc7-11b0-4758-b64b-b26f9a8d052a" },
+  { n = 4, title = "Surfin’ Hearse", mbid = "fa002cd4-db79-48c0-a72f-1df0d38e4c95" },
+  { n = 5, title = "Dead Man’s Curve", mbid = "74dfc235-2f83-4e44-bcf4-81c7eb1c8ce6" },
+  { n = 6, title = "Schlock Rod, Part 1", mbid = "a245baa0-844f-47ed-a93e-ae562a79dfaa" },
+  { n = 7, title = "Schlock Rod, Part 2", mbid = "e86b0e52-fd31-4069-b617-e758a34f7949" },
+  { n = 8, title = "Popsicle", mbid = "2f77c73e-92bb-41bb-b9fd-809837c4eae2" },
+  { n = 9, title = "Surf Route 101", mbid = "883656a8-fffb-4b6f-9595-0f7d8f2dcbed" },
+  { n = 10, title = "Sting Ray", mbid = "56205dc8-d5e9-405f-bca7-d710353e18b8" },
+  { n = 11, title = "Little Deuce Coupe", mbid = "09f607d9-a030-49a3-9ba3-a72de9470550" },
+  { n = 12, title = "Hot Stocker", mbid = "f6dab68a-7f77-45db-97bc-4e681143121b" },
+]
+
+[[release]]
+mbid = "32e53fe8-3917-4daf-bc6c-2d651a095bdc"
+title = "Surf City and Other Swingin’ Cities"
+type = "album"
+date = "1963"
+spotify = "7yzoaZNNZM1i4QV2vrgJeK"
+tracks = [
+  { n = 1, title = "Surf City", mbid = "4265974a-0c73-4ac7-beaa-28755692c3ff" },
+  { n = 2, title = "Memphis Tennessee", mbid = "aa73001b-a7ee-4fc6-b68b-a55c8cc21802" },
+  { n = 3, title = "Detroit City", mbid = "81a64768-c9ef-4c4a-9c98-8a885ac9fe6f" },
+  { n = 4, title = "Manhattan", mbid = "2aa18a27-6663-4eb5-b47e-0bc13d65cbee" },
+  { n = 5, title = "Philadelphia, PA.", mbid = "a5ef35b5-8113-4ac1-9eb5-024505f5b112" },
+  { n = 6, title = "Way Down Yonder in New Orleans", mbid = "1e87a14d-bd3c-4806-98da-509a2f9150a7" },
+  { n = 7, title = "Honolulu Lulu", mbid = "5b10e97e-dc50-4ac6-8bc0-ae2c3bb39e8a" },
+  { n = 8, title = "Kansas City", mbid = "c2270038-6c71-4cc2-b2e6-119a680622f9" },
+  { n = 9, title = "I Left My Heart in San Francisco", mbid = "bde41906-92ee-4176-bb6a-0b7887ee1a76" },
+  { n = 10, title = "You Came a Long Way From St. Louis", mbid = "66c5b351-20a7-40a5-9b5e-7c64fbe919f0" },
+  { n = 11, title = "Tallahassee Lassie", mbid = "2a581189-e528-4267-a2a4-1b18735a8909" },
+  { n = 12, title = "Soul City", mbid = "784e24fa-bb11-44ff-b61c-94136f29ddbd" },
+]
+
+[[release]]
+mbid = "7d68e43f-a312-3bd4-b682-04c8b9095342"
+title = "Jan & Dean Take Linda Surfin’"
+type = "album"
+date = "1963-04"
+spotify = "34tfQKXd2zONg99NLvG9xf"
+tracks = [
+  { n = 1, title = "Linda", mbid = "d964b590-fcb9-4d3f-b888-c2d2d2844213" },
+  { n = 2, title = "Walk Like a Man", mbid = "5b92065e-9774-48f5-9fb2-6d47362f8a7f" },
+  { n = 3, title = "Surfin’", mbid = "0467027c-3a23-452b-abaf-f16bb89916bd" },
+  { n = 4, title = "Let’s Turkey Trot", mbid = "af04e117-5028-4224-9c79-3f2472f2a4c6" },
+  { n = 5, title = "Rhythm of the Rain", mbid = "5e196550-9f1d-4e5b-b511-133896d10b39" },
+  { n = 6, title = "Mr. Bass Man", mbid = "45b83d4f-919c-4770-a60a-08123a38ab1b" },
+  { n = 7, title = "Walk Right In", mbid = "750f7124-9344-4d3a-9f9f-d7add46250f8" },
+  { n = 8, title = "The Best Friend I Ever Had", mbid = "9d88491f-4efa-446b-9479-6221b0191eb3" },
+  { n = 9, title = "The Gypsy Cried", mbid = "de48e0d9-4d0a-4ef1-b6e9-c81d91a726fa" },
+  { n = 10, title = "My Foolish Heart", mbid = "50c911d7-6d65-4f98-bfd7-ea06152a440f" },
+  { n = 11, title = "When I Learn How to Cry", mbid = "9aed1d77-bcf0-40ca-a0c7-16c8823307df" },
+  { n = 12, title = "Surfin’ Safari", mbid = "d6b94cd9-9d81-4e36-ad44-453a451e4c5d" },
+]
+
+[[release]]
+mbid = "6d0a8e4f-419f-4595-9f3b-3bc6f8abe43d"
+title = "Surf City"
+type = "single"
+date = "1963-06"
+tracks = [
+  { n = 1, title = "Surf City", mbid = "4265974a-0c73-4ac7-beaa-28755692c3ff" },
+  { n = 2, title = "She's My Summer Girl", mbid = "5492de4a-db75-49ee-8c21-1956af773754" },
+]
+
+[[release]]
+mbid = "10b91774-4ed3-4e0b-b5ae-2bfbc5a55c57"
+title = "Dead Man’s Curve / The New Girl In School"
+type = "album"
+date = "1964"
+tracks = [
+  { n = 1, title = "Dead Man's Curve", mbid = "8fe9823c-1685-456b-a32b-9ecc63f5b1e8" },
+  { n = 2, title = "Three Window Coupe", mbid = "deded038-4c49-48b7-b755-86d09d17242f" },
+  { n = 3, title = "Bucket \"T\"", mbid = "b39ec2bc-33fa-42c3-833d-b3114cb04cbb" },
+  { n = 4, title = "Rockin' Little Roadster", mbid = "8739315c-8f83-4057-934d-1d7289370e48" },
+  { n = 5, title = "\"B\" Gas Rickshaw", mbid = "ad7ff5e3-5c02-4130-8b18-a8930ef78c01" },
+  { n = 6, title = "My Mighty G.T.O.", mbid = "8019cd37-1b3c-4923-9f29-2691f4b8bdc3" },
+  { n = 7, title = "The New Girl in School", mbid = "916c2cfd-48d6-4b6c-b615-326761eb9008" },
+  { n = 8, title = "Linda", mbid = "b94966da-516c-47cc-b31d-4b2bc9801e33" },
+  { n = 9, title = "Barons, West L.A.", mbid = "0544210f-126f-4ac1-befd-bbd3d54652ca" },
+  { n = 10, title = "School Day", mbid = "109b3fa2-0e6e-467f-ba99-20bd6439a6c7" },
+  { n = 11, title = "It's Easy as 1, 2, 3", mbid = "c02a280c-67b1-4905-b271-3b23a5b8748b" },
+  { n = 12, title = "Hey Little Freshman", mbid = "1d5ad397-b81c-4bc2-80b0-91f231126879" },
+]
+
+[[release]]
+mbid = "e782e398-520f-46ee-8f22-81ebbc803a82"
+title = "Ride the Wild Surf"
+type = "album"
+date = "1964"
+tracks = [
+  { n = 1, title = "Ride the Wild Surf", mbid = "7bac5f35-6ad0-4efb-bad0-d4d08f80dd1a" },
+  { n = 2, title = "Tell ‘Em I’m Surfin’", mbid = "3366c3e0-5ca8-4002-9e32-a223b42fb0ab" },
+  { n = 3, title = "Waimea Bay", mbid = "72eaabf2-6fd8-473c-ba20-77ab022f7082" },
+  { n = 4, title = "She’s My Summer Girl", mbid = "81586cd2-20f7-4817-8f38-58503c95d8f1" },
+  { n = 5, title = "The Restless Surfer", mbid = "ef82a01b-2777-4eae-98f2-ac8a605d305c" },
+  { n = 6, title = "Skateboarding – Part 1", mbid = "dcd6d2a5-966d-474c-9b54-9ba094a6c29e" },
+  { n = 7, title = "Sidewalk Surfin’", mbid = "0293f8f5-dfba-48ba-85de-d6963302c05b" },
+  { n = 8, title = "Surfin’ Wild", mbid = "c5080fa8-1c4d-4c87-9972-6aa561b1cbbc" },
+  { n = 9, title = "Down at Malibu Beach", mbid = "21744904-b85e-49e5-bda8-671bc52a0d22" },
+  { n = 10, title = "A Surfer’s Dream", mbid = "0a1e649a-a054-4720-860a-19f34254c2e5" },
+  { n = 11, title = "Walk on the Wet Side", mbid = "d70b7612-2620-4291-b0f7-24d61a393661" },
+  { n = 12, title = "The Submarine Races", mbid = "7f177ebb-c8b5-43da-b82b-986da8a11bd0" },
+]
+
+[[release]]
+mbid = "9b745605-320e-4d33-8a4a-9c048060a08c"
+title = "The Little Old Lady From Pasadena"
+type = "album"
+date = "1964"
+tracks = [
+  { n = 1, title = "The Little Old Lady From Pasadena", mbid = "43db73c1-7bed-4046-a2e9-0988563af31c" },
+  { n = 2, title = "Memphis", mbid = "aa73001b-a7ee-4fc6-b68b-a55c8cc21802" },
+  { n = 3, title = "When It’s Over", mbid = "15265dca-ba48-4fbd-b17c-fe6b2318a09b" },
+  { n = 4, title = "Horace, the Swingin’ School Bus Driver", mbid = "496e6c49-6e47-4eda-931a-490ce6e9dd1c" },
+  { n = 5, title = "Old Ladies Seldom Power Shift", mbid = "b54a1d15-1509-4405-bdf7-3f968d162a53" },
+  { n = 6, title = "Sidewalk Surfin’", mbid = "0293f8f5-dfba-48ba-85de-d6963302c05b" },
+  { n = 7, title = "The Anaheim, Azusa & Cucamonga Sewing Circle, Book Review and Timing Association", mbid = "72a4a6f7-da8a-489e-9ef1-29ac339b869c" },
+  { n = 8, title = "Summer Means Fun", mbid = "1bed3c15-25fe-4a7e-88a6-c82d4bbc1b4b" },
+  { n = 9, title = "It’s as Easy as 1, 2, 3", mbid = "4b52929d-d4ad-485f-bbd6-c28bf79e08b8" },
+  { n = 10, title = "Move Out Little Mustang", mbid = "2876ee46-b34d-48c9-881c-30f691ba8756" },
+  { n = 11, title = "Skateboarding, Part II", mbid = "6e590024-73e4-4fdc-b600-b7693ff6fb0f" },
+  { n = 12, title = "One‐Piece Topless Bathing Suit", mbid = "79f563b0-c74e-4b62-8bb4-d5fe0e3a99e6" },
+]
+
+[[release]]
+mbid = "d7f67af5-a3ec-4df8-a01b-05b2e105a261"
+title = "Dead Man’s Curve / The New Girl in School"
+type = "single"
+date = "1964-02-07"
+tracks = [
+  { n = 1, title = "Dead Man’s Curve", mbid = "8fe9823c-1685-456b-a32b-9ecc63f5b1e8" },
+  { n = 2, title = "The New Girl In School", mbid = "87399eb5-bd3d-499d-909e-6b6a7b006d5d" },
+]
+
+[[release]]
+mbid = "8116882b-5ae2-41cd-b851-c86c9f2e4e58"
+title = "The Little Old Lady (From Pasadena)"
+type = "single"
+date = "1964-06-08"
+tracks = [
+  { n = 1, title = "The Little Old Lady (From Pasadena)", mbid = "43db73c1-7bed-4046-a2e9-0988563af31c" },
+  { n = 2, title = "My Mighty G.T.O.", mbid = "8019cd37-1b3c-4923-9f29-2691f4b8bdc3" },
+]
+
+[[release]]
+mbid = "37710953-6ae2-3e2a-ae9f-00827a5911dc"
+title = "Ride the Wild Surf"
+type = "single"
+date = "1964-09"
+tracks = [
+  { n = 1, title = "Ride the Wild Surf", mbid = "a5452a8a-d1e8-4fa8-866d-9f72da2b90df" },
+  { n = 2, title = "The Anaheim Azusa & Cucamonga Sewing Circle Book Review and Timing Association", mbid = "011d8213-f329-4976-991b-307551a205c1" },
+]
+
+[[release]]
+mbid = "74f16cd7-0e2e-3b20-83c6-940ddc14c146"
+title = "Folk ’n Roll"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "I Found a Girl", mbid = "41e73593-910f-4a7b-9ca8-b9775f65788e" },
+  { n = 2, title = "Hang on Sloopy", mbid = "1f6ab8b7-1153-4664-ade0-1b53f36d7c41" },
+  { n = 3, title = "I Can’t Wait to Love You", mbid = "ca49b6b5-1a38-4aa4-923d-6d2af74ff610" },
+  { n = 4, title = "Eve of Destruction", mbid = "264fb9eb-9f8c-494c-95e9-6255f61b896e" },
+  { n = 5, title = "It’s a Shame to Say Goodbye", mbid = "eb801526-7ef2-4d09-9864-43fbecec7644" },
+  { n = 6, title = "Where Were You When I Needed You", mbid = "3f993807-3116-45da-a030-dd128df73f36" },
+  { n = 7, title = "A Beginning From an End", mbid = "ce02b28a-9a09-465c-ad0f-df841f35d595" },
+  { n = 8, title = "Yesterday", mbid = "9c93186b-2409-437f-80cb-6da0fcafcb39" },
+  { n = 9, title = "The Universal Coward", mbid = "8a82a699-380c-4c21-96fa-c190dc5f8f87" },
+  { n = 10, title = "It Ain’t Me Babe", mbid = "16427a74-b857-4dd2-a9b0-aaaf532361d1" },
+  { n = 11, title = "Folk City", mbid = "b7ea92ab-db72-44a1-9667-3103791ac0bb" },
+  { n = 12, title = "Turn Turn Turn", mbid = "75cfe761-3774-43a6-a352-0c12db830e1f" },
+]
+
+[[release]]
+mbid = "edf3eb09-0180-4c32-ba6f-3b576d085381"
+title = "Filet of Soul"
+type = "album"
+date = "1966"
+tracks = [
+  { n = 1, title = "Norwegian Wood (This Bird Has Flown)", mbid = "12001709-6c60-45ba-bac0-eac95c96cf81" },
+  { n = 2, title = "1-2-3", mbid = "aebcf9b4-f173-4d44-a67f-2cd4465f53a7" },
+  { n = 3, title = "Lightnin’ Strikes", mbid = "9ccca923-5ea4-43e0-b816-f43375c304b9" },
+  { n = 4, title = "You’ve Got to Hide Your Love Away", mbid = "3da23452-cc61-4318-bda9-a19a0b4f34c5" },
+  { n = 5, title = "Let’s Hang On", mbid = "5e89b215-3ce3-4c3e-a6fb-f1d4d9fea151" },
+  { n = 6, title = "Hang on Sloopy (My Girl Sloopy)", mbid = "b2e1d452-2519-40c1-8829-78717c9e24ad" },
+  { n = 7, title = "Honolulu Lulu", mbid = "8b0db6bc-b763-462c-90e8-258435083ba7" },
+  { n = 8, title = "Gonna Hustle You", mbid = "5272ce40-78c0-4521-9c23-b4cb194af80b" },
+  { n = 9, title = "Dead Man’s Curve", mbid = "5be2a6df-b797-4dd0-ba89-2f33ce8598c6" },
+  { n = 10, title = "Michelle", mbid = "9b8241fe-5d02-4e05-8286-3ecd327d2c3e" },
+  { n = 11, title = "I Found a Girl", mbid = "7f91aab7-91cb-4416-865f-fd4cdcd409ca" },
+  { n = 12, title = "Everybody Loves a Clown", mbid = "86b04c83-08a7-41d2-a56f-617c89953772" },
+]
+
+[[release]]
+mbid = "151b42a6-7110-4122-aabe-919b7fcb3587"
+title = "Jan and Dean Meet Batman"
+type = "album"
+date = "1966"
+tracks = [
+  { n = 1, title = "Batman", mbid = "f08ab404-2d6e-4792-a746-463492fbb56e" },
+  { n = 2, title = "The Origin of Captain Jan and Dean the Boy Blunder", mbid = "15c49c55-e412-4b02-8ec6-4becd92c5711" },
+  { n = 3, title = "Robin the Boy Wonder", mbid = "de9df170-f52c-45e4-b3ef-291acf248a0f" },
+  { n = 4, title = "A Vit‐A‐Min a Day", mbid = "496a479f-a10e-445e-be44-77796f1e30df" },
+  { n = 5, title = "Mr. Freeze", mbid = "2e72924f-83ab-4d8e-83cd-161f586ecf34" },
+  { n = 6, title = "The Doctor’s Dilemma", mbid = "94ca5ba3-3eea-4215-9609-796fe45d27b6" },
+  { n = 7, title = "A Stench in Time", mbid = "4a37fcc5-ae6d-4eca-a920-20c43963623e" },
+  { n = 8, title = "Batman’s Theme (“Batman”)", mbid = "5c57a489-7f13-4c16-aeb7-3029a25264fc" },
+  { n = 9, title = "A Hank of Hair and a Banana Peel", mbid = "18437645-d5d4-4f08-a48c-26f1d6ab1712" },
+  { n = 10, title = "The Fireman’s Flaming Flourish", mbid = "2def1c9d-14a0-4338-9921-9556de393a89" },
+  { n = 11, title = "The Joker Is Wild", mbid = "6a14fa7f-38a9-4fd5-9959-3ca8fdaf7195" },
+  { n = 12, title = "Tiger, Tiger, Burning", mbid = "e3473281-7e48-434a-8abd-014487e6cb53" },
+  { n = 13, title = "Flight of the Batmobile", mbid = "bfaef5f3-fc4a-4a6c-a8e6-e925447fffba" },
+  { n = 14, title = "A Hot Time in the Old Town Tonight", mbid = "7a165539-2871-4d82-8d6c-ff540e5620db" },
+]
+
+[[release]]
+mbid = "748016d9-1be6-4940-8fbb-2117d00ef78b"
+title = "Popsicle"
+type = "album"
+date = "1966"
+tracks = [
+  { n = 1, title = "Popsicle", mbid = "2f77c73e-92bb-41bb-b9fd-809837c4eae2" },
+  { n = 2, title = "The Restless Surfer", mbid = "c7dcf07e-1d56-48ce-b428-8717739726ae" },
+  { n = 3, title = "She's My Summer Girl", mbid = "aaeefaad-acc8-4685-88da-c19085fa2104" },
+  { n = 4, title = "Down at Malibu Beach", mbid = "21744904-b85e-49e5-bda8-671bc52a0d22" },
+  { n = 5, title = "Summer Means Fun", mbid = "5377babe-6aca-43bc-8bad-cc147efe1155" },
+  { n = 6, title = "Tennessee", mbid = "c9e479d7-b884-4a25-8352-fce67426be29" },
+  { n = 7, title = "Norwegian Wood", mbid = "8d32dfa0-71aa-4dea-83d6-e7e139dfa41a" },
+  { n = 8, title = "A Surfer's Dream", mbid = "0a1e649a-a054-4720-860a-19f34254c2e5" },
+  { n = 9, title = "Surf Route 101", mbid = "883656a8-fffb-4b6f-9595-0f7d8f2dcbed" },
+  { n = 10, title = "Surfin' Wild", mbid = "c5080fa8-1c4d-4c87-9972-6aa561b1cbbc" },
+  { n = 11, title = "Waimea Bay", mbid = "72eaabf2-6fd8-473c-ba20-77ab022f7082" },
+  { n = 12, title = "One-Piece Topless Bathing Suit", mbid = "5f33f79a-27d1-46f5-aff7-a97675be0560" },
+]
+
+[[release]]
+mbid = "6b490a7b-4b93-3939-ae79-f361a076e4c1"
+title = "Save for a Rainy Day"
+type = "album"
+date = "1966"
+tracks = [
+  { n = 1, title = "Yellow Balloon", mbid = "4c5832a6-89f4-4d3d-80a6-c385a3a1e085" },
+  { n = 2, title = "Here Comes the Rain", mbid = "1fe5da76-bad5-48a6-a301-41c5319f62f4" },
+  { n = 3, title = "Pocket Full of Rainbows", mbid = "8c6c0ab0-125f-45da-b66d-6ac94a7ed79a" },
+  { n = 4, title = "When Sunny Gets Blue", mbid = "ff8a114d-2b56-4293-b8a5-1314c31603a8" },
+  { n = 5, title = "Like a Summer Rain", mbid = "d0f9e9d1-a978-403f-af0e-c6e1d7c32f5c" },
+  { n = 6, title = "Raindrops", mbid = "16b3faa4-8424-4e21-8a09-79227f454d68" },
+  { n = 7, title = "Rain on the Roof", mbid = "dd596b47-6406-4027-aae5-b924c630f89a" },
+  { n = 8, title = "Cryin’ in the Rain", mbid = "8532ba7e-abc7-499d-a4e2-76d3cf45bed3" },
+  { n = 9, title = "Taste of Rain", mbid = "7c4b87e2-c411-4ead-9b34-964a00ddf02b" },
+  { n = 10, title = "Save for a Rainy Day Theme", mbid = "487c310b-ba39-46b4-803f-8c391cafc794" },
+]
+
+[[release]]
+mbid = "73c2fdb5-7c92-4fe9-9642-7f319e1cc250"
+title = "The Jan & Dean Story"
+type = "album"
+date = "1977"
+tracks = [
+  { n = 1, title = "Surf City", mbid = "7c1e095f-23c1-479c-b7f5-c28643560993" },
+  { n = 2, title = "Dead Man’s Curve", mbid = "eadd0fde-c8f8-43ed-a720-75495f443007" },
+  { n = 3, title = "Ride the Wild Surf", mbid = "c28366f4-6c67-4137-8268-aefc621b1852" },
+  { n = 4, title = "Help Me, Rhonda", mbid = "4061740c-e3c3-46d6-8b41-6380c047c2d6" },
+  { n = 5, title = "Little Deuce Coupe", mbid = "ac4af169-48ea-4364-a784-6428a208c75b" },
+  { n = 6, title = "Fun, Fun, Fun", mbid = "17f4d4dd-142e-4880-a888-890358514141" },
+  { n = 7, title = "I Get Around", mbid = "18331b60-9d0e-414b-9494-dbc5c6ca3b68" },
+  { n = 8, title = "Sidewalk Surfin’", mbid = "2d53d6cf-6967-43da-a0fe-04fb8e16a174" },
+  { n = 9, title = "Drag City", mbid = "4719578c-8551-4804-bfb5-9aa32db9eb3d" },
+  { n = 10, title = "The Little Old Lady (From Pasadena)", mbid = "3458e94e-792c-4893-84fa-84a0424e9fcd" },
+  { n = 11, title = "Baby Talk", mbid = "07b907be-f8cb-447c-b661-63fe62f65bed" },
+  { n = 12, title = "Gee", mbid = "1cd2c703-d992-45f7-80d3-da8d0219d85c" },
+  { n = 13, title = "We Go Together", mbid = "9bc31908-3b93-442c-a244-72c023ef3593" },
+  { n = 14, title = "There’s a Girl", mbid = "60676bed-bf24-417c-9bee-9662d4d9a96e" },
+  { n = 15, title = "Cindy", mbid = "1bbc01a9-7abe-4058-9ad9-28558504c58e" },
+  { n = 16, title = "My Heart Sings", mbid = "85307c22-c3bf-49ea-8868-48ba9c28e88f" },
+  { n = 17, title = "Judy", mbid = "9818ac41-c473-4455-824a-c54106f243ed" },
+  { n = 18, title = "You’re on My Mind", mbid = "fe1bb262-c712-40a0-a769-011f9b85591e" },
+  { n = 19, title = "Clementine", mbid = "5461cb88-7660-4271-bf67-aea60a893782" },
+  { n = 20, title = "Heart and Soul", mbid = "b9b8ae83-22cb-4508-b30b-e53a1da59d77" },
+]
+
+[[release]]
+mbid = "c0d28e32-3cbe-43ba-844c-87782058ffb4"
+title = "Surfcity"
+type = "single"
+date = "1979"
+tracks = [
+  { n = 1, title = "Surf city", mbid = "d11e2e64-c3c0-4ae5-bfca-6620ec544844" },
+  { n = 2, title = "Deadman's curve", mbid = "6a87ae05-2fa0-4522-9e6e-a479273801b0" },
+]
+
+[[release]]
+mbid = "68b61c6b-3d78-426e-b001-96fb2bf44809"
+title = "Fun Fun Fun"
+type = "album"
+date = "1986"
+tracks = [
+  { n = 1, title = "Surf City", mbid = "e3f528cf-3906-4c16-b584-c48c48777df6" },
+  { n = 2, title = "Sidewalk Surfin’", mbid = "08024fcc-3316-4555-8986-7dd0ad86486f" },
+  { n = 3, title = "Little Deuce Coupe", mbid = "6d6ffe3a-fb32-439d-bb47-61a70cc6c5f2" },
+  { n = 4, title = "Little Old Lady From Pasadena", mbid = "35c02b94-bd69-46b1-be96-17ad42132faf" },
+  { n = 5, title = "Ride the Wild Surf", mbid = "92d0224e-9fa5-47a7-85d1-6aa98bc4629c" },
+  { n = 6, title = "Fun Fun Fun", mbid = "9ee42560-1abb-4c28-b6a3-2a13b2bc8a4b" },
+  { n = 7, title = "Dead Mans Curve", mbid = "cfda2274-e806-43a5-b30f-e7e5dfd43e36" },
+  { n = 8, title = "Help Me Rhonda", mbid = "6ce4885d-b4e7-41ca-9047-c925d56a1541" },
+  { n = 9, title = "I Get Around", mbid = "cf03b1dc-af4b-4f6d-8013-c29e9eea417f" },
+  { n = 10, title = "Drag City", mbid = "c0b74dd3-ce58-40a4-888b-c24230ffed7b" },
+  { n = 11, title = "Baby Talk", mbid = "f7cdafef-b99e-4330-8c3d-d912333c6361" },
+  { n = 12, title = "Clementine", mbid = "7bb6e7f0-e93f-4614-8f13-8666796c5289" },
+]
+
+[[release]]
+mbid = "47f4cc54-d299-431a-90fa-62a36ab78777"
+title = "Silver Summer"
+type = "album"
+date = "1987"
+tracks = [
+  { n = 1, title = "Sidewalk Surfin’", mbid = "eb877eec-4a2e-45a1-bf7f-e60a06fa3503" },
+  { n = 2, title = "Surfin’ Safari", mbid = "b52cca59-ae8b-4ff3-b39a-a18e2e802581" },
+  { n = 3, title = "Honolulu Lulu", mbid = "b56c9e17-7ac6-4e48-a046-a8bfbc6a5ce2" },
+  { n = 4, title = "Ride the Wild Surf", mbid = "6eb73fcb-ccb5-4457-9a72-694517d6b8ac" },
+  { n = 5, title = "Surf City", mbid = "62623766-8bf0-47e3-8c25-c8831180be0c" },
+  { n = 6, title = "Surfin’ USA", mbid = "211d8129-2d0c-45bb-8ad3-0806e0184d57" },
+  { n = 7, title = "Drag City", mbid = "8f402be1-d4d5-42f2-84b6-085e32400623" },
+  { n = 8, title = "Little Deuce Coupe", mbid = "e6474be5-6059-44f8-883e-62e820d9777f" },
+  { n = 9, title = "Deadman’s Curve", mbid = "ecea2c67-4598-42e3-b7e1-ad13d4cc1c85" },
+  { n = 10, title = "I Get Around", mbid = "717ddf13-b8ca-4aea-8b60-8ccfa5dc828d" },
+  { n = 11, title = "Little Old Lady From Pasadena", mbid = "c5ae1c82-579d-432b-ad46-dff00bb7f25c" },
+  { n = 12, title = "Fun Fun Fun", mbid = "72bd50dc-0ff8-4932-b83a-a174de4cfa8f" },
+  { n = 13, title = "Be True to Your School", mbid = "8e32d3c8-bc21-4315-8469-ffc93b5fcfdb" },
+  { n = 14, title = "Sunny Afternoon", mbid = "c675d1fc-a2ef-499a-b551-9710b8b7644a" },
+  { n = 15, title = "Popsicle", mbid = "d123db17-4c03-4fb6-9af8-7a30a6470bf9" },
+  { n = 16, title = "Indian Lake", mbid = "b602cf06-19ff-4e34-b372-d13f19ff38bd" },
+  { n = 17, title = "Summer Rain", mbid = "c6222b82-a4a9-45bf-ae71-b0f413d333ea" },
+  { n = 18, title = "Linda", mbid = "ee2cbee4-1576-430b-b748-1be0bc33dec4" },
+  { n = 19, title = "California Girls", mbid = "553f64c1-9969-439b-a539-c2902b19380c" },
+  { n = 20, title = "New Girl in School", mbid = "f280a01d-ed62-4417-8b43-901d82299420" },
+  { n = 21, title = "Surfer Girl", mbid = "39d72778-da61-4d71-9dac-2158141d821a" },
+  { n = 22, title = "Barbara Ann", mbid = "34aaeb8f-7626-4b2c-818a-dbf61ae29540" },
+  { n = 23, title = "Thanks for Buyin’ Our Album", mbid = "f1d8e6d2-221b-4edd-8fef-696e93e6e651" },
+]
+
+[[release]]
+mbid = "a6a9a329-16c0-40ea-83a8-f36d0988f0b0"
+title = "Jan & Dean"
+type = "single"
+date = "1988-02"
+tracks = [
+  { n = 1, title = "Surf City", mbid = "4265974a-0c73-4ac7-beaa-28755692c3ff" },
+  { n = 2, title = "Ride the Wild Surf", mbid = "7bac5f35-6ad0-4efb-bad0-d4d08f80dd1a" },
+  { n = 3, title = "The Little Old Lady (From Pasadena)", mbid = "221584e2-66da-422a-9bfd-54e2561e5162" },
+  { n = 4, title = "Dead Man's Curve", mbid = "fdde5737-6535-4824-b814-c0a25c6f0b74" },
+]
+
+[[release]]
+mbid = "08af6bb1-a90a-40bc-9469-d9ae50470207"
+title = "Dead Man's Curve / Drag City"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "Dead Man's Curve", mbid = "fdde5737-6535-4824-b814-c0a25c6f0b74" },
+  { n = 2, title = "Drag City", mbid = "2a2dbb8f-1f9e-429e-a3e8-fca2e522236c" },
+]
+
+[[release]]
+mbid = "a68ddf82-74e0-4dce-9044-fb41620b60db"
+title = "Carnival of Sound"
+type = "album"
+date = "2010-02-22"
+tracks = [
+  { n = 1, title = "Girl, You’re Blowing My Mind", mbid = "e2531a9e-d8de-4d6b-82b3-592e9052e22b" },
+  { n = 2, title = "Mulholland", mbid = "b32793c9-f6ae-4382-92b2-d1ddf00cbcaf" },
+  { n = 3, title = "Fan Tan", mbid = "95b24b35-bed6-4746-be90-ba7fd08c25c0" },
+  { n = 4, title = "Carnival of Sound", mbid = "d59b5f43-2787-447f-a601-030bd8259173" },
+  { n = 5, title = "Laurel and Hardy", mbid = "f20b5dc5-cc1c-4fd6-8d79-9c064a171a01" },
+  { n = 6, title = "I Know My Mind", mbid = "37d260e7-c4b3-452d-ad85-de90a37ee66b" },
+  { n = 7, title = "Love and Hate", mbid = "0c29038c-879f-4368-9a80-93b69c34cf3c" },
+  { n = 8, title = "Tijuana", mbid = "24a708ff-990c-477d-ae3d-ccf922c84adb" },
+  { n = 9, title = "Hawaii", mbid = "f31dba88-7698-4be2-80c1-1d5c8b45223f" },
+  { n = 10, title = "Louisiana", mbid = "029ec800-5c5a-416a-9c4b-d949e4654396" },
+  { n = 11, title = "Stay", mbid = "101aab4a-4daf-4d32-8950-b7ee01be0714" },
+  { n = 12, title = "Only a Boy", mbid = "466aa160-aad3-46ef-8534-d1aac1045e68" },
+  { n = 13, title = "In the Still of the Night", mbid = "0843f21b-7e1c-4c35-9148-7a44e3e6be24" },
+  { n = 14, title = "Yakety Yak", mbid = "65c6a558-ecf2-44ce-a73b-02111104487b" },
+  { n = 15, title = "Don’t Drop It", mbid = "889a6c5f-aa1e-464f-beec-d13ee327c3ba" },
+  { n = 16, title = "Girl, You’re Blowing My Mind (stereo mix)", mbid = "bac9a4b4-3b77-4432-a1cc-e3924d562e3e" },
+  { n = 17, title = "Mulholland (stereo mix)", mbid = "3b9193c9-a733-4a08-8375-8212fc2d844e" },
+  { n = 18, title = "Fan Tan (stereo mix)", mbid = "8f5e8900-2424-4c32-8c67-b3b4fca660cf" },
+  { n = 19, title = "Carnival of Sound (stereo mix)", mbid = "a44cccb6-e91c-4a8e-8179-0bc78d215a81" },
+  { n = 20, title = "I Know My Mind (stereo mix)", mbid = "315e5fc8-f173-4969-9c7e-f648bc6cfa88" },
+  { n = 21, title = "Love and Hate (stereo mix)", mbid = "8cdd9d44-10c4-4e5f-ad4c-2613a962b6a2" },
+  { n = 22, title = "Tijuana (stereo mix)", mbid = "f835ce57-783b-49c8-b3a9-33e7366b67ab" },
+  { n = 23, title = "Hawaii (stereo mix)", mbid = "66a0db5c-8aa2-4383-808e-3b6710c3ea92" },
+  { n = 24, title = "Louisiana Man (stereo mix)", mbid = "1a48ff2e-78be-4f59-a17e-566d0b802ae8" },
+  { n = 25, title = "Stay (stereo mix)", mbid = "9d63733c-43e0-4196-a487-6a39ea685e87" },
+  { n = 26, title = "In the Still of the Night (stereo mix)", mbid = "a95551e8-3af4-4ac4-91a8-aeb92d9c7353" },
+  { n = 27, title = "Girl, You’re Blowing My Mind (Jan’s final mix)", mbid = "6229cbbf-3ba4-4434-a6ed-5e9588602119" },
+  { n = 28, title = "Laurel and Hardy (Jan’s demo)", mbid = "a532f4db-6c3d-42c2-9974-4ab6bfffc230" },
+  { n = 29, title = "Girl, You’re Blowing My Mind (alternate backing track)", mbid = "a11304a5-2802-43f9-8f19-bb68024f349b" },
+]
+
+[[release]]
+mbid = "85b69837-2cf2-4faa-9b98-36ff15c9c771"
+title = "Before Surf City Jan & Dean"
+type = "album"
+tracks = [
+  { n = 1, title = "Clementine (LP version)", mbid = "c696c98c-25c8-48ee-84f0-fd897d2a6b7d" },
+  { n = 2, title = "Judy", mbid = "aacc72d0-ef04-46d9-afcd-8943b770ca29" },
+  { n = 3, title = "My Heart Sings", mbid = "5c272580-9cb7-416f-b23e-1cdab360d558" },
+  { n = 4, title = "Rosie Lane", mbid = "16260881-11d3-4a72-894d-54dabae4a7b6" },
+  { n = 5, title = "Oh Julie", mbid = "137a6aec-dd33-43a1-a3d8-3fd561e3a76b" },
+  { n = 6, title = "Baby Talk", mbid = "8c6019f4-a295-4133-b27e-a13b05ffbef0" },
+  { n = 7, title = "You’re on My Mind", mbid = "ffa77df9-98d4-4526-bfde-afbb7bc4b3c4" },
+  { n = 8, title = "Theres a Girl", mbid = "84023781-a4f0-483e-a073-a6890deda7d6" },
+  { n = 9, title = "Jeanette Get Your Hair Done", mbid = "e6268dc4-bb8b-4709-8818-797efe79a59d" },
+  { n = 10, title = "Cindy", mbid = "8b3bbbdb-a55f-4f63-b50a-f5e931062f28" },
+  { n = 11, title = "Don’t Fly Away", mbid = "9589fb78-e1a5-4408-81c1-1d26fd628d59" },
+  { n = 12, title = "White Tennis Sneakers", mbid = "b7017e84-7bf0-4151-9da8-88d425bd50ab" },
+  { n = 13, title = "We Go Together", mbid = "675b5a75-50bb-46dc-bd65-c8b65c8c0211" },
+  { n = 14, title = "Gee", mbid = "917c2d74-650d-448d-b2db-0b13659ccbba" },
+  { n = 15, title = "It’s Such a Good Night for Dreaming", mbid = "9bbe2b50-c29f-41c7-a405-4cd7c694e8cf" },
+  { n = 16, title = "Baggy Pants", mbid = "92373885-c240-4e14-ac07-4b086a3e051c" },
+  { n = 17, title = "Judy’s an Angel", mbid = "e08f2ba6-5880-4382-b384-034bea846046" },
+  { n = 18, title = "Clementine (single version)", mbid = "950fbf8f-1299-4d55-8728-cbd5f323e01d" },
+]

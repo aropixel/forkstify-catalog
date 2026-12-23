@@ -1,0 +1,16 @@
+format = 1
+name = "Traveling Wilburys"
+mbid = "4387b544-e4d0-4f18-b74e-d4a5ba1582ab"
+spotify = "2hO4YtXUFJiUYS2uYFvHNK"
+begin = "1988"
+end = "1990"
+origin = "Malibu"
+
+tags = ["us", "80s"]
+
+links = [
+  { to = "bob-dylan", type = "member", note = "member (1988–1990)" },
+  { to = "george-harrison", type = "member", note = "member (1988–1990)" },
+  { to = "tom-petty", type = "member", note = "member (1988–1990)" },
+  { to = "jeff-lynne", type = "member", note = "member (1988–1990)" },
+]

@@ -1,0 +1,83 @@
+format = 1
+
+[[release]]
+mbid = "64a02c6b-3b0b-39a5-9e20-cea93dec0bd4"
+title = "Little Johnny Jewel"
+type = "single"
+date = "1975"
+tracks = [
+  { n = 1, title = "Little Johnny Jewel, Part One", mbid = "7e6b664b-29b6-4389-94ad-8d75bb8e262c" },
+  { n = 2, title = "Little Johnny Jewel, Part Two", mbid = "cf9adb46-0400-40d8-be9a-e9d888ea663f" },
+]
+
+[[release]]
+mbid = "a429979e-fdfd-352d-9e7e-4d6742bee129"
+title = "Prove It"
+type = "single"
+date = "1977"
+tracks = [
+  { n = 1, title = "Prove It", mbid = "c285d8f0-24df-4e2a-bf16-c497e13600c7" },
+  { n = 2, title = "Venus", mbid = "e4b7f69e-4117-4851-a37a-f4a889e63d36" },
+]
+
+[[release]]
+mbid = "2b9f99d8-becf-3fc3-86a6-2bdd4cef93fe"
+title = "Marquee Moon"
+type = "album"
+date = "1977-02-08"
+spotify = "630o1rKTDsLeIPreOY1jqP"
+tracks = [
+  { n = 1, title = "See No Evil", mbid = "0ed40ce3-bfa2-485e-84f1-cae19ed673d5" },
+  { n = 2, title = "Venus", mbid = "e4b7f69e-4117-4851-a37a-f4a889e63d36" },
+  { n = 3, title = "Friction", mbid = "7625443e-ffd4-4063-a94c-0746ae4103e7" },
+  { n = 4, title = "Marquee Moon", mbid = "8ad791b6-80ce-4037-8ffe-ec0d3b80ead6" },
+  { n = 5, title = "Elevation", mbid = "092ae218-6cec-4253-b9b3-7101aba83eca" },
+  { n = 6, title = "Guiding Light", mbid = "b8e11f27-1f9e-4eac-a54b-5c93f691f132" },
+  { n = 7, title = "Prove It", mbid = "c285d8f0-24df-4e2a-bf16-c497e13600c7" },
+  { n = 8, title = "Torn Curtain", mbid = "eda3a2a5-20af-4321-8343-a592c656ac07" },
+]
+
+[[release]]
+mbid = "f0bec009-a58e-3984-9ea5-963f4952e0ea"
+title = "Adventure"
+type = "album"
+date = "1978-04"
+tracks = [
+  { n = 1, title = "Glory", mbid = "d4782471-f021-4ef3-957e-5e2cef925c18" },
+  { n = 2, title = "Days", mbid = "cbe46ca2-98b4-4f32-a232-e6de67fb41a3" },
+  { n = 3, title = "Foxhole", mbid = "f985f2f7-5d81-4196-b61b-57fd1c56940a" },
+  { n = 4, title = "Careful", mbid = "694ef647-4bf0-4198-8267-51e6c115f6f9" },
+  { n = 5, title = "Carried Away", mbid = "9709ff66-0709-4f6b-83dd-a93be274f53b" },
+  { n = 6, title = "The Fire", mbid = "0b158930-94ed-45c9-8f69-7a34a3612de6" },
+  { n = 7, title = "Ain’t That Nothin’", mbid = "9de26450-c77a-4545-9579-9590d4c8326a" },
+  { n = 8, title = "The Dream’s Dream", mbid = "127d32e2-8bc6-40c0-b75d-a99679aee881" },
+]
+
+[[release]]
+mbid = "7729aaf0-b09c-3777-8200-b2248fcbc734"
+title = "Television"
+type = "album"
+date = "1992-09-28"
+spotify = "1Da5exlBUnN4vxUInOxaKD"
+tracks = [
+  { n = 1, title = "1880 or So", mbid = "776a4b27-d5db-4e02-b7e7-8bd5729338f7" },
+  { n = 2, title = "Shane, She Wrote This", mbid = "47980ee6-5320-484a-b32c-07e6edb5c88d" },
+  { n = 3, title = "In World", mbid = "ffa6190d-f1bb-4092-816e-ccae9fc71e99" },
+  { n = 4, title = "Call Mr. Lee", mbid = "6f026d8e-0e01-45c6-8f68-c549847f7117" },
+  { n = 5, title = "Rhyme", mbid = "b8cf00a9-b673-4d71-a38b-8ecbeb16bc79" },
+  { n = 6, title = "No Glamour for Willi", mbid = "4e52502e-cd2d-4f23-8756-98ea71988637" },
+  { n = 7, title = "Beauty Trip", mbid = "1fe8d7b9-a893-422c-aa01-86193d441409" },
+  { n = 8, title = "The Rocket", mbid = "85abb02b-eea2-4f1c-aaf0-320149d37b83" },
+  { n = 9, title = "This Tune", mbid = "2790954c-8183-4fc0-8a3b-3eefb102d832" },
+  { n = 10, title = "Mars", mbid = "fd2a2781-b663-412b-97ca-8814d7471cd5" },
+]
+
+[[release]]
+mbid = "3149868c-b81a-448f-a1d7-9745ef63acbd"
+title = "Marquee Moon (edit)"
+type = "single"
+date = "2018-03-30"
+spotify = "6TWPx92qIuJwa8CijlqfsD"
+tracks = [
+  { n = 1, title = "Marquee Moon (edit)", mbid = "7ed1aa56-0570-41c5-a7cc-71f33e024609" },
+]

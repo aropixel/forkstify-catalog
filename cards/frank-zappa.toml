@@ -1,0 +1,15 @@
+format = 1
+name = "Frank Zappa"
+mbid = "e20747e7-55a4-452e-8766-7b985585082d"
+spotify = "6ra4GIOgCZQZMOaUECftGN"
+begin = "1940"
+end = "1993"
+origin = "Baltimore"
+
+tags = ["us"]
+
+links = [
+  { to = "captain-beefheart", type = "collab" },
+  { to = "tina-turner", type = "collab" },
+  { to = "the-mothers-of-invention", type = "member", note = "member (1964–1975)" },
+]

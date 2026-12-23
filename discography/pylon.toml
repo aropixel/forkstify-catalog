@@ -1,0 +1,115 @@
+format = 1
+
+[[release]]
+mbid = "6837935e-91fa-3fef-a453-32ac591967db"
+title = "Cool / Dub"
+type = "single"
+date = "1979"
+tracks = [
+  { n = 1, title = "Cool", mbid = "07d2139d-231c-4d77-af2d-1d93865bdb71" },
+  { n = 2, title = "Dub", mbid = "c4236430-80ca-4ea4-86bd-22261e3764d9" },
+]
+
+[[release]]
+mbid = "6f319a03-20ac-33c8-98a0-1ef746e78d04"
+title = "!!"
+type = "ep"
+date = "1980"
+tracks = [
+  { n = 1, title = "Cool", mbid = "61fdada7-fe0d-40b9-856c-3081410a8a54" },
+  { n = 2, title = "Dub", mbid = "7dad7088-377a-4813-9a0d-e5071b6a139e" },
+  { n = 3, title = "Driving School", mbid = "23da60ee-042a-4e18-9d8e-55b01858810e" },
+  { n = 4, title = "Danger!!", mbid = "476b13a0-4abe-4db0-8846-35b1bc614a47" },
+]
+
+[[release]]
+mbid = "29808690-9ada-4b7a-93c7-54ac97265cf1"
+title = "Gyrate"
+type = "album"
+date = "1980"
+tracks = [
+  { n = 1, title = "Volume", mbid = "d01bcb90-e25e-4463-8bb6-660bf3d85355" },
+  { n = 2, title = "Feast on My Heart", mbid = "500f1f48-0046-48f8-a654-e1f71637bc93" },
+  { n = 3, title = "Precaution", mbid = "7d5e1629-670c-49b3-bdd1-99fb5a1de00b" },
+  { n = 4, title = "Weather Radio", mbid = "156e2103-3ef8-4004-8afa-49766abd6cc0" },
+  { n = 5, title = "The Human Body", mbid = "993749f3-a181-4c8e-bb6a-8755b6dfdf00" },
+  { n = 6, title = "Read a Book", mbid = "371c1791-205a-4337-ba89-df9026254303" },
+  { n = 7, title = "Driving School", mbid = "c16cf708-39d0-4f57-8648-66320dc2f994" },
+  { n = 8, title = "Gravity", mbid = "511f4b7c-d638-4a84-a497-dad261031b90" },
+  { n = 9, title = "Danger", mbid = "835b4232-0495-4e87-92e0-af19f01756b5" },
+  { n = 10, title = "Working Is No Problem", mbid = "1e18962d-83fe-45ee-98fb-97eaa644981c" },
+  { n = 11, title = "Stop It", mbid = "a128c4e1-9c8f-4d0b-874f-635b9d3a5248" },
+]
+
+[[release]]
+mbid = "d51004c6-e166-3118-88e3-ef4a150198d6"
+title = "Crazy / M-Train"
+type = "single"
+date = "1981"
+tracks = [
+  { n = 1, title = "Crazy", mbid = "85278eb1-3ed9-48a8-8979-95f2c26a9f9b" },
+  { n = 2, title = "M-Train", mbid = "b0e569bd-13d4-4aa0-9fdc-674726fff2b0" },
+]
+
+[[release]]
+mbid = "8f7c59bb-07ab-3f23-95c1-671b253f7c8c"
+title = "Beep / Altitude"
+type = "single"
+date = "1982"
+tracks = [
+  { n = 1, title = "Beep", mbid = "71ac6a54-32c2-4a38-9a31-2de16d460e04" },
+  { n = 2, title = "Altitude", mbid = "92a9635a-1554-4409-b783-f5eedd94c73a" },
+]
+
+[[release]]
+mbid = "9e119f44-8015-35de-a923-ffee01c31300"
+title = "Chomp"
+type = "album"
+date = "1983"
+tracks = [
+  { n = 1, title = "K", mbid = "7a334c52-ad83-4ab6-807e-4602a6c6a64d" },
+  { n = 2, title = "Yo-Yo", mbid = "5480dcd6-fd60-4e60-8e25-ba025f2f0f74" },
+  { n = 3, title = "Beep", mbid = "487c826c-955a-4203-8a30-0946dbc92ec9" },
+  { n = 4, title = "Italian Movie Theme", mbid = "2211aa69-8354-4291-96ba-bd4cd93adb34" },
+  { n = 5, title = "Crazy", mbid = "a90302f2-f76c-4938-befb-7b4ab2c66782" },
+  { n = 6, title = "M-Train", mbid = "5471111e-40eb-4fc9-8bc2-62c18a88ddd9" },
+  { n = 7, title = "Buzz", mbid = "a134b6ba-338d-4d6f-9949-5886c63d982f" },
+  { n = 8, title = "No Clocks", mbid = "f611b961-206d-440f-9f37-c25b1536c4f5" },
+  { n = 9, title = "Reptiles", mbid = "2aad5086-11ff-4f5d-9fb9-c35b6fb8a0de" },
+  { n = 10, title = "Spider", mbid = "84e1f9fc-2ee8-43a6-ae86-0aef60fdb93e" },
+  { n = 11, title = "Gyrate", mbid = "0132e629-0c7b-4484-9fb7-b54de690f885" },
+  { n = 12, title = "Altitude", mbid = "51d3117b-bda0-4fc2-b753-68d9ad4fe379" },
+]
+
+[[release]]
+mbid = "d80f1b24-9247-30cc-ac36-176b4a81c844"
+title = "Chain"
+type = "album"
+date = "1990"
+tracks = [
+  { n = 1, title = "Look Alive", mbid = "8b30ee1f-db55-42a2-9e19-f2d7e7693595" },
+  { n = 2, title = "Catch", mbid = "c29332ab-3848-4f55-aec0-ce5f598a3f8e" },
+  { n = 3, title = "B-Complex", mbid = "0d70190b-658d-4a18-963e-41924aeeee79" },
+  { n = 4, title = "Sugarpop", mbid = "378fa466-7ad0-40a0-9239-c61b675dde02" },
+  { n = 5, title = "There It Is", mbid = "2358c643-ac68-4ca1-ae85-949143b4e22c" },
+  { n = 6, title = "Springtime", mbid = "75e9f647-628f-4276-be30-ca4299136f43" },
+  { n = 7, title = "This/That", mbid = "6db70438-f752-4393-98dd-0d8ecc739ba6" },
+  { n = 8, title = "Go", mbid = "c4a91cfa-5519-49d7-a1e7-d8d5b112d94f" },
+  { n = 9, title = "Crunch", mbid = "504b5698-1370-4122-ab52-656efdc04718" },
+  { n = 10, title = "Very Right", mbid = "17cd20bb-9268-406b-8a51-1c27f7123052" },
+  { n = 11, title = "Metal", mbid = "ed2a9e5e-07fb-420d-81e3-591739acad9d" },
+  { n = 12, title = "Outside", mbid = "84758363-d9de-4a29-8427-63f90d111f94" },
+  { n = 13, title = "Sloganistic", mbid = "3417422f-857f-482a-a094-12b9cdae8d4a" },
+]
+
+[[release]]
+mbid = "550cb211-ca28-4f1b-b0a0-b971b8f9bf89"
+title = "Cover + Remix"
+type = "ep"
+date = "2011-06-28"
+spotify = "2OICBI7TznWDiSTZTcQ0gP"
+tracks = [
+  { n = 1, title = "Cool", mbid = "9a21bc57-c308-4eda-9eb8-d2afdeb25754" },
+  { n = 2, title = "Yo-Yo (The Calvinist Saved mix)", mbid = "81cbe779-b8d2-4571-8e10-2fa9f81f8718" },
+  { n = 3, title = "Yo-Yo (The Calvinist Unsaved mix)", mbid = "d24178f8-e669-4bfb-bf80-8feee21a9a08" },
+]

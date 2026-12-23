@@ -1,0 +1,13 @@
+format = 1
+name = "Miles Davis"
+mbid = "561d854a-6a28-4aa7-8c99-323e6ce46c2a"
+spotify = "0kbYTNQb4Pb1rPbbaF0pT4"
+begin = "1926"
+end = "1991"
+origin = "Alton"
+
+tags = ["us"]
+
+links = [
+  { to = "miles-davis-quintet", type = "member", note = "member (…–…)" },
+]

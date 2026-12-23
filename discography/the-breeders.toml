@@ -1,0 +1,296 @@
+format = 1
+
+[[release]]
+mbid = "d8432a47-f740-4b35-9f49-2c77239d741b"
+title = "Three Stars / Fortunately Gone"
+type = "single"
+date = "1990-05"
+tracks = [
+  { n = 1, title = "Three Stars (Exclusive mix)", mbid = "c9c8b2a9-5767-43e2-a947-e3e796f04529" },
+  { n = 2, title = "Fortunately Gone (Exclusive mix)", mbid = "dee3af59-7f2b-48a0-b035-f437f5862455" },
+]
+
+[[release]]
+mbid = "9369d619-d85e-3abd-a31e-f4398ec4c76e"
+title = "Pod"
+type = "album"
+date = "1990-05-28"
+tracks = [
+  { n = 1, title = "Glorious", mbid = "b6f7f53f-3af7-4969-ae75-f759098fbc4e" },
+  { n = 2, title = "Doe", mbid = "0635738d-b33a-4044-b319-168b3a50439d" },
+  { n = 3, title = "Happiness Is a Warm Gun", mbid = "25931ad5-02d8-49e5-ad70-358e476b6954" },
+  { n = 4, title = "Oh!", mbid = "5a7764b1-3ff3-4251-9f94-966d276534ef" },
+  { n = 5, title = "Hellbound", mbid = "b1883ccf-42dc-48c5-844a-732375202ae2" },
+  { n = 6, title = "When I Was a Painter", mbid = "b37a54b2-2095-4122-816c-b68688c41523" },
+  { n = 7, title = "Fortunately Gone", mbid = "07968da2-ee6b-490a-b430-570e235c739d" },
+  { n = 8, title = "Iris", mbid = "2a7c579f-9c74-4b7f-9b2f-071ccd86035f" },
+  { n = 9, title = "Opened", mbid = "5025d3b3-db5b-46f1-b1e1-ed225f3d4dfd" },
+  { n = 10, title = "Only in 3's", mbid = "f54d2167-ccdc-4879-a204-27bf40a2933e" },
+  { n = 11, title = "Lime House", mbid = "50651ff5-07cb-4deb-8574-25c172f4ee80" },
+  { n = 12, title = "Metal Man", mbid = "d52e1571-a960-4ba8-b4a1-89b3e1e0f4f0" },
+]
+
+[[release]]
+mbid = "3f23fb78-c0dd-3032-8e2e-10b19257551e"
+title = "Safari"
+type = "ep"
+date = "1992-04-06"
+tracks = [
+  { n = 1, title = "Do You Love Me Now?", mbid = "f3c60b97-cd11-4b05-832f-f809f9ea74d2" },
+  { n = 2, title = "Don't Call Home", mbid = "f72a495f-8123-4ad1-947a-59b71eb5a138" },
+  { n = 3, title = "Safari", mbid = "35e65e1b-2a94-45ad-9a6c-e4fd1ce0c072" },
+  { n = 4, title = "So Sad About Us", mbid = "269a3d12-6883-4c14-a73e-608ca371a4b1" },
+]
+
+[[release]]
+mbid = "c084c815-bdf8-4971-ad87-37597d81ae16"
+title = "Cannonball"
+type = "single"
+date = "1993-08-09"
+spotify = "1syQ3F5kKN1JdqF6fbDMDc"
+tracks = [
+  { n = 1, title = "Cannonball", mbid = "6ba36405-522d-47ab-95a8-a2ad6e56efba" },
+  { n = 2, title = "Cro-Aloha", mbid = "9d6ddbf8-1559-4bd4-867c-7941cc1bed00" },
+  { n = 3, title = "Lord of the Thighs", mbid = "e68c4963-9186-4e67-a035-d01d4d0e643a" },
+  { n = 4, title = "900", mbid = "56c7c2df-6c2a-4519-a7c6-8bc6e03b5a29" },
+]
+
+[[release]]
+mbid = "7aaf0618-292c-3474-bfbc-d831baf710cf"
+title = "Last Splash"
+type = "album"
+date = "1993-08-30"
+spotify = "4lRgHSPzCpF9dFS0cqiD9C"
+tracks = [
+  { n = 1, title = "New Year", mbid = "85c70e06-e102-4f04-8077-357428bf3e70" },
+  { n = 2, title = "Cannonball", mbid = "6ba36405-522d-47ab-95a8-a2ad6e56efba" },
+  { n = 3, title = "Invisible Man", mbid = "b217b5a4-2561-48f3-9b53-eb418d626334" },
+  { n = 4, title = "No Aloha", mbid = "2bd27002-b760-4bcc-b402-639cc24af355" },
+  { n = 5, title = "Roi", mbid = "8d91f1b3-a90e-4969-90b5-b91cca89cb69" },
+  { n = 6, title = "Do You Love Me Now?", mbid = "335f27f8-00ef-4c34-95af-b366301b3bc9" },
+  { n = 7, title = "Flipside", mbid = "30d9774d-4a2d-4aaa-9914-5b630eacb6df" },
+  { n = 8, title = "I Just Wanna Get Along", mbid = "09fe5bd4-0781-4a0b-939b-e6a3d04106b2" },
+  { n = 9, title = "Mad Lucas", mbid = "2ddeb091-71bc-42e1-8740-209a00e1965f" },
+  { n = 10, title = "Divine Hammer", mbid = "0f2afa38-174e-4c70-86a0-aa207950c190" },
+  { n = 11, title = "S.O.S.", mbid = "56ecdc2a-4c0f-4d6e-bcbc-49e35697a4ad" },
+  { n = 12, title = "Hag", mbid = "89186564-5634-4ac6-8e41-e420ce00c82a" },
+  { n = 13, title = "Saints", mbid = "977caaa8-1fce-4508-8c92-9fbe643b26e3" },
+  { n = 14, title = "Drivin’ on 9", mbid = "a1e2a45f-f14b-43dc-b291-59d3b053f2f4" },
+  { n = 15, title = "Roi (reprise)", mbid = "4d1f4ede-aa9f-4a8d-9912-40f99c601937" },
+]
+
+[[release]]
+mbid = "8e497d4c-1313-3e73-9326-aa97845a1575"
+title = "Divine Hammer"
+type = "ep"
+date = "1993-10-25"
+spotify = "3YQQz0fLO5ifuFw2tvnEsw"
+tracks = [
+  { n = 1, title = "Divine Hammer", mbid = "4b3a51ca-7f83-4398-9490-5015d2fa741a" },
+  { n = 2, title = "Hoverin’", mbid = "1e3cb2e4-1a5d-48eb-8c87-e9a5106f9b69" },
+  { n = 3, title = "I Can’t Help It (If I’m Still in Love With You)", mbid = "a1a4ad4a-c784-47b3-be50-3a1e0e02a2e3" },
+  { n = 4, title = "Do You Love Me Now Jr?", mbid = "5525bea7-3048-4c65-9c52-2daf27e66fa7" },
+]
+
+[[release]]
+mbid = "3859455d-eb9f-4e87-9c8e-a168a0d17771"
+title = "No Aloha"
+type = "single"
+date = "1994"
+tracks = [
+  { n = 1, title = "No Aloha", mbid = "2bd27002-b760-4bcc-b402-639cc24af355" },
+  { n = 2, title = "Happiness Is a Warm Gun", mbid = "25931ad5-02d8-49e5-ad70-358e476b6954" },
+]
+
+[[release]]
+mbid = "d2feb2d6-aa9a-32f4-8ef6-3a24cb1de362"
+title = "Saints"
+type = "single"
+date = "1994"
+tracks = [
+  { n = 1, title = "Saints", mbid = "f71a98bf-1fe0-4dff-8fa5-5b54fa040acb" },
+  { n = 2, title = "Grunggae", mbid = "7136b56a-d66b-4138-b2cd-80d148ca40d1" },
+  { n = 3, title = "New Year", mbid = "55f823c7-b524-47f6-832a-c77ac606e630" },
+]
+
+[[release]]
+mbid = "5008aa6f-1836-3a1f-bc1a-67c1830e65d3"
+title = "Head to Toe"
+type = "ep"
+date = "1994-07-11"
+tracks = [
+  { n = 1, title = "Head to Toe", mbid = "9a8c08db-d45f-4578-89c8-8a3b09025045" },
+  { n = 2, title = "Shocker in Gloomtown", mbid = "a02d40d8-43a9-41a4-b523-1cba0f23a75d" },
+  { n = 3, title = "Freed Pig", mbid = "86aff2a4-8d75-4356-8cd7-b7ca29008cfa" },
+]
+
+[[release]]
+mbid = "f7a968f8-6f44-3afc-99ed-8f58e1f756c1"
+title = "Climbing the Sun"
+type = "single"
+date = "1997"
+tracks = [
+  { n = 1, title = "Climbing the Sun", mbid = "eb12a7b5-268e-4212-8f0e-b7aa0c7b4575" },
+  { n = 2, title = "Forced to Drive", mbid = "bd52a3de-f92d-42e2-a9aa-64c2674b0aa6" },
+]
+
+[[release]]
+mbid = "4158b0cd-f868-3fb7-9612-75a93c378d1f"
+title = "Off You"
+type = "single"
+date = "2002-03-25"
+spotify = "7qzjHMxTCrLpGoeCLAZu5F"
+tracks = [
+  { n = 1, title = "Off You", mbid = "54e6e723-55f8-4f6c-8832-c7da5a81a537" },
+  { n = 2, title = "Little Fury", mbid = "5941358e-340e-4e20-8ace-e491a64292b0" },
+  { n = 3, title = "The She", mbid = "398ab970-63e9-4c86-a976-17e5812f1095" },
+]
+
+[[release]]
+mbid = "73e27407-5113-3343-8206-b66829312c61"
+title = "Huffer"
+type = "single"
+date = "2002-04-29"
+spotify = "0V7W61Egh9WgKDXMt7sBAe"
+tracks = [
+  { n = 1, title = "Huffer", mbid = "e345d629-dc27-4cdf-80e1-271fa56c86a9" },
+  { n = 2, title = "Forced to Drive (Loho version)", mbid = "778a79e7-178a-423f-ba25-11b557284d55" },
+  { n = 3, title = "Climbing the Sun", mbid = "35f05c44-0fc7-4747-b035-18864149c91c" },
+]
+
+[[release]]
+mbid = "b4961b72-b819-3f8d-8d97-b5b7d0c129f3"
+title = "Title TK"
+type = "album"
+date = "2002-05-20"
+spotify = "1Gj5Gkv21vJhFEMvLAdnC9"
+tracks = [
+  { n = 1, title = "Little Fury", mbid = "5941358e-340e-4e20-8ace-e491a64292b0" },
+  { n = 2, title = "London Song", mbid = "5ae41bd0-f906-470e-bb88-db7751c5b7f1" },
+  { n = 3, title = "Off You", mbid = "54e6e723-55f8-4f6c-8832-c7da5a81a537" },
+  { n = 4, title = "The She", mbid = "398ab970-63e9-4c86-a976-17e5812f1095" },
+  { n = 5, title = "Too Alive", mbid = "e906a31f-812f-47b1-a33f-ba0ab1d2e2a8" },
+  { n = 6, title = "Son of Three", mbid = "d45786ff-9df1-47d5-a8fe-2aa930c39e80" },
+  { n = 7, title = "Put on a Side", mbid = "69a8ce63-e911-47bb-89e7-4f8311c21e0d" },
+  { n = 8, title = "Full on Idle", mbid = "beb5d3e9-fd00-428e-8177-c0c1985539b6" },
+  { n = 9, title = "Sinister Foxx", mbid = "fadf02fe-c365-4b75-a0a4-6e297f85f4be" },
+  { n = 10, title = "Forced to Drive", mbid = "6248f7b9-f79f-44ec-b57e-ded1d4bcfadc" },
+  { n = 11, title = "T and T", mbid = "8a4b0827-8da9-4ca7-a8ca-f6c76abfd1e6" },
+  { n = 12, title = "Huffer", mbid = "d810d8aa-f497-4fd8-916f-da9b2ff07440" },
+]
+
+[[release]]
+mbid = "8217c232-e76f-3c64-876f-e66a43c11218"
+title = "Son of Three"
+type = "single"
+date = "2002-09-02"
+spotify = "17uSttSsPUVncrF7mwtgws"
+tracks = [
+  { n = 1, title = "Son of Three", mbid = "84e822d5-dee7-45f7-a5db-16449fc684fa" },
+  { n = 2, title = "Buffy Theme", mbid = "c44c4a03-5f5e-423d-89a0-db65ec405b29" },
+  { n = 3, title = "Safari (live at Melkweg Amsterdam)", mbid = "e0bda2d8-9345-4020-8a42-67983516dc77" },
+]
+
+[[release]]
+mbid = "c4de40cf-5b8e-45f8-841f-224ec7cd0f84"
+title = "We're Gonna Rise"
+type = "single"
+date = "2008-03-10"
+spotify = "72JCDdS7bF28DE7kFw6HtT"
+tracks = [
+  { n = 1, title = "We're Gonna Rise", mbid = "0ada9b14-8c3f-48b7-a8d8-9ef5f3f98d2b" },
+  { n = 2, title = "German Demonstration", mbid = "b3593d48-e84c-41b3-aa68-d93fb2555a2a" },
+]
+
+[[release]]
+mbid = "4ea8ec00-6a50-36fa-bc27-3d506c1340e4"
+title = "Mountain Battles"
+type = "album"
+date = "2008-04-06"
+spotify = "2KkmavTEhKzYEukK9PlQIr"
+tracks = [
+  { n = 1, title = "Overglazed", mbid = "9ec37970-1a6e-44de-964d-da271e3c983d" },
+  { n = 2, title = "Bang On", mbid = "912192bb-bc9f-45fa-9ed8-0b6ebc92552b" },
+  { n = 3, title = "Night of Joy", mbid = "4910c52c-88df-485c-b9a5-b8580befb4da" },
+  { n = 4, title = "We’re Gonna Rise", mbid = "408fd274-743e-4b9b-a05d-d4155c9341a0" },
+  { n = 5, title = "German Studies", mbid = "697707f8-da5d-4889-ab79-55a18257bd3a" },
+  { n = 6, title = "Spark", mbid = "3b941f99-9d89-405c-bbbb-49a994a8af00" },
+  { n = 7, title = "Istanbul", mbid = "28b9ee90-9ce0-48f1-ac75-d3d5cb87a190" },
+  { n = 8, title = "Walk It Off", mbid = "70afc743-c573-4250-9496-68b6b3c17f66" },
+  { n = 9, title = "Regalame Esta Noche", mbid = "9060c559-f9a6-49cc-9a8e-978ea0ffd6d8" },
+  { n = 10, title = "Here No More", mbid = "e79f171f-3f09-4e6d-91ed-14f2c2b647c1" },
+  { n = 11, title = "No Way", mbid = "8e535298-3db1-4b13-8c11-b2037cc0c091" },
+  { n = 12, title = "It’s the Love", mbid = "4b56626d-ef07-49d2-9686-e826c8fec87b" },
+  { n = 13, title = "Mountain Battles", mbid = "9fa2c212-556c-48ac-aabd-6d92a66f26ce" },
+]
+
+[[release]]
+mbid = "d1ff55f5-4541-3505-9cf4-cc6ecc81c741"
+title = "Fate to Fatal"
+type = "ep"
+date = "2009-04-21"
+tracks = [
+  { n = 1, title = "Fate to Fatal", mbid = "db52cd6a-d415-4c1b-bc0e-34c22d03b08b" },
+  { n = 2, title = "The Last Time", mbid = "11167e13-7a3b-4bfd-8c1b-f4a818c8f557" },
+  { n = 3, title = "Chances Are", mbid = "e6dc28fc-95e4-453a-9400-96354857048e" },
+  { n = 4, title = "Pinnacle Hollow", mbid = "92fcc802-15f8-40ae-b6cc-02596535a8ab" },
+]
+
+[[release]]
+mbid = "73853b2d-869b-4e7b-8ba0-dfe79645fe66"
+title = "Wait in the Car"
+type = "single"
+date = "2017-10-03"
+spotify = "1YVwVulztzZQerN5ORNUoe"
+tracks = [
+  { n = 1, title = "Wait in the Car", mbid = "d1f40fc3-b7df-4176-ba35-ee7ae5cb18ae" },
+]
+
+[[release]]
+mbid = "2ac7fcc2-149e-4156-ab68-daa7e2468142"
+title = "All Nerve"
+type = "album"
+date = "2018-03-02"
+spotify = "6SeeXO8uekKSzMrxyNJP3N"
+tracks = [
+  { n = 1, title = "Nervous Mary", mbid = "32939a22-666a-4c96-8685-572fb4c4aa3e" },
+  { n = 2, title = "Wait in the Car", mbid = "d1f40fc3-b7df-4176-ba35-ee7ae5cb18ae" },
+  { n = 3, title = "All Nerve", mbid = "d2a51e06-5732-4589-a8ae-582292642de4" },
+  { n = 4, title = "MetaGoth", mbid = "869432d1-e790-43b2-9af1-94fb273d7faa" },
+  { n = 5, title = "Spacewoman", mbid = "20eefb6c-61d3-4e2e-ab86-566ed67b8ac2" },
+  { n = 6, title = "Walking with a Killer", mbid = "3bd7605f-2442-461e-9e40-3f71bbbc438a" },
+  { n = 7, title = "Howl at the Summit", mbid = "62946c16-05a5-4ab1-8689-40d889faf9b9" },
+  { n = 8, title = "Archangel's Thunderbird", mbid = "5baa457b-8dab-4306-b697-ba94551c6b15" },
+  { n = 9, title = "Dawn: Making an Effort", mbid = "364e9750-ece9-4a37-92fb-a76de0548c9b" },
+  { n = 10, title = "Skinhead #2", mbid = "70e12725-5e31-4855-b220-824813c1756a" },
+  { n = 11, title = "Blues at the Acropolis", mbid = "ff59c587-dc8e-401a-aa4f-0269a32f6592" },
+]
+
+[[release]]
+mbid = "25513e97-eda1-4cf2-ba9f-6f6bc6733179"
+title = "The Dirt Eaters"
+type = "single"
+date = "2021-03-10"
+tracks = [
+  { n = 1, title = "The Dirt Eaters", mbid = "2e077c2f-38f5-4fa3-80b6-c13923e5c3d6" },
+]
+
+[[release]]
+mbid = "d84badab-761d-4b5a-b364-a8fd2aa2e965"
+title = "Go Man Go"
+type = "single"
+date = "2023-06-27"
+tracks = [
+  { n = 1, title = "Go Man Go", mbid = "a020720b-5104-4c59-8170-21be21f30d7e" },
+]
+
+[[release]]
+mbid = "905ba7b3-8daa-409e-8ac5-63a5488cde0a"
+title = "Divine Mascis"
+type = "single"
+date = "2023-09-20"
+spotify = "7jVWclkaPmidWkW5DtNGTG"
+tracks = [
+  { n = 1, title = "Divine Mascis", mbid = "1bd48f80-ff00-409b-b6d0-f6930b625bf2" },
+  { n = 2, title = "Go Man Go", mbid = "a1d91803-d46a-4b05-9523-07635dfa4b66" },
+]

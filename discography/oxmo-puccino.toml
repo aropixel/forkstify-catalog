@@ -1,0 +1,527 @@
+format = 1
+
+[[release]]
+mbid = "43be726b-81df-46a7-ae78-7c2ae4f89768"
+title = "Mama Lova"
+type = "single"
+date = "1998"
+tracks = [
+  { n = 1, title = "Mama Lova", mbid = "f28404eb-8684-4570-90ac-3c21d38cba9f" },
+  { n = 2, title = "Mama Lova (vocal remix)", mbid = "599bb948-8f72-40dd-af74-77c7e9ca124f" },
+]
+
+[[release]]
+mbid = "2055273d-c79f-4240-9845-e5d2543f661d"
+title = "Mensongeur"
+type = "single"
+date = "1998"
+tracks = [
+  { n = 1, title = "Mensongeur (club mix)", mbid = "690a6296-8430-4d78-ba49-155ad746c3dc" },
+  { n = 2, title = "Mensongeur (instrumental)", mbid = "e7837a7b-2c45-45c2-9c2a-a8c9f28938f3" },
+  { n = 3, title = "Mensongeur (a cappella)", mbid = "53f01bfa-17a4-4b95-ae14-dffd09fe3a43" },
+]
+
+[[release]]
+mbid = "b5110151-68b3-3f70-bd51-3e9c2d23de25"
+title = "Opéra Puccino"
+type = "album"
+date = "1998-04-27"
+spotify = "26iCKW9kmEhr2aRTe4Zxpx"
+tracks = [
+  { disc = 1, n = 1, title = "Visions de vie", mbid = "63558d77-2d86-4dc2-bb42-679de2761332" },
+  { disc = 1, n = 2, title = "Black Mafioso (interlude)", mbid = "a5749281-d79f-4ae8-a75e-83882b71cfd0" },
+  { disc = 1, n = 3, title = "Hitman", mbid = "68170c9e-de65-414b-bcf1-bb1fe35ae601" },
+  { disc = 1, n = 4, title = "Qui peut le nier !", mbid = "86171a17-8d81-4b2d-b5fa-2c8fc43fd350" },
+  { disc = 1, n = 5, title = "Peur noire", mbid = "5589db7b-f856-4cae-9834-d5ba771ea1e2" },
+  { disc = 1, n = 6, title = "L’Enfant seul", mbid = "86a8b4ef-e591-41f3-960b-313c5c7c8c19" },
+  { disc = 1, n = 7, title = "Alias Jon Smoke", mbid = "4fe43f1f-3897-419c-92bf-2548602a49d5" },
+  { disc = 1, n = 8, title = "Peu de gens le savent (interlude)", mbid = "c1ed2d4f-9f48-4e96-89ea-74f88ff2b5ba" },
+  { disc = 1, n = 9, title = "Amour & Jalousie", mbid = "ee21b848-8fcf-432f-95ba-fbdd746fd097" },
+  { disc = 1, n = 10, title = "24 heures à vivre", mbid = "02459133-9057-4125-ab32-dd831cb1881d" },
+  { disc = 2, n = 1, title = "Sacré Samedi soir", mbid = "67bc328b-e147-4406-b7e8-85242ede43ed" },
+  { disc = 2, n = 2, title = "Le jour où tu partiras", mbid = "3e43cb84-3007-4ac7-9c82-f9f3626b0125" },
+  { disc = 2, n = 3, title = "Sortilège", mbid = "f1ca7dc0-c505-4df2-bc24-80b057a30fce" },
+  { disc = 2, n = 4, title = "Black Cyrano de Bergerac (interlude)", mbid = "6803a6e1-bac0-452a-aff5-41d20c88af0e" },
+  { disc = 2, n = 5, title = "Mensongeur", mbid = "fe6851ae-6efb-4750-80d2-74c41c82e7b1" },
+  { disc = 2, n = 6, title = "La Lettre (Tant de choses à dire)", mbid = "237ec200-454f-4f28-bd24-d8b4bda22209" },
+  { disc = 2, n = 7, title = "La Loi du point final", mbid = "3d8025d7-378a-482e-b5a9-e2a11ed3c807" },
+  { disc = 2, n = 8, title = "Mourir 1000 fois", mbid = "ededf0b8-5ecf-423d-9428-ed9ce86710ac" },
+]
+
+[[release]]
+mbid = "326dd3bc-4e96-48cc-ab6f-a56470dd9f5a"
+title = "Le Mensongeur"
+type = "single"
+date = "1998-09-14"
+tracks = [
+  { n = 1, title = "Le Mensongeur", mbid = "a2e9d67d-c36e-41a2-89c3-02eee45aeed5" },
+  { n = 2, title = "Amour & Jalousie", mbid = "ee21b848-8fcf-432f-95ba-fbdd746fd097" },
+]
+
+[[release]]
+mbid = "8b3ce0a7-bf6b-40ea-9509-d8ef25e3cd27"
+title = "L'Enfant seul"
+type = "single"
+date = "1999-03-29"
+tracks = [
+  { n = 1, title = "L'Enfant seul", mbid = "86a8b4ef-e591-41f3-960b-313c5c7c8c19" },
+  { n = 2, title = "Les P'tits d'ici", mbid = "9fd05fa3-4f18-4b24-a552-b05668c208b2" },
+  { n = 3, title = "Peu de gens le savent", mbid = "c1ed2d4f-9f48-4e96-89ea-74f88ff2b5ba" },
+]
+
+[[release]]
+mbid = "b823fa6d-ee15-4f93-8b25-abfb3a3f2f22"
+title = "Le jour où tu partiras"
+type = "single"
+date = "1999-07-26"
+tracks = [
+  { n = 1, title = "Le jour où tu partiras", mbid = "bfb55c70-02a9-4285-95f3-b39259e5586d" },
+  { n = 2, title = "Le jour où tu partiras (instrumental)", mbid = "390c35ef-4795-4689-a7a7-0272d240bb17" },
+  { n = 3, title = "Le jour où tu partiras (remix)", mbid = "4dbdf7cc-518c-4154-8ed5-2ed241bae053" },
+  { n = 4, title = "Le jour où tu partiras (remix instrumental)", mbid = "c7d3d0a3-a985-4c19-b462-2e2265ba03a0" },
+  { n = 5, title = "Le jour où tu partiras (a cappella)", mbid = "a413ee9b-62d7-4717-a1ed-27f82eeedf6f" },
+]
+
+[[release]]
+mbid = "0d0a9846-0756-450a-8d08-d257608cee52"
+title = "Ghettos du monde"
+type = "single"
+date = "2001"
+tracks = [
+  { n = 1, title = "Ghettos du monde", mbid = "2fb63218-a475-4146-84fd-965888e18025" },
+  { n = 2, title = "Ghettos du monde (Beat version)", mbid = "925f1435-098a-465a-a753-b38636429e91" },
+  { n = 3, title = "Je rappe pour rien", mbid = "25618da0-8eee-4c52-949e-1ecc8882af34" },
+  { n = 4, title = "Je rappe pour rien (Beat version)", mbid = "7553395d-a64a-4df2-943a-1ae8036ea213" },
+]
+
+[[release]]
+mbid = "d03b6ce7-5ff7-4b4e-8c01-eb6164be2c1c"
+title = "Quand j'arrive / J'ai mal au mic"
+type = "single"
+date = "2001"
+tracks = [
+  { n = 1, title = "Quand j'arrive", mbid = "96397580-47ee-46c7-bb2c-2005c093af69" },
+  { n = 2, title = "Quand j'arrive (instrumental)", mbid = "50a51803-d9af-44ab-9251-44c86b20b0ba" },
+  { n = 3, title = "J'ai mal au mic", mbid = "21ecd07b-694b-4cfe-8fca-a4a9fa7837cf" },
+  { n = 4, title = "J'ai mal au mic (instrumental)", mbid = "2522ffcd-0cc8-437c-83d3-e5331481cb3c" },
+]
+
+[[release]]
+mbid = "8052d712-9559-3a48-ae88-11fcdd8eafa5"
+title = "L’amour est mort"
+type = "album"
+date = "2001-05-07"
+spotify = "0qo6AZE0Y2IY4oOGgDlEHI"
+tracks = [
+  { disc = 1, n = 1, title = "Je vous l’ai dit", mbid = "0e81e5c9-5017-4610-a163-f579d1c516ba" },
+  { disc = 1, n = 2, title = "Quand j'arrive…", mbid = "96397580-47ee-46c7-bb2c-2005c093af69" },
+  { disc = 1, n = 3, title = "Demain peut-être", mbid = "99fc4643-5d5a-47bb-b268-c215eb1a3063" },
+  { disc = 1, n = 4, title = "La Valse de Jéricho", mbid = "00d7ad16-f49f-4c19-816c-234ed8d59a3e" },
+  { disc = 1, n = 5, title = "Le Tango des belles dames", mbid = "10b04386-867a-42bd-a897-0ec3e56af2d2" },
+  { disc = 1, n = 6, title = "J’ai mal au mic", mbid = "21ecd07b-694b-4cfe-8fca-a4a9fa7837cf" },
+  { disc = 1, n = 7, title = "Boule de neige 2001", mbid = "3944882c-19ba-4138-9328-ea7f34fc781a" },
+  { disc = 1, n = 8, title = "Le Laid", mbid = "e4440897-71d1-4873-ba6b-619128bffd84" },
+  { disc = 1, n = 9, title = "Décembre 19.97 +1", mbid = "fad877e2-c91c-4e39-8687-bb01c6cca747" },
+  { disc = 2, n = 1, title = "Ghettos du monde", mbid = "2fb63218-a475-4146-84fd-965888e18025" },
+  { disc = 2, n = 2, title = "Nuit de stress", mbid = "6bc8d2b5-84c1-491d-8044-1d837c4b7391" },
+  { disc = 2, n = 3, title = "S’13-6.35", mbid = "1defff37-8385-44dd-ad8f-8c6753dfcb30" },
+  { disc = 2, n = 4, title = "Premier Suicide", mbid = "bfb52ed6-cbf1-4af9-8d0f-c3ec0cf7b282" },
+  { disc = 2, n = 5, title = "Fais-le pour moi", mbid = "7bca9166-e4dd-4da3-a618-4f1b097aaa68" },
+  { disc = 2, n = 6, title = "À ton enterrement", mbid = "657f4f76-b0bd-4f86-8ec1-97620a6c2de4" },
+  { disc = 2, n = 7, title = "Souvenirs", mbid = "04fab886-11d4-4c11-a383-fed9c656e74e" },
+  { disc = 3, n = 1, title = "Mine de cristal", mbid = "985d801d-8275-4ecb-ad2b-67638d9f38ac" },
+  { disc = 3, n = 2, title = "Balance la sauce", mbid = "e8c25ae9-10f8-4e44-baac-ae3f635cbdb6" },
+  { disc = 3, n = 3, title = "Guerilla", mbid = "7c804bc9-55d5-476b-8f91-cb3ea79fe58f" },
+  { disc = 3, n = 4, title = "Antidiplomate", mbid = "9995d8eb-831e-4896-8f80-1952b0dcf225" },
+  { disc = 3, n = 5, title = "Les Raisons du crime", mbid = "5ce52beb-3204-4797-bebc-34694bb22706" },
+  { disc = 3, n = 6, title = "L’amour est mort", mbid = "ac9fdd51-5f69-43d6-9215-9a3744f29cc7" },
+]
+
+[[release]]
+mbid = "f20940e2-c673-4110-8aa0-269237367fa8"
+title = "Avoir des potes"
+type = "single"
+date = "2002"
+spotify = "6bWOPxgBma2OW6cojuAu3v"
+tracks = [
+  { n = 1, title = "Avoir des potes", mbid = "9e51b06d-58ba-4522-9049-6ae9597553be" },
+  { n = 2, title = "Avoir des potes (version acoustique)", mbid = "aa61a183-50bb-4b3e-a00d-c85dbc05b79b" },
+]
+
+[[release]]
+mbid = "bc1cf80b-a26f-479d-81c5-75da8fc4d2ea"
+title = "On danse pas"
+type = "single"
+date = "2004"
+tracks = [
+  { n = 1, title = "On danse pas (version album)", mbid = "a7c98dcf-038e-4a1d-b6b5-804678fe83ef" },
+  { n = 2, title = "On danse pas (version a cappella)", mbid = "4648767b-507e-4ce5-ab50-02fb88fb8489" },
+  { n = 3, title = "On danse pas (Moth and Heiz remix)", mbid = "cb26053d-0106-44ed-9104-97bd3f36d714" },
+  { n = 4, title = "On danse pas (Dtox remix)", mbid = "82eaef0f-f8be-4a8b-8b70-74096482b39f" },
+]
+
+[[release]]
+mbid = "d69da989-dbf5-42bf-bf22-ad2de087f3aa"
+title = "Black Desperado"
+type = "single"
+date = "2004-03-29"
+tracks = [
+  { n = 1, title = "Black Desperado", mbid = "d63dc1ed-fa72-4181-a8e7-24380cdd7018" },
+  { n = 2, title = "Black Desperado (instrumental)", mbid = "a885e548-6628-4b0b-a379-419178545b5f" },
+  { n = 3, title = "Black Desperado (a cappella)", mbid = "477b1b5a-9933-43d8-8e04-467b7d791bf4" },
+]
+
+[[release]]
+mbid = "8c3f1f46-82c9-3cda-95a7-f45b2c5f5367"
+title = "Le Cactus de Sibérie"
+type = "album"
+date = "2004-04-12"
+spotify = "3YFrnrH1JTP5VkTDYjlg1l"
+tracks = [
+  { disc = 1, n = 1, title = "Intro", mbid = "7741f134-3af2-432a-84f7-cf1b143badb0" },
+  { disc = 1, n = 2, title = "Le Cactus de Sibérie", mbid = "1c8ff913-6ad3-48e5-a5af-d17c34ca9003" },
+  { disc = 1, n = 3, title = "On danse pas", mbid = "a7c98dcf-038e-4a1d-b6b5-804678fe83ef" },
+  { disc = 1, n = 4, title = "Black Desperado", mbid = "d63dc1ed-fa72-4181-a8e7-24380cdd7018" },
+  { disc = 1, n = 5, title = "La nuit m’appelle", mbid = "cb62d287-c30e-40a6-9350-4c97a1bdf6ef" },
+  { disc = 1, n = 6, title = "Mon pèze", mbid = "88bed9e5-ac5d-4445-91d4-01f5849437d3" },
+  { disc = 1, n = 7, title = "Toucher l’horizon", mbid = "fae1d470-c32e-4a69-bc54-cd3a4e34906d" },
+  { disc = 1, n = 8, title = "Laisse‐moi fleurter", mbid = "f998d879-eb87-4c27-8240-01f6d287c34d" },
+  { disc = 2, n = 1, title = "Mes fans", mbid = "d8ac27d8-a22d-4634-a6ba-a02fafdf01e7" },
+  { disc = 2, n = 2, title = "Nous aurions pu", mbid = "ef0bf942-68d5-4aa9-bb91-c579478f363f" },
+  { disc = 2, n = 3, title = "Arrivé sur Terre", mbid = "58fc4f4f-b876-4629-870a-a110a1513c50" },
+  { disc = 2, n = 4, title = "L’amour est mort, mets…", mbid = "ebf9d64f-cd7c-4ed0-9b2b-9d1916e8ff0f" },
+  { disc = 2, n = 5, title = "Un flingue et des roses", mbid = "265a8d67-62e4-44a4-9eff-0085f74df281" },
+  { disc = 2, n = 6, title = "Parallèles", mbid = "7e6f8022-f77e-410b-86ce-a6a6446db243" },
+  { disc = 2, n = 7, title = "Warriorz", mbid = "dcb74025-e554-4419-8332-3ece0450888b" },
+]
+
+[[release]]
+mbid = "622f9293-a99a-3ce2-a872-fc0a9f8996a6"
+title = "Lipopette Bar"
+type = "album"
+date = "2006-09-25"
+tracks = [
+  { n = 1, title = "Perdre et gagner", mbid = "f7b417ae-6f18-45f8-97eb-c1f3845f29cd" },
+  { n = 2, title = "Au Lipopette Bar", mbid = "780d9dc4-01d5-4444-ab09-7098c0b36eaf" },
+  { n = 3, title = "Quoi qu’il en soit", mbid = "ec32d867-cf8b-461f-ac80-aef68605cff1" },
+  { n = 4, title = "Depuis…", mbid = "b56b0b7d-4405-466e-b15e-23b475de2985" },
+  { n = 5, title = "Où est Billie ?", mbid = "45e69546-6013-4081-b363-55a8d6dc71f8" },
+  { n = 6, title = "Conte de fée", mbid = "acf04705-c3b1-4df8-8a7e-21a4285c6aff" },
+  { n = 7, title = "Tito", mbid = "6449d180-80af-4cc2-af1b-be2404976afd" },
+  { n = 8, title = "La Roulette russe", mbid = "4d70e9f2-2e9d-4476-a6f6-6a6197f19b50" },
+  { n = 9, title = "Black Popaye", mbid = "2450fbef-3e5e-42ac-8ee5-b549b95b0a2e" },
+  { n = 10, title = "Ceux qui disent…", mbid = "67423626-f4fc-44d2-a41b-3d219e136bae" },
+  { n = 11, title = "La Femme de sa nuit", mbid = "149a0d5e-e4a6-4384-8eb4-c747aec2bee7" },
+  { n = 12, title = "Nirvana", mbid = "653eaaed-adde-4cfa-9cee-29fd33f590ea" },
+]
+
+[[release]]
+mbid = "f41fe38c-1df4-3017-8714-99e5ca05cf86"
+title = "L’Arme de paix"
+type = "album"
+date = "2009-03-23"
+tracks = [
+  { disc = 1, n = 1, title = "365 jours", mbid = "220aecad-2e56-4d45-9f46-610ad1784708" },
+  { disc = 1, n = 2, title = "Tirer des traits", mbid = "22ee696e-dee6-4117-a0c0-c8069eb6f7ac" },
+  { disc = 1, n = 3, title = "Soleil du nord", mbid = "209e6388-4acd-4828-bc86-77edbbc90c09" },
+  { disc = 1, n = 4, title = "Véridique", mbid = "222bb252-457b-4f58-8926-b501e79cff7d" },
+  { disc = 1, n = 5, title = "Partir 5 minutes", mbid = "bdd5133d-b661-4488-8830-b049e9c0805c" },
+  { disc = 1, n = 6, title = "Je te connaissais pas", mbid = "ce55ef0d-c490-4b66-89d3-1bdc64feb8c7" },
+  { disc = 2, n = 1, title = "L’Arme de paix", mbid = "4a5f8a51-bf85-43c7-bcb5-14c496e7cf91" },
+  { disc = 2, n = 2, title = "Les Unes les autres", mbid = "2ad7eef0-2562-42b2-a06b-3deb85497c8f" },
+  { disc = 2, n = 3, title = "Sur la route d’Amsterdam", mbid = "9c619de0-bfd5-4830-9d7c-4654e0c0d9c3" },
+  { disc = 2, n = 4, title = "À sens inverse", mbid = "1d81677b-74aa-407b-ab51-9bfeb90db283" },
+  { disc = 2, n = 5, title = "Masterciel", mbid = "efa4a70c-8f77-4534-a39b-f9af33b8b408" },
+  { disc = 2, n = 6, title = "L’Un de nous deux", mbid = "97aadec9-7f80-4095-96a0-c72f0a1e9ce9" },
+]
+
+[[release]]
+mbid = "9a2fb2d9-628b-472b-be42-e9764c10e5e9"
+title = "Equilibre"
+type = "single"
+date = "2010-03-14"
+tracks = [
+  { n = 1, title = "Equilibre", mbid = "c56fa937-304f-428f-8b1e-7cee9dece65a" },
+]
+
+[[release]]
+mbid = "a48ee2c9-ba0f-41ed-84a5-e4c8ec9066d1"
+title = "Roi sans carrosse"
+type = "album"
+date = "2012-09-17"
+spotify = "3Vg2QfqlvH3eVXL6nZQkMd"
+tracks = [
+  { n = 1, title = "Le mal que je n’ai pas fait", mbid = "480cf6c3-1b13-4eab-bdf5-d50495635806" },
+  { n = 2, title = "Artiste", mbid = "bcc6febf-eed6-42df-aa9b-ef9d07532f37" },
+  { n = 3, title = "Parfois", mbid = "e787c4c1-6cb1-4f76-80b1-7ca8fc211d55" },
+  { n = 4, title = "Pam-Pa-Nam", mbid = "12ee8edd-a044-406e-a5b4-a677d4df46f3" },
+  { n = 5, title = "La Danse couchée", mbid = "943218a6-8369-4bf0-b008-05c707d0051b" },
+  { n = 6, title = "Le Vide en soi", mbid = "6881f20d-cb98-4385-98d5-8ea6076c2a0c" },
+  { n = 7, title = "Pas ce soir", mbid = "6aa20212-039c-45d5-bf74-8ef998a5d2f7" },
+  { n = 8, title = "Les Gens de 72", mbid = "136ef7fe-c7d7-47ce-92bd-3a81087e880c" },
+  { n = 9, title = "Un an moins le quart", mbid = "a94920a9-6257-4ec4-9c4a-b229cefde554" },
+  { n = 10, title = "Le Sucre pimenté", mbid = "404f8cc2-70ae-403d-a1ff-19ccccb88c6e" },
+  { n = 11, title = "Roi sans carrosse", mbid = "5e567e3a-151f-4126-8d55-2ea6a9248ee4" },
+]
+
+[[release]]
+mbid = "d30bfbbb-05f3-47ee-a733-9105ca1d19dd"
+title = "Personne"
+type = "single"
+date = "2013-12-09"
+tracks = [
+  { n = 1, title = "Personne", mbid = "0a0c359e-7ffb-4687-82b4-82244a896bb0" },
+]
+
+[[release]]
+mbid = "f12c21c5-fa1a-4930-91b4-f0481237cacb"
+title = "Au pays d’Alice…"
+type = "album"
+date = "2014-11-17"
+spotify = "3g7d5muDFgakOSpKdkSKC8"
+tracks = [
+  { n = 1, title = "Introduction", mbid = "c90d576d-b33b-494e-aa0b-6fec7f5c69b1" },
+  { n = 2, title = "Tomber longtemps", mbid = "eda94a8f-c305-499d-8e6d-49d69e87a649" },
+  { n = 3, title = "Jamais quand il faut", mbid = "5eccccf3-e704-4b78-8224-2a10db92373b" },
+  { n = 4, title = "La Course au caucus", mbid = "162ee343-f889-478c-991c-09c2b891598f" },
+  { n = 5, title = "La Porte bonheur", mbid = "1b7819fb-2195-432d-8374-5c4f89578c61" },
+  { n = 6, title = "Interlude", mbid = "93648a88-3407-45f7-a85b-28460e9a4a40" },
+  { n = 7, title = "Les Conseils d’une chenille", mbid = "66d75eaa-a2d7-4fe6-8cac-c58613816968" },
+  { n = 8, title = "Interlude 2", mbid = "914525a6-bdaa-420c-8fbe-7aa1bd8aa973" },
+  { n = 9, title = "Poivre et cochon", mbid = "b8a6a6a8-27ca-4c2f-8603-f7d8ba282334" },
+  { n = 10, title = "L’Heure du T", mbid = "d74da776-f7d2-40d0-b25b-c2a438660332" },
+  { n = 11, title = "Le Destin des cartes", mbid = "ce0dec5a-96ab-4c6e-b70a-029585957086" },
+  { n = 12, title = "Partie de croquet", mbid = "ed83f7ec-83b8-4a0a-b9be-4dc928359744" },
+  { n = 13, title = "Simili tortue", mbid = "6af72319-35e1-4e58-9da3-8beed8499012" },
+  { n = 14, title = "Le Complot", mbid = "72f644cc-c541-4bd6-8b8c-c233f80a3a74" },
+  { n = 15, title = "Le Process", mbid = "cc83e6df-77ab-4d88-93e4-5993dae42797" },
+]
+
+[[release]]
+mbid = "1e820dd3-6973-454c-8e63-92b17a30016f"
+title = "La Voix lactée"
+type = "album"
+date = "2015-11-13"
+spotify = "2PhkoZKsydqQtgq51tIl9A"
+tracks = [
+  { n = 1, title = "Intro", mbid = "d06ed1db-25f1-46c6-9aa6-ba6af90370df" },
+  { n = 2, title = "Une chance", mbid = "5ca064b4-23ce-45f1-9f62-6b4f56259cae" },
+  { n = 3, title = "Slow Life", mbid = "6b7c62e7-b98c-460c-89ec-1e85e16bc6af" },
+  { n = 4, title = "Doux or die", mbid = "89715082-0c13-4dda-82e1-8a836a6846b6" },
+  { n = 5, title = "À cheval sûr", mbid = "708af698-1c23-4309-9ed2-11fc723535d7" },
+  { n = 6, title = "Ton rêve", mbid = "3838e8ca-08e5-4469-a61c-bb55d290cc3f" },
+  { n = 7, title = "Star & célébrité", mbid = "b246dcc1-06c2-4edb-abfe-81561ad89b86" },
+  { n = 8, title = "Amour & propriété", mbid = "f209e79d-e5f3-4b8c-8d46-b0bab4b90928" },
+  { n = 9, title = "Surprise Birthday", mbid = "661d12cf-edd0-4634-8570-46c3c0d1157e" },
+  { n = 10, title = "Un week-end sur deux", mbid = "d7796377-2927-41ba-849f-e31cd7904e01" },
+  { n = 11, title = "Le Marteau et la Plume", mbid = "c881c8eb-ec4f-4fb0-bbe7-9a7096004115" },
+  { n = 12, title = "1998", mbid = "7a12c22a-5e90-409a-b8c1-46e3e336b8a3" },
+  { n = 13, title = "Les Potos", mbid = "a86e312b-137f-491e-a49f-0683bba9389c" },
+  { n = 14, title = "Gravir ce monde", mbid = "e1dd8ae4-348e-446e-8904-1d5eb6021fa5" },
+]
+
+[[release]]
+mbid = "f0d74830-f067-418f-b3c9-e0b025c1eb18"
+title = "Bal de Bamako"
+type = "single"
+date = "2016"
+spotify = "6CpkXCkmHAQ9JTV9ypbG5N"
+tracks = [
+  { n = 1, title = "Bal de Bamako", mbid = "13f88a20-53eb-474c-9e3b-1f2c042bb336" },
+]
+
+[[release]]
+mbid = "c169668e-749c-4710-87c8-f396069f845a"
+title = "La nuit du réveil"
+type = "album"
+date = "2019-09-06"
+spotify = "3FZPFqXzvFU4RAXssQ9r5P"
+tracks = [
+  { n = 1, title = "Le droit de chanter", mbid = "76f92118-6f57-4f4a-ae30-afe4da16a2ea" },
+  { n = 2, title = "Peuvent pas", mbid = "8c1cf359-63c0-48c8-9ff7-53db760f4aa5" },
+  { n = 3, title = "Social Club", mbid = "476e78cb-8658-4cf0-bb86-1a13aed943a1" },
+  { n = 4, title = "La peau de l'ours", mbid = "9a95e40c-4d3e-4758-b263-b873262868be" },
+  { n = 5, title = "Le Nombril", mbid = "2823b194-e69c-49cb-a75f-a4e5900b3c83" },
+  { n = 6, title = "Ma life", mbid = "d0b97c59-219a-4d62-ba5c-bb6bd952659e" },
+  { n = 7, title = "Ali baba", mbid = "e0217a03-f48b-4b2e-868a-455e88dcb539" },
+  { n = 8, title = "A ton âge", mbid = "0676be39-edc4-42fb-977f-255f0f2f7e30" },
+  { n = 9, title = "Flèche épistolaire", mbid = "49a816d7-2d50-49bc-9af6-62ea2c0153eb" },
+  { n = 10, title = "10.000", mbid = "e0183561-c820-4a08-847a-5ae842039b4c" },
+  { n = 11, title = "Trop d'amour", mbid = "7242c393-df32-4796-9ef2-c0dff7d90aa1" },
+  { n = 12, title = "Le Réveil", mbid = "a539950a-9646-452e-ae78-097aedf8611a" },
+  { n = 13, title = "Horizon sensuel", mbid = "a8d422c9-4e0a-4293-ac3c-c741de17192d" },
+  { n = 14, title = "Parce que la vie", mbid = "672a1281-7904-43a1-979d-49dda2c9ce30" },
+  { n = 15, title = "Je reviendrai pas", mbid = "c51d5fb8-7906-438b-9fe4-069431ac5fd2" },
+]
+
+[[release]]
+mbid = "550fe5a4-6cb6-4e8b-b82b-a9859b078a91"
+title = "French Series Vol. 2"
+type = "single"
+date = "2020-03-20"
+tracks = [
+  { n = 1, title = "Papaëlla", mbid = "2159e3c6-269a-4f30-a0ec-11ef39672151" },
+  { n = 2, title = "Rue du crime", mbid = "febbb73b-8642-487d-afb8-113c8a627d93" },
+]
+
+[[release]]
+mbid = "62d9a938-ce71-4ef2-af0a-d74f6ea2c076"
+title = "Oxmo Puccino x DJ Duke"
+type = "single"
+date = "2020-03-20"
+spotify = "2dc9KaDlfEodPCnAcEhawy"
+tracks = [
+  { n = 1, title = "Papaëlla", mbid = "2159e3c6-269a-4f30-a0ec-11ef39672151" },
+  { n = 2, title = "Rue du crime", mbid = "e88b2a9f-fa18-4761-9ec6-4973a7817095" },
+]
+
+[[release]]
+mbid = "8af22e72-4986-4017-98a0-c1fc39d3f846"
+title = "Ça veut rien dire"
+type = "single"
+date = "2020-11-27"
+spotify = "2ihMB9B2PvHwb90GehO4pD"
+tracks = [
+  { n = 1, title = "Ça veut rien dire", mbid = "00278269-c03b-42ac-8e1a-e6a319e7bd75" },
+]
+
+[[release]]
+mbid = "f4bf7b17-3672-4bff-9ee3-48f8a13e5f80"
+title = "Waltz of Life"
+type = "single"
+date = "2021-04-02"
+spotify = "6Yy6TZYM4SysoeZraan0f8"
+tracks = [
+  { n = 1, title = "Waltz of Life", mbid = "2ddf4573-d0a5-4766-9a3e-e884be701452" },
+]
+
+[[release]]
+mbid = "3875f32b-26ae-4b01-a5e9-9650d119a7c9"
+title = "Super‐bien (radio edit) (extrait de la bande originale du film “Comment je suis devenu super‐héros”)"
+type = "single"
+date = "2021-07-02"
+spotify = "12MVKXGtxA6lpNV0NpfMKG"
+tracks = [
+  { n = 1, title = "Super‐bien (radio edit) (extrait de la bande originale du film “Comment je suis devenu super‐héros”)", mbid = "3bf2aaae-e119-4dad-a2e8-b07d376a1ab4" },
+]
+
+[[release]]
+mbid = "800517f7-6eb5-4c81-ae16-2ee937724ed1"
+title = "Légendaire"
+type = "single"
+date = "2021-11-04"
+tracks = [
+  { n = 1, title = "Légendaire", mbid = "7861c0a2-b91c-4d62-8651-81a96cfebca9" },
+]
+
+[[release]]
+mbid = "f04a3670-4e6d-4324-b39d-dda3a9b3e476"
+title = "Valeurs"
+type = "single"
+date = "2023-06-01"
+spotify = "3Gp6JHmqbdFIRxmMz4RzJy"
+tracks = [
+  { n = 1, title = "Valeurs", mbid = "6aa3f336-97f2-4171-af7b-0443d71efe7c" },
+]
+
+[[release]]
+mbid = "f611524a-e9c2-465b-aa21-bc52eac750e0"
+title = "PÉTALES"
+type = "single"
+date = "2023-09-20"
+tracks = [
+  { n = 1, title = "PÉTALES", mbid = "6047a8d3-b888-48cc-b61b-ab71c36abe8b" },
+]
+
+[[release]]
+mbid = "3e601925-2de1-4868-9b16-92e4e0f019e3"
+title = "Rats des villes"
+type = "single"
+date = "2023-11-10"
+spotify = "6hb9u9whItRz5jPy32tigv"
+tracks = [
+  { n = 1, title = "Rats des villes", mbid = "437f766d-caf5-49f2-94a0-7dc2a48499ec" },
+]
+
+[[release]]
+mbid = "f2b1a496-fa21-4042-b43a-84f87a563e30"
+title = "Nulle part ailleurs"
+type = "single"
+date = "2024-05-29"
+tracks = [
+  { n = 1, title = "Nulle part ailleurs", mbid = "1b515b39-1f47-4f74-989e-b77bbfe3f839" },
+]
+
+[[release]]
+mbid = "c78c2311-6bb1-49c3-828d-74fa286922f2"
+title = "Vue d’ici"
+type = "single"
+date = "2024-10-10"
+spotify = "4eWpxSWTaQrsguVIEzCQem"
+tracks = [
+  { n = 1, title = "Vue d’ici", mbid = "34a9466f-4d68-4a0c-9123-776490febc18" },
+]
+
+[[release]]
+mbid = "56da9920-553f-4a07-b8bc-ea023d58f1ac"
+title = "Sac plastique"
+type = "single"
+date = "2025-01-24"
+spotify = "46qo7lbNUXIoLmSy17FTCa"
+tracks = [
+  { n = 1, title = "Sac plastique", mbid = "30f6221c-55cb-4fe3-ae3c-fc7d0feba644" },
+]
+
+[[release]]
+mbid = "73d16ca9-ed27-41e5-9287-1e4644674dab"
+title = "Plus loin que soi"
+type = "single"
+date = "2025-06-20"
+tracks = [
+  { n = 1, title = "Plus loin que soi", mbid = "4186ff79-3bc9-458a-a5e4-30ef0987e05e" },
+]
+
+[[release]]
+mbid = "f6d392a8-2c4c-449a-af0f-4f725352a5b6"
+title = "LA HAUTEUR DE LA LUNE"
+type = "album"
+date = "2025-10-17"
+spotify = "6rv2HuS4hmqDktFV04TeBU"
+tracks = [
+  { n = 1, title = "Ouverture", mbid = "049f3eae-e215-43ae-983e-090290c9854a" },
+  { n = 2, title = "Les Meilleurs", mbid = "e3e2565c-4234-463e-9d74-61a67964c15f" },
+  { n = 3, title = "Miso clair", mbid = "b5d1ca8e-99a2-4946-9806-1f2cbfc41404" },
+  { n = 4, title = "Jardin d'hiver", mbid = "0ee6967e-d0bc-45ea-8b90-5b48fea5cb84" },
+  { n = 5, title = "Ne pas m'aimer", mbid = "0168ac7d-ad6f-49dd-b1fb-6bb5e877b8f1" },
+  { n = 6, title = "La hauteur de la lune", mbid = "3067e970-b77c-4605-b2df-3fa894fc9f47" },
+  { n = 7, title = "Plus loin que soi", mbid = "4186ff79-3bc9-458a-a5e4-30ef0987e05e" },
+  { n = 8, title = "Faut que j'te raconte", mbid = "007e3b38-17ee-4a9c-890a-deabca46b897" },
+  { n = 9, title = "La fête des pères", mbid = "acf4430d-f2fd-49e7-b260-e11a127e5ecd" },
+  { n = 10, title = "2cm à l'heure", mbid = "7181f662-9626-4404-a016-028e4fdc3414" },
+  { n = 11, title = "Si tu dois", mbid = "3c914156-e689-4624-8341-efee2614e3db" },
+  { n = 12, title = "Intermezzo", mbid = "0c00edeb-2e91-4609-b834-3e0da0999abc" },
+  { n = 13, title = "Glock", mbid = "92d26563-b192-489b-b76f-22181cf92625" },
+  { n = 14, title = "Cosmos", mbid = "c7051446-1353-43de-a40f-868f4c70ff32" },
+  { n = 15, title = "Magique", mbid = "7dc80952-4a14-4119-aca9-ba3fa09688cd" },
+  { n = 16, title = "Insomnie", mbid = "d73d7e5e-44db-4add-9950-99e2f2f3f9aa" },
+  { n = 17, title = "Léger", mbid = "8f54d0c0-0800-411a-b6c1-becbc3af96f5" },
+]
+
+[[release]]
+mbid = "f1b0bac4-5ee7-4c84-a390-353112e7afba"
+title = "Ne pas m'aimer"
+type = "single"
+date = "2025-10-17"
+tracks = [
+  { n = 1, title = "Ne pas m'aimer", mbid = "0168ac7d-ad6f-49dd-b1fb-6bb5e877b8f1" },
+]
+
+[[release]]
+mbid = "e119880d-c646-4525-b79d-1b9a14d31316"
+title = "Zendaya dans Dune 2"
+type = "single"
+date = "2026-04-09"
+spotify = "4ydMGBsskX9LTdDq7zZcae"
+tracks = [
+  { n = 1, title = "Zendaya dans Dune 2", mbid = "65302474-5a9c-4e20-8653-5863cd18edbb" },
+]

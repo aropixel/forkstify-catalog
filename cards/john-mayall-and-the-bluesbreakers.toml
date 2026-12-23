@@ -1,0 +1,13 @@
+format = 1
+name = "John Mayall & the Bluesbreakers"
+mbid = "4756395c-57ed-4a63-afb2-01117f14dff6"
+spotify = "2ScuQMRWThcifBRIvNDFDC"
+begin = "1963"
+end = "2008"
+origin = "London"
+
+tags = ["uk", "60s"]
+
+links = [
+  { to = "eric-clapton", type = "member", note = "member (1965–1966)" },
+]

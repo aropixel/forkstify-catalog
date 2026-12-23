@@ -1,0 +1,95 @@
+format = 1
+
+[[release]]
+mbid = "123d370b-cfce-3dea-9577-9d2879e9cee7"
+title = "Fresh"
+type = "album"
+date = "1972"
+tracks = [
+  { n = 1, title = "I Wanna Be With You", mbid = "89f56210-d8ae-49ab-b266-92f9cb57f53c" },
+  { n = 2, title = "Goin' Nowhere Tonight", mbid = "a5274c64-a7ad-44f1-94e5-195e80d08787" },
+  { n = 3, title = "Let's Pretend", mbid = "6428bbf5-ca27-41f0-9e0a-17465184fd2a" },
+  { n = 4, title = "Every Way I Can", mbid = "68f85071-8c62-4c2d-b040-c7b6b23d0541" },
+  { n = 5, title = "I Reach for the Light", mbid = "a00cd67a-df0d-4372-b84d-f489532f9659" },
+  { n = 6, title = "Nobody Knows", mbid = "8dc5253f-e164-4c98-afe8-70a2958eebcf" },
+  { n = 7, title = "It Seemed So Easy", mbid = "e4623e18-00b9-4872-8ec2-8561871f50aa" },
+  { n = 8, title = "Might as Well", mbid = "a939f959-b11c-43a7-af5c-802079f7349f" },
+  { n = 9, title = "If You Change Your Mind", mbid = "f4e7098a-ec12-482e-8241-1b876fa8cd1c" },
+  { n = 10, title = "Drivin' Around", mbid = "c5374089-b22b-4f73-ba20-e935b264cf28" },
+]
+
+[[release]]
+mbid = "ddf639d9-0f04-367d-bffd-055ae57d7eb9"
+title = "Go All the Way / With You in My Life"
+type = "single"
+date = "1972"
+tracks = [
+  { n = 1, title = "Go All the Way", mbid = "ae50a22d-df78-4bdb-8d97-e98441bb90fd" },
+  { n = 2, title = "With You in My Life", mbid = "f86e43d4-c5e5-49d7-8945-d9743728af29" },
+]
+
+[[release]]
+mbid = "141a2627-4be0-3478-b0a0-2f4a5c925fbb"
+title = "Raspberries"
+type = "album"
+date = "1972"
+spotify = "03iBvX63qBQrMazNWU2iKv"
+tracks = [
+  { n = 1, title = "Go All the Way", mbid = "ae50a22d-df78-4bdb-8d97-e98441bb90fd" },
+  { n = 2, title = "Come Around and See Me", mbid = "17af2258-1ecb-46fa-8985-836d4afafb10" },
+  { n = 3, title = "I Saw the Light", mbid = "0779f7e4-3dcc-438a-a876-30895dc3bac9" },
+  { n = 4, title = "Rock & Roll Mama", mbid = "c865fef3-c57f-460b-bc42-69e237c3d612" },
+  { n = 5, title = "Waiting", mbid = "8c9d67b0-a7cf-4a77-a5f6-5b20987f8d33" },
+  { n = 6, title = "Don’t Want to Say Goodbye", mbid = "df802332-5542-46c3-a932-18193cb1cad1" },
+  { n = 7, title = "With You in My Life", mbid = "cb5d2056-ec77-4371-8739-0d8cfd7200ed" },
+  { n = 8, title = "Get It Moving", mbid = "5fde601c-3064-40db-bba6-e0b425c36ccf" },
+  { n = 9, title = "I Can Remember", mbid = "e2d6e65b-da29-41cd-bba1-e5c666bdf396" },
+]
+
+[[release]]
+mbid = "f05f0a87-c7a9-3434-bf08-0a5dd5af4ec0"
+title = "Side 3"
+type = "album"
+date = "1973"
+tracks = [
+  { n = 1, title = "Tonight", mbid = "71b744e7-3654-4d77-9955-b5e09726042f" },
+  { n = 2, title = "Last Dance", mbid = "7ffc6a0c-dfe1-43e8-af25-b6157bbe2716" },
+  { n = 3, title = "Making It Easy", mbid = "26e27ed9-2e22-48ce-a16e-6e992e852b5f" },
+  { n = 4, title = "On the Beach", mbid = "af416b14-db4f-46b1-9d93-552a6eaf6dcc" },
+  { n = 5, title = "Hard to Get Over a Heartbreak", mbid = "21b2b583-f7d5-4d57-973a-0d4d6bf37167" },
+  { n = 6, title = "I’m a Rocker", mbid = "18d9b898-90fd-464c-8dc1-d05d80f150aa" },
+  { n = 7, title = "Should I Wait", mbid = "8b766bfc-d69a-46b7-89d4-ac506b965571" },
+  { n = 8, title = "Ecstasy", mbid = "f5bb99d2-d150-4015-b527-eb5e19760ea3" },
+  { n = 9, title = "Money Down", mbid = "d8304cfa-354d-4755-8693-7a06d92b0bde" },
+]
+
+[[release]]
+mbid = "64536712-a0d7-3605-9cbb-14882045d99e"
+title = "Starting Over"
+type = "album"
+date = "1974"
+tracks = [
+  { n = 1, title = "Overnight Sensation (Hit Record)", mbid = "63365c53-f009-48a4-a28f-181f0fa1172a" },
+  { n = 2, title = "Play On", mbid = "481d2dfc-8e93-4a63-ae2d-9557d5cb82d8" },
+  { n = 3, title = "Party's Over", mbid = "29274ce2-984e-4ba2-8984-ab5c2d7906bd" },
+  { n = 4, title = "I Don't Know What I Want", mbid = "23c2f3e1-46de-46b3-b61d-9c1c58e91bc2" },
+  { n = 5, title = "Rose Coloured Glasses", mbid = "1d1dea49-ac82-4c65-9363-3bbf53e4c702" },
+  { n = 6, title = "All Through the Night", mbid = "ee935d45-f3ac-44bc-a417-080cf772a0cd" },
+  { n = 7, title = "Cruisin' Music", mbid = "98879ac0-d0e9-49bc-83f5-c0407a464f88" },
+  { n = 8, title = "I Can Hardly Believe You're Mine", mbid = "9c2b2d87-dbf5-4cae-a3ae-8cd9b8e3133a" },
+  { n = 9, title = "Cry", mbid = "b02aa35d-ddf6-4ecd-8436-a4d9dbf5dda7" },
+  { n = 10, title = "Hands on You", mbid = "411125ad-f9ca-456e-93af-e93de1b4fb92" },
+  { n = 11, title = "Starting Over", mbid = "b155450f-199c-489d-90cf-76db0f5fe55c" },
+]
+
+[[release]]
+mbid = "80940070-0509-4070-8073-03473414e0fc"
+title = "Lil’ Bit of Gold"
+type = "ep"
+date = "1988"
+tracks = [
+  { n = 1, title = "Go All the Way", mbid = "57a5cb04-2b55-4d39-bed8-072798625e2d" },
+  { n = 2, title = "I Wanna Be With You", mbid = "ec16ea22-401a-4358-8463-5663e673c464" },
+  { n = 3, title = "Let’s Pretend", mbid = "7b3507a1-c56d-4fbd-929e-1eecd46d7123" },
+  { n = 4, title = "Tonight", mbid = "3d885edb-8bfa-4820-bedd-3762688b4f53" },
+]

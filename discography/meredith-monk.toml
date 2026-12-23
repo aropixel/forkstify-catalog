@@ -1,0 +1,571 @@
+format = 1
+artists = [
+  "1efe59aa-d9fb-4293-b431-75b6c3fb9bcc",  # Meredith Monk
+  "560e78b0-7f4e-4f25-a013-c0aac3ef8961",  # Meredith Monk and Vocal Ensemble
+]
+
+[[release]]
+mbid = "030c920b-ac52-3cfe-9f2d-135e00964592"
+title = "Our Lady of Late"
+type = "album"
+date = "1973"
+tracks = [
+  { n = 1, title = "Prologue", mbid = "e08853e1-53be-49aa-98c3-800af92350c7" },
+  { n = 2, title = "Unison", mbid = "61502085-3ff9-4a14-9120-f1aba05061a7" },
+  { n = 3, title = "Knee", mbid = "23cc833f-f4e4-449a-a9f4-a9717f83a71e" },
+  { n = 4, title = "Hey Rhythm", mbid = "1590e574-ac1b-4b9f-8ee7-2379ac9d7364" },
+  { n = 5, title = "Cow Song", mbid = "15474186-0465-414a-9aa9-5f73db6f4031" },
+  { n = 6, title = "Sigh", mbid = "ceaa395c-c6d0-48bf-899f-3cfe27cd4b90" },
+  { n = 7, title = "Morning", mbid = "aa2a5f71-d167-48d9-9f95-e195c75b8177" },
+  { n = 8, title = "Slide", mbid = "8f781bd5-375a-4a2d-b3dc-97bee5ebfd61" },
+  { n = 9, title = "Waltz", mbid = "c9c578cc-c9b4-4c2b-910f-44c685f98b36" },
+  { n = 10, title = "Prophecy", mbid = "ccaa9573-1f7f-4798-a9f7-4ef95717dec3" },
+  { n = 11, title = "Dumb", mbid = "c5bfe857-981d-4f4e-bb1f-5a65387e9f47" },
+  { n = 12, title = "Conversation", mbid = "6115e0b2-531d-42ef-a4d1-f12230d65fd3" },
+  { n = 13, title = "Low Ring", mbid = "37bd0f3c-015b-4c41-b020-d905bd9a9800" },
+  { n = 14, title = "High Ring", mbid = "38d9c44b-53fe-4250-bd2e-b069145f1deb" },
+  { n = 15, title = "Free", mbid = "3185df87-7a27-476b-bbed-ab4297cddf41" },
+  { n = 16, title = "Edge", mbid = "66c900da-55a9-4d4b-8ae4-60bcebd8c061" },
+  { n = 17, title = "Scale Down", mbid = "825f6f28-b590-4149-b3dc-9ce3f8f07503" },
+  { n = 18, title = "Epilogue", mbid = "41e97169-a852-4832-9c7e-c2dd791e300f" },
+]
+
+[[release]]
+mbid = "d68e72de-9ed4-356a-90c3-31d31c457cc9"
+title = "Key"
+type = "album"
+date = "1977"
+tracks = [
+  { n = 1, title = "Porch", mbid = "7e80487f-ad96-4439-8feb-c915988ce36c" },
+  { n = 2, title = "Understreet", mbid = "55fd8c3c-025f-46dc-a6ab-cc319f7b236f" },
+  { n = 3, title = "What Does It Mean?", mbid = "6376b452-185d-4ffb-a178-fafa7f5f98cd" },
+  { n = 4, title = "Vision", mbid = "e3616f3e-1f46-498d-b522-e50377c51a0e" },
+  { n = 5, title = "Fat Stream", mbid = "3476b95a-2d6e-4067-a2e2-4c11554eed5d" },
+  { n = 6, title = "Vision", mbid = "0fe9bc43-93c7-4500-ba2c-c44f6969db6e" },
+  { n = 7, title = "Do You Be?", mbid = "433a2a0b-1897-4ca3-b46d-6d9b4c30bbce" },
+  { n = 8, title = "Vision", mbid = "5a8503c3-3808-4bad-ab19-8e3719257bf8" },
+  { n = 9, title = "Change", mbid = "e0c9d3b3-4bbd-49d8-a091-0a287c2f0caa" },
+  { n = 10, title = "Dungeon", mbid = "a496efd1-71b9-4cf7-88cb-28efd4182954" },
+]
+
+[[release]]
+mbid = "03cc2e50-514e-3267-aea8-99e81021365d"
+title = "Songs From the Hill / Tablet"
+type = "album"
+date = "1979"
+tracks = [
+  { n = 1, title = "Songs From the Hill: Lullaby", mbid = "3a5750ad-aac3-4a02-a88c-df63d2127801" },
+  { n = 2, title = "Songs From the Hill: Mesa", mbid = "9a6b1bb5-8dc8-4a63-9685-5935468107e2" },
+  { n = 3, title = "Songs From the Hill: Jade (Old Woman's Song)", mbid = "8a4dea49-3bb0-406a-b814-a2837447415b" },
+  { n = 4, title = "Songs From the Hill: Wa-lie-oh", mbid = "85cb9c99-73b0-4b48-a0c4-d830db6925bf" },
+  { n = 5, title = "Songs From the Hill: Insect", mbid = "b264c36c-a54d-42d0-aaca-88c9a93c622a" },
+  { n = 6, title = "Songs From the Hill: Descending", mbid = "35ad26d9-3535-4387-a4b7-311f43b351ff" },
+  { n = 7, title = "Songs From the Hill: Silo", mbid = "8ab632f4-1a34-4597-9867-26c7cacbba2e" },
+  { n = 8, title = "Songs From the Hill: Bird Code", mbid = "b4520da8-4ce6-46ce-8ec3-84fa24b470d3" },
+  { n = 9, title = "Songs From the Hill: Jew's Harp", mbid = "0c8a6198-9727-42ff-9947-40a3d63dcba2" },
+  { n = 10, title = "Songs From the Hill: Prairie Ghost", mbid = "d515aaf9-f614-4ad5-9891-6f00b518a001" },
+  { n = 11, title = "Tablet", mbid = "d354c227-dff5-4b29-9ecc-09f8966db855" },
+]
+
+[[release]]
+mbid = "8898800f-b686-3c94-b4d4-acf3d05d4f9c"
+title = "Dolmen Music"
+type = "album"
+date = "1981"
+tracks = [
+  { n = 1, title = "Gotham Lullaby", mbid = "9c351212-161c-4999-9075-0dd142a1ca46" },
+  { n = 2, title = "Travelling", mbid = "76b2c819-7b9c-4449-b8ee-a09b7a2f8e82" },
+  { n = 3, title = "The Tale", mbid = "c8923830-6cfd-4a45-8601-50088970dd89" },
+  { n = 4, title = "Biography", mbid = "274c4f63-6734-4ada-9c6c-f73a2c1e5718" },
+  { n = 5, title = "Dolmen Music: A. Overture and Men's Conclave / B. Wa-Ohs / C. Rain / D. Pine Tree Lullaby / E. Calls / F. Conclusion", mbid = "4a805a0f-e6f8-41af-ab85-285a32ec8626" },
+]
+
+[[release]]
+mbid = "ec4289f5-b0dd-3cb0-ac9f-403e23dcd044"
+title = "Turtle Dreams"
+type = "album"
+date = "1983"
+tracks = [
+  { n = 1, title = "Turtle Dreams", mbid = "2982647b-7bb5-4f5e-9459-7cb4475942a9" },
+  { n = 2, title = "View 1", mbid = "f2de6401-b7b9-4529-b901-4bfc7997a51d" },
+  { n = 3, title = "Engine Steps", mbid = "bf76e460-0088-42cd-84c1-6e6e54290c07" },
+  { n = 4, title = "Ester’s Song", mbid = "86223d26-72b1-4a5a-8395-cc3ffb26e506" },
+  { n = 5, title = "View 2", mbid = "f00967f3-38d7-4e94-969a-ac27c7cda3e2" },
+]
+
+[[release]]
+mbid = "cf3d22ad-b2ed-3224-89c2-aa04d9dc8f1c"
+title = "Do You Be"
+type = "album"
+date = "1987-05"
+tracks = [
+  { n = 1, title = "Scared Song", mbid = "092ee849-87c0-4f9e-b8ec-61055c5e2b5c" },
+  { n = 2, title = "I Don’t Know", mbid = "623b4e69-1773-4414-aff0-2b7a3fc17479" },
+  { n = 3, title = "Window in 7’s", mbid = "2227b871-166c-40a8-a2bf-1e0978ffdd55" },
+  { n = 4, title = "Double Fiesta", mbid = "d33093f8-fc91-4d8a-8677-5ca1a90aacab" },
+  { n = 5, title = "Do You Be", mbid = "19e0704a-cb1f-4c4b-8f2e-a3637b1552df" },
+  { n = 6, title = "Panda Chant I", mbid = "8e2673a0-6022-4433-bf34-edbfe1d28bfd" },
+  { n = 7, title = "Memory Song", mbid = "483e93be-021b-46d9-a567-3c8193e16f5a" },
+  { n = 8, title = "Panda Chant II", mbid = "523ab19d-acc8-4075-a3c6-65b398c0272d" },
+  { n = 9, title = "Quarry Lullaby", mbid = "6dfb803d-5e27-4cd1-9b74-51576158ba43" },
+  { n = 10, title = "Shadow Song", mbid = "130ea7fe-c548-4b2b-88d1-dfc4ac1554d0" },
+  { n = 11, title = "Astronaut Anthem", mbid = "190960a7-127c-4541-866c-ac5c7e462c3c" },
+  { n = 12, title = "Wheel", mbid = "75a77c18-2abf-48ea-8c75-fb3b8424bc06" },
+]
+
+[[release]]
+mbid = "adc90c9e-19bf-3493-8eb9-8a59d2eb143b"
+title = "Book of Days"
+type = "album"
+date = "1990-04"
+tracks = [
+  { n = 1, title = "Early Morning Melody", mbid = "9fc8354a-a483-40d7-bfa4-a6bb8a1558c2" },
+  { n = 2, title = "Travellers 1, 2, 3", mbid = "949dcac2-4630-4cf7-ad00-f8150b15b14d" },
+  { n = 3, title = "Dawn", mbid = "65219fb8-5146-4445-accd-23925ef19097" },
+  { n = 4, title = "Travellers 4 Churchyard Entertainment", mbid = "424cd98a-f16b-46ac-b02b-00271b5d8a2a" },
+  { n = 5, title = "Afternoon Melodies", mbid = "2df89e90-9e9a-4eef-9709-eeec19fed650" },
+  { n = 6, title = "Fields/Clouds", mbid = "04481b0c-4979-4c80-8ef2-9511b19a8a71" },
+  { n = 7, title = "Dusk", mbid = "89d384b9-264f-4034-ab49-9b1514a414d1" },
+  { n = 8, title = "Eva's Song", mbid = "0909352a-f749-4a86-ab5a-e7260d31db95" },
+  { n = 9, title = "Evening", mbid = "14f9686f-f37e-4f93-b997-9e2d25fb84b2" },
+  { n = 10, title = "Travellers 5", mbid = "68acf6d9-8828-4b70-a6f1-2675094bd879" },
+  { n = 11, title = "Jewish Storyteller/Dance/Dream", mbid = "320a4706-152b-447d-a392-2a0dcd1d4f49" },
+  { n = 12, title = "Plague", mbid = "4fbafe3e-ec8b-46c3-9d58-08ee8a27bed1" },
+  { n = 13, title = "Madwoman's Vision", mbid = "64dee5da-7882-40e0-87cf-88eac6764044" },
+  { n = 14, title = "Cave Song", mbid = "496c3661-cf8c-49c3-a224-a6abca40290d" },
+]
+
+[[release]]
+mbid = "8628af16-3b99-3241-a271-198b91f7059f"
+title = "Facing North"
+type = "album"
+date = "1992"
+tracks = [
+  { n = 1, title = "Northern Lights 1", mbid = "a5703097-91ba-426b-be37-f374620d4775" },
+  { n = 2, title = "Chinook", mbid = "b8747fd1-4414-41d4-8869-a57de94938b1" },
+  { n = 3, title = "Long Shadows 1", mbid = "0fc11e21-81af-48cf-a6a0-66a868f07046" },
+  { n = 4, title = "Keeping Warm", mbid = "2c0ee86c-5cfc-4b12-b620-0817859adee9" },
+  { n = 5, title = "Northern Lights 2", mbid = "2c4cafe7-7355-42e1-8fd6-0e3f6a7bf95e" },
+  { n = 6, title = "Chinook Whispers", mbid = "c270b71a-9db8-430b-952f-aa082d70564a" },
+  { n = 7, title = "Arctic Bar", mbid = "1ad9aa8a-6788-47af-b8e3-f9970ef2c679" },
+  { n = 8, title = "Hocket", mbid = "12feb055-a16b-4ac1-b71c-ecf2975425b6" },
+  { n = 9, title = "Long Shadows 2", mbid = "be65695e-ccb5-4bfd-be04-b23644d5679b" },
+  { n = 10, title = "Epic", mbid = "3eb47539-ca12-4220-a78a-60331bb88ad5" },
+  { n = 11, title = "Fire Dance", mbid = "ba4e5d83-a05d-4d49-9eda-9d4c59efc1d4" },
+  { n = 12, title = "Little Epiphany / Sybil Song", mbid = "cf3113f9-bea9-4fbf-9979-d9ded70806d6" },
+  { n = 13, title = "Mill", mbid = "1cd7666b-3f8b-4ba6-9ef1-5ecfbfa20732" },
+  { n = 14, title = "Boat Song", mbid = "07c1cce0-9daa-423b-9744-3fcaec1afaad" },
+]
+
+[[release]]
+mbid = "0daf17ce-c09d-3128-99cf-f7d4cd8bcc35"
+title = "Pianos and Voices"
+type = "album"
+date = "1992"
+tracks = [
+  { n = 1, title = "Travel Song", mbid = "506b09ab-3b73-44a4-9be0-df9b152cdb3c" },
+  { n = 2, title = "Paris", mbid = "419bb78b-96d1-453f-94b5-5a70f33aa272" },
+  { n = 3, title = "The Tale", mbid = "e68233e0-ff3d-47da-a059-5b0741c7f4f1" },
+  { n = 4, title = "A Room", mbid = "42c86556-7d59-42cf-8283-af126148596a" },
+  { n = 5, title = "Tossed as It Is Untroubled", mbid = "82e91141-6199-4b43-98c2-7297230955be" },
+  { n = 6, title = "Root of an Unfocus", mbid = "b678ddd9-e95d-4692-9a1c-d6efa2f48e08" },
+  { n = 7, title = "Primitive", mbid = "101f9e87-d578-40ae-a33a-000ea9121467" },
+  { n = 8, title = "Two Pieces for Piano: Slowly", mbid = "3ff1bf11-f209-43f1-a73e-abf8098cad3a" },
+  { n = 9, title = "Two Pieces for Piano: Quite Fast", mbid = "b918e4f7-5bf8-4843-9ee7-fc3ea804e9eb" },
+  { n = 10, title = "In a Landscape", mbid = "eaee5f84-e7eb-4cbf-916a-c33c7499ffc8" },
+  { n = 11, title = "Gamemaster's Song", mbid = "100c3ea0-8bc2-4738-9fd9-8c11406e2e16" },
+  { n = 12, title = "Memory Song", mbid = "aa3b8658-f25f-4946-bfec-af787021f959" },
+  { n = 13, title = "Double Fiesta", mbid = "a9937daa-f624-455c-82a8-05506bc1a309" },
+  { n = 14, title = "Ophelia", mbid = "de73ec0e-9fea-41f6-8f9b-6caeb331689b" },
+  { n = 15, title = "ASLSP", mbid = "62f9a7e2-7669-44f0-ba56-3277c2dd0982" },
+  { n = 16, title = "The Wonderful Widow of Eighteen Springs", mbid = "ba4c8675-df54-4c93-9fed-4d889ef57071" },
+  { n = 17, title = "Nowth Upon Nacht", mbid = "a5350298-a83c-4340-8167-16f11729e048" },
+]
+
+[[release]]
+mbid = "2af848b8-59be-3d96-be6e-9740ac67151c"
+title = "ATLAS"
+type = "album"
+date = "1993"
+tracks = [
+  { disc = 1, n = 1, title = "Atlas: Part I \"Personal Climate\": Overture (Out of Body 1)", mbid = "40b0c649-2115-4efb-91a3-b5615fa35e63" },
+  { disc = 1, n = 2, title = "Atlas: Part I \"Personal Climate\": Travel Dream Song", mbid = "397efcd1-2caf-4bee-a5f2-915ddeedaeb6" },
+  { disc = 1, n = 3, title = "Atlas: Part I \"Personal Climate\": Home Scene", mbid = "8ab06eb7-330a-4d8d-b933-8d71e4caf4fa" },
+  { disc = 1, n = 4, title = "Atlas: Part I \"Personal Climate\": Future Quest (The Call)", mbid = "dcedf846-2cd6-4673-b111-dcbdeee98dc2" },
+  { disc = 1, n = 5, title = "Atlas: Part I \"Personal Climate\": Rite of Passage A", mbid = "cb634b46-e70c-4e08-a54f-d2aca885574f" },
+  { disc = 1, n = 6, title = "Atlas: Part I \"Personal Climate\": Choosing Companions", mbid = "b867152b-176f-4d26-87b9-0cb89fc44bdc" },
+  { disc = 1, n = 7, title = "Atlas: Part I \"Personal Climate\": Airport", mbid = "7042ffee-5306-48e9-b66d-6b1c0fe2d7b9" },
+  { disc = 1, n = 8, title = "Atlas: Part II \"Night Travel\": Night Travel", mbid = "05bed3b9-303a-4573-aab8-c91077e137bf" },
+  { disc = 1, n = 9, title = "Atlas: Part II \"Night Travel\": Guides' Dance", mbid = "d94c8495-92ab-48d4-9251-a2ec83e80223" },
+  { disc = 1, n = 10, title = "Atlas: Part II \"Night Travel\": Agricultural Community", mbid = "39b2e28e-2aca-4a67-9144-83842ae8fd13" },
+  { disc = 2, n = 1, title = "Atlas: Part II \"Night Travel\": Loss Song", mbid = "cc65889f-6a7e-4d9d-bc46-7220828189dd" },
+  { disc = 2, n = 2, title = "Atlas: Part II \"Night Travel\": Campfire - Hungry Ghost", mbid = "58bde340-cca3-484c-80e0-503f98c161c7" },
+  { disc = 2, n = 3, title = "Atlas: Part II \"Night Travel\": Father's Hope", mbid = "e50ba628-162c-4187-a923-24d8b24134aa" },
+  { disc = 2, n = 4, title = "Atlas: Part II \"Night Travel\": Ice Demons", mbid = "9ad9aa48-d65d-4a36-be6e-aa66da6c0f21" },
+  { disc = 2, n = 5, title = "Atlas: Part II \"Night Travel\": Explorer #5 - Lesson - Explorers' Procession", mbid = "201e516f-1696-4b6f-8d19-c6cb1b0b3b75" },
+  { disc = 2, n = 6, title = "Atlas: Part II \"Night Travel\": Lonely Spirit", mbid = "3307b8ce-b5f4-4b60-b827-6a412efe74e0" },
+  { disc = 2, n = 7, title = "Atlas: Part II \"Night Travel\": Forest Questions", mbid = "55188a29-9de7-49b9-8e52-f02d036caf9c" },
+  { disc = 2, n = 8, title = "Atlas: Part II \"Night Travel\": Desert Tango", mbid = "9956d81e-0672-401b-8d64-1993f0950078" },
+  { disc = 2, n = 9, title = "Atlas: Part II \"Night Travel\": Treachery (Temptation)", mbid = "1136ba7f-3359-4320-b0fa-79035652fb13" },
+  { disc = 2, n = 10, title = "Atlas: Part II \"Night Travel\": Possibility of Destruction", mbid = "68994711-7572-4cf4-80bc-097400056180" },
+  { disc = 2, n = 11, title = "Atlas: Part III \"Invisible Light\": Out of Body 2", mbid = "013d47b9-c520-4108-b4f5-c3f1b69fc5de" },
+  { disc = 2, n = 12, title = "Atlas: Part III \"Invisible Light\": Other Worlds Revealed", mbid = "44ce9603-8122-49ff-897b-6ebc3e137a0f" },
+  { disc = 2, n = 13, title = "Atlas: Part III \"Invisible Light\": Explorers' Junctures", mbid = "61d90f4b-f711-4dee-8e6a-a42f53d53cf6" },
+  { disc = 2, n = 14, title = "Atlas: Part III \"Invisible Light\": Earth Seen From Above", mbid = "76c27657-f3a6-4647-9481-fc1149a2780e" },
+  { disc = 2, n = 15, title = "Atlas: Part III \"Invisible Light\": Rite of Passage B", mbid = "5fbc011a-57fc-416e-b26c-72986f94c077" },
+]
+
+[[release]]
+mbid = "6f8ee85e-34bf-4f19-b7ab-df701662e7bd"
+title = "Of Eternal Light"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "Return to Earth", mbid = "6351b418-a90b-41fd-b830-ee9b64712c6e" },
+  { n = 2, title = "O Sacrum Convivium", mbid = "6e7010c4-e3c8-4c79-8d89-3fce795a99ab" },
+  { n = 3, title = "Water Music: A Requiem: I.", mbid = "e6508ac4-4c26-40e7-bdc2-05f2a130cceb" },
+  { n = 4, title = "Water Music: A Requiem: II.", mbid = "86da27f2-54fc-4e10-aebd-2b83bdc41075" },
+  { n = 5, title = "Lux Aeterna", mbid = "78459a49-583e-4f47-bfea-9d94f738c052" },
+  { n = 6, title = "Graveside", mbid = "1ab8b374-afe1-44ab-9055-01bdc04695f8" },
+  { n = 7, title = "Seven Sounds Unseen: I", mbid = "c3cff3da-387a-4010-9797-dd43aa63ec33" },
+  { n = 8, title = "Seven Sounds Unseen: II", mbid = "9129633a-c627-47d0-892c-d5a409a5f574" },
+  { n = 9, title = "Seven Sounds Unseen: III", mbid = "a292f89e-c366-4d71-9ebd-8f6586b60f32" },
+]
+
+[[release]]
+mbid = "cca70056-fabc-4454-9be0-02abaaa1a4ff"
+title = "Woman Composers"
+type = "album"
+date = "1994"
+tracks = [
+  { n = 1, title = "Hörfenster für Franz Lizst: Part One", mbid = "06a60e78-5633-47db-ab3e-004946e47f80" },
+  { n = 2, title = "Hörfenster für Franz Lizst: Part Two", mbid = "7276af38-848c-431f-bc46-b1a4ab1ef221" },
+  { n = 3, title = "Inner Piece", mbid = "d452885a-1232-4b4d-bbe8-36efcbf79bdf" },
+  { n = 4, title = "Piano Sonata VI", mbid = "c7450864-ff89-48e6-ab41-d611ff4185b0" },
+  { n = 5, title = "Piano Sonata: Part One", mbid = "ef114129-8972-48c4-8780-cf245d6c7b8a" },
+  { n = 6, title = "Piano Sonata: Part Two", mbid = "26eda753-7d65-4583-a031-cc4e6f26eb3e" },
+  { n = 7, title = "Piano Sonata: Part Three", mbid = "3d6d54e4-4261-4407-abe7-e4538114d24e" },
+  { n = 8, title = "Double Fiesta", mbid = "379256fe-8776-4dad-9ce0-f98f2807e428" },
+]
+
+[[release]]
+mbid = "52529e50-de6e-348d-9a05-a3b4b08d8409"
+title = "Monk and the Abbess"
+type = "album"
+date = "1996"
+tracks = [
+  { n = 1, title = "O quam mirabilis", mbid = "7edaa636-e79b-471f-9b21-91387c8f2132" },
+  { n = 2, title = "O ecclesia", mbid = "0ca2aeee-29c9-4921-aada-44bf98bfd11b" },
+  { n = 3, title = "O clarissima mater", mbid = "ee4162f3-6de5-4ff5-ab6b-927a102d9672" },
+  { n = 4, title = "O te illustrata", mbid = "6be865e3-759f-4f17-8ae7-874672cf48b3" },
+  { n = 5, title = "Dawn (1985)", mbid = "cbac68de-dd79-4fce-b487-12b40b04de4a" },
+  { n = 6, title = "Quarry weave 1 (1976)", mbid = "850ec78b-09d0-4d08-972e-8c18870d8c3a" },
+  { n = 7, title = "Quarry lullaby (1976)", mbid = "3e390d5a-efd5-474a-aaa0-8aed7355369b" },
+  { n = 8, title = "Quarry weave 2 (1976)", mbid = "c19eb14b-e79c-4c6d-ba27-a70da284be15" },
+  { n = 9, title = "Farmer's song (1974)", mbid = "f2b5e56a-e93a-4010-925e-9efc46093281" },
+  { n = 10, title = "Astronaut anthem (1983)", mbid = "dc1b1e5c-8f2a-4533-8814-e343241c1a46" },
+  { n = 11, title = "Nightfall (1995)", mbid = "268fcb3e-2a3b-4dd5-bc17-158f87a8d0cf" },
+]
+
+[[release]]
+mbid = "2a7d1633-2cca-39bb-ae5a-b0d783572483"
+title = "Volcano Songs"
+type = "album"
+date = "1997"
+tracks = [
+  { n = 1, title = "Walking Song", mbid = "7abdd303-326b-4c72-b8bf-d61980306709" },
+  { n = 2, title = "Lost Wind", mbid = "420da6fb-aeb3-42b8-b0fa-3885503ed317" },
+  { n = 3, title = "Hips Dance", mbid = "64e85b26-f0db-408c-a291-bda60dbacd9b" },
+  { n = 4, title = "Cry #1", mbid = "1832cdf2-b557-4c9d-ae09-4cd44b167c98" },
+  { n = 5, title = "New York Requiem", mbid = "cca56d35-37b1-46ff-a9e9-497f7c2bb07f" },
+  { n = 6, title = "Offering", mbid = "4f547b30-7931-4c27-8418-8ff98099bbf9" },
+  { n = 7, title = "Boat Man", mbid = "b8a2d7e4-c738-457d-8402-44a89622a57e" },
+  { n = 8, title = "Skip Song", mbid = "cfce78ee-4771-478b-be7b-d8f358276c08" },
+  { n = 9, title = "Old Lava", mbid = "15e03757-87c5-4439-9308-ae59f2bf901a" },
+  { n = 10, title = "Cry #2", mbid = "b6df340b-8acb-4210-a123-3558b02d21f1" },
+  { n = 11, title = "St Petersburg Waltz", mbid = "27f2b34b-c9e4-4f7b-8ca1-fd5f8f632f22" },
+  { n = 12, title = "Three Heavens and Hells", mbid = "a3e5e1ed-5e74-4881-a88b-6384b0d65e35" },
+  { n = 13, title = "Click Song #1", mbid = "d43ec835-db37-41bc-9aca-955460b8a527" },
+  { n = 14, title = "Click Song #2", mbid = "ca0028cd-fb36-4fc2-82fd-2d92f6802b57" },
+]
+
+[[release]]
+mbid = "e163b2f0-fa29-38d7-8ff7-775c439db566"
+title = "Mercy"
+type = "album"
+date = "2002-11-04"
+tracks = [
+  { n = 1, title = "Braid 1 and Leaping Song", mbid = "6e177fa4-52a6-492f-8bb1-d7bc9cc16103" },
+  { n = 2, title = "Braid 2", mbid = "8609fcf0-2ba3-4274-821d-91a37746f288" },
+  { n = 3, title = "Urban March (Shadow)", mbid = "83535410-2425-4848-9d20-bc545cbfda65" },
+  { n = 4, title = "Masks", mbid = "69b6e621-b6ef-47b0-bdde-2a4771d2ca7e" },
+  { n = 5, title = "Line 1", mbid = "49b0ff06-8a0a-4517-8ab8-ca567b10e332" },
+  { n = 6, title = "Doctor / Patient", mbid = "84f18fc4-3710-4806-b9ca-3497dc30fd19" },
+  { n = 7, title = "Line 2", mbid = "b4dbd65c-ac83-4778-aa33-ddfcfb56a4bb" },
+  { n = 8, title = "Woman at the Door", mbid = "a966504c-621c-4031-a6d3-a4fc2cb2d771" },
+  { n = 9, title = "Line 3 and Prisoner", mbid = "adda8ed0-3ac9-4806-ac83-5729fbe6f7f0" },
+  { n = 10, title = "Eplogue", mbid = "f08ebca3-fd99-4d3c-b0e5-50cff00032c9" },
+  { n = 11, title = "Shaking", mbid = "37efbe9b-6984-40b0-a78c-fe1ed6284e78" },
+  { n = 12, title = "Liquid Air", mbid = "7925aaca-682f-484a-9c18-776bc237e08e" },
+  { n = 13, title = "Urban March (Light)", mbid = "bc1c0fa5-701a-49ff-9eb1-ff17b1daae31" },
+  { n = 14, title = "Core Chant", mbid = "41b4ef4b-35f2-4bc5-856d-8a90b33b79e5" },
+]
+
+[[release]]
+mbid = "23cf5c1d-854b-3897-b1f4-0440b86cd2c7"
+title = "Impermanence"
+type = "album"
+date = "2008"
+tracks = [
+  { n = 1, title = "Last Song", mbid = "297d6f63-1640-4888-859e-254a0e6b687c" },
+  { n = 2, title = "Maybe 1", mbid = "b9baecb0-2067-4b43-97aa-d6cccdd8eb34" },
+  { n = 3, title = "Little Breath", mbid = "edc17e42-b32c-4433-887f-522967c89b7b" },
+  { n = 4, title = "Liminal", mbid = "789b8587-4d1c-4286-903c-183bbb3309d9" },
+  { n = 5, title = "Disequilibrium", mbid = "8443b37e-916d-4867-9fc3-8fee664a7f09" },
+  { n = 6, title = "Particular Dance", mbid = "422b9a1f-ab36-4dd7-bd5b-7f1232845697" },
+  { n = 7, title = "Between Song", mbid = "02a33d95-ec79-4288-9326-dc1bb0e74b01" },
+  { n = 8, title = "Passage", mbid = "18315b5a-3acb-42cc-b565-1dac7ec1819d" },
+  { n = 9, title = "Maybe 2", mbid = "03577341-b5a0-46cb-8a07-26373841eb5f" },
+  { n = 10, title = "Skeleton Lines", mbid = "ccb12717-9f1b-4d6a-b10d-b5c6209fa21e" },
+  { n = 11, title = "Slow Dissolve", mbid = "1ff9bc28-b3a1-4c59-aa4c-804ffa908cb9" },
+  { n = 12, title = "Totentanz", mbid = "548d7844-b66d-458a-a238-f96b982c2df9" },
+  { n = 13, title = "Sweep 1", mbid = "0e490fe9-2f7c-439d-bb46-e124e7a8632f" },
+  { n = 14, title = "Rocking", mbid = "7f73a3f5-b574-4748-a547-42b6d491a32b" },
+  { n = 15, title = "Sweep 2", mbid = "d082beae-5a2f-4347-845a-80e3cf2d01c6" },
+  { n = 16, title = "Mieke's Melody Nr 5", mbid = "38c12562-1b9e-4ab0-8917-deacb543c728" },
+]
+
+[[release]]
+mbid = "f87c520e-88f1-4cc9-b481-bd1c05fc8e6d"
+title = "Beginnings"
+type = "album"
+date = "2009-11-24"
+tracks = [
+  { n = 1, title = "Greensleeves", mbid = "0785ccf0-3616-4cb5-9300-b69fb3873679" },
+  { n = 2, title = "Nota", mbid = "bf0baf12-d13f-432e-ab2a-3144375614d4" },
+  { n = 3, title = "Duet for Voice and Echoplex", mbid = "c90ee58a-e500-4eee-a886-d28e038edf22" },
+  { n = 4, title = "Candy Bullets and Moon", mbid = "77b5537d-8330-49e9-a838-e1babb5cb649" },
+  { n = 5, title = "Trance", mbid = "cadca345-0f36-4da0-8e2a-fa3166d0dfb6" },
+  { n = 6, title = "Epic I", mbid = "6bbc2a0c-f32e-4b86-ac28-24ad9e008501" },
+  { n = 7, title = "Paris", mbid = "b3ba4211-470c-43ec-8a70-76020f22a553" },
+  { n = 8, title = "Biography", mbid = "cfef9d1f-0719-4918-a412-db6a0803803d" },
+  { n = 9, title = "Mill", mbid = "edb2fa0f-f480-45c0-acee-8a6c0afc7bda" },
+  { n = 10, title = "The Tale", mbid = "609f1055-ad70-4e0a-be1e-4c561bb68b93" },
+  { n = 11, title = "Quarry Weave", mbid = "7232f3c8-4030-4d24-9e75-ca31370f3dad" },
+  { n = 12, title = "Epic II", mbid = "2465e62b-3387-495b-8fe0-fc9dddd1f548" },
+  { n = 13, title = "Tower", mbid = "2ded305f-afc2-49a7-a7da-05b5e73abbaf" },
+  { n = 14, title = "Mill", mbid = "53d1484a-83cd-4a62-a0aa-01bf4bdb361f" },
+  { n = 15, title = "Do You Be?", mbid = "b1f5324d-1b80-4172-9789-c8ac18622a33" },
+  { n = 16, title = "Quarry Procession", mbid = "607df4fa-fb29-44d7-8d61-515d6a50490c" },
+  { n = 17, title = "Porch", mbid = "f7d68c4e-7b66-4af4-ad97-63ec3a9aef03" },
+]
+
+[[release]]
+mbid = "7a0e8481-9bc2-49b1-93bf-cad87e3a8319"
+title = "Minimal Piano Collection, Volume XX"
+type = "album"
+date = "2010"
+tracks = [
+  { n = 1, title = "Entrata", mbid = "17545cf9-ec85-40b9-a8da-d5966a25f79e" },
+  { n = 2, title = "Old Songs New Songs", mbid = "3543d2e1-d6d1-438d-b7aa-f99869b5eead" },
+  { n = 3, title = "Between the Beats", mbid = "aa9938a3-ad71-4e19-b309-208a7975d2ac" },
+  { n = 4, title = "Liebliches Lied", mbid = "c36b0821-7df0-42ea-8625-b77b8e918936" },
+  { n = 5, title = "Phantom Waltz", mbid = "5823ef04-dc7d-43cc-8d78-94b3587cbb6c" },
+]
+
+[[release]]
+mbid = "b55a05ae-e1c0-4955-9078-e55c08266555"
+title = "Songs of Ascension"
+type = "album"
+date = "2011-05-17"
+tracks = [
+  { n = 1, title = "Clusters 1", mbid = "2c678413-bf5e-41ca-a3e1-508e0e2e2faf" },
+  { n = 2, title = "Strand (Gathering)", mbid = "8f6fbcad-0ff0-4d99-8e5b-9b87785c1549" },
+  { n = 3, title = "Winter Variation", mbid = "e4f6206e-6201-474c-b3ed-d97d30dce71f" },
+  { n = 4, title = "Cloud Code", mbid = "8a7dfc9e-c90c-4784-82c0-b9be5fa84982" },
+  { n = 5, title = "Shift", mbid = "76ccd7db-275a-4eac-a3ea-93aecd570934" },
+  { n = 6, title = "Mapping", mbid = "463dcab6-0daa-4fa2-9249-460a8c2876c6" },
+  { n = 7, title = "Summer Variation", mbid = "7881c7df-634c-47b2-8229-0e65cae775d7" },
+  { n = 8, title = "Vow", mbid = "27a4a29b-84bd-4eb4-934e-b18f3547128d" },
+  { n = 9, title = "Clusters 2", mbid = "ea8388b5-3c7e-4f80-bf2c-f21618052918" },
+  { n = 10, title = "Falling", mbid = "4a3207bf-b42a-4104-ac5f-bb995ab462b0" },
+  { n = 11, title = "Burn", mbid = "3163ae63-d3fa-4926-9fc2-d31f79697787" },
+  { n = 12, title = "Strand (Inner Psalm)", mbid = "68732cd3-a941-4b09-9b93-7906b842af96" },
+  { n = 13, title = "Autumn Variation", mbid = "7e2bec53-00d0-42c8-aa74-328a7ccb5b7a" },
+  { n = 14, title = "Ledge Dance", mbid = "1c3a08eb-44cf-48f5-bd88-6622c1cdc691" },
+  { n = 15, title = "Traces", mbid = "00d202f0-b77d-44ea-bc96-e7be388b2448" },
+  { n = 16, title = "Respite", mbid = "5808be82-5c60-43cb-8e64-ebad606aea3f" },
+  { n = 17, title = "Mapping Continued", mbid = "be7b980c-aa88-4239-9572-b0d204b8b5bd" },
+  { n = 18, title = "Clusters 3", mbid = "8f068b49-2cd0-4cd3-863c-2808e528c326" },
+  { n = 19, title = "Spring Variation", mbid = "80980d3a-2af3-417e-bee8-d19c19d3fdfc" },
+  { n = 20, title = "Fathom", mbid = "1400c1e4-e7ae-46cb-859f-8ab1f6ebdffd" },
+  { n = 21, title = "Ascent", mbid = "54125443-fd80-43b9-9baf-6d163ee616a4" },
+]
+
+[[release]]
+mbid = "923a3201-bb7c-4c88-a82c-301cad94ee11"
+title = "Monk Mix: Remixes & Interpretations of Music by Meredith Monk"
+type = "album"
+date = "2012-02-20"
+tracks = [
+  { disc = 1, n = 1, title = "Gotham Lullaby", mbid = "84fbc3f1-2e3e-4b7f-9047-93d16bc5bdf0" },
+  { disc = 1, n = 2, title = "Caldera Chimera (Gabriel Prokofiev remix)", mbid = "2f15955d-83d6-4665-b476-ddfb9d94a1e9" },
+  { disc = 1, n = 3, title = "Click Song #1", mbid = "f29707fb-2933-493b-b8ce-bec8e264b192" },
+  { disc = 1, n = 4, title = "Double Fiesta", mbid = "6eafec73-83f0-4b33-8f0f-da799bf44c9f" },
+  { disc = 1, n = 5, title = "Astronaut Anthem (Sakamoto remix)", mbid = "dd89486b-c74c-4bef-a102-81de21356e30" },
+  { disc = 1, n = 6, title = "Shaking (Lukas Ligeti/Pyrolator remix)", mbid = "7b91012c-7202-4541-8352-d88df8894dae" },
+  { disc = 1, n = 7, title = "Last Song", mbid = "96fb0884-3924-49d9-852c-f7ace36bd452" },
+  { disc = 1, n = 8, title = "Fat Stream (Nico Muhly’s Piano Homage)", mbid = "23f96527-8d16-4609-b8d2-220b3d796928" },
+  { disc = 1, n = 9, title = "Wheel", mbid = "f131cf64-2f9b-4561-9613-ced516eaf3f9" },
+  { disc = 1, n = 10, title = "Scared Song", mbid = "2bbe0699-bb9c-4262-acca-6a2cf9739eb7" },
+  { disc = 1, n = 11, title = "Boat Song", mbid = "ff2835cf-9952-49b5-9a64-6338320c169c" },
+  { disc = 1, n = 12, title = "Gathering (Lee Ranaldo remix)", mbid = "b9d3d42c-ba95-47e8-ab89-dd15118a7cfc" },
+  { disc = 1, n = 13, title = "Evening (Henry Grimes remix)", mbid = "8687aff2-3622-4449-ad1d-39767fc6252a" },
+  { disc = 2, n = 1, title = "Dawn (DJ Spooky remix)", mbid = "74aecbf7-72ae-4c0a-9e84-3a3dedce76b9" },
+  { disc = 2, n = 2, title = "Rain (Vijay Iyer Revelation mix feat. Latasha N. Nevada Diggs)", mbid = "db60301f-f7f5-4ee2-ad9d-c2fbcb074ab7" },
+  { disc = 2, n = 3, title = "ATLAS Ascending (Todd Reynolds remix)", mbid = "45be15b2-4268-4a82-b7d1-e9fa896db34d" },
+  { disc = 2, n = 4, title = "EPIC (DJ Rekha & Rajstar remix)", mbid = "1ee69a37-9a07-4a76-a6b9-8b79a690836d" },
+  { disc = 2, n = 5, title = "Memory Song (Miho Hatori remix)", mbid = "ecf92c5e-1017-47f9-8fed-b5c190df2c27" },
+  { disc = 2, n = 6, title = "Travellers (King Britt IDM mix)", mbid = "c0d49cc1-e828-4b46-886d-9d0016c97de6" },
+  { disc = 2, n = 7, title = "Night Vs. Lullaby (Matt Marks remix)", mbid = "514f5125-3afb-4d66-9af0-1b72925c15ef" },
+  { disc = 2, n = 8, title = "Double Fiesta (Arto Lindsay remix)", mbid = "965766fe-e5ac-42f1-bd72-7c09f66ab75f" },
+  { disc = 2, n = 9, title = "Long Shadows (Scanner Entwine mix)", mbid = "861a3227-5ff3-4021-8338-001656dd6c3d" },
+  { disc = 2, n = 10, title = "Dolmen Music, Part 1 (Shodekeh’s Embody & Continuums remix)", mbid = "ef15caef-cc22-479c-9a8a-913219b2deb8" },
+  { disc = 2, n = 11, title = "Braid (High Priest/HPRIZM Ghostlover remix)", mbid = "9e80dde3-f2f3-4b80-b4f5-804290ee8d14" },
+  { disc = 2, n = 12, title = "Vocal: Mill Feuille (Sussan Deyhim remix)", mbid = "cbec5acc-2d65-4021-886b-6f514602468e" },
+]
+
+[[release]]
+mbid = "d00c60f9-942b-460d-bdd7-efbc6cce82e3"
+title = "Voyages"
+type = "album"
+date = "2013-06-10"
+tracks = [
+  { n = 1, title = "Railroad (Travel Song)", mbid = "44294816-dfa0-4721-b089-0ff69df33179" },
+  { n = 2, title = "Preludes, op. 32, no. 5 in G", mbid = "a59b9766-1316-4e9f-ae4f-0785902ab9d4" },
+  { n = 3, title = "Preludes, op. 32, no. 12 in G sharp minor", mbid = "d07b211a-2660-469e-ad30-56d156f8d677" },
+  { n = 4, title = "Preludes, op. 23, no. 7 in C minor", mbid = "5437f2c5-2df7-4a5c-8754-fbd30721f466" },
+  { n = 5, title = "Preludes, op. 32, no. 10 in B minor", mbid = "fc0d7b91-43ad-4fb5-92e1-9f50ee353e6b" },
+  { n = 6, title = "Preludes, op. 23, no. 2 in B flat", mbid = "7427f976-eebc-4e3f-bb2d-d868fdb3c61c" },
+  { n = 7, title = "vestiges: upon waking alongside green glass bottles", mbid = "596b4b2c-bec3-4c6e-8f9e-37901582f03e" },
+  { n = 8, title = "vestiges: upon ripping perforated pages", mbid = "5d0ce97d-90bc-4a33-8cff-88760e49260a" },
+  { n = 9, title = "vestiges: upon being", mbid = "095029f3-a547-4520-a875-b627c6b7c0ed" },
+  { n = 10, title = "vestiges: upon viewing two procelain figures", mbid = "67b838fe-22f9-4459-a867-5fef38c24f13" },
+  { n = 11, title = "Gaspard de la nuit: I. Ondine", mbid = "d8237321-c31a-4948-9d83-e7b104c215ae" },
+  { n = 12, title = "Gaspard de la nuit: II. Le Gibet", mbid = "08acc351-913b-490b-b735-b2c366472d09" },
+  { n = 13, title = "Gaspard de la nuit: III. Scarbo", mbid = "5f61adbc-d09e-496c-a529-2fff234ba9d2" },
+  { n = 14, title = "Iridescence for piano and iPad®", mbid = "e99f9b34-9287-4970-b84a-cc116c6c1426" },
+]
+
+[[release]]
+mbid = "84586a63-66d4-4ce3-83af-c0c77073c204"
+title = "Piano Songs"
+type = "album"
+date = "2014-03-21"
+spotify = "2HiKHHXUaH84DcFkvpYhD3"
+tracks = [
+  { n = 1, title = "Obsolete Objects", mbid = "cfdb1ef9-82cc-4233-853d-41f927f11ccd" },
+  { n = 2, title = "Ellis Island", mbid = "cc81c633-e58f-4e72-b85f-984201b7a569" },
+  { n = 3, title = "Folkdance", mbid = "63ac6d9c-1bc9-4a7d-a105-84b17ff5b634" },
+  { n = 4, title = "urban march (shadow)", mbid = "1a0e9fc5-c7c3-4a43-a162-8d83ce7dd736" },
+  { n = 5, title = "Tower", mbid = "ddf27f48-3cca-4350-b2ea-158b2ba7a4a7" },
+  { n = 6, title = "Paris", mbid = "cbbef693-2d34-41dd-8ab3-4fe4e924e904" },
+  { n = 7, title = "Railroad (Travel Song)", mbid = "5e878880-7610-47be-a1bb-f1a2e12f38dc" },
+  { n = 8, title = "Parlour Games", mbid = "acadba47-4071-43f9-af54-eb24232d3414" },
+  { n = 9, title = "St. Petersburg Waltz", mbid = "0e4d95e4-1cba-4bc7-8461-1e7dba90989a" },
+  { n = 10, title = "Window in 7's", mbid = "edcdf57f-2e4a-42a0-a8af-7f469d1c2251" },
+  { n = 11, title = "totentanz", mbid = "72b3473a-f7f5-4623-a3f1-6267b9749bb2" },
+  { n = 12, title = "Phantom Waltz", mbid = "05264a67-2428-4395-b1ca-5ee2f52093df" },
+]
+
+[[release]]
+mbid = "e9477098-97bb-4f0e-bc31-b2ad624b3b1c"
+title = "On Behalf of Nature"
+type = "album"
+date = "2016-10-21"
+tracks = [
+  { n = 1, title = "Dark/Light 1", mbid = "a3a2581f-e308-4a46-8d0a-180de0a6a9a1" },
+  { n = 2, title = "High Realm", mbid = "b9191ab3-f1be-4554-8ab5-75c2218d373c" },
+  { n = 3, title = "Fractal Activity", mbid = "d59e8c8d-a1fd-4bff-9480-2c4328471996" },
+  { n = 4, title = "Environs 1", mbid = "137f7a9d-f89b-4389-90e4-41936a2e0dc9" },
+  { n = 5, title = "Eon", mbid = "d16edcd3-d833-48b2-8b94-4e4cf243753b" },
+  { n = 6, title = "Duet With Shifting Ground", mbid = "f9b76fca-5273-41be-8094-60e57b31561b" },
+  { n = 7, title = "Environs 2", mbid = "ccba9e8e-1d1c-47e9-8db4-d2bf26a15917" },
+  { n = 8, title = "Pavement Steps", mbid = "15a49ceb-e15f-4ebb-a1db-5cf1e27d5bc4" },
+  { n = 9, title = "Evolution", mbid = "1f53ed0f-2983-4468-9086-86de5042ff76" },
+  { n = 10, title = "Ritual Zone", mbid = "5d951012-ee89-4e64-94a3-0c44a0c8c896" },
+  { n = 11, title = "Water/Sky Rant", mbid = "7983a1c7-f7df-4303-8ef5-e46c409d3142" },
+  { n = 12, title = "Memory Zone", mbid = "05070370-fefe-4da1-a044-cb8e5e8ca41a" },
+  { n = 13, title = "Environs 3", mbid = "625ad52f-68df-4bf4-8704-234025206dce" },
+  { n = 14, title = "Harvest", mbid = "5f9ba612-9f24-4f7e-9a00-583107b1a09c" },
+  { n = 15, title = "Dark/Light 2", mbid = "7c293086-2a24-4316-a6cb-eb0cab94da7a" },
+  { n = 16, title = "High Realm Reprise", mbid = "c6245cf4-5906-48b6-9e65-b3d2d8ec3607" },
+  { n = 17, title = "Fractal Mirror", mbid = "f99c09b3-4941-4fa9-b464-ec60a3df30ff" },
+  { n = 18, title = "Ringing", mbid = "ea6eaafc-247c-4bba-8b5d-d73ea74cca6d" },
+  { n = 19, title = "Spider Web Anthem", mbid = "0aa310bc-9fa3-4d39-9c71-97ed36d12782" },
+]
+
+[[release]]
+mbid = "7095059a-88c7-4c7e-b3b1-61b0881ae093"
+title = "MEMORY GAME"
+type = "album"
+date = "2020-03-27"
+tracks = [
+  { n = 1, title = "Spaceship", mbid = "ebd55ca0-78d6-47b6-aca0-8d6730d9f1f4" },
+  { n = 2, title = "Gamemaster's Song", mbid = "1fb8af9f-ff9c-4007-ad99-8780c0e1cdb4" },
+  { n = 3, title = "Migration", mbid = "ab2c64e7-dd24-4ca8-a8c1-27b47d21b71e" },
+  { n = 4, title = "Memory Song", mbid = "ecd3117a-c31f-4b9f-a244-cff6db7801de" },
+  { n = 5, title = "Downfall", mbid = "ecf13238-4af1-4b96-9030-0bc24a8d830d" },
+  { n = 6, title = "Waltz in 5s", mbid = "a4861387-ea8c-4d46-8217-3bf3950e07d3" },
+  { n = 7, title = "Tokyo Cha Cha", mbid = "4ec35d90-aef1-430b-b057-f83167b40062" },
+  { n = 8, title = "Totentanz", mbid = "00c9baf4-0b76-40f4-94fa-727576d8b82a" },
+  { n = 9, title = "Double Fiesta", mbid = "dbb2469c-6be1-4268-ac24-21d8bc2b7d76" },
+]
+
+[[release]]
+mbid = "1bb3711b-0784-4ab6-8924-01d04f8e6a13"
+title = "This is America!"
+type = "album"
+date = "2021-06-04"
+tracks = [
+  { n = 1, title = "Ellis Island", mbid = "50e05f94-ccd4-415f-86df-863eab7d7cd6" },
+  { n = 2, title = "Symphonic Dances from West Side Story (transcription: John Musto): Prologue", mbid = "a2f2d91d-f82a-4c6c-86ce-588ef93bd475" },
+  { n = 3, title = "Symphonic Dances from West Side Story (transcription: John Musto): Somewhere", mbid = "db8d1241-8717-4297-9c8b-1c58999ea9f5" },
+  { n = 4, title = "Symphonic Dances from West Side Story (transcription: John Musto): Mambo", mbid = "bc3c7cc8-1612-41af-b940-1afdb79a7713" },
+  { n = 5, title = "Symphonic Dances from West Side Story (transcription: John Musto): Cha-Cha", mbid = "e6aa466c-ba84-4b8a-b273-78fc95e44c92" },
+  { n = 6, title = "Symphonic Dances from West Side Story (transcription: John Musto): Meeting Scene", mbid = "885de5d7-8826-4c38-aa37-c557d9935afc" },
+  { n = 7, title = "Symphonic Dances from West Side Story (transcription: John Musto): Cool", mbid = "68f8dc1f-8eef-488a-b44d-6cbb047d0d01" },
+  { n = 8, title = "Symphonic Dances from West Side Story (transcription: John Musto): Fugue", mbid = "25808644-170e-4166-b5fc-dd0d124db92f" },
+  { n = 9, title = "Symphonic Dances from West Side Story (transcription: John Musto): Rumble", mbid = "7c66f257-42bc-44da-9c3d-768314ae78a8" },
+  { n = 10, title = "Symphonic Dances from West Side Story (transcription: John Musto): Finale", mbid = "0c0ae387-e512-4e5c-a0fe-caa04d9a3087" },
+  { n = 11, title = "Four Movements for Two Pianos: Movement 1", mbid = "5beb2453-7653-4dc5-a7a4-a75d471bf2db" },
+  { n = 12, title = "Four Movements for Two Pianos: Movement 2", mbid = "2aad2ee6-4092-4873-8d7e-5c3e80011ef7" },
+  { n = 13, title = "Four Movements for Two Pianos: Movement 3", mbid = "fb3860e8-238f-423c-82dd-d9337e9b1bc5" },
+  { n = 14, title = "Four Movements for Two Pianos: Movement 4", mbid = "a7d47c6c-b892-48c7-a576-f81ccb4fe141" },
+  { n = 15, title = "Hallelujah Junction: Movement 1", mbid = "1169fab9-b50a-4d75-9ec8-79b8f89260c9" },
+  { n = 16, title = "Hallelujah Junction: Movement 2", mbid = "ee81c97a-a5bb-47a4-be0e-50309c10536e" },
+  { n = 17, title = "Hallelujah Junction: Movement 3", mbid = "811bd063-ec03-4fdc-89a5-73374e6f6584" },
+]
+
+[[release]]
+mbid = "f2ddb099-4656-4368-ae43-aa91e313e53a"
+title = "Cellular Songs"
+type = "album"
+date = "2025-10-17"
+tracks = [
+  { n = 1, title = "Click Song #3 Prologue", mbid = "53dc3fd2-c9ae-4dcb-9c50-88d0ae8b3c3d" },
+  { n = 2, title = "Cell Trio I", mbid = "7d48089a-4055-4673-afc1-d269f6c5146b" },
+  { n = 3, title = "Cell Trio II", mbid = "07c020cc-36c6-4966-9db3-5554be2837dc" },
+  { n = 4, title = "Cell Trio III", mbid = "e2cd5753-5f57-4380-a99c-6b4bc5d89870" },
+  { n = 5, title = "Dyads", mbid = "d62f1f05-bb49-45b1-8188-3945e9e7f5b4" },
+  { n = 6, title = "Happy Woman", mbid = "22fc584f-1660-4ce5-a886-3c4082a3d341" },
+  { n = 7, title = "Click Song #3", mbid = "3fce404b-698e-4f90-8628-27161b4bcb9b" },
+  { n = 8, title = "Branching", mbid = "5058e5f2-8ee9-436e-87d1-2976ec29e0de" },
+  { n = 9, title = "Lullaby For Lise", mbid = "69380b2e-3799-45e6-b107-7e8289b73a3c" },
+  { n = 10, title = "Generation Dance", mbid = "392029a1-b0cf-428e-a7de-87e9588188cb" },
+  { n = 11, title = "Breathstream", mbid = "4849e755-3d4c-4c18-ad6c-738299700c22" },
+  { n = 12, title = "Dive", mbid = "4ae0abf5-ab16-4e52-886b-b32fb9899480" },
+  { n = 13, title = "Melt", mbid = "652947d0-d9e5-460e-ae3a-cf33e5a39891" },
+  { n = 14, title = "Passing", mbid = "395100da-7a36-4992-b166-dd363eb0406a" },
+  { n = 15, title = "Nyems", mbid = "2f760e72-51fd-4d6a-8b68-761d2ca98c4a" },
+]

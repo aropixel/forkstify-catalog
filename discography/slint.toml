@@ -1,0 +1,82 @@
+format = 1
+
+[[release]]
+mbid = "d4d8e5d3-09ec-3227-a8eb-feda6c9a5658"
+title = "Tweez"
+type = "album"
+date = "1989"
+spotify = "4NxYyugSdspmYp8aEGMqTP"
+tracks = [
+  { n = 1, title = "Ron", mbid = "ff48b80d-25f0-4ab0-9756-c0d395c6c501" },
+  { n = 2, title = "Nan Ding", mbid = "7f935970-560f-4768-80c5-d1be8bb49dbc" },
+  { n = 3, title = "Carol", mbid = "eb7a066f-e0ff-4c13-9ac0-d5d9a3dcac7e" },
+  { n = 4, title = "Kent", mbid = "2ce70065-dd3f-451b-9d33-cfbc1df2aaba" },
+  { n = 5, title = "Charlotte", mbid = "8691411a-9f44-4b03-90d9-a3a40e5e2a91" },
+  { n = 6, title = "Darlene", mbid = "f7c174fe-fffb-46d4-8a47-bee207655fed" },
+  { n = 7, title = "Warren", mbid = "09159d84-8baa-4e13-a8df-04c6bebd34c3" },
+  { n = 8, title = "Pat", mbid = "1367fd00-d503-4eea-a990-ea4ccd504fa4" },
+  { n = 9, title = "Rhoda", mbid = "0d5c1375-99b4-4444-8ff3-435c3adf098c" },
+]
+
+[[release]]
+mbid = "e9f4b96a-94df-36be-9659-c9a811caead6"
+title = "Spiderland"
+type = "album"
+date = "1991-03-15"
+spotify = "2NnkLRaeX33d1Mn8ZLgTo8"
+tracks = [
+  { n = 1, title = "Breadcrumb Trail", mbid = "8971961f-143b-4aba-8721-550eeb56073d" },
+  { n = 2, title = "Nosferatu Man", mbid = "21ea43ba-56dd-4a39-82b5-92ad2e6bc5cd" },
+  { n = 3, title = "Don, Aman", mbid = "90620874-f03c-45d1-ad51-e137df4a2039" },
+  { n = 4, title = "Washer", mbid = "2f2fa195-5f82-45bc-ab87-9aef9d88b084" },
+  { n = 5, title = "For Dinner…", mbid = "cba2d895-791b-4321-9468-629453b6b572" },
+  { n = 6, title = "Good Morning, Captain", mbid = "d6cba4d0-501d-42eb-81ce-4d5a08d6e1fd" },
+]
+
+[[release]]
+mbid = "45735029-499e-3642-a2cd-4092327a6f06"
+title = "Slint"
+type = "ep"
+date = "1994-08-29"
+spotify = "6kYt90nhYqLbrHmyzsIsdp"
+tracks = [
+  { n = 1, title = "Glenn", mbid = "90cfd14b-9b11-4dc1-973d-a6cfdef2b00d" },
+  { n = 2, title = "Rhoda", mbid = "daf7d113-a080-41c4-bd91-997f86295b46" },
+]
+
+[[release]]
+mbid = "929cb641-3443-4d2e-b4bc-d43167990cea"
+title = "Breadcrumb Trail / Good Morning, Captain"
+type = "single"
+date = "2020-08-29"
+tracks = [
+  { n = 1, title = "Breadcrumb Trail (Original Mix)", mbid = "bd27f5cc-9e8e-48b5-ba45-431974b45760" },
+  { n = 2, title = "Good Morning, Captain (Mix 1)", mbid = "2327cf76-c6a4-4ff7-a12c-2250a0ff3fb7" },
+]
+
+[[release]]
+mbid = "4a5376f5-5ed4-4b7b-bcb5-3fd9d83a1880"
+title = "Hippie Chick (tweethan mix)"
+type = "single"
+date = "2024-09-13"
+tracks = [
+  { n = 1, title = "Hippie Chick (tweethan mix)", mbid = "eefbf0a1-b1de-4ec8-a294-6d3c974c90df" },
+]
+
+[[release]]
+mbid = "9c668047-ef70-4608-88ea-3f1fd1c1ff40"
+title = "Tweez (tweethan mix)"
+type = "album"
+date = "2024-10-25"
+tracks = [
+  { n = 1, title = "Intro (tweethan mix)", mbid = "0bc7b965-6406-48d7-a75f-a593bfacfc7a" },
+  { n = 2, title = "The Book (tweethan mix)", mbid = "5a9619a2-1bd4-4b4d-9426-195e3585db94" },
+  { n = 3, title = "Paint the Houses (tweethan mix)", mbid = "07c4e2e5-81c7-4978-8574-50d17c2370fc" },
+  { n = 4, title = "Ballet School (tweethan mix)", mbid = "3223e5b3-1c83-48cc-b79d-d87d8dd7bcaa" },
+  { n = 5, title = "Christmas Tree (tweethan mix)", mbid = "b5851b3f-d250-48b2-b195-e85c6ec64392" },
+  { n = 6, title = "Tokens of Affection (tweethan mix)", mbid = "a861b528-a02e-4c23-8e1c-f66f6318f725" },
+  { n = 7, title = "New Dave (tweethan mix)", mbid = "0f3f041c-6fa8-4cb3-96f3-4d6f42265fce" },
+  { n = 8, title = "Rhoda (tweethan mix)", mbid = "0d489590-a202-48e1-acfb-2de1dd5f16b8" },
+  { n = 9, title = "Hippie Chick (tweethan mix)", mbid = "9f144f20-eadb-497a-8c11-f391d14d3db6" },
+  { n = 10, title = "Hollow Eyes (tweethan mix)", mbid = "c48ba95c-184a-4bc5-a377-ce9ccfc03651" },
+]

@@ -1,0 +1,507 @@
+format = 1
+
+[[release]]
+mbid = "d4a92b1b-1eb8-4c19-a840-26c648bc3af2"
+title = "The Whole World"
+type = "single"
+date = "2001-11-20"
+tracks = [
+  { n = 1, title = "The Whole World", mbid = "d0b070c3-7dff-4cfc-ade2-25c4b81f725a" },
+  { n = 2, title = "Rosa Parks", mbid = "27bc28af-9fca-418f-9347-fcfc877ae598" },
+  { n = 3, title = "B.O.B.", mbid = "5983a45e-76a9-4d3e-baf9-2ccced1d47e8" },
+  { n = 4, title = "The Whole World (instrumental)", mbid = "e5382fd4-00fe-4341-b2e5-3158f08bf27b" },
+]
+
+[[release]]
+mbid = "b5361c20-125e-414b-b037-f4c3c1bf2d37"
+title = "Land of a Million Drums"
+type = "single"
+date = "2002-07"
+tracks = [
+  { n = 1, title = "Land of a Million Drums (Simon Vegas remix)", mbid = "ea0e5f7b-5dda-4699-8268-86f9ad3d52f4" },
+  { n = 2, title = "Land of a Million Drums (Buggy remix)", mbid = "7a14ac07-0d1e-48fb-ae77-fe3e77834790" },
+  { n = 3, title = "Land of a Million Drums", mbid = "bb97240b-2bcc-4a91-9bcf-a1ed8711e071" },
+  { n = 4, title = "Land of a Million Drums (Simon Vegas remix instrumental)", mbid = "102bbbe3-bd82-43ef-a917-932f5e200c95" },
+  { n = 5, title = "Land of a Million Drums (Buggy remix instrumental)", mbid = "443515d7-f378-4f3b-8e26-5a7e5b46966a" },
+]
+
+[[release]]
+mbid = "8f11ad15-62d9-3453-bc7f-85a740e2920e"
+title = "AKshon (Yeah!)"
+type = "single"
+date = "2002-11-19"
+tracks = [
+  { n = 1, title = "AKshon (Yeah!) (dirty album version)", mbid = "ed0341f3-44c9-4fb6-8d6e-b601f800ddb5" },
+  { n = 2, title = "Re-AKshon (dirty remix)", mbid = "6503d299-43cf-4e2b-aca9-458e49c86885" },
+  { n = 3, title = "AKshon (clean album version)", mbid = "df122bce-bc3e-4dc2-a9fb-e45a87b65158" },
+  { n = 4, title = "Re-AKshon (clean remix)", mbid = "c5603154-7152-4b3c-a8d5-1cde87e902c9" },
+  { n = 5, title = "Re-AKshon (remix instrumental)", mbid = "4edb246c-9377-4c87-b3ea-c349abfbcc67" },
+]
+
+[[release]]
+mbid = "6976609b-9787-4f82-815a-75908efcd84a"
+title = "A.D.I.D.A.S."
+type = "single"
+date = "2003-03-01"
+spotify = "65gO9a3XrIE5wMxPMddQLt"
+tracks = [
+  { n = 1, title = "A.D.I.D.A.S. (explicit album version)", mbid = "908d5d3e-aede-431d-9b81-456de21694f2" },
+  { n = 2, title = "Gangsta", mbid = "7619dc42-54a2-416d-99a9-8c4b48dea9a0" },
+  { n = 3, title = "What She Likes", mbid = "5871093d-7ede-4efd-a733-eb61d433a881" },
+  { n = 4, title = "A.D.I.D.A.S. (instrumental)", mbid = "76da4bb1-7a87-4e95-91e3-0bda7c0db140" },
+]
+
+[[release]]
+mbid = "88909580-d541-3bfd-ba0f-bda54e31f8e6"
+title = "Monster"
+type = "album"
+date = "2003-03-11"
+spotify = "32SNgmHUoFRANFeLk9dB08"
+tracks = [
+  { n = 1, title = "Monster (intro)", mbid = "bff04c13-dc8d-41b5-9beb-ec9ad4b55016" },
+  { n = 2, title = "Monster", mbid = "111ec075-594b-46d9-b166-e526837522f2" },
+  { n = 3, title = "AKshon (Yeah!)", mbid = "ed0341f3-44c9-4fb6-8d6e-b601f800ddb5" },
+  { n = 4, title = "Rap is Dead", mbid = "5d1d16eb-a208-4576-844a-2011e64feee6" },
+  { n = 5, title = "Scared Straight", mbid = "116ec28f-fb94-4d6f-89ff-518e0d511fed" },
+  { n = 6, title = "All 4 U", mbid = "ad60e9a3-dc65-46c2-a4b8-9a3280a008ba" },
+  { n = 7, title = "A.D.I.D.A.S.", mbid = "908d5d3e-aede-431d-9b81-456de21694f2" },
+  { n = 8, title = "Creep Show", mbid = "56ea861f-cdc3-4de7-83be-a20d26bd5acd" },
+  { n = 9, title = "U Know I Love U", mbid = "fb0c16f2-3c58-42ea-a6e4-92b45ade685a" },
+  { n = 10, title = "Home of the Brave", mbid = "ca75fe92-c112-4f33-83e3-46acc97fb1e9" },
+  { n = 11, title = "L.I.V.E.", mbid = "09634fd0-fb3d-4382-82cf-2621f84eeecd" },
+  { n = 12, title = "Blow (Get Down)", mbid = "331fbaec-43db-4071-ae87-e597bf2292f1" },
+  { n = 13, title = "Sex, Drugs, Rap & Roll", mbid = "d8111da6-7e7f-4af8-8d9c-41aacc58c459" },
+  { n = 14, title = "Dragon", mbid = "6a798145-9963-44f9-b0a2-0c106d66294b" },
+  { n = 15, title = "Re-AKshon (remix)", mbid = "6503d299-43cf-4e2b-aca9-458e49c86885" },
+  { n = 16, title = "[silence]", mbid = "f11a0a88-aaf5-437f-a148-bc68ba3cd1f2" },
+  { n = 17, title = "[silence]", mbid = "f11a0a88-aaf5-437f-a148-bc68ba3cd1f2" },
+  { n = 18, title = "[silence]", mbid = "f11a0a88-aaf5-437f-a148-bc68ba3cd1f2" },
+  { n = 19, title = "[silence]", mbid = "f11a0a88-aaf5-437f-a148-bc68ba3cd1f2" },
+  { n = 20, title = "[silence]", mbid = "f11a0a88-aaf5-437f-a148-bc68ba3cd1f2" },
+  { n = 21, title = "[silence]", mbid = "f11a0a88-aaf5-437f-a148-bc68ba3cd1f2" },
+  { n = 22, title = "[silence]", mbid = "f11a0a88-aaf5-437f-a148-bc68ba3cd1f2" },
+  { n = 23, title = "[silence]", mbid = "f11a0a88-aaf5-437f-a148-bc68ba3cd1f2" },
+  { n = 24, title = "[silence]", mbid = "f11a0a88-aaf5-437f-a148-bc68ba3cd1f2" },
+  { n = 25, title = "[silence]", mbid = "f11a0a88-aaf5-437f-a148-bc68ba3cd1f2" },
+  { n = 26, title = "[silence]", mbid = "f11a0a88-aaf5-437f-a148-bc68ba3cd1f2" },
+  { n = 27, title = "[silence]", mbid = "f11a0a88-aaf5-437f-a148-bc68ba3cd1f2" },
+  { n = 28, title = "[silence]", mbid = "f11a0a88-aaf5-437f-a148-bc68ba3cd1f2" },
+  { n = 29, title = "[silence]", mbid = "f11a0a88-aaf5-437f-a148-bc68ba3cd1f2" },
+  { n = 30, title = "Hand on the Nine, Finger on the Trigger", mbid = "8d3fac54-3cbd-4e80-a021-63329948e7b1" },
+]
+
+[[release]]
+mbid = "2e636f42-e2ab-4360-a8f9-cd3cb335f129"
+title = "My Chrome"
+type = "single"
+date = "2005-05-24"
+spotify = "3AO5w8aCHngp7FQLWBpEc2"
+tracks = [
+  { n = 1, title = "My Chrome", mbid = "341de913-9e76-445c-bf70-2cf985c6d4a4" },
+  { n = 2, title = "My Chrome (instrumental w/background vocals)", mbid = "25130eb3-55af-42cb-83fe-0aed3651ddda" },
+  { n = 3, title = "My Chrome (explicit album version)", mbid = "9d6df3ff-1864-4111-8306-d7211433ab79" },
+  { n = 4, title = "My Chrome (instrumental)", mbid = "48216796-cbc2-4cfe-aa41-77ea6532a1c2" },
+]
+
+[[release]]
+mbid = "9150c3e4-1926-34eb-9d4a-170aca91611f"
+title = "I Pledge Allegiance to the Grind"
+type = "album"
+date = "2006-10"
+tracks = [
+  { disc = 1, n = 1, title = "The Pledge (intro)", mbid = "85a89753-c095-4547-a5e5-94878ecdc9ee" },
+  { disc = 1, n = 2, title = "Comin Home Atlanta", mbid = "5091319a-1fc2-4ca2-91ba-706d2634c816" },
+  { disc = 1, n = 3, title = "The Juggernaut", mbid = "b1402056-eeb7-4249-82f0-865fd7342d7f" },
+  { disc = 1, n = 4, title = "Fuck You Pay Me", mbid = "0f3f5fa9-a23b-4d5e-81f9-41629ea23274" },
+  { disc = 1, n = 5, title = "The Next Bitch", mbid = "309fff84-1184-4250-bc06-c31a9b0d20b7" },
+  { disc = 1, n = 6, title = "H.N.I.C.", mbid = "09820475-859a-4604-a457-53edf7cf2be8" },
+  { disc = 1, n = 7, title = "One More Gram", mbid = "b9276a7b-e31e-43d8-a5f5-cd54e593f1d2" },
+  { disc = 1, n = 8, title = "Ima Shine", mbid = "c4be0d34-f1db-499f-be67-97dd26644c0c" },
+  { disc = 1, n = 9, title = "Hot 107.9 Interview", mbid = "f4e4ac7f-137d-4ef0-8ca5-bbe3150d6f5e" },
+  { disc = 1, n = 10, title = "Promise I Will Not Lose", mbid = "222cae45-e3dc-46c9-a3ce-35f53bf31af5" },
+  { disc = 1, n = 11, title = "Gat Totin", mbid = "b0b6de85-36e4-4759-82fb-9a8b7cadf996" },
+  { disc = 1, n = 12, title = "G.T.R.G.", mbid = "703e8c9e-b8c3-4129-b974-a43e8b821db5" },
+  { disc = 2, n = 1, title = "Thats Life", mbid = "e21ee6cf-e557-46fd-9cc5-3c90fb9e9922" },
+  { disc = 2, n = 2, title = "Dueces Wild", mbid = "134e75bd-e088-4fdb-a49f-df4930bc405c" },
+  { disc = 2, n = 3, title = "What Da Bizness Is", mbid = "629d912f-746a-41b2-9f2e-3411f601badc" },
+  { disc = 2, n = 4, title = "Sags 'n Flags (intro. S.L. Jones)", mbid = "f486a048-868c-44e7-8d7b-7d3bbc90075b" },
+  { disc = 2, n = 5, title = "I.C. Yah", mbid = "7b8cd704-2a10-4a57-9958-48713299a6ce" },
+  { disc = 2, n = 6, title = "Shoot 'em Up", mbid = "c737af95-f8be-44bb-89d6-8a74b504234b" },
+  { disc = 2, n = 7, title = "Killers", mbid = "8c5b239f-68b9-4956-8ac0-960dff9a7b32" },
+  { disc = 2, n = 8, title = "Paystyle", mbid = "fa11ac43-5aa5-47c6-998b-33bbd9108202" },
+  { disc = 2, n = 9, title = "Gorilla Pimpin'", mbid = "9d37af19-dccd-4b81-b2ca-9b9057a5b3d5" },
+  { disc = 2, n = 10, title = "You Don't Want This Life", mbid = "d5131eef-03b0-432c-92d0-56a6c327583b" },
+  { disc = 2, n = 11, title = "The Pledge (outro)", mbid = "da982c03-9241-488e-b3a2-e12266bdecb2" },
+  { disc = 2, n = 12, title = "Kryptonite (remix)", mbid = "1e08b7da-8dca-4bd5-9912-0c895e18c0e8" },
+]
+
+[[release]]
+mbid = "a8f3f15c-dac3-487e-b266-c9720768ed12"
+title = "2 Sides"
+type = "single"
+date = "2008-05-13"
+tracks = [
+  { n = 1, title = "2 Sides", mbid = "2d4d5b01-e213-42ca-bbdf-b1ce34ceb423" },
+]
+
+[[release]]
+mbid = "25732ce9-2f1a-348e-a4ee-11003c71fa2e"
+title = "I Pledge Allegiance to the Grind II"
+type = "album"
+date = "2008-07-08"
+tracks = [
+  { n = 1, title = "Intro", mbid = "b1741af0-47f8-40b2-9cd8-b3e9f3b7f536" },
+  { n = 2, title = "10 G's", mbid = "0ce18fea-839b-4e91-9031-893dcded2017" },
+  { n = 3, title = "Can You Hear Me", mbid = "063c2d25-cdf3-424e-980d-d84002ed6ae4" },
+  { n = 4, title = "2 Sides", mbid = "2d4d5b01-e213-42ca-bbdf-b1ce34ceb423" },
+  { n = 5, title = "Pressure", mbid = "5b1ccb44-3b4f-4994-a459-8dad81921b51" },
+  { n = 6, title = "Big Money, Big Cars", mbid = "fd87423f-3587-4ba9-8575-7d275baa91e6" },
+  { n = 7, title = "God in the Building", mbid = "4bfff105-73ee-4bc7-9c99-3c48a4656e71" },
+  { n = 8, title = "Super Clean / Super Hard", mbid = "7a7550aa-3723-4475-8340-6d4cb756ee45" },
+  { n = 9, title = "I Woke Up This Morning", mbid = "d9c04cef-ca70-4071-9e3a-1c130f064bdf" },
+  { n = 10, title = "Bang!!! (Grind Time Anthem)", mbid = "2fbe3229-abd8-4502-995d-926beb55740b" },
+  { n = 11, title = "Grandma's House", mbid = "95412f9a-db59-4a3f-81f7-6e553839d096" },
+  { n = 12, title = "If I Can't Eat Right", mbid = "de102df9-43cf-4089-a64a-4069f1ba2ba0" },
+  { n = 13, title = "I Gotcha", mbid = "7e9f693a-b880-4545-b066-6feffac3b6c2" },
+  { n = 14, title = "I'm the Shit", mbid = "1537ac81-887f-4df9-94f5-bd476f83847b" },
+  { n = 15, title = "Can You Buy That", mbid = "799eeb44-a0b9-49a4-b9eb-27aacf4fbf16" },
+  { n = 16, title = "You See It", mbid = "f16e18de-60b1-4aec-a18a-e850016beb7a" },
+  { n = 17, title = "Good-Bye (City of Dope)", mbid = "d6726295-4290-4317-add6-f3c77a7f1a35" },
+]
+
+[[release]]
+mbid = "ef9c7fac-f687-4ff7-80a3-c57250e97e6e"
+title = "Ready Set Go"
+type = "single"
+date = "2010-12-07"
+tracks = [
+  { n = 1, title = "Ready Set Go", mbid = "35f8dca5-8209-46a6-977d-3407f87ceecc" },
+]
+
+[[release]]
+mbid = "6c764917-2f0f-42bb-8fa5-4154855a7119"
+title = "Charlie Sheen"
+type = "single"
+date = "2011-03-09"
+tracks = [
+  { n = 1, title = "Charlie Sheen", mbid = "6a1e5542-fccf-4c03-94c4-a11fd80f0358" },
+]
+
+[[release]]
+mbid = "e893b227-fe9f-4f53-b0a2-20abc2cb8e7d"
+title = "Go Out on the Town"
+type = "single"
+date = "2011-05-17"
+tracks = [
+  { n = 1, title = "Go Out on the Town", mbid = "59114bb6-3fd1-48ae-a0b6-15effbbf74b5" },
+]
+
+[[release]]
+mbid = "c553c608-3abe-4842-a8d9-bd501216ac6f"
+title = "Pl3dge"
+type = "album"
+date = "2011-05-17"
+tracks = [
+  { n = 1, title = "So Glorious", mbid = "4d711a24-e5dd-46fa-8e44-e09aa988994b" },
+  { n = 2, title = "That's Life II", mbid = "7e71522e-c292-4bfd-9271-907649973181" },
+  { n = 3, title = "Ric Flair", mbid = "d4fcc3d4-5eab-4cd1-bef3-361800c1f65e" },
+  { n = 4, title = "Ready Set Go", mbid = "775aa1f7-b453-4ce0-be36-cf624163002e" },
+  { n = 5, title = "Burn", mbid = "e614b0d6-abcf-49d2-8498-e7fb2fec49d5" },
+  { n = 6, title = "Go Out on the Town", mbid = "59114bb6-3fd1-48ae-a0b6-15effbbf74b5" },
+  { n = 7, title = "God in the Building II", mbid = "1a744499-0aa8-48f1-9f02-6eea3653d2c5" },
+  { n = 8, title = "Players Lullaby", mbid = "10658105-884f-4434-822a-57bf6039359e" },
+  { n = 9, title = "Animal", mbid = "d1053507-a28a-478c-a577-e6524b40f737" },
+  { n = 10, title = "American Dream Prelude", mbid = "8100267b-20bd-4168-9989-ec75f31e00a8" },
+  { n = 11, title = "American Dream", mbid = "277c0b20-1bf4-4360-a323-44478de1b169" },
+  { n = 12, title = "Everything (Hold You Down)", mbid = "189f6d77-a527-4ff9-acd0-e0e7cfbc1ea5" },
+  { n = 13, title = "Follow Your Dreams", mbid = "9c48604a-9a84-4dae-9580-2282423d646d" },
+  { n = 14, title = "Swimming", mbid = "924aad9c-afc6-4003-80e4-f50aff35c990" },
+  { n = 15, title = "Ready Set Go (remix)", mbid = "c24c0a5c-454c-45c7-8731-0274a8fe884e" },
+]
+
+[[release]]
+mbid = "04de1b41-7848-4d3b-8f52-dabab6f1594e"
+title = "Big Beast"
+type = "single"
+date = "2012-02-13"
+tracks = [
+  { n = 1, title = "Big Beast", mbid = "f56e2064-c70c-4946-a9c1-9245ea01c574" },
+]
+
+[[release]]
+mbid = "858deba8-5923-4561-b04b-a52e4e9770c1"
+title = "R.A.P. Music"
+type = "album"
+date = "2012-05-15"
+spotify = "0I2VFkosuGRfni7LnmlxYB"
+tracks = [
+  { n = 1, title = "Big Beast", mbid = "f56e2064-c70c-4946-a9c1-9245ea01c574" },
+  { n = 2, title = "Untitled", mbid = "8425b666-82e1-426f-8e84-d234f5fea5dc" },
+  { n = 3, title = "Go!", mbid = "241750ad-99a0-4a6e-a31d-915914b6c9ce" },
+  { n = 4, title = "Southern Fried", mbid = "1dc4b6af-bf3a-4b41-b676-b699fa49650b" },
+  { n = 5, title = "Jojo’s Chillin’", mbid = "25a31d47-2e5a-4511-bc79-26f7bc193b08" },
+  { n = 6, title = "Reagan", mbid = "36e1fc19-772a-4dd9-88c8-4fd011b1bab3" },
+  { n = 7, title = "Don’t Die", mbid = "cd154b13-2fd7-4982-ac97-207d84b8f9a4" },
+  { n = 8, title = "Ghetto Gospel", mbid = "2ab4abe8-8c5e-45e2-a136-bcd3e2dbe68d" },
+  { n = 9, title = "Butane (Champion’s Anthem)", mbid = "7d8c02fc-2fa6-4343-8a36-16cc1143d351" },
+  { n = 10, title = "Anywhere but Here", mbid = "c8e04aa5-9355-4151-823b-41ac040e5153" },
+  { n = 11, title = "Willie Burke Sherwood", mbid = "a8f264f2-3ae1-4081-99b6-d8cbf15ea74f" },
+  { n = 12, title = "R.A.P. Music", mbid = "c4e71454-5b22-479c-a614-7a4cf285f634" },
+]
+
+[[release]]
+mbid = "51d1e261-d11f-4e6c-98cf-3fb1d3537354"
+title = "R.A.P. Music"
+type = "album"
+date = "2012-09-18"
+tracks = [
+  { n = 1, title = "Big Beast (instrumental)", mbid = "1240739d-c2f5-4b1d-b1aa-f8dbd88c25d7" },
+  { n = 2, title = "Untitled (instrumental)", mbid = "d6ad69e9-eb53-4263-87d5-4dc2e70aa30c" },
+  { n = 3, title = "Go! (instrumental)", mbid = "0108b1b1-dbb2-4787-bbc9-b553279c6690" },
+  { n = 4, title = "Southern Fried (instrumental)", mbid = "2ed5b5bc-4417-4fe4-92a5-365c39e8075d" },
+  { n = 5, title = "JoJo's Chillin' (instrumental)", mbid = "852f1f4a-dc7e-49ea-a35c-6ffbc7a0b698" },
+  { n = 6, title = "Reagan (instrumental)", mbid = "a2958971-fd4e-4bc0-97b4-72f1c0f1a8ab" },
+  { n = 7, title = "Don't Die (instrumental)", mbid = "4fab3b7f-8334-4385-a524-f37a2cfa8dba" },
+  { n = 8, title = "Ghetto Gospel (instrumental)", mbid = "634c5fd8-e492-4383-b450-d00e112d47c1" },
+  { n = 9, title = "Anywhere but Here (instrumental)", mbid = "f6bc2ce5-fc7d-4f5d-a105-df63bb4bdc2c" },
+  { n = 10, title = "Butane (Champion's Anthem) (instrumental)", mbid = "bf8209af-a3c4-45ab-8f45-bb3efc02fdcf" },
+  { n = 11, title = "Willie Burke Sherwood (instrumental)", mbid = "10c6eb60-d68d-4dd3-b6a2-d2475de98c33" },
+  { n = 12, title = "R.A.P. Music (instrumental)", mbid = "349b700b-662b-42c8-8ff9-22d068f1c512" },
+]
+
+[[release]]
+mbid = "3454e761-3602-4444-92d5-f990afe8137c"
+title = "Reagan"
+type = "single"
+date = "2012-11-06"
+spotify = "0HdnSbZRI3BB9Ip3nGqrLD"
+tracks = [
+  { n = 1, title = "Reagan", mbid = "36e1fc19-772a-4dd9-88c8-4fd011b1bab3" },
+  { n = 2, title = "Reagan (instrumental)", mbid = "a2958971-fd4e-4bc0-97b4-72f1c0f1a8ab" },
+]
+
+[[release]]
+mbid = "02184bf8-8aab-4226-b105-f60caec6c5b2"
+title = "Tree of Life"
+type = "single"
+date = "2015-12-30"
+tracks = [
+  { n = 1, title = "Tree of Life", mbid = "85de17c3-7601-40f6-a8fc-d0c0bb6b92e1" },
+]
+
+[[release]]
+mbid = "bcd923f3-bb31-4ef2-838a-491c91e0769e"
+title = "Carry On (remixes)"
+type = "ep"
+date = "2017-01-06"
+spotify = "1DEdzpG3Q4YxRUOCzXgAwt"
+tracks = [
+  { n = 1, title = "Carry On (Dubbel Dutch remix)", mbid = "15ce0332-4998-4b5a-8b11-0a60e1c58c7e" },
+  { n = 2, title = "Carry On (Vasco remix)", mbid = "06d6fe0b-5b3e-4519-ae7f-579a616366e9" },
+  { n = 3, title = "Carry On (Wave Racer remix)", mbid = "ed6bc82f-30dc-4c8b-9ff4-709b1cba172b" },
+  { n = 4, title = "Carry On (Moonbase remix)", mbid = "999caa2d-4d05-4838-bf88-e471021bf2d9" },
+]
+
+[[release]]
+mbid = "413cf5e7-bac9-48ec-a992-e0f0d034d31d"
+title = "Kill Jill"
+type = "single"
+date = "2017-04-21"
+tracks = [
+  { n = 1, title = "Kill Jill", mbid = "6369df93-1bef-446c-a497-7239076aeaa0" },
+]
+
+[[release]]
+mbid = "7c0b6664-1ebf-4d3d-98e4-7fd9b1bfe8ea"
+title = "Rabbit’s Revenge"
+type = "single"
+date = "2018-08-10"
+spotify = "2np3wkbwLHsTLvGrOrtnOY"
+tracks = [
+  { n = 1, title = "Rabbit’s Revenge", mbid = "8767331c-a2e5-4151-9ce0-df563caf876c" },
+]
+
+[[release]]
+mbid = "26c2fe35-af02-4717-b1f5-e552b6286ec4"
+title = "Mr Regular"
+type = "single"
+date = "2022-05-29"
+spotify = "56ivqF23LdiQ6YYRhhdfXy"
+tracks = [
+  { n = 1, title = "Mr Regular", mbid = "6a48fffd-ab2b-4972-8179-181b91abbbe1" },
+]
+
+[[release]]
+mbid = "68525849-3068-4c89-a902-c601ddb808f5"
+title = "RUN"
+type = "single"
+date = "2022-07-04"
+spotify = "6zNJxFmILwoDTFYJqhQFIU"
+tracks = [
+  { n = 1, title = "RUN", mbid = "a340058a-4161-42d9-aaed-9cbf3ae0b3b6" },
+]
+
+[[release]]
+mbid = "a32ecae1-d232-48da-81f0-6ca58f22b716"
+title = "Civil War"
+type = "single"
+date = "2022-09-09"
+spotify = "26IjlDpFSukfYEUQYu4GFG"
+tracks = [
+  { n = 1, title = "Civil War", mbid = "e09b3d9a-3fb1-4adf-aaba-a91236aa385f" },
+]
+
+[[release]]
+mbid = "fb90ec01-e449-4394-b379-74cbc3e853da"
+title = "TALK'N THAT SHIT!"
+type = "single"
+date = "2022-10-27"
+spotify = "73OBJFFeKKkmzfMdhhJSSy"
+tracks = [
+  { n = 1, title = "TALK'N THAT SHIT!", mbid = "f54d5386-8acd-4063-a41b-9f5dc8df2141" },
+]
+
+[[release]]
+mbid = "487597e3-2287-4817-8be9-379096e9697c"
+title = "Don’t Let The Devil"
+type = "single"
+date = "2023-04-20"
+tracks = [
+  { n = 1, title = "Don’t Let the Devil", mbid = "2b13535c-16a2-4639-a735-3019c2e924dd" },
+  { n = 2, title = "RUN", mbid = "a340058a-4161-42d9-aaed-9cbf3ae0b3b6" },
+  { n = 3, title = "TALK’N THAT SHIT!", mbid = "f54d5386-8acd-4063-a41b-9f5dc8df2141" },
+]
+
+[[release]]
+mbid = "066d4a28-a6ef-4ef5-b8e6-17fd38bd2a5a"
+title = "MOTHERLESS"
+type = "single"
+date = "2023-05-11"
+tracks = [
+  { n = 1, title = "MOTHERLESS", mbid = "8fb33c01-2532-4b5c-bfac-3954b98dd030" },
+  { n = 2, title = "DON’T LET THE DEVIL", mbid = "2b13535c-16a2-4639-a735-3019c2e924dd" },
+  { n = 3, title = "RUN", mbid = "a340058a-4161-42d9-aaed-9cbf3ae0b3b6" },
+  { n = 4, title = "TALK’N THAT SHIT!", mbid = "f54d5386-8acd-4063-a41b-9f5dc8df2141" },
+]
+
+[[release]]
+mbid = "e44d3dee-9191-412d-9814-3a42e70dd4c6"
+title = "SCIENTISTS & ENGINEERS"
+type = "ep"
+date = "2023-06-13"
+tracks = [
+  { n = 1, title = "SCIENTISTS & ENGINEERS", mbid = "2c4deee3-63ae-4c2f-89db-91c30c814bdc" },
+  { n = 2, title = "MOTHERLESS (single version)", mbid = "3c537059-15d1-4fe7-83df-5cff63945738" },
+  { n = 3, title = "DON’T LET THE DEVIL (single version)", mbid = "2f6a4998-4a59-4dcc-ac82-7df30b339e74" },
+  { n = 4, title = "RUN (single version)", mbid = "12bb0da0-d555-4750-8b5e-14f1c00c1920" },
+  { n = 5, title = "TALK’N THAT SHIT! (single version)", mbid = "e74b419c-6820-418d-8c14-b3309716bbf3" },
+]
+
+[[release]]
+mbid = "36c53ffe-7dc6-4311-a4fe-5a3717c8e5e8"
+title = "MICHAEL"
+type = "album"
+date = "2023-06-16"
+spotify = "2mBH7RhAS6vRKkSlA7IRIJ"
+tracks = [
+  { n = 1, title = "DOWN BY LAW", mbid = "4db7cc1e-7315-4b2b-8d48-2d4fc26fac44" },
+  { n = 2, title = "SHED TEARS", mbid = "c949b1fa-24da-420c-9124-25ab5b10edac" },
+  { n = 3, title = "RUN", mbid = "fa6b18aa-94cb-4d33-a4b4-e8b4cecf516e" },
+  { n = 4, title = "NRICH", mbid = "05e7c022-bd34-4889-af37-a3ca15179272" },
+  { n = 5, title = "TALK’N THAT SHIT!", mbid = "f54d5386-8acd-4063-a41b-9f5dc8df2141" },
+  { n = 6, title = "SLUMMER", mbid = "29c66fa1-6a9b-4391-a0f8-894242f3e5ae" },
+  { n = 7, title = "SCIENTISTS & ENGINEERS", mbid = "5bc1547d-9fdc-493e-a505-b02606124e83" },
+  { n = 8, title = "TWO DAYS", mbid = "f4ce806c-fa5d-4356-8eaa-7f4945bc099c" },
+  { n = 9, title = "SPACESHIP VIEWS", mbid = "34071317-891f-4797-bc1b-10fd3501450c" },
+  { n = 10, title = "EXIT 9", mbid = "c2ed0f5a-9f67-4171-925e-5ca9124f8c23" },
+  { n = 11, title = "SOMETHING FOR JUNKIES", mbid = "5cf8c9b1-a53f-45f0-948d-babe9b9ece74" },
+  { n = 12, title = "MOTHERLESS", mbid = "8959a60e-50fd-4aec-92f4-7db5d90289c2" },
+  { n = 13, title = "DON’T LET THE DEVIL", mbid = "2b13535c-16a2-4639-a735-3019c2e924dd" },
+  { n = 14, title = "HIGH & HOLY", mbid = "1ee40317-2b0e-4520-bca0-f179adbfcec3" },
+]
+
+[[release]]
+mbid = "8aaec61b-f374-4656-8164-2763b6906446"
+title = "MOTHERLESS (Robert Glasper Rendition)"
+type = "single"
+date = "2023-10-10"
+tracks = [
+  { n = 1, title = "MOTHERLESS (Robert Glasper Rendition)", mbid = "2a0e2a30-221a-4edb-aa74-492809f52fc7" },
+  { n = 2, title = "MOTHERLESS", mbid = "8959a60e-50fd-4aec-92f4-7db5d90289c2" },
+]
+
+[[release]]
+mbid = "48ce56a2-0bfb-463f-ba35-0413dca36b16"
+title = "RUN (Damian “Jr. Gong” Marley Version)"
+type = "single"
+date = "2023-12-14"
+tracks = [
+  { n = 1, title = "RUN (Damian “Jr. Gong” Marley Version)", mbid = "ee305ce1-85ff-4254-aaa7-4000c7c4cf48" },
+  { n = 2, title = "RUN", mbid = "fa6b18aa-94cb-4d33-a4b4-e8b4cecf516e" },
+]
+
+[[release]]
+mbid = "72a6862b-9739-4771-bb24-684ee7983f78"
+title = "HUMBLE ME"
+type = "single"
+date = "2024-07-01"
+tracks = [
+  { n = 1, title = "HUMBLE ME", mbid = "a4098d45-9521-4d21-ad66-ab02b3d2c901" },
+]
+
+[[release]]
+mbid = "44450c8c-2cda-4f1e-8667-5e27c06fdd73"
+title = "Michael & The Mighty Midnight Revival: Songs for Sinners and Saints"
+type = "album"
+date = "2024-07-31"
+spotify = "4uusjgOWMeitjvIrSA1HXO"
+tracks = [
+  { n = 1, title = "BUSSIN BRICKS INTRO", mbid = "f23d96b8-c1a3-4893-8535-1f03caeb939c" },
+  { n = 2, title = "NOBODY KNOWS", mbid = "e3db077b-790b-4bc1-8a9d-9bce9b658332" },
+  { n = 3, title = "HUMBLE ME", mbid = "c57e9098-b43f-4cfb-a401-1a3d05f7fdd4" },
+  { n = 4, title = "HIGHER LEVEL", mbid = "819e5209-327e-43b8-b061-9310edde5b15" },
+  { n = 5, title = "EXIT 9 (SCENIC ROUTE)", mbid = "08452d3e-57c1-4997-9643-d1e69871ec17" },
+  { n = 6, title = "LORD PREPARE ME", mbid = "d5829040-0d0f-4307-babc-bb04139368e4" },
+  { n = 7, title = "SLUMMER 4 JUNKIES", mbid = "1df18467-c7bc-4508-afe8-b5bcd24dbbdc" },
+  { n = 8, title = "HAD TO GO GET IT", mbid = "0000eecd-34f3-47e1-bc63-ef75a85212b6" },
+  { n = 9, title = "’97 3-6 FREESTYLE", mbid = "97850765-cb10-4c66-b1dd-53c42ea0efee" },
+  { n = 10, title = "STILL TALK’N THAT SHIT", mbid = "0a4e25de-3a4e-4059-b83e-c9309305d99d" },
+]
+
+[[release]]
+mbid = "2521c819-7e3a-443a-ac6d-31910199d4fe"
+title = "Detonator (Call of Duty: Black Ops 6)"
+type = "single"
+date = "2024-08-29"
+tracks = [
+  { n = 1, title = "Detonator (Call of Duty: Black Ops 6)", mbid = "627c2cca-97e7-4d17-93c1-be2e28b303fb" },
+]
+
+[[release]]
+mbid = "d23ffe77-f456-4c4e-bb08-669040ebdef3"
+title = "Favor"
+type = "single"
+date = "2024-10-21"
+tracks = [
+  { n = 1, title = "Favor", mbid = "0b2ede8e-8b76-4dc3-89fb-f4478f63c0e1" },
+]
+
+[[release]]
+mbid = "8385e17a-ccc4-490a-a092-dd95bb37483c"
+title = "Te’Kill’Ya"
+type = "single"
+date = "2024-10-25"
+spotify = "29kd82BQka5Gs290XCHC4G"
+tracks = [
+  { n = 1, title = "Te’Kill’Ya", mbid = "e74dfd9a-18a4-47db-8a8d-d5dda68a75d2" },
+]
+
+[[release]]
+mbid = "9471a413-89cd-4e17-9f69-e2ac2ac05e6e"
+title = "Ego Maniacs"
+type = "single"
+date = "2024-11-08"
+spotify = "0Ox81bEz1Hjj6KPiI65yjB"
+tracks = [
+  { n = 1, title = "Ego Maniacs", mbid = "a1aba467-8d97-4165-85d8-08ea657d5fc3" },
+]

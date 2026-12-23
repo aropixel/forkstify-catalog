@@ -1,0 +1,14 @@
+format = 1
+name = "Jacques Dutronc"
+mbid = "a65f4f19-9f4c-4a44-906f-87aa4ceee900"
+spotify = "3ayds6VIVBx3CU5NSNCDbq"
+begin = "1943"
+origin = "Paris"
+
+tags = ["fr"]
+
+links = [
+  { to = "thomas-dutronc", type = "family" },
+  { to = "francoise-hardy", type = "family" },
+  { to = "alain-chamfort", type = "collab" },
+]

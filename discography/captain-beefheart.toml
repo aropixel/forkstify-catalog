@@ -1,0 +1,376 @@
+format = 1
+artists = [
+  "a1594afa-2f6b-4596-a156-a35853dca691",  # Captain Beefheart
+  "8dcd04e4-7695-4d80-bae9-1d7d680a38ef",  # Captain Beefheart & His Magic Band
+]
+
+[[release]]
+mbid = "df416012-8219-3b30-a843-40ffeed90223"
+title = "Diddy Wah Diddy / Who Do You Think You're Fooling"
+type = "single"
+date = "1965"
+tracks = [
+  { n = 1, title = "Diddy Wah Diddy", mbid = "aafdcddc-c7e9-45ba-a86e-1bc6d00dc35b" },
+  { n = 2, title = "Who Do You Think You're Fooling", mbid = "31644a7d-f4d1-4034-b624-78e163d7fa70" },
+]
+
+[[release]]
+mbid = "22f04130-d293-4208-b8b7-0fd3a7f8c632"
+title = "Moonchild / Frying Pan"
+type = "single"
+date = "1965"
+tracks = [
+  { n = 1, title = "Moonchild", mbid = "6cc01174-69af-432f-96d4-9aae61ad0129" },
+  { n = 2, title = "Frying Pan", mbid = "60c4ad3c-3adb-4242-8052-6c54d1382266" },
+]
+
+[[release]]
+mbid = "7e71ad8b-6cbd-3cc0-8087-3ab222e91c20"
+title = "Safe as Milk"
+type = "album"
+date = "1967-08"
+spotify = "0DFhGsFKG7G58cke33GlAh"
+tracks = [
+  { n = 1, title = "Sure ’Nuff ’n Yes I Do", mbid = "74bcbbcd-b8e1-4440-bb5c-bf403fc947bb" },
+  { n = 2, title = "Zig Zag Wanderer", mbid = "1f62818b-1340-43e1-bf81-b4197232900c" },
+  { n = 3, title = "Call on Me", mbid = "b7cdc203-99a0-415e-9864-c7c3f67b1fc6" },
+  { n = 4, title = "Dropout Boogie", mbid = "fa559711-62db-4282-ada4-2da0e1ace5f9" },
+  { n = 5, title = "I’m Glad", mbid = "f83031e6-46df-4a9a-b166-cbf2c8e55e72" },
+  { n = 6, title = "Electricity", mbid = "5f6db18e-29e4-45a9-8ca8-c54cd1c23d1d" },
+  { n = 7, title = "Yellow Brick Road", mbid = "102ce207-8862-487f-9bb8-700109d2c592" },
+  { n = 8, title = "Abba Zaba", mbid = "ae7c5ba6-218d-481a-944b-a6d4fe67bd0b" },
+  { n = 9, title = "Plastic Factory", mbid = "6d6121eb-c282-43ef-bb10-a065cdb2a343" },
+  { n = 10, title = "Where There’s Woman", mbid = "cab6e861-314d-48af-89a6-c83fc3b05229" },
+  { n = 11, title = "Grown So Ugly", mbid = "80ad6bb5-0206-44ad-812c-cdfbc1584e30" },
+  { n = 12, title = "Autumn’s Child", mbid = "1471f6cb-3568-4edb-bf96-1ec1c38bf7f8" },
+]
+
+[[release]]
+mbid = "9ccf0dac-ad30-4311-b29f-0da7b614ba8e"
+title = "Yellow Brick Road"
+type = "single"
+date = "1967-08-28"
+tracks = [
+  { n = 1, title = "Yellow Brick Road", mbid = "43120979-cdc7-41bf-b484-7dfe94c78839" },
+  { n = 2, title = "Abba Zaba", mbid = "c1c7a2b0-069e-409f-ba65-65eddcf7e36a" },
+]
+
+[[release]]
+mbid = "707c1688-04c9-33ef-8c05-2821c56862cd"
+title = "Strictly Personal"
+type = "album"
+date = "1968-09-23"
+spotify = "1Xni4hGH7WyovAmSx5aMIn"
+tracks = [
+  { n = 1, title = "Ah Feel Like Ahcid", mbid = "7ac23dee-8e46-4b90-8761-358346362c8f" },
+  { n = 2, title = "Safe as Milk", mbid = "0012ffe3-37e6-466e-8251-2a77212cc60b" },
+  { n = 3, title = "Trust Us", mbid = "d3b59013-c6a8-42a8-a1e2-a56bc57e2ca4" },
+  { n = 4, title = "Son of Mirror Man - Mere Man", mbid = "0e817dac-2b20-4b3c-a9c1-783dea4361fa" },
+  { n = 5, title = "On Tomorrow", mbid = "36c755d9-804f-48c7-920d-b7ff8f48a7b5" },
+  { n = 6, title = "Beatle Bones 'n' Smokin' Stones", mbid = "5debb8b2-f3ab-44b6-b57d-49cced953820" },
+  { n = 7, title = "Gimme Dat Harp Boy", mbid = "e3633bd6-0f0d-402f-ab7c-773a7a1c56c9" },
+  { n = 8, title = "Kandy Korn", mbid = "8b865c5f-ea8c-4f01-9a03-007044ea81bb" },
+]
+
+[[release]]
+mbid = "e6a580bd-5d29-3acd-a959-0bfab002ee6f"
+title = "Trout Mask Replica"
+type = "album"
+date = "1969-11"
+spotify = "4dgAnIHFpnFdSBqpRZheHq"
+tracks = [
+  { disc = 1, n = 1, title = "Frownland", mbid = "9e516210-dd88-492a-bd15-54cf730da346" },
+  { disc = 1, n = 2, title = "The Dust Blows Forward ’n’ The Dust Blows Back", mbid = "8949fdd8-26ed-4698-b8b3-1b93fc787b3d" },
+  { disc = 1, n = 3, title = "Dachau Blues", mbid = "fb464c8b-1747-424b-9911-317f69baf746" },
+  { disc = 1, n = 4, title = "Ella Guru", mbid = "551d0095-8d5e-41a8-af0e-a301f53af2f4" },
+  { disc = 1, n = 5, title = "Hair Pie: Bake 1", mbid = "06070d14-c693-4137-a526-cd957d3db3ea" },
+  { disc = 1, n = 6, title = "Moonlight on Vermont", mbid = "35b08160-b0e7-4ed5-aecc-a2720aa17775" },
+  { disc = 1, n = 7, title = "Pachuco Cadaver", mbid = "2412d460-d5d2-4077-893b-bb8c9729f7ce" },
+  { disc = 1, n = 8, title = "Bills Corpse", mbid = "7586210b-2422-44c3-b084-dd73fedb3f53" },
+  { disc = 1, n = 9, title = "Sweet Sweet Bulbs", mbid = "48426acb-ac59-445d-ab28-9b8925c9c8f9" },
+  { disc = 1, n = 10, title = "Neon Meate Dream of a Octafish", mbid = "6b8142bc-e815-48ec-8373-8453b71f8a8a" },
+  { disc = 1, n = 11, title = "China Pig", mbid = "d054f351-e4d6-49ce-9868-427c8bff97a5" },
+  { disc = 1, n = 12, title = "My Human Gets Me Blues", mbid = "7551c9e4-def3-489c-a780-7d52de153f30" },
+  { disc = 1, n = 13, title = "Dali’s Car", mbid = "b19f7ff1-ee5e-4fc6-b71c-4514b9973031" },
+  { disc = 2, n = 1, title = "Hair Pie: Bake 2", mbid = "37c32422-b5f4-4fc9-bfd4-a09d40c26dc8" },
+  { disc = 2, n = 2, title = "Pena", mbid = "4fed18f5-b078-4d4d-93fc-d6da1124cf16" },
+  { disc = 2, n = 3, title = "Well", mbid = "dd21f737-cc43-4b61-9b5b-62b33f36777e" },
+  { disc = 2, n = 4, title = "When Big Joan Sets Up", mbid = "519b699c-05e2-4da2-832f-5f98b2d6f310" },
+  { disc = 2, n = 5, title = "Fallin’ Ditch", mbid = "9951d943-7683-4c60-a34a-1ab245359d22" },
+  { disc = 2, n = 6, title = "Sugar ’n’ Spikes", mbid = "03e78575-0926-443b-9f23-31b70a43bafa" },
+  { disc = 2, n = 7, title = "Ant Man Bee", mbid = "c0ba609d-87b5-4bbd-88ef-872aacd6190f" },
+  { disc = 2, n = 8, title = "Orange Claw Hammer", mbid = "ed88169e-bee4-460e-8d9f-c98800aab088" },
+  { disc = 2, n = 9, title = "Wild Life", mbid = "e093fce2-0f90-4d58-9f93-106661a88793" },
+  { disc = 2, n = 10, title = "She’s Too Much for My Mirror", mbid = "26389bfc-2e1a-489b-8359-de453269b182" },
+  { disc = 2, n = 11, title = "Hobo Chang Ba", mbid = "921d80f2-97e7-4faf-92f3-7c3b548f7406" },
+  { disc = 2, n = 12, title = "The Blimp (Mousetrapreplica)", mbid = "dd516e45-e790-4530-8be0-17a1d9bebe27" },
+  { disc = 2, n = 13, title = "Steal Softly Thru Snow", mbid = "fe799810-bf44-4601-b1ad-618332e5fc91" },
+  { disc = 2, n = 14, title = "Old Fart at Play", mbid = "20e759f6-6350-4d6f-b90d-be9068744ff6" },
+  { disc = 2, n = 15, title = "Veteran’s Day Poppy", mbid = "f6686f67-171c-40ed-8200-b95a27965d03" },
+]
+
+[[release]]
+mbid = "f1cdd101-a911-3a50-9f44-a06eee7b567c"
+title = "Lick My Decals Off, Baby"
+type = "album"
+date = "1970"
+tracks = [
+  { n = 1, title = "Lick My Decals Off, Baby", mbid = "3447ab9a-bda3-451d-879d-9c72387007d6" },
+  { n = 2, title = "Doctor Dark", mbid = "f3708a3f-7fa7-4552-b7bf-d062c8948443" },
+  { n = 3, title = "I Love You, You Big Dummy", mbid = "51962c4b-3404-47a5-9792-c1ed6e7bed3e" },
+  { n = 4, title = "Peon", mbid = "722e3e4e-4c25-4608-9fee-b79952d3769b" },
+  { n = 5, title = "Bellerin’ Plain", mbid = "d43311d3-562a-4d03-892d-14528435eb78" },
+  { n = 6, title = "Woe‐Is‐Uh‐Me‐Bop", mbid = "a8fb0078-2466-4d82-b74a-d9d8fde2ea56" },
+  { n = 7, title = "Japan in a Dishpan", mbid = "6a1d9c63-5659-459c-b54a-e8ae0ca08ed3" },
+  { n = 8, title = "I Wanna Find a Woman That’ll Hold My Big Toe Till I Have to Go", mbid = "61dcd135-d4f8-4780-afe3-518705eed0f6" },
+  { n = 9, title = "Petrified Forest", mbid = "20072505-504c-48b7-8c49-ad11663da0ee" },
+  { n = 10, title = "One Red Rose That I Mean", mbid = "cdc0bda1-583b-4b19-a674-1f50a5e805ec" },
+  { n = 11, title = "The Buggy Boogie Woogie", mbid = "cf39adb3-6a1e-4fce-b071-5fea2e9586e4" },
+  { n = 12, title = "The Smithsonian Institute Blues (or The Big Dig)", mbid = "e7a115ab-58f0-40fd-a09a-fd10ffdbf9a6" },
+  { n = 13, title = "Space‐Age Couple", mbid = "74ac4c9e-bb27-42b0-be41-2985c9be9c33" },
+  { n = 14, title = "The Clouds Are Full of Wine (Not Whiskey or Rye)", mbid = "e2a0b676-9568-4a7d-a6b3-c061e26cbfa9" },
+  { n = 15, title = "Flash Gordon’s Ape", mbid = "9cbec773-2916-4c74-9884-3747c9d74133" },
+]
+
+[[release]]
+mbid = "c5cc57d3-ecd9-4aae-9884-2df098bd8dc0"
+title = "Pachuco Cadaver"
+type = "single"
+date = "1970-03"
+tracks = [
+  { n = 1, title = "Pachuco Cadaver", mbid = "2412d460-d5d2-4077-893b-bb8c9729f7ce" },
+  { n = 2, title = "Wild Life", mbid = "e093fce2-0f90-4d58-9f93-106661a88793" },
+]
+
+[[release]]
+mbid = "cca3003d-06f2-3c3b-86cf-cd57c32833cd"
+title = "Mirror Man"
+type = "album"
+date = "1971"
+tracks = [
+  { n = 1, title = "Tarotplane", mbid = "977543fa-adcb-4746-a2bd-eda52c986309" },
+  { n = 2, title = "Kandy Korn", mbid = "bc614de5-7e87-479b-ba11-7a9c8c651b0a" },
+  { n = 3, title = "25th Century Quaker", mbid = "bed2f443-07de-4369-8caf-fb1d8ec020d8" },
+  { n = 4, title = "Mirror Man", mbid = "477536c1-a32e-4238-b851-7acd37043139" },
+]
+
+[[release]]
+mbid = "bb50d89f-127f-3027-b65c-c8f821c7fb85"
+title = "The Spotlight Kid"
+type = "album"
+date = "1972-01"
+tracks = [
+  { n = 1, title = "I’m Gonna Booglarize You Baby", mbid = "2ca13a9e-40b4-4c76-accf-ef3eda393d31" },
+  { n = 2, title = "White Jam", mbid = "bff8f366-b558-4915-bf52-49977649b1b7" },
+  { n = 3, title = "Blabber ’n Smoke", mbid = "dd4dd86f-e208-4046-a404-5cc60b9aa995" },
+  { n = 4, title = "When It Blows It Stacks", mbid = "ed77328a-413f-4ae9-ac6f-1cb73d96749f" },
+  { n = 5, title = "Alice in Blunderland", mbid = "ba02af84-bfc6-4162-9644-22dd3382f7da" },
+  { n = 6, title = "The Spotlight Kid", mbid = "aeee908d-e827-4510-a47c-bf193c5de49d" },
+  { n = 7, title = "Click Clack", mbid = "93ac5c30-d4a8-40c6-b088-27a79f5bb6d0" },
+  { n = 8, title = "Grow Fins", mbid = "e3f4c360-2ec8-41c1-8db9-290d9b48fe4d" },
+  { n = 9, title = "There Ain’t No Santa Claus on the Evenin’ Stage", mbid = "f74f2d6f-c2d1-4bb6-b22a-f5e7c2efe1af" },
+  { n = 10, title = "Glider", mbid = "c9b90b70-37dc-4570-bc8c-8035293d2f90" },
+]
+
+[[release]]
+mbid = "39072a70-e98c-3906-8554-912d6f9e575d"
+title = "Clear Spot"
+type = "album"
+date = "1972-10"
+tracks = [
+  { n = 1, title = "Low Yo Yo Stuff", mbid = "9702c545-48d7-4f82-9d89-64394f84f158" },
+  { n = 2, title = "Nowadays a Woman’s Gotta Hit a Man", mbid = "8b73eaaf-1557-4681-b6a7-6e0cf6d0219f" },
+  { n = 3, title = "Too Much Time", mbid = "9b56ea99-66e9-4ea5-b9fa-87784d103154" },
+  { n = 4, title = "Circumstances", mbid = "769537dc-b489-47cf-9d1a-d231f7745027" },
+  { n = 5, title = "My Head Is My Only House Unless It Rains", mbid = "0f843e07-73db-495a-af40-7faf39c054ce" },
+  { n = 6, title = "Sun Zoom Spark", mbid = "a9967503-eba0-4651-ae33-6b3f30e5b16b" },
+  { n = 7, title = "Clear Spot", mbid = "d9f9d197-f5ac-40b2-bf92-d311a4ded58a" },
+  { n = 8, title = "Crazy Little Thing", mbid = "24ccb9d4-c8fa-4208-80a1-2b14dd959b4b" },
+  { n = 9, title = "Long Neck Bottles", mbid = "cd498100-2e3c-43a0-8cc7-33eb2b9e6151" },
+  { n = 10, title = "Her Eyes Are a Blue Million Miles", mbid = "2b82c702-84ce-41d2-aa43-911e3c5648c2" },
+  { n = 11, title = "Big Eyed Beans From Venus", mbid = "efb97bfd-c4ff-49ff-9b87-9732580ab0ac" },
+  { n = 12, title = "Golden Birdies", mbid = "8d06dc42-e2c7-4ae6-95e3-bda434bfb322" },
+]
+
+[[release]]
+mbid = "4537cad3-12ad-3a18-b8f5-b6082d4d25a5"
+title = "Unconditionally Guaranteed"
+type = "album"
+date = "1974-04"
+tracks = [
+  { n = 1, title = "Upon the My‐O‐My", mbid = "8c11413e-1018-40a2-8bc2-fa536ee6728d" },
+  { n = 2, title = "Sugar Bowl", mbid = "22f8476e-1404-4f9c-8eb0-7bb4e4ef9164" },
+  { n = 3, title = "New Electric Ride", mbid = "93d6a579-9f88-4ba0-a103-2c3a70a7a006" },
+  { n = 4, title = "Magic Be", mbid = "8080a534-2819-4ff4-b0bb-c8e6e57a5334" },
+  { n = 5, title = "Happy Love Song", mbid = "c059dec8-d7b6-45a7-8303-9652371d9971" },
+  { n = 6, title = "Full Moon, Hot Sun", mbid = "882313c8-ce0c-46ee-abe3-fc4ea6cb4024" },
+  { n = 7, title = "I Got Love on My Mind", mbid = "1b087602-d378-4993-89db-2112867f1485" },
+  { n = 8, title = "This Is the Day", mbid = "860c34f2-8999-483a-844c-de004839d4c5" },
+  { n = 9, title = "Lazy Music", mbid = "8a7996e7-e580-44be-910a-70570d9691ab" },
+  { n = 10, title = "Peaches", mbid = "4063bfef-8513-47e1-a369-7030a1e571b3" },
+]
+
+[[release]]
+mbid = "3d133c4f-1cc2-3f75-9e49-228bb24e03fd"
+title = "Bluejeans & Moonbeams"
+type = "album"
+date = "1974-11"
+tracks = [
+  { n = 1, title = "Party of Special Things to Do", mbid = "112cbc48-61f7-49bc-8f04-4eca38a3c46d" },
+  { n = 2, title = "Same Old Blues", mbid = "13dff050-3a79-47bd-ac73-39118e5bc863" },
+  { n = 3, title = "Observatory Crest", mbid = "21d3f625-1f98-4e60-af40-5386ad0c02db" },
+  { n = 4, title = "Pompadour Swamp", mbid = "98a30fde-3cb2-4d8a-9729-3d99bd64f658" },
+  { n = 5, title = "Captain’s Holiday", mbid = "35586342-c3e3-40de-90d4-f4b563bf6a1d" },
+  { n = 6, title = "Rock ’n Roll’s Evil Doll", mbid = "e8bfb8c1-470f-4d10-bfbc-4c173ce0a87e" },
+  { n = 7, title = "Further Than We’ve Gone", mbid = "ecc7ee0f-43f8-49ee-bbff-6898b1e4aa50" },
+  { n = 8, title = "Twist Ah Luck", mbid = "40db01c6-7b57-4b25-847a-c1b2763315ef" },
+  { n = 9, title = "Bluejeans and Moonbeams", mbid = "ede17316-1bcc-4b90-97da-b1425600be35" },
+]
+
+[[release]]
+mbid = "5887c600-15a7-3c40-9b8b-49aac410be6d"
+title = "Shiny Beast (Bat Chain Puller)"
+type = "album"
+date = "1978"
+tracks = [
+  { n = 1, title = "The Floppy Boot Stomp", mbid = "3472acdc-db4c-44e3-bce3-545c17c3590e" },
+  { n = 2, title = "Tropical Hot Dog Night", mbid = "61b0612b-8d34-43da-a456-dfe8af93cda6" },
+  { n = 3, title = "Ice Rose", mbid = "137edcb7-9991-4a36-846d-b8eb8033b16a" },
+  { n = 4, title = "Harry Irene", mbid = "362d7167-c8e3-4576-af07-68585276fef9" },
+  { n = 5, title = "You Know You’re a Man", mbid = "25497fd2-dd72-464c-97a9-25f581c5526d" },
+  { n = 6, title = "Bat Chain Puller", mbid = "1209f0d4-ba7b-46c6-8fb7-df4f6b92c5f2" },
+  { n = 7, title = "When I See Mommy I Feel Like a Mummy", mbid = "e8171cf4-c8a0-42c0-9836-16712ce7305d" },
+  { n = 8, title = "Owed t’Alex", mbid = "ba1b50ec-9fd9-4941-a1a1-19ccf8c93345" },
+  { n = 9, title = "Candle Mambo", mbid = "d969bfb5-759c-4006-8f4d-58bec696af6a" },
+  { n = 10, title = "Love Lies", mbid = "1e29e594-38c8-4067-82d4-1cb06b25dea7" },
+  { n = 11, title = "Suction Prints", mbid = "78139bca-ed46-4a04-a4b1-4ad4e2f490de" },
+  { n = 12, title = "Apes‐Ma", mbid = "d0cda3cb-0ddc-455b-9ddf-7ab6e6d1b919" },
+]
+
+[[release]]
+mbid = "d7e00c52-d84e-3390-acb4-90ed8d94b8d8"
+title = "Doc at the Radar Station"
+type = "album"
+date = "1980-09"
+spotify = "6JyNWU5OrHs00ayVrY896l"
+tracks = [
+  { n = 1, title = "Hot Head", mbid = "600466c1-03cf-48b3-978c-0cfa0f9d2ee1" },
+  { n = 2, title = "Ashtray Heart", mbid = "460a7a42-524a-463a-9f68-99a21f61c066" },
+  { n = 3, title = "A Carrot Is as Close as a Rabbit Gets to a Diamond", mbid = "919bc335-368a-464f-b88d-f736a0bb61aa" },
+  { n = 4, title = "Run Paint Run Run", mbid = "45085800-afaf-4c5f-9783-0c84401739da" },
+  { n = 5, title = "Sue Egypt", mbid = "bbf78bbb-6c80-4b67-b127-c56195302a11" },
+  { n = 6, title = "Brickbats", mbid = "b33063cf-b317-48bc-b189-affbd73f491d" },
+  { n = 7, title = "Dirty Blue Gene", mbid = "e2c5f61a-032e-48a0-b879-2a27edeee922" },
+  { n = 8, title = "Best Batch Yet", mbid = "b932cb11-68e7-4870-9a7d-f65a609f573a" },
+  { n = 9, title = "Telephone", mbid = "9c3526a7-c1ea-4404-aedd-cbe4eca77c48" },
+  { n = 10, title = "Flavor Bud Living", mbid = "ef1850da-d97e-4251-8c73-3df4bbb15dba" },
+  { n = 11, title = "Sheriff of Hong Kong", mbid = "cc315219-1f4b-4dcb-993d-8f418b37d2fa" },
+  { n = 12, title = "Making Love to a Vampire With a Monkey on My Knee", mbid = "34d6e078-22cc-4eb0-a0ed-6fb038b5b9ba" },
+]
+
+[[release]]
+mbid = "c3e1e3ef-c03a-3ef6-b67c-568481e02d48"
+title = "Ice Cream for Crow"
+type = "album"
+date = "1982"
+spotify = "75OoRL3rxnRDwGlRmEHgx7"
+tracks = [
+  { n = 1, title = "Ice Cream for Crow", mbid = "17468f76-fc16-4eb0-8c2f-2582e7c0e79d" },
+  { n = 2, title = "The Host, the Ghost, the Most Holy‐O", mbid = "d02ffb93-20d3-4bfd-9e3d-7567481d52e3" },
+  { n = 3, title = "Semi‐Multicoloured Caucasian", mbid = "0febae59-ef8d-4979-9ed5-e44c45fee1ec" },
+  { n = 4, title = "Hey Garland, I Dig Your Tweed Coat", mbid = "bb2390d8-7f1b-497f-afec-226c77a46cc7" },
+  { n = 5, title = "Evening Bell", mbid = "2874eb5c-fb0b-46ce-9415-39322d57f042" },
+  { n = 6, title = "Cardboard Cutout Sundown", mbid = "85951a8b-68e5-4d8a-be00-d1409281e336" },
+  { n = 7, title = "The Past Sure Is Tense", mbid = "148c6ab9-c62f-493b-8144-ea42b2799308" },
+  { n = 8, title = "Ink Mathematics", mbid = "ceb4e8fc-c163-4537-aa02-82fabc4639a2" },
+  { n = 9, title = "The Witch Doctor Life", mbid = "87af81cd-70b0-4fa1-8a0d-da23a1bc0edd" },
+  { n = 10, title = "“81” Poop Hatch", mbid = "01431290-c17d-4203-8aad-51c99f99134c" },
+  { n = 11, title = "The Thousandth and Tenth Day of the Human Totem Pole", mbid = "05441d71-3f14-48fd-92a6-9162ac5f8236" },
+  { n = 12, title = "Skeleton Makes Good", mbid = "2da6f8ff-34b0-4201-9a0a-66b56b3f199e" },
+]
+
+[[release]]
+mbid = "903e14b2-d0ca-3b84-85fc-ab886cf79686"
+title = "The Legendary A&M Sessions"
+type = "ep"
+date = "1984"
+tracks = [
+  { n = 1, title = "Diddy Wah Diddy", mbid = "317bee45-837b-4f3b-9977-a8ba136060df" },
+  { n = 2, title = "Who Do You Think You're Fooling?", mbid = "102d4089-d208-418f-a644-7d2cfdff3f63" },
+  { n = 3, title = "Moonchild", mbid = "5c594e12-b71c-443a-b278-21bc34c1f600" },
+  { n = 4, title = "Frying Pan", mbid = "775a5b73-3866-429a-87d3-77f16b81e704" },
+  { n = 5, title = "Here I Am I Always Am", mbid = "b501f698-562c-41db-b77e-4021c40868ae" },
+]
+
+[[release]]
+mbid = "6431c475-5f2d-406f-b5ec-d6eb6f794258"
+title = "Pearls Before Swine Ice Cream for Crows"
+type = "ep"
+date = "1996"
+tracks = [
+  { n = 1, title = "Fallin' Ditch", mbid = "52a74450-a082-444f-826e-434597f3c62b" },
+  { n = 2, title = "The Tired Plain", mbid = "225fc046-d36b-4cb6-819c-08c62ca2bd41" },
+  { n = 3, title = "Skeleton Makes Good", mbid = "d3622060-53e6-4800-aa1e-efdc9a736b33" },
+  { n = 4, title = "Safe Sex Drill", mbid = "e7984b57-f94e-4b87-8821-985f9c3b3ad1" },
+  { n = 5, title = "Tulip", mbid = "57340095-af60-4f81-9781-f26435985b14" },
+  { n = 6, title = "Gil", mbid = "a8808c59-4393-42d9-9694-3478496b8620" },
+]
+
+[[release]]
+mbid = "a2a027e3-d2e8-4d3a-ba2a-0a2eeba2c9c1"
+title = "Don Van Vliet Poetry Reading"
+type = "ep"
+date = "1996-09-25"
+spotify = "2pWIG8FgZe6YBV408Rt4e1"
+tracks = [
+  { n = 1, title = "Fallin' Ditch", mbid = "c0d47d54-bb2b-4d92-b66d-136eb9af7477" },
+  { n = 2, title = "The Tired Plain", mbid = "988a5b34-bd6d-4c91-bb81-d044728f2922" },
+  { n = 3, title = "Skeleton Makes Good", mbid = "730757f5-d4e4-40c6-8e21-0a196dada4fa" },
+  { n = 4, title = "Safe Sex Drill", mbid = "6ed48782-71fb-48c2-9888-7fb74f0024b2" },
+  { n = 5, title = "Tulip", mbid = "5e26582f-3fce-4ba9-baed-f0a1d8653197" },
+  { n = 6, title = "Gil", mbid = "ce2a24e4-9412-47d0-92b1-9d75c9975fd4" },
+]
+
+[[release]]
+mbid = "6bf1a9e9-ab98-4b13-adf9-59e9f0140d04"
+title = "It Comes To You in a Plain Brown Wrapper"
+type = "album"
+date = "2008"
+tracks = [
+  { disc = 1, n = 1, title = "Gimme Dat Harp Boy", mbid = "def833c8-893b-4b03-ab64-47d615bc2d0d" },
+  { disc = 1, n = 2, title = "Dirty Blue Gene", mbid = "d62f96a7-0fa6-4c62-81af-e5e87816e05d" },
+  { disc = 1, n = 3, title = "Beatle Bones n' Smokin' Stones Pt. 1 & 2", mbid = "12d465fc-e010-462a-85ef-be65f8ee4f39" },
+  { disc = 1, n = 4, title = "Trust Us (take 9)", mbid = "c4230065-8d50-441a-bea0-2bd86c33fba0" },
+  { disc = 1, n = 5, title = "Safe as Milk (take 12)", mbid = "98bb55b6-ded1-47ce-b7af-f63470fabe7c" },
+  { disc = 1, n = 6, title = "Moody Liz (take 8)", mbid = "e3d3de5b-eee7-43c8-b860-6f22026de9d3" },
+  { disc = 1, n = 7, title = "On Tomorrow", mbid = "1d76da38-4062-4a8e-9b66-2ec3b2345cd3" },
+  { disc = 2, n = 1, title = "Big Black Baby Shoes", mbid = "9642aa8b-c8a8-439a-b856-0ea5f48b2ac0" },
+  { disc = 2, n = 2, title = "Flower Pot", mbid = "bf20d83b-e1f9-4651-84a2-f0132c516831" },
+  { disc = 2, n = 3, title = "Korn Ring Finger", mbid = "5110eb9c-ffec-4e82-874b-f9f97321b406" },
+  { disc = 2, n = 4, title = "Safe as Milk (take 5)", mbid = "78c6ca8b-d17a-4663-beec-3152fd13330d" },
+  { disc = 2, n = 5, title = "Trust Us (take 6)", mbid = "66821534-0934-4cb3-864b-da0d06d99307" },
+  { disc = 2, n = 6, title = "Moody Liz (take 16)", mbid = "d794e452-ea3a-4396-9638-7be302a1b379" },
+]
+
+[[release]]
+mbid = "b136a35b-45cc-4690-992b-76f27e247279"
+title = "Bat Chain Puller"
+type = "album"
+date = "2012-02-27"
+tracks = [
+  { n = 1, title = "Bat Chain Puller", mbid = "ebe84980-128c-4193-91cd-a619cf63ac8e" },
+  { n = 2, title = "Seam Crooked Sam", mbid = "ba7fcb36-ae77-40cc-b5d6-d97e73b34f58" },
+  { n = 3, title = "Harry Irene", mbid = "5163cbca-c621-4813-adf5-5370daec7cc4" },
+  { n = 4, title = "81 Poop Hatch", mbid = "a3c4e84c-3bcc-410b-b0a2-a22723002276" },
+  { n = 5, title = "Flavor Bud Living", mbid = "90ff242c-376a-43e9-a8bc-0c144ee3f669" },
+  { n = 6, title = "Brick Bats", mbid = "6d8d723a-9eee-43d9-9573-0f2fe3d25201" },
+  { n = 7, title = "Floppy Boot Stomp", mbid = "2f2495f1-3cb4-4105-b00b-7389d81facdf" },
+  { n = 8, title = "Ah Carrot Is as Close as ah Rabbit Gets to ah Diamond", mbid = "625bf031-d6f7-4538-b98f-1f2a90db3da0" },
+  { n = 9, title = "Owed t'Alex", mbid = "86885e9c-7833-4006-8be8-5bf8e6ac52fb" },
+  { n = 10, title = "Odd Jobs", mbid = "a9e24bc4-362e-41cc-82e2-a8d875d3589d" },
+  { n = 11, title = "Human Totem Pole (The 1000th and 10th Day of the Human Totem Pole)", mbid = "ddad9b1c-4118-448e-b3ba-04646eb411c3" },
+  { n = 12, title = "Apes-Ma", mbid = "bd188288-ec14-40db-9ca9-f91c9d7c2aec" },
+  { n = 13, title = "Bat Chain Puller (alternate mix)", mbid = "94fd18f1-4146-4c20-ac6c-e8050e51f78d" },
+  { n = 14, title = "Candle Mambo", mbid = "abb87889-cebc-45a4-b259-851a5870c81f" },
+  { n = 15, title = "Hobo-Ism", mbid = "a6673d81-79a9-4b97-858e-57c8f6d87baa" },
+]

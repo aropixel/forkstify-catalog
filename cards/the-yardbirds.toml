@@ -1,0 +1,13 @@
+format = 1
+name = "The Yardbirds"
+mbid = "191de76f-a224-445d-b041-54df16d65bf7"
+spotify = "2lxX1ivRYp26soIavdG9bX"
+begin = "1963"
+origin = "London"
+
+tags = ["uk", "60s"]
+
+links = [
+  { to = "eric-clapton", type = "member", note = "member (1963–1965)" },
+  { to = "jeff-beck", type = "member", note = "member (1965–1966)" },
+]

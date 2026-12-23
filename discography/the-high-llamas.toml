@@ -1,0 +1,328 @@
+format = 1
+
+[[release]]
+mbid = "afdaa4ed-5e18-32f8-804c-597db47e2181"
+title = "Santa Barbara"
+type = "album"
+date = "1992"
+tracks = [
+  { n = 1, title = "Put Yourself Down", mbid = "388bbbc5-66f2-4a67-b5f7-49820243f5ef" },
+  { n = 2, title = "Birdies Sing", mbid = "dc5ce2d7-7d45-432a-afdd-48a1ed8c17fd" },
+  { n = 3, title = "Banking on Karma", mbid = "ddf0c7fe-0a16-494a-a99f-ab5c05fa6467" },
+  { n = 4, title = "Black Balloon", mbid = "4716c1b2-8aa6-4190-bb01-56b0356842ec" },
+  { n = 5, title = "Market Traders", mbid = "77d3b791-a384-495c-b611-cb9c1c81cb91" },
+  { n = 6, title = "Travel", mbid = "5428c62e-3f48-4a5c-aca9-1798b5ab6907" },
+  { n = 7, title = "The Taximan's Daughter", mbid = "13579f70-5c11-438c-9a4e-1bd39b6fd702" },
+  { n = 8, title = "Period Music", mbid = "9eeb11a8-9d13-475d-8346-263290e3b71d" },
+  { n = 9, title = "Holland", mbid = "7f073b6f-b96d-40db-8583-e2baaa7f2dca" },
+  { n = 10, title = "Apricots", mbid = "67d0518a-c383-4d23-9635-125f6d42cfc9" },
+]
+
+[[release]]
+mbid = "c3e206a4-0425-3a33-a313-2143c830e62c"
+title = "Gideon Gaye"
+type = "album"
+date = "1994-05-02"
+tracks = [
+  { n = 1, title = "Giddy Strings", mbid = "9a34cb39-a69f-4b7f-a950-1036a0f70cef" },
+  { n = 2, title = "The Dutchman", mbid = "51f886a9-1501-4400-8cea-e37f344dd4f9" },
+  { n = 3, title = "Giddy and Gay", mbid = "73943940-4629-484f-bacf-6876e7ccfaee" },
+  { n = 4, title = "Easy Rod", mbid = "7ad134e7-8848-4265-8c61-eedd39d11f2c" },
+  { n = 5, title = "Checking In, Checking Out", mbid = "990b8a15-e6b3-4c67-99c0-613d44e5070b" },
+  { n = 6, title = "The Goat Strings", mbid = "305e35f7-6326-45bb-9b8f-8933e019f91d" },
+  { n = 7, title = "Up in the Hills", mbid = "8a0c2648-494e-4975-b16c-0bb5273a77fb" },
+  { n = 8, title = "The Goat Looks On", mbid = "837c0959-8944-4606-9458-25f79e7e898a" },
+  { n = 9, title = "Taog Skool No", mbid = "d9e631bb-8319-41b9-8a84-f4c9e7d40b20" },
+  { n = 10, title = "Little Collie", mbid = "fe66d1d4-9c14-4dea-b8d0-63e368c6dcd1" },
+  { n = 11, title = "Track Goes By", mbid = "227b4fe8-0352-4fe1-97f5-7c92c3ba16cb" },
+  { n = 12, title = "Let's Have Another Look", mbid = "06a5bb24-380f-40f3-894f-8e4f00df5f9f" },
+  { n = 13, title = "The Goat (instrumental)", mbid = "4be4bea1-a688-41bb-b031-cbc511215bb1" },
+]
+
+[[release]]
+mbid = "a8b0cff8-f81d-35ab-86e0-2543a7902fe9"
+title = "Checking In, Checking Out"
+type = "single"
+date = "1995"
+tracks = [
+  { n = 1, title = "Checking In, Checking Out", mbid = "685f2cd7-5353-4f07-a8b7-8e005191e0fc" },
+  { n = 2, title = "Apricots", mbid = "51f84b82-98de-4c34-9175-e505e44cc895" },
+  { n = 3, title = "Cropduster", mbid = "7fbe4ef2-7287-46eb-922f-4e49a5d2578f" },
+]
+
+[[release]]
+mbid = "22230caa-ec34-3b14-967d-c09e19b81d89"
+title = "Hawaii"
+type = "album"
+date = "1996-03-25"
+tracks = [
+  { n = 1, title = "Cuckoo Casino", mbid = "50061582-923b-438e-aaf9-0c62519d26c7" },
+  { n = 2, title = "Sparkle Up", mbid = "47ac9062-1e94-4d33-ba9d-0114d4a1dc81" },
+  { n = 3, title = "Literature Is Fluff", mbid = "00175379-0853-4918-b5e1-fd1f95a1ef39" },
+  { n = 4, title = "Nomads", mbid = "b4e9e75c-deba-4556-a3ba-2deaf78dd1da" },
+  { n = 5, title = "Snapshot Pioneer", mbid = "4ff91cc3-0974-408c-aa3c-5d40a0d9e528" },
+  { n = 6, title = "Ill-fitting Suits", mbid = "357503f5-c28e-4604-adce-8384c1dceca6" },
+  { n = 7, title = "Recent Orienteering", mbid = "ed246c95-2a79-4096-8d3c-cc96b1af3608" },
+  { n = 8, title = "The Hot Revivalist", mbid = "a209aac0-d310-4cfa-b6d5-b62fe5d9cae8" },
+  { n = 9, title = "Phoney Racehorse", mbid = "78d82da1-2e31-4b3a-bf56-a45074bd69dc" },
+  { n = 10, title = "Dressing Up the Old Dakota", mbid = "11877dad-7c4f-4c60-8bb1-99ff1b31abd8" },
+  { n = 11, title = "D.C. 8", mbid = "1e2c1c79-c603-4279-b1aa-0b5427847677" },
+  { n = 12, title = "Doo-Wop Property", mbid = "399c84f4-e878-4014-a277-6619e46093c5" },
+  { n = 13, title = "Theatreland", mbid = "1f1a109a-0ae3-4279-a3ee-23038cf249ad" },
+  { n = 14, title = "A Friendly Pioneer", mbid = "b1f37a61-4276-4695-af1a-e6c97046b258" },
+  { n = 15, title = "Cuckoo's Out", mbid = "fb242fc2-1823-4357-89e6-ca9c79a28a7d" },
+  { n = 16, title = "Peppy", mbid = "c124ca81-117e-43a6-9c09-468e9a9d2f46" },
+  { n = 17, title = "There's Nobody Home", mbid = "e4de8e86-994e-413f-86fd-30a3983c9bcb" },
+  { n = 18, title = "The Hokey Curator", mbid = "097d446b-3fda-4fd7-b0c3-ba9cba86c3f7" },
+  { n = 19, title = "Campers in Control", mbid = "b6356cc4-78b4-4aaf-8b7e-6bb432f393bf" },
+  { n = 20, title = "Double Drift", mbid = "943aebda-69e2-447f-930f-15fdd06d60d6" },
+  { n = 21, title = "Island People", mbid = "f787b5c6-b9bd-4749-b62b-8b1f0817b0d4" },
+  { n = 22, title = "Incidentally N.E.O.", mbid = "0b692381-320c-466e-b0c4-c868e69b41e3" },
+  { n = 23, title = "Tides", mbid = "7a6bc64f-3d71-4aa9-9ac3-ae30b55d3fe1" },
+  { n = 24, title = "Nomad Strings", mbid = "299d929e-31d6-4207-9037-91d3974adc4d" },
+  { n = 25, title = "Pilgrims", mbid = "053554fd-7427-426a-9986-db84c9f93ce4" },
+  { n = 26, title = "Rustic Vespa", mbid = "7a69029d-a7f1-43e5-951c-14e4bbd12d66" },
+  { n = 27, title = "Folly Time", mbid = "51d35e6b-e58f-4011-9afd-f8a070808dbe" },
+  { n = 28, title = "Hawaiian Smile", mbid = "c2104f23-735e-4cd3-991e-fc2be0821912" },
+  { n = 29, title = "Instrumental Suits", mbid = "be79c21e-f5ea-482a-8940-53a0fa45d268" },
+]
+
+[[release]]
+mbid = "174ffbc0-a7c3-4368-871d-08f4733126db"
+title = "Nomads"
+type = "single"
+date = "1996-05-27"
+tracks = [
+  { n = 1, title = "Nomads", mbid = "861a2998-c3b8-471f-a0ec-9297a49b64a3" },
+  { n = 2, title = "Mini-Management", mbid = "8e59278d-4870-4dee-94da-265010a8e719" },
+  { n = 3, title = "Literature Is Fluff (instrumental)", mbid = "c39678f0-56d3-45d9-8ca8-cf506a6d400f" },
+  { n = 4, title = "3 Frame Offset", mbid = "5b01cd08-224b-4e3a-bcea-7fbed85d0451" },
+]
+
+[[release]]
+mbid = "64c29a82-25b5-410b-8184-5d1fa7dfa1a0"
+title = "Homespin Rerun"
+type = "single"
+date = "1998"
+tracks = [
+  { n = 1, title = "Homespin Rerun (The Space Raid remix-edit)", mbid = "0253aaf3-f10e-4bc7-bf03-20276eba5a8f" },
+  { n = 2, title = "Homespin Rerun (Cornelius remix)", mbid = "8f6cd2e8-9d2f-4844-a1c9-93cfb831ce18" },
+  { n = 3, title = "Homespin Rerun (The Space Raid remix-vocal)", mbid = "50035812-8c21-4e09-8811-b99da0536537" },
+]
+
+[[release]]
+mbid = "7583a604-0e1a-4f46-a952-86c4d59d6df1"
+title = "The Sun Beats Down"
+type = "single"
+date = "1998"
+tracks = [
+  { n = 1, title = "The Sun Beats Down", mbid = "3b948dd2-65d1-43a8-b294-04fa3a23f659" },
+  { n = 2, title = "Stop Trainer", mbid = "20950020-b4aa-4028-ac62-454eb0990269" },
+  { n = 3, title = "Showstop (Op Art Informal)", mbid = "a86d4513-3d7a-4d71-a460-e6cb89809001" },
+]
+
+[[release]]
+mbid = "4376405f-1b49-3c5a-987f-d32bca46c828"
+title = "Tour Single"
+type = "single"
+date = "1998"
+tracks = [
+  { n = 1, title = "Blinger Suc (Divided by Zoom Quartet)", mbid = "1d31af79-4803-481a-a2c2-2bf4d037839e" },
+  { n = 2, title = "Sparkle Up Sparkle Down (Vpro radio session)", mbid = "44fe1c24-3328-484f-b342-58c1fe418871" },
+]
+
+[[release]]
+mbid = "0aceb2e4-48a8-3e46-825f-be857a2f4537"
+title = "Cold and Bouncy"
+type = "album"
+date = "1998-01-26"
+tracks = [
+  { n = 1, title = "Twisto Teck", mbid = "74596368-ab93-4ae8-bc6d-10ee03122968" },
+  { n = 2, title = "The Sun Beats Down", mbid = "02c6f358-01ad-4ea9-9cbb-3625f6f86992" },
+  { n = 3, title = "HiBall Nova Scotia", mbid = "fd238d4e-db6d-4814-84c8-4a6c186773ab" },
+  { n = 4, title = "Tilting Windmills", mbid = "923ff9bf-3729-4926-a414-81ef92ca9274" },
+  { n = 5, title = "Glide Time", mbid = "aa6e2161-f584-458d-84cb-0fc6e6c31def" },
+  { n = 6, title = "Bouncy Glimmer", mbid = "3afa06a9-dd5f-4848-85da-1f8cc4d483e8" },
+  { n = 7, title = "Three Point Scrabble", mbid = "895bdd67-8ca8-4f63-a5f7-d7f9b4a9ae33" },
+  { n = 8, title = "Homespin Rerun", mbid = "0fea2ed8-3264-4a01-928e-1bdcc8f59b90" },
+  { n = 9, title = "Painters Paint", mbid = "cc48e343-52d9-4bf7-a5f9-ccf7d8571505" },
+  { n = 10, title = "Evergreen Vampo", mbid = "03464956-48d5-43d2-9622-398a2d8279dc" },
+  { n = 11, title = "Showstop Hip Hop", mbid = "9eb0118a-2a52-46e1-8f8e-264809743be4" },
+  { n = 12, title = "Over the River", mbid = "f9cc4514-3979-4bbc-a363-53cb2d7ff178" },
+  { n = 13, title = "End on Tick Tock", mbid = "b47eb482-05ef-4361-b1b2-96727de77085" },
+  { n = 14, title = "Didball", mbid = "e3bb2be6-8a7e-454c-984a-9ed6ccf36b99" },
+  { n = 15, title = "Jazzed Carpenter", mbid = "fe52f6a2-4497-44d7-bd90-1cecbbbc69d3" },
+  { n = 16, title = "Lobby Bears", mbid = "24a339aa-58e9-4a0b-8c16-ba79b546e474" },
+]
+
+[[release]]
+mbid = "eb8fa7ab-ad8a-4281-8cad-72300883af28"
+title = "Lollo Rosso"
+type = "album"
+date = "1998-09-28"
+tracks = [
+  { n = 1, title = "Showstop Hic Hup (remix by Mouse on Mars)", mbid = "992287ee-57a0-4a9c-a921-53ccb72a3ee5" },
+  { n = 2, title = "Homespin Rerun (remix by Cornelius)", mbid = "eabb2463-69e0-4d04-abf8-9bf26ed9d6b7" },
+  { n = 3, title = "Homerun Übershow (remix by Schneider TM)", mbid = "3be74bbe-c9c4-4054-8951-1b3ff18ff61e" },
+  { n = 4, title = "The Space Raid Remix (remix by Kid Loco)", mbid = "27b85b06-e8ac-4d63-91cd-b24a03d3ede9" },
+  { n = 5, title = "Reflections in a Plastic Glass (3 Point remix) (remix by Stock Hausen & Walkman)", mbid = "ecf56e52-d771-493f-9a96-4c300d23169d" },
+  { n = 6, title = "Mini-Management (remix by Jim O'Rourke)", mbid = "51e08a11-2e17-446b-a645-08b7aa2e9c39" },
+  { n = 7, title = "Milting Tindmills", mbid = "b80547f6-1516-4d14-be7c-7d286c2691f3" },
+]
+
+[[release]]
+mbid = "bad4f333-4989-37f0-9185-5ec7c855dba3"
+title = "Snowbug"
+type = "album"
+date = "1999-10-06"
+tracks = [
+  { n = 1, title = "Bach Ze", mbid = "faa9c33a-2c13-4d50-8823-fdd04e3e0c90" },
+  { n = 2, title = "Harpers Romo", mbid = "5bb924e4-fb6d-4e69-9025-12789397535a" },
+  { n = 3, title = "Hoops Hooley", mbid = "19b9334d-fe11-440f-b5a3-19bf1ac7d0b1" },
+  { n = 4, title = "Cookie Bay", mbid = "e77b5dfd-fa22-42c0-8bb5-08c56fcf6b9c" },
+  { n = 5, title = "Triads", mbid = "2406a79c-af5e-4e7b-aca3-d248a8d8944b" },
+  { n = 6, title = "The American Scene", mbid = "d04026ab-355d-47f3-8dc1-58f7471eaf39" },
+  { n = 7, title = "Go to Montecito", mbid = "d713738e-80cd-4b6b-bf87-07cb374c1d62" },
+  { n = 8, title = "Janet Jangle", mbid = "392ae981-80f0-4686-bc3a-9787112dd639" },
+  { n = 9, title = "Amin", mbid = "be49fc59-8193-41fc-974c-ce9b0b1c4921" },
+  { n = 10, title = "Daltons Star", mbid = "017a6e4e-5700-4439-867f-058b416df5e5" },
+  { n = 11, title = "Cotton to the Bell", mbid = "d9ab2ba4-07d1-4543-ae99-c4a5b74d6103" },
+  { n = 12, title = "Green Coaster", mbid = "4d4792a1-b23c-49ce-a0d9-0741035fbcb3" },
+  { n = 13, title = "Cut the Dummy Loose", mbid = "7c635963-cc4c-4086-982c-0dd28736635e" },
+  { n = 14, title = "Beachy Bunch", mbid = "a38580ef-7f86-4882-b34d-aac0b428d3a9" },
+  { n = 15, title = "Shuggie Todd", mbid = "6294f8c3-5d21-454d-9546-fcf188211c43" },
+]
+
+[[release]]
+mbid = "f8712631-d721-3afd-8cd0-cc4823bb1200"
+title = "Buzzle Bee"
+type = "album"
+date = "2000-10-16"
+tracks = [
+  { n = 1, title = "The Passing Bell", mbid = "c19c3924-c24e-46d9-bdff-a6491f3ab1ba" },
+  { n = 2, title = "Pat Mingus", mbid = "71a680cc-5a1c-44af-ab4d-9cca5336c229" },
+  { n = 3, title = "Get Into the Galley Shop", mbid = "65d823df-1ac7-48a0-9793-c96faa221337" },
+  { n = 4, title = "Switch Pavillion", mbid = "64036779-b654-4001-be1e-cf87c4470471" },
+  { n = 5, title = "Tambourine Day", mbid = "9afdc25f-e5cc-494f-b330-96958f1ebdd2" },
+  { n = 6, title = "Sleeping Spray", mbid = "a3f87fd9-6239-41b8-9a1e-1142c2b93eab" },
+  { n = 7, title = "New Broadway", mbid = "9fc91c35-8937-4177-a7a2-d41daf87f7ff" },
+  { n = 8, title = "Bobby's Court", mbid = "973df8f5-a5e6-4715-9f60-146560542891" },
+  { n = 9, title = "2 Part Byke", mbid = "aba5e410-223d-42bb-8507-4d30a4cc455b" },
+]
+
+[[release]]
+mbid = "f25b5546-0608-313b-b0a9-57da945eb204"
+title = "Beet, Maize & Corn"
+type = "album"
+date = "2003-10-06"
+tracks = [
+  { n = 1, title = "Barny Mix", mbid = "d1779f07-1e6d-4eb3-a208-5871079d069d" },
+  { n = 2, title = "Calloway", mbid = "68c8aa69-071b-4f8e-a163-b89b7cee3f46" },
+  { n = 3, title = "The Click and the Fizz", mbid = "9ad60781-6e10-4e42-b22a-8447b88b6a8b" },
+  { n = 4, title = "Porter Dimi", mbid = "ab47cc7c-36e2-47c6-991f-b35c31512e4a" },
+  { n = 5, title = "Leaf and Lime", mbid = "42946671-3d28-4c4b-880b-accf45780e39" },
+  { n = 6, title = "Alexandra Line", mbid = "b8df156f-9a66-4c53-8dbb-adf4a9920772" },
+  { n = 7, title = "High on the Chalk", mbid = "0150a8b9-b930-4724-bb55-04d16f7b94ab" },
+  { n = 8, title = "Rotary Hop", mbid = "8669ed86-effc-4523-8a92-0f6ac26a8be2" },
+  { n = 9, title = "Ribbons and Hi Hats", mbid = "1d3451bf-c3a6-49c1-a485-8169f36f18a4" },
+  { n = 10, title = "The Holly Hills", mbid = "fc0cdc43-84bd-4185-9e84-7cfacea27a9a" },
+  { n = 11, title = "Monnie", mbid = "35902281-a18a-460c-b036-9680ba576f78" },
+  { n = 12, title = "The Walworth River", mbid = "c4a59eb1-7b15-4177-bd64-227833aa853b" },
+  { n = 13, title = "Farringdon Turn", mbid = "0f5e076a-b11b-4e0e-8707-01175234c4ee" },
+]
+
+[[release]]
+mbid = "d599ff17-bb75-3aed-a956-8e5177e790ec"
+title = "Can Cladders"
+type = "album"
+date = "2007-02-19"
+tracks = [
+  { n = 1, title = "The Old Spring Town", mbid = "1838cb27-23e0-4907-adba-2e6dd0a2dd5a" },
+  { n = 2, title = "Winter's Day", mbid = "4b275c89-1b6c-4b5b-bd32-320344512a16" },
+  { n = 3, title = "Sailing Bells", mbid = "a38c662c-b3d7-4031-925b-7b9430f68b2c" },
+  { n = 4, title = "Boing Backwards", mbid = "1800df7a-ae1c-4ab5-a231-53ab517f74a9" },
+  { n = 5, title = "Honeytrap", mbid = "132a17cc-e9db-4ddf-ab4a-2f735be158e7" },
+  { n = 6, title = "Bacaroo", mbid = "f0f10f63-376e-4be7-9206-41231a73aab2" },
+  { n = 7, title = "Can Cladders", mbid = "fa3f8a54-7ce9-44e0-8916-68f746c96a52" },
+  { n = 8, title = "Something About Paper", mbid = "8425c3cf-cbab-4b62-8832-77e34005550c" },
+  { n = 9, title = "Clarion Union Hall", mbid = "fb56f4f1-5673-46a3-a21f-74fa82e41f58" },
+  { n = 10, title = "Cove Cutter (Hills and Fields)", mbid = "8861485f-0b6e-402c-9f94-0612c074c612" },
+  { n = 11, title = "Dorothy Ashby", mbid = "b8f93889-f480-4975-bc42-ed6270bc3b84" },
+  { n = 12, title = "Rollin'", mbid = "522814db-d54b-4cf5-920f-1df7540c03bb" },
+  { n = 13, title = "Summer Seen", mbid = "338cd33e-a301-498b-b6b8-61ed317b8203" },
+]
+
+[[release]]
+mbid = "8211e10e-99b5-405a-a086-9b119a91dd39"
+title = "Talahomi Way"
+type = "album"
+date = "2011-04-19"
+tracks = [
+  { n = 1, title = "Berry Adams", mbid = "6be83748-8e96-42db-ae14-8ebf37dbda27" },
+  { n = 2, title = "Wander, Jack Wander", mbid = "0dd6b88b-e7a2-4fa3-b0e1-8bcaf8f0a47a" },
+  { n = 3, title = "Take My Hand", mbid = "b2df9fa5-d650-4f68-84ba-7b9e59b1e9ff" },
+  { n = 4, title = "Woven and Rolled", mbid = "616c9cfb-6658-45f2-b203-0debafef5cce" },
+  { n = 5, title = "The Ring of Gold", mbid = "3a07fb5a-9c3c-4117-893a-d42b58d666a6" },
+  { n = 6, title = "Talahomi Way (Angel 9)", mbid = "a17d95ce-46ab-4ce9-995e-bed4586020fd" },
+  { n = 7, title = "Fly Baby, Fly", mbid = "69a88957-8fcb-4dd1-b4d0-e0fcbf823429" },
+  { n = 8, title = "Angel Connector", mbid = "b0eae122-7c3f-4197-8d18-dbec7e51b7f4" },
+  { n = 9, title = "To the Abbey", mbid = "632377c2-0739-4f3c-a300-553ec816f32d" },
+  { n = 10, title = "A Rock in May", mbid = "e10dc9fa-cb89-4a8c-90b7-b1332e57ea55" },
+  { n = 11, title = "Crazy Connector", mbid = "f8d9aa4f-403f-451d-804f-659ff4e4858b" },
+  { n = 12, title = "Calling Up, Ringing Down", mbid = "d048e420-2fd7-4d74-a6fc-2b3f263c40ca" },
+]
+
+[[release]]
+mbid = "72065674-0d94-4a5d-8eb0-0c9cd26fcb49"
+title = "Here Come the Rattling Trees: Music From the Original Stage Production"
+type = "album"
+date = "2016-01-22"
+tracks = [
+  { n = 1, title = "Prelude—A Day in the Square", mbid = "fd22ab0d-5e3a-49f9-b733-7f9c769ae1d8" },
+  { n = 2, title = "Amy Recalls—Barham Trees", mbid = "a41c25a5-4bda-40ae-bc70-8d6340c52a02" },
+  { n = 3, title = "Here Come the Rattling Trees", mbid = "abbf7b3d-0077-427a-b2f3-71547179afab" },
+  { n = 4, title = "Runner Recalls—Outback Runner", mbid = "786901f4-9f31-415e-b5a0-b4332447b82a" },
+  { n = 5, title = "Bramble Underscore", mbid = "5d90ae53-8016-43f4-9aa5-f16999afeeee" },
+  { n = 6, title = "Bramble Black", mbid = "9f25d6bf-f049-485e-9dbb-5a0a8295c94b" },
+  { n = 7, title = "Mona Underscore—Slow Down Mona", mbid = "41d7fb80-95f7-404e-8b45-94dce436f895" },
+  { n = 8, title = "Mona’s Song", mbid = "ff58ce1e-6bd8-4f90-b2d7-d199f308c145" },
+  { n = 9, title = "Decorator Recalls—Step Tempo Has Arrived", mbid = "d5f2c392-809b-488f-9122-cf3f56a511d0" },
+  { n = 10, title = "McKain Underscore", mbid = "d743bd3d-2e15-44a0-9a18-46b1b162cca3" },
+  { n = 11, title = "McKain James", mbid = "bf9e4259-7974-442e-a79a-889ef5efce43" },
+  { n = 12, title = "Plumber Recalls—Call Me to the Common", mbid = "5c24d28a-ce56-470a-ada9-e3943e661149" },
+  { n = 13, title = "Livorno Underscore", mbid = "c8912a07-2489-490d-93dd-77b3e36e699a" },
+  { n = 14, title = "Livorno", mbid = "0e7799d9-65be-46cf-9e6c-406ce6a9c1dc" },
+  { n = 15, title = "Jackie Underscore—The Bells Ring Straight", mbid = "1f1cbb49-da8e-4e9d-b4e8-ebfe93dbe863" },
+  { n = 16, title = "Jackie", mbid = "349ba109-a1cd-4fe2-aa15-21e56ba70773" },
+]
+
+[[release]]
+mbid = "bceb7436-a901-4300-8ca5-03d1223090b4"
+title = "Hey Panda"
+type = "single"
+date = "2023-11-28"
+spotify = "6FlMJmOQLBOdkFeXh8W6wi"
+tracks = [
+  { n = 1, title = "Hey Panda", mbid = "f0309617-e59b-477e-9154-5be49bde36eb" },
+]
+
+[[release]]
+mbid = "164c1713-6deb-4f6b-b321-872b895c6f54"
+title = "Hey Panda"
+type = "album"
+date = "2024-03-29"
+spotify = "0pWTTUWLDyBq8OeurNMaWh"
+tracks = [
+  { n = 1, title = "Hey Panda", mbid = "f0309617-e59b-477e-9154-5be49bde36eb" },
+  { n = 2, title = "Fall off the Mountain", mbid = "8f5bfd50-389c-4f32-99f7-afd131b7494c" },
+  { n = 3, title = "Bade Amey", mbid = "8a4adbab-ef21-49c9-a2bb-f52388f75b29" },
+  { n = 4, title = "Sisters Friends", mbid = "0db0bb2c-0c98-41e7-a2c0-1c1115c09463" },
+  { n = 5, title = "How the Best Was Won", mbid = "1244d007-818d-4dcf-ae0c-edeef448718c" },
+  { n = 6, title = "The Grade", mbid = "eeb8c4bb-09c9-4093-96a8-fc6b2a69dd1e" },
+  { n = 7, title = "Yoga Goat", mbid = "953ad3a3-b96d-412b-ac68-54883cf4a831" },
+  { n = 8, title = "Stone Cold Slow", mbid = "f6af9981-09ab-46cd-8a56-91df45442ef0" },
+  { n = 9, title = "Toriafan", mbid = "dee24f41-8cc0-4afb-8ec1-42cad2a3f46a" },
+  { n = 10, title = "Hungriest Man", mbid = "2c664723-7861-469d-bdef-2fb11538b800" },
+  { n = 11, title = "The Water Moves", mbid = "0dce6a5a-c12f-4401-98c9-72152cd05513" },
+  { n = 12, title = "La Masse", mbid = "550ebf52-75d5-464b-ace4-97c3e3e07baf" },
+]

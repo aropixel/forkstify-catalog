@@ -1,0 +1,360 @@
+format = 1
+
+[[release]]
+mbid = "a4c4132e-3736-33af-951a-6c7f19a63b9f"
+title = "Yeah Yeah Yeahs"
+type = "ep"
+date = "2002-04-22"
+spotify = "17rd4SKYEpyWUndWXOuWb9"
+tracks = [
+  { n = 1, title = "Bang", mbid = "9fdf945c-9888-401a-9321-eabde98093a9" },
+  { n = 2, title = "Mystery Girl", mbid = "65896484-b079-426c-a99f-e62b50582c7a" },
+  { n = 3, title = "Art Star", mbid = "2154ff55-0661-4e29-9e1e-7598300fcbd4" },
+  { n = 4, title = "Miles Away", mbid = "ab338ef4-d0ec-4602-bfa0-28f7f9036af8" },
+  { n = 5, title = "Our Time", mbid = "e47b1d82-3c61-4df5-aaf5-78404ad72bd6" },
+]
+
+[[release]]
+mbid = "7ad0242c-28cd-39e3-a741-fac4915060f9"
+title = "Machine"
+type = "ep"
+date = "2002-11-05"
+tracks = [
+  { n = 1, title = "Machine", mbid = "271dfd6e-4cf4-4138-adb4-ec747dd22f46" },
+  { n = 2, title = "Graveyard", mbid = "73d4cb6a-2faf-47a5-bbee-f1af5c59f6ca" },
+  { n = 3, title = "Pin (remix)", mbid = "92c43456-4699-4d80-b81a-cc42195fd011" },
+]
+
+[[release]]
+mbid = "38570188-69ea-3b31-89ca-a9f9da16024c"
+title = "Date With the Night"
+type = "single"
+date = "2003-04-14"
+tracks = [
+  { n = 1, title = "Date With the Night", mbid = "de0e0dec-1c84-471b-97ee-1fa1f652e671" },
+  { n = 2, title = "Yeah! New York", mbid = "aaf977de-bd18-43f3-a7e7-41de2434ebe4" },
+  { n = 3, title = "Bang (Little Stranger remix)", mbid = "e313bc91-dd91-4801-b161-f7a36cf93205" },
+]
+
+[[release]]
+mbid = "e8e2d824-dd32-3b24-9c7c-24619fbe86a9"
+title = "Fever to Tell"
+type = "album"
+date = "2003-04-28"
+spotify = "0EabZMx74C2wyXhvMMO1eI"
+tracks = [
+  { n = 1, title = "Rich", mbid = "5797d522-ac2d-4321-9029-d472ab8093e6" },
+  { n = 2, title = "Date With the Night", mbid = "de0e0dec-1c84-471b-97ee-1fa1f652e671" },
+  { n = 3, title = "Man", mbid = "1fce51d7-8ba1-4227-9a77-6ca7b9546942" },
+  { n = 4, title = "Tick", mbid = "efd82a19-be84-4e2a-a6c3-d656fd1ef143" },
+  { n = 5, title = "Black Tongue", mbid = "234e5b1a-9085-4c8d-acd3-31adb7f6a89d" },
+  { n = 6, title = "Pin", mbid = "287c857c-6558-41e4-acf5-eadeef494e95" },
+  { n = 7, title = "Cold Light", mbid = "24cca23f-3f2c-4599-9c78-f3f4cdf543e3" },
+  { n = 8, title = "No No No", mbid = "96b47eec-3060-46e5-a4aa-9ff6b77b2bc9" },
+  { n = 9, title = "Maps", mbid = "2d06f1ff-41e5-4e53-913a-c670b99c9d1e" },
+  { n = 10, title = "Y Control", mbid = "de9ff492-7ff9-40db-9471-2533c614ffdf" },
+  { n = 11, title = "Modern Romance / Poor Song", mbid = "fbb24d9a-40cd-4a99-8205-98e9336172ca" },
+]
+
+[[release]]
+mbid = "498c0a0b-45db-38cb-883c-0314d0215112"
+title = "Pin"
+type = "single"
+date = "2003-06-23"
+tracks = [
+  { n = 1, title = "Pin", mbid = "287c857c-6558-41e4-acf5-eadeef494e95" },
+  { n = 2, title = "Rich (Pandaworksforthecops)", mbid = "196cd35b-babc-4a3d-b942-19e646ce42d9" },
+  { n = 3, title = "Mr You're on Fire Mr", mbid = "4115f562-0f0a-4e72-8fa7-d02a75c00dd2" },
+]
+
+[[release]]
+mbid = "503c2a0f-1c29-3984-a575-d7d1be6ec66f"
+title = "Maps"
+type = "single"
+date = "2003-09-22"
+tracks = [
+  { n = 1, title = "Maps", mbid = "2d06f1ff-41e5-4e53-913a-c670b99c9d1e" },
+  { n = 2, title = "Countdown", mbid = "a6ebf2de-a168-4fb4-a0d8-4a9a6794e7b8" },
+  { n = 3, title = "Miles Away (John Peel Session)", mbid = "73f80cb2-30c2-4ffe-9e93-184ea635b62a" },
+]
+
+[[release]]
+mbid = "faf41163-221e-338d-bd8d-23f5caf08f3d"
+title = "Down Boy / Leaving for Dubbo in a Panda-bear"
+type = "single"
+date = "2003-10"
+tracks = [
+  { n = 1, title = "Down Boy", mbid = "73b5cf6b-80fc-47ac-a34b-dfb00edd4dd4" },
+  { n = 2, title = "Leaving for Dubbo in a Panda-bear", mbid = "a4a5c5a5-4092-437d-8a14-ae3b2e0746ae" },
+]
+
+[[release]]
+mbid = "a7c28077-80d7-3ccc-8922-2be095b43706"
+title = "Y Control"
+type = "single"
+date = "2004-11-01"
+tracks = [
+  { n = 1, title = "Y Control", mbid = "de9ff492-7ff9-40db-9471-2533c614ffdf" },
+  { n = 2, title = "Y Control (Faint remix)", mbid = "da2dc4cc-af58-4ab6-aae2-400f0dd80adb" },
+  { n = 3, title = "Y Control (Thee Majesty remix)", mbid = "257e0f85-8167-4021-9746-8af2da0ef1f3" },
+  { n = 4, title = "Y Control (Tommie Sunshine's Brooklyn Fire Retouch)", mbid = "6581707b-4bb6-4984-b3ec-97bacf4336a7" },
+]
+
+[[release]]
+mbid = "702b0213-f66e-33b7-b3f7-9307697edf58"
+title = "Show Your Bones"
+type = "album"
+date = "2006-01-01"
+spotify = "3lgIiynXHTZYaSvS1ZrMxG"
+tracks = [
+  { n = 1, title = "Gold Lion", mbid = "7f29e3ad-50f1-499d-9811-566e490852cc" },
+  { n = 2, title = "Way Out", mbid = "6a6ea68b-5648-4e80-86ac-62b930657790" },
+  { n = 3, title = "Fancy", mbid = "384c6108-892f-48e7-87bd-bc251003e066" },
+  { n = 4, title = "Phenomena", mbid = "2886bdf3-19e1-41d3-9f82-ea06e17eeab0" },
+  { n = 5, title = "Honeybear", mbid = "88013986-5ed2-4ac7-8da2-911ce029cd31" },
+  { n = 6, title = "Cheated Hearts", mbid = "6ba2c047-2377-4313-ab4d-289d94872e77" },
+  { n = 7, title = "Dudley", mbid = "a136e3f0-6f82-47e9-829c-18cd003bd50d" },
+  { n = 8, title = "Mysteries", mbid = "558cdc1d-dabc-4f33-ab00-bf4090ee975f" },
+  { n = 9, title = "The Sweets", mbid = "9813fcf8-f64f-4992-88f1-d95e1201fdc2" },
+  { n = 10, title = "Warrior", mbid = "c1e7425c-1775-41b3-bea7-065c87f28087" },
+  { n = 11, title = "Turn Into", mbid = "db3121c9-9c2f-4e63-ae1a-a9d64967d808" },
+]
+
+[[release]]
+mbid = "b18aa08a-f300-3f69-946a-a7aba374de32"
+title = "Gold Lion"
+type = "single"
+date = "2006-02-28"
+tracks = [
+  { n = 1, title = "Gold Lion", mbid = "7f29e3ad-50f1-499d-9811-566e490852cc" },
+  { n = 2, title = "Let Me Know (demo)", mbid = "1178b20e-3eab-4a81-afe4-01d21961b9f3" },
+  { n = 3, title = "Gold Lion (Diplo remix)", mbid = "0c6a66b7-ab12-491b-879f-66f4967a0c7f" },
+  { n = 4, title = "Gold Lion (Nick Zinner remix)", mbid = "90100bff-3140-48c9-85ab-9a035adbe028" },
+]
+
+[[release]]
+mbid = "67fc3c9a-f9c6-3bf9-b0ef-61d454d9cf57"
+title = "Turn Into"
+type = "single"
+date = "2006-06-19"
+tracks = [
+  { n = 1, title = "Turn Into", mbid = "db3121c9-9c2f-4e63-ae1a-a9d64967d808" },
+  { n = 2, title = "Turn Into (Nick Zinner remix)", mbid = "1b304282-c07e-42c2-b5f9-06083102ff2f" },
+  { n = 3, title = "Maps (live)", mbid = "a9b1b032-a9be-4df4-b5b0-a9e09f7499df" },
+]
+
+[[release]]
+mbid = "2f64eeb9-8235-4074-aaef-d9edfd4e4e6f"
+title = "Cheated Hearts"
+type = "single"
+date = "2006-09-11"
+spotify = "28oIBaOOzynyCGNoOGdX4f"
+tracks = [
+  { n = 1, title = "Cheated Hearts (radio edit)", mbid = "b9300840-e818-40a4-affb-ffba5d496681" },
+  { n = 2, title = "Thank You Were Wrong", mbid = "77f33f61-19a2-4ed5-85c6-d63fcce5f87d" },
+]
+
+[[release]]
+mbid = "7d73ac37-f99b-4afb-9d05-a7a76c72d3ac"
+title = "Down Boy"
+type = "single"
+date = "2007-06-02"
+tracks = [
+  { n = 1, title = "Down Boy", mbid = "da2bfffa-79f8-4723-a435-3823f5fd164c" },
+]
+
+[[release]]
+mbid = "3baa3e40-3de3-3c85-a026-2df6bcdd0723"
+title = "Is Is"
+type = "ep"
+date = "2007-07-23"
+tracks = [
+  { n = 1, title = "Rockers to Swallow", mbid = "908e9e4c-b972-4875-8e63-ca87093f3943" },
+  { n = 2, title = "Down Boy", mbid = "53b24179-abc2-4037-b399-245fba4fb919" },
+  { n = 3, title = "Kiss Kiss", mbid = "3a39d0ef-443b-4ea5-a86a-6ad0796a9f89" },
+  { n = 4, title = "Isis", mbid = "59675abb-87a3-40a1-8a44-0e6ea9c83f04" },
+  { n = 5, title = "10 X 10", mbid = "27f2ca45-0451-468b-8513-d3091178fba2" },
+]
+
+[[release]]
+mbid = "626d2077-e4ea-3089-90b3-71157cfb1262"
+title = "Zero"
+type = "single"
+date = "2009-02-24"
+tracks = [
+  { n = 1, title = "Zero", mbid = "01f6b5dd-a25f-4789-b1b8-2ded99a26f57" },
+  { n = 2, title = "Zero (Animal Collective remix)", mbid = "9d0e9034-d58b-44b4-9c6b-07633e2b9dd7" },
+]
+
+[[release]]
+mbid = "08e1a593-cbce-3943-8a90-79c4d8c2b693"
+title = "It’s Blitz!"
+type = "album"
+date = "2009-03-06"
+spotify = "0EZNeEs8bgLH2QoqouxCcm"
+tracks = [
+  { n = 1, title = "Zero", mbid = "01f6b5dd-a25f-4789-b1b8-2ded99a26f57" },
+  { n = 2, title = "Heads Will Roll", mbid = "493b4b13-f3a3-4ba6-8ae1-7667035dcc16" },
+  { n = 3, title = "Soft Shock", mbid = "68e85394-8eef-459f-9b6e-7f50f2e04919" },
+  { n = 4, title = "Skeletons", mbid = "8b22e833-312a-4dbb-8f70-c331336e887d" },
+  { n = 5, title = "Dull Life", mbid = "d499cfa6-f0c8-4870-b1d9-87b83961d010" },
+  { n = 6, title = "Shame and Fortune", mbid = "a8bc40f5-f4ff-4f39-b10b-3d809e905564" },
+  { n = 7, title = "Runaway", mbid = "c8ab467c-aa40-4e8f-942f-ab419dab4182" },
+  { n = 8, title = "Dragon Queen", mbid = "595c1c6e-51cf-4255-84a3-55c6259fbf83" },
+  { n = 9, title = "Hysteric", mbid = "aaa069d3-bd53-4521-9cbc-38dda30739d8" },
+  { n = 10, title = "Little Shadow", mbid = "ddaae45e-3326-4650-9445-1e361a284408" },
+  { n = 11, title = "Soft Shock (acoustic)", mbid = "82e80226-8f91-48b3-85e0-7ff8473942ec" },
+  { n = 12, title = "Skeletons (acoustic)", mbid = "18028f3a-b8e9-4ffc-90c1-8f94d4868277" },
+  { n = 13, title = "Hysteric (acoustic)", mbid = "3c52bb05-921d-44b5-9df0-d89d191e6c86" },
+  { n = 14, title = "Little Shadow (acoustic)", mbid = "cefb3884-5003-43a8-9cec-61512b177386" },
+]
+
+[[release]]
+mbid = "4d072457-34b9-4150-8a29-9f76b6e84326"
+title = "Heads Will Roll"
+type = "single"
+date = "2009-06-29"
+tracks = [
+  { n = 1, title = "Heads Will Roll", mbid = "493b4b13-f3a3-4ba6-8ae1-7667035dcc16" },
+  { n = 2, title = "Heads Will Roll (Passion Pit remix)", mbid = "bea18a0b-6bce-4f5a-b381-c77ccd30f2bd" },
+]
+
+[[release]]
+mbid = "c1f83fa4-2928-449e-a8ea-34bfb86cec03"
+title = "Skeletons"
+type = "single"
+date = "2010-04-17"
+tracks = [
+  { n = 1, title = "Skeletons", mbid = "8b22e833-312a-4dbb-8f70-c331336e887d" },
+  { n = 2, title = "Skeletons (live at the Music Hall of Williamsburg Bklyn)", mbid = "e941c43f-3d58-4f99-bd30-607955872e43" },
+]
+
+[[release]]
+mbid = "f044212a-c6dd-40a6-8781-31c93069aea0"
+title = "Mosquito"
+type = "album"
+date = "2013-01-01"
+spotify = "1LQZp37z82iTVxillq6K59"
+tracks = [
+  { n = 1, title = "Sacrilege", mbid = "44411d68-6231-4942-995f-4565b0296a94" },
+  { n = 2, title = "Subway", mbid = "bf372e26-d86e-4133-a712-2a2a7a2102b7" },
+  { n = 3, title = "Mosquito", mbid = "4239ff9b-1f83-4dee-ad0c-81bc10752ef8" },
+  { n = 4, title = "Under the Earth", mbid = "f5f9b8f1-4a45-4e32-95aa-82aa992ae1da" },
+  { n = 5, title = "Slave", mbid = "fcb75dd9-6800-4b39-86ca-aab7133e57fe" },
+  { n = 6, title = "These Paths", mbid = "14be1b90-78ac-4920-8547-9ae77e100848" },
+  { n = 7, title = "Area 52", mbid = "60d7bd7e-725e-45a8-a167-d45010f0a38d" },
+  { n = 8, title = "Buried Alive", mbid = "ec72eb8f-553a-44f1-b72e-c3e9c8220f4c" },
+  { n = 9, title = "Always", mbid = "f5cb5dce-e545-4546-9215-cc91fbc731a5" },
+  { n = 10, title = "Despair", mbid = "3af8d336-333c-4ca7-af69-9f9885c42b6f" },
+  { n = 11, title = "Wedding Song", mbid = "4b98c117-4217-46e5-bbf5-889966d7eaae" },
+]
+
+[[release]]
+mbid = "d667cda2-c40e-4811-9c44-18a5e4b4f2dd"
+title = "Sacrilege"
+type = "single"
+date = "2013-04"
+tracks = [
+  { n = 1, title = "Sacrilege (Tommie Sunshine & Live City remix)", mbid = "4603aab4-d92c-465e-9af0-2ecca835bd93" },
+]
+
+[[release]]
+mbid = "4e326b0f-ef9f-4bb6-a455-48da90ef72ab"
+title = "Despair"
+type = "single"
+date = "2013-07-23"
+tracks = [
+  { n = 1, title = "Despair (radio edit)", mbid = "998b7b24-6bad-4688-be17-e17ecc273c10" },
+  { n = 2, title = "Despair (Dave Sitek remix)", mbid = "3e7725cc-00b4-4ff5-a8d8-a40407fa56bc" },
+]
+
+[[release]]
+mbid = "25b163d5-5cb2-49fd-bc78-7cce4f9704bf"
+title = "Shake It"
+type = "single"
+date = "2017-09-26"
+spotify = "2EPOMInC7RJaWzybtxzcr8"
+tracks = [
+  { n = 1, title = "Shake It", mbid = "c792b5f4-91cc-44b4-9abc-5b277a7fd91e" },
+]
+
+[[release]]
+mbid = "9613eacc-810f-4a1e-8c87-99bbe07e4c8f"
+title = "Black Tongue"
+type = "single"
+date = "2017-10-13"
+spotify = "0Z1A59UoPhC0dLWodPTlQO"
+tracks = [
+  { n = 1, title = "Black Tongue (four track demo)", mbid = "003874d4-8235-48e1-935f-8fe75ee5155f" },
+]
+
+[[release]]
+mbid = "e2f47232-39aa-4925-bcd2-7d39ce018211"
+title = "Burning"
+type = "single"
+date = "2022-08-10"
+spotify = "71Dk5SUWHmMrRnfPwYRnGB"
+tracks = [
+  { n = 1, title = "Burning", mbid = "5ea07a77-119b-40b3-ba82-5673552965a2" },
+  { n = 2, title = "Spitting Off the Edge of the World", mbid = "f70d99ef-ab07-40a3-ade5-bc474788fe9c" },
+]
+
+[[release]]
+mbid = "4d49427b-f9d9-46f6-9922-5e9499433880"
+title = "Cool It Down"
+type = "album"
+date = "2022-09-30"
+spotify = "7ug0WdvzC2sLXTrtHUwNsj"
+tracks = [
+  { n = 1, title = "Spitting Off the Edge of the World", mbid = "f70d99ef-ab07-40a3-ade5-bc474788fe9c" },
+  { n = 2, title = "Lovebomb", mbid = "8304e777-6b73-461d-a928-0af44bf108f1" },
+  { n = 3, title = "Wolf", mbid = "cd74d0be-930c-44be-b1e2-7abf80b02411" },
+  { n = 4, title = "Fleez", mbid = "af6b85f9-578e-4d57-9794-ff528d769b4c" },
+  { n = 5, title = "Burning", mbid = "5ea07a77-119b-40b3-ba82-5673552965a2" },
+  { n = 6, title = "Blacktop", mbid = "4e3b860c-7dc2-493b-a5d9-f881c8c184ab" },
+  { n = 7, title = "Different Today", mbid = "8f3a773e-757a-42f4-a9ea-60f8b27b404c" },
+  { n = 8, title = "Mars", mbid = "4cb789df-a88f-4934-94ea-635024edf098" },
+]
+
+[[release]]
+mbid = "ca6e6afa-22e9-4451-9f03-20e7db80f677"
+title = "Wolf (Boys Noize Remix)"
+type = "single"
+date = "2022-10-28"
+tracks = [
+  { n = 1, title = "Wolf (Boys Noize remix)", mbid = "24af32a6-0718-4185-9320-689dd1c750b5" },
+  { n = 2, title = "Wolf", mbid = "cd74d0be-930c-44be-b1e2-7abf80b02411" },
+]
+
+[[release]]
+mbid = "f39ac57f-4850-4f7e-9aed-06be603f44e0"
+title = "Spitting Off the Edge of the World (Lush Version)"
+type = "single"
+date = "2023-06-15"
+spotify = "59XfuTU6jkZ1yVrgqes1VH"
+tracks = [
+  { n = 1, title = "Spitting Off the Edge of the World (Lush Version)", mbid = "796fc02a-85a2-4f2b-a328-48f02b4f1a50" },
+  { n = 2, title = "Spitting Off the Edge of the World", mbid = "f70d99ef-ab07-40a3-ade5-bc474788fe9c" },
+]
+
+[[release]]
+mbid = "dd5401d6-bc3c-4762-be1e-718ec64020c1"
+title = "Lovebomb (ADULT. Remix)"
+type = "single"
+date = "2023-09-27"
+spotify = "7IBpc2dxngfcegWqGhkPm2"
+tracks = [
+  { n = 1, title = "Lovebomb (ADULT. Remix)", mbid = "de7d48af-84c3-4eba-8f3e-dd2abc63e9ce" },
+  { n = 2, title = "Lovebomb", mbid = "8304e777-6b73-461d-a928-0af44bf108f1" },
+]
+
+[[release]]
+mbid = "39743741-a772-4722-b11e-bb4de0373ec3"
+title = "Spitting Off the Edge of the World (TRY Remix) [feat. Perfume Genius]"
+type = "single"
+date = "2023-09-27"
+spotify = "62CKWnFN2lIt6OyfqMAfyQ"
+tracks = [
+  { n = 1, title = "Spitting Off the Edge of the World (feat. Perfume Genius) [TRY Remix]", mbid = "a9619ac3-d4f7-4f41-9245-dc31df918351" },
+  { n = 2, title = "Spitting Off the Edge of the World (feat. Perfume Genius)", mbid = "f70d99ef-ab07-40a3-ade5-bc474788fe9c" },
+]

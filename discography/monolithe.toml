@@ -1,0 +1,206 @@
+format = 1
+
+[[release]]
+mbid = "2538a67e-679e-3dee-a794-0bdde86fe44d"
+title = "Monolithe I"
+type = "album"
+date = "2003-06-25"
+tracks = [
+  { n = 1, title = "Monolithe I", mbid = "ae0952b3-26d3-4a92-b621-48a763f49ae9" },
+]
+
+[[release]]
+mbid = "471896a0-4484-333d-b795-477e5c951215"
+title = "Monolithe II"
+type = "album"
+date = "2005-04-28"
+tracks = [
+  { n = 1, title = "Monolithe II", mbid = "7f21711d-3576-4ba1-bd30-f3687ecbd81f" },
+]
+
+[[release]]
+mbid = "e908b7bb-01b3-3c1b-a740-e74b2dbbe778"
+title = "Interlude Premier"
+type = "ep"
+date = "2007-03-01"
+tracks = [
+  { n = 1, title = "Monolithic Pillars", mbid = "039eb07a-4d98-4ed4-aa9c-b7876c0459e4" },
+]
+
+[[release]]
+mbid = "ee6b145e-cf27-44f6-b7b0-635185032a7d"
+title = "Interlude Second"
+type = "ep"
+date = "2012-01-02"
+tracks = [
+  { n = 1, title = "Harmony of Null Matter, Section 1", mbid = "d39ec625-84e1-4118-b83a-35108f7db8ba" },
+  { n = 2, title = "Harmony of Null Matter, Section 2", mbid = "99a6976b-1b3c-4a3f-9c80-bfbc9e8d29ab" },
+]
+
+[[release]]
+mbid = "745f5df5-e779-4bd8-93df-09e4a03df3de"
+title = "Monolithe III"
+type = "album"
+date = "2012-11-16"
+tracks = [
+  { n = 1, title = "Monolithe III", mbid = "7f6463a9-d3cb-4a1a-a4d7-2e2ea2e975f0" },
+]
+
+[[release]]
+mbid = "3bf05f2b-74a8-4eac-b85d-54abde739453"
+title = "Monolithe IV"
+type = "album"
+date = "2013-09-30"
+tracks = [
+  { n = 1, title = "Monolithe IV", mbid = "3c5d0ca8-5048-4b1b-aa1f-9f8e6fbaf11f" },
+  { n = 2, title = "Monolithe IV (live medley)", mbid = "56293394-1638-4f4b-81c8-f5863e2a2ae9" },
+]
+
+[[release]]
+mbid = "04489b78-e206-40c6-8115-75eab38a2f52"
+title = "Epsilon Aurigae"
+type = "album"
+date = "2015-12-01"
+tracks = [
+  { n = 1, title = "Synoecist", mbid = "2e964d33-41cb-4796-b3da-edb751511f85" },
+  { n = 2, title = "TMA-0", mbid = "7235a59c-e40c-45c1-ab29-80d1c325f5fa" },
+  { n = 3, title = "Everlasting Sentry", mbid = "6f2e36e4-cf8f-4972-916e-6e4cede0d630" },
+  { n = 4, title = "Synoecist (edit)", mbid = "1d86b441-34bc-4297-863b-c730dffef8a5" },
+]
+
+[[release]]
+mbid = "5ee25eda-cfbb-4a7a-bfb5-ed7ab92661a8"
+title = "Zeta Reticuli"
+type = "album"
+date = "2016-07-08"
+tracks = [
+  { n = 1, title = "Ecumenopolis", mbid = "9e81972b-c31a-4c24-846a-85cf6e22f66a" },
+  { n = 2, title = "TMA-1", mbid = "64ab0b69-6247-48d4-8676-4a65fe2047b5" },
+  { n = 3, title = "The Barren Depths", mbid = "85ad594c-3f82-4887-aa7c-ae6baeb760a9" },
+]
+
+[[release]]
+mbid = "7c4d983e-a8b0-4577-9c1d-034498cbc2b2"
+title = "Nebula Septem"
+type = "album"
+date = "2018-01-26"
+tracks = [
+  { n = 1, title = "Anechoic Aberration", mbid = "84f869ad-7072-439b-9d2c-17c2be474585" },
+  { n = 2, title = "Burst in the Event Horizon", mbid = "4645994f-f117-4d7a-b118-adc1a2987359" },
+  { n = 3, title = "Coil Shaped Volutions", mbid = "7fdb146b-2e02-4f8a-9260-3ba726afd788" },
+  { n = 4, title = "Delta Scuti", mbid = "efcbd99b-3f2e-41d3-97e7-904b9101f7a6" },
+  { n = 5, title = "Engineering the Rip", mbid = "aa790476-5c6a-4169-b64a-01fae27ba3e4" },
+  { n = 6, title = "Fathom the Deep", mbid = "80414bfe-bb28-487b-b7c4-e9e542aa458b" },
+  { n = 7, title = "Gravity Flood", mbid = "072457a6-4dcd-4542-aec1-d96f35fc8828" },
+]
+
+[[release]]
+mbid = "73fafb60-ca87-43a2-a365-a624ac6089b5"
+title = "Okta Khora"
+type = "single"
+date = "2019-11-04"
+tracks = [
+  { n = 1, title = "Onset of the Eigth Cycle", mbid = "698c5aa9-43c6-4e71-80f8-e0d662f4191a" },
+]
+
+[[release]]
+mbid = "447c8bfd-1abc-4c72-9d97-bb87dfa9851e"
+title = "Okta Khora"
+type = "album"
+date = "2019-11-11"
+tracks = [
+  { n = 1, title = "Okta Khora (Part 1)", mbid = "615b25fe-482d-44c4-a3b9-a528d0cb8429" },
+  { n = 2, title = "Onset of the Eighth Cycle", mbid = "698c5aa9-43c6-4e71-80f8-e0d662f4191a" },
+  { n = 3, title = "Dissonant Occurrence", mbid = "9f0e6271-4d90-4e3b-a27f-31a234d2e765" },
+  { n = 4, title = "Ignite the Heavens (Part 1)", mbid = "49046506-5fc4-4312-89cc-be44d237ad05" },
+  { n = 5, title = "Ignite the Heavens (Part 2)", mbid = "2c4a4707-c5ea-408e-9ae5-ac42aa9136a4" },
+  { n = 6, title = "The Great Debacle", mbid = "4c8e5301-18fe-4ad7-b11a-0dfe724d396b" },
+  { n = 7, title = "Disrupted Firmament", mbid = "e019d90c-f06a-4e6a-bafe-cf6b4d1adeaf" },
+  { n = 8, title = "Okta Khora (Part 2)", mbid = "6b0cbbb9-b52e-4147-abf3-c0b137a205c7" },
+]
+
+[[release]]
+mbid = "9021d9a5-5028-45f2-a0ba-c961e03d1414"
+title = "Soyuz"
+type = "single"
+date = "2022-04-01"
+tracks = [
+  { n = 1, title = "Soyuz", mbid = "49e7f6ba-0b03-4648-a18e-99a8aaffe1aa" },
+]
+
+[[release]]
+mbid = "499124e8-fd17-461a-85b3-eb4d36b1b202"
+title = "Sputnik-1"
+type = "single"
+date = "2022-05-20"
+tracks = [
+  { n = 1, title = "Sputnik-1", mbid = "9a7f434e-f7f1-493d-93ab-b0aa795851f1" },
+]
+
+[[release]]
+mbid = "be841fe2-5089-4f80-b251-1a0d1996b8b6"
+title = "Invasion AD"
+type = "single"
+date = "2022-09-05"
+tracks = [
+  { n = 1, title = "Invasion AD", mbid = "aad75f3d-841c-4943-9d1b-a17ff29e4aec" },
+]
+
+[[release]]
+mbid = "6cdbfb81-70cd-4ea8-a465-0d2880efe090"
+title = "Kosmodrom"
+type = "album"
+date = "2022-11-25"
+tracks = [
+  { n = 1, title = "Sputnik-1", mbid = "9a7f434e-f7f1-493d-93ab-b0aa795851f1" },
+  { n = 2, title = "Voskhod", mbid = "fea24c92-570a-4802-8886-992d959eebfb" },
+  { n = 3, title = "Kudryavka", mbid = "38575a9d-ecc9-4fdb-ab4f-ab337e6c05f7" },
+  { n = 4, title = "Soyuz", mbid = "49e7f6ba-0b03-4648-a18e-99a8aaffe1aa" },
+  { n = 5, title = "Kosmonavt", mbid = "fe17986c-0ab6-4422-acbe-25b96709b50e" },
+]
+
+[[release]]
+mbid = "fc885ba9-df7b-4bf0-8680-8539f12062a4"
+title = "Black Hole District"
+type = "album"
+date = "2024-11-15"
+tracks = [
+  { n = 1, title = "They Wake Up at Dusk", mbid = "cd0afa12-090b-42e5-97ba-c2bb44d552f7" },
+  { n = 2, title = "Sentience Amidst the Lights", mbid = "019586a6-f960-408c-9068-49e857f223bb" },
+  { n = 3, title = "Elusive Whispers", mbid = "dd929c7c-6def-4dcf-82f3-26b36e4349a9" },
+  { n = 4, title = "To Wander the Labyrinth", mbid = "8c3c8530-bef5-450c-9312-246447b1f688" },
+  { n = 5, title = "Suspicion", mbid = "654d4ccf-225d-4a6a-9565-f6ce07fb89a0" },
+  { n = 6, title = "Unveiling the Illusion", mbid = "ee5b0167-0ecf-40a6-856d-f9815cf615f7" },
+  { n = 7, title = "Benefit or Hazard", mbid = "d1e48c6f-de03-4507-9a66-fdc1db5d5f3a" },
+  { n = 8, title = "On the Run to Nowhere", mbid = "baafc2e4-581a-4ad9-9dd9-c3b445048ffe" },
+  { n = 9, title = "Moonfall", mbid = "0d804342-cd36-471e-b97b-ae55015199a6" },
+  { n = 10, title = "Those Moments Lost in Time", mbid = "b6fdf6d9-fca0-49e8-b1d2-837c16fce612" },
+]
+
+[[release]]
+mbid = "635b17a7-b453-415a-91c4-e489bc9b45df"
+title = "Unknown Stellar Samples"
+type = "single"
+date = "2026-10-09"
+tracks = [
+  { n = 1, title = "Unknown Stellar Samples", mbid = "c5946aa7-557c-47ca-9c41-e53c699de2b5" },
+]
+
+[[release]]
+mbid = "aaf5769f-ffb3-4e2d-9886-98cad250e3a3"
+title = "Agalma"
+type = "album"
+date = "2027-01-22"
+tracks = [
+  { n = 1, title = "Intro: Unidentified Celestial Body", mbid = "710fa4fa-5743-4598-9497-9ba8cdcc010a" },
+  { n = 2, title = "Agalma", mbid = "32965b6b-1ab5-4366-a019-e8808987229e" },
+  { n = 3, title = "Interlude: First Reconnaissance Operation", mbid = "a7bafc8a-d125-4de8-9394-12a20d08c825" },
+  { n = 4, title = "Unknown Stellar Samples", mbid = "c5946aa7-557c-47ca-9c41-e53c699de2b5" },
+  { n = 5, title = "Interlude: Echoes of Foreign Worlds", mbid = "f906f812-dab3-4f58-a315-6c7d68a48dad" },
+  { n = 6, title = "In the Maw of the Jester God", mbid = "cf6fd1dc-2994-46e1-ac3a-25c46ce32c90" },
+  { n = 7, title = "Interlude: The Collapse Interval", mbid = "153f7281-3789-4bd4-9dce-94c823bd4edb" },
+  { n = 8, title = "Under the Eye of Jupiter", mbid = "c8f15dd5-6a69-4f73-ac6e-85b398557b8c" },
+  { n = 9, title = "Interlude: That Breathes Unseen", mbid = "e45d305b-90c7-4695-985e-f1c8d3a0c041" },
+  { n = 10, title = "And the Stars Looked Back", mbid = "1521f4df-78c1-4794-bbb3-e97fedd4573d" },
+  { n = 11, title = "Epilogue: The Olympus Addendum", mbid = "f145ecd0-3e3d-4188-ba88-b14ab6a41332" },
+]

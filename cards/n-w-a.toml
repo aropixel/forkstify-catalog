@@ -1,0 +1,14 @@
+format = 1
+name = "N.W.A"
+mbid = "3a54bffa-2314-44a2-927b-60144119c780"
+spotify = "4EnEZVjo3w1cwcQYePccay"
+begin = "1986"
+end = "1992"
+origin = "Compton"
+
+tags = ["us", "80s"]
+
+links = [
+  { to = "ice-cube", type = "member", note = "member (1986–1989)" },
+  { to = "dr-dre", type = "member", note = "member (1986–1992)" },
+]

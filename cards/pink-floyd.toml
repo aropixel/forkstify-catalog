@@ -1,0 +1,13 @@
+format = 1
+name = "Pink Floyd"
+mbid = "83d91898-7763-47d7-b03b-b92132375c47"
+spotify = "0k17h0D3J5VfsdmQ1iZtE9"
+begin = "1965"
+end = "2014"
+origin = "London"
+
+tags = ["60s"]
+
+links = [
+  { to = "david-gilmour", type = "member", note = "member (1968–…)" },
+]

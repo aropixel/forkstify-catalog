@@ -1,0 +1,315 @@
+format = 1
+
+[[release]]
+mbid = "4cbab7d0-d443-43bd-8739-859d4e9a0c2d"
+title = "Good Times Roll"
+type = "single"
+date = "1978"
+tracks = [
+  { n = 1, title = "Good Times Roll", mbid = "00dd0b4f-3375-4508-985e-601ab213a6d7" },
+  { n = 2, title = "All Mixed Up", mbid = "627d1fa0-a597-4a79-99a5-820676b88bd8" },
+]
+
+[[release]]
+mbid = "f1c324f6-6f86-35f7-84a1-f38389e63ee0"
+title = "Just What I Needed / I’m in Touch With Your World"
+type = "single"
+date = "1978"
+spotify = "5wYp4NLL5sYuvMzi2hCD9u"
+tracks = [
+  { n = 1, title = "Just What I Needed", mbid = "377add36-d24f-4482-96e4-48676c5b98cd" },
+  { n = 2, title = "I’m in Touch With Your World", mbid = "eeaadbe1-658d-4d05-8550-09c9b65049f0" },
+]
+
+[[release]]
+mbid = "2e08ae0d-966b-39d8-8388-b0cf7e70affd"
+title = "My Best Friend’s Girl"
+type = "single"
+date = "1978"
+tracks = [
+  { n = 1, title = "My Best Friend's Girl", mbid = "4de26582-44a9-4a18-bd30-dfa15a1bc381" },
+  { n = 2, title = "Moving in Stereo", mbid = "e0e26fed-bafb-4998-b266-953fb6207043" },
+]
+
+[[release]]
+mbid = "36172f3d-9b55-37f1-9fd4-0cbd2f3af0ce"
+title = "The Cars"
+type = "album"
+date = "1978-06-06"
+spotify = "4tJPWT4r4FSKwy784Qs1Fq"
+tracks = [
+  { n = 1, title = "Good Times Roll", mbid = "00dd0b4f-3375-4508-985e-601ab213a6d7" },
+  { n = 2, title = "My Best Friend’s Girl", mbid = "4de26582-44a9-4a18-bd30-dfa15a1bc381" },
+  { n = 3, title = "Just What I Needed", mbid = "377add36-d24f-4482-96e4-48676c5b98cd" },
+  { n = 4, title = "I’m in Touch With Your World", mbid = "eeaadbe1-658d-4d05-8550-09c9b65049f0" },
+  { n = 5, title = "Don’t Cha Stop", mbid = "66ef042c-e36c-42bc-82db-d4f452367a25" },
+  { n = 6, title = "You’re All I’ve Got Tonight", mbid = "ee72dcbe-cf7d-42ea-b5ec-81d40ccf2c70" },
+  { n = 7, title = "Bye Bye Love", mbid = "1969dd41-25f3-489c-b5de-3cca0ecddf8b" },
+  { n = 8, title = "Moving in Stereo", mbid = "0ddbaa53-c3c8-4cf6-804e-f8b92fd06b0c" },
+  { n = 9, title = "All Mixed Up", mbid = "627d1fa0-a597-4a79-99a5-820676b88bd8" },
+]
+
+[[release]]
+mbid = "0aa27251-2bfb-447d-9904-67f440c90281"
+title = "It’s All I Can Do"
+type = "single"
+date = "1979"
+tracks = [
+  { n = 1, title = "It’s All I Can Do", mbid = "eb77ebff-4d9b-473f-abd0-36bf271fcd78" },
+  { n = 2, title = "Got a Lot on My Head", mbid = "dfca7674-dde6-4c3f-a79f-4f34682af94b" },
+]
+
+[[release]]
+mbid = "994164a2-6a40-4812-a986-4b9792e6580e"
+title = "Let's Go"
+type = "single"
+date = "1979"
+tracks = [
+  { n = 1, title = "Let's Go", mbid = "de1182b0-36cb-47ae-864c-0ba9ad30f6f7" },
+  { n = 2, title = "That's It", mbid = "8e2fcde2-3b41-4b08-920e-184c4b4ff64a" },
+]
+
+[[release]]
+mbid = "a5af2abc-fa10-3b5d-90f0-a64575866ac8"
+title = "Candy‐O"
+type = "album"
+date = "1979-06-12"
+spotify = "4UFgeduzEZegQE74xUwI6J"
+tracks = [
+  { n = 1, title = "Let's Go", mbid = "de1182b0-36cb-47ae-864c-0ba9ad30f6f7" },
+  { n = 2, title = "Since I Held You", mbid = "cd3b80e3-7c00-4ff9-8ddc-d66e569a32c4" },
+  { n = 3, title = "It's All I Can Do", mbid = "414f617b-01cf-4170-bb5c-340ce1707cbf" },
+  { n = 4, title = "Double Life", mbid = "4e82c00a-5cbb-4b39-97b0-68dd964aea17" },
+  { n = 5, title = "Shoo Be Doo", mbid = "fe8af7e4-9d62-4d5b-9a35-820319b904bb" },
+  { n = 6, title = "Candy-O", mbid = "f1fdb023-2b47-4b02-9f1e-ebacf4ad0e25" },
+  { n = 7, title = "Night Spots", mbid = "1c8be915-75b2-4412-a649-c1531a7b2983" },
+  { n = 8, title = "You Can't Hold On Too Long", mbid = "d26383f2-3401-4ae5-aea2-8529d248eb9b" },
+  { n = 9, title = "Lust For Kicks", mbid = "56d0b923-edaa-4470-91ec-dc1c189c8360" },
+  { n = 10, title = "Got A Lot On My Head", mbid = "df05eee6-bbd3-4d59-9cb5-a9d781032d7f" },
+  { n = 11, title = "Dangerous Type", mbid = "a786d3ad-4b9d-4bb4-bd28-f0986143a3db" },
+]
+
+[[release]]
+mbid = "906ecedb-9c83-4a86-978c-5d592d89f5a7"
+title = "Touch And Go"
+type = "single"
+date = "1980"
+tracks = [
+  { n = 1, title = "Touch and Go", mbid = "3898d4ac-cc37-4b95-a4b2-51080c6e8b09" },
+  { n = 2, title = "Down Boys", mbid = "1594cbb1-b746-4b43-931d-a47532af183b" },
+]
+
+[[release]]
+mbid = "165d6798-b3bb-30ee-bbaf-9538471fb4a0"
+title = "Panorama"
+type = "album"
+date = "1980-08-12"
+tracks = [
+  { n = 1, title = "Panorama", mbid = "466146ef-f025-4812-8247-640cc6295a93" },
+  { n = 2, title = "Touch and Go", mbid = "7a10bc6b-98dd-4262-8b8a-4fdef54898ce" },
+  { n = 3, title = "Gimme Some Slack", mbid = "2de6d1fe-6ad6-4280-a53c-c3768d311e67" },
+  { n = 4, title = "Don't Tell Me No", mbid = "7353adcd-df41-4e16-ae4c-b4b6318eb608" },
+  { n = 5, title = "Getting Through", mbid = "7f4980cb-cd71-40f5-b973-25f3e31228de" },
+  { n = 6, title = "Misfit Kid", mbid = "cc624d5d-3d90-43ff-8e37-8e7007264801" },
+  { n = 7, title = "Down Boys", mbid = "ec736343-3a0f-4578-8772-09bc35bc561e" },
+  { n = 8, title = "You Wear Those Eyes", mbid = "a8484a8e-8d1b-48a6-a3b7-e69c70e7e4ab" },
+  { n = 9, title = "Running to You", mbid = "54e9db45-f2da-44c3-84bb-54ec1ced2e49" },
+  { n = 10, title = "Up and Down", mbid = "d30b8022-af71-4d93-b65e-6505eaa900e7" },
+]
+
+[[release]]
+mbid = "c6b8057f-286f-41cd-99ee-8297879b5ef9"
+title = "Don't Tell Me No / Don't Go To Pieces"
+type = "single"
+date = "1980-11-10"
+tracks = [
+  { n = 1, title = "Don't Tell Me No", mbid = "6976ba8a-6248-4f5f-81d6-5971fd5f2b86" },
+  { n = 2, title = "Don't Go To Pieces", mbid = "6dc738b4-8705-4926-a20a-109959abb326" },
+]
+
+[[release]]
+mbid = "a3b93384-c6b9-3350-8e21-06b550897e2f"
+title = "Shake It Up"
+type = "album"
+date = "1981-11-06"
+spotify = "4lDlCfyIhAXwP3hO2GVUaw"
+tracks = [
+  { n = 1, title = "Since You're Gone", mbid = "3cde99d6-41e2-43d9-837c-afe60d1b9201" },
+  { n = 2, title = "Shake It Up", mbid = "d7766d48-ebc4-41d1-9ac6-5a0f0f017b0f" },
+  { n = 3, title = "I'm Not the One", mbid = "5a1ca7bb-07f8-4b16-a44e-2a2163845aea" },
+  { n = 4, title = "Victim of Love", mbid = "79569040-9f25-4bb8-92af-b9ad653e7b0d" },
+  { n = 5, title = "Cruiser", mbid = "904f5e94-8153-49a7-8d82-81c18b17f315" },
+  { n = 6, title = "A Dream Away", mbid = "21f8f798-e3bb-4de1-8f68-42f0d91bfcb2" },
+  { n = 7, title = "This Could Be Love", mbid = "50fecf03-006b-4a30-91f2-a42c5f4dfc8d" },
+  { n = 8, title = "Think It Over", mbid = "75ad31bf-dea5-4ef8-b81f-f2b0d216a970" },
+  { n = 9, title = "Maybe Baby", mbid = "5a7799da-bf23-47b1-811c-0b89dc8744ee" },
+]
+
+[[release]]
+mbid = "a7ea505e-6d36-3935-8e99-1610e1d8a853"
+title = "Since You’re Gone"
+type = "single"
+date = "1982-03-08"
+tracks = [
+  { n = 1, title = "Since You’re Gone", mbid = "e4871f7a-3597-4a06-b06c-30d13f3c8f1a" },
+  { n = 2, title = "Best Friends Girl", mbid = "4de26582-44a9-4a18-bd30-dfa15a1bc381" },
+  { n = 3, title = "Let’s Go", mbid = "de1182b0-36cb-47ae-864c-0ba9ad30f6f7" },
+]
+
+[[release]]
+mbid = "831a0de5-208d-47b5-ae70-d86aa9eb70a4"
+title = "Drive"
+type = "single"
+date = "1984"
+spotify = "5MaOcdQEfjWsWIq23sNVev"
+tracks = [
+  { n = 1, title = "Drive", mbid = "c83f4862-38bc-4af3-86cc-3dd51ecea7f3" },
+  { n = 2, title = "Stranger Eyes", mbid = "5def956c-d046-4536-8184-7ca1a5f41489" },
+]
+
+[[release]]
+mbid = "39c85db7-5482-302c-86b9-6dce4f70b821"
+title = "Hello Again"
+type = "single"
+date = "1984"
+tracks = [
+  { n = 1, title = "Hello Again", mbid = "5fb2d11b-f88b-4e8d-be59-61c2f485de54" },
+  { n = 2, title = "Hello Again (dub version)", mbid = "b5bb17c9-4059-493c-a5bf-2509c110b59e" },
+]
+
+[[release]]
+mbid = "2b1d068d-5c28-44b7-8e98-b64663b25543"
+title = "Magic / I Refuse"
+type = "single"
+date = "1984"
+tracks = [
+  { n = 1, title = "Magic", mbid = "966a0eec-96e1-41c8-828f-459d2b5cceb5" },
+  { n = 2, title = "I Refuse", mbid = "da31ef21-ddf8-4cb7-8b88-f5174afbb92e" },
+]
+
+[[release]]
+mbid = "d8e2c87d-767c-3a9c-87eb-b344d1228021"
+title = "Heartbeat City"
+type = "album"
+date = "1984-03-13"
+spotify = "5ycnwHGkzOlTuMOI3Zh4iO"
+tracks = [
+  { n = 1, title = "Hello Again", mbid = "5fb2d11b-f88b-4e8d-be59-61c2f485de54" },
+  { n = 2, title = "Looking for Love", mbid = "02d3f60f-5003-4eb0-8b14-51942187a18f" },
+  { n = 3, title = "Magic", mbid = "966a0eec-96e1-41c8-828f-459d2b5cceb5" },
+  { n = 4, title = "Drive", mbid = "c83f4862-38bc-4af3-86cc-3dd51ecea7f3" },
+  { n = 5, title = "Stranger Eyes", mbid = "6292a759-bbec-4b60-a60f-e5dd9f7bdb7f" },
+  { n = 6, title = "You Might Think", mbid = "eed3d984-0bcf-4236-b986-d31da43edb99" },
+  { n = 7, title = "It's Not the Night", mbid = "5ba08110-80fe-41c5-b79d-96c7f5c67f00" },
+  { n = 8, title = "Why Can't I Have You", mbid = "b904e534-e17f-4920-898a-1a065ace7de9" },
+  { n = 9, title = "I Refuse", mbid = "da31ef21-ddf8-4cb7-8b88-f5174afbb92e" },
+  { n = 10, title = "Heartbeat City", mbid = "5e2ec877-0fad-4293-8bbe-73d8d9a6cbc3" },
+]
+
+[[release]]
+mbid = "0dc6fdf5-f427-48f3-ace4-82935639c4b7"
+title = "I’m Not the One"
+type = "single"
+date = "1985"
+tracks = [
+  { n = 1, title = "I’m Not The One (vocal / remix)", mbid = "d8a0790d-c053-45bd-9efd-21ecbbdc0825" },
+  { n = 2, title = "Heartbeat City (vocal)", mbid = "0944c696-80fb-4747-a47b-dfb9a2a3311f" },
+]
+
+[[release]]
+mbid = "6a0aae98-a45d-4b32-aa1d-df28316c882e"
+title = "Tonight She Comes"
+type = "single"
+date = "1985"
+tracks = [
+  { n = 1, title = "Tonight She Comes", mbid = "cf39c38e-6970-47d8-81b0-2a6161d02f99" },
+  { n = 2, title = "Just What I Needed", mbid = "377add36-d24f-4482-96e4-48676c5b98cd" },
+]
+
+[[release]]
+mbid = "19d79b38-6dc1-4e20-99ea-054cf8e849b7"
+title = "Why Can’t I Have You / Breakaway"
+type = "single"
+date = "1985-01-07"
+tracks = [
+  { n = 1, title = "Why Can’t I Have You", mbid = "9f0b621c-387b-4eb4-995e-c1c3385e5980" },
+  { n = 2, title = "Breakaway", mbid = "8cabb11b-b608-432d-a72b-081ab637aabd" },
+]
+
+[[release]]
+mbid = "176c8a4e-76eb-4493-877c-2c4dfbf11a47"
+title = "You Are the Girl"
+type = "single"
+date = "1987"
+tracks = [
+  { n = 1, title = "You Are the Girl", mbid = "b63de04d-e84e-4683-b041-a0e46b5d86ef" },
+  { n = 2, title = "Ta Ta Wayo Wayo", mbid = "23c2b03b-4507-43e7-8656-275a134df64c" },
+  { n = 3, title = "Tonight She Comes", mbid = "cf39c38e-6970-47d8-81b0-2a6161d02f99" },
+]
+
+[[release]]
+mbid = "325fb14f-d971-39c6-a78d-e6cc790164ab"
+title = "Door to Door"
+type = "album"
+date = "1987-08-11"
+tracks = [
+  { n = 1, title = "Leave or Stay", mbid = "1f207ea9-9833-40c7-871d-a46df5868f7e" },
+  { n = 2, title = "You Are the Girl", mbid = "cfb6cd56-7faa-47c4-955a-f3d61ea3496f" },
+  { n = 3, title = "Double Trouble", mbid = "34b0ffe4-8347-40a1-b5ca-96a8a2911cdd" },
+  { n = 4, title = "Fine Line", mbid = "5f956842-d25a-4318-a36b-70aafe75f4a8" },
+  { n = 5, title = "Everything You Say", mbid = "74972035-7358-4e31-aea1-07a43fea3e76" },
+  { n = 6, title = "Ta Ta Wayo Wayo", mbid = "23c2b03b-4507-43e7-8656-275a134df64c" },
+  { n = 7, title = "Strap Me In", mbid = "4e21700a-3fb9-4024-9416-bef4db7f4655" },
+  { n = 8, title = "Coming Up You", mbid = "f1233556-17b1-445d-b9a5-ad0130e67df1" },
+  { n = 9, title = "Wound Up on You", mbid = "162cd4a0-6028-4bb3-b788-486a17961d7d" },
+  { n = 10, title = "Go Away", mbid = "09b2d3e5-ba22-4677-ab63-f05cf88b1c61" },
+  { n = 11, title = "Door to Door", mbid = "a3c9d5d5-630f-4531-8156-d45212e4de21" },
+]
+
+[[release]]
+mbid = "318b1603-6685-42dd-a01d-880cfd6d99af"
+title = "Sad Song"
+type = "single"
+date = "2011-04-16"
+tracks = [
+  { n = 1, title = "Sad Song", mbid = "624a8fc4-fcab-4acc-b24e-8f330612b297" },
+  { n = 2, title = "Blue Tip", mbid = "86edfcd1-dbe5-422a-92a0-99d685a2662c" },
+]
+
+[[release]]
+mbid = "752631da-6546-4551-ab44-0f77f9c6b13d"
+title = "Move Like This"
+type = "album"
+date = "2011-05-06"
+tracks = [
+  { n = 1, title = "Blue Tip", mbid = "dc8bc236-fa22-44e3-b511-81415865c2da" },
+  { n = 2, title = "Too Late", mbid = "5274df43-61f7-4c3e-9daa-6d6511558f68" },
+  { n = 3, title = "Keep On Knocking", mbid = "b4c19fdd-2118-4643-b042-422e79e9563b" },
+  { n = 4, title = "Soon", mbid = "88fd077b-246d-4200-9f55-036dc53e4535" },
+  { n = 5, title = "Sad Song", mbid = "624a8fc4-fcab-4acc-b24e-8f330612b297" },
+  { n = 6, title = "Free", mbid = "0083fe2c-057e-4bc1-b082-26566e516b11" },
+  { n = 7, title = "Drag On Forever", mbid = "160d519e-9d5c-48ab-b495-8217d0d04803" },
+  { n = 8, title = "Take Another Look", mbid = "07bcca29-a5b0-4f9b-b86f-e431b8a15091" },
+  { n = 9, title = "It’s Only", mbid = "591470da-a233-4991-9441-e9c7c1ab3dd2" },
+  { n = 10, title = "Hits Me", mbid = "050dd768-d1dc-425d-9186-0a7d693e0e65" },
+]
+
+[[release]]
+mbid = "31eb82d1-9a5e-430e-b817-c7e384c8eaaa"
+title = "Drive (symphonic version)"
+type = "single"
+date = "2018-11-09"
+spotify = "3cKUpGIBDfEsXwABHXLfsp"
+tracks = [
+  { n = 1, title = "Drive (symphonic version)", mbid = "245d6943-a7c1-48ce-a944-2bf09c60530b" },
+]
+
+[[release]]
+mbid = "75d808c1-214e-412c-bc3a-679aef4b5f3c"
+title = "The Cars at Live Aid (Live at John F. Kennedy Stadium, 13th July 1985)"
+type = "single"
+date = "2021-04-26"
+tracks = [
+  { n = 1, title = "Just What I Needed [Live at John F. Kennedy Stadium, 13th July 1985]", mbid = "57540bae-8b86-4f27-bbca-56a7b631b415" },
+  { n = 2, title = "Heartbeat City [Live at John F. Kennedy Stadium, 13th July 1985]", mbid = "255f7ef9-760e-47f1-9000-4e2540c9c16a" },
+]

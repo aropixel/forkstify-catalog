@@ -1,0 +1,716 @@
+format = 1
+artists = [
+  "6e8f82ea-9e6d-4fdd-9b32-32feef13186b",  # Robert Glasper
+  "0ec3c9dc-45e7-4bc1-9813-a866acaae772",  # Robert Glasper Experiment
+]
+
+[[release]]
+mbid = "7d899751-8bab-4f11-acc4-172b539e904b"
+title = "Brotherhood"
+type = "album"
+date = "2002-01-01"
+tracks = [
+  { n = 1, title = "Brotherhood", mbid = "92e29bf7-e101-456b-ab78-662cc04857c8" },
+  { n = 2, title = "Values & Imperatives", mbid = "7c503daa-38b7-4c2e-8c87-a85bad59c965" },
+  { n = 3, title = "Splendour", mbid = "e5af8e3c-ace0-45bc-8238-1a3ff8778f57" },
+  { n = 4, title = "Amen", mbid = "3fe05b31-4518-4317-8535-707449c2b844" },
+  { n = 5, title = "Predator", mbid = "82097857-ba56-43ed-aad5-bb32b3921c26" },
+  { n = 6, title = "Epiphany", mbid = "9c151f0f-ac48-440f-92b5-e0babfc8cc8d" },
+  { n = 7, title = "Excerpt", mbid = "775f1051-2e20-4271-9a9f-c7ce4f06daf3" },
+  { n = 8, title = "Saouse", mbid = "65b1d77c-7aa5-4ece-ae2f-cce6bbf2483f" },
+  { n = 9, title = "The Unsung Hero", mbid = "79dfbe54-0cfe-450a-9c7b-0857b822d0ac" },
+]
+
+[[release]]
+mbid = "288bb6c5-17ca-3322-9713-0d0865660fc0"
+title = "Canvas"
+type = "album"
+date = "2005-10-04"
+tracks = [
+  { n = 1, title = "Rise and Shine", mbid = "052c4792-196b-47e4-be97-65a6d64bf253" },
+  { n = 2, title = "Canvas", mbid = "66c88b13-bd16-4406-923d-b133ff7e8024" },
+  { n = 3, title = "Portrait of an Angel", mbid = "3451fca6-b423-448f-befc-81cda145a1b6" },
+  { n = 4, title = "Enoch's Meditation", mbid = "8d54b36e-a1f2-4270-9591-da08f2113cbc" },
+  { n = 5, title = "Centerlude", mbid = "b9dd6f39-fe10-48cc-a2c3-428f34a95bf8" },
+  { n = 6, title = "Jelly's Da Beener", mbid = "1163214e-b65b-460a-bc28-44ebb4070f2b" },
+  { n = 7, title = "Chant", mbid = "f084fb64-9757-4586-a77e-12157097edbd" },
+  { n = 8, title = "Riot", mbid = "17fa8f28-4994-4388-b5c7-7c4770676e88" },
+  { n = 9, title = "North Portland", mbid = "3c84cf41-4f4b-4a7e-8d57-c868e39ca2b7" },
+  { n = 10, title = "I Remember", mbid = "06e68796-6bab-460e-b7ac-78c708c9a0b0" },
+]
+
+[[release]]
+mbid = "5ddd2fc8-6abb-369e-9469-391f06736820"
+title = "Blue Note Jazz Series: Robert Glasper"
+type = "single"
+date = "2006-06-06"
+tracks = [
+  { n = 1, title = "Of Dreams to Come", mbid = "7d1f323d-dfb6-45f3-9f6c-5fcb9d83681a" },
+  { n = 2, title = "In Your Own Sweet Way", mbid = "583f9730-1262-428b-a338-79119c1e7f09" },
+  { n = 3, title = "Monk's Dream", mbid = "413f2696-9431-4a86-9a55-8c7d17156e86" },
+]
+
+[[release]]
+mbid = "4c76ccd5-778e-37f0-b19a-b766735e23e7"
+title = "In My Element"
+type = "album"
+date = "2007-03-20"
+tracks = [
+  { n = 1, title = "G & B", mbid = "738b5c0f-ff72-45b7-afd8-5fc6b71297ec" },
+  { n = 2, title = "Of Dreams to Come", mbid = "6ded55a9-c814-476d-bdef-cd01a72fb3b5" },
+  { n = 3, title = "F.T.B.", mbid = "c004c4f0-47a9-448b-8b88-0f6b463dc407" },
+  { n = 4, title = "Y'Outta Praise Him (intro)", mbid = "7a6a4d81-1522-41bc-9304-4961e8d95a56" },
+  { n = 5, title = "Y'Outta Praise Him", mbid = "996b8845-218e-43bb-91dd-d933df698207" },
+  { n = 6, title = "Beatrice", mbid = "f52fdb2c-3df6-47d7-bb0f-8c6449d9c5ca" },
+  { n = 7, title = "Maiden Voyage / Everything in Its Right Place", mbid = "07bc25a0-f4ca-4f3c-94e3-fcbcb62cf71c" },
+  { n = 8, title = "J Dillalude", mbid = "15666598-ff9e-4ccd-b320-a6bfab294ffd" },
+  { n = 9, title = "Silly Rabbit", mbid = "ea6c20a6-054c-4aef-ad10-8df13d66232f" },
+  { n = 10, title = "One for 'Grew", mbid = "0aafb47b-296d-4d79-bf17-efb11ac5c042" },
+  { n = 11, title = "Tribute", mbid = "aa9de761-a20d-4d36-a8f9-829129ba5e50" },
+]
+
+[[release]]
+mbid = "de7f5823-a2d1-490b-9f38-6cb9468aa6f4"
+title = "Double Booked"
+type = "album"
+date = "2009-01-01"
+tracks = [
+  { n = 1, title = "Intro", mbid = "4313c07b-3aef-4b26-aa59-73cb42fc5964" },
+  { n = 2, title = "No Worries", mbid = "7420dabf-6454-4f9a-9c05-584ee5e89fe7" },
+  { n = 3, title = "Yes I’m Country (and That’s OK)", mbid = "2d095d07-f411-4c96-a548-547602832a03" },
+  { n = 4, title = "Downtime", mbid = "20462712-1bfd-4bc2-9e7f-5db0ab4b7821" },
+  { n = 5, title = "59 South", mbid = "36db0bdf-f2df-4a81-af75-eb60149398a1" },
+  { n = 6, title = "Think of One", mbid = "573c7076-9e19-4b6f-af44-505d1372a737" },
+  { n = 7, title = "4eva", mbid = "decd230a-d778-434e-9fd0-879babc2fbc8" },
+  { n = 8, title = "Butterfly", mbid = "c4107733-d69a-4d31-b251-441fb544c710" },
+  { n = 9, title = "Festival", mbid = "41ba7add-0868-4b09-8abc-63e1372dd614" },
+  { n = 10, title = "For You", mbid = "f82e6037-bc3e-4747-b4ec-e75d24855329" },
+  { n = 11, title = "All Matter", mbid = "e13783de-619c-46e6-b40c-beabf51dc41d" },
+  { n = 12, title = "Open Mind", mbid = "5fde4eb1-cbbc-4654-89e3-bdeec27c4644" },
+]
+
+[[release]]
+mbid = "d6854256-3ac0-4827-b7fd-9858ade2d082"
+title = "Ah Yeah"
+type = "single"
+date = "2011-12-30"
+tracks = [
+  { n = 1, title = "Ah Yeah", mbid = "b6781239-be28-4287-be54-63e50feb4ed5" },
+]
+
+[[release]]
+mbid = "dc7a73e4-b92a-4000-8ae5-d87492dfcbb1"
+title = "Black Radio"
+type = "album"
+date = "2012-02-22"
+spotify = "1KO7iPWZYqc7LPgYigBabM"
+tracks = [
+  { n = 1, title = "Lift Off / Mic Check", mbid = "5fedcaad-63fc-441b-91ed-fe3a742eeeb9" },
+  { n = 2, title = "Afro Blue", mbid = "971aaf71-ea8e-4ef5-93dc-fe7af701f9e0" },
+  { n = 3, title = "Cherish the Day", mbid = "44a58d7b-4af6-4b11-af85-a990281c7146" },
+  { n = 4, title = "Always Shine", mbid = "cf91ed9c-8224-4874-b3da-639b67e0cc5d" },
+  { n = 5, title = "Gonna Be Alright (F.T.B.)", mbid = "02ac620b-c89c-4a5a-bf78-9e911cf5df67" },
+  { n = 6, title = "Move Love", mbid = "4b6f01e6-de12-4d97-a45f-a4df8991317a" },
+  { n = 7, title = "Ah Yeah", mbid = "7e7e11f4-41aa-48a3-89d6-f8cf2ea3644a" },
+  { n = 8, title = "The Consequences of Jealousy", mbid = "91872bb9-4c28-4881-ae87-0d9f5b044d5c" },
+  { n = 9, title = "Why Do We Try", mbid = "b6676fe7-b884-4512-b026-e513e7d23f25" },
+  { n = 10, title = "Black Radio", mbid = "c2590454-d49b-459d-b3e9-de2e4087e4d3" },
+  { n = 11, title = "Letter to Hermione", mbid = "0dcac595-47f6-4529-8e07-e1fad5bdf1ba" },
+  { n = 12, title = "Smells Like Teen Spirit", mbid = "8e54e1db-b5ab-40e9-8b11-370591f74f06" },
+  { n = 13, title = "Fever", mbid = "505cd799-97cc-4f26-9a7e-b98bc22b7543" },
+]
+
+[[release]]
+mbid = "e4288ade-7d4e-40ac-b277-ee6c24eb8f23"
+title = "Black Radio Recovered: The Remix EP"
+type = "ep"
+date = "2012-10-05"
+spotify = "7ghmfIJeLHIMSwj8VoXnBl"
+tracks = [
+  { n = 1, title = "Afro Blue (9th Wonder’s Blue Light Basement remix)", mbid = "fc0a0fa9-c7a5-4a88-a781-72c6f0a863f0" },
+  { n = 2, title = "Black Radio (Pete Rock remix)", mbid = "e0eb09d0-a0fb-49b0-943f-23ae9a059780" },
+  { n = 3, title = "The Consequences of Jealousy (Georgia Anne Muldrow’s Sassy Geemix)", mbid = "6aa551cb-61b3-46cd-bd6b-4dbe581e6783" },
+  { n = 4, title = "Twice (?uestlove’s Twice Baked remix)", mbid = "2f5126bc-f014-4ee4-be22-2e7f4421c17f" },
+  { n = 5, title = "Letter to Hermione (Robert Glasper and Jewels remix)", mbid = "cedbce19-5a29-4511-904e-34b9e4894428" },
+  { n = 6, title = "Dillalude #2", mbid = "07d9f0e3-14ef-45ea-b46f-d6989a5317cd" },
+]
+
+[[release]]
+mbid = "99d9e4d2-d07b-4cd1-b94c-dcad78a7d609"
+title = "Black Radio 2"
+type = "album"
+date = "2013-05-13"
+spotify = "0tRULpaHJgfCdK8EpQjEpm"
+tracks = [
+  { n = 1, title = "Baby Tonight (Black Radio 2 Theme) / Mic Check 2", mbid = "781ca967-6373-4586-bb3d-6bc145f4b8c2" },
+  { n = 2, title = "I Stand Alone", mbid = "b884778a-a22f-4c98-80e6-5f59c6fa62a0" },
+  { n = 3, title = "What Are We Doing", mbid = "99a56f9e-521a-4ed6-a228-d12fc3eb38ec" },
+  { n = 4, title = "Calls", mbid = "d4baa9c0-1c48-4f63-99c0-f0b9c1feafd5" },
+  { n = 5, title = "Worries", mbid = "9c7be02e-2f8e-4555-912b-53143d0d0a9e" },
+  { n = 6, title = "Trust", mbid = "11ebc8a1-f7eb-4c1b-9b17-60eaf6dd346b" },
+  { n = 7, title = "Yet to Find", mbid = "95e9f274-aa28-425d-86d6-bb8d7bc98e00" },
+  { n = 8, title = "You Own Me", mbid = "852fb5e6-3693-471b-b435-5555dfc33395" },
+  { n = 9, title = "Let It Ride", mbid = "07e07920-81b1-4407-b814-a94a39920524" },
+  { n = 10, title = "Persevere", mbid = "5b869783-94da-45af-9ed0-107b372c230b" },
+  { n = 11, title = "Somebody Else", mbid = "25280383-3ebc-4de9-8c3b-85ee792da86f" },
+  { n = 12, title = "Jesus Children", mbid = "e9277798-ba31-40f9-ae60-2c17df54b114" },
+  { n = 13, title = "Big Girl Body", mbid = "8e14b9ce-ca6d-4425-8592-b5debd62391d" },
+  { n = 14, title = "I Don’t Even Care", mbid = "b5722d11-4115-4e4f-ba3d-a0c3ed80e90c" },
+  { n = 15, title = "Lovely Day", mbid = "afaf6efc-334e-495a-9a47-ba758428776c" },
+  { n = 16, title = "Trust (alternate version)", mbid = "807ee196-fb7e-4946-a2b6-f79bac8f4f93" },
+]
+
+[[release]]
+mbid = "3e20b49a-d830-4569-959a-e0eb88f6e0a8"
+title = "Let It Ride"
+type = "single"
+date = "2013-10-08"
+tracks = [
+  { n = 1, title = "Let It Ride", mbid = "07e07920-81b1-4407-b814-a94a39920524" },
+]
+
+[[release]]
+mbid = "0266ba3f-6b1a-440a-9088-817436c732ac"
+title = "Porter Chops Glasper"
+type = "ep"
+date = "2013-11-29"
+spotify = "2871kt1LPn9axtnloBnvIw"
+tracks = [
+  { n = 1, title = "Calls (Mr Porter remix)", mbid = "a5562a64-e392-4c5f-b4ec-360accc2ef6d" },
+  { n = 2, title = "Calls (Mr Porter remix/instrumental)", mbid = "21b11028-1cee-4fdc-a6a2-7bc741a2e913" },
+  { n = 3, title = "Porter Chops Glasper (Mr. Porter remix)", mbid = "864571e0-8cc4-4b49-ad91-949fcfa9c0c7" },
+]
+
+[[release]]
+mbid = "f48706cd-9c2a-4951-86ac-b531b99bcc5b"
+title = "Already There"
+type = "single"
+date = "2014-05-23"
+tracks = [
+  { n = 1, title = "Already There", mbid = "03b687c4-19ba-45bd-9bb0-99d356abf8f1" },
+]
+
+[[release]]
+mbid = "9bb2304c-d73f-440d-9a51-daf6f17ec69d"
+title = "Have Yourself a Merry Little Christmas"
+type = "single"
+date = "2014-12-25"
+tracks = [
+  { n = 1, title = "Have Yourself a Merry Little Christmas", mbid = "8dbcc17c-888b-4e55-bacb-9c58fbf514ac" },
+]
+
+[[release]]
+mbid = "b28c9179-0563-4bb2-a774-e9fc5e61c676"
+title = "Ghetto Walkin'"
+type = "single"
+date = "2016-04-16"
+tracks = [
+  { n = 1, title = "Ghetto Walkin'", mbid = "dfe0de10-1a77-4dcd-9e6d-9db67f35fcdb" },
+  { n = 2, title = "The Ghetto Walk", mbid = "7ff7d286-a086-4381-b329-c4247694fd5d" },
+]
+
+[[release]]
+mbid = "2d8cb92b-4fbc-4e6b-9aec-8eb2ffbb2559"
+title = "Everything’s Beautiful"
+type = "album"
+date = "2016-05-27"
+spotify = "0DI27qIRQRFkXrMvHxj9yh"
+tracks = [
+  { n = 1, title = "Talking Shit", mbid = "20e43be9-99a2-4cd5-b23b-31d800ebd868" },
+  { n = 2, title = "Ghetto Walkin’", mbid = "dfe0de10-1a77-4dcd-9e6d-9db67f35fcdb" },
+  { n = 3, title = "They Can’t Hold Me Down", mbid = "d21b5c3f-241d-45c3-9a9a-36f341fa15e9" },
+  { n = 4, title = "Maiysha (So Long)", mbid = "c9a2fdd7-10fe-407c-9019-87b046325155" },
+  { n = 5, title = "Violets", mbid = "df5b8d6b-73c4-41cc-8dc1-5ae013303a8a" },
+  { n = 6, title = "Little Church (remix)", mbid = "39a1ba87-40c7-49b3-9594-d91fe0b18976" },
+  { n = 7, title = "Silence Is the Way", mbid = "3a4ddb66-44cd-4b13-82a1-bafbe5d17f78" },
+  { n = 8, title = "Song for Selim", mbid = "c9d6379d-826d-4356-87f4-ceb0b75aded9" },
+  { n = 9, title = "Milestones (remix)", mbid = "a67c008d-5907-4ca0-b1e3-a28f808b03f8" },
+  { n = 10, title = "I’m Leaving You", mbid = "aef8dbcf-5979-426b-8637-1fc1de117882" },
+  { n = 11, title = "Right On Brotha", mbid = "48fc4d5e-0a2d-4bfd-8bf4-821ad348551c" },
+]
+
+[[release]]
+mbid = "c54e8679-8732-40bc-a84e-7c664122a58e"
+title = "ArtScience"
+type = "album"
+date = "2016-09-16"
+spotify = "3Bn4x1v0uRbt2JwkxVg7Wu"
+tracks = [
+  { n = 1, title = "This Is Not Fear", mbid = "5a6c7d84-4626-4eee-9f44-cc49f099cee5" },
+  { n = 2, title = "Thinkin Bout You", mbid = "657d48cd-f4fd-4394-a3a2-3a77f853d50e" },
+  { n = 3, title = "Day to Day", mbid = "bccbb28a-73bb-43e0-9b98-dd07338b7a8c" },
+  { n = 4, title = "No One Like You", mbid = "ea867725-958f-49dc-9405-81d6c3be1026" },
+  { n = 5, title = "You and Me", mbid = "c33d224d-243e-4c5a-b649-aad746392af9" },
+  { n = 6, title = "Tell Me a Bedtime Story", mbid = "7cc384e9-b163-4aa8-8ab6-ed6e9388b4f8" },
+  { n = 7, title = "Find You", mbid = "892bc606-ef71-49c6-b5eb-8b5a252e0244" },
+  { n = 8, title = "In My Mind", mbid = "aade12f2-8a75-4e15-b10a-1ab29ab3f78d" },
+  { n = 9, title = "Hurry Slowly", mbid = "4b9d2a48-e777-4e0e-bc3e-c473348c613f" },
+  { n = 10, title = "Written in Stone", mbid = "3430f277-0722-47c7-bafe-3d2d8f8e6e57" },
+  { n = 11, title = "Let’s Fall in Love", mbid = "86391a73-8efb-4c8e-b9f6-7a3324d648d1" },
+  { n = 12, title = "Human", mbid = "a6b7857c-6dfb-4eca-91b5-a6baecae87e8" },
+]
+
+[[release]]
+mbid = "3ee5070d-c76d-4a88-a92f-c0950cb09ee1"
+title = "The ArtScience Remixes"
+type = "ep"
+date = "2018-04-13"
+spotify = "62JcJAgTFI06FHviKCdrro"
+tracks = [
+  { n = 1, title = "Intro", mbid = "7d75e64f-49b9-4b9d-9729-6b627d9d247a" },
+  { n = 2, title = "No One Like You", mbid = "b8ec7481-4223-42bf-9aeb-28c8ed90f610" },
+  { n = 3, title = "Thinkin Bout You", mbid = "a0a35d3f-f846-4235-85fd-fb38320380bb" },
+  { n = 4, title = "Day to Day (KAYTRANADA remix)", mbid = "0f22de20-a721-44ba-8816-cd1e35df4ff7" },
+  { n = 5, title = "Name Drop (interlude)", mbid = "5bdf5da5-d1b2-4f2f-b13b-6aa8d56222a2" },
+  { n = 6, title = "Find You", mbid = "8e951d97-dfa6-4891-9f2c-1d556ee4bade" },
+  { n = 7, title = "Written in Stone (KAYTRANADA remix)", mbid = "1cbd3567-51ed-4d23-bac4-2930240c6bf0" },
+  { n = 8, title = "Outro", mbid = "94b1cbb7-d4ce-4521-a9cf-81552799fcab" },
+]
+
+[[release]]
+mbid = "467876f9-715e-41cb-a39f-bc6b5f39f924"
+title = "Take Me I’m Yours"
+type = "single"
+date = "2019-01-11"
+spotify = "6FrsPpBXPLIZ6nPvDzhJ2K"
+tracks = [
+  { n = 1, title = "Take Me I’m Yours", mbid = "d2217080-b7d0-4580-a279-67c71b04df5d" },
+  { n = 2, title = "Take Me I’m Yours (Instrumental)", mbid = "16eb12df-329a-40fd-8860-dc477c4c9bbf" },
+]
+
+[[release]]
+mbid = "af3b387e-4dc4-49d1-aee8-f8c467958f10"
+title = "Fuck Yo Feelings"
+type = "album"
+date = "2019-10-03"
+spotify = "5SFtk75uqfjUGXEjLsgdMl"
+tracks = [
+  { n = 1, title = "Intro", mbid = "251666e2-36eb-4c36-a5d1-06252f14fc52" },
+  { n = 2, title = "This Changes Everything", mbid = "b7428386-dfab-41fc-9b85-a33411031558" },
+  { n = 3, title = "Gone", mbid = "e63946bc-738e-4454-b077-36a9d33a5945" },
+  { n = 4, title = "Let Me In", mbid = "5d315484-2751-4c1d-8981-49d7b58dd72f" },
+  { n = 5, title = "In Case You Forgot", mbid = "87895f9c-a428-4a39-83ab-12eaa60347d2" },
+  { n = 6, title = "Indulging In Such", mbid = "4bd03561-e975-4caa-96f9-c318280560c2" },
+  { n = 7, title = "Fuck Yo Feelings", mbid = "0eb8c791-04e8-4229-b88b-850704fa6acc" },
+  { n = 8, title = "Endangered Black Woman", mbid = "3eac4861-f1b3-4fa6-a0a7-d12906730408" },
+  { n = 9, title = "Expectations", mbid = "7d184398-0cc0-4843-9e98-0abb8fe489d2" },
+  { n = 10, title = "All I Do", mbid = "fdf84b46-97ce-4742-9b80-ad727f75c57b" },
+  { n = 11, title = "Aah Whoa", mbid = "54c1cf6b-86b2-4b83-aef6-63e0262fac95" },
+  { n = 12, title = "I Want You", mbid = "286abc76-9587-47f6-8ece-b5cc8ad0fdd1" },
+  { n = 13, title = "Trade In Bars Yo", mbid = "481ac379-4324-426b-a1cb-6f7c70aba7ce" },
+  { n = 14, title = "DAF Fall Out", mbid = "eae94cda-f9ff-4730-8736-6ad62c27a2c0" },
+  { n = 15, title = "Sunshine", mbid = "0ac823c1-e9b7-48ae-9efa-158797e50c25" },
+  { n = 16, title = "Liquid Swords", mbid = "72bc4d42-0c82-4d75-8d38-cce5fde5f30d" },
+  { n = 17, title = "Daf Ftf", mbid = "358874ef-998f-42cd-a097-952f8b17cefe" },
+  { n = 18, title = "Treal", mbid = "fa533511-a5bd-4517-aaa5-f2a57dceb5e2" },
+  { n = 19, title = "Cold", mbid = "1f9ce77c-d80e-4833-93aa-2f158e0ac0a0" },
+]
+
+[[release]]
+mbid = "68bba7da-7292-4d99-836e-6e757bb4d0a3"
+title = "The Photograph (Original Motion Picture Soundtrack)"
+type = "album"
+date = "2020-02-07"
+spotify = "4SndzVji10UbsG89tvlAJ3"
+tracks = [
+  { n = 1, title = "Fade Away", mbid = "7a50d981-09ac-4c09-ac4f-5ba52d61bfb8" },
+  { n = 2, title = "Tempted", mbid = "a9ac8ddc-8ff9-4dc3-b5b2-7ae430e3dcda" },
+  { n = 3, title = "Opening", mbid = "a37a2db3-a410-49f8-942e-190e4909dd85" },
+  { n = 4, title = "The Wake", mbid = "fcb4c0b3-4d92-4e25-a2e5-b094b6ee1f0d" },
+  { n = 5, title = "Exhibit", mbid = "11d0a8ac-8c63-4dbd-99fe-44d7418dcff7" },
+  { n = 6, title = "Michael Helps Mae", mbid = "e4f18b4f-9105-49ea-9ccc-341a3b7368c5" },
+  { n = 7, title = "Dark Room", mbid = "a6b25535-e2a2-4142-a468-61e359b45274" },
+  { n = 8, title = "Alarms", mbid = "ae749fb2-f756-4925-acf6-ec7bf38c289d" },
+  { n = 9, title = "Violets Kitchen", mbid = "c2654e82-99f3-4aef-bd4b-3d46baa53655" },
+  { n = 10, title = "Christina Leaves", mbid = "2b6ff0e1-ff3c-42d4-b69c-d7724bb93fd5" },
+  { n = 11, title = "Michael Sees Mae", mbid = "078ff92b-b2a6-4990-9096-d7b862fc5420" },
+  { n = 12, title = "Michael’s Theme", mbid = "1f62b505-f30b-48ef-9979-56c99aba82ce" },
+  { n = 13, title = "After The Storm", mbid = "5043bc27-8cb2-4228-9bf8-a1da4e5787dc" },
+  { n = 14, title = "London", mbid = "e17f1642-0d98-4641-8398-388c2822fd77" },
+  { n = 15, title = "Comfortable", mbid = "08242f7e-f3b6-482e-b916-20ed11241f1f" },
+]
+
+[[release]]
+mbid = "39ee23ae-4768-424c-88b3-8dcc3999800b"
+title = "Better Than I Imagined"
+type = "single"
+date = "2020-08-27"
+spotify = "2AS4H3CIUtrIzrK1UbsvWW"
+tracks = [
+  { n = 1, title = "Better Than I Imagined", mbid = "a9eaa9d6-ea6f-492b-b065-bf18810379de" },
+]
+
+[[release]]
+mbid = "a891a28d-20de-4482-9384-25d60d160143"
+title = "Dillalude Suite"
+type = "single"
+date = "2020-11-03"
+tracks = [
+  { n = 1, title = "J Dillalude", mbid = "15666598-ff9e-4ccd-b320-a6bfab294ffd" },
+  { n = 2, title = "Dillalude #2", mbid = "07d9f0e3-14ef-45ea-b46f-d6989a5317cd" },
+  { n = 3, title = "Dillalude 3", mbid = "af63edd5-9465-45d0-bd1e-2147bd4cdfde" },
+  { n = 4, title = "Maiden Voyage / Everything in Its Right Place", mbid = "07bc25a0-f4ca-4f3c-94e3-fcbcb62cf71c" },
+]
+
+[[release]]
+mbid = "5ef94f77-5920-4c02-8580-a4205f932bf8"
+title = "Run the World| Season 1 (Music from the STARZ Original Series)"
+type = "album"
+date = "2021-03-01"
+tracks = [
+  { n = 1, title = "Main Theme", mbid = "2a9a9be8-7c8a-4666-9a4f-c0151ef02907" },
+  { n = 2, title = "Da Beat Ride", mbid = "5479faef-5113-45a3-b23a-879ab2e50739" },
+  { n = 3, title = "A La Harlem", mbid = "54167606-835e-41f4-b686-a5ef79152faa" },
+  { n = 4, title = "Mac N Cheese", mbid = "39189ae2-13e0-4241-9a0a-c867d61ad4fc" },
+  { n = 5, title = "Ella's Theme", mbid = "1c89ddc3-d231-49cc-a6d8-33643986e21c" },
+  { n = 6, title = "Renee's Theme", mbid = "8e9dafeb-cef6-43fe-bcba-0909d5db0b28" },
+  { n = 7, title = "Triple Red Heart You", mbid = "a6540727-f8f5-4497-8897-c146d2628e38" },
+  { n = 8, title = "Fucking Up", mbid = "efebd8da-57f5-48e1-8d75-e9f337e053c8" },
+  { n = 9, title = "Jazz Beauty Theme", mbid = "ce3674b4-4212-4e55-85f6-c362b9a9dedd" },
+  { n = 10, title = "Afrobeat Renaissance", mbid = "b8d93b2f-c6c2-4304-a114-99d5db21b0c3" },
+  { n = 11, title = "Dreaming", mbid = "a78e204b-6614-49e9-ae66-ecd22a35daa7" },
+  { n = 12, title = "Glasper Solo Piano", mbid = "6580450a-eeaa-4cb4-81f5-ce594561d772" },
+  { n = 13, title = "Whitney's Theme", mbid = "d5e05afe-3ba0-4220-a76b-8bfea605ed39" },
+  { n = 14, title = "Face the Facts", mbid = "f2324d26-1462-47cc-9451-b506a2ec4ae7" },
+  { n = 15, title = "The Abstract Theme", mbid = "5ba03d44-3bbc-4768-a735-a86f7c7edc1e" },
+  { n = 16, title = "What did you Mean?", mbid = "deb92b12-5ca6-453f-96d7-25116b9c7ef9" },
+  { n = 17, title = "Afrobeat Renaissance (Alternate Drum Mix)", mbid = "61ed1e66-9890-4d1e-b2e5-cd66011f3720" },
+  { n = 18, title = "I'm Sorry", mbid = "6189516c-97ec-4c3d-aa73-729fa1a869ed" },
+  { n = 19, title = "Mine in Time", mbid = "1cc44a1d-2be5-4609-9e62-b718e341ea94" },
+]
+
+[[release]]
+mbid = "8bda9fde-b2a5-4313-8323-70600af806e3"
+title = "Eyes Only"
+type = "single"
+date = "2021-03-17"
+spotify = "4TmH25Ba3m1n5bzPT9MV6c"
+tracks = [
+  { n = 1, title = "Eyes Only", mbid = "f04405c2-95cc-4186-8d69-4d22426dd71b" },
+]
+
+[[release]]
+mbid = "fc296343-c1f8-4ab4-b672-593842cb340d"
+title = "Live From Leimert Park"
+type = "single"
+date = "2021-07-17"
+tracks = [
+  { n = 1, title = "So.Incredible.Pkg (live From Leimert Park)", mbid = "76c9803e-6984-44f4-84d5-1de66e36119f" },
+  { n = 2, title = "This Changes Everything (live From Leimert Park)", mbid = "4e1f8768-7e3f-4071-ab7c-0d2dd4dd1470" },
+]
+
+[[release]]
+mbid = "aef7106a-310e-43dc-abfe-dfc22ff6bbf5"
+title = "Show Me Your Soul"
+type = "single"
+date = "2021-08-27"
+tracks = [
+  { n = 1, title = "Show Me Your Soul", mbid = "29a1408c-0cf5-4ccf-862f-f01b7751b024" },
+]
+
+[[release]]
+mbid = "9aa34dbc-8502-49e4-bb08-8418880626d5"
+title = "Shine"
+type = "single"
+date = "2021-10-07"
+tracks = [
+  { n = 1, title = "Shine", mbid = "5338b07a-5c19-4e2a-b218-8da210f6e2e1" },
+]
+
+[[release]]
+mbid = "63051304-797a-4620-a047-9d7144bf44fa"
+title = "Black Radio III"
+type = "album"
+date = "2022-02-25"
+spotify = "0rLSX7OMtwRHDjjCWL6tHC"
+tracks = [
+  { n = 1, title = "In Tune", mbid = "cfbb99fe-49a8-4c50-84d2-c8d6977a5234" },
+  { n = 2, title = "Black Superhero", mbid = "414efa76-98e2-4499-9eff-52a7f22d1d19" },
+  { n = 3, title = "Shine", mbid = "5338b07a-5c19-4e2a-b218-8da210f6e2e1" },
+  { n = 4, title = "Why We Speak", mbid = "bd00dd48-3a46-4b52-9252-695048dccf87" },
+  { n = 5, title = "Over", mbid = "24be45f2-f2b8-4b1c-ba77-b994f91465e7" },
+  { n = 6, title = "Better Than I Imagined", mbid = "a9eaa9d6-ea6f-492b-b065-bf18810379de" },
+  { n = 7, title = "Everybody Wants to Rule the World", mbid = "7d14bb34-71e6-4977-bbee-59858d5c1905" },
+  { n = 8, title = "Everybody Love", mbid = "d56d93c0-51c3-4f55-805b-357f3bda2403" },
+  { n = 9, title = "It Don’t Matter", mbid = "91573d30-411b-4bc2-aa58-e5dcfc6382e3" },
+  { n = 10, title = "Heaven’s Here", mbid = "add7b068-784a-4277-87cf-50363238e530" },
+  { n = 11, title = "Out of My Hands", mbid = "48d40d1a-9dc0-4fbd-8ca1-c6c786bc3e46" },
+  { n = 12, title = "Forever", mbid = "ab3a3909-a162-479d-9938-e554b1375092" },
+  { n = 13, title = "Bright Lights", mbid = "23383d4b-a0d8-445b-94b2-2e6f21fa78b1" },
+]
+
+[[release]]
+mbid = "764a2495-4ca6-4b6a-8839-c137fe5c5ec5"
+title = "Contact"
+type = "single"
+date = "2022-06-24"
+spotify = "5W8r24uHAfZZ2BvJsf5NjG"
+tracks = [
+  { n = 1, title = "Contact", mbid = "7ed4502a-834a-41e4-b19d-c286b70a5427" },
+]
+
+[[release]]
+mbid = "4e01e8a4-5974-46c2-90ef-060bc18df95d"
+title = "Therapy, Pt. 2"
+type = "single"
+date = "2022-10-10"
+spotify = "6oKK0oLdErWSkKIul6PjzF"
+tracks = [
+  { n = 1, title = "Therapy, Pt. 2", mbid = "73b804e5-0a3a-4a69-a2a3-f5541174bcda" },
+]
+
+[[release]]
+mbid = "a14b4c74-1343-45dc-bfd6-e1bd39cfe1d5"
+title = "Let It Ride (from “Norah Jones Is Playing Along” podcast)"
+type = "single"
+date = "2023-04-14"
+spotify = "4C3DMnehzEcys0OYqOuH1G"
+tracks = [
+  { n = 1, title = "Let It Ride (from “Norah Jones Is Playing Along” podcast)", mbid = "3628b28d-3c16-48b2-a65d-f2013bce70dd" },
+]
+
+[[release]]
+mbid = "427f3792-737a-4024-92d9-35be9b352054"
+title = "What Love Can Do"
+type = "single"
+date = "2023-06-30"
+spotify = "2jAju7615SAS3Lag8ckUTs"
+tracks = [
+  { n = 1, title = "What Love Can Do", mbid = "ee927a5d-eb01-4ea7-b9d2-4506dc310de7" },
+]
+
+[[release]]
+mbid = "cf0f3afc-1a0e-41d1-ad99-92b0e5d57d89"
+title = "Back To Love"
+type = "single"
+date = "2023-07-14"
+spotify = "0MZOBJmTVwcxhlAkVmuhN7"
+tracks = [
+  { n = 1, title = "Back To Love", mbid = "f5adc099-c084-47ce-9991-c91873e7f230" },
+]
+
+[[release]]
+mbid = "fa51e5a7-b974-46e6-a569-9693628f69fc"
+title = "Run The World: Season 2 (Music from the STARZ Original Series)"
+type = "album"
+date = "2023-07-27"
+tracks = [
+  { n = 1, title = "Back To Love", mbid = "451dc75d-b0a1-46a5-816a-4bcb669ad13e" },
+  { n = 2, title = "I Hope You Thrive", mbid = "c5c19080-542c-4380-b243-929a258bc4a1" },
+  { n = 3, title = "Avoiding Radha", mbid = "717d9c3d-965d-4e5f-b45d-70eb1b706720" },
+  { n = 4, title = "New Potential", mbid = "7bf1a5f2-b386-4f43-ae69-1ab5013d1e86" },
+  { n = 5, title = "Renee's New Friend", mbid = "f1785ab0-64ab-4e8e-b470-764e8ba89c7a" },
+  { n = 6, title = "Therapy Montage", mbid = "306c52f2-5159-47b7-af5f-343a2fe9e63e" },
+  { n = 7, title = "Had A Panic Attack", mbid = "5fe24c54-6c03-4682-a4df-4fc305ef5f09" },
+  { n = 8, title = "Don’t Embarrass Me", mbid = "8d58afca-406e-41b8-95a7-267b88484ed0" },
+  { n = 9, title = "What Love Can Do", mbid = "f2dd13ce-c8c6-40a0-89c9-85e1d77dfef5" },
+  { n = 10, title = "Oh You Care", mbid = "31bfc87d-6607-4b2c-b0c5-b68c759498ea" },
+  { n = 11, title = "Apartment Conversation", mbid = "7226ed2a-32a0-433a-b79b-ca696a7ec9f8" },
+  { n = 12, title = "Mink Stole", mbid = "80743d68-8ff2-46db-9d17-f9048bb3e38a" },
+  { n = 13, title = "Ola Visits", mbid = "6ad8ffd5-4ff1-4372-930a-b0924cc3f4b3" },
+  { n = 14, title = "Rashad Asks Sondi Out", mbid = "32593565-63ac-45ca-8e42-be2db53849bf" },
+  { n = 15, title = "Marry Me Again", mbid = "6414cf59-c8e1-4a1a-b030-fa9c15104f2b" },
+  { n = 16, title = "Langley Fellowship", mbid = "c95f3601-f4c4-4bed-aa89-707331c2f1fc" },
+]
+
+[[release]]
+mbid = "f281c4d0-9fe1-4785-840c-57d59af8f24b"
+title = "The Winning Time Sessions: Season One (HBO Original Series Soundtrack)"
+type = "album"
+date = "2023-08-11"
+tracks = [
+  { n = 1, title = "Sex and Basketball", mbid = "cc845b37-7c6f-4546-aa7b-cab8643c2d32" },
+  { n = 2, title = "Welcome to La", mbid = "e43f4015-6ada-4f74-834a-3a919f23bdb2" },
+  { n = 3, title = "We'll Get It", mbid = "b55e098f-7d82-41f5-a7e4-36a05551d8ee" },
+  { n = 4, title = "Momma's House", mbid = "c7672769-282e-44f7-b112-9e4c81f14506" },
+  { n = 5, title = "Training Camp (Palm Springs)", mbid = "7969e02a-af4d-416e-af3b-34a6ccacb28b" },
+  { n = 6, title = "Showtime", mbid = "8d6cd581-ab70-438a-95fd-71adfb02da67" },
+  { n = 7, title = "1969", mbid = "119be5b0-fe1f-4dad-8c0d-133b085ebe39" },
+  { n = 8, title = "Reflections", mbid = "36e76751-5209-4cd2-bbdd-b408e967891f" },
+  { n = 9, title = "Magic on the Court", mbid = "f66504b4-ff6a-4d9b-aa23-0a1fec93d661" },
+  { n = 10, title = "Family", mbid = "ef4f4e0c-d29a-409a-86b5-a9244bd1b927" },
+  { n = 11, title = "Players", mbid = "0f21f8c8-9810-40b1-829e-36fc8c13b04d" },
+  { n = 12, title = "Cap", mbid = "dbea17de-128f-47cc-a62a-12dcb161956b" },
+  { n = 13, title = "Taking Over", mbid = "4f25622f-26c9-45aa-9aad-f18b26599d79" },
+  { n = 14, title = "Wyoming", mbid = "fd734488-974c-4d29-b140-44f41eaf3321" },
+  { n = 15, title = "A Word With You", mbid = "d83fc226-9ace-40b8-9a75-2fbc1becc97c" },
+  { n = 16, title = "Tark", mbid = "12a06f0c-c36d-44e3-8d3f-ebc57037c01f" },
+  { n = 17, title = "All Is Well in Chaos", mbid = "16b6a860-6497-4570-8692-51043dc07069" },
+  { n = 18, title = "Basketball and Jazz", mbid = "17983d00-bad6-4320-bd7b-b199b1c70f9c" },
+  { n = 19, title = "Guitar and Bass Story", mbid = "0f80c1c6-0e1a-489d-8234-58a7f116479c" },
+  { n = 20, title = "Nike", mbid = "b2c92c6b-c22a-4353-a4fa-9cd2e90f9c94" },
+  { n = 21, title = "Invisible Man", mbid = "55f3da7e-739b-46d4-8a62-19cde287b922" },
+  { n = 22, title = "Acceptable Loss", mbid = "87602a33-2365-4268-93c6-3c5cd9c9c11e" },
+  { n = 23, title = "The Joint #1", mbid = "58f2256d-611c-4e25-8418-0a846da3e61a" },
+  { n = 24, title = "The Joint #2", mbid = "89af4bc6-d3dd-4e1a-a97d-672d49906264" },
+  { n = 25, title = "Endgame", mbid = "22e36342-14ce-49ca-8826-db97bfb00475" },
+  { n = 26, title = "Champions", mbid = "7b4fdae3-8145-49db-ac3d-9cb9c348793e" },
+  { n = 27, title = "Kurupt'N Los Angeles", mbid = "7469768e-62d0-490e-9305-59290fc20f8b" },
+]
+
+[[release]]
+mbid = "d7a4a80f-1a92-4f26-99b9-b4b06da00851"
+title = "The Winning Time Sessions: Season 2 (Soundtrack from the HBO Original Series)"
+type = "album"
+date = "2023-09-15"
+tracks = [
+  { n = 1, title = "Jerry Buss Has a Plan", mbid = "fc391223-c4b6-442e-8f2b-13160304e95b" },
+  { n = 2, title = "Prove 'Em Wrong", mbid = "fffb36e0-c4ac-4f45-9c1a-bf655e48d4a1" },
+  { n = 3, title = "Money Ball", mbid = "1c707a16-5184-4dcc-87b3-eb36c9675638" },
+  { n = 4, title = "Magic's Injury", mbid = "295a54c9-63aa-4c99-a896-b290a82f2266" },
+  { n = 5, title = "Pickfair", mbid = "96e9f2c3-9e4d-4ec8-8149-fe7c6b70193f" },
+  { n = 6, title = "Magic Calling", mbid = "363ec350-27b8-4852-bb64-302e50b5cf56" },
+  { n = 7, title = "Family Bonds", mbid = "30a172d8-f59d-44d3-b59e-de4806296695" },
+  { n = 8, title = "Pre Gam Six", mbid = "a62b2cb8-a214-4e2f-8824-b8c2a6f3f849" },
+  { n = 9, title = "Magic is Back Baby", mbid = "18847d88-1c44-4b67-88be-8bc8e7687064" },
+  { n = 10, title = "Magic Enters the Forum", mbid = "66610d7e-a575-405d-bf23-b8b9e4d3ae82" },
+  { n = 11, title = "A Toast to Mom", mbid = "a7cf3d88-f92d-4913-b42d-e83ec6cea1b3" },
+  { n = 12, title = "Trust", mbid = "f71a2d1d-be78-42b6-9fa7-5e2db8d16105" },
+  { n = 13, title = "Magic Returns", mbid = "3e69ffaa-45fc-4522-a231-791b075b3405" },
+  { n = 14, title = "Painful Upset", mbid = "c7a7a693-7d85-4d6f-a5e2-f868da856bf3" },
+  { n = 15, title = "Flowers to Honey", mbid = "d070bc95-fa78-4b3f-8a34-0b36c7e3b771" },
+  { n = 16, title = "Larry Bird", mbid = "81f5bf03-83ce-4db4-b255-2b55b227f54b" },
+  { n = 17, title = "Magic & Cookie", mbid = "de7fb7e8-add4-4727-809f-b47dc4a841e3" },
+  { n = 18, title = "Westhead is Spaced", mbid = "cf85217e-1670-4ceb-aeb3-d3a646e41f2d" },
+  { n = 19, title = "I Want to be Traded", mbid = "b91ed98b-ec49-418b-8e30-87cdd37634e4" },
+  { n = 20, title = "Fathers and Sons", mbid = "a99f3568-f1b1-48c7-a2bb-77cd54b4a9b7" },
+  { n = 21, title = "Coach Riley", mbid = "6f42475b-2ed8-4bb3-ac23-043f37d93a3d" },
+  { n = 22, title = "West Motivating Players", mbid = "99640bf1-7f6b-47f8-82ff-8e4db9a45296" },
+  { n = 23, title = "Riley Loses It", mbid = "4d5783f8-72d7-4e64-8c79-cdb13c7fd21f" },
+  { n = 24, title = "Rily Gains Respect", mbid = "8e589e30-a298-411f-b84e-1df3c28d9753" },
+  { n = 25, title = "Magic Proposes", mbid = "943abff4-7477-4d9d-ba81-77063967cf40" },
+  { n = 26, title = "Kareem's Moment of Truth", mbid = "e1a99ff1-3d7a-48dd-a3d5-98c58b7c862a" },
+  { n = 27, title = "Game Chaos", mbid = "4717f386-b220-48f0-be3b-0b2e94414e40" },
+  { n = 28, title = "Do or Die", mbid = "8953bf2c-62d6-4fd1-b905-acab5c8fc872" },
+  { n = 29, title = "Game 7", mbid = "9bacf231-6ae6-49fd-8c5b-b3726fdbc680" },
+  { n = 30, title = "Kareem's Angst", mbid = "97899231-3713-4b04-97f7-3b2d074d8d0f" },
+  { n = 31, title = "Facing the Losses", mbid = "52762dfe-c86e-40c2-93d7-b2fa45d15ab6" },
+  { n = 32, title = "Big News", mbid = "1708e124-353e-4ee1-992e-1acb8ca24c05" },
+]
+
+[[release]]
+mbid = "8aaec61b-f374-4656-8164-2763b6906446"
+title = "MOTHERLESS (Robert Glasper Rendition)"
+type = "single"
+date = "2023-10-10"
+tracks = [
+  { n = 1, title = "MOTHERLESS (Robert Glasper Rendition)", mbid = "2a0e2a30-221a-4edb-aa74-492809f52fc7" },
+  { n = 2, title = "MOTHERLESS", mbid = "8959a60e-50fd-4aec-92f4-7db5d90289c2" },
+]
+
+[[release]]
+mbid = "650adad5-e08c-40c2-b3a0-fcc1fc05443f"
+title = "In December"
+type = "album"
+date = "2023-11-03"
+spotify = "2ae65TpzMw6I9b8gJQG6Op"
+tracks = [
+  { n = 1, title = "Fireside (intro)", mbid = "1da8ee99-8781-4bbb-8e26-cfe14344403f" },
+  { n = 2, title = "God Rest Ye Merry Gentlemen / Carol of the Bells (medley)", mbid = "a97ec45f-4b41-4066-ac77-74134bd17aed" },
+  { n = 3, title = "Make It Home", mbid = "921c651c-0010-4ad8-bcf1-4b07bd0979f8" },
+  { n = 4, title = "Memories With Mama", mbid = "5d660044-e5f3-4d1e-b2b4-6fca981d1025" },
+  { n = 5, title = "Joy to the World", mbid = "6e47f3f3-e0c8-4764-87c6-a1ede2ba9229" },
+  { n = 6, title = "December", mbid = "d57323f6-8a0f-413c-a03f-e31b2276af1b" },
+  { n = 7, title = "Little Drummer Boy", mbid = "4b14b86a-131a-44f7-8e00-4e9f99f9b9b0" },
+]
+
+[[release]]
+mbid = "cd82362f-5d5f-4633-8fc5-a0a948bd0c0b"
+title = "Let Go"
+type = "album"
+date = "2024-06-07"
+spotify = "1cg6ojS5m9lfUiNz6DUEMs"
+tracks = [
+  { n = 1, title = "Breathing Underwater", mbid = "82091093-8ebe-4942-a1de-097b919d509d" },
+  { n = 2, title = "Your Eyes", mbid = "469b0520-fa5a-44db-a0a2-5df121eff58a" },
+  { n = 3, title = "Let Go", mbid = "db808bbd-0bb5-4009-ae3a-670845b556bf" },
+  { n = 4, title = "Inner Voice", mbid = "a59436c0-c799-414f-8090-2a9f4a6d00c9" },
+  { n = 5, title = "Round ‘bout Sunlight", mbid = "169ced9f-4bba-4299-9b79-413e1487ee45" },
+  { n = 6, title = "Going Home", mbid = "2d433517-69f0-4338-9ac6-6145a7d982a8" },
+  { n = 7, title = "That One Morning", mbid = "4b83b2c5-432b-4aa7-b610-04fb8d25802d" },
+  { n = 8, title = "Awakening Dawn", mbid = "8c78feb7-0926-4668-ba94-50a9c10026bc" },
+  { n = 9, title = "Luna’s Lullaby", mbid = "85905a13-175b-4156-9a93-bb28f75cf176" },
+  { n = 10, title = "Deep Down", mbid = "68cc5104-3ed2-435e-87c4-708658da5060" },
+  { n = 11, title = "Enoch’s Meditation", mbid = "c2e8a900-4de6-42b0-b0ab-13d9417fcb18" },
+  { n = 12, title = "I Am", mbid = "609dd831-1d1a-4940-8407-ee26ff3193cf" },
+  { n = 13, title = "Truth Journey", mbid = "c9ad50d7-e564-4b26-b226-0b13f1783766" },
+]
+
+[[release]]
+mbid = "d8db7e2b-d274-47c3-afcb-cc2ea592601a"
+title = "Code Derivation"
+type = "album"
+date = "2024-08-28"
+tracks = [
+  { n = 1, title = "Soundcheck One", mbid = "e71bf316-7525-4c47-8f1f-9cbad0531e1b" },
+  { n = 2, title = "Say Less", mbid = "d508194d-1f42-461f-9820-29b3d69b436a" },
+  { n = 3, title = "Say Less (Flipped by Riley Glasper)", mbid = "2cbd2ab1-3448-4db6-a323-019a64f29af2" },
+  { n = 4, title = "Wake Up", mbid = "2a3fc54c-a944-4104-8d0a-7d892ed7511b" },
+  { n = 5, title = "Wake Up (Flipped by MMYYKK)", mbid = "96303a6f-5423-4243-89f6-7a76cdcfa65b" },
+  { n = 6, title = "Madiba", mbid = "e6f9cd22-e23e-46ae-937c-b4f91ef2dc8f" },
+  { n = 7, title = "Madiba (Flipped by Hi‐Tek)", mbid = "70741dde-80d4-450f-904c-edf6f9bd8cfd" },
+  { n = 8, title = "AJ’s Vibe", mbid = "5cf4da82-adc7-40f0-88e2-3505d9e7271e" },
+  { n = 9, title = "AJ’s Vibe (Flipped by Black Milk)", mbid = "bf0b1780-098a-4ccf-aa8f-2f118390d4de" },
+  { n = 10, title = "Waiting on Arrival", mbid = "17f8d81a-1c98-426d-9b03-161e137fb275" },
+  { n = 11, title = "Waiting on Arrival (Flipped by Taylor McFerrin)", mbid = "8483a403-57cb-46e0-b79a-19048f60f906" },
+  { n = 12, title = "Rm 112", mbid = "8e54c134-6a7b-4493-a1e2-529c7461ebe4" },
+  { n = 13, title = "Rm 112 (Flipped by Karriem Riggins)", mbid = "24d7a44c-3066-46d9-b98b-eb3b91d72e9c" },
+  { n = 14, title = "Soundcheck Two", mbid = "485902c3-df49-4fc2-97af-2ebd5b59e6d5" },
+  { n = 15, title = "M&M March (Flipped by Riley Glasper)", mbid = "814f6ef3-5d6a-48e4-8df8-c7f4a40f72c3" },
+]
+
+[[release]]
+mbid = "c3a16a2e-08f8-49cf-954b-7098b00dbdc2"
+title = "Keys to the City Volume One"
+type = "album"
+date = "2024-10-11"
+spotify = "32GpVPWX3xM7wvTDoNugiU"
+tracks = [
+  { n = 1, title = "Step Into the Realm", mbid = "58f7e2ed-7478-4d81-a40c-fe5c8a215928" },
+  { n = 2, title = "Paint the World", mbid = "f11ca8af-0cd3-4c65-b0a1-ba0ceec44d40" },
+  { n = 3, title = "Prototype", mbid = "e6211d1e-59f9-4073-a098-1d03d0a2ee97" },
+  { n = 4, title = "Love You Down", mbid = "c21d3b45-fb23-4052-b387-b9ccf0e54811" },
+  { n = 5, title = "Packt Like Sardines in a Crushd Tin Box", mbid = "459070ee-ab5b-45ac-a5ed-de7341da8ab5" },
+  { n = 6, title = "Didn’t Find Nothing in My Blues Song Blues", mbid = "8fadc8e7-8630-4861-9339-3a7e5961ebbb" },
+  { n = 7, title = "One for Grew", mbid = "14de3998-7a2a-4439-baa2-d3f187faeab7" },
+  { n = 8, title = "The Look of Love", mbid = "e6a58c22-3ebe-4bcf-b027-df7a6d506e08" },
+  { n = 9, title = "Over", mbid = "f798f25d-f8de-456f-9d6f-9fe2c956eabe" },
+]
+
+[[release]]
+mbid = "3d360ca6-3d99-451a-80ed-5f53ca743404"
+title = "Take Off Your Cool"
+type = "single"
+date = "2025-09-12"
+tracks = [
+  { n = 1, title = "Take Off Your Cool", mbid = "2ad0fb5e-c194-4852-8316-02b72d6eb70b" },
+]
+
+[[release]]
+mbid = "c04b19ca-8982-4b59-876b-f0829168fdbb"
+title = "Up From Here"
+type = "single"
+date = "2026-01-09"
+spotify = "4CIK0AoMAdzQksAD6Jio4n"
+tracks = [
+  { n = 1, title = "Up From Here", mbid = "071e7ffc-e9d1-4372-9a83-ed9f693bd1a0" },
+]
+
+[[release]]
+mbid = "ec0100ef-d419-4909-9a0c-98fb245038ec"
+title = "Makings of Tomorrow (from the Netflix Film “14TH”)"
+type = "single"
+date = "2026-11-19"
+tracks = [
+  { n = 1, title = "Makings of Tomorrow (from the Netflix Film “14TH”)", mbid = "eef00679-d588-48e5-9a99-d3c64fbb512d" },
+]
+
+[[release]]
+mbid = "43b7740a-44ff-4ba0-b2de-cb1f2a83b6c2"
+title = "Overtown Lights"
+type = "single"
+date = "2026-11-19"
+spotify = "16lcH1dcOj1tb33WRXoRYW"
+tracks = [
+  { n = 1, title = "Overtown Lights", mbid = "23c97f7c-7b58-4387-8ea8-62e8ee9c5dac" },
+]

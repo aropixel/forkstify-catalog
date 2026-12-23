@@ -1,0 +1,180 @@
+format = 1
+
+[[release]]
+mbid = "5eba7a23-8eff-34fe-bdba-cfa9f684e7a8"
+title = "Mott the Hoople"
+type = "album"
+date = "1969-11"
+tracks = [
+  { n = 1, title = "You Really Got Me", mbid = "2eab5966-8ee2-40af-9770-763248ee29ac" },
+  { n = 2, title = "At the Crossroads", mbid = "c1037ba0-a818-49dd-9b06-47c6cba7f77e" },
+  { n = 3, title = "Laugh at Me", mbid = "885da07c-22a7-48d4-9cfc-ef39f9cbbce0" },
+  { n = 4, title = "Backsliding Fearlessly", mbid = "81705227-a026-486f-b1bc-de62860b2868" },
+  { n = 5, title = "Rock and Roll Queen", mbid = "a257c7b0-3d81-4384-a253-8cfc2355c5a7" },
+  { n = 6, title = "Rabbit Foot and Toby Time", mbid = "bb3501da-2a25-419f-bf02-0d54b9587092" },
+  { n = 7, title = "Half Moon Bay", mbid = "a7b0c0bc-e5ba-4218-888b-5862d42ebeb8" },
+  { n = 8, title = "Wrath and Wroll", mbid = "bd1855c0-ae64-480a-8d31-b8f582cd812a" },
+]
+
+[[release]]
+mbid = "77d26e8b-5d09-409a-bdcb-1a296d6a010f"
+title = "Mad Shadows"
+type = "album"
+date = "1970-09"
+tracks = [
+  { n = 1, title = "Thunderbuck Ram", mbid = "7965a970-21b8-42e2-994c-79a7a53a09bd" },
+  { n = 2, title = "No Wheels to Ride", mbid = "44fa05f7-bc27-4dbf-9ea6-813fb684b294" },
+  { n = 3, title = "You Are One of Us", mbid = "4a419075-6c5d-44ab-bac3-512e57f7a779" },
+  { n = 4, title = "Walkin’ With a Mountain", mbid = "89b0469c-1bc5-443d-8a42-db6a98d3c9f1" },
+  { n = 5, title = "I Can Feel", mbid = "36f92574-2daa-4f5c-af84-bd64e4fc5021" },
+  { n = 6, title = "Threads of Iron", mbid = "9c2ae9e7-c00d-44d3-b806-ae5935905754" },
+  { n = 7, title = "When My Mind’s Gone", mbid = "1db6c2f6-af12-4ac7-8c7b-2eeca3faf6c1" },
+]
+
+[[release]]
+mbid = "f5b5a79d-9d85-32df-8b5b-f8f82c9cd879"
+title = "Wildlife"
+type = "album"
+date = "1971-03"
+tracks = [
+  { n = 1, title = "Whisky Women", mbid = "72e987e7-e1ad-4a44-8019-4e527873ad69" },
+  { n = 2, title = "Angel of Eighth Avenue", mbid = "e34ff0aa-850d-4ecb-8a61-d2f6439f04c6" },
+  { n = 3, title = "Wrong Side of the River", mbid = "9cac57ea-9cb3-4cfc-af4e-ede2ff50f134" },
+  { n = 4, title = "Waterlow", mbid = "0a9360ce-287d-49dd-923f-febdd5fac9c1" },
+  { n = 5, title = "Lay Down", mbid = "5cc23ea5-2e21-483b-8dda-2f0f32f0f708" },
+  { n = 6, title = "It Must Be Love", mbid = "1b0226ac-40a7-410f-9684-b0be1abb43f6" },
+  { n = 7, title = "Original Mixed‐Up Kid", mbid = "d10f7137-62e1-4720-b639-e7dfe5cc8b18" },
+  { n = 8, title = "Home Is Where I Want to Be", mbid = "f98f0ae0-dbd4-4909-8f7f-c0aa58be484d" },
+  { n = 9, title = "Keep A’Knockin’", mbid = "83fc6e94-cebe-4413-81cd-3f4773cbc071" },
+]
+
+[[release]]
+mbid = "260c5d5b-955e-30d7-aa01-9376fc903d97"
+title = "Brain Capers"
+type = "album"
+date = "1971-11"
+tracks = [
+  { n = 1, title = "Death May Be Your Santa Claus", mbid = "423fa159-b497-41bc-8a59-6f94de6c86a6" },
+  { n = 2, title = "Your Own Backyard", mbid = "e1e8050b-9c25-4d80-907c-56163810ea51" },
+  { n = 3, title = "Darkness Darkness", mbid = "dd3bf3fd-0f6a-4379-811c-c943b037bacf" },
+  { n = 4, title = "The Journey", mbid = "816780e0-ee3a-4cc2-ad5a-6991362d1f60" },
+  { n = 5, title = "Sweet Angeline", mbid = "73fd1834-1893-4d9e-8fd1-39f080958490" },
+  { n = 6, title = "Second Love", mbid = "38550ec5-f471-4ec4-9e76-803b8da2c96e" },
+  { n = 7, title = "The Moon Upstairs", mbid = "6c2d52a7-d82a-4b70-822a-fb7862ee0332" },
+  { n = 8, title = "The Wheel of the Quivering Meat Conception", mbid = "2605c111-3ccc-4550-928e-f4737043a15d" },
+]
+
+[[release]]
+mbid = "cc5e8db8-684b-3adf-a519-55b0818391ac"
+title = "All the Young Dudes"
+type = "album"
+date = "1972-09-08"
+tracks = [
+  { n = 1, title = "Sweet Jane", mbid = "87826b31-ef09-45c1-94f1-1a954bfca55b" },
+  { n = 2, title = "Momma’s Little Jewel", mbid = "443d047e-7122-4c33-b2f6-44092d513fbf" },
+  { n = 3, title = "All the Young Dudes", mbid = "59efbd7c-f36c-4cc9-8956-bfa065261fe0" },
+  { n = 4, title = "Sucker", mbid = "bcb7188a-b94f-4e34-8c44-cc1cc4b015c2" },
+  { n = 5, title = "Jerkin’ Crocus", mbid = "484ebd07-b38a-4bda-ade4-53fb2758d15b" },
+  { n = 6, title = "One of the Boys", mbid = "4b2a59b4-d508-41f5-949a-38f29766c56c" },
+  { n = 7, title = "Soft Ground", mbid = "7108137b-c594-413e-a28a-594714b83470" },
+  { n = 8, title = "Ready for Love / After Lights", mbid = "69b3e9ba-acca-47a8-93be-0cedafb9d137" },
+  { n = 9, title = "Sea Diver", mbid = "dd82020f-b080-41c6-bc5d-235072c26915" },
+]
+
+[[release]]
+mbid = "4f213af5-f4f9-3129-ad7e-d34f1fd8abd1"
+title = "Mott"
+type = "album"
+date = "1973-07-20"
+spotify = "3ApRy4edE6ZYi081aFpq4s"
+tracks = [
+  { n = 1, title = "All the Way From Memphis", mbid = "f8df64f9-186e-4bab-9642-8b0fc172c7c9" },
+  { n = 2, title = "Whizz Kid", mbid = "53ac5c91-744b-4736-9af5-e0db4d3ba1e3" },
+  { n = 3, title = "Hymn for the Dudes", mbid = "95772559-6a0f-4761-99cf-0b6f51dc34e3" },
+  { n = 4, title = "Honaloochie Boogie", mbid = "7dd62521-4d90-420a-8fa7-adce2fedd5a8" },
+  { n = 5, title = "Violence", mbid = "d9eda4fa-4110-4e71-a61d-153f9e4e2a44" },
+  { n = 6, title = "Drivin’ Sister", mbid = "b80d4010-83f6-43d5-9a22-086a33d4426d" },
+  { n = 7, title = "Ballad of Mott the Hoople (March 26, 1972 Zurich)", mbid = "85332c7e-2cb1-4ea4-b5ce-ae99dbc92590" },
+  { n = 8, title = "I’m a Cadillac / El Camino Dolo Roso", mbid = "9685d3ea-8aef-4006-a00e-474263d6a88a" },
+  { n = 9, title = "I Wish I Was Your Mother", mbid = "8e4e99bb-7f11-42bb-8147-40f42c5f6557" },
+]
+
+[[release]]
+mbid = "e56edc0a-fb5f-40a1-86d9-30a717f060cf"
+title = "Foxy, Foxy"
+type = "single"
+date = "1974"
+tracks = [
+  { n = 1, title = "Foxy, Foxy", mbid = "860cefa0-6cf9-490a-be5b-b3b978b0babf" },
+  { n = 2, title = "Trudi’s Song", mbid = "c938b1a9-1b18-45b5-ac19-fa4d7eaa70db" },
+]
+
+[[release]]
+mbid = "07f9ab2a-4bbb-43a0-a065-9d44801097d7"
+title = "Roll Away the Stone"
+type = "single"
+date = "1974"
+tracks = [
+  { n = 1, title = "Roll Away the Stone", mbid = "cd848c0c-64e9-4a35-981c-e2af77e92437" },
+  { n = 2, title = "All the Young Dudes (live)", mbid = "c5e95622-b750-49f3-a2cd-fbe95546f38b" },
+]
+
+[[release]]
+mbid = "5e10344e-0ce6-40ed-9b03-422bbfadb93e"
+title = "Saturday Gigs"
+type = "single"
+date = "1974"
+tracks = [
+  { n = 1, title = "Saturday Gigs", mbid = "e7d103c3-50df-491a-8926-19f4ac54d44f" },
+  { n = 2, title = "Medley: Jerkin’ Crocus / Sucker / Violence (live)", mbid = "0bf077c8-651f-4bf7-bd55-7a03ff841de7" },
+]
+
+[[release]]
+mbid = "ad573f6c-f162-3693-8205-7c8c369386aa"
+title = "The Golden Age of Rock ’n’ Roll"
+type = "single"
+date = "1974"
+tracks = [
+  { n = 1, title = "The Golden Age of Rock ’n’ Roll", mbid = "4616eaff-7fa2-4706-a574-43e65cd1825b" },
+  { n = 2, title = "Rest in Peace", mbid = "14764ce7-6713-4113-b60d-8105c9bd8187" },
+]
+
+[[release]]
+mbid = "220589d8-8e3c-3fdf-9970-c2ddd687546c"
+title = "The Hoople"
+type = "album"
+date = "1974-03-29"
+spotify = "0Y5VNp1wqHNG66Tx1ZksOQ"
+tracks = [
+  { n = 1, title = "The Golden Age of Rock ’n’ Roll", mbid = "b64911ef-d125-46ed-a735-ef0dc2dddf6b" },
+  { n = 2, title = "Marionette", mbid = "c01a7cc6-3736-46fd-8785-d152e49ee6af" },
+  { n = 3, title = "Alice", mbid = "b80b93db-2044-4fa6-9543-5be6b922510a" },
+  { n = 4, title = "Crash Street Kidds", mbid = "93dec66d-27ae-4589-a189-1722a2845dc9" },
+  { n = 5, title = "Born Late ’58", mbid = "2400912c-2808-443c-86bc-ec547abfa661" },
+  { n = 6, title = "Trudi’s Song", mbid = "c938b1a9-1b18-45b5-ac19-fa4d7eaa70db" },
+  { n = 7, title = "Pearl ’n’ Roy (England)", mbid = "1af0155a-665b-41a4-b6be-965ec10cae30" },
+  { n = 8, title = "Through the Looking Glass", mbid = "1b3d23f0-0f54-4356-ad60-606c8283dd2d" },
+  { n = 9, title = "Roll Away the Stone", mbid = "cd848c0c-64e9-4a35-981c-e2af77e92437" },
+]
+
+[[release]]
+mbid = "6da4fba1-e4f6-4b7e-972c-f5833bfb3822"
+title = "All the Young Dudes / Honaloochie Boogie"
+type = "single"
+date = "1984-07"
+tracks = [
+  { n = 1, title = "All the Young Dudes", mbid = "59efbd7c-f36c-4cc9-8956-bfa065261fe0" },
+  { n = 2, title = "Honaloochie Boogie", mbid = "7dd62521-4d90-420a-8fa7-adce2fedd5a8" },
+]
+
+[[release]]
+mbid = "df630ba2-72ec-44cf-80fa-6cbefe5f9104"
+title = "Solid Gold"
+type = "single"
+date = "1989"
+tracks = [
+  { n = 1, title = "All the Young Dudes", mbid = "59efbd7c-f36c-4cc9-8956-bfa065261fe0" },
+  { n = 2, title = "All the Way From Memphis", mbid = "a8bb1797-ab5e-415d-95b8-352732208de6" },
+  { n = 3, title = "Roll Away the Stone", mbid = "de7fd993-5331-4023-a71c-2d27b4f980b2" },
+  { n = 4, title = "Golden Age of Rock & Roll", mbid = "b64911ef-d125-46ed-a735-ef0dc2dddf6b" },
+]

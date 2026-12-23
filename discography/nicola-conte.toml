@@ -1,0 +1,407 @@
+format = 1
+artists = [
+  "e390d54f-92f0-4039-9dd3-e8eac130b4c0",  # Nicola Conte
+  "e30db339-f844-44f0-8740-27fca4dc737f",  # Nicola Conte Jazz Combo
+  "e9ed6a66-d491-49ce-a445-c0182d4708b9",  # Nicola Conte and His Group
+]
+
+[[release]]
+mbid = "5db0cbcc-e815-4438-a284-7e3f9832103a"
+title = "Arabesque"
+type = "single"
+date = "1999"
+tracks = [
+  { n = 1, title = "Arabesque", mbid = "64eeb759-3343-466b-9da7-3f3897c41c9a" },
+  { n = 2, title = "Fuoco Fatuo", mbid = "05610133-6ab7-4355-a4bd-99c1cc7ce0ad" },
+]
+
+[[release]]
+mbid = "9438b262-23b6-367f-82f6-5b67de6b077f"
+title = "Jet Sounds"
+type = "album"
+date = "2000-10"
+tracks = [
+  { n = 1, title = "Arabesque", mbid = "64eeb759-3343-466b-9da7-3f3897c41c9a" },
+  { n = 2, title = "Bossa per due", mbid = "c8c9fd3e-0a81-4dc0-8dd6-4a1d40d56b75" },
+  { n = 3, title = "Dossier Omega", mbid = "d4f06d90-f15a-49be-a8b5-58b81cfb8131" },
+  { n = 4, title = "Il cerchio rosso", mbid = "682616e2-3f5b-4727-bbf9-18fa61053f30" },
+  { n = 5, title = "Fuoco fatuo", mbid = "05610133-6ab7-4355-a4bd-99c1cc7ce0ad" },
+  { n = 6, title = "Forma 2000", mbid = "3d084437-9384-4ca1-918e-0d2410e2e569" },
+  { n = 7, title = "Missione a Bombay", mbid = "00a34c33-6367-4228-ad21-c028ddc3bdfb" },
+  { n = 8, title = "Jazz pour Dadine", mbid = "d3166e06-16cd-4a95-bcb8-e54074745cb5" },
+  { n = 9, title = "The in Samba", mbid = "9bc0af6c-f7b2-45a1-afd0-d17812999181" },
+  { n = 10, title = "La coda del diavolo", mbid = "601cc7a3-ac09-4afc-8455-b0503c60cf61" },
+  { n = 11, title = "Mambo de los dandies", mbid = "e9205ba0-1619-47f5-8521-61e91261a01d" },
+  { n = 12, title = "Jet Sounds", mbid = "7b504b9e-69be-4f2d-ac3e-93cee66b570a" },
+  { n = 13, title = "Trappola mortale", mbid = "cb8dffe4-7ad5-42eb-ad41-a14e2873bb5d" },
+]
+
+[[release]]
+mbid = "e0f4e337-6f11-376c-aa58-e15b50aa40b7"
+title = "Thievery Corporation vs Nicola Conte"
+type = "single"
+date = "2001"
+tracks = [
+  { n = 1, title = "Bossa Per Due (Thievery Corporation remix)", mbid = "72075911-1619-4a91-acfe-93581295113d" },
+  { n = 2, title = "Bossa Per Due (original version)", mbid = "b01cfcc8-2721-4648-9021-d36595620364" },
+]
+
+[[release]]
+mbid = "01abeb0c-06d0-4aa5-85fa-d21b7673b70d"
+title = "Garota moderna"
+type = "album"
+date = "2002"
+tracks = [
+  { n = 1, title = "Maria moita", mbid = "a0606535-34ac-4118-aca7-706eb4f25592" },
+  { n = 2, title = "Bossa 31", mbid = "526234cf-dcbd-4f8b-9a7b-5febf543e37d" },
+  { n = 3, title = "Adriana", mbid = "ccbf3ff6-8443-4d61-aca8-21c8383ee89e" },
+  { n = 4, title = "Tempo futuro", mbid = "2e98eeb4-2e21-420c-9078-df94f3fa7904" },
+  { n = 5, title = "Saudosismo", mbid = "7214d817-65ce-4836-9584-37e7a21c9260" },
+  { n = 6, title = "Canto de Ossanha", mbid = "a86f4ade-e139-4674-9b45-85b3cb6a4d61" },
+  { n = 7, title = "Fica mal com deus", mbid = "d533d775-20b0-43ef-bcf0-0060e1e12223" },
+  { n = 8, title = "Mais", mbid = "1298fc66-7da0-4293-b433-75e1c9bd4899" },
+  { n = 9, title = "As gotas", mbid = "24b208da-dd4b-41a9-8b18-963b44ffcbbe" },
+  { n = 10, title = "Mar azul", mbid = "600c7fe3-0cf1-4d9a-b8d9-11e371ed0316" },
+  { n = 11, title = "Ipanema", mbid = "025d98f7-830d-4bca-8e83-adfb5804d365" },
+  { n = 12, title = "Zona sul", mbid = "49480dbf-044a-438a-bb0e-c40896b05827" },
+  { n = 13, title = "Samba novo", mbid = "e4d05af1-9d58-498b-8f56-caecd355f07d" },
+]
+
+[[release]]
+mbid = "c68c5d33-97ae-3449-bec4-ed1438cd0ba4"
+title = "Jet Sounds Revisited"
+type = "album"
+date = "2002-07-24"
+tracks = [
+  { disc = 1, n = 1, title = "Arabesque (Micatone vocal version)", mbid = "e82a7f19-f5a1-4290-9ff5-653219ae571b" },
+  { disc = 1, n = 2, title = "Forma 2000 (Les Gammas Reforma 2001)", mbid = "76ee1bd0-9224-4c82-9c9f-d96d21897fae" },
+  { disc = 2, n = 1, title = "Dossier Omega (Espen Horne remix)", mbid = "d4f639a6-7418-4d1a-bf8b-5b73524a7b61" },
+  { disc = 2, n = 2, title = "Jazz Pour Dadine (The Dining Rooms remix)", mbid = "c7bd63b2-2c89-4762-bb67-25b60d3dd531" },
+  { disc = 2, n = 3, title = "Trappola Mortale (Freeform Arkestra Traffic Replay)", mbid = "b42ced1e-42fc-4b32-8e00-d9af4fc1d327" },
+]
+
+[[release]]
+mbid = "1947aa5a-8be2-307b-836f-050819cc8957"
+title = "Other Directions"
+type = "album"
+date = "2004-09-06"
+tracks = [
+  { n = 1, title = "Sea and Sand", mbid = "490475b6-bcd5-4577-b164-b700ccf695e1" },
+  { n = 2, title = "Wanin' Moon", mbid = "661820e5-7ed0-485d-bef8-d9f7aab7cab5" },
+  { n = 3, title = "Nefertiti", mbid = "cfb47df4-7df4-42bb-826a-b33428fc6d36" },
+  { n = 4, title = "Impulso", mbid = "0cb940b0-5b60-47de-aa84-63c3d6572362" },
+  { n = 5, title = "A Time for Spring", mbid = "3f443796-3ece-4f21-8659-c873c882d7e0" },
+  { n = 6, title = "Kind of Sunshine", mbid = "69e202ce-6961-439f-bf6d-be16ecea5ee9" },
+  { n = 7, title = "Aphrodite's Dream", mbid = "e5b1bf54-868d-44c4-822b-3fdbf2caa8aa" },
+  { n = 8, title = "Several Shades of Dawn", mbid = "63e4276d-fc56-462a-94f0-30140ce182a4" },
+  { n = 9, title = "The Dharma Bums", mbid = "61d3b441-6253-4fad-8f52-263d66ba3fe9" },
+  { n = 10, title = "All Gone", mbid = "7e474c84-11fb-4c5c-8d4e-f70585e15c4e" },
+  { n = 11, title = "Other Directions", mbid = "710b603e-fbb7-4d88-a68a-9d40b97f5255" },
+  { n = 12, title = "The In-Between", mbid = "718f75a3-7f52-4f9f-9aa8-f62e6e99e7d2" },
+  { n = 13, title = "Le Départ", mbid = "fe28be4c-43a1-45ee-aed7-5fcf583b9704" },
+]
+
+[[release]]
+mbid = "6b38458c-544e-391b-8830-6c6d99efe921"
+title = "Garota diferente"
+type = "album"
+date = "2004-10-19"
+tracks = [
+  { n = 1, title = "Adriana (performed by The Five Corners Quintet)", mbid = "d7d2bded-0baa-4fbc-bfa3-2b91df4c9c56" },
+  { n = 2, title = "Maria Moita (reconstruction by Zero dB)", mbid = "217ba0bb-f4e1-4fa4-85d6-0624102a8d3e" },
+  { n = 3, title = "Fica Mal Com Deus (Trüby Trio Treatment)", mbid = "55ffe46f-2b8e-43d8-849b-95e98cfa9490" },
+  { n = 4, title = "Samba Novo (remixed by Gianluca Petrella)", mbid = "dea9e890-a1ce-4a06-a036-bc7bf8352cc5" },
+  { n = 5, title = "Saudosismo (performed by Povo)", mbid = "ff04e49d-d754-4aee-a071-d72021ad2faa" },
+  { n = 6, title = "Bossa 31 (performed by Gerardo Frisina)", mbid = "3b3938dc-7e13-4662-8523-ceea522d4aff" },
+  { n = 7, title = "Fica Mal Com Deus (remixed by Stateless)", mbid = "d8732283-b0c0-47fc-a9fb-ffcb1edbc037" },
+  { n = 8, title = "Zona Sul (remixed by Raw Deal)", mbid = "40c13489-94a7-4317-9c13-ec690d589f18" },
+  { n = 9, title = "Canto De Ossanha (reworked by Big Bang)", mbid = "d910e206-821e-437d-9fff-b424e93e2e85" },
+  { n = 10, title = "Bossa 31 (remixed by Buscemi) (Chilling Out in Venice mix)", mbid = "50252a2d-762c-48cf-8c3e-0e83cb07112a" },
+  { n = 11, title = "Mais (performed by The Dining Rooms) (Nu-Folk mix)", mbid = "4cce210c-f540-403c-9b86-ff20f089a5ea" },
+]
+
+[[release]]
+mbid = "932e8eeb-470a-4aaa-aed2-44ed7d699ef9"
+title = "Sketches of Samba"
+type = "ep"
+date = "2008"
+tracks = [
+  { n = 1, title = "Groovy Samba", mbid = "c320c7c7-eab4-410d-aa3e-d671552e3912" },
+  { n = 2, title = "Solo", mbid = "44b005d5-abb4-4606-b20f-e66c8826576b" },
+  { n = 3, title = "The Nubian Queens (Samba version)", mbid = "bb2012a1-f55e-4591-8eed-e1aef30becfc" },
+  { n = 4, title = "Paper Clouds (Uptempo version)", mbid = "5376db48-6c7c-497a-a4b5-c93995655957" },
+]
+
+[[release]]
+mbid = "29419993-5551-4e3d-a9bd-1677153bd152"
+title = "Rituals"
+type = "album"
+date = "2008-08"
+spotify = "0YWkiWn5KAKJ3rdLiwcicw"
+tracks = [
+  { n = 1, title = "Karma Flower", mbid = "be2f6df8-1407-4d57-8ae8-efcc8173f53d" },
+  { n = 2, title = "The Nubian Queens", mbid = "81c1f357-7fde-46ad-bfbf-d7d907a81734" },
+  { n = 3, title = "Like Leaves in the Wind", mbid = "13ef1d99-e002-4dcb-82b3-e94cce955a86" },
+  { n = 4, title = "Love-In", mbid = "2209157c-1e4f-44a8-859c-d844c06cd3ea" },
+  { n = 5, title = "Awakening", mbid = "f13888a2-5459-4762-bbab-1e02c5a1e709" },
+  { n = 6, title = "Paper Clouds", mbid = "fa836691-60c4-4ecc-b057-70df12013614" },
+  { n = 7, title = "I See All Shades of You", mbid = "23b76772-9ebb-46ec-b8b6-eb26be9a8915" },
+  { n = 8, title = "Macedonia", mbid = "758d6876-6fd0-44c5-88fc-8edafb99eb13" },
+  { n = 9, title = "Song for the Seasons", mbid = "acff0e8f-fa67-490c-aafc-54c15cfba451" },
+  { n = 10, title = "Red Sun", mbid = "507a6aa6-e2f9-45a0-8a21-e6460863ee22" },
+  { n = 11, title = "Black Is the Graceful Veil", mbid = "a10362bc-e59e-4396-ba42-85b504572b8f" },
+  { n = 12, title = "Caravan", mbid = "e770792f-47d5-4fe8-9579-93c984b0e39a" },
+  { n = 13, title = "Rituals", mbid = "547c6923-ae77-40c9-8f03-fbf67d63e2be" },
+]
+
+[[release]]
+mbid = "11c1c655-3896-4a52-b34a-21e1fa51b66a"
+title = "Love & Revolution"
+type = "album"
+date = "2011"
+tracks = [
+  { n = 1, title = "Do You Feel Like I Feel?", mbid = "e2978238-2f6f-48c3-b052-9926dd1504f4" },
+  { n = 2, title = "Love From the Sun", mbid = "2f2b9b24-7f41-4656-bc66-2ffab4e84771" },
+  { n = 3, title = "Here", mbid = "3df3a0d3-e178-4c43-b9a2-044a4730cb71" },
+  { n = 4, title = "Black Spirits", mbid = "3f973e38-f2d0-4781-90ef-dc09ec65ff29" },
+  { n = 5, title = "Mystery of You", mbid = "c54a5f25-ae8f-4e1b-9f2e-c36f7f57d110" },
+  { n = 6, title = "Shiva", mbid = "8281159e-5e55-4609-ac64-4e785b7630bf" },
+  { n = 7, title = "Ghana", mbid = "37b07cc4-f989-401e-b4a4-97e01adfdf99" },
+  { n = 8, title = "Quiet Down", mbid = "963220c1-fcc9-44f1-964b-a81026709aae" },
+  { n = 9, title = "Scarborough Fair", mbid = "23b1b060-af5b-4450-80de-af6329f4c314" },
+  { n = 10, title = "Love and Revolution", mbid = "2d0e7839-b238-4ef1-b7d8-6d37e651513f" },
+  { n = 11, title = "Bantu", mbid = "f6f640d3-babf-417d-8a79-73dc5141ebea" },
+  { n = 12, title = "All Praises to Allah", mbid = "e92f47ab-94d7-426f-9b33-ee6a6fdde98f" },
+  { n = 13, title = "Ra in Egypt", mbid = "0155b0d9-a39b-4edc-820d-4828377a32df" },
+  { n = 14, title = "Temple of Far East", mbid = "fb4da860-97ca-472b-88a3-15ec8761db79" },
+  { n = 15, title = "I'm the Air", mbid = "4bc963c4-811e-407d-9a82-f51a905c618b" },
+]
+
+[[release]]
+mbid = "73993807-3363-41cb-8ca8-5aa010bfa0fb"
+title = "Free Souls"
+type = "album"
+date = "2014-05-16"
+tracks = [
+  { n = 1, title = "Shades of Joy", mbid = "e8feec57-e9d1-4bf9-b180-9630a5119695" },
+  { n = 2, title = "Goddess of the Sea", mbid = "0d0a37c1-7dca-4a0f-a5e4-ec56f4f508e3" },
+  { n = 3, title = "Free Souls", mbid = "a512d06c-4fad-464f-9d33-d9538d968529" },
+  { n = 4, title = "Spirit of Nature", mbid = "3947ed4f-3346-4cbc-9faa-45b0804af61c" },
+  { n = 5, title = "Ode to Billie Joe", mbid = "59094425-1b98-4230-bd82-0cc0a17790af" },
+  { n = 6, title = "Soul Revelation", mbid = "36411606-7cc0-4b27-9c5c-0b452b00cd53" },
+  { n = 7, title = "Ahmad's Blues", mbid = "bff5f4a2-efec-4da1-acf2-ea58d83a1c59" },
+  { n = 8, title = "If I Should Lose You", mbid = "4ede2d25-c127-4aad-8680-c4a26e122d25" },
+  { n = 9, title = "Baltimore Oriole", mbid = "7e8f89ab-fef3-47b0-8ca9-001411e1491a" },
+  { n = 10, title = "Uhuru", mbid = "3f3b31eb-3ddc-461f-b842-c9f5dc28876b" },
+  { n = 11, title = "Sandalia Dela", mbid = "b7edb97f-f632-40f2-bfe3-5bcc2f5199fa" },
+  { n = 12, title = "African Other Blues", mbid = "90f1914c-3e44-40ac-bf66-5638fc35bcc3" },
+  { n = 13, title = "Sunrise", mbid = "3ea314ef-205a-41fe-bf31-fbedf6f2bc98" },
+]
+
+[[release]]
+mbid = "9e4e06c7-e416-4b11-8431-29aebaedca82"
+title = "Natural"
+type = "album"
+date = "2016-02-26"
+tracks = [
+  { n = 1, title = "Maracatu Atômico", mbid = "52613dd2-3158-47f6-b1cc-01bf200acbed" },
+  { n = 2, title = "Softly As in a Morning Sunrise", mbid = "6f07c774-c37a-4b3d-92cc-d56dd09d3505" },
+  { n = 3, title = "A Gira", mbid = "88007ec0-1efb-4f48-ab58-d49a56e1f1c0" },
+  { n = 4, title = "Within You And I", mbid = "124a7360-de17-4be8-8e08-e3e9bda2660b" },
+  { n = 5, title = "Open the Door", mbid = "353faad0-48d4-4ea6-88b4-81bce38c438a" },
+  { n = 6, title = "Ainda Mais Amor", mbid = "f3c4b57c-f28f-488e-83c8-1ddaae4fa7ab" },
+  { n = 7, title = "Caminhos Cruzados", mbid = "fbe81a9a-9415-41ab-bc8c-0bbed5acb08c" },
+  { n = 8, title = "The Meaning of Love", mbid = "242527a3-26d2-4242-b7ee-dc0352e07e99" },
+  { n = 9, title = "Natural", mbid = "34fd7f4e-16ab-411e-871f-30eabe8c0260" },
+  { n = 10, title = "I Feel the Sun On Me", mbid = "e005d1d5-5cc6-40af-acd9-c1d1e3b07b04" },
+  { n = 11, title = "A Menina Dança", mbid = "24ffc1f5-ec52-420b-8741-ba08590de133" },
+  { n = 12, title = "Vento Bravo", mbid = "c01ec29e-2f44-4423-82da-c613051fbc14" },
+  { n = 13, title = "Que Maravilha", mbid = "09905b2e-1c0f-4698-b8fa-cacd43f489ea" },
+  { n = 14, title = "Joia", mbid = "2f351c4b-772c-45ae-a299-c6f534ce531f" },
+]
+
+[[release]]
+mbid = "1801b990-66f0-49a0-8ea6-63e3df32601a"
+title = "New Standards"
+type = "single"
+date = "2017-07-19"
+tracks = [
+  { n = 1, title = "New Standards", mbid = "3c8f598e-ea05-4dd1-b853-52333a9bff9e" },
+  { n = 2, title = "Tema per Hi-Fi", mbid = "f3ddfb9c-a145-4377-90f2-101763faaedd" },
+]
+
+[[release]]
+mbid = "b15454d2-cd5c-428d-9bc7-a342a9c4d0d0"
+title = "Bossa per due / Missione a Bombay"
+type = "single"
+date = "2017-10-18"
+tracks = [
+  { n = 1, title = "Bossa per due", mbid = "c8c9fd3e-0a81-4dc0-8dd6-4a1d40d56b75" },
+  { n = 2, title = "Missione a Bombay", mbid = "00a34c33-6367-4228-ad21-c028ddc3bdfb" },
+]
+
+[[release]]
+mbid = "d3f535a9-8581-4b3f-8023-4ce9ab8738ed"
+title = "African Spirits / New World Shuffle"
+type = "single"
+date = "2017-11-20"
+tracks = [
+  { n = 1, title = "African Spirits", mbid = "54fd3544-e889-41e7-8e1b-73474ada2e81" },
+  { n = 2, title = "New World Shuffle", mbid = "835e421f-3c1b-4810-9185-3ae2a16a1849" },
+]
+
+[[release]]
+mbid = "1ce21aea-c161-41a0-856b-e17eecdd325b"
+title = "Let Your Light Shine On"
+type = "album"
+date = "2018-05-18"
+tracks = [
+  { n = 1, title = "Uhuru Na Umoja", mbid = "6eb84364-8633-4607-8b2b-2918d43fa0e9" },
+  { n = 2, title = "Ogun", mbid = "8fe71385-70ac-4258-90d6-30667744c6d8" },
+  { n = 3, title = "Cosmic Peace", mbid = "8d3f6e86-c77d-4618-9d63-c4dddfb6b169" },
+  { n = 4, title = "Universal Rhythm", mbid = "589afd58-fd90-4766-a325-6e3d571c771e" },
+  { n = 5, title = "Mystic Revelation of the Gods", mbid = "07d1cbcb-67d8-4dbc-bfd6-e8c732e08293" },
+  { n = 6, title = "Let Your Light Shine On", mbid = "254cd543-ba24-491d-9489-69f30d3e48b5" },
+  { n = 7, title = "Space Dimensions", mbid = "0d6ffa53-ce9b-4d31-bf21-62ebfd8449ff" },
+  { n = 8, title = "Tribes From the Unknown", mbid = "043a7426-8bb5-49e2-8552-608c752e67c1" },
+  { n = 9, title = "Me Do Wo", mbid = "8c1c575d-fcf8-4279-ba62-68f41afba039" },
+  { n = 10, title = "Essence of the Sun", mbid = "4c4571ab-9c0a-4a5c-9ba1-1504c9b7b959" },
+  { n = 11, title = "Love Power", mbid = "6049f940-3784-4807-ab72-b016461f4bf1" },
+  { n = 12, title = "Afro Black", mbid = "e310fdd9-ab0d-44a2-9093-447bb94c745a" },
+]
+
+[[release]]
+mbid = "01c40e69-4633-42bd-ab5a-46bfb25179bc"
+title = "People Need People"
+type = "album"
+date = "2021-02-26"
+tracks = [
+  { n = 1, title = "Hold On to Your Dreams", mbid = "ab112b8b-66f8-4bef-9c10-466cf3efc593" },
+  { n = 2, title = "The Higher Love", mbid = "39510b2a-12cd-4b29-94ec-5959e67ae4c2" },
+  { n = 3, title = "Imani River", mbid = "2fb7e956-64c3-4668-9d11-95b012c937e4" },
+  { n = 4, title = "Nigeria", mbid = "7997f8d7-3110-4135-8a4b-58c6340352fd" },
+  { n = 5, title = "People Need People", mbid = "eafa6ade-b4c8-4a2a-adef-97479e50d699" },
+  { n = 6, title = "Inner Light", mbid = "21a592b7-eb84-43b6-aaf7-70fa9fb90a32" },
+  { n = 7, title = "New World Shuffle", mbid = "e1b21dbc-a1b8-445b-bd65-17835eb002c2" },
+  { n = 8, title = "Good Juju", mbid = "c041b993-d649-44d7-973f-d39cedcc46a4" },
+  { n = 9, title = "African Spirits", mbid = "88d7637e-866b-4566-9b29-1c16c31e7fcf" },
+  { n = 10, title = "Tribes", mbid = "c571c0fb-7488-40b7-bbde-beb1cb8b7412" },
+  { n = 11, title = "Mother of the Earth", mbid = "a21618d7-cb10-4176-b41d-5a3edb9e1b8d" },
+]
+
+[[release]]
+mbid = "b6cac33f-3239-45d9-adbb-e58374408346"
+title = "African Spirits / Tribes (Fred P Interpretation)"
+type = "ep"
+date = "2023-02-03"
+tracks = [
+  { n = 1, title = "African Spirits (Fred P Interpretation)", mbid = "6979747c-9452-4f4c-9191-87f3c82e76a4" },
+  { n = 2, title = "Tribes (Fred P Interpretation)", mbid = "1d1e2665-9ef4-48d7-a46f-ab9137b29216" },
+]
+
+[[release]]
+mbid = "297c63de-dcf9-42b9-a180-93793e700635"
+title = "Umoja"
+type = "album"
+date = "2023-06-30"
+tracks = [
+  { n = 1, title = "Arise", mbid = "85adc0cc-62bf-456e-b18b-608cdb5d19f6" },
+  { n = 2, title = "Dance Of Love And Peace (Part 1)", mbid = "4e844e2f-cbe8-4d4e-ba35-cc9c0fdafec0" },
+  { n = 3, title = "Life Forces", mbid = "8997d9fa-f7a3-416d-9f0a-feb8774be0ec" },
+  { n = 4, title = "Flying Circles", mbid = "a7815419-8f23-4087-aeb9-cebcc91e13a7" },
+  { n = 5, title = "Freedom & Progress", mbid = "fb689b10-f99d-4d55-b1d5-c2fa78e5b309" },
+  { n = 6, title = "Soul Of The People", mbid = "4f6c8e6e-64b6-4892-8403-3b3242707e39" },
+  { n = 7, title = "Heritage", mbid = "984f1864-9187-4d86-8b7f-eebba58b517e" },
+  { n = 8, title = "Into The Light Of Love", mbid = "ce0747ed-873b-4801-b693-86efd9147272" },
+  { n = 9, title = "Umoja Unity", mbid = "f525c488-ec79-4e18-b990-d7c5128e045d" },
+  { n = 10, title = "Dance Of Love & Peace (Part. 2)", mbid = "fd3eea91-be5f-43bb-98c3-e1ed72ed431b" },
+  { n = 11, title = "Arise (Instrumental)", mbid = "f803b456-30c2-4575-9078-a4432fd3872f" },
+  { n = 12, title = "Into The Light Of Love (Instrumental)", mbid = "69ba63d0-a59c-4dbc-bff4-5cb8cd838294" },
+]
+
+[[release]]
+mbid = "a6ad1867-e3fc-4257-88e2-a627f8186ab5"
+title = "Umoja (Joaquin Joe Claussell Sacred Rhythm Music & Cosmic Arts Remixes)"
+type = "album"
+date = "2024-06-28"
+tracks = [
+  { n = 1, title = "Umoja (Joaquin’s Sacred Rhythm version)", mbid = "8d6f6c01-8c83-4485-b7b1-cab6c7c19f07" },
+  { n = 2, title = "Life Forces (Joaquin’s Sacred Rhythm version)", mbid = "2a3d6ef1-8c64-4d1e-b6ca-59e57761b17a" },
+  { n = 3, title = "Soul of the People (Joaquin’s Cosmic Arts dub)", mbid = "8eafe78f-f196-49e3-a0a1-a75eda3b6086" },
+  { n = 4, title = "Into the Light of Love (Joaquin’s Spirit of the Dance instrumental version)", mbid = "52b6e217-44ad-44a0-92a5-73c2477d12c7" },
+  { n = 5, title = "Umoja (Joaquin’s Sacred Rhythm dub)", mbid = "8731018d-52b7-439d-a382-d1ee936d6ffc" },
+  { n = 6, title = "Life Forces (Joaquin’s Sacred Rhythm dub)", mbid = "d0541de8-6f6c-4975-ad73-a3de0eb60de2" },
+  { n = 7, title = "Soul of the People (Joaquin’s Sacred Dance version)", mbid = "90bdf12d-03a4-4136-9f95-24c060855d40" },
+  { n = 8, title = "Into the Light of Love (Joaquin’s Spirit of the Dance version)", mbid = "34c14ba8-9411-4b7b-8ef3-ed370aaf1b25" },
+  { n = 9, title = "Life Forces (Joaquin’s Sacred Rhythm instrumental)", mbid = "cac3856e-7256-4367-95de-0a7704c8d3d7" },
+  { n = 10, title = "Soul of the People (Joaquin’s Sacred Rhythm instrumental)", mbid = "1cf28978-8f54-44d5-96e0-be1f028d701e" },
+]
+
+[[release]]
+mbid = "d1edab1d-ec17-46ca-8d21-298cbaef7023"
+title = "Umoja (Joaquin Joe Claussell Sacred Rhythm Music & Cosmic Arts Remixes)"
+type = "album"
+date = "2024-06-28"
+tracks = [
+  { n = 1, title = "Umoja (Joaquin's Sacred Rhythm version)", mbid = "5e7bff72-72a1-47ae-a832-3b0a217d210b" },
+  { n = 2, title = "Life Forces (Joaquin's Sacred Rhythm version)", mbid = "be154610-d126-4ca2-8bf7-759de014b746" },
+  { n = 3, title = "Soul of the People (Joaquin's Cosmic Arts dub)", mbid = "f5eece5b-7d42-4da5-a788-85ba5e0e287e" },
+  { n = 4, title = "Into the Light of Love (Joaquin's Spirit of the Dance instrumental version)", mbid = "fa3fbf37-ac7b-4c0f-9763-9329cc87b96f" },
+  { n = 5, title = "Umoja (Joaquin's Sacred Rhythm dub)", mbid = "46287ee1-d124-4c33-a9df-48487d07c8f5" },
+  { n = 6, title = "Life Forces (Joaquin's Sacred Rhythm dub)", mbid = "d46d6a57-4b55-4005-8f8c-3ef2a1bba934" },
+  { n = 7, title = "Soul of the People (Joaquin's Sacred Dance version)", mbid = "426f0a74-9e24-45a4-aa4d-8add42290889" },
+  { n = 8, title = "Into the Light of Love (Joaquin's Spirit of the Dance version)", mbid = "a76c833f-a805-4cc9-8be8-e01085d04392" },
+  { n = 9, title = "Life Forces (Joaquin's Sacred Rhythm instrumental)", mbid = "79c2ccf5-724e-4703-841b-3dab7508d92a" },
+  { n = 10, title = "Soul of the People (Joaquin's Sacred Rhythm instrumental)", mbid = "4a83f169-1203-4055-a886-2e595549172e" },
+]
+
+[[release]]
+mbid = "4a6bbfab-9ce2-454c-b396-072c7948b0f7"
+title = "Viaggio"
+type = "album"
+date = "2025-11-28"
+tracks = [
+  { n = 1, title = "Brasilia", mbid = "97292fef-a9e3-46cf-b6ee-fb178df30988" },
+  { n = 2, title = "Colorombo", mbid = "c372a660-b1bc-4370-85fb-49b28c9cc5a2" },
+  { n = 3, title = "Niagara Falls", mbid = "d16f87dd-ea32-4005-a719-c96f9b006b5a" },
+  { n = 4, title = "Via Mare", mbid = "a094a10b-2254-4ce6-8ece-f73d705f3dea" },
+  { n = 5, title = "Electronic Jungle", mbid = "1cb3a34d-6250-4317-b864-5629c5cf82e3" },
+  { n = 6, title = "Pescatori (canto femminile)", mbid = "5753211d-05da-4fe3-93c2-54f47b9165af" },
+  { n = 7, title = "Leaving", mbid = "c5563796-ec75-487e-826d-1361eb6e3f03" },
+  { n = 8, title = "Depressione", mbid = "ac179594-4b13-4121-8a8a-af71f07aea15" },
+  { n = 9, title = "Feeling", mbid = "6f6f77b5-04b6-41a9-a8d1-d88abd4ccdc1" },
+  { n = 10, title = "Lalo", mbid = "343dea0e-b8b6-40a5-968d-1f78f8064cf2" },
+  { n = 11, title = "Meditazione", mbid = "7694a4fe-9e5a-474e-bd0e-af980bc1ec11" },
+  { n = 12, title = "Nostalgia", mbid = "7c099dbd-fa9c-4bb8-a879-52331d0af4cb" },
+]
+
+[[release]]
+mbid = "e2ade064-c2f9-42e9-a16c-a1c3b3c4dd7a"
+title = "Naquela Base"
+type = "single"
+date = "2026-04-18"
+tracks = [
+]
+
+[[release]]
+mbid = "3188e4f6-a6a4-4b2e-b1a0-7d93627eb912"
+title = "Universo Astratto"
+type = "album"
+date = "2026-05-08"
+tracks = [
+  { n = 1, title = "Intro", mbid = "89776e52-da3c-4326-9d43-ea52b767fe44" },
+  { n = 2, title = "La Danse De L'Esprit", mbid = "d879c701-78c0-483a-9b57-9bd14cfedda7" },
+  { n = 3, title = "Share Your Love", mbid = "b3343be3-30bd-4193-b67e-2a45a4e17aed" },
+  { n = 4, title = "Got to Find the Way", mbid = "c75915b8-2738-4b15-8d17-8be60488fcc5" },
+  { n = 5, title = "Astral Vision of Light", mbid = "334414de-6a7e-4444-b3c9-b3901635f8cb" },
+  { n = 6, title = "Africa Tribale", mbid = "320c31d1-b1fa-44fe-bc92-8c6f8cd1513d" },
+  { n = 7, title = "Galaxy Bloom", mbid = "f1a43d35-6d9a-4422-96b0-7a4935ab11ca" },
+  { n = 8, title = "Praise to the Sunshine", mbid = "2d0f5716-d8e4-47fd-b25b-ae5941e7258c" },
+  { n = 9, title = "Song of Liberation", mbid = "cf9326b6-311e-486d-92fd-8c9a68c10b7a" },
+  { n = 10, title = "The Shango Club", mbid = "20792c6a-474d-428f-94fe-c94c0effdbc9" },
+  { n = 11, title = "Shaman's Prophecy", mbid = "02e8ebe5-e9be-4dab-97b0-ecd5fa493b38" },
+  { n = 12, title = "Macumba De Oxalà II", mbid = "9709b100-9998-46a7-9226-5ed8b2ad29fb" },
+  { n = 13, title = "La Danse De L'Esprit (Radio Edit)", mbid = "f65a1a18-d4c5-44c4-a33e-2048e5099673" },
+  { n = 14, title = "Share Your Love (radio edit)", mbid = "f258264b-9f6d-4e25-84ed-c27718aacf62" },
+  { n = 15, title = "Got to Find the Way (radio edit)", mbid = "6598a125-420e-4c48-8573-57f6a01b1069" },
+]

@@ -1,0 +1,78 @@
+format = 1
+
+[[release]]
+mbid = "aa9d7845-d659-4e15-9d29-994a7ed982ba"
+title = "Greensleeves"
+type = "single"
+date = "1961"
+tracks = [
+  { n = 1, title = "Greensleeves", mbid = "0425111c-edb7-4c70-b12c-4a21e8871998" },
+  { n = 2, title = "It's Easy to Remember", mbid = "ca17a51b-7a60-4ca3-97d6-28bb65f92daa" },
+]
+
+[[release]]
+mbid = "0da774d3-40be-3971-bb40-68361009a3b4"
+title = "Africa/Brass"
+type = "album"
+date = "1961-09-01"
+spotify = "54B5DULjLw5NjLOhn8kXXB"
+tracks = [
+  { n = 1, title = "Africa", mbid = "c9f2566a-8b29-4eea-9cd0-1448308de260" },
+  { n = 2, title = "Greensleeves", mbid = "ae866c54-5e73-425c-b4f1-8dc93e27fb7a" },
+  { n = 3, title = "Blues Minor", mbid = "c6401504-08fe-4c8e-b955-246aef885c64" },
+]
+
+[[release]]
+mbid = "d300824c-9114-394d-ade9-0ac5bb487dc8"
+title = "Coltrane"
+type = "album"
+date = "1962"
+spotify = "4psHIcmcL3qo8UwEt7KC2R"
+tracks = [
+  { n = 1, title = "Out of This World", mbid = "d9c676e0-bc4e-40a7-aa87-7ba760854b70" },
+  { n = 2, title = "Soul Eyes", mbid = "de2d0eab-880b-4d43-9757-09ae193f5a19" },
+  { n = 3, title = "Inch Worm", mbid = "18452857-5564-479b-afdb-6123b77092bc" },
+  { n = 4, title = "Tunji (Toon-Gee)", mbid = "32be73e8-8bf0-4435-9ca9-7dad803c7122" },
+  { n = 5, title = "Miles' Mode", mbid = "11ece733-f970-4709-8452-0cece4690315" },
+]
+
+[[release]]
+mbid = "ec33b3fb-1d60-3c15-8990-7aa49e0844f0"
+title = "Ballads"
+type = "album"
+date = "1963"
+tracks = [
+  { n = 1, title = "Say It (Over and Over Again)", mbid = "d76d9457-cf04-4af3-bc82-e1fb9f27056a" },
+  { n = 2, title = "You Don’t Know What Love Is", mbid = "85bb4968-39bf-46ba-b211-12475643ee44" },
+  { n = 3, title = "Too Young to Go Steady", mbid = "a000a806-e4d1-47be-90ac-b230ffa31568" },
+  { n = 4, title = "All or Nothing at All", mbid = "07c6d0c2-96dc-486d-87b2-d71ad4ef8077" },
+  { n = 5, title = "I Wish I Knew", mbid = "bf83c73b-043b-4383-a646-da30c07ee518" },
+  { n = 6, title = "What’s New?", mbid = "37282c42-4221-40e2-89ce-a28ff8602f67" },
+  { n = 7, title = "It’s Easy to Remember", mbid = "ca17a51b-7a60-4ca3-97d6-28bb65f92daa" },
+  { n = 8, title = "Nancy (With the Laughing Face)", mbid = "a9915f7a-e10b-4040-bbbe-012a0fc3a5bd" },
+]
+
+[[release]]
+mbid = "eab35e92-f601-37b6-a94b-a31e6dfc1185"
+title = "Crescent"
+type = "album"
+date = "1964"
+tracks = [
+  { n = 1, title = "Crescent", mbid = "3dfef351-b4eb-4c8b-b1a3-2b9fd5dd43a4" },
+  { n = 2, title = "Wise One", mbid = "295a81ce-75f0-44be-8522-1a987269eebc" },
+  { n = 3, title = "Bessie's Blues", mbid = "c37314d9-0466-42ff-8d35-15abb2124850" },
+  { n = 4, title = "Lonnie's Lament", mbid = "ddcd21bf-8985-4519-be38-36562e46087b" },
+  { n = 5, title = "The Drum Thing", mbid = "ef54740f-993b-4956-bbdc-4cb2cdeb4626" },
+]
+
+[[release]]
+mbid = "5240747a-5bce-32e0-bfef-8c98bf4b71cd"
+title = "The John Coltrane Quartet Plays Chim Chim Cheree, Song of Praise, Nature Boy, Brazilia"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "Chim Chim Cheree", mbid = "b85f3161-0e44-4222-aae5-0d0e33dab8d2" },
+  { n = 2, title = "Brazilia", mbid = "0ed7788e-aceb-4dec-ab18-59cb828d3208" },
+  { n = 3, title = "Nature Boy", mbid = "7d838c09-724c-4b6f-b692-b686e2650cd6" },
+  { n = 4, title = "Song of Praise", mbid = "d6490c64-fa85-45f9-86b7-c3d342e0ef92" },
+]

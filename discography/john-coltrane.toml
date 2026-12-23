@@ -1,0 +1,1030 @@
+format = 1
+artists = [
+  "b625448e-bf4a-41c3-a421-72ad46cdb831",  # John Coltrane
+  "29ac7528-400f-4773-a461-0d38f73451e5",  # John Coltrane Sextet
+  "2a784762-f782-4b7c-b2a5-a5941ac9d5dc",  # John Coltrane Quintet
+  "616d142c-5e6e-4851-a81b-32d65412c295",  # John Coltrane Trio
+  "a43270af-bc4a-4552-847e-617b11f38d7b",  # John Coltrane Quartet
+]
+
+[[release]]
+mbid = "a3703e2d-cb78-4217-87ed-02da8e3ed71d"
+title = "Blue Train"
+type = "single"
+date = "1957"
+tracks = [
+  { n = 1, title = "Blue Train, Part 1", mbid = "0b708406-9871-4658-944d-1cad7e8506da" },
+  { n = 2, title = "Blue Train, Part 2", mbid = "dc58e03e-412c-4f38-a39c-30d3a937901f" },
+]
+
+[[release]]
+mbid = "a801b39f-b75b-3131-8d42-141bf3c694dd"
+title = "Coltrane"
+type = "album"
+date = "1957"
+spotify = "012Zmc4xCOiJaR4wlnbtWg"
+tracks = [
+  { n = 1, title = "Bakai", mbid = "1bea4349-5bd3-45f2-8fac-eb4a6a9a2e38" },
+  { n = 2, title = "Violets for Your Furs", mbid = "ebc223d1-2ea7-4a90-a7e1-74dbd43116b2" },
+  { n = 3, title = "Time Was", mbid = "4bc5343b-3422-40ec-9865-b446019e1bb8" },
+  { n = 4, title = "Straight Street", mbid = "e9724cee-2b8d-4e46-9c92-36e0c88dd92b" },
+  { n = 5, title = "While My Lady Sleeps", mbid = "7a4e1bc5-8f64-48d5-896c-4c32e474a0bb" },
+  { n = 6, title = "Chronic Blues", mbid = "d4169e21-38a6-443c-9e1b-84158550261c" },
+]
+
+[[release]]
+mbid = "e3bbcc3e-1ab9-3e82-8023-b0188ade2c29"
+title = "Interplay for 2 Trumpets and 2 Tenors"
+type = "album"
+date = "1957"
+tracks = [
+  { n = 1, title = "Interplay", mbid = "f628c6b1-ef55-46f3-9b43-dc7900ad564a" },
+  { n = 2, title = "Anatomy", mbid = "ae816f09-51aa-4e0b-b038-61589c33bcd1" },
+  { n = 3, title = "Light Blue", mbid = "e220e5c7-eb14-40c0-8239-8b8667eff1e6" },
+  { n = 4, title = "Soul Eyes", mbid = "8805c7ed-5e1b-4cdf-b70a-26c54cdab41f" },
+]
+
+[[release]]
+mbid = "b2e2ac12-8ff3-3b22-876b-e753d1541c3a"
+title = "Mal/2"
+type = "album"
+date = "1957"
+tracks = [
+  { n = 1, title = "From This Moment On", mbid = "f5bbb7b6-c370-42c6-9b8d-d83ada621eb3" },
+  { n = 2, title = "J.M.'s Dream Doll", mbid = "b7150bb9-0ac2-4027-8ea9-872031915872" },
+  { n = 3, title = "The Way You Look Tonight", mbid = "aaff6dd9-92ed-4073-8a44-e1f43889dc79" },
+  { n = 4, title = "One by One", mbid = "12b5f84a-74b2-4088-a5ac-5f8c1d04dc3d" },
+  { n = 5, title = "Don't Explain", mbid = "76d36e83-7519-422d-bd0b-af7d2910f82d" },
+  { n = 6, title = "Potpourri", mbid = "0b23c26b-eea9-432e-9727-4e74064f2e84" },
+]
+
+[[release]]
+mbid = "8032a88d-0680-480a-91ed-34001c9c3773"
+title = "Mating Call"
+type = "album"
+date = "1957"
+spotify = "10UhtK2nSh8AZRt1Iaf8nA"
+tracks = [
+  { n = 1, title = "Mating Call", mbid = "0a38dbfa-3eda-4a8c-bba4-41e49a004f43" },
+  { n = 2, title = "Soultrane", mbid = "4b3a4943-3781-4f37-9235-628602d0939d" },
+  { n = 3, title = "On a Misty Night", mbid = "edc9ec42-96e2-425a-aaeb-f7e784f22314" },
+  { n = 4, title = "Gnid", mbid = "ba8816bd-e54b-4806-9a5d-45fdb0728444" },
+  { n = 5, title = "Super Jet", mbid = "de8cfd52-bd21-43ff-986d-d187ff9dd3f6" },
+  { n = 6, title = "Romas", mbid = "ff916ea8-62fa-4562-ae79-de8c84dbb0eb" },
+]
+
+[[release]]
+mbid = "1d4203bc-d096-3cea-a54e-8f01548b43a4"
+title = "Tenor Conclave"
+type = "album"
+date = "1957-04"
+spotify = "6jiJtqQZ1fKpxf7IhQ9ZGK"
+tracks = [
+  { n = 1, title = "Tenor Conclave", mbid = "69acf446-6155-4a2e-a659-0d41266148b1" },
+  { n = 2, title = "Just You, Just Me", mbid = "652179d8-f04d-4070-a9b0-5b93f70e282f" },
+  { n = 3, title = "Bob’s Boys", mbid = "3b959273-061d-48ec-a18b-4debc2b17c3d" },
+  { n = 4, title = "How Deep Is the Ocean?", mbid = "b33a535e-c1b6-4cfc-9576-c278b140b9c3" },
+]
+
+[[release]]
+mbid = "cb6ef28b-5ba3-33b2-ac1b-76261a088794"
+title = "John Coltrane with the Red Garland Trio"
+type = "album"
+date = "1958"
+spotify = "6ZRbMHogsfhBX2naOXUnkp"
+tracks = [
+  { n = 1, title = "Traneing In", mbid = "79b36c81-b258-4f18-bf7e-dfe2073f4f55" },
+  { n = 2, title = "Slow Dance", mbid = "7e640c78-2b4f-4674-89f7-ae74fd6be5db" },
+  { n = 3, title = "Bass Blues", mbid = "0f64262d-e5d9-479d-a9e5-1296b948c118" },
+  { n = 4, title = "You Leave Me Breathless", mbid = "0a75005f-8a74-4055-9315-f2bf1c1e708d" },
+  { n = 5, title = "Soft Lights And Sweet Music", mbid = "d516a039-c736-4b10-a370-01560604b0cf" },
+]
+
+[[release]]
+mbid = "81b206ac-6fea-47ee-9824-7b99e1ff93c6"
+title = "Poll Winners Jazz"
+type = "single"
+date = "1958"
+tracks = [
+  { n = 1, title = "Straight, No Chaser", mbid = "1c363538-b2b5-4afb-b94c-f6c3ae247182" },
+  { n = 2, title = "Stella by Starlight", mbid = "1067937c-f7fc-4708-9661-5f6db0b89748" },
+]
+
+[[release]]
+mbid = "12349ce8-2087-3d16-93da-70cd65621774"
+title = "Blue Train"
+type = "album"
+date = "1958-02"
+spotify = "4vIJFprkZ7vyN6nhcBgQmG"
+tracks = [
+  { n = 1, title = "Blue Train", mbid = "1f1fd94d-35f2-4ca4-8b29-01100caa2a19" },
+  { n = 2, title = "Moment’s Notice", mbid = "6b2408c4-ced6-4c72-ba51-2d02f014f60a" },
+  { n = 3, title = "Locomotion", mbid = "ca9af83b-ebe2-4e81-88d9-21a7ffe94bde" },
+  { n = 4, title = "I’m Old Fashioned", mbid = "6dc63505-78a7-4cd7-a59d-f26bbe2cf62d" },
+  { n = 5, title = "Lazy Bird", mbid = "6426daf4-340a-453f-8be3-7c60989e070a" },
+]
+
+[[release]]
+mbid = "9adc20e2-650a-4843-8e8b-8a63f4c620bb"
+title = "Wheelin’ & Dealin’"
+type = "album"
+date = "1958-04"
+spotify = "7E9VLn1tpj21o29shM3lQo"
+tracks = [
+  { n = 1, title = "Things Ain’t What They Used to Be", mbid = "f73c7956-a05c-426d-9477-202b8a5c985d" },
+  { n = 2, title = "Wheelin’", mbid = "dfa181db-9ea8-4181-9572-30721bfd15d2" },
+  { n = 3, title = "Robbins’ Nest", mbid = "99a081d3-5ecc-410f-afa6-71a80e2ef50f" },
+  { n = 4, title = "Dealin’", mbid = "77f6207b-caa5-47b0-8106-91fe9ed93c50" },
+]
+
+[[release]]
+mbid = "f8718b6e-ba89-3341-8f87-a7ac479dbf3f"
+title = "Soultrane"
+type = "album"
+date = "1958-10"
+spotify = "7pU5qUNqbOMToIyqzF0Nmg"
+tracks = [
+  { n = 1, title = "Good Bait", mbid = "5fdd1279-8e17-4660-8de0-ae282c696d9a" },
+  { n = 2, title = "I Want to Talk About You", mbid = "4389f020-bade-421c-a715-ad9cf1ae2a42" },
+  { n = 3, title = "You Say You Care", mbid = "767fd078-eedc-4b60-a1a6-519f55fa262b" },
+  { n = 4, title = "Theme for Ernie", mbid = "cf143d39-3936-40d0-b22f-c05c41f78f5f" },
+  { n = 5, title = "Russian Lullaby", mbid = "3e0120f2-06fe-44e5-867f-31e2dfd6a639" },
+]
+
+[[release]]
+mbid = "27c10c86-5b11-3897-81d0-740209abce98"
+title = "Cattin’ with Coltrane and Quinichette"
+type = "album"
+date = "1959"
+tracks = [
+  { n = 1, title = "Cattin'", mbid = "80c55d3c-8a39-4a4f-8fad-565e916b534b" },
+  { n = 2, title = "Sunday", mbid = "3022c98c-5eff-4528-823d-66f5c95d79b4" },
+  { n = 3, title = "Exactly Like You", mbid = "661e73eb-45f5-40ac-bff3-f45884ef6596" },
+  { n = 4, title = "Anatomy", mbid = "704b2781-4ba8-489b-825b-fc673e720019" },
+  { n = 5, title = "Vodka", mbid = "b80a245c-5f24-449a-9232-eb0c41d941b6" },
+]
+
+[[release]]
+mbid = "3c426105-e67d-4774-8a02-5abc93fc92ad"
+title = "The Cats"
+type = "album"
+date = "1959"
+spotify = "7FEY6sEjTiPReTdSp0oOj6"
+tracks = [
+  { n = 1, title = "Minor Mishap", mbid = "b76115bc-1642-442d-a168-81e183501263" },
+  { n = 2, title = "How Long Has This Been Going On?", mbid = "67edd69c-7a6b-46e5-aed9-0375c4d5f7fc" },
+  { n = 3, title = "Eclypso", mbid = "06bbc86e-ceb9-4e1e-9fb2-5575a458c971" },
+  { n = 4, title = "Solacium", mbid = "56da096b-5b4b-4942-bda7-952926716628" },
+  { n = 5, title = "Tommy's Tune", mbid = "700ca98d-bc4e-4042-be61-35ecfba75bb6" },
+]
+
+[[release]]
+mbid = "2b52695d-4030-32a8-95c9-e37a93341d9f"
+title = "The Ray Draper Quintet featuring John Coltrane"
+type = "album"
+date = "1959"
+spotify = "598qAYbrxRSHM5Tu54Wcbs"
+tracks = [
+  { n = 1, title = "Clifford’s Kappa", mbid = "d11b14df-b344-4b20-b563-ff600bf0c728" },
+  { n = 2, title = "Filidé", mbid = "1134b87d-4d92-4ba8-91b6-0c54746afc7e" },
+  { n = 3, title = "Two Sons", mbid = "2429f8b2-c59b-46a8-9ac4-d56ee9e5e79b" },
+  { n = 4, title = "Paul’s Pal", mbid = "03846550-e09a-40c8-b800-7c9f1abe597e" },
+  { n = 5, title = "Under Paris Skies", mbid = "7df59e8f-1ff7-41c0-ac51-3436788b5f1a" },
+  { n = 6, title = "I Hadn’t Anyone Till You", mbid = "4bc4a3a9-9f0a-4f3f-8708-4ee908528af8" },
+]
+
+[[release]]
+mbid = "ac831627-08d3-42dd-b4bf-427270c7b41d"
+title = "Giant Steps"
+type = "ep"
+date = "1960"
+tracks = [
+  { n = 1, title = "Giant Steps", mbid = "2de1491b-7477-4676-b883-443aee5bbcbe" },
+  { n = 2, title = "Count Down", mbid = "769b8430-fa92-4f0b-91df-55266dcfc9da" },
+  { n = 3, title = "Cousin Mary", mbid = "0bfaadc4-f1e2-4db1-a3ee-141422e3e361" },
+]
+
+[[release]]
+mbid = "11954f38-fa97-4b38-a7bc-3f23767367ab"
+title = "Soul Junction"
+type = "album"
+date = "1960"
+tracks = [
+  { n = 1, title = "Soul Junction", mbid = "5e59f972-b56c-4114-8b86-b3b5f4ee08e0" },
+  { n = 2, title = "Woody'n You", mbid = "37d909dd-0866-4725-b225-2c3d635e0308" },
+  { n = 3, title = "Birk's Works", mbid = "0b95315c-ba14-4302-acb2-489560897f7d" },
+  { n = 4, title = "I've Got It Bad", mbid = "a61513d0-c39d-4fa7-ada0-38529ae2b512" },
+  { n = 5, title = "Hallelujah", mbid = "58725405-4d70-4df3-ad94-bffdf8c253a4" },
+]
+
+[[release]]
+mbid = "2cdca11d-3e45-3152-93e5-4d2a4ddb1bc6"
+title = "Giant Steps"
+type = "album"
+date = "1960-01-27"
+spotify = "4jTDjHLMFCHWrjuP1qmCf4"
+tracks = [
+  { n = 1, title = "Giant Steps", mbid = "19be61ff-16b7-4fe1-b58e-9d8bad59a28a" },
+  { n = 2, title = "Cousin Mary", mbid = "34cbc1ea-2ce8-4979-9cfa-63c0f13b830e" },
+  { n = 3, title = "Countdown", mbid = "b9fda05f-74c3-43b6-ac6f-c894934721de" },
+  { n = 4, title = "Spiral", mbid = "6bf91726-a26d-45c7-ac70-aff4631a6b5c" },
+  { n = 5, title = "Syeeda’s Song Flute", mbid = "3e8c6c21-cbbd-455c-866c-397e72b208c3" },
+  { n = 6, title = "Naima", mbid = "8a0b5342-2e32-4c86-bd2b-81afecb26ef7" },
+  { n = 7, title = "Mr. P.C.", mbid = "f861ba2d-53c5-49e1-8edc-514cc6ff852f" },
+]
+
+[[release]]
+mbid = "b2f17c9e-4038-37e2-a200-eeb5ac492e4f"
+title = "Bags & Trane"
+type = "album"
+date = "1961"
+tracks = [
+  { n = 1, title = "Bags & Trane", mbid = "e4d8e45a-1f9d-488d-bb26-e69bf98201bb" },
+  { n = 2, title = "Three Little Words", mbid = "4bcafe41-3c50-4b76-b984-e8b0b3d88a16" },
+  { n = 3, title = "The Night We Called It a Day", mbid = "9ac15089-5559-47f0-b631-3d8a0afd4301" },
+  { n = 4, title = "Be-Bop", mbid = "1ab63a26-3d9f-40bd-bba4-ef3740dd66ef" },
+  { n = 5, title = "The Late Late Blues", mbid = "83701be5-76b0-426a-b48a-bfe0a45ed636" },
+]
+
+[[release]]
+mbid = "7a0612cb-03ed-3d66-8001-b58084a56b59"
+title = "Coltrane Jazz"
+type = "album"
+date = "1961"
+tracks = [
+  { n = 1, title = "Little Old Lady", mbid = "df68c3ab-8d40-4e9b-91df-9639872d7f19" },
+  { n = 2, title = "Village Blues", mbid = "e2b24964-cf1c-4c57-83b0-2bbe944ef29b" },
+  { n = 3, title = "My Shining Hour", mbid = "5cf9e495-23c5-4050-af04-3d530e220819" },
+  { n = 4, title = "Fifth House", mbid = "bfccafb5-e803-44e1-b992-ae3452d33795" },
+  { n = 5, title = "Harmonique", mbid = "0d64a833-6950-47ad-befe-99d53caaa9de" },
+  { n = 6, title = "Like Sonny", mbid = "1e02eaeb-3b74-45ad-a681-9d3e9876cacf" },
+  { n = 7, title = "I'll Wait and Pray", mbid = "9f10d5c8-9735-489d-b427-15de1ea79eb4" },
+  { n = 8, title = "Some Other Blues", mbid = "3cb0070f-5031-4a80-b8fd-1370d2ec581a" },
+]
+
+[[release]]
+mbid = "aa9d7845-d659-4e15-9d29-994a7ed982ba"
+title = "Greensleeves"
+type = "single"
+date = "1961"
+tracks = [
+  { n = 1, title = "Greensleeves", mbid = "0425111c-edb7-4c70-b12c-4a21e8871998" },
+  { n = 2, title = "It's Easy to Remember", mbid = "ca17a51b-7a60-4ca3-97d6-28bb65f92daa" },
+]
+
+[[release]]
+mbid = "e15f29fe-0636-3816-aa47-467c20537550"
+title = "High Pressure"
+type = "album"
+date = "1961"
+spotify = "58Oiwz90UpfYT206e1NAFa"
+tracks = [
+  { n = 1, title = "Soft Winds", mbid = "ccf72eee-af5d-4676-b556-9473ef805549" },
+  { n = 2, title = "Solitude", mbid = "5521fa4b-5e61-4423-89e6-a9cfaa0de783" },
+  { n = 3, title = "Undecided", mbid = "c457e8b1-4ed0-4f02-85e6-a41227e85106" },
+  { n = 4, title = "What Is There to Say", mbid = "c0891f1b-3a8e-46b1-8751-b0f53798cbd0" },
+  { n = 5, title = "Two Bass Hit", mbid = "0cde833b-1c5b-41a2-a2e2-7847a174ee95" },
+]
+
+[[release]]
+mbid = "b60cdf20-74b7-3bed-b233-0f4818235895"
+title = "My Favorite Things"
+type = "album"
+date = "1961"
+spotify = "64FbRIZTckwlBGNkTSRztJ"
+tracks = [
+  { n = 1, title = "My Favorite Things", mbid = "f7e5ddd2-0a43-457e-a57a-10d1d23a2c5e" },
+  { n = 2, title = "Every Time We Say Goodbye", mbid = "45549cde-6038-498b-b31c-8ddc9f9d52a7" },
+  { n = 3, title = "Summertime", mbid = "3885a0e2-bf1e-4b80-b923-af18c9dfaf6e" },
+  { n = 4, title = "But Not for Me", mbid = "628b3f3d-725a-4904-aa8e-6828ff17c1a2" },
+]
+
+[[release]]
+mbid = "9ba035a7-3f7c-3d96-9e07-0e0d45af41af"
+title = "Olé Coltrane"
+type = "album"
+date = "1961"
+spotify = "5BGkenbuo3xY3CRblRPj8K"
+tracks = [
+  { n = 1, title = "Olé", mbid = "4ba6ea05-18e3-41fe-95e4-d0c89c5b2742" },
+  { n = 2, title = "Dahomey Dance", mbid = "a76f729d-ee86-4823-bf04-7708e3e23f60" },
+  { n = 3, title = "Aisha", mbid = "b8363119-1316-4c38-925f-2d0071e9e148" },
+]
+
+[[release]]
+mbid = "4e30ce8d-7031-3689-b65e-dd5159b9ee70"
+title = "Settin’ the Pace"
+type = "album"
+date = "1961"
+spotify = "1PVIyuR4lrmzXb8QbS8nEZ"
+tracks = [
+  { n = 1, title = "I See Your Face Before Me", mbid = "c1e00159-3391-44aa-9ad7-6f2c5030b8b1" },
+  { n = 2, title = "If There Is Someone Lovelier Than You", mbid = "64ee6e77-2bb8-43c2-b281-d8b92c793d9d" },
+  { n = 3, title = "Little Melonae", mbid = "01d5e0c3-1d90-4d0f-81ec-de988e9635fe" },
+  { n = 4, title = "Rise ’n’ Shine", mbid = "1e3b018b-b12d-4a45-b1a9-725b18511db2" },
+]
+
+[[release]]
+mbid = "20052b09-e445-3bca-b8b5-110c0efd559f"
+title = "Thelonious Monk with John Coltrane"
+type = "album"
+date = "1961"
+spotify = "5WqkiRiXHyiML0QkLjqooy"
+tracks = [
+  { n = 1, title = "Ruby, My Dear", mbid = "c69695d4-7a56-41df-b798-6b0cb65290f6" },
+  { n = 2, title = "Trinkle, Tinkle", mbid = "5f79eaa4-01de-491a-a7b6-62ffc6489a7e" },
+  { n = 3, title = "Off Minor", mbid = "7c7d95cc-cf1e-4fec-9872-c8a5828826c5" },
+  { n = 4, title = "Nutty", mbid = "06937d1a-cc78-44e4-a556-4ad7e830789f" },
+  { n = 5, title = "Epistrophy", mbid = "4eb4e411-b4ed-4e94-ae06-f5ab79db2ef2" },
+  { n = 6, title = "Functional", mbid = "5db55eed-d336-4f0f-9854-4737805a7231" },
+]
+
+[[release]]
+mbid = "711ef782-d201-345e-916c-1d1b15f06e24"
+title = "Lush Life"
+type = "album"
+date = "1961-01"
+tracks = [
+  { n = 1, title = "Like Someone in Love", mbid = "39e0d44e-65ee-404d-9409-a26e8ee71980" },
+  { n = 2, title = "I Love You", mbid = "2cdb0b05-9e3b-4eb7-bf57-c940c616c973" },
+  { n = 3, title = "Trane's Slo Blues", mbid = "94c8b272-ee8f-453c-84c4-22c65343d883" },
+  { n = 4, title = "Lush Life", mbid = "0e5ccfb9-7f2b-43c3-b673-29396bec991e" },
+  { n = 5, title = "I Hear a Rhapsody", mbid = "3656fd66-aab4-4f7e-8e84-772172d1e0fb" },
+]
+
+[[release]]
+mbid = "6884ef39-034d-4bdc-b27c-8ea8b8fb89d1"
+title = "Trane Blows"
+type = "ep"
+date = "1961-03"
+tracks = [
+  { n = 1, title = "Bass Blues", mbid = "0f64262d-e5d9-479d-a9e5-1296b948c118" },
+  { n = 2, title = "You Leave Me Breathless", mbid = "0a75005f-8a74-4055-9315-f2bf1c1e708d" },
+]
+
+[[release]]
+mbid = "f81f6374-5eb3-42ff-b81b-dd27fceeffc4"
+title = "My Favorite Things"
+type = "single"
+date = "1961-04"
+tracks = [
+  { n = 1, title = "My Favorite Things (Part I)", mbid = "bfd43504-24e2-4fec-8081-aba8ffcd592d" },
+  { n = 2, title = "My Favorite Things (Part II)", mbid = "b1125895-5bfc-4fa2-b6d7-56a807fabd67" },
+]
+
+[[release]]
+mbid = "0da774d3-40be-3971-bb40-68361009a3b4"
+title = "Africa/Brass"
+type = "album"
+date = "1961-09-01"
+spotify = "54B5DULjLw5NjLOhn8kXXB"
+tracks = [
+  { n = 1, title = "Africa", mbid = "c9f2566a-8b29-4eea-9cd0-1448308de260" },
+  { n = 2, title = "Greensleeves", mbid = "ae866c54-5e73-425c-b4f1-8dc93e27fb7a" },
+  { n = 3, title = "Blues Minor", mbid = "c6401504-08fe-4c8e-b955-246aef885c64" },
+]
+
+[[release]]
+mbid = "d300824c-9114-394d-ade9-0ac5bb487dc8"
+title = "Coltrane"
+type = "album"
+date = "1962"
+spotify = "4psHIcmcL3qo8UwEt7KC2R"
+tracks = [
+  { n = 1, title = "Out of This World", mbid = "d9c676e0-bc4e-40a7-aa87-7ba760854b70" },
+  { n = 2, title = "Soul Eyes", mbid = "de2d0eab-880b-4d43-9757-09ae193f5a19" },
+  { n = 3, title = "Inch Worm", mbid = "18452857-5564-479b-afdb-6123b77092bc" },
+  { n = 4, title = "Tunji (Toon-Gee)", mbid = "32be73e8-8bf0-4435-9ca9-7dad803c7122" },
+  { n = 5, title = "Miles' Mode", mbid = "11ece733-f970-4709-8452-0cece4690315" },
+]
+
+[[release]]
+mbid = "f9aab952-b2c7-3f31-ad82-5cab900e834b"
+title = "Coltrane Plays the Blues"
+type = "album"
+date = "1962"
+spotify = "37i2cYpaPCjBVKQX8xszqv"
+tracks = [
+  { n = 1, title = "Blues to Elvin", mbid = "412d90f1-a393-40d0-8d96-f28261ad4473" },
+  { n = 2, title = "Blues to Bechet", mbid = "8bdde0fe-8872-4e65-ad02-aa9c1a3e59aa" },
+  { n = 3, title = "Blues to You", mbid = "72d0a6b3-b7dc-479f-b92c-2309d59f43ab" },
+  { n = 4, title = "Mr. Day", mbid = "48d0baff-6ffe-4a20-b8aa-de06c2c8ac60" },
+  { n = 5, title = "Mr. Syms", mbid = "fe3d8bc9-19fe-4acc-ad34-f362259521c1" },
+  { n = 6, title = "Mr. Knight", mbid = "b0253d1c-35c3-4c57-a94d-8aef8ae2b781" },
+]
+
+[[release]]
+mbid = "1b45ff7c-3ce2-3bfe-bc62-f3f527ae984b"
+title = "Dig It!"
+type = "album"
+date = "1962"
+tracks = [
+  { n = 1, title = "Billie's Bounce", mbid = "92dc3fff-aced-4805-82f2-43150075c8f6" },
+  { n = 2, title = "Crazy Rhythm", mbid = "11e149a0-61e3-4e62-b670-561960b390f9" },
+  { n = 3, title = "CTA", mbid = "a9af9ad1-89e8-450b-aa8f-477cebbc6e51" },
+  { n = 4, title = "Lazy Mae", mbid = "78deabc0-ae6d-4333-bcf4-914d138dd27d" },
+]
+
+[[release]]
+mbid = "fd73eeda-af05-3ff8-a0e0-1c1f4aedbbf8"
+title = "Standard Coltrane"
+type = "album"
+date = "1962"
+spotify = "7qJBNBKFbCzFgSkddj03nQ"
+tracks = [
+  { n = 1, title = "Don't Take Your Love From Me", mbid = "e196f2a4-ed8e-4fa1-a874-8b5fbf007536" },
+  { n = 2, title = "I'll Get By", mbid = "385b1845-2ebd-4230-a3f5-63dfcae35337" },
+  { n = 3, title = "Spring Is Here", mbid = "59d005b4-3a86-4e95-b500-10755bb63077" },
+  { n = 4, title = "Invitation", mbid = "c1d37312-806d-4bf5-bc12-c079fb350236" },
+]
+
+[[release]]
+mbid = "ec33b3fb-1d60-3c15-8990-7aa49e0844f0"
+title = "Ballads"
+type = "album"
+date = "1963"
+tracks = [
+  { n = 1, title = "Say It (Over and Over Again)", mbid = "d76d9457-cf04-4af3-bc82-e1fb9f27056a" },
+  { n = 2, title = "You Don’t Know What Love Is", mbid = "85bb4968-39bf-46ba-b211-12475643ee44" },
+  { n = 3, title = "Too Young to Go Steady", mbid = "a000a806-e4d1-47be-90ac-b230ffa31568" },
+  { n = 4, title = "All or Nothing at All", mbid = "07c6d0c2-96dc-486d-87b2-d71ad4ef8077" },
+  { n = 5, title = "I Wish I Knew", mbid = "bf83c73b-043b-4383-a646-da30c07ee518" },
+  { n = 6, title = "What’s New?", mbid = "37282c42-4221-40e2-89ce-a28ff8602f67" },
+  { n = 7, title = "It’s Easy to Remember", mbid = "ca17a51b-7a60-4ca3-97d6-28bb65f92daa" },
+  { n = 8, title = "Nancy (With the Laughing Face)", mbid = "a9915f7a-e10b-4040-bbbe-012a0fc3a5bd" },
+]
+
+[[release]]
+mbid = "d896901e-1e17-3b97-829f-79bc92ddb832"
+title = "Dakar"
+type = "album"
+date = "1963"
+spotify = "2iwEvDsbU48EFIuHoM2o2K"
+tracks = [
+  { n = 1, title = "Dakar", mbid = "14c638d9-a669-4233-b40d-7d20bbb99a2f" },
+  { n = 2, title = "Mary's Blues", mbid = "2afe35fa-c656-4d48-becf-d4e2bdfc8db9" },
+  { n = 3, title = "Route 4", mbid = "ebbe82b0-a37c-4485-a46b-46562018bcf5" },
+  { n = 4, title = "Velvet Scene", mbid = "9bfd1462-2458-44cb-8888-36d839dbb9c3" },
+  { n = 5, title = "Witches' Pit", mbid = "91d133e9-9cb5-42c7-86af-f1a4b8e8a0fc" },
+  { n = 6, title = "Cat Walk", mbid = "4e8f09e0-5a63-40fa-b978-f99a98a32027" },
+]
+
+[[release]]
+mbid = "4f64c4fc-1de9-3b28-970c-e86f78c631be"
+title = "Duke Ellington & John Coltrane"
+type = "album"
+date = "1963"
+spotify = "1OvmilWKtrabJGEpPRlgK5"
+tracks = [
+  { n = 1, title = "In a Sentimental Mood", mbid = "bf3e74f9-5930-4b22-98d2-75e4ca1a23fc" },
+  { n = 2, title = "Take the Coltrane", mbid = "e44541ca-5a31-483c-9f18-99683572e65e" },
+  { n = 3, title = "Big Nick", mbid = "bdf231a0-0764-441a-ab35-b64970dc4135" },
+  { n = 4, title = "Stevie", mbid = "dc4536da-da99-4edb-b399-b69eafc7e701" },
+  { n = 5, title = "My Little Brown Book", mbid = "495f05f9-fb68-4410-b78b-af4d1814cc14" },
+  { n = 6, title = "Angelica", mbid = "bebaa5ea-e0d1-4085-908c-88d87d8f3817" },
+  { n = 7, title = "The Feeling of Jazz", mbid = "aae38dd9-98b2-4419-9b75-0e4995515f26" },
+]
+
+[[release]]
+mbid = "a43136ba-aeb3-35bf-a4f5-d7c7ada39a1d"
+title = "Impressions"
+type = "album"
+date = "1963"
+spotify = "3Ot8usQajsFawIAsULDrqj"
+tracks = [
+  { n = 1, title = "India", mbid = "16973f34-3621-41e9-8b89-1103c4730002" },
+  { n = 2, title = "Up 'Gainst the Wall", mbid = "f4a927b8-fd00-4551-96d6-580d437557d6" },
+  { n = 3, title = "Impressions", mbid = "686e08c2-fec1-4a49-acbd-9482c90f83ce" },
+  { n = 4, title = "After the Rain", mbid = "1cddceed-13e7-4491-b093-ed2841c444f8" },
+]
+
+[[release]]
+mbid = "6324bb2f-8ff2-31f1-990d-cc6afc2d6614"
+title = "John Coltrane and Johnny Hartman"
+type = "album"
+date = "1963"
+spotify = "5e3mq4TT4RLn4VXfgKV6MU"
+tracks = [
+  { n = 1, title = "They Say It's Wonderful", mbid = "5a8e2e96-ef3c-4166-bac2-b6833ff24031" },
+  { n = 2, title = "Dedicated to You", mbid = "5c281e57-ff2b-413c-804f-7de38ad90f3b" },
+  { n = 3, title = "My One and Only Love", mbid = "d7900383-103f-4766-8bdb-eca50666f4c6" },
+  { n = 4, title = "Lush Life", mbid = "dba06026-8d62-4a27-9e54-10c7282aef6e" },
+  { n = 5, title = "You Are Too Beautiful", mbid = "17df9608-9209-44ca-aa91-56623affd6df" },
+  { n = 6, title = "Autumn Serenade", mbid = "37a09667-1f6a-447e-8c68-cde60003145f" },
+]
+
+[[release]]
+mbid = "5148324e-104c-3151-8f0a-b2981f15d37c"
+title = "Kenny Burrell & John Coltrane"
+type = "album"
+date = "1963"
+spotify = "4BZcEZub79xqoEJwtVNQoY"
+tracks = [
+  { n = 1, title = "Freight Trane", mbid = "131f9faa-072e-4479-b091-0a61271bb6bd" },
+  { n = 2, title = "I Never Knew", mbid = "893a2f4a-499c-4513-87a0-71fb64c97e77" },
+  { n = 3, title = "Lyresto", mbid = "2c52ef4c-f467-463b-8b71-2a479f6300ed" },
+  { n = 4, title = "Why Was I Born", mbid = "0e55105a-875c-4eb8-817f-a713233ed15a" },
+  { n = 5, title = "Big Paul", mbid = "d2952972-0106-47a9-bc76-7b117c012db8" },
+]
+
+[[release]]
+mbid = "d2028247-4002-4c7f-bb06-f1f79f2f2232"
+title = "Modern Jazz Festival"
+type = "ep"
+date = "1963"
+tracks = [
+  { disc = 1, n = 1, title = "My Funny Valentine", mbid = "77acd812-2f12-4b79-9d9d-41824a06a3b0" },
+  { disc = 1, n = 2, title = "Smoke Gets in Your Eyes", mbid = "3749bf67-e67d-49be-a7bb-9219f95c119d" },
+  { disc = 1, n = 3, title = "Vendome", mbid = "cbc17a37-2042-48c2-ae31-cc5bc3d42c47" },
+  { disc = 2, n = 1, title = "Russian Lullaby", mbid = "3e0120f2-06fe-44e5-867f-31e2dfd6a639" },
+  { disc = 2, n = 2, title = "It's Allright With Me", mbid = "5649b8a7-d15a-4659-a44d-59497b5992b3" },
+]
+
+[[release]]
+mbid = "efb51d6c-7291-36a4-a031-3757c32939d0"
+title = "Stardust"
+type = "album"
+date = "1963"
+spotify = "4xqrPtNB1AmM2qFLOCZ1GW"
+tracks = [
+  { n = 1, title = "Stardust", mbid = "996e7994-fc86-441e-afed-38868c7d57ac" },
+  { n = 2, title = "Time After Time", mbid = "e14c97f6-b4f9-43d4-b141-1262c6006280" },
+  { n = 3, title = "Love Thy Neighbor", mbid = "4ba193f7-c13a-45f4-88fc-015d9c8fff9d" },
+  { n = 4, title = "Then I'll Be Tired of You", mbid = "76e6187b-dbee-435c-88f6-9706fe5597a3" },
+]
+
+[[release]]
+mbid = "9d783302-0b02-373e-949c-563d444672e9"
+title = "Black Pearls"
+type = "album"
+date = "1964"
+spotify = "1IjmXnMCKxPUmXnRhdP05m"
+tracks = [
+  { n = 1, title = "Black Pearls", mbid = "50208b98-3d7c-4831-a224-5995efc60dd6" },
+  { n = 2, title = "Lover, Come Back to Me", mbid = "025bf032-f920-475d-8475-659ce0bae155" },
+  { n = 3, title = "Sweet Sapphire Blues", mbid = "96200d62-459f-43e7-9678-ad0b1c2b360f" },
+]
+
+[[release]]
+mbid = "eab35e92-f601-37b6-a94b-a31e6dfc1185"
+title = "Crescent"
+type = "album"
+date = "1964"
+tracks = [
+  { n = 1, title = "Crescent", mbid = "3dfef351-b4eb-4c8b-b1a3-2b9fd5dd43a4" },
+  { n = 2, title = "Wise One", mbid = "295a81ce-75f0-44be-8522-1a987269eebc" },
+  { n = 3, title = "Bessie's Blues", mbid = "c37314d9-0466-42ff-8d35-15abb2124850" },
+  { n = 4, title = "Lonnie's Lament", mbid = "ddcd21bf-8985-4519-be38-36562e46087b" },
+  { n = 5, title = "The Drum Thing", mbid = "ef54740f-993b-4956-bbdc-4cb2cdeb4626" },
+]
+
+[[release]]
+mbid = "f9b59fbf-8cbe-346e-8825-3e02adedf8c9"
+title = "The Believer"
+type = "album"
+date = "1964-04-20"
+spotify = "1EKQlHEU6VHSbLhIoEKaFq"
+tracks = [
+  { n = 1, title = "The Believer", mbid = "69f33ca0-145d-4c68-a429-610807191368" },
+  { n = 2, title = "Nakatini Serenade", mbid = "45f87e48-b377-4f72-ae1c-adcd1628efd0" },
+  { n = 3, title = "Do I Love You Because You’re Beautiful", mbid = "fc1ff6f0-c2f7-4103-a5ee-b6e664d1c1a5" },
+]
+
+[[release]]
+mbid = "e140c5c0-08fb-3229-8f45-eb7209e3ae62"
+title = "Coltrane’s Sound"
+type = "album"
+date = "1964-07"
+spotify = "2h8x8HL7N3grURq1OM77ja"
+tracks = [
+  { n = 1, title = "The Night Has a Thousand Eyes", mbid = "c1fb2981-1a67-461a-9f4a-da52a3710c61" },
+  { n = 2, title = "Central Park West", mbid = "4d056cc1-c314-4d2a-9063-7adb15fd25fb" },
+  { n = 3, title = "Liberia", mbid = "8a6f08a2-03d2-4c28-93a0-f6b2b6e7d215" },
+  { n = 4, title = "Body and Soul", mbid = "9b4e9548-b049-4480-b406-cb1eedaeede2" },
+  { n = 5, title = "Equinox", mbid = "41367a48-b845-4783-8f24-cd08c4dd62db" },
+  { n = 6, title = "Satellite", mbid = "70618425-56ea-4984-b31c-dc3ce7e848ce" },
+]
+
+[[release]]
+mbid = "bc126e06-2f61-300c-afe5-e2fe7b10021f"
+title = "Ascension"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "Ascension, Part I", mbid = "cc7fa1ee-0a1b-43ee-a7c0-d23a0b1e205b" },
+  { n = 2, title = "Ascension, Part II", mbid = "4023d706-fdf2-47c5-bb29-0791b3fd1c31" },
+]
+
+[[release]]
+mbid = "7a03cb01-6921-4ccb-b306-6eae0c4c60e1"
+title = "The Dealers"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "Blue Calypso", mbid = "c6373f42-5388-4597-b1ae-dec5f75d060a" },
+  { n = 2, title = "Falling in Love With Love", mbid = "eddf37e2-5692-4255-b600-550d4a325b2b" },
+  { n = 3, title = "Dealin' #1", mbid = "a873e40b-8289-4575-8394-3e3cffebec4c" },
+  { n = 4, title = "Wheelin' #1", mbid = "5d4c1cc4-6f2c-4e59-91f4-442afe2bc612" },
+]
+
+[[release]]
+mbid = "5240747a-5bce-32e0-bfef-8c98bf4b71cd"
+title = "The John Coltrane Quartet Plays Chim Chim Cheree, Song of Praise, Nature Boy, Brazilia"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "Chim Chim Cheree", mbid = "b85f3161-0e44-4222-aae5-0d0e33dab8d2" },
+  { n = 2, title = "Brazilia", mbid = "0ed7788e-aceb-4dec-ab18-59cb828d3208" },
+  { n = 3, title = "Nature Boy", mbid = "7d838c09-724c-4b6f-b692-b686e2650cd6" },
+  { n = 4, title = "Song of Praise", mbid = "d6490c64-fa85-45f9-86b7-c3d342e0ef92" },
+]
+
+[[release]]
+mbid = "53db452c-7ee6-3037-bd72-fcdb0826ee96"
+title = "The Last Trane"
+type = "album"
+date = "1965"
+spotify = "7vidJBr8AgwyiVYQnMHaZ9"
+tracks = [
+  { n = 1, title = "Lover", mbid = "b1a2e8af-a252-45ba-a897-f6604ba3bb2c" },
+  { n = 2, title = "Slowtrane", mbid = "d143db14-439a-43f4-bca3-80b74dc298ac" },
+  { n = 3, title = "By the Numbers", mbid = "f308be5b-508b-4556-863b-ec41fe0e9204" },
+  { n = 4, title = "Come Rain or Come Shine", mbid = "40f3f6ba-93a9-4278-b083-d460e14301ee" },
+]
+
+[[release]]
+mbid = "77cf47ba-58cd-3f3d-a5f9-79bf89860421"
+title = "A Love Supreme"
+type = "album"
+date = "1965-01"
+spotify = "3JRgE1OqN7A8wrYqFxDfJO"
+tracks = [
+  { n = 1, title = "A Love Supreme, Part 1: Acknowledgement", mbid = "5b103989-fae0-4d4a-8cd4-3ed5c80d370f" },
+  { n = 2, title = "A Love Supreme, Part 2: Resolution", mbid = "20d05d30-61bb-49cd-95da-b338a8c76a07" },
+  { n = 3, title = "A Love Supreme, Part 3: Pursuance / A Love Supreme, Part 4: Psalm", mbid = "10dbacb2-4b10-40b0-a0fa-79b9c6ea3722" },
+]
+
+[[release]]
+mbid = "7c4b07f9-0069-34d7-a8a4-2aeb61837445"
+title = "Bahia"
+type = "album"
+date = "1965-05"
+spotify = "5dRMqcuSMjivfbQ29SVhue"
+tracks = [
+  { n = 1, title = "Bahia", mbid = "bed29809-a7dc-4ec7-90a9-4c19d759ca84" },
+  { n = 2, title = "Goldsboro Express", mbid = "9464ae02-9349-4a0a-9d93-54159ca68386" },
+  { n = 3, title = "My Ideal", mbid = "e1568519-2e92-4fc6-9f3c-c75a53129858" },
+  { n = 4, title = "I'm a Dreamer (Aren't We All)", mbid = "7a9fb098-0f39-4251-96a8-c0014264c4fe" },
+  { n = 5, title = "Something I Dreamed Last Night", mbid = "9bc6c9ef-5d2d-423f-b52b-00589d53315f" },
+]
+
+[[release]]
+mbid = "0f28bb0a-8485-4a12-a647-f51df32cc713"
+title = "Duke Ellington Meets John Coltrane"
+type = "single"
+date = "1965-11"
+tracks = [
+  { n = 1, title = "The Feeling of Jazz", mbid = "6b3bf38d-077a-4675-9463-686f0f79b900" },
+  { n = 2, title = "In a Sentimental Mood", mbid = "d95677bb-60c5-4671-9f50-f9c7494ccaf6" },
+]
+
+[[release]]
+mbid = "550090da-a050-3e18-9ace-af7d07089d7b"
+title = "Meditations"
+type = "album"
+date = "1966"
+spotify = "0jwbGEDOCydvlWUIhS6gGY"
+tracks = [
+  { n = 1, title = "The Father and the Son and the Holy Ghost", mbid = "077bb47e-06fd-49f0-a28c-1ce90437475d" },
+  { n = 2, title = "Compassion", mbid = "1baa95e5-ca29-447a-8f00-81635b149cb3" },
+  { n = 3, title = "Love", mbid = "bf47ea23-cbf8-46d9-ad4a-92a8f9cdb51d" },
+  { n = 4, title = "Consequences", mbid = "0ed03460-941c-43de-ac8c-d59fb01ec788" },
+  { n = 5, title = "Serenity", mbid = "64b3649d-569d-4cfc-92a0-2d7809e39527" },
+]
+
+[[release]]
+mbid = "1d44a728-f55e-363d-ad8e-e6837c191a38"
+title = "The Avant-Garde"
+type = "album"
+date = "1966-04"
+spotify = "6DVFU5Hn53Yk5YSLljR29J"
+tracks = [
+  { n = 1, title = "Cherryco", mbid = "028dc155-a6ea-4c9a-802d-576513d172d1" },
+  { n = 2, title = "Focus on Sanity", mbid = "a2d15ce2-3187-45c9-8586-f811ca71fdbb" },
+  { n = 3, title = "The Blessing", mbid = "402c390d-80c0-463f-aff8-2feb8dadd011" },
+  { n = 4, title = "The Invisible", mbid = "7c067b93-0df3-4e8a-aa93-35c55aa50231" },
+  { n = 5, title = "Bemsha Swing", mbid = "ff2bcd47-f5d8-46b9-9497-7e5eec94fbba" },
+]
+
+[[release]]
+mbid = "09a384e1-e5f0-3f3d-975f-c28c54950e02"
+title = "Kulu Sé Mama"
+type = "album"
+date = "1967"
+spotify = "387c5Ns7mm8rObgiLl5JkA"
+tracks = [
+  { n = 1, title = "Kulu Sé Mama (Juno Sé Mama)", mbid = "0521eb61-0db2-4ca8-8722-511d6e874452" },
+  { n = 2, title = "Vigil", mbid = "196432ee-72df-4e57-b42b-1afdb77eebdd" },
+  { n = 3, title = "Welcome", mbid = "c142dd59-998a-4216-970b-49bc9fabdeac" },
+]
+
+[[release]]
+mbid = "b620b05d-d868-3dcd-8846-cbbdd3fba0b2"
+title = "Om"
+type = "album"
+date = "1967"
+spotify = "34KLU47PjzsivJmvYJCAPM"
+tracks = [
+  { n = 1, title = "Om, Part 1", mbid = "d749768e-4d5b-4b9d-b378-42a1cca324b8" },
+  { n = 2, title = "Om, Part 2", mbid = "975ded56-f2f5-4539-a260-93cc461f5ea1" },
+]
+
+[[release]]
+mbid = "d3853000-fd91-3b3d-a8bf-9659298be1e4"
+title = "Expression"
+type = "album"
+date = "1967-09"
+spotify = "3EeViYdRAbHKKmIub6qqCm"
+tracks = [
+  { n = 1, title = "Ogunde", mbid = "764832f9-e135-4e56-a35b-7d557330a0bc" },
+  { n = 2, title = "To Be", mbid = "d7a464d0-82b8-4987-9e39-a812cafbcf59" },
+  { n = 3, title = "Offering", mbid = "42f98b4f-a8f0-4342-b162-f3cd784a0812" },
+  { n = 4, title = "Expression", mbid = "c2e2d409-3dd8-429b-b471-08966f57d488" },
+]
+
+[[release]]
+mbid = "09133649-e5cd-49c8-ab68-0594fea33c04"
+title = "Selflessness, Featuring My Favorite Things"
+type = "album"
+date = "1968"
+spotify = "6TmkM0K2k52kGdvJGdq29H"
+tracks = [
+  { n = 1, title = "My Favorite Things", mbid = "88358377-475a-4298-aad1-22939676c613" },
+  { n = 2, title = "I Want To Talk About You", mbid = "2bfaf7c6-02e1-4db5-b9e4-a07dca8362e7" },
+  { n = 3, title = "Selflessness", mbid = "f52f47dc-5811-436c-85b1-d2f4c8e90adc" },
+]
+
+[[release]]
+mbid = "f9767b01-f76c-3934-accb-c8ea83141564"
+title = "Cosmic Music"
+type = "album"
+date = "1968-07"
+spotify = "5iq4f0Z80VlZfEoBrdlejM"
+tracks = [
+  { n = 1, title = "Manifestation", mbid = "b511cb91-c872-450a-b034-b0d0155c44ad" },
+  { n = 2, title = "Lord Help Me to Be", mbid = "6e69fb5e-5d10-46d8-b6fb-adb0917b581a" },
+  { n = 3, title = "Rev. King", mbid = "42d048d9-8e7b-4e31-8e77-430d21c7b933" },
+  { n = 4, title = "The Sun", mbid = "7f35cbe2-440f-49d2-8a8a-2dbf2bbf36ba" },
+]
+
+[[release]]
+mbid = "11d5b547-502d-3431-8671-6777b65e7cc3"
+title = "Transition"
+type = "album"
+date = "1970-07"
+spotify = "43m52YBJ08y7XAuSsVRpvL"
+tracks = [
+  { n = 1, title = "Transition", mbid = "1e89f453-71e2-4179-863f-817299e9778e" },
+  { n = 2, title = "Dear Lord", mbid = "673f8ef8-9be8-4e6a-b463-aee6a481f20b" },
+  { n = 3, title = "Suite: Prayer and Meditation: Day / Peace and After / Prayer and Meditation: Evening / Affirmation / Prayer and Meditation: 4 A.M.", mbid = "23974e84-4fad-40e2-88ad-db70b48157b3" },
+]
+
+[[release]]
+mbid = "61782c64-3b25-3ecf-a770-84ecd9cfdfa9"
+title = "Sun Ship"
+type = "album"
+date = "1971"
+spotify = "3AGtMJ4ScmH500cQwIvIlB"
+tracks = [
+  { n = 1, title = "Sun Ship", mbid = "fcf52104-5653-4a89-916a-4c16b202f022" },
+  { n = 2, title = "Dearly Beloved", mbid = "bf20f3c5-57b5-4419-bec8-95859631a9ae" },
+  { n = 3, title = "Amen", mbid = "fbd0ca7c-f3d4-4b08-98f2-74fabea99345" },
+  { n = 4, title = "Attaining", mbid = "5037ef3b-42d9-4eab-9a76-95481d2306d7" },
+  { n = 5, title = "Ascent", mbid = "84bfd25c-d0d5-4a91-a6df-38698acd91fd" },
+]
+
+[[release]]
+mbid = "e5d84483-c0c4-4366-a304-ca4b234c94c0"
+title = "Infinity"
+type = "album"
+date = "1972-09"
+spotify = "0CTYLWmByXIPPHSquy8Pmq"
+tracks = [
+  { n = 1, title = "Peace on Earth", mbid = "0931dde4-263f-4cec-9d57-56d3623bc890" },
+  { n = 2, title = "Living Space", mbid = "ad183485-e45a-413a-825d-47a0f0959b0a" },
+  { n = 3, title = "Joy", mbid = "138250f9-7c3f-4438-9f57-46cb800d9b97" },
+  { n = 4, title = "Leo", mbid = "300d6849-bf7b-4873-8f27-caeb8f6dc0f6" },
+]
+
+[[release]]
+mbid = "a7381ef3-498b-3ac8-b39c-78b7fc518c9a"
+title = "Interstellar Space"
+type = "album"
+date = "1974"
+tracks = [
+  { n = 1, title = "Mars", mbid = "9f0e4bcb-c7c5-4cf2-893a-c2172495b733" },
+  { n = 2, title = "Venus", mbid = "21ab7743-cd05-4bde-b415-c857c049b649" },
+  { n = 3, title = "Jupiter", mbid = "747c35ff-337c-461c-b93b-77de5a43929d" },
+  { n = 4, title = "Saturn", mbid = "ca2a0737-2395-468e-9d7a-3301c2a06cff" },
+]
+
+[[release]]
+mbid = "421d9819-70be-3d0c-83be-4f95ea9ef5ea"
+title = "First Meditations (For Quartet)"
+type = "album"
+date = "1977"
+spotify = "7A0JcNzfXqrWXFoFv7TAsC"
+tracks = [
+  { n = 1, title = "Love", mbid = "ce58581b-200f-4a44-be2a-84a77b3059ea" },
+  { n = 2, title = "Compassion", mbid = "d2f7e7d4-fdec-4ceb-8214-83954db748d6" },
+  { n = 3, title = "Joy", mbid = "4a4a6d71-bc2d-4ccb-aa39-e51275d9b23f" },
+  { n = 4, title = "Consequences", mbid = "6fc776c3-90c0-4dd7-ba10-7f7001ea6a40" },
+  { n = 5, title = "Serenity", mbid = "6a32eb4d-e0f0-4581-879f-1d232e51ff8c" },
+]
+
+[[release]]
+mbid = "ddba8e8c-078f-3c39-8201-44618dc2942e"
+title = "Stellar Regions"
+type = "album"
+date = "1995-10-10"
+tracks = [
+  { n = 1, title = "Seraphic Light", mbid = "db582a0f-d92a-492c-923d-6a5643460a45" },
+  { n = 2, title = "Sun Star", mbid = "7cf73d08-c4ec-4511-9814-02312699bd88" },
+  { n = 3, title = "Stellar Regions", mbid = "2343dce0-18b9-4276-b328-a5429771b5a8" },
+  { n = 4, title = "Iris", mbid = "7785a654-73e5-4801-8637-029cca4fc04d" },
+  { n = 5, title = "Offering", mbid = "42f98b4f-a8f0-4342-b162-f3cd784a0812" },
+  { n = 6, title = "Configuration", mbid = "914a27ac-cfe0-45b7-85f3-66c319c7c877" },
+  { n = 7, title = "Jimmy's Mode", mbid = "757ff8ea-aee9-4979-897e-c5267d5d9539" },
+  { n = 8, title = "Tranesonic", mbid = "262f2294-81b4-4702-ba86-7562a548fac2" },
+]
+
+[[release]]
+mbid = "0e41c67e-7968-4aa9-ae9b-c9a78768ff23"
+title = "Bassoon XX"
+type = "album"
+date = "2002"
+tracks = [
+  { n = 1, title = "Concerto pour basson, orchestre à cordes, harpe et piano: Ia. Recitativo -", mbid = "5642b910-84eb-4ab9-8a88-f3ee10011ff8" },
+  { n = 2, title = "Concerto pour basson, orchestre à cordes, harpe et piano: Ib. Allegro gioviale", mbid = "86334ea8-d12d-452f-9c43-b3ab5d318e0f" },
+  { n = 3, title = "Concerto pour basson, orchestre à cordes, harpe et piano: II. Largo cantabile", mbid = "c7199c1b-e746-4eea-b156-5e1c95e63f05" },
+  { n = 4, title = "Concerto pour basson, orchestre à cordes, harpe et piano: III. Fugato", mbid = "ec7e99a1-4b6f-401c-91a2-9359c0acfc9e" },
+  { n = 5, title = "Concerto for Bassoon and Low Strings: I.", mbid = "2ea9d126-2d21-4142-901f-c88a1b76cf5b" },
+  { n = 6, title = "Concerto for Bassoon and Low Strings: II.", mbid = "80d6c5e8-ca98-435d-a206-c178b6e0055d" },
+  { n = 7, title = "Concerto for Bassoon and Low Strings: III.", mbid = "f3c5d836-202c-4fe6-81c2-a9bf31c2dbf8" },
+  { n = 8, title = "Concerto for Bassoon and Low Strings: IV.", mbid = "15f77f81-31f6-4aa8-97b0-13f8e35aea5d" },
+  { n = 9, title = "Concerto for Bassoon and Low Strings: V.", mbid = "78bf6f32-ec10-49fd-837e-5b93cf4029d7" },
+  { n = 10, title = "Ciranda das sete notas", mbid = "6e43c420-5684-49be-9468-43d9c19b094b" },
+  { n = 11, title = "Divertissement pour basson et quintette à cordes: I. Vivace", mbid = "aa0e9f23-8475-4dc0-9bd4-a86dc9cccf65" },
+  { n = 12, title = "Divertissement pour basson et quintette à cordes: II. Lento", mbid = "791a7bae-8e0e-4b00-ac3c-ef0fb4ba5e15" },
+  { n = 13, title = "Divertissement pour basson et quintette à cordes: III. Vivo assai", mbid = "4c4abc4e-634d-47cb-ae15-cb59062e47d7" },
+  { n = 14, title = "Divertissement pour basson et quintette à cordes: IV. Allegro", mbid = "ca502083-2022-438f-9ef4-8eaba67bf9a1" },
+  { n = 15, title = "In Freundshaft", mbid = "313a02b8-7145-496d-a7c9-ff4348cd0b90" },
+  { n = 16, title = "Giant Steps", mbid = "b2cbdc36-157e-4418-9a57-33389335aa69" },
+  { n = 17, title = "Humorous Scherzo, op. 12/9", mbid = "a40566e1-edb6-452c-8714-234fa8861bd1" },
+  { n = 18, title = "Lied ohne Name", mbid = "d46e917e-3507-48d3-90da-8d7498ed0082" },
+]
+
+[[release]]
+mbid = "71882174-43b2-3d3f-82c2-90c67f6229b0"
+title = "Bach / Coltrane"
+type = "album"
+date = "2007-12-31"
+spotify = "4minBPKWakSf7C7y94Ju89"
+tracks = [
+  { n = 1, title = "Art de la Fugue : 1er Contrepoint et improvisation de Raphaël Imbert", mbid = "011cb4f1-0934-4ed6-8466-3a7a63e89b6b" },
+  { n = 2, title = "Crescent : Partie I", mbid = "93b12d7a-aea2-4557-be11-ec9cbfb12284" },
+  { n = 3, title = "Crescent : Partie II", mbid = "bdeb4776-cb57-4acb-9e9f-22f834d3d319" },
+  { n = 4, title = "Crescent : Partie III", mbid = "71bf9f15-61fe-4705-bd91-4a88a70b1d81" },
+  { n = 5, title = "Crescent : Partie IV", mbid = "309a11a3-81d8-40a9-b228-bd3fdeac93a8" },
+  { n = 6, title = "Concerto pour clavier, BWV 1056 : Largo", mbid = "4679c4aa-90c6-4719-8ac8-d25a935963a1" },
+  { n = 7, title = "Concerto pour clavier, BWV 1056 : Improvisation", mbid = "71c5d036-4aed-4475-b6da-9afb20c79fff" },
+  { n = 8, title = "He Nevuh Said a Mumbalin’ Word (live) : Introduction", mbid = "045af4ad-e181-4f14-849e-b845a0f9c08f" },
+  { n = 9, title = "He Nevuh Said a Mumbalin’ Word (live) : He Nevuh Said a Mumbalin’ Word", mbid = "dd97deea-9f8f-4e33-b691-c54733d8629a" },
+  { n = 10, title = "Fantaisie, BWV 542", mbid = "f0a642d4-5979-4699-bcd3-faac87358154" },
+  { n = 11, title = "Messe, BWV 232 : Crucifixus", mbid = "7127e5b2-c47d-4feb-a124-755a07f32623" },
+  { n = 12, title = "Art de la Fugue : 9e Contrepoint", mbid = "451528d6-7012-4c3d-ae59-807a15bf1e50" },
+  { n = 13, title = "Song of Praise / Jesu meine Freude, BWV 227 : Partie I", mbid = "01dce589-425b-411c-8093-dee2f2861b3a" },
+  { n = 14, title = "Song of Praise / Jesu meine Freude, BWV 227 : Partie II", mbid = "e76e5770-7126-4234-86df-a6df6165265f" },
+  { n = 15, title = "Cantate «Vergnütgte Ruh, beliebte Seelenlust», BWV 170", mbid = "59c1faa8-3723-4f6c-9e8f-b1abe78e1f41" },
+  { n = 16, title = "Improvisaton sur B.A.C.H / The Father, the Son and the Holy Ghost", mbid = "30988a30-2024-4fb5-b570-955115ea4071" },
+  { n = 17, title = "Mit’ Fried und Freud’ ich fahr dahin", mbid = "01a0a332-d340-4806-a88b-cb60a05355c0" },
+  { n = 18, title = "Reverend King", mbid = "43740305-2660-4b8a-98c2-adc03e384aa8" },
+  { n = 19, title = "Choral de Mi : Partie i", mbid = "ef7075fc-394d-4604-8aba-6ff752b58288" },
+  { n = 20, title = "Choral de Mi : Partie ii", mbid = "14018125-2e46-4c5a-854d-98fb06921a0d" },
+  { n = 21, title = "’O Welt, ich muß dich lassen, BWV 45", mbid = "bd6a0c36-5bbd-4453-83d0-77cb197e99e4" },
+]
+
+[[release]]
+mbid = "ef869f12-4192-44c7-adb7-a4e85d89c205"
+title = "Bahia"
+type = "single"
+date = "2008-04-28"
+tracks = [
+  { n = 1, title = "Bahia (Party Swing)", mbid = "5512a5ff-515e-42f3-9da1-58c2f657280c" },
+  { n = 2, title = "Bahia (Mucho Lungo)", mbid = "375dd912-a2fc-4f7b-a004-4e4a7c99d237" },
+]
+
+[[release]]
+mbid = "a6406946-c980-4ff6-aa30-7c1af1a7edee"
+title = "The Roulette Sides"
+type = "ep"
+date = "2016-04-16"
+tracks = [
+  { n = 1, title = "Exotica", mbid = "67677cc1-570a-4b54-a242-e21cc64eaebc" },
+  { n = 2, title = "Exotica (alternate take)", mbid = "912f16e1-f1c3-4489-be64-c78787bcadd7" },
+  { n = 3, title = "One and Four (aka Mr. Day)", mbid = "1057cbb1-592d-4e57-bbc4-4d03ea1fd26b" },
+  { n = 4, title = "Like Sonny (aka Simple Like)", mbid = "efe89733-cd1b-45e7-be31-6ad2e6c57489" },
+]
+
+[[release]]
+mbid = "5037fee6-c2a7-42ea-875b-3c4331451968"
+title = "Chasing Trane"
+type = "album"
+date = "2017-11-17"
+spotify = "4WDoePMgg4gtyi4JSbziF9"
+tracks = [
+  { n = 1, title = "A Love Supreme Part 1 - Acknowledgement", mbid = "0827b81a-c1df-4601-9b63-226fd3d70feb" },
+  { n = 2, title = "Russian Lullaby", mbid = "3e0120f2-06fe-44e5-867f-31e2dfd6a639" },
+  { n = 3, title = "Trane's Slo Blues", mbid = "94c8b272-ee8f-453c-84c4-22c65343d883" },
+  { n = 4, title = "Giant Steps", mbid = "2de1491b-7477-4676-b883-443aee5bbcbe" },
+  { n = 5, title = "My Favorite Things Pt 1", mbid = "bfd43504-24e2-4fec-8081-aba8ffcd592d" },
+  { n = 6, title = "My One and Only Love", mbid = "a3e8f580-0d6f-4606-b757-8a0ec059bbba" },
+  { n = 7, title = "Alabama", mbid = "7d86d6a4-0ce3-4f1b-9ac3-5f8205692f38" },
+  { n = 8, title = "After the Rain", mbid = "1cddceed-13e7-4491-b093-ed2841c444f8" },
+  { n = 9, title = "Moment's Notice", mbid = "6b2408c4-ced6-4c72-ba51-2d02f014f60a" },
+  { n = 10, title = "I Want to Talk About You (live)", mbid = "4886aeb6-1dae-42ae-8936-c4222036a5a9" },
+  { n = 11, title = "Chasin' the Trane (live)", mbid = "927fe261-553d-4e8a-95ab-fac8b7a8d846" },
+]
+
+[[release]]
+mbid = "2d7b07d9-9cf4-4ef1-8033-668bd98e9da1"
+title = "Both Directions at Once: The Lost Album"
+type = "album"
+date = "2018-06-29"
+spotify = "0NSRgubfAJoYv2kvVAcRKy"
+tracks = [
+  { disc = 1, n = 1, title = "Untitled Original 11383 (take 1)", mbid = "ce8e99cc-926b-4ab9-b116-86f1c11ccd69" },
+  { disc = 1, n = 2, title = "Nature Boy", mbid = "4ef1d002-0825-48be-9c18-2a3c0e1b4df4" },
+  { disc = 1, n = 3, title = "Untitled Original 11386 (take 1)", mbid = "dd92dd3d-39c6-42d0-8c04-b4d5c10deb5d" },
+  { disc = 1, n = 4, title = "Vilia (take 3)", mbid = "5734e0da-c68e-45de-9aab-f1ee472b920b" },
+  { disc = 1, n = 5, title = "Impressions (take 3)", mbid = "bf13281f-8b8e-45cc-b132-064f8acac9de" },
+  { disc = 1, n = 6, title = "Slow Blues", mbid = "5785e56a-6bf4-4487-b89a-603efed1f940" },
+  { disc = 1, n = 7, title = "One Up, One Down (take 1)", mbid = "0e095d4f-92e9-4ddb-a116-2221f43fcb3e" },
+  { disc = 2, n = 1, title = "Vilia (take 5)", mbid = "8523c7d8-e058-43a0-9227-e571106a8e14" },
+  { disc = 2, n = 2, title = "Impressions (take 1)", mbid = "3dadcc53-5181-450f-bd86-90cccf8c85eb" },
+  { disc = 2, n = 3, title = "Impressions (take 2)", mbid = "f0cfdb5a-d84d-4d1e-b1a8-f36c627f491f" },
+  { disc = 2, n = 4, title = "Impressions (take 4)", mbid = "79f79a8b-39ca-4cdb-a91e-e8c648114866" },
+  { disc = 2, n = 5, title = "Untitled Original 11386 (take 2)", mbid = "8bc59b37-b5c9-44ab-94f6-7ee71692ae06" },
+  { disc = 2, n = 6, title = "Untitled Original 11386 (take 5)", mbid = "f4eacf30-a4d5-4a16-bad5-370b09a011cb" },
+  { disc = 2, n = 7, title = "One Up, One Down (take 6)", mbid = "37a74818-90fc-4f36-a256-1a545cefb126" },
+]
+
+[[release]]
+mbid = "9888f3e4-1efb-412e-bc70-5a3f8d191818"
+title = "Untitled Original 11383"
+type = "single"
+date = "2018-11-23"
+tracks = [
+  { n = 1, title = "Untitled Original 11383", mbid = "ce8e99cc-926b-4ab9-b116-86f1c11ccd69" },
+  { n = 2, title = "Impressions", mbid = "bf13281f-8b8e-45cc-b132-064f8acac9de" },
+]
+
+[[release]]
+mbid = "33d15ddb-19a1-4e05-8388-f1baf9f7502b"
+title = "Blue World"
+type = "single"
+date = "2019-08-16"
+spotify = "3OEVE3JqGDkilvVv16H0Ec"
+tracks = [
+  { n = 1, title = "Blue World", mbid = "e089b39b-04c2-4233-b16d-ba26c033dba7" },
+]
+
+[[release]]
+mbid = "70b3a518-4766-4b77-9cb9-1b5b10ec0bb9"
+title = "Blue World"
+type = "album"
+date = "2019-09-27"
+spotify = "5OdRhr4aotXEXEnH6N2eRv"
+tracks = [
+  { n = 1, title = "Naima (take 1)", mbid = "ee287db2-555a-4478-af63-5748c6403751" },
+  { n = 2, title = "Village Blues (take 2)", mbid = "d3c546ca-6a1a-4f43-923e-ba1138fd108d" },
+  { n = 3, title = "Blue World", mbid = "e089b39b-04c2-4233-b16d-ba26c033dba7" },
+  { n = 4, title = "Village Blues (take 1)", mbid = "bf20861f-ef81-46c8-adbf-05775fa26b89" },
+  { n = 5, title = "Village Blues (take 3)", mbid = "cf2b57a0-f366-4a75-8d24-30c5f032d505" },
+  { n = 6, title = "Like Sonny", mbid = "54afb066-5849-4fb1-a447-dbfb6f603121" },
+  { n = 7, title = "Traneing In", mbid = "0bba4fae-96de-406d-842b-18ae7ae9d7d6" },
+  { n = 8, title = "Naima (take 2)", mbid = "437d5c6c-a0df-4349-b364-e166c3118319" },
+]
+
+[[release]]
+mbid = "07605145-ffd1-4fb6-b889-76957c4c8bb0"
+title = "Julian \"Cannonball\" Adderly"
+type = "ep"
+spotify = "2n6t0mGMh1EGOFLr9hCLRt"
+tracks = [
+  { n = 1, title = "Wabash", mbid = "60cd9796-3ce9-4139-957b-80f135803729" },
+  { n = 2, title = "The Tune of the Hickory Stick", mbid = "b7f9958f-7f69-480a-9c92-40f72778f11d" },
+  { n = 3, title = "You're a Weaver of Dreams", mbid = "b66db754-04c4-481a-9879-112d606f1e87" },
+  { n = 4, title = "Stars Fell on Alabama", mbid = "729d339a-9d92-457a-92fc-cc641ae4674c" },
+  { n = 5, title = "The Sleeper", mbid = "7a45b1f1-f2ee-4a22-9a84-91be8f19f1e7" },
+]

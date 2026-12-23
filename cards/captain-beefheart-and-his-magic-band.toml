@@ -1,0 +1,14 @@
+format = 1
+name = "Captain Beefheart & His Magic Band"
+mbid = "8dcd04e4-7695-4d80-bae9-1d7d680a38ef"
+spotify = "2k8kY9zHUWxuTtwV4UutHw"
+begin = "1965"
+end = "1982"
+origin = "Lancaster"
+
+tags = ["us", "60s"]
+
+links = [
+  { to = "captain-beefheart", type = "member", note = "member (…–…)" },
+  { to = "ry-cooder", type = "member", note = "member (…–…)" },
+]

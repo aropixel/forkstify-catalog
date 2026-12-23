@@ -1,0 +1,56 @@
+format = 1
+
+[[release]]
+mbid = "c7f8f478-0464-4c98-96c8-f72ad2842b11"
+title = "In the Presence of the Lord / I Can’t Find My Way Home"
+type = "single"
+date = "1969"
+tracks = [
+  { n = 1, title = "Presence of the Lord", mbid = "fa6a987a-db0e-4967-8367-bebe89126ec7" },
+  { n = 2, title = "Can’t Find My Way Home", mbid = "56954340-b98c-4b81-82fb-fb768f2d72ff" },
+]
+
+[[release]]
+mbid = "767d5fbc-6221-428e-99c9-6122083a8dd9"
+title = "Presence of the Lord / Sea of Joy"
+type = "single"
+date = "1969"
+tracks = [
+  { n = 1, title = "Presence of the Lord", mbid = "fa6a987a-db0e-4967-8367-bebe89126ec7" },
+  { n = 2, title = "Sea of Joy", mbid = "6f4e84d3-8c40-4570-be1e-23de7256f26d" },
+]
+
+[[release]]
+mbid = "6a6018e6-b9a3-4f52-a9da-44a57c6da5bd"
+title = "Well All Right / Can’t Find My Way Home"
+type = "single"
+date = "1969"
+tracks = [
+  { n = 1, title = "Well All Right", mbid = "c0ff6792-b9b3-4567-ad8e-00ec1975acca" },
+  { n = 2, title = "Can’t Find My Way Home", mbid = "56954340-b98c-4b81-82fb-fb768f2d72ff" },
+]
+
+[[release]]
+mbid = "e3b73607-25d7-4ec4-8000-607eb84b5489"
+title = "Well All Right / Presence of the Lord"
+type = "single"
+date = "1969"
+tracks = [
+  { n = 1, title = "Well All Right", mbid = "c0ff6792-b9b3-4567-ad8e-00ec1975acca" },
+  { n = 2, title = "Presence of the Lord", mbid = "fa6a987a-db0e-4967-8367-bebe89126ec7" },
+]
+
+[[release]]
+mbid = "afbf4eae-a722-3236-945a-9f5045976107"
+title = "Blind Faith"
+type = "album"
+date = "1969-08"
+spotify = "6xmPL0CddWADJTJkJZkrl2"
+tracks = [
+  { n = 1, title = "Had to Cry Today", mbid = "a46bb636-5289-4b04-b576-e150a6de6a96" },
+  { n = 2, title = "Can’t Find My Way Home", mbid = "56954340-b98c-4b81-82fb-fb768f2d72ff" },
+  { n = 3, title = "Well All Right", mbid = "c0ff6792-b9b3-4567-ad8e-00ec1975acca" },
+  { n = 4, title = "Presence of the Lord", mbid = "fa6a987a-db0e-4967-8367-bebe89126ec7" },
+  { n = 5, title = "Sea of Joy", mbid = "6f4e84d3-8c40-4570-be1e-23de7256f26d" },
+  { n = 6, title = "Do What You Like", mbid = "2b4f8639-dfd2-4c05-92b0-a6bd91c01714" },
+]

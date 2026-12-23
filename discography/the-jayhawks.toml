@@ -1,0 +1,413 @@
+format = 1
+
+[[release]]
+mbid = "53f1b178-7363-3cec-a43b-d68511a17d96"
+title = "The Jayhawks"
+type = "album"
+date = "1986"
+tracks = [
+  { n = 1, title = "Falling Star", mbid = "923a21b4-63bc-4e96-8d36-40a3d42d3f77" },
+  { n = 2, title = "Tried and True", mbid = "399e7f12-03d2-45e5-9671-0222c710069a" },
+  { n = 3, title = "Let the Critics Wonder", mbid = "ea9d0bab-7bc1-467e-86ed-11deebf44b94" },
+  { n = 4, title = "Let the Last Night Be the Longest", mbid = "29bf6e73-e76f-40a3-aa8c-6ee3ef449d3c" },
+  { n = 5, title = "Behind Bars", mbid = "dabc761e-a040-481b-9513-a02947bd6c9d" },
+  { n = 6, title = "Cherry Pie", mbid = "f770fb9c-89b3-4ae9-b6a7-074cc80e7b4c" },
+  { n = 7, title = "The Liquor Store Came First", mbid = "c5de37f5-091a-4133-aad6-b4e5fb3c9f9d" },
+  { n = 8, title = "People in This Place on Every Side", mbid = "ab442434-fc8e-4d00-90fa-d4f11aa72941" },
+  { n = 9, title = "Misery Tavern", mbid = "d7161e12-e7d5-42c6-ba8a-dd1a4c77ea27" },
+  { n = 10, title = "(I'm Not In) Prison", mbid = "b095d0ee-ba51-4a36-8039-da842d3442f4" },
+  { n = 11, title = "King of Kings", mbid = "4d69e4a3-87fc-4a90-89ab-c3f7ee9cd638" },
+  { n = 12, title = "Good Long Time", mbid = "b4ab041d-c30d-49fa-b663-8c63ef43aa5f" },
+  { n = 13, title = "Six Pack on the Dashboard", mbid = "e004b34a-40a9-49e1-833f-ce05a415090f" },
+]
+
+[[release]]
+mbid = "ebe27225-a85a-3255-8338-99ab7d494d42"
+title = "Blue Earth"
+type = "album"
+date = "1989-10-30"
+tracks = [
+  { n = 1, title = "Two Angels", mbid = "e3ecab04-b2f7-46aa-9be0-1ecf3c03b9c6" },
+  { n = 2, title = "She's Not Alone Anymore", mbid = "295430e4-655d-44f6-9543-79225e318507" },
+  { n = 3, title = "Will I Be Married", mbid = "bf9abfa5-cd44-4578-86e2-9f95ab8b74e5" },
+  { n = 4, title = "Dead End Angel", mbid = "295ba5e9-048a-47e3-9009-b5e6073c64ea" },
+  { n = 5, title = "Commonplace Streets", mbid = "ec105335-d614-4d89-a97a-5f6d61512e67" },
+  { n = 6, title = "Ain't No End", mbid = "10e983c4-d3eb-4a9d-a7db-f188dd277722" },
+  { n = 7, title = "Five Cups of Coffee", mbid = "89c26cd5-c007-453c-a94f-939f739e2b53" },
+  { n = 8, title = "The Baltimore Sun", mbid = "a82d2853-d538-44a9-bf74-63458ca847c4" },
+  { n = 9, title = "Red Firecracker", mbid = "25ec2d83-cb37-4083-8447-df9317083d43" },
+  { n = 10, title = "Sioux City", mbid = "9074b862-803d-4770-8bf3-ed31202a7cf3" },
+  { n = 11, title = "I'm Still Dreaming, Now I'm Yours", mbid = "2ee4be5e-273c-4576-82bc-86adeeb25b7a" },
+  { n = 12, title = "Martin's Song", mbid = "cb13b111-7760-4c97-b974-d3766049a08b" },
+]
+
+[[release]]
+mbid = "b1f5d41a-2b8f-48c9-ae72-9c9e938375f1"
+title = "Take Me With You (When You Go)"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "Take Me With You (When You Go)", mbid = "ffcb9b0e-da57-49cb-ba74-1e1e50f9f0f2" },
+  { n = 2, title = "Wichita", mbid = "610397d1-f8bb-4ecc-a01b-5365c8486713" },
+  { n = 3, title = "Nevada, California", mbid = "5d6080b7-844e-4c33-8f60-9168b3409095" },
+]
+
+[[release]]
+mbid = "05f34b96-97f5-4120-b11d-a82a885c37b0"
+title = "Waiting for the sun"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "Waiting For The Sun", mbid = "bf1d896a-d0fc-4820-9956-9252a5a84569" },
+  { n = 2, title = "Martin's Song", mbid = "671b1c4e-980a-4a16-91d1-63271359612c" },
+  { n = 3, title = "Lip Above My Head", mbid = "f7e07f2c-69a4-49fb-86ec-d9403df2e9bf" },
+  { n = 4, title = "Keith & Quentin", mbid = "b9db7a46-6b6a-4466-aac5-5604aa0af8d8" },
+]
+
+[[release]]
+mbid = "054c4dd8-a36b-32c5-9320-c0aaf10cbb98"
+title = "Hollywood Town Hall"
+type = "album"
+date = "1992-09-28"
+tracks = [
+  { n = 1, title = "Waiting for the Sun", mbid = "d3ecdbc4-b744-4189-a4dd-da8c075823ce" },
+  { n = 2, title = "Crowded in the Wings", mbid = "a7338d12-8c1e-4a15-b1d4-a6e43c5a5478" },
+  { n = 3, title = "Clouds", mbid = "01281bda-b6bc-4c59-b309-4116122c8955" },
+  { n = 4, title = "Two Angels", mbid = "d10c9bda-8426-4278-a027-2f3d9ec17f70" },
+  { n = 5, title = "Take Me With You (When You Go)", mbid = "5dd3ec77-bddf-4b9a-ba1b-4a1a5caafebc" },
+  { n = 6, title = "Sister Cry", mbid = "63a5bfb7-111f-40de-ac5e-b3d93d9d450d" },
+  { n = 7, title = "Settled Down Like Rain", mbid = "290eaedc-1860-47aa-9454-5cd6b3c80c1b" },
+  { n = 8, title = "Wichita", mbid = "a6075a6e-8509-4bff-a598-8116be0bc97d" },
+  { n = 9, title = "Nevada, California", mbid = "d061e223-f1db-4765-9bcd-a6efeaedcff2" },
+  { n = 10, title = "Martin's Song", mbid = "55fe451f-31c1-42a9-b2f7-05e381d91ea6" },
+]
+
+[[release]]
+mbid = "9bbbf12b-9224-4932-abe0-37d29bfee6e9"
+title = "Crowded in the Wings"
+type = "single"
+date = "1993"
+tracks = [
+  { n = 1, title = "Crowded in the Wings", mbid = "a7338d12-8c1e-4a15-b1d4-a6e43c5a5478" },
+  { n = 2, title = "Two Angels", mbid = "d10c9bda-8426-4278-a027-2f3d9ec17f70" },
+]
+
+[[release]]
+mbid = "b1903bd2-6534-4bef-b443-e508530b1edd"
+title = "I'd Run Away"
+type = "single"
+date = "1995"
+tracks = [
+  { n = 1, title = "I'd Run Away", mbid = "3d43a691-90e2-443d-a450-882db9f4a1fe" },
+  { n = 2, title = "I'd Run Away (acoustic)", mbid = "cef6652c-2af3-4eed-ac73-bcaf517e6667" },
+  { n = 3, title = "Blue (acoustic)", mbid = "4a6ed77f-37c9-4e90-b87a-a09a90c9ecbd" },
+]
+
+[[release]]
+mbid = "77e9fd50-2634-4e16-b6da-5e069ba91bc3"
+title = "Blue"
+type = "single"
+date = "1995-02-03"
+tracks = [
+  { n = 1, title = "Blue", mbid = "a8a4645f-ffe9-4b54-be79-7652f09600ac" },
+  { n = 2, title = "Nothing Left to Borrow", mbid = "fb07891e-63d3-4ade-8237-93024bd79866" },
+]
+
+[[release]]
+mbid = "1ea16c44-6bc9-314e-9c0b-ecb54d549d13"
+title = "Tomorrow the Green Grass"
+type = "album"
+date = "1995-02-14"
+tracks = [
+  { disc = 1, n = 1, title = "Blue", mbid = "a8a4645f-ffe9-4b54-be79-7652f09600ac" },
+  { disc = 1, n = 2, title = "I'd Run Away", mbid = "3d43a691-90e2-443d-a450-882db9f4a1fe" },
+  { disc = 1, n = 3, title = "Miss Williams' Guitar", mbid = "12a7440d-7471-4bfc-b7ac-3485bd8e1e8d" },
+  { disc = 1, n = 4, title = "Two Hearts", mbid = "9627e76e-9355-40a2-8dfe-ccfbc22253aa" },
+  { disc = 1, n = 5, title = "Real Light", mbid = "fe55cfc7-61ae-4def-9c82-6ef1d5655f49" },
+  { disc = 1, n = 6, title = "Over My Shoulder", mbid = "0dc91d57-a769-4170-b6e2-cc03904a7f0d" },
+  { disc = 1, n = 7, title = "Bad Time", mbid = "e66ce66a-e24f-471d-b208-29c40e2ac579" },
+  { disc = 1, n = 8, title = "See Him on the Street", mbid = "efd82105-1d78-44cd-9e58-a31cb6157157" },
+  { disc = 1, n = 9, title = "Nothing Left to Borrow", mbid = "fb07891e-63d3-4ade-8237-93024bd79866" },
+  { disc = 1, n = 10, title = "Ann Jane", mbid = "e1699337-4db4-45af-98bb-b75f09866674" },
+  { disc = 1, n = 11, title = "Pray for Me", mbid = "dc4cfe23-5be1-4f31-afee-c49b615c3f5a" },
+  { disc = 1, n = 12, title = "Red's Song", mbid = "10c7e760-5cd0-4b00-98b2-4ce8f64269d1" },
+  { disc = 1, n = 13, title = "Ten Little Kids", mbid = "3e035fe4-22f3-4716-ad80-1573d8b88c0c" },
+  { disc = 2, n = 1, title = "I'd Run Away (live)", mbid = "cef6652c-2af3-4eed-ac73-bcaf517e6667" },
+  { disc = 2, n = 2, title = "Blue (live)", mbid = "4a6ed77f-37c9-4e90-b87a-a09a90c9ecbd" },
+  { disc = 2, n = 3, title = "Last Cigarette", mbid = "89fedad0-5d41-48d5-8eb4-634bd67a70c8" },
+  { disc = 2, n = 4, title = "Break My Mind", mbid = "ed20e338-ccb1-48b8-8962-5361a62bc0a5" },
+  { disc = 2, n = 5, title = "Tomorrow the Green Grass", mbid = "e9ee09c7-128b-4b78-922c-83804343989a" },
+  { disc = 2, n = 6, title = "Darling Today", mbid = "c73cd78b-6f3e-402b-9e3f-bb003a287407" },
+  { disc = 2, n = 7, title = "Up Above Your Head", mbid = "15bbe9f1-423d-4ce5-adc6-b533bd4367e5" },
+  { disc = 2, n = 8, title = "Keith & Quentin", mbid = "c4ec2d4b-ad9c-430d-a33a-2897883ea909" },
+  { disc = 2, n = 9, title = "Leave No Gold", mbid = "0c21c37b-bd25-42e0-9b79-4ddf3594e8c3" },
+]
+
+[[release]]
+mbid = "69722612-44c2-4948-a7d5-ffb1317b8226"
+title = "Bad Time"
+type = "single"
+date = "1995-07-03"
+tracks = [
+  { n = 1, title = "Bad Time", mbid = "e66ce66a-e24f-471d-b208-29c40e2ac579" },
+  { n = 2, title = "Last Cigarette", mbid = "89fedad0-5d41-48d5-8eb4-634bd67a70c8" },
+  { n = 3, title = "Get The Load Out", mbid = "68868945-a6a2-4221-8c84-85dc2ae21140" },
+  { n = 4, title = "Sing Me Back Home", mbid = "b1273fe9-75d3-46a7-ab6d-990194addc32" },
+]
+
+[[release]]
+mbid = "538fb9d9-9e00-3f1a-a7ab-62f28a44fc2a"
+title = "Sound of Lies"
+type = "album"
+date = "1997-04-02"
+tracks = [
+  { n = 1, title = "The Man Who Loved Life", mbid = "fba3e2e1-4a46-43d1-a556-c89c17fc7102" },
+  { n = 2, title = "Think About It", mbid = "c8c40ca1-394d-47ed-b867-833a211251e6" },
+  { n = 3, title = "Trouble", mbid = "7723e982-3b62-4df2-bb60-495cae113e75" },
+  { n = 4, title = "It's Up to You", mbid = "dde39022-1341-4096-9765-13f885ad88e4" },
+  { n = 5, title = "Stick in the Mud", mbid = "e75bab30-5f67-4a97-b0db-7417afa98679" },
+  { n = 6, title = "Big Star", mbid = "241eb418-f8fd-47ee-9f11-00e79f249ef9" },
+  { n = 7, title = "Poor Little Fish", mbid = "ac2a2bb2-a33a-4ada-a823-58fb71df89ed" },
+  { n = 8, title = "Sixteen Down", mbid = "ea27d69e-9ac2-455e-874d-f25465c609fb" },
+  { n = 9, title = "Haywire", mbid = "1751a1f3-6f18-47f7-9e01-07e592dcd69d" },
+  { n = 10, title = "Dying on the Vine", mbid = "c64f04d2-e216-4d63-8e62-5194156ee295" },
+  { n = 11, title = "Bottomless Cup", mbid = "c3749404-d321-41a0-8d33-8c20f9861799" },
+  { n = 12, title = "Sound of Lies", mbid = "de26fbb0-463b-4901-9ff1-02fa829080eb" },
+]
+
+[[release]]
+mbid = "c14f2722-72eb-429b-bb89-e62205344ac2"
+title = "Big Star"
+type = "single"
+date = "1997-05-26"
+tracks = [
+  { n = 1, title = "Big Star (edit)", mbid = "8560bbb6-b87d-41b0-b33f-284c95ae871f" },
+  { n = 2, title = "Sleepyhead", mbid = "56381db5-9e35-409c-a242-d07ae531188c" },
+  { n = 3, title = "Dying on the Vine", mbid = "c64f04d2-e216-4d63-8e62-5194156ee295" },
+  { n = 4, title = "I'd Run Away", mbid = "3d43a691-90e2-443d-a450-882db9f4a1fe" },
+]
+
+[[release]]
+mbid = "845a7b4b-bfcb-32c6-8bb6-3d6e6adbdbd5"
+title = "Smile"
+type = "album"
+date = "2000-05-09"
+tracks = [
+  { n = 1, title = "Smile", mbid = "171a2c62-7804-46c7-918a-15e14eee64bf" },
+  { n = 2, title = "I'm Gonna Make You Love Me", mbid = "0f413e40-e082-4251-b7c6-4f3bed1b7528" },
+  { n = 3, title = "What Led Me to This Town", mbid = "5a02b04b-44ff-4205-8912-d6d9d5131aa4" },
+  { n = 4, title = "Somewhere in Ohio", mbid = "769a6d19-df92-4895-be1c-d7eb12fcc4e5" },
+  { n = 5, title = "A Break in the Clouds", mbid = "1fb53d73-1a7a-4b7a-b35f-f632e5106a6a" },
+  { n = 6, title = "Queen of the World", mbid = "2c829a15-ea90-4f60-ae3b-2f91078de3ad" },
+  { n = 7, title = "Life Floats By", mbid = "e52ba409-2909-46e6-aad3-9b4f4fa2329c" },
+  { n = 8, title = "Broken Harpoon", mbid = "aa930e9d-2363-4f29-85b1-d93f86c19989" },
+  { n = 9, title = "Pretty Thing", mbid = "a85bcd88-86b5-468d-b9f5-e92625485ddd" },
+  { n = 10, title = "Mr. Wilson", mbid = "e4a1d13e-8c47-4add-9a61-b2a2c62920c7" },
+  { n = 11, title = "(In My) Wildest Dreams", mbid = "fb934f84-eb0c-4861-a29c-86c2d83f3e7f" },
+  { n = 12, title = "Better Days", mbid = "08340f71-a53c-4281-bc10-221bfb70a8d8" },
+  { n = 13, title = "Baby, Baby, Baby", mbid = "aa65596c-8495-43e9-bb03-b8c8bbe1b468" },
+]
+
+[[release]]
+mbid = "48d0a850-9918-3f0a-b4c7-330c3b2226ae"
+title = "I'm Gonna Make You Love Me"
+type = "single"
+date = "2000-07-31"
+tracks = [
+  { n = 1, title = "I'm Gonna Make You Love Me", mbid = "3906252c-d6cf-4e36-a64f-9f362cd27299" },
+  { n = 2, title = "What Led Me to This Town (live)", mbid = "d3fa53ed-22cc-4180-95e0-bcafe39432b6" },
+  { n = 3, title = "Waiting for the Sun (live)", mbid = "7c71a7c0-1a38-4542-bec8-9ecddf42cd41" },
+]
+
+[[release]]
+mbid = "330eee6a-0380-4bd5-b1e5-7d2b1db5c052"
+title = "A Break in the Clouds"
+type = "single"
+date = "2000-08-07"
+tracks = [
+  { n = 1, title = "A Break in the Clouds", mbid = "1fb53d73-1a7a-4b7a-b35f-f632e5106a6a" },
+  { n = 2, title = "I'm Gonna Make You Love Me (live)", mbid = "6625b05d-008e-4058-b8b5-be8819ffedcb" },
+  { n = 3, title = "What Led Me to This Town (live)", mbid = "d3fa53ed-22cc-4180-95e0-bcafe39432b6" },
+  { n = 4, title = "Waiting for the Sun (live)", mbid = "7c71a7c0-1a38-4542-bec8-9ecddf42cd41" },
+]
+
+[[release]]
+mbid = "8c7eca20-31d0-3966-9ce4-2dd442b07698"
+title = "Rainy Day Music"
+type = "album"
+date = "2003-04-07"
+tracks = [
+  { n = 1, title = "Stumbling Through the Dark", mbid = "583c552b-dedb-49fe-bfc6-99cdb47b4385" },
+  { n = 2, title = "Tailspin", mbid = "8bf70e48-8f8b-4fb9-84fb-33e93d78f5e9" },
+  { n = 3, title = "All the Right Reasons", mbid = "76295d05-576d-4718-8554-9b3fba151a02" },
+  { n = 4, title = "Save It for a Rainy Day", mbid = "bae0b4ff-d7bc-4d06-9ff8-852caae1ef03" },
+  { n = 5, title = "Eyes of Sarahjane", mbid = "e098653f-f24c-43bb-8cab-4b8aaf6469d6" },
+  { n = 6, title = "One Man's Problem", mbid = "53fa5de3-56ef-43b7-aaf3-a5aa2d709e4c" },
+  { n = 7, title = "Don't Let the World Get in Your Way", mbid = "1dd08952-9118-4eda-be4b-07e35dc3e281" },
+  { n = 8, title = "Come to the River", mbid = "70dddb97-0672-47b9-8a1b-2c9503b8c466" },
+  { n = 9, title = "Angelyne", mbid = "7eab777b-4818-42c3-81e9-d227e5db52e3" },
+  { n = 10, title = "Madman", mbid = "d1e0bca0-3ef5-451c-94b0-2cd2a9f7b611" },
+  { n = 11, title = "You Look So Young", mbid = "99f2a1e6-2c6e-49ee-99f3-087b066e5665" },
+  { n = 12, title = "Tampa to Tulsa", mbid = "e9f110ce-38ee-4d89-94fa-54f3dff3be14" },
+  { n = 13, title = "Will I See You in Heaven", mbid = "9260b794-6414-431f-9990-131fc24aa3d4" },
+  { n = 14, title = "Stumbling Through the Dark (reprise)", mbid = "a31184fb-c38b-4bff-a2de-d5abd1d24b40" },
+]
+
+[[release]]
+mbid = "394d988c-d961-4c5d-89f2-077515abd039"
+title = "She Walks in So Many Ways"
+type = "single"
+date = "2011-07-11"
+spotify = "2drAMHeIBa6ffLLrjTZJuO"
+tracks = [
+  { n = 1, title = "She Walks In So Many Ways", mbid = "4eeb464d-811e-4429-b5d3-2747ed0e7ef7" },
+  { n = 2, title = "Over My Shoulder", mbid = "94e1a07a-5bc7-43e9-8861-f70fe46d2fae" },
+]
+
+[[release]]
+mbid = "a80cbc15-8f9f-407c-af9a-1ab2b4efcc05"
+title = "Mockingbird Time"
+type = "album"
+date = "2011-09-20"
+tracks = [
+  { n = 1, title = "Hide Your Colors", mbid = "9a024ce4-7bec-47e9-8e83-b46d1b16c716" },
+  { n = 2, title = "Closer to Your Side", mbid = "24f34938-83ea-4191-86e4-fa6527d3f608" },
+  { n = 3, title = "Tiny Arrows", mbid = "1456bcc6-502f-466d-b15b-b6d7d92c4013" },
+  { n = 4, title = "She Walks in So Many Ways", mbid = "4eeb464d-811e-4429-b5d3-2747ed0e7ef7" },
+  { n = 5, title = "High Water Blues", mbid = "bae10b65-f939-424d-b859-9f8b74998aee" },
+  { n = 6, title = "Mockingbird Time", mbid = "c54ac609-3c32-4979-8d14-0e4a44f081fc" },
+  { n = 7, title = "Stand Out in the Rain", mbid = "34706671-1ce4-4b9e-b23f-1c330f6132de" },
+  { n = 8, title = "Cinnamon Love", mbid = "dcf4c812-d730-4fc4-ab3a-f3e763c9a523" },
+  { n = 9, title = "Guilder Annie", mbid = "4c1d6122-41d8-404f-9b0d-234165c41102" },
+  { n = 10, title = "Black-Eyed Susan", mbid = "62ef3f5f-e458-4562-9a7e-2f284ac61f1e" },
+  { n = 11, title = "Pouring Rain at Dawn", mbid = "5f5f9c2b-b87c-43ac-829f-955635b193a3" },
+  { n = 12, title = "Hey Mr. Man", mbid = "83707271-0eb5-4391-9737-ec6f1d2bb547" },
+]
+
+[[release]]
+mbid = "a72a19b3-1ed9-4acd-882b-46dc43f6b7ef"
+title = "Lovers of the Sun"
+type = "single"
+date = "2016-04-22"
+spotify = "1GDrTHgzu841ahKTUlke5d"
+tracks = [
+  { n = 1, title = "Lovers of the Sun", mbid = "78f41b38-4ada-49d9-b267-617429d04b2a" },
+]
+
+[[release]]
+mbid = "df5d2661-07fd-43e8-bf87-aaf5c1ce24fa"
+title = "Paging Mr. Proust"
+type = "album"
+date = "2016-04-29"
+tracks = [
+  { n = 1, title = "Quiet Corners & Empty Spaces", mbid = "e177029f-62ae-4933-aa6b-f80fd2093f67" },
+  { n = 2, title = "Lost the Summer", mbid = "9dd70819-5e17-4fb1-a183-3151a4e1e9b5" },
+  { n = 3, title = "Lovers of the Sun", mbid = "78f41b38-4ada-49d9-b267-617429d04b2a" },
+  { n = 4, title = "Pretty Roses in Your Hair", mbid = "7d983b56-dfa3-4f1d-b88b-be53e8b1571c" },
+  { n = 5, title = "Leaving the Monsters Behind", mbid = "8b4a728a-945d-4ae8-8c9e-fef2c8e05d82" },
+  { n = 6, title = "Isabel's Daughter", mbid = "4c650fad-001e-44a6-b8d8-5c0b9c2e3edc" },
+  { n = 7, title = "Ace", mbid = "81e24dbd-f128-467b-a52c-dc59f55a1c64" },
+  { n = 8, title = "The Devil Is in Her Eyes", mbid = "5b5ca8c9-f115-4009-adf1-7ad859f8e058" },
+  { n = 9, title = "Comeback Kids", mbid = "b637e899-c29c-46ec-b337-dc040f916877" },
+  { n = 10, title = "The Dust of Long-Dead Stars", mbid = "e33b17cb-1d29-4de0-8065-504ca7e99c6a" },
+  { n = 11, title = "Lies in Black & White", mbid = "6341110e-62fc-4aac-bb45-ddced19639eb" },
+  { n = 12, title = "I'll Be Your Key", mbid = "74231bbb-bcc2-4ae3-b048-9ceb15aa7923" },
+]
+
+[[release]]
+mbid = "d22edfa6-1601-496f-81e9-4866d29fd561"
+title = "Back Roads and Abandoned Motels"
+type = "album"
+date = "2018-07-13"
+tracks = [
+  { n = 1, title = "Come Cryin’ to Me", mbid = "ab0b7cab-e03f-4373-a5bd-e5ca5ab527e7" },
+  { n = 2, title = "Everybody Knows", mbid = "df248655-4740-4a35-a93a-bc28b691b666" },
+  { n = 3, title = "Gonna Be a Darkness", mbid = "1c259760-ff04-4ea6-9fe9-d7a06f7495c4" },
+  { n = 4, title = "Bitter End", mbid = "2041dfd8-d1c2-4802-a0ef-7f0a5e0e506c" },
+  { n = 5, title = "Backwards Women", mbid = "fccdb1db-aa14-4a0e-96db-31aadde5e9e2" },
+  { n = 6, title = "Long Time Ago", mbid = "806f620c-840e-4dca-aeb4-3300f9b11523" },
+  { n = 7, title = "Need You Tonight", mbid = "777676e3-516f-4406-810d-bcdc42368e88" },
+  { n = 8, title = "El Dorado", mbid = "6079f604-486d-4ad0-af4a-6500e9cbd29f" },
+  { n = 9, title = "Bird Never Flies", mbid = "0aed0d40-a556-4a54-b2c2-b328ace68941" },
+  { n = 10, title = "Carry You to Safety", mbid = "b41320a2-0d9f-4e5a-9ba0-886d99b00f31" },
+  { n = 11, title = "Leaving Detroit", mbid = "a1972c23-268c-424e-aa02-b6c98e915a5f" },
+]
+
+[[release]]
+mbid = "98f3d253-90b3-4954-b8f7-a1bf6ee04c75"
+title = "This Forgotten Town"
+type = "single"
+date = "2020-05-12"
+tracks = [
+  { n = 1, title = "This Forgotten Town", mbid = "7aae419f-5755-435f-9213-88572c103249" },
+]
+
+[[release]]
+mbid = "89c3409a-8b9f-4d4f-bccf-b10d20857d25"
+title = "XOXO"
+type = "album"
+date = "2020-07-10"
+spotify = "6H7IE7anIibnVUbiqDXg5X"
+tracks = [
+  { n = 1, title = "This Forgotten Town", mbid = "5aaf0281-458f-4b23-b6d7-cd9f9a26b615" },
+  { n = 2, title = "Dogtown Days", mbid = "da349b50-e83d-466e-b482-7f557dea9bbc" },
+  { n = 3, title = "Living in a Bubble", mbid = "1ed73465-fd8a-4c44-99bf-284cfbfcc881" },
+  { n = 4, title = "Ruby", mbid = "479d6549-bd9e-4a9d-8262-6cca3082f325" },
+  { n = 5, title = "Homecoming", mbid = "90014dff-f38a-414b-be59-f76760952c29" },
+  { n = 6, title = "Society Pages", mbid = "fa8cbfa1-fdcb-404f-8d56-cc29ed411323" },
+  { n = 7, title = "Illuminate", mbid = "6fcf78b9-132e-405c-a0dd-649205dab2a2" },
+  { n = 8, title = "Bitter Pill", mbid = "854ed494-0420-4aee-9a76-74edf22d7665" },
+  { n = 9, title = "Across My Field", mbid = "ee5bd708-4dbc-4d2f-91c5-771ae7ade51a" },
+  { n = 10, title = "Little Victories", mbid = "0a2a8645-073f-4084-9478-b0aa7e8188ab" },
+  { n = 11, title = "Down to the Farm", mbid = "e14baac5-e8d0-4d21-9884-0f07f262ec7e" },
+  { n = 12, title = "Looking Up Your Number", mbid = "f98df22d-d384-4498-90b4-3e0b863389e8" },
+  { n = 13, title = "Jewel of the Trimble", mbid = "d7d61566-2693-46f0-9ea4-6c1c0f420af0" },
+  { n = 14, title = "Then You Walked Away", mbid = "b091d6c1-6f0c-40b3-a183-5fd6b2a5c9b0" },
+  { n = 15, title = "Hypocrite's Lament", mbid = "4751e719-eba6-4b26-9282-53249242a2fd" },
+]
+
+[[release]]
+mbid = "92c0b830-2122-425f-9b27-c456611c32aa"
+title = "2 Meter Sessions"
+type = "album"
+date = "2026-04-18"
+tracks = [
+  { n = 1, title = "Trouble", mbid = "e9c3834e-40b3-497b-84b1-78bd11ab751f" },
+  { n = 2, title = "Sound of Lies", mbid = "8b68ce04-14b6-4248-a610-b6e23499f94d" },
+  { n = 3, title = "Big Star", mbid = "fc316b51-6363-4009-b669-59a3971f2878" },
+  { n = 4, title = "Sister Cry", mbid = "bab232a3-2130-484a-aa26-42c7a25ac44e" },
+  { n = 5, title = "Somewhere in Ohio", mbid = "bbe9de01-51cb-4099-b60a-5d35234864fe" },
+  { n = 6, title = "Mr. Wilson", mbid = "bc6882c1-b4b4-4a8b-a0f8-b0942e7f4a01" },
+  { n = 7, title = "I’m Gonna Make You Love Me", mbid = "e2301c1b-4169-40e6-9f89-9293109c4e34" },
+  { n = 8, title = "Smile", mbid = "26d0d38d-a66e-4dc0-8b6a-73c14d6e4559" },
+  { n = 9, title = "What Led Me to This Town", mbid = "7440ec95-fdf0-4538-a2fe-93b4a96527f5" },
+]
+
+[[release]]
+mbid = "d11acf60-8861-4c2f-9b42-2ef4b77b43c4"
+title = "Keeping Our Heads Above Water"
+type = "single"
+date = "2026-06-24"
+tracks = [
+  { n = 1, title = "Keeping Our Heads Above Water", mbid = "047058a8-81ab-4f53-8ad4-ca0f26e2e535" },
+]
+
+[[release]]
+mbid = "30b7ac96-190f-4090-bb61-8e3219c53486"
+title = "Sanctuary Park"
+type = "album"
+date = "2026-08-28"
+spotify = "4odOxonMQFBMDpKDvKQCJ6"
+tracks = [
+  { n = 1, title = "Keeping Our Heads Above Water", mbid = "047058a8-81ab-4f53-8ad4-ca0f26e2e535" },
+  { n = 2, title = "Kingston Girl", mbid = "84a22f93-6070-48bf-bfc4-666067becf27" },
+  { n = 3, title = "Mr. Lincoln", mbid = "4d0f26af-4353-48f4-9262-1fdd28699c7b" },
+  { n = 4, title = "Hands Upon the Wheel", mbid = "43c840bf-331f-4f1b-a3cf-812df603ccc3" },
+  { n = 5, title = "Leap of Faith", mbid = "7465a4d2-3ad0-44a2-964d-3a556ef83609" },
+  { n = 6, title = "American Midnight", mbid = "890a3442-29b6-4e61-9f65-0a9e32d3321c" },
+  { n = 7, title = "Always and a Day", mbid = "53eff7d4-bb3f-4a4e-b0d8-2f7d40e6ec3b" },
+  { n = 8, title = "Sanctuary Park", mbid = "3da0d5a4-7ae3-4c57-93cc-592900e2bdd2" },
+  { n = 9, title = "Familiar Strangers", mbid = "ad2dfcc4-436f-444b-8b49-e1983ee31cf3" },
+  { n = 10, title = "It’ll Be All Right Tonight", mbid = "e42cff4c-298c-4c4e-9680-900dc8bbb81f" },
+  { n = 11, title = "Rowing the Boat", mbid = "256a4231-6c67-4900-b63d-b102209834f0" },
+]

@@ -1,0 +1,716 @@
+format = 1
+artists = [
+  "650bf385-6f6d-4992-a3b9-779d144920a4",  # Django Reinhardt
+  "0601743a-81dc-4a69-8f34-cb4c1fdffdde",  # Django Reinhardt et ses Rythmes
+  "3b82660b-9414-4f93-b69c-1ac0468fb804",  # Django Reinhardt Quartet
+  "5ca2c7e8-6b56-4ba4-9423-71bd931808e1",  # Django Reinhardt Trio
+  "72a55099-9dee-4e41-a985-3cd45f270f77",  # Django Reinhardt et son quintette
+  "7673c3db-c513-4d3b-a94f-b8b80ab164a4",  # Django Reinhardt and His American Swing Band
+  "db5b7996-b233-4d6c-8f8a-3ca0d536b81f",  # Django Reinhardt Orchestra
+  "e5c26e7f-0909-4de8-bfd9-4f9f3534d04c",  # Django Reinhardt et son orchestre du Bœuf sur le toit
+  "f929c681-49b5-49d5-b323-83ecf496d058",  # Django Reinhardt et son orchestre
+]
+
+[[release]]
+mbid = "09a78cd3-3198-41ef-bc87-290dfa5baa74"
+title = "Blue Drag / Swanee River"
+type = "single"
+date = "1935"
+tracks = [
+  { n = 1, title = "Blue Drag", mbid = "53dac6dc-8ca9-412f-8d03-8a222950aa7a" },
+  { n = 2, title = "Swanee River", mbid = "4ab216c0-8bdb-44dc-a02c-e8a7ec8fc760" },
+]
+
+[[release]]
+mbid = "f88366f9-7d36-452a-8d47-b60fc4455dad"
+title = "Chasing Shadows / I’ve Had My Moments"
+type = "single"
+date = "1935"
+tracks = [
+  { n = 1, title = "Chasing Shadows", mbid = "191add01-ce1d-4c9c-9730-7fa1aa35401f" },
+  { n = 2, title = "I’ve Had My Moments", mbid = "9eb51c77-85d4-434f-bb38-919aa6d55237" },
+]
+
+[[release]]
+mbid = "4d0d57b4-5a19-4b15-82c2-7fbf627461cf"
+title = "Chasing Shadows / Some of These Days"
+type = "single"
+date = "1935"
+tracks = [
+  { n = 1, title = "Chasing Shadows", mbid = "191add01-ce1d-4c9c-9730-7fa1aa35401f" },
+  { n = 2, title = "Some of These Days", mbid = "56fea6ab-36f9-446f-aad6-28fd5d3386e9" },
+]
+
+[[release]]
+mbid = "504a4440-5575-4dfd-b4d1-edd8df5683a5"
+title = "Clouds / Believe it, Beloved"
+type = "single"
+date = "1935"
+tracks = [
+  { n = 1, title = "Clouds", mbid = "81e2ff99-7703-46b3-acd3-e64283f6d6be" },
+  { n = 2, title = "Believe it, Beloved", mbid = "e5fddac2-b5f2-40b8-a263-07dd7d69a372" },
+]
+
+[[release]]
+mbid = "acf13fd4-b215-48d8-a530-350227a56a67"
+title = "Confessin’ / The Continental"
+type = "single"
+date = "1935"
+tracks = [
+  { n = 1, title = "Confessin’", mbid = "e215a329-c566-4b62-ac31-ff9ae4adbca2" },
+  { n = 2, title = "The Continental", mbid = "a682a4eb-4943-48e7-88ec-f53d5721067a" },
+]
+
+[[release]]
+mbid = "5239a77c-19be-41df-95de-4a1a53c1c06f"
+title = "Dinah / Lady Be Good"
+type = "single"
+date = "1935"
+tracks = [
+  { n = 1, title = "Dinah", mbid = "e8acee6a-d3f0-4ab9-b489-3deb44432575" },
+  { n = 2, title = "Lady Be Good", mbid = "44d21897-1470-4f31-97ef-317120ff378e" },
+]
+
+[[release]]
+mbid = "13f15e62-3243-4030-8c28-71bedfbfec0a"
+title = "Lily Belle May June / Sweet Sue, Just You"
+type = "single"
+date = "1935"
+tracks = [
+  { n = 1, title = "Lily Belle May June", mbid = "a1727116-939f-4856-a49c-9c0b49e23bfc" },
+  { n = 2, title = "Sweet Sue, Just You", mbid = "b7e20683-4e8d-46a1-bb2a-2a14713f4258" },
+]
+
+[[release]]
+mbid = "80e0a567-e3f0-405b-beee-9c5620ca2522"
+title = "St. Louis Blues / China Boy"
+type = "single"
+date = "1935"
+tracks = [
+  { n = 1, title = "St. Louis Blues", mbid = "e31652e3-79c2-403e-93c2-d62dbbb07cb1" },
+  { n = 2, title = "China Boy", mbid = "dddd6bd0-b14c-43e7-9588-de25407e00ae" },
+]
+
+[[release]]
+mbid = "1e85dc88-3531-4680-aa2f-08b3e84ffc6a"
+title = "Sweet Sue, Just You / Ton Doux Sourire"
+type = "single"
+date = "1935"
+tracks = [
+  { n = 1, title = "Sweet Sue, Just You", mbid = "b7e20683-4e8d-46a1-bb2a-2a14713f4258" },
+  { n = 2, title = "The Sunshine of Your Smile", mbid = "194da006-012c-4a19-9019-f64ecc15f584" },
+]
+
+[[release]]
+mbid = "35496f42-0950-4ee7-8eaa-68d1c4bb0065"
+title = "Tiger Rag / I Saw Stars"
+type = "single"
+date = "1935"
+tracks = [
+  { n = 1, title = "Tiger Rag", mbid = "6df85f89-5c4b-45ed-80f4-d8fe38f80556" },
+  { n = 2, title = "I Saw Stars", mbid = "065391dd-37f4-465f-9055-6ff565695434" },
+]
+
+[[release]]
+mbid = "da316251-32a5-4d7b-bab6-7e9e8837477c"
+title = "Ton doux sourire / Ultrafox"
+type = "single"
+date = "1935"
+tracks = [
+  { n = 1, title = "Ton doux sourire", mbid = "194da006-012c-4a19-9019-f64ecc15f584" },
+  { n = 2, title = "Ultrafox", mbid = "c0454707-1ed3-4d4b-a874-8929cb430c7b" },
+]
+
+[[release]]
+mbid = "4b867132-7c11-44e2-b235-c5994c2ba916"
+title = "Avalon / Djangology"
+type = "single"
+date = "1937"
+tracks = [
+  { n = 1, title = "Avalon", mbid = "cf109a8b-c947-4e2c-af8a-7ce2ab285613" },
+  { n = 2, title = "Djangology", mbid = "6947a5bb-1795-48d6-a050-434b98aa76b5" },
+]
+
+[[release]]
+mbid = "17511212-4144-4539-ac3d-452ea7d8ad95"
+title = "Lily Belle May June / Smoke Rings"
+type = "single"
+date = "1937"
+tracks = [
+  { n = 1, title = "Lily Belle May June", mbid = "a1727116-939f-4856-a49c-9c0b49e23bfc" },
+  { n = 2, title = "Smoke Rings", mbid = "3304e628-f989-4e23-af68-3f617631f493" },
+]
+
+[[release]]
+mbid = "ea7e24b7-0f10-4e2f-99f5-7cbf8c40b557"
+title = "Parfum / Improvisation"
+type = "single"
+date = "1937"
+tracks = [
+  { n = 1, title = "Parfum", mbid = "095cef3d-cff4-4a4b-a475-808fa4549a72" },
+  { n = 2, title = "Improvisation", mbid = "b3106888-c32d-464b-8bdc-6643dea91342" },
+]
+
+[[release]]
+mbid = "b6365846-13c0-4b29-9681-f3957fb370a0"
+title = "Pennies From Heaven / Tiger Rag"
+type = "single"
+date = "1937"
+tracks = [
+  { n = 1, title = "Pennies From Heaven", mbid = "9d3d0c54-7a4f-4122-8fee-30c47038d04f" },
+  { n = 2, title = "Tiger Rag", mbid = "7b95130c-f455-4e42-ac16-75a2129b0d2b" },
+]
+
+[[release]]
+mbid = "71a69cce-d4d8-40df-85e2-719791d7d5bc"
+title = "Saint‐Louis Blues / Bouncin’ Around"
+type = "single"
+date = "1937"
+tracks = [
+  { n = 1, title = "Saint‐Louis Blues", mbid = "a2089af1-5ba0-4246-99f5-7203799358be" },
+  { n = 2, title = "Bouncin’ Around", mbid = "b98eed9b-3e30-493e-bb9a-5c78e4d7ca85" },
+]
+
+[[release]]
+mbid = "51df2ad9-7327-4ee2-a880-ba2175a9830c"
+title = "Ultrafox / I’ve Had My Moments"
+type = "single"
+date = "1937"
+tracks = [
+  { n = 1, title = "Ultrafox", mbid = "c0454707-1ed3-4d4b-a874-8929cb430c7b" },
+  { n = 2, title = "I’ve Had My Moments", mbid = "9eb51c77-85d4-434f-bb38-919aa6d55237" },
+]
+
+[[release]]
+mbid = "6967ed36-c395-46e4-9e08-9de643ac05a2"
+title = "Interprétation swing et improvisation du premier mouvement du concerto en ré mineur de J.‐S. Bach"
+type = "single"
+date = "1938"
+tracks = [
+  { n = 1, title = "Interprétation swing du premier mouvement du concerto en ré mineur de J.‐S. Bach", mbid = "c3ca0dd1-9a3a-475e-91dd-eef18ff61810" },
+  { n = 2, title = "Improvisation du premier mouvement du concerto en ré mineur de J.‐S. Bach", mbid = "5428a08e-e5b0-4bbf-a43b-d1af529a4a7e" },
+]
+
+[[release]]
+mbid = "7beb2fb2-f57b-4511-8e87-9a5c1d66a410"
+title = "Sweet Georgia Brown / You Rascal You"
+type = "single"
+date = "1938"
+tracks = [
+  { n = 1, title = "Sweet Georgia Brown", mbid = "9f69e820-23cf-41a6-b36e-bd68e4699c46" },
+  { n = 2, title = "You Rascal You", mbid = "ea442e30-0bad-4aa8-970a-cab991768f7b" },
+]
+
+[[release]]
+mbid = "2bf6dcca-63d1-4666-a143-bcfd7da5303d"
+title = "Naguine / Echoes of Spain"
+type = "single"
+date = "1939"
+tracks = [
+  { n = 1, title = "Naguine", mbid = "d80e4192-b50a-4b0e-b3d0-f74cfff6f203" },
+  { n = 2, title = "Echoes of Spain", mbid = "a0363b0d-f3e0-433e-bfdc-e308f62ca9e3" },
+]
+
+[[release]]
+mbid = "9227d377-eac5-4c11-b114-0c5ffe878138"
+title = "All of Me / Swingtime in Springtime"
+type = "single"
+date = "1941"
+tracks = [
+  { n = 1, title = "All of Me", mbid = "1ee20a81-d62f-4eee-8d55-d80dbbfe56c6" },
+  { n = 2, title = "Swingtime in Springtime", mbid = "41e019be-fd70-4d39-b298-cade1df2ab3a" },
+]
+
+[[release]]
+mbid = "68ccd56c-ab8c-4c34-9fe7-de2cb790296d"
+title = "Petits Mensonges / Oiseaux des îles"
+type = "single"
+date = "1941"
+tracks = [
+  { n = 1, title = "Petits Mensonges", mbid = "584813c4-87d4-41f2-8d60-4c0a0682a54f" },
+  { n = 2, title = "Oiseaux des îles", mbid = "02750122-d19c-4839-b5bf-c0c899e95594" },
+]
+
+[[release]]
+mbid = "07a9dc98-fcf0-47e4-8e3b-e8cee92eac72"
+title = "Stockholm / Swing 1941"
+type = "single"
+date = "1941"
+tracks = [
+  { n = 1, title = "Stockholm", mbid = "8d9135d7-57d8-490c-9671-f168f1d6fa51" },
+  { n = 2, title = "Swing 1941", mbid = "2d5afb42-fadf-4c5c-99be-91449b53e66a" },
+]
+
+[[release]]
+mbid = "1b60a968-afce-4cea-9466-ca0b74ddbbe2"
+title = "Sweet Sue / Pour vous"
+type = "single"
+date = "1941"
+tracks = [
+  { n = 1, title = "Sweet Sue", mbid = "3ce78fce-dfe7-4bd2-b9c2-7932c9f0288a" },
+  { n = 2, title = "Pour vous", mbid = "e5616ee0-5f41-4fcc-9bcc-8c7169eeb46f" },
+]
+
+[[release]]
+mbid = "702c792a-8d12-42b5-8048-dd10abe75854"
+title = "Swing 42 / Mabel"
+type = "single"
+date = "1941"
+tracks = [
+  { n = 1, title = "Swing 42", mbid = "416fd856-3598-4fbf-bcf6-d9ae3c8e5307" },
+  { n = 2, title = "Mabel", mbid = "6f27943e-040f-4d21-a420-10aaf457c141" },
+]
+
+[[release]]
+mbid = "86ca458c-5e27-4b7f-ac04-88e4a88c36e2"
+title = "Swing 42 / Stockholm"
+type = "single"
+date = "1941"
+tracks = [
+  { n = 1, title = "Swing 42", mbid = "93b5705d-a2b1-4d10-84cf-988ad58b2bf5" },
+  { n = 2, title = "Stockholm", mbid = "02fc294e-fcfb-4e83-9cc8-748ce74d84f9" },
+]
+
+[[release]]
+mbid = "5fde5759-7a39-448a-987f-d0253e4c85dd"
+title = "Vendredi 13 / Crépuscule"
+type = "single"
+date = "1941"
+tracks = [
+  { n = 1, title = "Vendredi 13", mbid = "2d1b74ce-acf4-414c-b980-a147ac8dc8dc" },
+  { n = 2, title = "Crépuscule", mbid = "60b9d49e-6f95-4280-8d7b-f87308953e83" },
+]
+
+[[release]]
+mbid = "bc5f7685-d123-4188-8e46-3268cee0815c"
+title = "Dinette / Lentement mademoiselle"
+type = "single"
+date = "1942"
+tracks = [
+  { n = 1, title = "Dinette", mbid = "a521f87f-d48a-4448-ad8e-a4e897a7af79" },
+  { n = 2, title = "Lentement mademoiselle", mbid = "b68be18c-dd44-4ab3-8aa9-7be44e316c0c" },
+]
+
+[[release]]
+mbid = "b18b5140-3b0b-40dd-9886-ffbe9ecdd54a"
+title = "Place de Broukère / Seul se soir"
+type = "single"
+date = "1942"
+tracks = [
+  { n = 1, title = "Place de Brouckere", mbid = "dfb7f90b-b3e7-4924-898f-f6d609082f67" },
+  { n = 2, title = "Seul ce soir", mbid = "beed799c-2c05-44f1-af5d-e5b12763c070" },
+]
+
+[[release]]
+mbid = "c69b32b6-eccf-48b0-8e8f-d921c0e00a1d"
+title = "Belleville"
+type = "single"
+date = "1943"
+tracks = [
+  { n = 1, title = "Belleville", mbid = "9797056c-5862-491d-96c8-83f0f78641de" },
+  { n = 2, title = "Belleville", mbid = "94b0921b-3014-458d-ac15-56fecc96a9d6" },
+]
+
+[[release]]
+mbid = "d87d1ee8-2a05-47b7-954b-d1193d5e3b40"
+title = "Fleur d’ennui / Swing de Paris"
+type = "single"
+date = "1943"
+tracks = [
+  { n = 1, title = "Fleur d’ennui", mbid = "ce9721df-48ce-4a4d-a398-3962306fdb43" },
+  { n = 2, title = "Swing de Paris", mbid = "1dfb932a-9ffb-4532-8e9b-7f6c4e4b16d5" },
+]
+
+[[release]]
+mbid = "d08a6ceb-b754-460b-a64b-1ea9dbd86195"
+title = "Mélodie au crépuscule / Place de Brouckère"
+type = "single"
+date = "1943"
+tracks = [
+  { n = 1, title = "Mélodie au crépuscule", mbid = "61b8dc67-298a-46e4-b841-023fe35445f5" },
+  { n = 2, title = "Place de Brouckère", mbid = "564badca-0520-42c9-a09d-a9f5e0b5a500" },
+]
+
+[[release]]
+mbid = "0acba8ea-c68c-4056-bb2c-ee6d3079c151"
+title = "Oui / Manoir de mes rêves"
+type = "single"
+date = "1943"
+tracks = [
+  { n = 1, title = "Oui", mbid = "6d032095-8fd2-45ab-88b9-adfedd679bbe" },
+  { n = 2, title = "Manoir de mes rêves", mbid = "c413f0bb-74ea-4c9f-98dd-554c84ccad25" },
+]
+
+[[release]]
+mbid = "212eded5-96ba-44f2-85d5-67353709868a"
+title = "Zuidersee blues / A.B.C."
+type = "single"
+date = "1943"
+tracks = [
+  { n = 1, title = "Zuidersee blues", mbid = "bb78ed83-9653-49c4-b65e-4ad50428152a" },
+  { n = 2, title = "A.B.C.", mbid = "199b27de-fbe7-47f3-ba61-fc693861ab6c" },
+]
+
+[[release]]
+mbid = "d702c421-e166-45bd-8701-c03f8940fcad"
+title = "Douce Ambiance / Cavalerie"
+type = "single"
+date = "1943-02-17"
+tracks = [
+  { n = 1, title = "Douce Ambiance", mbid = "920ea369-6685-46b5-86a1-45fd671d7eaf" },
+  { n = 2, title = "Cavalerie", mbid = "4b93d2a2-6d1b-4b00-b822-dd5357ff1b8d" },
+]
+
+[[release]]
+mbid = "6455c5de-b554-4f6b-9f01-dda051e2791b"
+title = "Dinah / The Sheik of Araby"
+type = "single"
+date = "1945"
+tracks = [
+  { n = 1, title = "Dinah", mbid = "e8acee6a-d3f0-4ab9-b489-3deb44432575" },
+  { n = 2, title = "The Sheik of Araby", mbid = "fb27c44a-328a-40d9-a93b-40e716d7f6b1" },
+]
+
+[[release]]
+mbid = "82607a15-6bcf-4d6b-8612-8921ef2e0a8a"
+title = "I’ll See You in My Dreams / Tea for Two"
+type = "single"
+date = "1945"
+tracks = [
+  { n = 1, title = "I’ll See You in My Dreams", mbid = "9301bc14-3098-45dc-9850-f6ade4be2a92" },
+  { n = 2, title = "Tea for Two", mbid = "5d88e20d-4055-4537-88b2-0f84c497884d" },
+]
+
+[[release]]
+mbid = "07e5933f-459d-4c16-b6a6-8d2c40093ab5"
+title = "Out of Nowhere / Baby"
+type = "single"
+date = "1945"
+tracks = [
+  { n = 1, title = "Out of Nowhere", mbid = "57b656b8-5fc6-4fae-8cd1-5e611120bf06" },
+  { n = 2, title = "Baby", mbid = "b8a1b160-109e-493c-9441-aaf7698c82ef" },
+]
+
+[[release]]
+mbid = "6b3f4727-7d1f-497e-b519-9404fa5fe686"
+title = "Smoke Rings / I’m Confessin’ That I Love You"
+type = "single"
+date = "1945"
+tracks = [
+  { n = 1, title = "Smoke Rings", mbid = "3304e628-f989-4e23-af68-3f617631f493" },
+  { n = 2, title = "I’m Confessin’ That I Love You", mbid = "e215a329-c566-4b62-ac31-ff9ae4adbca2" },
+]
+
+[[release]]
+mbid = "ecb30811-cf5f-40a4-8029-4da139aa1387"
+title = "Swing Guitar / Are You in the Mood?"
+type = "single"
+date = "1945"
+tracks = [
+  { n = 1, title = "Swing Guitar", mbid = "b9a08733-c73a-42b2-9ac9-cf32d0bc7d09" },
+  { n = 2, title = "Are You in the Mood?", mbid = "17c4322c-a3b4-4689-89f2-8ed0227c9d36" },
+]
+
+[[release]]
+mbid = "64e78c1b-24c4-4876-abc3-94959fccc3b1"
+title = "All of Me / Swingtime in Springtime"
+type = "single"
+date = "1946"
+tracks = [
+  { n = 1, title = "All of Me", mbid = "dc85af0f-1ed0-4a74-9921-ae4cbec63941" },
+  { n = 2, title = "Swingtime in Springtime", mbid = "e3705e1a-2851-4574-a930-43dd3f0a2b28" },
+]
+
+[[release]]
+mbid = "021cfb11-fb88-45e0-b18a-03f3f3029d61"
+title = "Coquette / Django’s Tiger"
+type = "single"
+date = "1946"
+tracks = [
+  { n = 1, title = "Coquette", mbid = "edd6e32b-8c6a-4c68-b114-c2ce57225af0" },
+  { n = 2, title = "Django’s Tiger", mbid = "28914c1f-3068-4396-9e12-a7bad111e653" },
+]
+
+[[release]]
+mbid = "6e87a46a-e55a-4289-a75c-2a2ec3c90ca0"
+title = "Djangology / Manoir de mes rêves"
+type = "single"
+date = "1946"
+tracks = [
+  { n = 1, title = "Djangology", mbid = "5013cae3-aeb0-4a58-86c1-ac78a3a271ed" },
+  { n = 2, title = "Manoir de mes rêves", mbid = "18e3cceb-3017-41f1-a71b-8929bed278a8" },
+]
+
+[[release]]
+mbid = "9b839e79-a834-44fb-b7d9-55e90ef88c5a"
+title = "Echos De France / Embraceable You"
+type = "single"
+date = "1946"
+tracks = [
+  { n = 1, title = "Echos de France", mbid = "1edcab52-c2a4-4098-a773-79594887a7f4" },
+  { n = 2, title = "Embraceable You", mbid = "888f5419-81ca-4a0e-87ad-65cf2e6abfbf" },
+]
+
+[[release]]
+mbid = "87504099-3b64-4f1e-91b3-b24d604c0c23"
+title = "Improvisation no. 3"
+type = "single"
+date = "1946"
+tracks = [
+  { n = 1, title = "Improvisation no. 3 (première version)", mbid = "52a434d3-e146-4096-806b-45d537970f33" },
+  { n = 2, title = "Improvisation no. 3 (deuxième version)", mbid = "6a13748e-ef65-4e6f-87c3-f759fc98f5d7" },
+]
+
+[[release]]
+mbid = "c296a091-f7c1-4a36-b042-3d8b885d44e1"
+title = "On the Sunny Side of the Street / I Won’t Dance"
+type = "single"
+date = "1946"
+tracks = [
+  { n = 1, title = "On the Sunny Side of the Street", mbid = "a5daaf18-0534-4080-bcdf-23400e6ed88d" },
+  { n = 2, title = "I Won’t Dance", mbid = "c2f327be-d411-413b-afbf-1d7d99c59f6c" },
+]
+
+[[release]]
+mbid = "6cedbd0c-e39b-41dc-876f-b3dff1413e4d"
+title = "Oubli / Blues d’autrefois"
+type = "single"
+date = "1946"
+tracks = [
+  { n = 1, title = "Oubli", mbid = "69edbee9-ab57-41df-9a4f-80f8c6ddc96c" },
+  { n = 2, title = "Blues d’autrefois", mbid = "deff3af4-b595-4e6f-af02-509f1fd9e66c" },
+]
+
+[[release]]
+mbid = "aaa67d44-2054-4b71-a2d4-fca580a6641a"
+title = "Blues / Yours and Mine"
+type = "single"
+date = "1947"
+tracks = [
+  { n = 1, title = "Blues", mbid = "954b9365-c036-4ac8-bd37-71ceb29da790" },
+  { n = 2, title = "Yours and Mine", mbid = "5a45ded7-87ae-4f29-a66a-45d23bc25c21" },
+]
+
+[[release]]
+mbid = "d12f941c-e54b-4ab7-b978-a785dac4ff8a"
+title = "Folie a amphion / Anniversary Song"
+type = "single"
+date = "1947"
+tracks = [
+  { n = 1, title = "Folie a amphion", mbid = "ae618739-5420-4d51-9c58-eae82df15253" },
+  { n = 2, title = "Anniversary Song", mbid = "c26dc56c-b86c-437d-bf9b-54ec27f53d58" },
+]
+
+[[release]]
+mbid = "38f67447-9362-406a-843b-23abd1877a91"
+title = "How High the Moon / Lover Man"
+type = "single"
+date = "1947"
+tracks = [
+  { n = 1, title = "How High the Moon", mbid = "5baa07a4-1b7c-47b9-b9f8-8d2dfcae299a" },
+  { n = 2, title = "Lover Man", mbid = "b41812e4-e174-4797-8d99-781cc35787ba" },
+]
+
+[[release]]
+mbid = "8ee300a4-a9dc-48c4-b494-a8cc3c38d0a6"
+title = "I Can’t Give You Anything but Love / Blues clair"
+type = "single"
+date = "1947"
+tracks = [
+  { n = 1, title = "I Can’t Give You Anything but Love", mbid = "480e8276-98f8-4a6b-9ed7-d6aaea2d1290" },
+  { n = 2, title = "Blues clair", mbid = "c4a3d308-470d-4d95-9d58-650ee614e403" },
+]
+
+[[release]]
+mbid = "6d4269d9-2f51-4849-9866-deacabd3e180"
+title = "Ol’ Man River / Si tu savais"
+type = "single"
+date = "1947"
+tracks = [
+  { n = 1, title = "Ol’ Man River", mbid = "c2ede5c4-7d3e-4739-946c-70ef6432c162" },
+  { n = 2, title = "Si tu savais", mbid = "999648c7-19fc-44c7-a44b-44f643b2ded9" },
+]
+
+[[release]]
+mbid = "ffd98eea-0f8e-41b5-847c-87338a69a1cd"
+title = "R‐Vingt Six / Blue Lou"
+type = "single"
+date = "1947"
+tracks = [
+  { n = 1, title = "R‐Vingt Six", mbid = "9abd5ccb-bd8f-4e9c-b6d4-1d56d6f69d3b" },
+  { n = 2, title = "Blue Lou", mbid = "ab8c8c11-3103-423c-892f-b3c293acb3ff" },
+]
+
+[[release]]
+mbid = "faa1a990-1443-4ead-8a22-1d53f8511228"
+title = "Babik – Bi-Bop"
+type = "single"
+date = "1948"
+tracks = [
+  { n = 1, title = "Babik – Bi-Bop", mbid = "1e40ad13-30a8-455e-b6c1-8033d61cf50b" },
+  { n = 2, title = "Babik – Bi-Bop", mbid = "a7dcec1f-9dfb-4869-b064-26869e61ec1c" },
+]
+
+[[release]]
+mbid = "731199ea-5de5-44e8-b367-a6b1f2a8bc83"
+title = "Eveline / Diminishing"
+type = "single"
+date = "1948"
+tracks = [
+  { n = 1, title = "Eveline", mbid = "ce30eb55-3109-4e69-a87b-abb4db81735b" },
+  { n = 2, title = "Diminishing", mbid = "9ff6f455-badc-48c2-9aa3-484df7d5f5a5" },
+]
+
+[[release]]
+mbid = "ecd58737-a57f-4a6f-892b-0c37b13f643e"
+title = "Festival 48 / Fantaisie"
+type = "single"
+date = "1948"
+tracks = [
+  { n = 1, title = "Festival 48", mbid = "a5a04c20-c52f-4fb3-9b01-1071aefd3b67" },
+  { n = 2, title = "Fantaisie", mbid = "96cc0040-6d95-49d6-8036-b341a2be27a3" },
+]
+
+[[release]]
+mbid = "272c7233-8b2e-48b4-aa61-37873f2d3650"
+title = "Mike / Lady Be Good"
+type = "single"
+date = "1948"
+tracks = [
+  { n = 1, title = "Mike", mbid = "d6ee415f-1c0e-49ac-a93f-8846837c3139" },
+  { n = 2, title = "Lady Be Good", mbid = "803dfc96-8b51-46b1-a782-caa48554b746" },
+]
+
+[[release]]
+mbid = "08b383fc-d8c3-4003-8d88-e180a3878823"
+title = "What Is This Thing Called Love? / Si tu savais"
+type = "single"
+date = "1948"
+tracks = [
+  { n = 1, title = "What Is This Thing Called Love?", mbid = "0db67088-13d2-4a66-b38d-4ee5260e3aad" },
+  { n = 2, title = "Si tu savais", mbid = "999648c7-19fc-44c7-a44b-44f643b2ded9" },
+]
+
+[[release]]
+mbid = "ed1db40a-6b88-4456-8d10-fd611e5e98e1"
+title = "Minor Swing / Douce Ambiance"
+type = "single"
+date = "1953"
+tracks = [
+  { n = 1, title = "Minor Swing", mbid = "97dc97e7-6817-4f2e-9e92-2ae854ebef72" },
+  { n = 2, title = "Douce Ambiance", mbid = "8f1117c5-cba6-4fbb-83ed-1524034940fb" },
+]
+
+[[release]]
+mbid = "161e818e-63d8-4517-9901-f31743db40a7"
+title = "Stockholm / Nuages"
+type = "single"
+date = "1953"
+tracks = [
+  { n = 1, title = "Stockholm", mbid = "6f455995-8763-43d2-ae76-7af959b423b1" },
+  { n = 2, title = "Nuages", mbid = "a5fec437-0545-4ab5-91f7-196379e9100a" },
+]
+
+[[release]]
+mbid = "739cf2a8-7ca7-4521-8769-2b3569bef7f8"
+title = "The Great Artistry of Django Reinhardt"
+type = "album"
+date = "1953-11"
+tracks = [
+  { n = 1, title = "Night and Day", mbid = "8b238f28-6703-420a-a329-1ae16f1381fd" },
+  { n = 2, title = "Blues for Ike", mbid = "bb259acd-ef23-455d-95a4-cde4311faef6" },
+  { n = 3, title = "Nuages", mbid = "89bd2101-16ba-4123-82bd-4c178a346219" },
+  { n = 4, title = "Insensiblement", mbid = "05a06706-07f0-442d-bb55-b17409b8c6d4" },
+  { n = 5, title = "Brazil", mbid = "20299ecf-3780-4690-855c-53149cb68cd0" },
+  { n = 6, title = "September Song", mbid = "a2b0e29a-536a-41b9-abe3-fb36d68c9e52" },
+  { n = 7, title = "Confessin’", mbid = "0db7c6f6-14a4-4672-941b-a1c879eabd3b" },
+  { n = 8, title = "Manoir de mes rêves", mbid = "cd49da1e-3775-4349-b893-b9a7cd155992" },
+]
+
+[[release]]
+mbid = "8a740a02-6d58-4e38-b2b8-17f0d687711b"
+title = "Django Reinhardt"
+type = "ep"
+date = "1954"
+tracks = [
+  { n = 1, title = "September song", mbid = "2a74014d-acc3-4d6e-825e-1db68594a9c5" },
+  { n = 2, title = "Blues for Ike", mbid = "02515f8b-f7ac-4d9f-aa83-a1b57fb5a009" },
+  { n = 3, title = "Insensiblement", mbid = "05a06706-07f0-442d-bb55-b17409b8c6d4" },
+  { n = 4, title = "Manoir de mes rêves", mbid = "0c5f1955-2288-4f2c-a4d2-fffabe9acdd5" },
+]
+
+[[release]]
+mbid = "0eba4a99-e1ab-4b8d-a4e1-243388f38e3b"
+title = "Django Reinhardt"
+type = "ep"
+date = "1961"
+tracks = [
+  { n = 1, title = "Nuages", mbid = "28be98e1-1873-48cb-92a5-2c3f193052e4" },
+  { n = 2, title = "Confessin'", mbid = "c35d25ed-2fe4-43d4-83e2-7de41d72e11e" },
+  { n = 3, title = "Brazil", mbid = "29e3acc9-d98c-4c9a-8fc7-d664e98fbbb9" },
+  { n = 4, title = "Night And Day", mbid = "600fcb08-6a62-41d1-a1d7-ed8047478a02" },
+]
+
+[[release]]
+mbid = "f9fac2b7-4a09-4fbb-b557-fc19017f6c4d"
+title = "Django Reinhardt & Stéphane Grappelly"
+type = "album"
+date = "1971"
+tracks = [
+  { n = 1, title = "Over the Rainbow", mbid = "b70451c8-9974-4f1b-8651-ae8bd548381b" },
+  { n = 2, title = "Swing 39", mbid = "367ab40d-609f-4c57-8992-dbd545ca3757" },
+  { n = 3, title = "Vous qui passez sans me voir", mbid = "15aa845e-bf0c-4742-a513-84392759ba6c" },
+  { n = 4, title = "Nagasaki", mbid = "cffe3bd9-6a14-40a0-93be-0d308fc6f6e5" },
+  { n = 5, title = "My Melancholy Baby", mbid = "b44e33c5-b430-4d5b-b068-8f81d497f4b9" },
+  { n = 6, title = "Bolero de Django", mbid = "468bbc04-4cfa-41a5-ac33-df80c8ec5cd8" },
+  { n = 7, title = "Liza", mbid = "fe560dfe-eca0-4f45-9d2b-7f844e2ce45b" },
+  { n = 8, title = "Minor Swing", mbid = "f4c66320-4052-4437-b6e9-89ef610781a4" },
+  { n = 9, title = "Sweet Georgia Brown", mbid = "12088b77-7514-461f-b744-2c22e027c5c7" },
+  { n = 10, title = "What Is This Thing Called Love", mbid = "ee210e18-b763-4f32-bbcc-904038a86903" },
+  { n = 11, title = "My Blue Heaven", mbid = "21035149-fdb7-48bd-b3b5-f203ef0855eb" },
+  { n = 12, title = "Clopin-Clopant", mbid = "b007dbfa-271f-4ab4-8ab8-5a3991f22d86" },
+  { n = 13, title = "Rosetta", mbid = "6f506afd-f79c-4a8b-9fb2-655533fc0f8d" },
+]
+
+[[release]]
+mbid = "9d113af1-5457-4a65-8bc5-19b2e426e320"
+title = "Django (Bande originale du film)"
+type = "album"
+date = "2017-04-07"
+tracks = [
+  { n = 1, title = "Les Yeux noirs", mbid = "8fff691e-8a87-42cb-ba9e-e0c3b15c9fc0" },
+  { n = 2, title = "Vendredi 13", mbid = "16ab8da8-72a3-4893-a454-e7d55084d2fc" },
+  { n = 3, title = "Nuages", mbid = "f1378f11-702f-462b-b7fc-d52262ea639b" },
+  { n = 4, title = "Blues clair", mbid = "feab95d5-61e0-437d-bbef-68317caed46c" },
+  { n = 5, title = "Mer Ham Sinti", mbid = "5cc0631a-94ad-4277-b2e5-5c0a97ccade2" },
+  { n = 6, title = "Mélodie au crépuscule", mbid = "5a42264a-0797-4bdd-8a4e-385dc48ee074" },
+  { n = 7, title = "Hommage aux anciens", mbid = "ddaf2bef-a69a-4060-92a2-e9790f532ea1" },
+  { n = 8, title = "Métro Abbesses", mbid = "ada692b4-7c4a-485f-9806-9b72a62037b9" },
+  { n = 9, title = "Monsieur Hoffmann", mbid = "0186431b-6792-4205-a6f0-5f8d29c95a41" },
+  { n = 10, title = "Blues en mineur", mbid = "b80233a9-4241-4c81-b892-3cec5169e0aa" },
+  { n = 11, title = "Belleville", mbid = "3e48c765-245c-4955-9526-377fbd04fc9c" },
+  { n = 12, title = "Manoir de mes rêves", mbid = "9d6de040-9903-4fd5-8087-e71d3a30a2de" },
+  { n = 13, title = "Minor Swing", mbid = "846023e2-8300-453c-88c7-daad8d0ba470" },
+  { n = 14, title = "Marseillaise improvisation", mbid = "aa2726d2-028c-46ae-b6e1-8099474223a1" },
+  { n = 15, title = "Tears", mbid = "3482213b-ab45-48a3-83fe-721075936f38" },
+  { n = 16, title = "La Messe de Django", mbid = "54f2f1d0-808e-47ca-8a12-840ec4c03be0" },
+  { n = 17, title = "Lacrimosa Song", mbid = "f45bfcdf-d14f-4758-a5e1-92481470e9b1" },
+]
+
+[[release]]
+mbid = "ec850575-3ffb-4f81-95d6-71a9b2e895a4"
+title = "Confessin’ / Ultrafox"
+type = "single"
+tracks = [
+  { n = 1, title = "Confessin’", mbid = "e215a329-c566-4b62-ac31-ff9ae4adbca2" },
+  { n = 2, title = "Ultrafox", mbid = "c0454707-1ed3-4d4b-a874-8929cb430c7b" },
+]
+
+[[release]]
+mbid = "d107e4f4-d6c0-44da-97a8-80a3d6af004b"
+title = "The Continental / Ton Doux Sourire"
+type = "single"
+tracks = [
+  { n = 1, title = "The Continental", mbid = "a682a4eb-4943-48e7-88ec-f53d5721067a" },
+  { n = 2, title = "Ton Doux Sourire", mbid = "194da006-012c-4a19-9019-f64ecc15f584" },
+]

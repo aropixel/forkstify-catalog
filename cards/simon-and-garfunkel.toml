@@ -1,0 +1,13 @@
+format = 1
+name = "Simon & Garfunkel"
+mbid = "5d02f264-e225-41ff-83f7-d9b1f0b1874a"
+spotify = "70cRZdQywnSFp9pnc2WTCE"
+begin = "1963"
+end = "1970"
+origin = "Kew Gardens Hills"
+
+tags = ["us", "60s"]
+
+links = [
+  { to = "paul-simon", type = "member", note = "member (…–…)" },
+]

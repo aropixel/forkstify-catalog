@@ -1,0 +1,225 @@
+format = 1
+
+[[release]]
+mbid = "2ab876cb-6988-30a4-8bde-f1e9388cf643"
+title = "L'Affaire"
+type = "ep"
+date = "1999"
+tracks = [
+  { n = 1, title = "L'Affaire", mbid = "f98dadcf-3dda-4f90-b219-0a30bfb6c4a2" },
+  { n = 2, title = "Hype", mbid = "fe36cfcf-446d-42db-bece-f0aff293100a" },
+  { n = 3, title = "Que jeunesse se passe", mbid = "50ed0c67-f3df-4163-bbdd-743e243af9d5" },
+  { n = 4, title = "Je ne sais pas aimer", mbid = "1f94ac1b-47f5-48c3-9ae2-d5a8e6a35085" },
+]
+
+[[release]]
+mbid = "604f97a7-1d4b-3b31-8e4f-7d5a85937c8c"
+title = "Abricotine & Quality Street"
+type = "ep"
+date = "2000-08-28"
+tracks = [
+  { n = 1, title = "Abricotine & Quality Street", mbid = "a95609c7-358c-4fc6-83fd-ee9ac1387c50" },
+  { n = 2, title = "Te revoir", mbid = "cb18af3f-850c-4d03-a892-2b00f60eede1" },
+  { n = 3, title = "Si j'aimais deux filles", mbid = "afe6c62b-4556-412e-9bd0-d1d616be6fc6" },
+  { n = 4, title = "Juillet", mbid = "0a36266d-06a9-4ea4-972d-83cc19ab19c4" },
+]
+
+[[release]]
+mbid = "d86d629f-25bc-3383-acdd-6a17b8b388bb"
+title = "Abricotine"
+type = "album"
+date = "2001-01-08"
+tracks = [
+  { n = 1, title = "Dragqueen", mbid = "3e55aad9-47dd-456d-856d-7e778bf2bfc5" },
+  { n = 2, title = "Inverse moi", mbid = "f7942b5a-18e3-45e5-819b-c0d6ba8f8252" },
+  { n = 3, title = "Hype", mbid = "326daf8c-9b88-436b-aa7e-d666843c33ca" },
+  { n = 4, title = "Te revoir", mbid = "cb18af3f-850c-4d03-a892-2b00f60eede1" },
+  { n = 5, title = "Abricotine & Quality Street", mbid = "a95609c7-358c-4fc6-83fd-ee9ac1387c50" },
+  { n = 6, title = "Quand est-ce ?", mbid = "4ac71fa7-3aa3-471a-b666-a468f1ce8512" },
+  { n = 7, title = "Ô toi", mbid = "22494491-dded-4b29-aacf-ad18bb7e7b3f" },
+  { n = 8, title = "Je voudrais pas crever", mbid = "be7ac2f5-6f91-426f-b7d7-cbf9c0dea0bb" },
+  { n = 9, title = "Quelqu'un", mbid = "6d60d849-4428-4f18-a78d-1f135ab745dd" },
+  { n = 10, title = "Si demain", mbid = "a1d79e98-ee52-4d53-b42a-4746f1584e35" },
+  { n = 11, title = "J'ai poussé trop vite", mbid = "6f98381d-919b-4459-a52f-605d2873b53c" },
+  { n = 12, title = "Un peu moins mort", mbid = "9f985c11-2284-4844-99db-59e4a9be4fcc" },
+]
+
+[[release]]
+mbid = "d6566b6e-88ed-30cb-81b9-7a896e36b31b"
+title = "Le 1/4 d'heure des ahuris"
+type = "album"
+date = "2002-09-10"
+tracks = [
+  { disc = 1, n = 1, title = "Il pleut des cordes", mbid = "a9096006-57ad-48ea-b9e5-73b197d90c27" },
+  { disc = 1, n = 2, title = "Au néant", mbid = "5325e6e4-c79c-422f-ab21-c4eb520662c6" },
+  { disc = 1, n = 3, title = "Sombre", mbid = "de727588-d928-406d-9b4a-770562e52179" },
+  { disc = 1, n = 4, title = "Les Yeux fermés", mbid = "95333e1c-5b4e-469a-89ed-e294c6ec083e" },
+  { disc = 1, n = 5, title = "T'as tout, tu profites de rien", mbid = "389988fa-13c3-45bb-98e0-6f215c9f15da" },
+  { disc = 1, n = 6, title = "Off", mbid = "bd5fd0dd-3310-4075-b798-40a4fd25b18d" },
+  { disc = 1, n = 7, title = "En déviances", mbid = "3bcc7463-83f2-44f5-9ab8-eacc6761797d" },
+  { disc = 1, n = 8, title = "Dim Sum / Le Plus Grand Nombre / L'Aurore", mbid = "1682aeb6-73d0-4b42-9079-7a29df3a9ebb" },
+  { disc = 1, n = 9, title = "Sanguine", mbid = "205cd4a9-9b2d-4c13-8090-4d39102f3971" },
+  { disc = 1, n = 10, title = "Dans le vague", mbid = "8307e24a-d27e-4a51-a2c0-5e29f2869ae0" },
+  { disc = 1, n = 11, title = "Tu vois loin", mbid = "f6248cdf-b177-49b6-8d88-9dfe26ca00a4" },
+  { disc = 1, n = 12, title = "Ne respire pas", mbid = "411096e1-cfd7-4c6d-a154-262d4f2874cc" },
+  { disc = 2, n = 1, title = "Le 1/4 d'heure des ahuris", mbid = "2389c103-388d-4c16-a03d-fe0fe470dc92" },
+  { disc = 2, n = 2, title = "Versailles", mbid = "0ef3833e-d330-458c-ad18-8ac373459e98" },
+  { disc = 2, n = 3, title = "Fourmi", mbid = "fbbaed01-cb0f-4e4c-8a7c-bfb194e07bcc" },
+  { disc = 2, n = 4, title = "J'ai poussé trop vite", mbid = "46b08602-510e-4d57-a975-f7731e387c1f" },
+  { disc = 2, n = 5, title = "Douce adolescence", mbid = "d320a7c2-3afb-4cad-81a8-abe93ed6d7aa" },
+]
+
+[[release]]
+mbid = "b00bbabc-db83-3b54-bf3f-c05feaf2f2b9"
+title = "Tandoori"
+type = "album"
+date = "2007-01-15"
+tracks = [
+  { n = 1, title = "Loony Tune for the Moon", mbid = "0b9c0e6e-fedf-4468-bd6e-c61469791b0e" },
+  { n = 2, title = "Ma part d'ombre", mbid = "3251dd48-0de8-4bd1-bdeb-1f9d1d156c74" },
+  { n = 3, title = "Saoul", mbid = "99beda77-f5cb-4b3a-904f-3d07c7d4b976" },
+  { n = 4, title = "Paris-Minuit", mbid = "ff1a6c1b-4761-4094-abf6-54d73dead8df" },
+  { n = 5, title = "Belle de jour", mbid = "d49ec39b-f9b0-4c4f-9b30-d84a22d77c8f" },
+  { n = 6, title = "Avec des si", mbid = "4cf2a2f9-abec-49c6-ba64-1fe537c4a893" },
+  { n = 7, title = "Dispersés", mbid = "0d91a94b-a830-4d6b-ab83-9473f2accb33" },
+  { n = 8, title = "Bigger Than the Biggest", mbid = "e5f37cdf-8be1-43e3-95ed-b6054a020162" },
+  { n = 9, title = "Qu'ai-je donc à donner ?", mbid = "6cd5bd81-c7b8-43d1-8bec-88c091943132" },
+  { n = 10, title = "Shalom", mbid = "d28b3531-62a0-4f2f-96b9-da2f306dc9b7" },
+  { n = 11, title = "Tandoori", mbid = "fc8043bf-3ee6-409e-8db8-b35740eaecf3" },
+  { n = 12, title = "Rien n'est pour de vrai", mbid = "cf9913d2-99f5-499e-99d4-ded10f1dd4f3" },
+  { n = 13, title = "Gnomes on My Back", mbid = "bfff1c16-4c01-45eb-911a-851b98d27159" },
+  { n = 14, title = "Tes vanités", mbid = "b0fae5e9-82d1-44ea-a562-be86b50c553b" },
+  { n = 15, title = "L'Opium du peuple", mbid = "d567d5b1-6196-4141-90ed-3689e8e062b0" },
+  { n = 16, title = "Une à une", mbid = "66d69298-ff6c-446f-bea4-086800b9af66" },
+]
+
+[[release]]
+mbid = "360f257d-47fc-43ae-b6d8-2a9d1c2f7ac4"
+title = "À tout moment"
+type = "album"
+date = "2009-10-05"
+tracks = [
+  { n = 1, title = "Minouche", mbid = "611d1126-06b3-4702-9af4-e66d0df064ba" },
+  { n = 2, title = "À tout moment la rue", mbid = "5e294650-0902-4140-befd-557dc4717f6e" },
+  { n = 3, title = "Le Cœur Australie", mbid = "04729842-2565-4045-b8d1-01f5e686c39e" },
+  { n = 4, title = "Je m'obstine", mbid = "b59fd6fc-2178-489e-8204-0ffb2caa1f5f" },
+  { n = 5, title = "Sous ton aile", mbid = "17ed0c7a-2700-4f45-bb50-3ef7163c8d87" },
+  { n = 6, title = "Cet instant-là", mbid = "f53f7e95-cb48-4863-a164-3daf43be8257" },
+  { n = 7, title = "Mort j'appelle", mbid = "57aca983-912a-4496-a7a4-5a7ccbcf594b" },
+  { n = 8, title = "Nous sommes du hasard", mbid = "67aae9ae-22ac-4e36-88f7-78e3fb5086cd" },
+  { n = 9, title = "Clash", mbid = "36d294a9-39fc-4808-ae1c-58b8b91352a8" },
+  { n = 10, title = "Ma blonde", mbid = "831b5808-b727-4d1f-ac8e-fbf3fd831e1a" },
+  { n = 11, title = "Mille voix rauques", mbid = "9f017aaf-6a48-45e1-9fc9-e5cb53933c9c" },
+  { n = 12, title = "Ma nébuleuse mélancolique", mbid = "4ffa29d5-a4fd-423b-a0d9-98051eef9a74" },
+]
+
+[[release]]
+mbid = "cc02b8a0-7626-4886-8630-27acf8fb37f2"
+title = "Place de mon cœur"
+type = "single"
+date = "2012-04-23"
+tracks = [
+  { n = 1, title = "Place de mon cœur", mbid = "464e5829-a27d-41ad-86f3-62c0727475c4" },
+]
+
+[[release]]
+mbid = "7d0e3a7b-9c49-4ad8-8a72-5d873447d077"
+title = "Foule Monstre"
+type = "single"
+date = "2012-09-03"
+spotify = "1HaAqh1nVcQYDyyRcpbSfH"
+tracks = [
+  { n = 1, title = "Place de mon cœur", mbid = "83ce4c47-ef39-4952-8f45-074a3626b40e" },
+  { n = 2, title = "Lust for Power", mbid = "1f27e195-4fb5-45a6-b971-4874fb0ce55d" },
+  { n = 3, title = "Libre", mbid = "bf26ae7e-2c3f-4335-80fe-05b4fd3c0894" },
+  { n = 4, title = "Le Même train", mbid = "6a5917da-b356-4c68-b96b-cd94d5c218ab" },
+]
+
+[[release]]
+mbid = "37062fc7-9480-461f-9d08-8971b3ca59dc"
+title = "Foule monstre"
+type = "album"
+date = "2012-09-03"
+spotify = "3LxdAXeCS66HsS7f9ijldE"
+tracks = [
+  { n = 1, title = "Place de mon cœur", mbid = "464e5829-a27d-41ad-86f3-62c0727475c4" },
+  { n = 2, title = "Le Même Train", mbid = "bb6a87b4-8ff4-4428-a0d0-a72d55bf90a2" },
+  { n = 3, title = "Chaos of Myself", mbid = "3e85ff3d-6470-4298-9511-3bb0d43e67aa" },
+  { n = 4, title = "Foule monstre", mbid = "2bb6f58e-8082-45cf-99b1-17e114a26e2c" },
+  { n = 5, title = "Libre", mbid = "9e25cd5b-e18a-427a-a338-ac87d4113ef4" },
+  { n = 6, title = "Frères ennemis", mbid = "872ecf11-f258-436b-8343-ab333c854555" },
+  { n = 7, title = "Chanson trouée", mbid = "71964d72-a0c7-4e74-9f49-2e741b827222" },
+  { n = 8, title = "Milliardaire / Stuck Inside the Pussy", mbid = "676048f7-e9cd-4c8c-8859-42aae2c7a107" },
+  { n = 9, title = "Lust for Power", mbid = "4d9204ae-4f2a-44d5-8934-7ae6be8c3efd" },
+  { n = 10, title = "Chamade", mbid = "d5984507-db83-494c-b7dc-749525a5a569" },
+  { n = 11, title = "Venus From Passiflore", mbid = "da8da93e-7d8e-46a8-add1-aff56654c226" },
+  { n = 12, title = "Puerta del angel", mbid = "8ba21feb-9536-4e1a-a2b1-53c73e865538" },
+  { n = 13, title = "Death's Dance", mbid = "807cfa42-789d-43ec-ac4f-604f8e5220e8" },
+]
+
+[[release]]
+mbid = "257d96e2-e1a2-48e0-a3bc-aa021cdb1d83"
+title = "Ma part d’ombre"
+type = "ep"
+date = "2017-07-01"
+spotify = "4CTihkASJyxOzxnraYE9Gi"
+tracks = [
+  { n = 1, title = "Ma part d’ombre", mbid = "cf9b3edf-bfc2-4e6a-a164-b7c30da7e70a" },
+  { n = 2, title = "Dispersés", mbid = "d1a5b7a9-b48b-44aa-8a91-9fb1d41cb8b3" },
+  { n = 3, title = "Bigger Than the Biggest", mbid = "fd1e792f-06fa-4ff8-842b-1e66cb41b25e" },
+  { n = 4, title = "Effrontée", mbid = "9337f1da-0bc4-4d0c-86bc-a2aca4c3370e" },
+]
+
+[[release]]
+mbid = "a7771161-fb9a-42b2-9b65-edbe17cb505f"
+title = "Stupor Machine"
+type = "album"
+date = "2019-04-26"
+tracks = [
+  { n = 1, title = "Big Data", mbid = "b3a328b2-8e11-4da5-8611-4041daa271d9" },
+  { n = 2, title = "Cascade", mbid = "a4ee9451-defd-46d0-b2f0-a16f58f0356b" },
+  { n = 3, title = "Manchurian Candidate", mbid = "5849fa5f-3dcf-4e52-aea5-1b628f4bdb74" },
+  { n = 4, title = "Chasse Spleen", mbid = "9fb06ce0-6220-49a3-be50-c609ff7ac143" },
+  { n = 5, title = "Miragine", mbid = "fcb9d215-12dc-4ce5-89d9-d559deeb087a" },
+  { n = 6, title = "N’aie rien à craindre", mbid = "1c2bd8cb-81d5-4976-acfa-a4b3e123080c" },
+  { n = 7, title = "Pécheur pécheur", mbid = "d3556644-b459-4a98-8ef1-3e7972321dbc" },
+  { n = 8, title = "Hôtel borgne", mbid = "0f975eff-9d63-45b7-a05c-c6460e365dba" },
+  { n = 9, title = "Oui", mbid = "486587bb-6dd7-4cdd-a3a2-a00eee4988c9" },
+  { n = 10, title = "Chocho", mbid = "1b050c90-82aa-4ce9-b6a5-48be58471b66" },
+  { n = 11, title = "Gravelines", mbid = "4448a3d1-3ee0-4c54-9503-1c4d2977da90" },
+  { n = 12, title = "Escampette", mbid = "34f32907-92cc-4c10-91e4-022539b7c226" },
+  { n = 13, title = "Terminus", mbid = "327620e1-7f6f-4c70-a48f-dc40acf2c0dd" },
+]
+
+[[release]]
+mbid = "61de707b-a7a7-48f7-853b-bda00b53d16a"
+title = "Interstellar"
+type = "single"
+date = "2025-04-30"
+spotify = "1WLvJLSWJl4Nw0UjjWF7ro"
+tracks = [
+  { n = 1, title = "Interstellar", mbid = "0cd54bfd-445a-42cd-925b-82f5958dee82" },
+]
+
+[[release]]
+mbid = "44abec4b-3c13-4397-a083-83b56e82a517"
+title = "La Peur et le vent"
+type = "album"
+date = "2025-10-03"
+spotify = "0bBllLSTXoUuriRByGVLWV"
+tracks = [
+  { n = 1, title = "Interstellar", mbid = "75438aa8-e8cc-4471-b115-a3f9d92ad36a" },
+  { n = 2, title = "Skin on Skin", mbid = "870dd777-aaaf-4f71-919f-c425c2b0ec19" },
+  { n = 3, title = "Save Me", mbid = "29b63283-ca53-4e5b-b621-69c587d278a6" },
+  { n = 4, title = "Luxe, calme & volupté", mbid = "b412b55b-fba1-4210-8635-b75ea9523fa5" },
+  { n = 5, title = "Ton temps, ma jolie", mbid = "2e4bf873-aa7d-40b0-be75-54395af44c63" },
+  { n = 6, title = "La Peur et le vent", mbid = "fb49c16f-e369-4415-8d38-76617d797a77" },
+  { n = 7, title = "Or", mbid = "a2077570-eea0-410a-a9d5-68dfe1570cb7" },
+  { n = 8, title = "Belle of the Bal", mbid = "fa2597e3-6c06-4399-9c0f-8c6ba35ef2f8" },
+  { n = 9, title = "Baiser sioux", mbid = "a27e795c-71e3-4b82-b5a1-2288510903c3" },
+  { n = 10, title = "Anaïs attend", mbid = "8ca06a2a-7194-4ed5-99f0-fe4f414d847b" },
+  { n = 11, title = "Joue la vie", mbid = "17272f9b-48de-46b9-a74b-0181e8e80efc" },
+  { n = 12, title = "Plaie divine", mbid = "175ba3a4-43f8-4088-8bad-719be54d7794" },
+  { n = 13, title = "You Waste Me", mbid = "cfefdc8a-f870-4f27-89aa-ea008e256202" },
+  { n = 14, title = "Abracaputana", mbid = "6583d88c-c6f1-4b10-9786-2263718b2b26" },
+]

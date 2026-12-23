@@ -1,0 +1,57 @@
+format = 1
+
+[[release]]
+mbid = "2796d268-6939-3fed-b20a-324a6503e3f2"
+title = "G-Stoned"
+type = "ep"
+date = "1993-09-02"
+spotify = "4AKnOEd9fx1pj36xAq5eUN"
+tracks = [
+  { n = 1, title = "Definition", mbid = "9592a6e5-4a4a-42c9-a276-dbfb91d8cc9e" },
+  { n = 2, title = "Deep Shit, Parts 1 & 2", mbid = "2f5eb4c8-b931-4e9e-81fe-977c47792d14" },
+  { n = 3, title = "High Noon", mbid = "c4020cbc-a11e-4f90-ac2f-6f74a2d913e3" },
+  { n = 4, title = "Original Bedroom Rockers", mbid = "60d026dd-919f-4909-aea4-1bbc176ab185" },
+]
+
+[[release]]
+mbid = "84d0b039-9bb3-44fb-91ee-60ccaf4c5c04"
+title = "Shakatakadoodub"
+type = "ep"
+date = "2008-07-04"
+tracks = [
+  { n = 1, title = "Black Baby", mbid = "98a3ef1a-e565-476e-ad7d-4ff609c2208a" },
+  { n = 2, title = "Sleazy Rider", mbid = "2583c87c-4a5d-40d0-8a22-5d211f4dc5dc" },
+  { n = 3, title = "Shakatakadoodub", mbid = "0664a0db-1b66-46a5-b97c-ef6514c12255" },
+]
+
+[[release]]
+mbid = "5a30fcbc-b959-4ba6-a4fb-6280e63cf8c3"
+title = "Johnson"
+type = "single"
+date = "2020-08-28"
+tracks = [
+  { n = 1, title = "Johnson", mbid = "0e9249bd-3936-4152-9adc-8a9e5dcd41b6" },
+]
+
+[[release]]
+mbid = "03558b9c-42a2-4474-aba1-c0633122583f"
+title = "1995"
+type = "album"
+date = "2020-11-13"
+spotify = "4Quvgrx92Y7qwsnLj2ht7l"
+tracks = [
+  { n = 1, title = "Johnson", mbid = "0e9249bd-3936-4152-9adc-8a9e5dcd41b6" },
+  { n = 2, title = "Love Hope Change", mbid = "9130a000-3784-4c20-8b25-39ee529d7fef" },
+  { n = 3, title = "Swallowed the Moon", mbid = "e6017099-bdfe-45ab-ad77-91a829b596fe" },
+  { n = 4, title = "Spring", mbid = "bce8d628-86b2-4624-93e5-66c025bddece" },
+  { n = 5, title = "Dope", mbid = "0a593887-75be-465d-9f8d-4da93be56ea5" },
+  { n = 6, title = "King Size", mbid = "54ab4fd1-6898-445a-8dea-c83739e40edb" },
+  { n = 7, title = "Holmes", mbid = "9456a3fb-99fe-4e34-bfe3-25d7f9efe8d1" },
+  { n = 8, title = "Don Gil Dub", mbid = "a3a7cbe6-82fe-43ff-84df-af6c4ef185f5" },
+  { n = 9, title = "Morning", mbid = "15b6d397-ba74-4f88-b4fe-6a93d27116ab" },
+  { n = 10, title = "White Widow", mbid = "d8951403-0a89-4f01-92b2-d21ddb715a2c" },
+  { n = 11, title = "In Bed With K&D", mbid = "64a649ad-2690-470f-ab29-49e4463294d3" },
+  { n = 12, title = "Ambiente", mbid = "5b4f6888-4334-462e-9016-434dda9e9933" },
+  { n = 13, title = "One Break", mbid = "13c3511b-e310-470a-a3d0-f183fad055fd" },
+  { n = 14, title = "Lovetalk", mbid = "c3d73bac-7847-4ae6-93a4-95adc9b2f522" },
+]

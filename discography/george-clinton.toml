@@ -1,0 +1,439 @@
+format = 1
+artists = [
+  "84683370-5eae-418b-acd8-883ac028a8a0",  # George Clinton
+  "5d315a04-2b30-4916-9864-929d44c5ff4c",  # George Clinton and the P-Funk All Stars
+  "d2829b5b-c96b-4216-8ed1-43c5b240f49f",  # George Clinton and Family
+  "e6695a46-dc3e-4474-b529-ebf566b997fb",  # George Clinton’s Funkestra
+]
+
+[[release]]
+mbid = "43cbe527-9db1-3122-8e70-e154f48405c4"
+title = "Atomic Dog"
+type = "single"
+date = "1982"
+tracks = [
+  { n = 1, title = "Atomic Dog (album version)", mbid = "b5027624-f972-4d5c-9189-8b5737a6f0dd" },
+  { n = 2, title = "Atomic Dog (single version)", mbid = "37e8d265-060f-4571-ba58-b21aee61bde1" },
+]
+
+[[release]]
+mbid = "1a4e8d0e-35e0-4a17-84ce-9fdcdc9958cc"
+title = "Loopzilla"
+type = "single"
+date = "1982"
+tracks = [
+  { n = 1, title = "Loopzilla (broadcast version)", mbid = "c46964ae-1db6-40ad-aa34-72ca0ea13341" },
+  { n = 2, title = "Loopzilla", mbid = "886a03bc-b8bd-46dc-9116-bbe760f1f7fd" },
+]
+
+[[release]]
+mbid = "69c24df5-fd91-3765-9ad5-f8172f48a91c"
+title = "Computer Games"
+type = "album"
+date = "1982-11-05"
+spotify = "36FlhEnhgkDwk371cG8nav"
+tracks = [
+  { n = 1, title = "Get Dressed", mbid = "22e8bcc5-7857-4460-ba83-070eff77d9e5" },
+  { n = 2, title = "Man's Best Friend / Loopzilla", mbid = "84e2405c-29d4-4bd7-9eed-a64804a86473" },
+  { n = 3, title = "Pot Sharing Tots", mbid = "29650873-409d-4bf1-8ae8-7ca875c2f326" },
+  { n = 4, title = "Computer Games", mbid = "c42aba67-02d3-49ab-918d-b89c4b0e0782" },
+  { n = 5, title = "Atomic Dog", mbid = "b5027624-f972-4d5c-9189-8b5737a6f0dd" },
+  { n = 6, title = "Free Alterations", mbid = "90060b86-8119-413c-846f-a793cb052a2f" },
+  { n = 7, title = "One Fun at a Time", mbid = "61d30048-3f19-460b-a6e5-cc476417abd2" },
+]
+
+[[release]]
+mbid = "272564f0-de15-46eb-a81a-e11dfae0d14f"
+title = "Dog Talk / Man's Best Friend"
+type = "single"
+date = "1983"
+tracks = [
+  { n = 1, title = "Dog Talk", mbid = "b45b4ac8-18ac-4970-a7c6-03e1864af84c" },
+  { n = 2, title = "Man's Best Friend (instrumental)", mbid = "f87d059d-225f-4519-8653-6f88082f460c" },
+]
+
+[[release]]
+mbid = "42c1b2e7-b15e-3aaa-bab7-5c5c2a0e9305"
+title = "You Shouldn't-nuf Bit Fish"
+type = "album"
+date = "1983"
+tracks = [
+  { n = 1, title = "Nubian Nut", mbid = "2bd12938-50e0-46ef-8f0a-57bdcf137cf5" },
+  { n = 2, title = "Quickie", mbid = "531e5455-779e-4ba9-96a3-51cb5eae1fb5" },
+  { n = 3, title = "Last Dance", mbid = "44b834ee-bf74-49e1-bcb2-cfd1fbfb9ac6" },
+  { n = 4, title = "Silly Millameter", mbid = "8cd8f9c3-d3da-498d-979f-750f0e41b531" },
+  { n = 5, title = "Stingy", mbid = "eb4ca934-9fb4-4ba3-82e1-47c3adadec38" },
+  { n = 6, title = "You Shouldn't-nuf Bit Fish", mbid = "33998590-82f8-4aa5-9abc-68d059df5d71" },
+]
+
+[[release]]
+mbid = "b106f816-8264-3341-98bf-c206028095ca"
+title = "Some of My Best Jokes Are Friends"
+type = "album"
+date = "1985"
+tracks = [
+  { n = 1, title = "Double Oh-Oh", mbid = "3b4f0bcb-89cc-4d1f-87a9-00ddc2253ffa" },
+  { n = 2, title = "Bullet Proof", mbid = "d9668075-8cef-4254-b7b2-50acdc5bd7a9" },
+  { n = 3, title = "Pleasures of Exhaustion (Do It Till I Drop)", mbid = "151e21a8-1015-47ca-be8c-d31aae4c3ad2" },
+  { n = 4, title = "Bodyguard", mbid = "69f03a75-b0f2-4323-9023-03a36c5a39e2" },
+  { n = 5, title = "Bangladesh", mbid = "ff6031a7-cd65-4605-9e05-f3183021edaf" },
+  { n = 6, title = "Thrashin'", mbid = "9a232b53-f2c2-459c-95f3-cde78db90ef5" },
+  { n = 7, title = "Some of My Best Jokes Are Friends", mbid = "76c7f202-0276-4c11-9a44-93ad7eee72b4" },
+]
+
+[[release]]
+mbid = "c0c84ed4-21f5-3abc-a797-b96d0128c9f4"
+title = "R&B Skeletons in the Closet"
+type = "album"
+date = "1986"
+tracks = [
+  { n = 1, title = "Hey Good Lookin'", mbid = "eb9dc904-b592-4022-8c60-5d3b978ffc33" },
+  { n = 2, title = "Do Fries Go With That Shake!?", mbid = "44143093-271e-4e4f-b213-af4eaf454c1f" },
+  { n = 3, title = "Mix-Master Suite: a. Startin' From Scratch, B. Counter-Irritant, C.Nothin' Left to Burn", mbid = "186f873c-9c1e-4a05-ad35-e9000be53dcd" },
+  { n = 4, title = "Electric Pygmies", mbid = "0e5dcfff-4c18-4a0e-a632-0eb6eb858e7f" },
+  { n = 5, title = "Intense", mbid = "9e32aca8-dcd5-4505-a756-431a3ade66a0" },
+  { n = 6, title = "Cool Joe", mbid = "ca482dc8-00bb-4356-b8eb-7206c8485dee" },
+  { n = 7, title = "R&B Skeletons (In the Closet)", mbid = "b929a639-328f-4c41-a7fb-5382048980db" },
+]
+
+[[release]]
+mbid = "1578d500-a85a-390c-98cc-75d871de760d"
+title = "The Cinderella Theory"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Airbound", mbid = "ff5551fe-6ca8-4fff-9a61-41153cfef630" },
+  { n = 2, title = "Tweakin'", mbid = "9d1339e9-b923-4980-9f1d-e905d98e985c" },
+  { n = 3, title = "The Cinderella Theory", mbid = "f2cd171c-a67b-4b93-9f09-26f546ba6580" },
+  { n = 4, title = "Why Should I Dog U Out?", mbid = "166cc9e0-7246-48cf-a80e-ad26e5685634" },
+  { n = 5, title = "Serious Slammin'", mbid = "cdbab28b-ff62-4765-a350-19df8cabd9c8" },
+  { n = 6, title = "There I Go Again", mbid = "b5986fa9-870e-4348-bc15-7c112fd9cf14" },
+  { n = 7, title = "(She Got It) Goin' On", mbid = "16244f8e-5999-4306-8414-bd492d6e68b8" },
+  { n = 8, title = "The Banana Boat Song", mbid = "fb1636dd-c970-4817-95c3-a8a7b306e318" },
+  { n = 9, title = "French Kiss", mbid = "4a009b18-7703-452e-b0af-7a5648cebe83" },
+  { n = 10, title = "Rita Bewitched", mbid = "56b39966-269a-49a1-8527-7ceae10aefa4" },
+  { n = 11, title = "Kredit Kard", mbid = "43331094-1438-46e5-80ac-2f64b7ede68f" },
+  { n = 12, title = "Airbound (reprise)", mbid = "2a9f6be2-5248-47dd-94ba-fb4746829f12" },
+]
+
+[[release]]
+mbid = "84ef10a4-dd19-4c41-bba2-7e6981ac0e68"
+title = "Tweakin’"
+type = "single"
+date = "1989"
+tracks = [
+  { n = 1, title = "Tweakin’ (A mix)", mbid = "ca78d711-2671-45dd-b382-d77ccfdcf85f" },
+  { n = 2, title = "Tweakin’ (dub mix)", mbid = "f9830490-99ca-420a-b9e3-730430d345a3" },
+  { n = 3, title = "Hysterical", mbid = "a1da26b6-af7b-41bd-b82c-27d35e1fb761" },
+  { n = 4, title = "Tweakin’ (C Mixappella)", mbid = "a3a9f015-be72-4112-8b70-292c6a77e95b" },
+  { n = 5, title = "Tweakin’ (radio remix)", mbid = "45a92fa3-17c9-42b8-837e-264cd28e13cd" },
+]
+
+[[release]]
+mbid = "d4ddd62f-9a5f-4461-a504-bbaba54af1f8"
+title = "Why Should I Dog U Out ?"
+type = "single"
+date = "1989"
+tracks = [
+  { n = 1, title = "Why Should I Dog U Out? ('Statamainbody West Coast mix?)", mbid = "6b8a54fa-c11d-47c6-8f13-aa42b8aba9bd" },
+  { n = 2, title = "Why Should I Dog U Out? ('Datamainbody East Coast mix?)", mbid = "28e8d361-e1e4-4316-97a9-8c921c27b763" },
+  { n = 3, title = "Why Should I Dog U Out? (Cars That Go Boom South East mix)", mbid = "9799ae34-6729-4448-b4a0-3cfae167f4cd" },
+  { n = 4, title = "Why Should I Dog U Out? (Not to Be Confused with the North West Chill!!! mix)", mbid = "8a4cfff1-0c84-4b46-ad6b-cb8a5c45471f" },
+]
+
+[[release]]
+mbid = "83c56324-4a06-4af0-9dc6-f34125b0c581"
+title = "Bubble Gum Gangster"
+type = "single"
+date = "1993"
+tracks = [
+  { n = 1, title = "Bubble Gum Gangster (Double Bubble mix (radio) vocal)", mbid = "46503ec8-d0cb-4e98-98c7-feee832ffda8" },
+  { n = 2, title = "Bubble Gum Gangster (Boomin' Bazooka (club) vocal mix)", mbid = "537388ba-2606-404a-919a-388006e761fd" },
+  { n = 3, title = "Bubble Gum Gangster (Poppin' P' mix (instrumental))", mbid = "21543fee-02fe-4416-acbc-88ec6b72131d" },
+  { n = 4, title = "Bubble Gum Gangster (original mix)", mbid = "b033215f-157b-4c08-a7e5-63c91e184e40" },
+  { n = 5, title = "Bubble Gum Gangster (Chiclets Pieces)", mbid = "0e78e054-16b4-4f9e-a887-959ff4a169e3" },
+]
+
+[[release]]
+mbid = "21edd998-6f0b-34a5-af49-e7c96f9af6e1"
+title = "Hey Man... Smell My Finger"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "Martial Law", mbid = "7036d822-098e-48b1-b4f9-c9237ff805ea" },
+  { n = 2, title = "Paint the White House Black", mbid = "d009efce-c165-4721-9a87-ff42a5682e73" },
+  { n = 3, title = "Way Up", mbid = "69e554ed-8641-41aa-a03f-4586caafb04f" },
+  { n = 4, title = "Dis Beat Disrupts", mbid = "024b6394-652e-458f-976f-accf5f210fa7" },
+  { n = 5, title = "Get Satisfied", mbid = "b4dadb61-09a7-40bc-959a-1925bdf09b9c" },
+  { n = 6, title = "Hollywood", mbid = "5aae7507-385b-4420-b285-2203d0d94bd4" },
+  { n = 7, title = "Rhythm and Rhyme", mbid = "31a7e8b2-6da8-4c3e-86aa-4c6d467c33ee" },
+  { n = 8, title = "The Big Pump", mbid = "3c1754c8-1593-42ea-bb3d-6d9b39b56f5a" },
+  { n = 9, title = "If True Love", mbid = "254ce881-bf93-4766-a62f-e5ee02a4e908" },
+  { n = 10, title = "High in My Hello", mbid = "d18fabcb-5503-4880-82d1-dac17f13659a" },
+  { n = 11, title = "Maximumisness", mbid = "5a3a3d1f-39ff-42f5-a3fc-61d7f25ce737" },
+  { n = 12, title = "Kickback", mbid = "261b33b8-8319-45ce-aae3-f454e89671db" },
+  { n = 13, title = "The Flag Was Still There", mbid = "00e2a6d7-0f5e-4ecc-8c72-de7cc2e27a2f" },
+  { n = 14, title = "Martial Law (Hey Man... Smell My Finger)", mbid = "1d0652b5-2ea4-474e-9bb0-b74a174a73b3" },
+]
+
+[[release]]
+mbid = "828248eb-2644-4e0c-908a-416282c860e4"
+title = "Paint the White House Black"
+type = "ep"
+date = "1993"
+tracks = [
+  { n = 1, title = "Paint the White House Black (Uncensored single version)", mbid = "0621a294-733e-455a-a856-b87f9cab9252" },
+  { n = 2, title = "Paint the White House Black (album version)", mbid = "d009efce-c165-4721-9a87-ff42a5682e73" },
+  { n = 3, title = "Picture This (Street mix)", mbid = "73298230-f3dd-4c40-952b-5afc43e74574" },
+  { n = 4, title = "Booty", mbid = "77d0f3f7-fb75-4a92-9a5b-2828872ba5ff" },
+  { n = 5, title = "Paint the White House Black (instrumental)", mbid = "429a34ba-70ae-4230-8182-e66577f376d8" },
+]
+
+[[release]]
+mbid = "8038c880-2b87-3a54-9a2c-ff7e6f171e8d"
+title = "Walk the Dinosaur"
+type = "single"
+date = "1993"
+tracks = [
+  { n = 1, title = "Walk the Dinosaur (single version)", mbid = "5c4523de-6e23-4e1d-b9ab-a06ed342772f" },
+  { n = 2, title = "Walk the Dinosaur (club remix edit)", mbid = "9af33237-ecc0-44f6-95e7-66e54f2101b5" },
+  { n = 3, title = "Walk the Dinosaur (Funky Goomba remix)", mbid = "db6b7880-14f0-4f4d-8a28-4399d56353ae" },
+  { n = 4, title = "Walk the Dinosaur (Goomba club mix)", mbid = "df2c42a1-01f3-4670-a530-b9819eb860de" },
+]
+
+[[release]]
+mbid = "f581d89e-6815-3196-a989-b59cb689c008"
+title = "Dope Dogs"
+type = "album"
+date = "1994"
+tracks = [
+  { n = 1, title = "Dog Star (Fly on)", mbid = "0c98aef4-80e4-44c1-b92b-a14464e5e2f0" },
+  { n = 2, title = "U.S. Custom Coast Guard Dog", mbid = "c1aebc98-ed09-43d9-b6b8-75ba2b59c801" },
+  { n = 3, title = "Some Next Shit", mbid = "2b68994b-c114-4c9f-a6f7-ab42269ebc32" },
+  { n = 4, title = "Follow the Leader", mbid = "8a2706ba-f984-4d90-b979-6c7f7af47af8" },
+  { n = 5, title = "Just Sat Ding (Databoy)", mbid = "869dc01c-404f-4fd0-94ed-85c57e18dee5" },
+  { n = 6, title = "Help Scottie, Help (I'm Tweaking and I Can't Beam Up)", mbid = "e08900fb-fe25-43b6-afb3-96a4f2e6a594" },
+  { n = 7, title = "Pack of Wild Dogs", mbid = "50940bbd-aa53-4e2f-b707-ae88427f9527" },
+  { n = 8, title = "Fifi", mbid = "256aaa31-ca3a-41a7-9e82-aafeb4dfd405" },
+  { n = 9, title = "All Sons of Bitches", mbid = "72c52546-e692-4ecf-88f9-f8d5f458220e" },
+  { n = 10, title = "Dopey Dope Dog", mbid = "91c4f75d-b770-4675-9dbc-7e00b7cfbd13" },
+  { n = 11, title = "Sick 'em", mbid = "fddafce6-6706-4f29-a902-285cd06db65c" },
+  { n = 12, title = "Kibbles and Bits", mbid = "1f8043e0-1ada-4fde-b92c-e9c8327777dc" },
+  { n = 13, title = "I Ain't the Lady (He Ain't the Tramp)", mbid = "8a6ba872-3421-45be-bbd7-3fb93fab7d6d" },
+  { n = 14, title = "Tales That Wag the Dog", mbid = "d9b12a9d-2325-47b9-8b55-22c7d6536c2d" },
+]
+
+[[release]]
+mbid = "2fd34aa4-4f01-3fdb-9d4f-95655f095bda"
+title = "Music From the Motion Picture PCU"
+type = "album"
+date = "1994"
+tracks = [
+  { n = 1, title = "Erotic City (single version)", mbid = "559fd68f-4970-429f-aa16-fd7e5aaa4cec" },
+  { n = 2, title = "Stomp", mbid = "187bd2c9-cc08-4e82-9186-aa10a4aff333" },
+  { n = 3, title = "Tear the Roof Off the Sucker '94 (Give Up the Funk)", mbid = "e2d40d13-82fb-4fe2-a197-ed237c96681c" },
+  { n = 4, title = "Erotic City (extended Sweat mix)", mbid = "66a3324a-8780-4df7-95e6-7dc4e4b90e1e" },
+  { n = 5, title = "Stomp (Sir Nose Goes Off)", mbid = "b043f738-e6f1-4f6a-8746-3e3f6df789f4" },
+  { n = 6, title = "Tear the Roof Off the Sucker (You Know the Words version)", mbid = "c31f5c9f-dee7-4ed1-8033-9228bff54740" },
+  { n = 7, title = "Erotic City (Super Groovestrumental)", mbid = "cea52d27-3462-4fe3-8e0b-bfff3a03e1f4" },
+]
+
+[[release]]
+mbid = "04f9db43-f1de-4cc9-9c44-a42a7f8705e7"
+title = "Pump It Up / Stomp"
+type = "single"
+date = "1994"
+tracks = [
+  { n = 1, title = "Pump It Up", mbid = "45ec7fd4-76a3-45e7-a47d-cfe4c51d792a" },
+  { n = 2, title = "Stomp", mbid = "187bd2c9-cc08-4e82-9186-aa10a4aff333" },
+]
+
+[[release]]
+mbid = "f2926565-5b1b-4df2-b0e4-ba9f1d0b50fe"
+title = "If Anybody Gets Funked Up (It's Gonna Be You)"
+type = "single"
+date = "1996"
+tracks = [
+  { n = 1, title = "If Anybody Gets Funked Up (It's Gonna Be You) (Colin Wolfe Mix)", mbid = "7fadcfb8-fa9a-40e0-a220-ff3c75e87b20" },
+  { n = 2, title = "If Anybody Gets Funked Up (It's Gonna Be You) (Album Version)", mbid = "3747c6ce-5297-459a-b1ec-b2c99cd0569c" },
+  { n = 3, title = "If Anybody Gets Funked Up (It's Gonna Be You) (Colin Wolfe Mix) (Radio Edit)", mbid = "e08e21e6-f048-4f95-9a4f-be7ece989bb6" },
+  { n = 4, title = "If Anybody Gets Funked Up (It's Gonna Be You) (Album Version Radio Edit With Rap)", mbid = "72263a74-906c-46e8-a4f7-6688183a8881" },
+  { n = 5, title = "If Anybody Gets Funked Up (It's Gonna Be You) (Colin Wolfe Mix Instrumental)", mbid = "76695e1c-5df2-4fa8-91e6-8c1fe7ad726a" },
+  { n = 6, title = "If Anybody Gets Funked Up (It's Gonna Be You) (Album Version Instrumental)", mbid = "11dc2612-d43c-4892-8e1b-0463d030c825" },
+]
+
+[[release]]
+mbid = "b9d0f0a7-58e7-32fb-ac88-5902a8b7dfea"
+title = "T.A.P.O.A.F.O.M."
+type = "album"
+date = "1996"
+tracks = [
+  { n = 1, title = "If anybody gets funked up", mbid = "29681f71-3b7c-4fe2-bf8a-65d6b884bda7" },
+  { n = 2, title = "Summer swim", mbid = "b73eae83-c687-49fd-8d9e-ffa5b0221157" },
+  { n = 3, title = "Funky kind", mbid = "57c1989f-a003-4228-8847-d3765b38baeb" },
+  { n = 4, title = "Mathematics", mbid = "2a8b9b67-1e6f-49e2-a71f-2a5f9629432b" },
+  { n = 5, title = "Hard as steel", mbid = "31c2fecd-8483-4e0e-8bcc-18ec2e685f53" },
+  { n = 6, title = "New spaceship", mbid = "e56a1caf-57d7-4196-b992-beebcba23280" },
+  { n = 7, title = "Underground angel", mbid = "581047df-b09b-4337-a99d-761cfb97bd0c" },
+  { n = 8, title = "Let's get funky", mbid = "549ad8f8-1add-49ce-87ec-2808d14cc83b" },
+  { n = 9, title = "Flatman and Robin", mbid = "2875e960-d1f4-46f5-86ee-3c1ced5c6b8d" },
+  { n = 10, title = "Sloppy seconds", mbid = "f0aa7948-a2ef-4d0f-a230-0fc15bd9b66e" },
+  { n = 11, title = "Rock the party", mbid = "94eb573d-3e1e-4604-a535-087f3c4cf45a" },
+  { n = 12, title = "Get your funk on", mbid = "ef0c8e87-5be3-4fc9-bc2c-d19962d4b37f" },
+  { n = 13, title = "T.A.P.O.A.F.O.M", mbid = "5ac4c78d-fbca-4093-9a17-35eebd352b7d" },
+]
+
+[[release]]
+mbid = "7c69d4a6-33db-3f51-af25-2e272b8b225e"
+title = "George Clinton & His Gangsters of Love"
+type = "album"
+date = "2008-09-16"
+tracks = [
+  { n = 1, title = "Ain't That Peculiar", mbid = "ee14d62b-e5a4-49f1-a3ae-3b2476516221" },
+  { n = 2, title = "Never Gonna Give You Up", mbid = "d7900d1f-2aeb-47b8-a3d8-2db0b3808c27" },
+  { n = 3, title = "Mathematics of Love", mbid = "1c7f3041-1d18-4f29-8abc-4a5d7c5bfb47" },
+  { n = 4, title = "Let the Good Times Roll", mbid = "54356de3-415f-4871-8324-eab0c91a04c3" },
+  { n = 5, title = "Pledging My Love", mbid = "ead9e5e0-fc6b-423e-b5c7-e71fc9e7b959" },
+  { n = 6, title = "Gypsy Woman", mbid = "57f81b90-5ec8-4d79-a923-aebffd043adf" },
+  { n = 7, title = "It's All in the Game", mbid = "723ee2ce-68b2-4c14-84bc-823a3613102f" },
+  { n = 8, title = "Heart Trouble", mbid = "409d3ff5-c493-4bd2-9e0c-6e4ede588218" },
+  { n = 9, title = "Our Day Will Come", mbid = "806570e5-9f55-4a2c-94a5-e2fbc363d8fb" },
+  { n = 10, title = "Sway", mbid = "99c22c76-b3f4-44a5-b359-a8b4c4d6fe49" },
+  { n = 11, title = "A Thousand Miles Away", mbid = "29a624f5-3116-4424-8b8e-0da99576b005" },
+  { n = 12, title = "Heaven", mbid = "e191d964-061f-4104-bd52-3273d9fb9030" },
+  { n = 13, title = "As In", mbid = "9c163b69-85b0-4507-9e0f-118eacafb834" },
+  { n = 14, title = "Stillness in Motion", mbid = "ae204408-a655-470e-98db-797a0434e286" },
+  { n = 15, title = "Fever", mbid = "7312a8af-8717-4ee7-b10d-7a0c8bc1d6b0" },
+]
+
+[[release]]
+mbid = "df701b05-474a-4d93-a619-2234087c2245"
+title = "Keep in Touch"
+type = "single"
+date = "2012-11-27"
+tracks = [
+  { n = 1, title = "Keep in Touch", mbid = "f2991f4d-757b-4694-a991-b1770fb0fdfb" },
+]
+
+[[release]]
+mbid = "d9cfa26d-ebd9-4bc3-b485-97021c04b0bd"
+title = "The Lavishments of Light Looking"
+type = "single"
+date = "2015-09-28"
+tracks = [
+  { n = 1, title = "The Lavishments of Light Looking", mbid = "fb730e3d-f911-4bb6-944f-c63ce7e06115" },
+]
+
+[[release]]
+mbid = "2f652423-3190-40a2-8525-de8f8be77e75"
+title = "Do the Damn Thang"
+type = "single"
+date = "2016-01-08"
+tracks = [
+  { n = 1, title = "Do the Damn Thang", mbid = "92a93be2-6f55-40f0-af9f-9ed8af7140c2" },
+]
+
+[[release]]
+mbid = "495f4a76-6156-463d-b252-ed1a6e73f8f1"
+title = "Do the Damn Thing"
+type = "single"
+date = "2019-03-15"
+tracks = [
+  { n = 1, title = "Do the Damn Thing", mbid = "82ed3f09-7409-4b50-8c74-3284c60c2cd0" },
+]
+
+[[release]]
+mbid = "88cb91f1-790a-4b07-b101-994d4212f0e4"
+title = "Straight From #1 Bimini Road"
+type = "album"
+date = "2020-02-05"
+spotify = "1g1EhRkcx9qa98ey32Kgrc"
+tracks = [
+  { n = 1, title = "Straight From #1 Bimini Road (Dancin' Down)", mbid = "872a92bd-7348-40de-8b58-2fb7310586f4" },
+  { n = 2, title = "If the Funk Dont Fit (Tentacle Groove version)", mbid = "b208e562-029b-4322-a3a9-42b02a04361f" },
+  { n = 3, title = "Unfunky Ufo", mbid = "4577b6d2-9bf8-47f7-9035-2b64cbd2d5f3" },
+  { n = 4, title = "My Profession Is Funk (I'm a Funkadelic)", mbid = "21d13c63-a335-41eb-a021-106f27e38025" },
+  { n = 5, title = "Let's Get Funky (George Clinton Spoken rap version)", mbid = "fefb34fc-64c8-4a29-8d83-f5e0dadd0aa3" },
+  { n = 6, title = "Come on With Yer Come On", mbid = "410aa98b-7f3b-4563-b1f4-a84dcb8319a9" },
+  { n = 7, title = "Long Live the Funk", mbid = "432c6f09-fffb-46c9-8c53-5881672051a0" },
+  { n = 8, title = "The Funkshipz Captain", mbid = "86a676d4-f09a-4d67-bd96-f1efaf108720" },
+  { n = 9, title = "Keep Your Head Up and Hold Your Head High", mbid = "adeb68a8-d7a6-48be-8653-8efca0a9190b" },
+  { n = 10, title = "Grooves From the Deep", mbid = "ce2c74b2-ccdd-4525-9439-d181ea25a8d1" },
+  { n = 11, title = "Blackbyrdelic", mbid = "bf7e2961-5900-49e6-8523-dc9b5994e8fb" },
+]
+
+[[release]]
+mbid = "7eb877fc-52ea-47b2-b997-f0cce2933427"
+title = "If the Funk Don't Fit (Tentacle Groove version)"
+type = "single"
+date = "2020-02-21"
+spotify = "5QO7pm0KsS5tQzCDl5oAj2"
+tracks = [
+  { n = 1, title = "If the Funk Don't Fit (Tentacle Groove version) [single edit]", mbid = "bd64592a-a4be-4cf0-a47d-ea2dc5f72fc6" },
+  { n = 2, title = "The Funkshipz Captain (single edit)", mbid = "0b318f98-4426-4d40-95b1-de7d444a5343" },
+]
+
+[[release]]
+mbid = "448fdfc2-c93f-43a1-812a-0d25f5ed17e4"
+title = "Straight From #1 Bimini Road (Dancin' Down)"
+type = "single"
+date = "2020-02-21"
+spotify = "073SVU3s9xYWVD7X6c6eyq"
+tracks = [
+  { n = 1, title = "Straight From #1 Bimini Road (Dancin' Down) [single edit]", mbid = "dde0de6c-64bb-4893-a7c3-9219318c77df" },
+  { n = 2, title = "Let's Get Funky (George Clinton Spoken rap version) [single edit]", mbid = "c772d371-383a-4226-9f61-e6ad16186c6c" },
+]
+
+[[release]]
+mbid = "85086ff2-7d12-4321-8e87-124e9da0e1f5"
+title = "Get Lit"
+type = "single"
+date = "2024-04-29"
+spotify = "5RanHiETaj1Cd50lUxCbde"
+tracks = [
+  { n = 1, title = "Get Lit", mbid = "b08a6f52-09d8-4c5b-ba94-3e66c424fd46" },
+]
+
+[[release]]
+mbid = "625478f4-bce5-4ae5-af9c-2dc849121ed5"
+title = "God Reason"
+type = "single"
+date = "2025-02-21"
+spotify = "06qApSp2aOEA2FZ1G5scwM"
+tracks = [
+  { n = 1, title = "God Reason", mbid = "00adf190-32f2-4588-b253-8db937a2c502" },
+]
+
+[[release]]
+mbid = "9a8d2ca2-e602-46fa-a935-5bdf4cbc8c62"
+title = "Space Cow Initiation Ritual"
+type = "single"
+date = "2025-08-13"
+spotify = "5WFLLxMS4Hv8HLIuf1dDHY"
+tracks = [
+  { n = 1, title = "Space Cow Initiation Ritual", mbid = "a014ca18-c0c8-41db-ae0c-a47371a1108d" },
+  { n = 2, title = "Trap Door", mbid = "dedec16b-9149-4800-8529-98e779e2522d" },
+  { n = 3, title = "All the Way Down", mbid = "aa01c117-7bd9-49b7-a261-bde53f294b8a" },
+  { n = 4, title = "Midnight at McGuffy’s", mbid = "e80e3dc1-56eb-4df6-813c-db3b4995f5e2" },
+]
+
+[[release]]
+mbid = "3afddea6-3b5f-4e57-8e15-f00a460cbfd7"
+title = "Generation P"
+type = "album"
+date = "2026-08-28"
+spotify = "2lZcYTtPI8XME6Tgbz9Feu"
+tracks = [
+  { n = 1, title = "Holly Wants to Go (Intro)", mbid = "5ffd3db0-2207-443e-a08b-763676c6341e" },
+  { n = 2, title = "Knee Deep", mbid = "507f6a70-356b-498b-94c2-3a2abc561a22" },
+  { n = 3, title = "P of the Week", mbid = "1075ebe5-51fe-4334-8ced-56741c46e93c" },
+  { n = 4, title = "Atomic P", mbid = "8bd2b33f-2655-4c18-85f2-fbbbab612b44" },
+  { n = 5, title = "One Nation", mbid = "6a817669-1f5c-4913-827a-3572d131dddc" },
+  { n = 6, title = "Oh I", mbid = "553f79d8-4546-4eed-aae5-aedd9b55b047" },
+  { n = 7, title = "Allegiance", mbid = "0f1d87be-88e5-4285-9ff4-fba5580263d8" },
+  { n = 8, title = "Adolescent", mbid = "fc5347a4-90f3-4c2e-9589-a2831cca3117" },
+  { n = 9, title = "Chasers", mbid = "cfc010e4-d2ac-489a-8509-0c014d1e8ad2" },
+  { n = 10, title = "What it P like?", mbid = "24a625d4-4433-4a1f-a968-5a0cd4fe9087" },
+  { n = 11, title = "Holly Wants to Leave (Outro)", mbid = "4732eedf-59e7-42cf-8ed3-b405ab8373d2" },
+  { n = 12, title = "One Nation P Mix", mbid = "b781296c-ba4b-4e3b-91ec-b1cc5fe79e19" },
+]

@@ -1,0 +1,459 @@
+format = 1
+
+[[release]]
+mbid = "a045be5a-5bc2-35f1-9860-6dc999ae64b9"
+title = "Whatever"
+type = "album"
+date = "1993-05-11"
+spotify = "6c1xyQiasQXWYtKy70Vm8q"
+tracks = [
+  { n = 1, title = "I Should've Known", mbid = "7f5256c8-b0b3-4551-9ca4-a51db07b6356" },
+  { n = 2, title = "Fifty Years After the Fair", mbid = "c9f24169-34ec-4c63-b620-1f3af1f29b5e" },
+  { n = 3, title = "4th of July", mbid = "670a7770-2e96-4b27-8d74-9fa8f72d55c0" },
+  { n = 4, title = "Could've Been Anyone", mbid = "8112a719-084c-4f7e-9414-d29891c0a740" },
+  { n = 5, title = "Put Me on Top", mbid = "9cec3521-36cf-4ee3-af7e-f437c72bd2e0" },
+  { n = 6, title = "Stupid Thing", mbid = "eab41461-7b02-44d8-af6c-cd0204a0ca86" },
+  { n = 7, title = "Say Anything", mbid = "b08924a5-309e-4ef3-921f-075b1f6af35f" },
+  { n = 8, title = "Jacob Marley's Chain", mbid = "429f68fb-8a51-493a-845b-e91d0cf5a282" },
+  { n = 9, title = "Mr. Harris", mbid = "bfe7e7c2-63c2-450a-97d9-378f8392b2d4" },
+  { n = 10, title = "I Could Hurt You Now", mbid = "2f1b6792-63ea-4b7f-94f8-4378f559ad71" },
+  { n = 11, title = "I Know There's a Word", mbid = "d229ad4d-8768-4c02-b2af-2c880470caaf" },
+  { n = 12, title = "I've Had It", mbid = "d1d786ef-0818-4e66-8ecb-c519aaf7fa0a" },
+  { n = 13, title = "Way Back When", mbid = "6d75f27b-4ebb-4426-ba97-7962f22b6c34" },
+]
+
+[[release]]
+mbid = "061074ac-a1f6-30a8-9966-3ff049db4f02"
+title = "I Should’ve Known"
+type = "single"
+date = "1993-05-31"
+tracks = [
+  { n = 1, title = "I Should've Known (edit)", mbid = "6d186f3f-163a-472a-8857-8fdcd4c85c13" },
+  { n = 2, title = "Jimmy Hoffa Jokes", mbid = "9024a8cd-160e-4afe-aaab-af766610bf86" },
+  { n = 3, title = "Jacob Marley’s Chain", mbid = "429f68fb-8a51-493a-845b-e91d0cf5a282" },
+]
+
+[[release]]
+mbid = "5e7a12f4-b80a-4d91-8053-373da2cf5d19"
+title = "Stupid Thing"
+type = "single"
+date = "1993-11-05"
+tracks = [
+  { n = 1, title = "Stupid Thing", mbid = "f1f317fc-4f5c-4c56-8dd0-f42a483bdfbd" },
+  { n = 2, title = "Put Me on Top", mbid = "354507b6-b6dc-4c15-bdd6-62bf1962da70" },
+  { n = 3, title = "4th of July", mbid = "4fd46b17-9e63-4520-91d5-d1f5b91145e3" },
+  { n = 4, title = "I Should've Known", mbid = "481a21fa-c007-4e14-8fb8-bbaa569c5adc" },
+]
+
+[[release]]
+mbid = "e0bc22e6-c4d4-3296-a347-23ab55319dd5"
+title = "That’s Just What You Are"
+type = "single"
+date = "1994"
+tracks = [
+  { n = 1, title = "That’s Just What You Are", mbid = "7e35ffe7-f7a6-43c6-85ed-89c315e9f6e9" },
+  { n = 2, title = "I Should’ve Known", mbid = "57b382b4-d555-47a9-b62c-1a16837761f9" },
+]
+
+[[release]]
+mbid = "0de87495-0dcb-364a-8aac-afa93911bdf4"
+title = "Long Shot"
+type = "single"
+date = "1995"
+tracks = [
+  { n = 1, title = "Long Shot", mbid = "350aa5c3-0ed3-460c-a8a6-fa554a9c3c46" },
+  { n = 2, title = "You’re With Stupid Now", mbid = "893a5576-df9e-472d-aa9c-9a5e2e4a9603" },
+  { n = 3, title = "That’s Just What You Are (acoustic)", mbid = "a0e62a50-3ecd-4f50-bbb8-41d958c1eb17" },
+  { n = 4, title = "Driving With One Hand on the Wheel", mbid = "d008deb3-1424-43d2-8eac-619179cbd00b" },
+]
+
+[[release]]
+mbid = "96cf347f-41a2-31b5-8966-021f31117c9d"
+title = "I’m With Stupid"
+type = "album"
+date = "1995-11"
+spotify = "0N3PbNuwko4aAMnJ19W3iM"
+tracks = [
+  { n = 1, title = "Long Shot", mbid = "350aa5c3-0ed3-460c-a8a6-fa554a9c3c46" },
+  { n = 2, title = "Choice in the Matter", mbid = "362711be-5ac0-4c3e-a4e0-24c57f686da0" },
+  { n = 3, title = "Sugarcoated", mbid = "9b44951d-57bf-4608-8201-973f2646382a" },
+  { n = 4, title = "You Could Make a Killing", mbid = "37138447-96f8-4ec9-908a-eadba2273a33" },
+  { n = 5, title = "Superball", mbid = "12aeab75-6cbc-4eef-b13c-4b21f3845a2c" },
+  { n = 6, title = "Amateur", mbid = "f6cb6223-2cc5-4e35-bb1f-6b6acd2c3f9f" },
+  { n = 7, title = "All Over Now", mbid = "feb21e14-da05-409a-a5ba-738133666111" },
+  { n = 8, title = "Par for the Course", mbid = "711d2e06-8257-4ae8-bdff-365bd9b9be8b" },
+  { n = 9, title = "You’re With Stupid Now", mbid = "893a5576-df9e-472d-aa9c-9a5e2e4a9603" },
+  { n = 10, title = "That’s Just What You Are", mbid = "7e35ffe7-f7a6-43c6-85ed-89c315e9f6e9" },
+  { n = 11, title = "Frankenstein", mbid = "dfab4fda-1db7-4ed9-ac6d-c68bde848778" },
+  { n = 12, title = "Ray", mbid = "f95c953f-ee67-4316-80c1-c82819427be6" },
+  { n = 13, title = "It’s Not Safe", mbid = "ae25d5f8-6142-4a37-bafa-8cf019b3994b" },
+]
+
+[[release]]
+mbid = "d88e6b4f-787a-3451-b739-1299748f4854"
+title = "Bachelor Nº 2 (or, The Last Remains of the Dodo)"
+type = "album"
+date = "1999"
+spotify = "1eEcY3aadclBQnBcpTJGeV"
+tracks = [
+  { n = 1, title = "How Am I Different", mbid = "fcf206ec-2069-46cb-9b62-67aeb0044b62" },
+  { n = 2, title = "Nothing Is Good Enough", mbid = "166b0817-141d-422d-a8e8-0e1bad65d1d6" },
+  { n = 3, title = "Red Vines", mbid = "c40dda81-b111-4959-9156-9a81def50cde" },
+  { n = 4, title = "The Fall of the World's Own Optimist", mbid = "43a556ae-96b5-4526-bb9a-34a770c47c4e" },
+  { n = 5, title = "Satellite", mbid = "088c40e1-6c1e-4fa9-a780-1594f5f3bc27" },
+  { n = 6, title = "Deathly", mbid = "43cce6d6-015c-4b73-8350-649ef1857d7e" },
+  { n = 7, title = "Ghost World", mbid = "4526dad5-ae8f-4c7b-abd5-ad4a1ee35e54" },
+  { n = 8, title = "Calling It Quits", mbid = "323cca67-7b30-44a1-8b3f-dc7df18e05ec" },
+  { n = 9, title = "Susan", mbid = "08676115-e34c-4a95-92ab-aae8f828c450" },
+  { n = 10, title = "Backfire", mbid = "9f670b54-60f9-4cc7-9169-2e0fcd42da59" },
+  { n = 11, title = "It Takes All Kinds", mbid = "1ffb37b0-7537-4fa1-9207-bcf8e3373c10" },
+  { n = 12, title = "Save Me", mbid = "caf773b3-81e7-4f56-84fb-a4350243da09" },
+  { n = 13, title = "Just Like Anyone", mbid = "29088395-576e-49e1-828b-f5ebfaed3de6" },
+  { n = 14, title = "You Do", mbid = "22929f77-a8e2-4f94-94bf-a1263155a3f7" },
+]
+
+[[release]]
+mbid = "225ac7df-382e-4c0d-95a4-a3a488e28928"
+title = "Save Me"
+type = "single"
+date = "1999-10-31"
+tracks = [
+  { n = 1, title = "Save Me", mbid = "caf773b3-81e7-4f56-84fb-a4350243da09" },
+  { n = 2, title = "Satellite", mbid = "088c40e1-6c1e-4fa9-a780-1594f5f3bc27" },
+  { n = 3, title = "Nothing Is Good Enough", mbid = "166b0817-141d-422d-a8e8-0e1bad65d1d6" },
+]
+
+[[release]]
+mbid = "382636b5-8b7b-3bfb-ab68-7a61fa2ba566"
+title = "Magnolia"
+type = "album"
+date = "1999-12-07"
+spotify = "6jbjx0LGKl11H6UtrgS2nV"
+tracks = [
+  { n = 1, title = "One", mbid = "8c2a81e8-5a8a-4bf8-b494-4d0398dbf2e4" },
+  { n = 2, title = "Momentum", mbid = "d80f5c14-01fe-4a6c-a359-4d1778ca78fe" },
+  { n = 3, title = "Build That Wall", mbid = "6e08a448-68d2-4ec2-a145-2a49c5fa99b5" },
+  { n = 4, title = "Deathly", mbid = "43cce6d6-015c-4b73-8350-649ef1857d7e" },
+  { n = 5, title = "Driving Sideways", mbid = "43b9349a-24eb-4acf-a3f5-011e71ba1e32" },
+  { n = 6, title = "You Do", mbid = "22929f77-a8e2-4f94-94bf-a1263155a3f7" },
+  { n = 7, title = "Nothing Is Good Enough (instrumental)", mbid = "19857abf-3f3e-4ff5-87f0-c1b9a88217c6" },
+  { n = 8, title = "Wise Up", mbid = "c8996bb4-7985-4f02-80a5-4f8640e5c668" },
+  { n = 9, title = "Save Me", mbid = "caf773b3-81e7-4f56-84fb-a4350243da09" },
+  { n = 10, title = "Goodbye Stranger", mbid = "c9960e00-5ff6-47f4-ba97-32ebcad935cb" },
+  { n = 11, title = "The Logical Song", mbid = "97f82215-ff75-48e5-8d59-ac7145bfb3e3" },
+  { n = 12, title = "Magnolia", mbid = "558ccf2d-7b1c-404f-9aeb-8a9d0b0a3821" },
+]
+
+[[release]]
+mbid = "56980a93-df3e-3233-a5bc-da9c9d71b41e"
+title = "Calling It Quits"
+type = "single"
+date = "2001"
+tracks = [
+  { n = 1, title = "Calling It Quits", mbid = "323cca67-7b30-44a1-8b3f-dc7df18e05ec" },
+  { n = 2, title = "One", mbid = "8c2a81e8-5a8a-4bf8-b494-4d0398dbf2e4" },
+  { n = 3, title = "Ghost World (acoustic version)", mbid = "2fa463bf-7027-4a12-aa58-31c202c6ad32" },
+  { n = 4, title = "Nothing Is Good Enough (instrumental version)", mbid = "19857abf-3f3e-4ff5-87f0-c1b9a88217c6" },
+]
+
+[[release]]
+mbid = "4bc34a65-09ba-439f-b65d-b9dc17c514cd"
+title = "Red Vines"
+type = "single"
+date = "2001-02-26"
+tracks = [
+  { n = 1, title = "Red Vines", mbid = "c40dda81-b111-4959-9156-9a81def50cde" },
+  { n = 2, title = "Save Me", mbid = "caf773b3-81e7-4f56-84fb-a4350243da09" },
+  { n = 3, title = "Build That Wall", mbid = "6e08a448-68d2-4ec2-a145-2a49c5fa99b5" },
+  { n = 4, title = "Momentum", mbid = "d80f5c14-01fe-4a6c-a359-4d1778ca78fe" },
+]
+
+[[release]]
+mbid = "719e5d6c-2b64-3136-8aa0-538dbac94b61"
+title = "Lost in Space"
+type = "album"
+date = "2002-08-27"
+tracks = [
+  { n = 1, title = "Humpty Dumpty", mbid = "f40a00fc-1cc6-477b-ad37-5857703b710f" },
+  { n = 2, title = "High on Sunday 51", mbid = "c8852dfa-1e9d-4771-b44a-3979e338a6ca" },
+  { n = 3, title = "Lost in Space", mbid = "84469f97-18e5-4311-a61a-c3b83fff24d5" },
+  { n = 4, title = "This Is How It Goes", mbid = "b36e2ac7-b927-4a00-937a-6ea48f6a7f9e" },
+  { n = 5, title = "Guys Like Me", mbid = "951b2d10-3af1-468e-8a30-ced9ad21f804" },
+  { n = 6, title = "Pavlov's Bell", mbid = "73bac6c8-ce39-4aaa-96ef-09943e44ed66" },
+  { n = 7, title = "Real Bad News", mbid = "3c947938-e15b-449b-b9d2-2ee4e31d1ec2" },
+  { n = 8, title = "Invisible Ink", mbid = "7e3eb700-fef4-42c0-aa21-fba98fc5c33e" },
+  { n = 9, title = "Today's the Day", mbid = "45820f98-e1f6-4a8f-bc36-588f9ab1575b" },
+  { n = 10, title = "The Moth", mbid = "0db2107b-eb10-478f-95d5-936e572f2b4b" },
+  { n = 11, title = "It's Not", mbid = "45b6d477-3514-4f63-b9b2-ced0ada5e744" },
+]
+
+[[release]]
+mbid = "df503759-bace-364b-944f-66d7654639e9"
+title = "Humpty Dumpty"
+type = "single"
+date = "2002-10-15"
+tracks = [
+  { n = 1, title = "Humpty Dumpty", mbid = "f40a00fc-1cc6-477b-ad37-5857703b710f" },
+  { n = 2, title = "Nightmare Girl", mbid = "b2974180-d009-4b24-a5c0-35d47e459696" },
+  { n = 3, title = "Backfire (new version)", mbid = "c7044322-cc96-4493-a6fe-fd3965af32d3" },
+]
+
+[[release]]
+mbid = "07eaafcc-4ba2-350e-8dbd-089df1c146d5"
+title = "The Forgotten Arm"
+type = "album"
+date = "2005-04-27"
+tracks = [
+  { n = 1, title = "Dear John", mbid = "6a52997c-9fdc-4f81-b235-21e5f71c79d2" },
+  { n = 2, title = "King of the Jailhouse", mbid = "7dd61da7-699c-4bb6-a2a1-283d506662c3" },
+  { n = 3, title = "Goodbye Caroline", mbid = "dc09957a-a6d6-42fb-863d-45c486195348" },
+  { n = 4, title = "Going Through the Motions", mbid = "a520df98-bc5e-4da8-9a08-56f2e6226ac7" },
+  { n = 5, title = "I Can't Get My Head Around It", mbid = "5d2a85df-1ca0-4317-8414-7d5e186d9aa5" },
+  { n = 6, title = "She Really Wants You", mbid = "e92273b0-776a-4aed-935b-eb88d2304f31" },
+  { n = 7, title = "Video", mbid = "60bf23ac-ff3d-462e-a7ea-ced118f01533" },
+  { n = 8, title = "Little Bombs", mbid = "c13aca95-9884-48db-9277-737984fd626f" },
+  { n = 9, title = "That's How I Knew This Story Would Break My Heart", mbid = "7da016a3-a664-405e-ab98-e3d45561b187" },
+  { n = 10, title = "I Can't Help You Anymore", mbid = "3073cbe6-f770-4d8d-aa29-7a1fe011c674" },
+  { n = 11, title = "Clean Up for Christmas", mbid = "99777186-821e-44c7-9dbd-9fcc37c2debc" },
+  { n = 12, title = "Beautiful", mbid = "29a7415e-23ca-4ddc-bd18-0096d6f6b4df" },
+  { n = 13, title = "Who Knows?", mbid = "b239364e-3be9-485b-a93b-911abfbf8fcb" },
+]
+
+[[release]]
+mbid = "bdcf11cf-0307-3000-95fd-a15996f3b877"
+title = "One More Drifter in the Snow"
+type = "album"
+date = "2006-10-24"
+tracks = [
+  { n = 1, title = "Whatever Happened to Christmas", mbid = "b183598d-0562-44fc-bc56-4768fa891b4b" },
+  { n = 2, title = "The Christmas Song (Chestnuts Roasting on an Open Fire)", mbid = "05c435cc-750d-44f1-9705-411d967f7bcb" },
+  { n = 3, title = "Christmastime", mbid = "54034aca-8030-4692-80ff-1f4e5ad6290a" },
+  { n = 4, title = "I’ll Be Home for Christmas", mbid = "69be66ac-8474-4b29-a183-62b749c8afbf" },
+  { n = 5, title = "You’re a Mean One Mr. Grinch", mbid = "1a13a425-6244-4d83-b5f9-0034fd77cae1" },
+  { n = 6, title = "Winter Wonderland", mbid = "fb4054f2-6cd4-427a-afd5-e7601594307c" },
+  { n = 7, title = "Have Yourself a Merry Little Christmas", mbid = "7f3da178-7e0b-4abc-a494-c75daf8dbb02" },
+  { n = 8, title = "God Rest Ye Merry Gentlemen", mbid = "2b88474c-97ff-48a6-9ba8-064e1e71a211" },
+  { n = 9, title = "White Christmas", mbid = "373012f5-014c-44db-8047-58b8ca3aad0f" },
+  { n = 10, title = "Calling on Mary", mbid = "f2643b44-a4ab-4cad-99ea-51852539994b" },
+]
+
+[[release]]
+mbid = "5e2c51cd-d233-3ba8-9fcc-c7bf5a54b2b4"
+title = "@#%&*! Smilers"
+type = "album"
+date = "2008-06-03"
+tracks = [
+  { n = 1, title = "Freeway", mbid = "ffa1ea3a-547d-4151-889d-08273ceb65c0" },
+  { n = 2, title = "Stranger Into Starman", mbid = "897ad4e3-7f8e-44e1-aee7-2d9b64888a4f" },
+  { n = 3, title = "Looking for Nothing", mbid = "069cefc5-5190-40d3-b1ef-dc3101eaa9de" },
+  { n = 4, title = "Phoenix", mbid = "b22aa0bc-df8a-4915-ad3a-f425d5305d21" },
+  { n = 5, title = "Borrowing Time", mbid = "5eebdec8-f621-4ff6-b700-f828ec03cd59" },
+  { n = 6, title = "It's Over", mbid = "051ce5d2-b0c1-469c-9dd0-0b2efe1b58af" },
+  { n = 7, title = "31 Today", mbid = "17c61f66-07ad-4ca7-ab59-ce63371138b7" },
+  { n = 8, title = "The Great Beyond", mbid = "322336e0-978b-4d11-9f29-55aa91d25498" },
+  { n = 9, title = "Medicine Wheel", mbid = "0043d989-f019-485c-8160-e924a7a2be11" },
+  { n = 10, title = "Columbus Avenue", mbid = "7fc5afcf-5610-45d5-b3c2-241e9b0e9afd" },
+  { n = 11, title = "Little Tornado", mbid = "a3a56cee-3511-42c9-b972-75eb46b23842" },
+  { n = 12, title = "True Believer", mbid = "6c131adc-b8bd-48a8-be39-e3657591a3a3" },
+  { n = 13, title = "Ballantines", mbid = "9695eb37-559a-440a-8b72-63bddffb127d" },
+]
+
+[[release]]
+mbid = "5f9150ce-0a71-4e1c-9333-269936907c18"
+title = "Charmer"
+type = "single"
+date = "2012-07-31"
+tracks = [
+  { n = 1, title = "Charmer", mbid = "e5d5c3fe-91fd-413e-959a-599950f92b38" },
+]
+
+[[release]]
+mbid = "b9ba229b-41fb-49e5-b7dd-02ef285c4f6b"
+title = "Charmer"
+type = "album"
+date = "2012-09-13"
+spotify = "2gZkvOWF9m4GVgMxEX3AlT"
+tracks = [
+  { n = 1, title = "Charmer", mbid = "e5d5c3fe-91fd-413e-959a-599950f92b38" },
+  { n = 2, title = "Disappeared", mbid = "4dbd2930-865e-44f3-a7a5-dfb1181ebe18" },
+  { n = 3, title = "Labrador", mbid = "95d7dade-1751-434d-8bf6-23bf285a59a1" },
+  { n = 4, title = "Crazytown", mbid = "24b33420-dcc6-47a3-b27e-384017b5995e" },
+  { n = 5, title = "Soon Enough", mbid = "3d975c51-5e74-4492-a0d4-12ee1829fe8e" },
+  { n = 6, title = "Living a Lie", mbid = "fa7ba47b-fd9b-4a9f-ae83-f6666c21d15b" },
+  { n = 7, title = "Slip and Roll", mbid = "d4db6c9a-fd53-45c8-b096-3d321c5cb61a" },
+  { n = 8, title = "Gumby", mbid = "e06b872d-606a-4bdf-9c13-e49a82de8c99" },
+  { n = 9, title = "Gamma Ray", mbid = "51e218aa-cacd-447e-a008-098f7277ef49" },
+  { n = 10, title = "Barfly", mbid = "b407236e-d92c-4d3e-88fe-8bec45254bbf" },
+  { n = 11, title = "Red Flag Diver", mbid = "2639d49d-6413-452c-9d1c-acfe772f89fa" },
+]
+
+[[release]]
+mbid = "d7836cab-7817-4245-a07f-f950d37f1152"
+title = "I'm Cured"
+type = "single"
+date = "2014-02-01"
+spotify = "1Z2t6bbN3mOhYZkmBVDCOo"
+tracks = [
+  { n = 1, title = "I'm Cured", mbid = "a9d9ac00-d7a7-47da-aee5-491a34ef2084" },
+]
+
+[[release]]
+mbid = "b8cdf500-50fc-4eba-ba28-4cf9c893f423"
+title = "Can't You Tell? (30 Days, 30 Songs)"
+type = "single"
+date = "2016-10-11"
+spotify = "7oMCBEiG0ewZaODeskssLR"
+tracks = [
+  { n = 1, title = "Can't You Tell? (30 Days, 30 Songs)", mbid = "fe6bea04-2729-46b3-ad0d-e5a229123b2d" },
+]
+
+[[release]]
+mbid = "726f7132-9655-466e-8780-79a10e981684"
+title = "Goose Snow Cone"
+type = "single"
+date = "2017-01-20"
+spotify = "3nfFLUURW2KCyvbCps0cyK"
+tracks = [
+  { n = 1, title = "Goose Snow Cone", mbid = "af6a573a-4950-48fe-b754-6b688c96efb9" },
+]
+
+[[release]]
+mbid = "4e47cb67-daa0-4456-b01d-26750c2a806b"
+title = "Patient Zero"
+type = "single"
+date = "2017-03-08"
+spotify = "0YpV46w6sCIALDzUuG1EHq"
+tracks = [
+  { n = 1, title = "Patient Zero", mbid = "4142ddc2-052b-494c-bde5-6ef2b87bfa69" },
+]
+
+[[release]]
+mbid = "2665c3e5-8408-4050-93a6-88321d515924"
+title = "Mental Illness"
+type = "album"
+date = "2017-03-31"
+tracks = [
+  { n = 1, title = "Goose Snow Cone", mbid = "af6a573a-4950-48fe-b754-6b688c96efb9" },
+  { n = 2, title = "Stuck in the Past", mbid = "6fbfbf8e-3976-44cb-86f1-bb2c0084620c" },
+  { n = 3, title = "You Never Loved Me", mbid = "8662f7bc-4a2a-4652-9405-be82d9e9f56f" },
+  { n = 4, title = "Rollercoasters", mbid = "73bda26c-09a8-45be-9ac2-8f712427ced7" },
+  { n = 5, title = "Lies of Summer", mbid = "e935513e-c764-44ff-8450-8e98e1552eac" },
+  { n = 6, title = "Patient Zero", mbid = "4142ddc2-052b-494c-bde5-6ef2b87bfa69" },
+  { n = 7, title = "Good for Me", mbid = "642451fd-7616-47a5-bf20-be2ea7d05205" },
+  { n = 8, title = "Knock It Off", mbid = "a9e97254-1ada-4428-a788-2fbc908172a7" },
+  { n = 9, title = "Philly Sinks", mbid = "f9b1d51f-3e06-40b3-891a-8471d8474064" },
+  { n = 10, title = "Simple Fix", mbid = "5588611b-c420-41d5-b147-e305738d9821" },
+  { n = 11, title = "Poor Judge", mbid = "c354be6d-4076-43b2-b93a-63a29782ff5d" },
+]
+
+[[release]]
+mbid = "728c2dbf-0b60-41f3-8c46-d2f3d3343056"
+title = "Drive"
+type = "single"
+date = "2018-02-07"
+spotify = "0LMNKioBoq4Sw793Iz22MN"
+tracks = [
+  { n = 1, title = "Drive", mbid = "7ef2b6b9-1f3f-4f0e-a790-60c5a6db4222" },
+]
+
+[[release]]
+mbid = "c09d7167-4c80-47a7-a5ee-fc601331dfd4"
+title = "Hold On"
+type = "single"
+date = "2019-11-22"
+spotify = "42P5b0wXJefaJSY5dO2Wap"
+tracks = [
+  { n = 1, title = "Hold On", mbid = "d6df38cd-37a3-4a03-9833-5251d31f74ae" },
+]
+
+[[release]]
+mbid = "5a7a65d1-79a3-4220-9757-70875c82c6a4"
+title = "Avalanche"
+type = "single"
+date = "2020-09-18"
+tracks = [
+  { n = 1, title = "Avalanche", mbid = "d0887775-c332-4a4c-94ec-70315e4505d2" },
+]
+
+[[release]]
+mbid = "328b3c3f-bfe0-448e-acdc-b26a0af0394d"
+title = "M.O.D.O.K."
+type = "album"
+date = "2021-05-21"
+spotify = "3IIb6ISEpr1g8ZRh7rJEbA"
+tracks = [
+  { n = 1, title = "If This Be… M.O.D.O.K.!", mbid = "17efb7b0-e5f3-4de4-aff6-a68c37061f54" },
+  { n = 2, title = "Time to Change the World", mbid = "1153e8be-52b0-4a5c-89cb-2e4634ee5c32" },
+  { n = 3, title = "Through Space Time", mbid = "d7d3c999-cfad-4cf1-9e3b-274c2d1d0bfe" },
+  { n = 4, title = "M.O.D.O.K. vs Y.O.D.O.K.", mbid = "857a728d-a957-4066-a917-295e45200c08" },
+  { n = 5, title = "The Right Thing to Do", mbid = "8781e038-7681-4a83-8213-eab73dcc0d04" },
+  { n = 6, title = "Never Let You Go", mbid = "4cc4d4e0-04e3-4ce0-9435-2b205530e908" },
+  { n = 7, title = "M.O.D.O.K.-LAND", mbid = "15f2666f-1c40-4ac1-8866-625a74c93603" },
+  { n = 8, title = "Mad Scientist Fight", mbid = "541f7a92-cfa3-4bca-881d-a1e28028abd7" },
+  { n = 9, title = "Glory to Asgard", mbid = "8bcfe30b-63e6-4a2d-b94b-bc46b76c89d5" },
+  { n = 10, title = "Mississippi Tingle", mbid = "3877c312-8c61-4475-a48a-23f35a5d31d9" },
+  { n = 11, title = "Mind Heist Mission", mbid = "6006f28e-c9e8-4771-ab2d-865a5fc2c4b6" },
+  { n = 12, title = "Melter’s Chorale", mbid = "e76aa519-e792-4128-a354-4f147168cb1b" },
+  { n = 13, title = "Hacking S.H.I.E.L.D.", mbid = "0221a059-3dab-44ef-a1bd-308189f6cac8" },
+  { n = 14, title = "Destiny Pendant", mbid = "daeaf1b8-db1c-45dc-aaa4-357c518d2052" },
+  { n = 15, title = "Hexus Board", mbid = "8c68eb64-327b-4a98-b28c-8231e28466bb" },
+  { n = 16, title = "Harness This Good Energy", mbid = "d9c76511-1b06-421c-bb94-c46a9aaab858" },
+  { n = 17, title = "The Ciegrimites", mbid = "65a2cd74-3227-4ed5-8bbe-b91d89e2b53f" },
+  { n = 18, title = "Letter to Astrid", mbid = "e690af7f-8ecf-4591-8177-54214a37a558" },
+  { n = 19, title = "At Least We Have Each Other", mbid = "f611613c-31bd-49c9-9ba6-4bc3e5f6f49c" },
+  { n = 20, title = "Roomba Mission", mbid = "5a6655f1-1f7d-4b5e-8a2d-28a7af070bf7" },
+  { n = 21, title = "Sunshine", mbid = "fe9394be-be20-4d1d-b096-622adc84e3ca" },
+  { n = 22, title = "There He Is", mbid = "f454c11a-d285-462e-8e9f-5a0d4534d636" },
+  { n = 23, title = "Mr. Tony Stark", mbid = "da30d0ce-2881-4b43-ad34-1b20a08241fa" },
+  { n = 24, title = "Murderworld", mbid = "254fd8be-c656-4e9e-adeb-5a99afba8e63" },
+  { n = 25, title = "Can You Fix Him", mbid = "0d56a3bc-23f2-4c6e-a805-7769e411e951" },
+  { n = 26, title = "Return of Y.O.D.O.K.", mbid = "0f80704b-4625-40f3-9dbd-b493b50683fc" },
+  { n = 27, title = "The Anomaly", mbid = "7e42d500-8cec-4bfa-8065-ab2e9266b936" },
+  { n = 28, title = "Alternate Futures", mbid = "288125ad-5e7c-4d55-a22f-8d78f293cd5c" },
+  { n = 29, title = "Their Final Gift", mbid = "5d32455e-39d9-417d-a1e1-349ecd045bb0" },
+  { n = 30, title = "M.O.D.O.K. Will Have It All!", mbid = "802aaccb-9dcc-4d17-8906-f6058783fe38" },
+]
+
+[[release]]
+mbid = "ca87adfc-a00f-4219-a777-053836983c37"
+title = "Queens of the Summer Hotel"
+type = "album"
+date = "2021-11-05"
+spotify = "7b9VCvOsMz0N4oFD9YUgHo"
+tracks = [
+  { n = 1, title = "You Fall", mbid = "7fb6c653-9836-4394-85e3-1fb3007e6d94" },
+  { n = 2, title = "Robert Lowell and Sylvia Plath", mbid = "b8df06a9-c223-47d4-95fb-bd5173c5bfeb" },
+  { n = 3, title = "Give Me Fifteen", mbid = "c3336ec3-4f31-4c42-ac81-ad0c637364be" },
+  { n = 4, title = "At the Frick Museum", mbid = "9720ecb1-a4be-4004-8fe4-0edeb8661baf" },
+  { n = 5, title = "Home by Now", mbid = "ca8c23ec-08ae-4c6c-8774-c6efe713d0ff" },
+  { n = 6, title = "Checks", mbid = "6c5316c3-05db-442b-b44c-d3a1ee9a9c99" },
+  { n = 7, title = "Little Chameleon", mbid = "f9351b86-e558-438a-bfc5-49d306eae9a1" },
+  { n = 8, title = "You Don’t Have the Room", mbid = "f663b644-6e7a-4aa8-ab83-1c260d92d973" },
+  { n = 9, title = "Suicide Is Murder", mbid = "c26a2ce2-f111-4934-87a3-8b9b081749f4" },
+  { n = 10, title = "You Could Have Been a Roosevelt", mbid = "6b98664f-bd51-4659-98b0-12ff87d1ec83" },
+  { n = 11, title = "Burn It Out", mbid = "0530c419-6bc7-4f32-a62f-fc4172993285" },
+  { n = 12, title = "In Mexico", mbid = "dd561035-2fb0-4997-b8bd-b95cf72918dd" },
+  { n = 13, title = "Check (reprise)", mbid = "b316a1bf-5687-4bd5-94ca-00409cb94232" },
+  { n = 14, title = "You’re Lost", mbid = "ab427759-8feb-4448-90b8-1c3c77fa214b" },
+  { n = 15, title = "I See You", mbid = "3c23aea7-950d-4611-8394-4bb133c27e8b" },
+]
+
+[[release]]
+mbid = "15b099de-e7df-48c5-ae33-21a433f2116f"
+title = "Firework in the Falling Snow (acoustic version)"
+type = "single"
+date = "2023-10-25"
+spotify = "4lcJdQR9siiIlAiLPmgHk5"
+tracks = [
+  { n = 1, title = "Firework in the Falling Snow (acoustic version)", mbid = "2190f58f-16fb-4ec2-972e-028c4bd0bfe7" },
+]
+
+[[release]]
+mbid = "42642e53-197e-4456-8879-ac0162ef557d"
+title = "Hallelujah! I’m a Bum"
+type = "single"
+date = "2025-04-02"
+spotify = "2kDOa5j5v9yuk8UTDGyOG9"
+tracks = [
+  { n = 1, title = "Hallelujah! I’m A Bum", mbid = "435b81d3-9a0f-4c67-afbe-dd0f31350834" },
+]

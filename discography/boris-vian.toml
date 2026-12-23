@@ -1,0 +1,773 @@
+format = 1
+artists = [
+  "831094a1-8295-459d-bc64-ed25e6cc1192",  # Boris Vian
+  "9ac5b2c5-3ef8-4db3-9196-7ab156cf109a",  # Boris Vian et son orchestre
+]
+
+[[release]]
+mbid = "2b34204a-90ba-40b9-948d-30f8a1a9f117"
+title = "Chansons impossibles"
+type = "ep"
+date = "1955"
+tracks = [
+  { n = 1, title = "Les joyeux bouchers", mbid = "508efcb2-2eac-4070-811f-637ee6723abe" },
+  { n = 2, title = "Le Déserteur", mbid = "d4422939-bfcc-42c9-974c-20954d4d1f63" },
+  { n = 3, title = "Java des bombes atomiques", mbid = "e665d140-58e4-45a6-895e-f9e18d1ac7da" },
+  { n = 4, title = "Le petit commerce", mbid = "aef1b894-65a8-4aaf-962f-76c5a6640312" },
+]
+
+[[release]]
+mbid = "4579f277-dcc3-4bd4-8154-09131a72c5a2"
+title = "Chansons possibles"
+type = "ep"
+date = "1955"
+tracks = [
+  { n = 1, title = "Complainte du progrès (les arts ménagers)", mbid = "6ff0d7c8-c3b2-47cc-bae5-2b6c3473f0ce" },
+  { n = 2, title = "Cinématographe", mbid = "ede51de7-2db4-48f0-847f-578f597ddb3f" },
+  { n = 3, title = "J'suis snob", mbid = "df19f31a-ecbe-4f6b-b59b-8ddf8d448819" },
+  { n = 4, title = "On n'est pas là pour se faire eng…", mbid = "63432e07-6ad2-4553-9d61-73f78a58bce9" },
+]
+
+[[release]]
+mbid = "f115136f-5f66-49ab-a30d-b1d0ef5e7985"
+title = "Nouveau code de la route 1955"
+type = "ep"
+date = "1955"
+tracks = [
+  { n = 1, title = "Nouveau code de la route 1955 partie 1", mbid = "2e4e26ef-99c1-4fda-85ae-c178cd13b935" },
+  { n = 2, title = "Nouveau code de la route 1955 partie 2", mbid = "3c550ec0-d716-440c-ad4a-4de00e3b20af" },
+]
+
+[[release]]
+mbid = "c80d1d90-aceb-3724-a42d-95c3c017f1c8"
+title = "Chansons \"possibles\" et \"impossibles\""
+type = "album"
+date = "1956"
+tracks = [
+  { n = 1, title = "Les Joyeux Bouchers", mbid = "508efcb2-2eac-4070-811f-637ee6723abe" },
+  { n = 2, title = "Bourrée de complexes", mbid = "f2f2fe66-a53f-4da9-a99f-43cdf6998693" },
+  { n = 3, title = "La Java des bombes atomiques", mbid = "e665d140-58e4-45a6-895e-f9e18d1ac7da" },
+  { n = 4, title = "On n'est pas là pour se faire engueuler", mbid = "d4262867-c553-4bb4-9650-cf3b355e67d4" },
+  { n = 5, title = "Je bois", mbid = "b9f604db-e11d-46b8-8079-4deae9a71131" },
+  { n = 6, title = "Je suis snob", mbid = "df19f31a-ecbe-4f6b-b59b-8ddf8d448819" },
+  { n = 7, title = "Le Déserteur", mbid = "d4422939-bfcc-42c9-974c-20954d4d1f63" },
+  { n = 8, title = "Complainte du progrès", mbid = "6ff0d7c8-c3b2-47cc-bae5-2b6c3473f0ce" },
+  { n = 9, title = "Cinématographe", mbid = "ede51de7-2db4-48f0-847f-578f597ddb3f" },
+  { n = 10, title = "Le Petit Commerce", mbid = "390f937f-58e3-4b9f-8ba4-4fa482e12783" },
+]
+
+[[release]]
+mbid = "65b4b4fc-c2e7-4d4c-8058-da629d5ac56f"
+title = "Boris Vian"
+type = "ep"
+date = "1964"
+tracks = [
+  { n = 1, title = "J’coûte cher", mbid = "b20e0173-4776-478c-aa0b-960561ead06c" },
+  { n = 2, title = "L’Anguille", mbid = "25fffeeb-ad93-4e00-82ef-948121534909" },
+  { n = 3, title = "Le temps passe", mbid = "b9a1b552-2aee-4ad6-8576-71c96a90492a" },
+  { n = 4, title = "La Chasse à l’homme", mbid = "b98f8679-1816-4b8c-a255-fc09cf32b361" },
+]
+
+[[release]]
+mbid = "ff0f8b0a-580a-4417-a012-8315d3bafb1e"
+title = "Magali Noël chante Boris Vian"
+type = "album"
+date = "1964"
+tracks = [
+  { n = 1, title = "Sans lui", mbid = "4242bd92-c962-46d7-8d8f-991ce98e68f6" },
+  { n = 2, title = "La Chasse à l'homme", mbid = "b98f8679-1816-4b8c-a255-fc09cf32b361" },
+  { n = 3, title = "Poker blues", mbid = "98275f7d-5b91-4c35-a537-bfd9e40ef3b2" },
+  { n = 4, title = "Les Lésions dangereuses", mbid = "8a7d4bed-5f04-4932-8616-a34f602429f0" },
+  { n = 5, title = "Vous que j'ai longtemps cherché", mbid = "171a5586-edf0-4d2f-80c2-e1827549f6bc" },
+  { n = 6, title = "Mais qu'est-ce que vous attendez", mbid = "e838400a-20fa-4165-9786-079d297c2037" },
+  { n = 7, title = "J'coûte cher", mbid = "b20e0173-4776-478c-aa0b-960561ead06c" },
+  { n = 8, title = "Le temps passe", mbid = "b9a1b552-2aee-4ad6-8576-71c96a90492a" },
+  { n = 9, title = "L'Araignée du soir", mbid = "16a6528f-c9e7-4b98-b3f9-2503e5630cf7" },
+  { n = 10, title = "Ton parfum", mbid = "afefbe18-fbd3-4fba-b817-696d607c4218" },
+  { n = 11, title = "L'Anguille", mbid = "25fffeeb-ad93-4e00-82ef-948121534909" },
+  { n = 12, title = "J'aime pas", mbid = "64894a55-514a-4f94-8967-707c11c84335" },
+]
+
+[[release]]
+mbid = "4c7d5b41-50bc-404b-ae0d-e7cf8959e487"
+title = "Pas avec le dos de la Q.I.R : Chansons et textes de Boris Vian"
+type = "album"
+date = "1964-12"
+tracks = [
+  { n = 1, title = "Éléments d’une biographie de Boris Vian / Ne vous mariez pas les filles", mbid = "4abf3f5f-f9d7-4047-ab90-73de1fc68451" },
+  { n = 2, title = "La vie c’est comme une dent / Chantez", mbid = "df9f31a6-fd8b-4646-9ec9-b8657a43466b" },
+  { n = 3, title = "Tout a été dit cent fois / J’suis snob", mbid = "5a719eda-efcf-48b2-9467-60872046b48c" },
+  { n = 4, title = "Cinématographe", mbid = "eab0e3cf-2942-4f2c-a4b4-d6ccf513b086" },
+  { n = 5, title = "Dire des idioties de nos jours / Les Pirates", mbid = "d89d9c51-114b-4af8-8c6d-a0453eb6e361" },
+  { n = 6, title = "Des tas d’cadeaux", mbid = "ed1d0681-2327-4477-b919-e6c401f13e6e" },
+  { n = 7, title = "Un mort, c’est bien, c’est complet / Le Prisonnier", mbid = "faa83cb3-2d8c-4c58-a420-5d9d788de2ea" },
+  { n = 8, title = "Un uniforme, c’est un avant-projet de cercueil / Tango des matelots", mbid = "c86e0aba-37b0-4eae-be23-c4d9ebb44edd" },
+  { n = 9, title = "Bref, pour vous résumer la situation / L’Anguille", mbid = "62204313-a064-47af-93a5-92091d13cdb9" },
+  { n = 10, title = "Un humoriste n’a pas le droit d’être gai / Le Fêtard", mbid = "d1d17375-04a0-49e9-84aa-b0b5f17f51c9" },
+  { n = 11, title = "Je passe le plus clair de mon temps à l’obscurcir / Blues pour Jean Martin", mbid = "ccd71fcc-bd70-4594-88db-ba69030efd61" },
+  { n = 12, title = "À l’endroit où les fleuves se jettent dans la mer / Valse jaune", mbid = "b6c6ea70-5a56-46d5-b676-2597d35fb72b" },
+]
+
+[[release]]
+mbid = "8779e9ad-5f24-45ce-9d8c-7669436e5638"
+title = "Jacques Higelin chante Boris Vian"
+type = "ep"
+date = "1965"
+tracks = [
+  { n = 1, title = "Dans mon lit", mbid = "9d3b6888-43d4-4254-b806-c85ba4da2c29" },
+  { n = 2, title = "L'Âme slave", mbid = "118f4a01-30a9-4530-8bcf-86d1df5e6775" },
+  { n = 3, title = "Je rêve", mbid = "3e23b1bb-0a9e-4d1d-9e33-db1984d8dd31" },
+  { n = 4, title = "La Java des chaussettes à clous", mbid = "d90ba799-3196-4cb0-84b9-7b9fb5756490" },
+]
+
+[[release]]
+mbid = "e7a6c188-7166-4d97-a2ad-08c96b38fb7d"
+title = "Marie-José Casanova chante Boris Vian"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "Envole-toi", mbid = "76bdaf6d-1f6c-483b-84c7-c433a7237f87" },
+  { n = 2, title = "Les Mots (declamation)", mbid = "d2548048-826d-40dc-b7e1-54ccb56bb850" },
+  { n = 3, title = "L'Amour en cage", mbid = "b6da561e-1794-4000-ba17-cbc541aec50e" },
+  { n = 4, title = "Y a une lampe de cuivre (declamation)", mbid = "8e943315-4539-47c6-b29d-90d8e6e9e98c" },
+  { n = 5, title = "Yéroum oh Yéroum", mbid = "5a3de030-f937-4a2b-ab43-483a29b1738d" },
+  { n = 6, title = "Écrire ou pas écrire (declamation)", mbid = "5d7453b8-c240-4903-a71c-6c84ddb5f3ed" },
+  { n = 7, title = "Il oubliait d'oublier d'oublier", mbid = "2c8872fd-86ed-46a2-861c-a9ab6586fe78" },
+  { n = 8, title = "Petite Suite sur les poètes et la poésie (declamation)", mbid = "51862b08-3dae-46ae-ada0-f5ec635bd36f" },
+  { n = 9, title = "Les Pirates", mbid = "7717ed18-37ab-455a-b4f1-e5be890f7a53" },
+  { n = 10, title = "À propos de logique (declamation)", mbid = "7a8bb17e-0e68-40db-9a36-dfb075d7c94b" },
+  { n = 11, title = "Nana's lied", mbid = "f18c911f-b974-42b7-9b59-9b637a87e9c8" },
+  { n = 12, title = "Y a du soleil dans la rue (declamation)", mbid = "1bc1ddaf-9d20-4ecc-bd6b-4edd68015e2d" },
+  { n = 13, title = "Ta peau contre ma peau", mbid = "4683361b-82f8-4b2c-a3dd-61ff61c84cd3" },
+  { n = 14, title = "Je voudrais pas crever (declamation)", mbid = "d9dc9af7-d501-43a8-87b2-a95e6320fd20" },
+]
+
+[[release]]
+mbid = "77baabd0-1b88-35bd-95ef-182f795a38cd"
+title = "Serge Reggiani chante Boris Vian"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "Arthur où t’as mis le corps ?", mbid = "77fb2197-6bd9-4f5d-9c16-736d096276fb" },
+  { n = 2, title = "Le Régiment des mal‐aimés", mbid = "6f318290-0788-4c44-a097-50f431564b78" },
+  { n = 3, title = "Valse dingue", mbid = "9ea42fd2-53cc-4684-8bda-2949f2b1e13c" },
+  { n = 4, title = "Je bois", mbid = "0d80ebf9-dbc7-4de4-b883-8d379348f218" },
+  { n = 5, title = "Sermonette", mbid = "093eb28e-9560-4ee3-a9c9-77e6f038e107" },
+  { n = 6, title = "Sans blague", mbid = "418dc587-d1f4-4f8f-b740-175701ea0021" },
+  { n = 7, title = "J’ai pas d’regrets", mbid = "4dbf48ec-551f-4ad8-8f04-ec35138a6995" },
+  { n = 8, title = "Fugue", mbid = "94ff58b7-cb6e-4f01-9ae5-5a204f9fe353" },
+  { n = 9, title = "Le Déserteur", mbid = "2ac79f67-8145-4722-a4b5-5d445ed9e5b2" },
+  { n = 10, title = "De velours et de soie", mbid = "dd61935c-332f-4214-87b6-c07902afd6e6" },
+  { n = 11, title = "La Dernière Valse", mbid = "0c19c963-1970-48af-b19f-dbb2b930ead9" },
+  { n = 12, title = "Que tu es impatiente la mort", mbid = "5e149fe5-878b-41f8-a5cd-092568e8f306" },
+]
+
+[[release]]
+mbid = "4579ccc1-ef56-46af-85b8-8c2e22a4d2c1"
+title = "Pauline Julien chante Boris Vian"
+type = "album"
+date = "1966"
+tracks = [
+  { n = 1, title = "L'Amour en cage", mbid = "08c88773-673e-4442-8403-70f6781253d5" },
+  { n = 2, title = "Bilbao song", mbid = "d46d87db-8b94-4517-a817-a800b1e9658b" },
+  { n = 3, title = "La Chasse à l'homme", mbid = "e4b45590-d275-4cc9-8464-94ec03f097ef" },
+  { n = 4, title = "Fugue", mbid = "8e6e5c4a-9a9f-4203-aba4-2b4a5a6c9d21" },
+  { n = 5, title = "Java des bombes atomiques", mbid = "6f117c71-dcf8-46e6-8b67-e0d0c2e971f7" },
+  { n = 6, title = "Java martienne", mbid = "b3309051-b1a9-438c-9d20-c38e6e285186" },
+  { n = 7, title = "Je chasse", mbid = "5e3d8a78-5ea4-430c-9336-ce0db941b6e9" },
+  { n = 8, title = "Les Lésions dangereuses", mbid = "743385ba-7838-49e1-abf7-47d7b1188954" },
+  { n = 9, title = "Ne vous mariez pas les filles", mbid = "f095baa7-fb58-4063-84e3-8786a016a49d" },
+  { n = 10, title = "Sans lui", mbid = "0aaebcaf-a6d4-4de8-916e-02c1cb5f7489" },
+  { n = 11, title = "Suicide valse", mbid = "e4c1bc1d-d9ba-4b32-9510-7e4ff191a935" },
+  { n = 12, title = "Le temps passe", mbid = "50f89c45-c164-46ad-b994-5326b6b2a3ba" },
+]
+
+[[release]]
+mbid = "bb2b0c84-e52f-4610-8c0e-1fe4112c616c"
+title = "Boris Vian instrumentiste"
+type = "ep"
+date = "1968"
+tracks = [
+  { n = 1, title = "Muskrat Ramble", mbid = "efdbf420-3f08-493b-a8f7-24da6dc37fe4" },
+  { n = 2, title = "Tin Roof Blues", mbid = "39976207-e661-4d25-8f5f-0711a9a79e88" },
+  { n = 3, title = "Jazz Me Blues", mbid = "a5c72115-3529-4a0a-a31d-1efcd3439b56" },
+  { n = 4, title = "I’ve Found a New Baby", mbid = "3e19608c-8a3f-4025-bf03-0a10b50980b9" },
+]
+
+[[release]]
+mbid = "2834bb41-9da3-4fc7-9210-d98ac4a0a082"
+title = "Les Charlots chantent Boris Vian"
+type = "album"
+date = "1969"
+tracks = [
+  { n = 1, title = "On n'est pas là pour se faire engueuler", mbid = "aa21c5e1-c226-4fd9-bb92-5ed69aa0419b" },
+  { n = 2, title = "L'Âme slave", mbid = "a10b3a40-4b61-4776-9d19-dec4e3d48830" },
+  { n = 3, title = "La Java des bombes atomiques", mbid = "5c408871-eca6-49ee-b2fe-03d58ebbe85b" },
+  { n = 4, title = "J'suis snob", mbid = "f0d25730-d0f2-40d0-af9a-989f099ab163" },
+  { n = 5, title = "Le Cinématographe", mbid = "dd4e4e32-1639-4ce0-b11b-b61afda236d9" },
+  { n = 6, title = "La Malédiction des balais", mbid = "254086e7-1f03-46b6-a919-daa28f61a17f" },
+  { n = 7, title = "Fais-moi mal Johnny", mbid = "d23bba9d-1ab7-4587-9e72-f47e05b826be" },
+  { n = 8, title = "Une bonne paire de claques dans la gueule", mbid = "596a5cfc-b9c8-4c6f-9cf7-891c5979c80a" },
+  { n = 9, title = "La Java des chaussettes à clous", mbid = "4ce3d65d-80a5-49b5-8740-f99504438dbe" },
+  { n = 10, title = "Je bois", mbid = "9a447d8b-3abd-4e0f-bc62-9108a47a5eab" },
+  { n = 11, title = "Comme un pinson", mbid = "bdc0eaaa-06ff-4c37-a062-c205122dbc82" },
+  { n = 12, title = "Bourrée de complexes", mbid = "f9027c67-9e7c-491a-a882-9069030d2443" },
+]
+
+[[release]]
+mbid = "df52010c-4f8b-4df1-8b2c-b655c9be6b89"
+title = "La Bande à Bonnot (Douze chansons de Boris Vian)"
+type = "album"
+date = "1975"
+tracks = [
+  { n = 1, title = "Venez donc voir", mbid = "7f749074-e66c-4614-8d64-57756d16948a" },
+  { n = 2, title = "L'Époque légendaire", mbid = "f0871d07-e212-4c81-9a64-1532dcd1f154" },
+  { n = 3, title = "L'Enfance de Bonnot", mbid = "dd636c8b-8d6c-41d8-ac7d-61786365bbe7" },
+  { n = 4, title = "Les Bienfaits de la pratique", mbid = "e4d12d3d-ba12-4987-aa02-2ab7cee3a99e" },
+  { n = 5, title = "Une quarante chevaux Dédion Bouton", mbid = "6f1f6bce-137c-4a26-a5f5-3fe664731cfb" },
+  { n = 6, title = "Venez donc voir", mbid = "16f72497-f354-49ed-b6e6-a27f3779473e" },
+  { n = 7, title = "Jules Bonnot c'était pas n'importe qui", mbid = "e75609f9-d666-4623-a71e-a0d3310180dd" },
+  { n = 8, title = "Elle voulait toucher du pognon", mbid = "9dbc9c39-8a01-49c6-834a-416b85d6e85c" },
+  { n = 9, title = "Ah papa chéri", mbid = "12fc2c7f-8376-41d6-9c0d-238209c1e044" },
+  { n = 10, title = "Avant cinquante ans", mbid = "47ea9093-c8ac-44c5-b252-e117e15a576f" },
+  { n = 11, title = "Je trouve ça coperchic", mbid = "8853e77c-c513-4ab2-b7ce-759b2705834c" },
+  { n = 12, title = "Complainte de Bonnot", mbid = "7ae5dbff-3fe6-46e1-927e-349323fac404" },
+]
+
+[[release]]
+mbid = "607f1bd1-6fce-4209-9556-765a0d899ca0"
+title = "Mouloudji chante Boris Vian"
+type = "album"
+date = "1976"
+tracks = [
+  { disc = 1, n = 1, title = "J’suis snob", mbid = "f7e15d36-54ec-49be-9f9f-68385c487b8d" },
+  { disc = 1, n = 2, title = "Les Joyeux Bouchers", mbid = "f2f4fd9f-c5b9-4cbe-9f15-c2410e0ada3c" },
+  { disc = 1, n = 3, title = "Le Déserteur", mbid = "5b27e047-2a14-4add-8e98-e1b2cbef24c3" },
+  { disc = 1, n = 4, title = "Les Frères (texte)", mbid = "021e5745-6cfc-4fd0-9305-2fc8b999e502" },
+  { disc = 1, n = 5, title = "La Java des bombes atomiques", mbid = "f968076a-9a3c-44d6-b628-0900051bd745" },
+  { disc = 1, n = 6, title = "Qu’est-ce que vous attendez", mbid = "93df7b9d-b16e-478f-87d0-a6062fd968f9" },
+  { disc = 1, n = 7, title = "L’Âme slave", mbid = "7acc3cc7-c7a2-4542-a862-e15b019bf4f6" },
+  { disc = 1, n = 8, title = "Allons z’enfants", mbid = "c7b85665-a223-4063-8024-48ef405c825c" },
+  { disc = 1, n = 9, title = "Je voudrais pas crever (texte, fond sonore 'Boris Blues')", mbid = "9124d56d-f915-4631-9203-2504180ad521" },
+  { disc = 1, n = 10, title = "Valse jaune", mbid = "46eda0f6-b8ab-4901-b59e-528fd74702fc" },
+  { disc = 1, n = 11, title = "Cinématographe", mbid = "90b6f017-ce92-4e66-93db-148e8e7424ca" },
+  { disc = 2, n = 1, title = "La Complainte du progrès", mbid = "a828f697-dda6-4b9b-b288-35fb7e41dfd6" },
+  { disc = 2, n = 2, title = "Le Gars de Rochechouart", mbid = "16ef03c6-0bc0-413e-bafb-3af1acffbff6" },
+  { disc = 2, n = 3, title = "Je n’peux pas m’empêcher", mbid = "1cb3168e-40fd-4d95-b7c2-f71d1c5a85a4" },
+  { disc = 2, n = 4, title = "Sermonette (texte, fond sonore 'Lonicera')", mbid = "b0d394cb-a116-4416-87d9-ab03eb44e4d3" },
+  { disc = 2, n = 5, title = "Ma rengaine", mbid = "655033f5-1f87-4304-bba2-9ef95bb609d0" },
+  { disc = 2, n = 6, title = "Une bonne paire de claques", mbid = "44f97018-1a48-4779-b496-7a9b7a17fde6" },
+  { disc = 2, n = 7, title = "Je bois", mbid = "e5e89e89-dd32-420a-a610-3d415997b9f3" },
+  { disc = 2, n = 8, title = "Je mourrai d’un cancer de la colonne vertébrale (texte, fond sonore 'Valse invertébrée')", mbid = "38d1810c-46aa-492e-837a-4e4673120383" },
+  { disc = 2, n = 9, title = "Valse carrée", mbid = "23045773-393a-4711-9dd6-092aab8cdd25" },
+  { disc = 2, n = 10, title = "La Marche arrière", mbid = "df54a368-2ceb-4136-b180-5e013ec5b3ed" },
+]
+
+[[release]]
+mbid = "46638c3a-01d6-3b96-946c-f3a76e83e1cb"
+title = "Salvador / Boris Vian"
+type = "album"
+date = "1979"
+tracks = [
+  { n = 1, title = "Au bal chez les anges", mbid = "9d8dd363-7b8a-4642-a8c6-1738e1c3605f" },
+  { n = 2, title = "Tout au fond de mon cœur", mbid = "8229956e-725d-4ad9-9b84-7f20c17cf166" },
+  { n = 3, title = "Au bal aux ballots", mbid = "ba6193f2-9d63-427b-816d-a712e07eb01b" },
+  { n = 4, title = "Quand le compositeur", mbid = "20fe8e20-3558-4b08-977e-af1fe7d7a6f2" },
+  { n = 5, title = "Un air comme ça", mbid = "f0e0005e-f7ab-4584-b299-dfeb668b8e05" },
+  { n = 6, title = "L’Amour", mbid = "5502832f-d0ff-4052-9d71-3f61423b8f68" },
+  { n = 7, title = "C’était pour jouer", mbid = "b9259263-c00e-4ed8-86dc-6cc8c7d91ce4" },
+  { n = 8, title = "Dérouillade blues", mbid = "4dd81ea2-f428-4f3a-93dc-2c21d239fb1a" },
+  { n = 9, title = "Je me souviens de vous", mbid = "dc15e6d6-82f2-465e-8065-0bd17e14cdcb" },
+  { n = 10, title = "Ave Maria des pêcheurs", mbid = "2a94a3dd-988e-4266-ae8d-309172a8d208" },
+  { n = 11, title = "Ma petite amie", mbid = "2b0a8b20-9955-4329-bcc8-afdaae19b6b7" },
+  { n = 12, title = "Le Voyeur", mbid = "877c0635-20af-4c1c-807b-f9c61bac9960" },
+]
+
+[[release]]
+mbid = "68b26dde-d8a8-46b2-873a-f8eded1b1570"
+title = "Boris 'Super' Vian"
+type = "album"
+date = "1985"
+tracks = [
+  { n = 1, title = "Les Joyeux Bouchers", mbid = "87b82a10-a68e-49b5-8813-020b5db0ada6" },
+  { n = 2, title = "Chantez", mbid = "62e618f2-9e72-4ad8-b2d0-d701c6215e50" },
+  { n = 3, title = "Confidences, jamais vu", mbid = "221412ad-064a-49bc-9f8b-4b3795b868c7" },
+  { n = 4, title = "Arthur", mbid = "21ec30ea-c902-492e-ad56-e5f2507cf12d" },
+  { n = 5, title = "Frankenstein", mbid = "15d90774-0251-4618-a16e-d39a8cfefcf0" },
+  { n = 6, title = "Cantate des boîtes", mbid = "688f677d-c8de-4412-ba54-c4bc2a653e22" },
+  { n = 7, title = "Dans mon lit", mbid = "a992f00b-3586-4fb8-aa88-230e8d5ee2ac" },
+  { n = 8, title = "Le Déserteur", mbid = "9cf15ae2-11ea-423e-b7d6-44c8f25fd71e" },
+  { n = 9, title = "La Marche arrière", mbid = "40a28634-aadc-434d-bf3f-4c0431c33553" },
+  { n = 10, title = "Trompette d'occasion", mbid = "c6c73736-e174-4e21-ab54-a77cff8fadd0" },
+  { n = 11, title = "Valse jaune", mbid = "882bf820-2ec0-4a0e-8a16-19ad90eff445" },
+  { n = 12, title = "Terre-Lune", mbid = "98ff35fd-9a5f-41c4-bc7a-5bd70045a9af" },
+  { n = 13, title = "La Bande à Bonnot : L'Époque légendaire", mbid = "01bcc6d5-93cc-44a0-84aa-29b93b82ab46" },
+  { n = 14, title = "La Bande à Bonnot : L'Enfance de Bonnot", mbid = "c43abd12-c729-43e5-b20b-8f1856743d2f" },
+  { n = 15, title = "La Bande à Bonnot : Venez donc voir", mbid = "8ee054d1-4852-49fa-bc42-ee7cce5e691c" },
+  { n = 16, title = "La Bande à Bonnot : La Complainte de Bonnot", mbid = "8a3eaf37-e920-46cc-b4b5-4d12290ec348" },
+]
+
+[[release]]
+mbid = "8b3d543a-129b-44fe-a344-bb4662890e41"
+title = "Une heure passée avec Boris Vian : Chansons, textes et poèmes"
+type = "album"
+date = "1987"
+tracks = [
+  { n = 1, title = "Éléments d'une biographie de Boris Vian / Ne vous mariez pas les filles", mbid = "4abf3f5f-f9d7-4047-ab90-73de1fc68451" },
+  { n = 2, title = "La vie c'est comme une dent / Chantez", mbid = "df9f31a6-fd8b-4646-9ec9-b8657a43466b" },
+  { n = 3, title = "Tout a été dit cent fois / J'suis snob", mbid = "5a719eda-efcf-48b2-9467-60872046b48c" },
+  { n = 4, title = "Cinématographe", mbid = "eab0e3cf-2942-4f2c-a4b4-d6ccf513b086" },
+  { n = 5, title = "Dire des idioties de nos jours / Les Pirates", mbid = "d89d9c51-114b-4af8-8c6d-a0453eb6e361" },
+  { n = 6, title = "Des tas d'cadeaux", mbid = "ed1d0681-2327-4477-b919-e6c401f13e6e" },
+  { n = 7, title = "Un mort, c'est bien, c'est complet / Le Prisonnier", mbid = "faa83cb3-2d8c-4c58-a420-5d9d788de2ea" },
+  { n = 8, title = "Un uniforme, c'est un avant-projet de cercueil / Tango des matelots", mbid = "c86e0aba-37b0-4eae-be23-c4d9ebb44edd" },
+  { n = 9, title = "Bref, pour vous résumer la situation / L'Anguille", mbid = "62204313-a064-47af-93a5-92091d13cdb9" },
+  { n = 10, title = "Un humoriste n'a pas le droit d'être gai / Le Fêtard", mbid = "d1d17375-04a0-49e9-84aa-b0b5f17f51c9" },
+  { n = 11, title = "Je passe le plus clair de mon temps à l'obscurcir / Blues pour Jean Martin", mbid = "ccd71fcc-bd70-4594-88db-ba69030efd61" },
+  { n = 12, title = "À l'endroit où les fleuves se jettent dans la mer / Valse jaune", mbid = "b6c6ea70-5a56-46d5-b676-2597d35fb72b" },
+  { n = 13, title = "Je voudrais pas crever", mbid = "413bcf96-efba-44af-a2c0-f1645c83f125" },
+  { n = 14, title = "Un jour", mbid = "51141e61-d87e-4cea-a2f1-39052bbcc376" },
+  { n = 15, title = "Valse dingue", mbid = "9080ff54-0b92-4b50-85ed-72017861daa2" },
+  { n = 16, title = "Chanson de Lancelot", mbid = "d58401a7-6fcb-4501-8083-41351b845e3b" },
+  { n = 17, title = "Les Frères", mbid = "cfb35996-792b-4e7b-a7aa-6a3088635e35" },
+  { n = 18, title = "L'Arrache-cœur", mbid = "34d38f78-de7f-4eca-ba28-296a39462b5a" },
+  { n = 19, title = "Le Déserteur", mbid = "d13ee056-5d67-4c11-9600-2b6e7cdadef1" },
+  { n = 20, title = "Dernière Valse", mbid = "0532fe77-09b8-4650-92bf-f4d0655adc99" },
+  { n = 21, title = "Paris, le 15 décembre 1999…", mbid = "279b1d05-cd02-4ed5-b4f9-c2df6c231fdc" },
+]
+
+[[release]]
+mbid = "0729585a-702c-4b2e-9843-a14a93ac8c6a"
+title = "Boris Vian et les zazous"
+type = "album"
+date = "1990"
+tracks = [
+  { n = 1, title = "Oui !", mbid = "f1653d7f-1992-4d4f-8dae-372404d1ef6f" },
+  { n = 2, title = "Ça s'fait", mbid = "ee759636-c589-40e5-bc5f-cd1d0f2e0c2f" },
+  { n = 3, title = "Le Déserteur", mbid = "252d1c83-e25d-4c90-9a74-fe399f0f2d09" },
+  { n = 4, title = "Rock and Roll Mops", mbid = "034e3518-5a11-48fa-bcf7-9fa50de68f59" },
+  { n = 5, title = "Je bois", mbid = "aee8f03b-1fd0-4f65-ae1b-b3675278ce76" },
+  { n = 6, title = "Les Indiens", mbid = "743649f1-d392-4bd4-8b59-6ea3e607293d" },
+  { n = 7, title = "Elle était swing", mbid = "84834187-d14b-4a8b-8afb-39db65897f01" },
+  { n = 8, title = "Blouse du dentiste", mbid = "37f1baf7-1a2c-4184-8c4d-b63ee069c9d3" },
+  { n = 9, title = "Fais-moi mal Johnny", mbid = "ffd9a319-6734-4565-8f41-89e3f49b2f45" },
+  { n = 10, title = "Une bonne paire de claques dans la gueule", mbid = "c7ab908e-bfdf-4a03-9f40-38363b14e80d" },
+  { n = 11, title = "Quand Betty fait boop", mbid = "83d75cac-7332-449f-aa41-78f3d041b473" },
+  { n = 12, title = "Atchoum Swing", mbid = "51cfcfd6-9cba-49e9-816a-a1240bf418ef" },
+  { n = 13, title = "Tiger Rag", mbid = "d4c68902-e25c-48f8-af9a-eccf4f914160" },
+  { n = 14, title = "J'suis snob", mbid = "b1194bde-0dc5-491e-8e9b-ad8c74e66f68" },
+  { n = 15, title = "On n'est pas là pour se faire engueuler", mbid = "69a7121a-241a-417a-993c-05f1bc58a82f" },
+  { n = 16, title = "It's the Be Bop", mbid = "afda8e21-291c-4c06-a7be-6f9b83bdae31" },
+  { n = 17, title = "Ah ! si y avait pas ton père", mbid = "64a4ece7-1449-4aa0-b955-3f4e81c9d963" },
+]
+
+[[release]]
+mbid = "447844f1-b841-495f-b1ea-1eccffacc04f"
+title = "Luís Madureira canta Boris Vian"
+type = "album"
+date = "1994"
+tracks = [
+  { n = 1, title = "Musique mécanique", mbid = "9711d8f2-8819-42f8-8b2a-52a3c374cf7d" },
+  { n = 2, title = "Complainte du progrès", mbid = "d9fc14ee-fa9f-4757-8a04-af8a9cb975b8" },
+  { n = 3, title = "Rock and Roll mops", mbid = "03ec92a9-cc2d-4be9-a84a-4199de2a386f" },
+  { n = 4, title = "À la pêche des cœurs", mbid = "a0cd0633-f82e-4a67-81cd-bcc29bc2c4b8" },
+  { n = 5, title = "Cinématographe", mbid = "f29cba1b-7b33-43a2-85e4-cdb159c22610" },
+  { n = 6, title = "Le Petit Commerce", mbid = "8c642bf2-5953-4fba-964d-e42b8f5b24d8" },
+  { n = 7, title = "La Java des bombes atomiques", mbid = "174b1592-4ce2-42b4-a592-394fff909eaf" },
+  { n = 8, title = "Le Déserteur", mbid = "cdc32555-16ec-4f08-a409-a632a58d1285" },
+  { n = 9, title = "Moi, mon Paris", mbid = "d0fb15e7-acd3-4990-835a-e590d13e0cf0" },
+  { n = 10, title = "Barcelone", mbid = "c10f06ec-2655-44d0-9a16-02dc49ae3509" },
+  { n = 11, title = "Bal de Vienne", mbid = "217f6baf-b63e-4881-99bd-86d2d04035b2" },
+  { n = 12, title = "Mozart avec nous", mbid = "c6c38f96-5ef2-4fa0-8e61-01c463155c71" },
+  { n = 13, title = "Je suis snob", mbid = "60f1db82-fe1a-44b7-bd10-e82af5876d7d" },
+  { n = 14, title = "Je bois", mbid = "1702997c-8993-46c0-bd6b-e260f998404a" },
+  { n = 15, title = "La vie c'est comme une dent", mbid = "07a5ba26-d6c3-4060-a84d-ba5f508fc4e7" },
+  { n = 16, title = "On n'est pas là pour se faire engueuler", mbid = "c6eb8c74-077a-4c4b-b100-971029f31148" },
+]
+
+[[release]]
+mbid = "c7eeac43-5faf-44e0-af18-40367daf76f2"
+title = "Pur Vian de bœuf : Onze chansons de Boris Vian"
+type = "album"
+date = "1994"
+tracks = [
+  { n = 1, title = "Chaperon rock", mbid = "f9a41db0-b407-4452-9a9f-f40a076cd4e1" },
+  { n = 2, title = "La Complainte du progrès", mbid = "4c945763-690b-4a0b-8b93-84942059734c" },
+  { n = 3, title = "C'est le be bop", mbid = "79b938e4-0e34-4d6d-b966-f084b53a0efb" },
+  { n = 4, title = "Eh, mama !", mbid = "672e8ee7-b210-4242-b822-ca5d8bf884ac" },
+  { n = 5, title = "Con-plainte des con-tribuables", mbid = "82b41a08-3405-4889-aada-55c94d9f0d24" },
+  { n = 6, title = "Dis-moi que tu m'aimes rock", mbid = "fe201548-a27f-4bc8-abfc-922378d41f71" },
+  { n = 7, title = "Poker blues", mbid = "a1d2bf5f-33ea-4cc6-942c-e58a0e5e986f" },
+  { n = 8, title = "Les Joyeux Bouchers", mbid = "ebe00000-86d7-406f-baf8-76f61c25192a" },
+  { n = 9, title = "Bourrée de complexes", mbid = "80bb97ad-2628-4593-9dba-c8ab2e732f89" },
+  { n = 10, title = "Rock hoquet", mbid = "ad5df8d1-e70e-4be6-a893-abe9cefc2860" },
+  { n = 11, title = "À la manière de Brassens", mbid = "b04cd609-aa5d-40be-8a2b-93b5eb9b4b63" },
+]
+
+[[release]]
+mbid = "140247d3-e52a-3b63-906e-90f45e9a808c"
+title = "Hjärtkniparen"
+type = "ep"
+date = "1998"
+tracks = [
+  { n = 1, title = "Le Déserteur", mbid = "d4422939-bfcc-42c9-974c-20954d4d1f63" },
+  { n = 2, title = "Cinématographe", mbid = "ede51de7-2db4-48f0-847f-578f597ddb3f" },
+  { n = 3, title = "J'suis snob", mbid = "df19f31a-ecbe-4f6b-b59b-8ddf8d448819" },
+  { n = 4, title = "La Java des chaussettes à clous", mbid = "f177eb85-09bb-4a00-adea-f90b39ac07e1" },
+]
+
+[[release]]
+mbid = "c62f1bac-128b-4e03-99e1-a5f40990c611"
+title = "Jazz à Saint-Germain"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "Dada Strain", mbid = "7617136f-2a23-4820-87fb-6154f5bdc572" },
+  { n = 2, title = "Jazz Me Blues", mbid = "ebcc24e2-ca03-4a9e-a085-c05748336188" },
+  { n = 3, title = "Muskrat Ramble", mbid = "efdbf420-3f08-493b-a8f7-24da6dc37fe4" },
+  { n = 4, title = "Tin Roof Blues", mbid = "39976207-e661-4d25-8f5f-0711a9a79e88" },
+  { n = 5, title = "I’ve Found a New Baby", mbid = "3e19608c-8a3f-4025-bf03-0a10b50980b9" },
+  { n = 6, title = "Jazz Me Blues", mbid = "a5c72115-3529-4a0a-a31d-1efcd3439b56" },
+  { n = 7, title = "Whispering", mbid = "226f37bb-f528-4507-aa28-fa051afa6f28" },
+  { n = 8, title = "Basin Street Blues", mbid = "5f686ab6-1e80-409f-8a76-ce4f8941be57" },
+  { n = 9, title = "Rose Room", mbid = "863c0611-a914-4cfc-b22e-13fc5f8ce320" },
+  { n = 10, title = "Time’s a Wastin’", mbid = "cb354ffb-4aab-45ce-9c96-184289aaa0f4" },
+  { n = 11, title = "Sweet and Be Bop", mbid = "d31c39e8-cd03-47ce-8a44-768eaac52963" },
+  { n = 12, title = "Rosetta", mbid = "e0f62e82-1a3c-4f46-8694-7bde02e3def7" },
+  { n = 13, title = "Que reste-t-il de nos amours ?", mbid = "c3e71fd9-fd30-411e-a29a-f87d6955fe1c" },
+  { n = 14, title = "I’ve Found a New Baby", mbid = "ac8b228c-dbae-4737-942e-5a566dde427c" },
+  { n = 15, title = "Honeysuckle Rose", mbid = "ea2e5b93-5781-4607-ae4a-347af558e8dd" },
+]
+
+[[release]]
+mbid = "cf2c1ef3-eca8-4b3f-a0dd-838f45455799"
+title = "Boris Vian"
+type = "album"
+date = "2001"
+tracks = [
+  { n = 1, title = "Les Joyeux Bouchers", mbid = "f27b791d-40e3-44e5-a8b9-e0798cbb9f63" },
+  { n = 2, title = "Cinématographe", mbid = "ede51de7-2db4-48f0-847f-578f597ddb3f" },
+  { n = 3, title = "Fais-moi mal Johnny", mbid = "63470006-c160-41ee-b71c-0edd4cc86be4" },
+  { n = 4, title = "La Java des bombes atomiques", mbid = "32f6e537-57b6-46a3-ad49-1d24bc8262e1" },
+  { n = 5, title = "La Java des bombes atomiques", mbid = "e665d140-58e4-45a6-895e-f9e18d1ac7da" },
+  { n = 6, title = "Je bois", mbid = "b9f604db-e11d-46b8-8079-4deae9a71131" },
+  { n = 7, title = "Juste le temps de vivre (Poème)", mbid = "c6925eeb-2183-4f0e-8a5a-737b3321e01a" },
+  { n = 8, title = "Le Déserteur", mbid = "d4422939-bfcc-42c9-974c-20954d4d1f63" },
+  { n = 9, title = "Le Petit Commerce", mbid = "8fea6e80-58f4-45d5-8c13-9a8a143e4f80" },
+  { n = 10, title = "Je suis snob", mbid = "c062ea5c-4f10-4355-952e-b0b7291d8280" },
+  { n = 11, title = "La Java martienne", mbid = "5d6fc065-8121-4930-afdf-46aa728e0817" },
+  { n = 12, title = "Complainte du progrès \"Les Arts ménagers\"", mbid = "6ff0d7c8-c3b2-47cc-bae5-2b6c3473f0ce" },
+  { n = 13, title = "On n'est pas là pour se faire eng…", mbid = "d4262867-c553-4bb4-9650-cf3b355e67d4" },
+  { n = 14, title = "Bourrée de complexes", mbid = "f2f2fe66-a53f-4da9-a99f-43cdf6998693" },
+]
+
+[[release]]
+mbid = "645ac18f-5a6b-3045-8bff-ec256471189a"
+title = "Letícia Coura canta Boris Vian"
+type = "album"
+date = "2001"
+tracks = [
+  { n = 1, title = "Balada triste do progresso (As artes domésticas)", mbid = "919230a4-fbab-40b2-a40e-bd626058f66f" },
+  { n = 2, title = "Sou esnobe", mbid = "bdff51bd-35ce-421d-a89e-2dbd5934dce3" },
+  { n = 3, title = "Musique mécanique", mbid = "67eecdf1-6b5a-47dd-809a-bae0de4ded6e" },
+  { n = 4, title = "Je bois", mbid = "75632858-4ca9-4ec6-ab88-dc086e125f37" },
+  { n = 5, title = "Moi, mon Paris", mbid = "b9e2aadc-c38f-4440-ab8e-0416d3929c5f" },
+  { n = 6, title = "Bate em mim", mbid = "19f72a6c-c9cb-4688-a00c-b6c6da6efc4b" },
+  { n = 7, title = "Os açougueiros felizes", mbid = "0be528f3-9d63-4fa2-bb69-25cd2bd84cfd" },
+  { n = 8, title = "O pequeno comércio", mbid = "877bedd0-61cd-4e79-aefa-5a70e9e78570" },
+  { n = 9, title = "Ah, se eu tivesse um real!..", mbid = "235625b2-adfb-482d-ae3f-b1f8b4b0f872" },
+]
+
+[[release]]
+mbid = "59e16681-3293-4e16-8f93-d7bb95860f0f"
+title = "J'suis snob ! (Un voyage au paradis avec Boris Vian)"
+type = "album"
+date = "2002"
+tracks = [
+  { n = 1, title = "Fais-moi mal Johnny", mbid = "0d58963f-7e5b-43d5-bf36-6ca3d46760f8" },
+  { n = 2, title = "J'suis snob", mbid = "61d06aa4-909d-44ac-9d21-36f1850ee4ce" },
+  { n = 3, title = "On n'est pas là pour se faire engueuler", mbid = "2f1d2e85-10b8-4a16-ac5e-1e2ef8f70565" },
+  { n = 4, title = "La Complainte du progrès", mbid = "8a5925ad-4798-4050-a836-9a4c3791fc2d" },
+  { n = 5, title = "À Cannes cet été", mbid = "06f07abe-7dfe-4457-b5d5-d87a76893cd1" },
+  { n = 6, title = "Ça pince", mbid = "b8e4d481-0e17-4556-a682-f8b3569dff4a" },
+  { n = 7, title = "Donne, donne, donne", mbid = "23f708bd-9852-4177-bfae-8e06b0cb088e" },
+  { n = 8, title = "Ne vous mariez pas les filles", mbid = "40dac02a-1c0c-41e6-b722-a765063dc0af" },
+  { n = 9, title = "La Java martienne", mbid = "7f4e5c4f-1ec2-40cd-9f90-91e00862a52d" },
+  { n = 10, title = "J'en ai marre de l'amour", mbid = "79082a27-b292-4ffa-b128-a36c71b77a86" },
+  { n = 11, title = "La Danse du chat", mbid = "cbab08ee-77a4-41d9-81d3-44eb99c2244e" },
+  { n = 12, title = "Je suis mordue", mbid = "2429b7f9-667d-405c-9498-4ed6577534aa" },
+  { n = 13, title = "Frankie & Johnny", mbid = "cf59c315-0848-404d-91b7-a2ba097642db" },
+  { n = 14, title = "Chez Duke Ellington", mbid = "6d1d5f5d-385e-46ff-b2c3-498a3734a08d" },
+  { n = 15, title = "Strip rock", mbid = "d8028353-a6f5-4f0a-9b6f-86c1e7b12ecb" },
+  { n = 16, title = "Voyage au paradis", mbid = "7450190d-ebb7-40bf-8cf8-ec017e9697cf" },
+]
+
+[[release]]
+mbid = "d6e55952-9e8b-4090-b6f0-39c2862c5ecf"
+title = "Inédits radiophoniques"
+type = "album"
+date = "2003-08-29"
+spotify = "4s6UF47A7REt4BPh6lmwHF"
+tracks = [
+  { n = 1, title = "Annonce et présentation de l’orchestre de Boris Vian (25.10.1947)", mbid = "5269b330-3d8a-4909-a586-5bd52b1d8971" },
+  { n = 2, title = "Basin Street Blues", mbid = "ce4e27e1-b456-4e89-ba7e-66cf18895c04" },
+  { n = 3, title = "Sweet and Be Bop", mbid = "72401270-4881-480d-9b76-8e34c781b6ed" },
+  { n = 4, title = "Rose Room", mbid = "c909303e-58d6-454a-8029-554dbc0e9f41" },
+  { n = 5, title = "Time’s a Wastin’", mbid = "cb354ffb-4aab-45ce-9c96-184289aaa0f4" },
+  { n = 6, title = "Introduction de l’orchestre de Boris Vian / Si j’avais 3F50 (12.05.1947)", mbid = "74d22e67-b935-4cd1-9a4f-d7300cb1b142" },
+  { n = 7, title = "Reportage sur l’orchestre de Boris Vian (12.05.1947)", mbid = "9f92b321-5811-4df2-82b7-fbe8bfaa00bf" },
+  { n = 8, title = "Rencontre avec Duke Ellington (7.04.1950)", mbid = "54cb0be2-08a4-4b2e-9600-fb3cc4020f8c" },
+  { n = 9, title = "Introduction de l’émission « Jazz Parade » (4.07.1949)", mbid = "a9af89f9-f42b-42d6-a02d-af5540218c52" },
+  { n = 10, title = "Cheatin’ on Me (3.01.1939)", mbid = "4a89e064-c959-48c6-b3f1-6eb98d8a593a" },
+  { n = 11, title = "Commentaire de Boris Vian", mbid = "537e28dd-e39b-40b9-86ff-d7e92210970f" },
+  { n = 12, title = "Love in My Heart (7.07.1937)", mbid = "29bf0a14-5275-4314-b49f-26e486480ef5" },
+  { n = 13, title = "Commentaire de Boris Vian", mbid = "670e41d3-adfd-49f2-8b55-dd8791e46288" },
+  { n = 14, title = "Blue Goose (28.05.1940)", mbid = "abf684eb-d41e-48f6-9cc7-b86847fb97e6" },
+  { n = 15, title = "Commentaire de Boris Vian", mbid = "37078e9e-cb09-469c-8286-0cf57149228e" },
+  { n = 16, title = "Sugar Hill Shim Sham (7.07.1937)", mbid = "5e8a647d-a981-4a87-a8db-85f40612639b" },
+  { n = 17, title = "Commentaire de Boris Vian", mbid = "06c34e1a-3bee-4825-917f-966b406d269a" },
+  { n = 18, title = "Main Stem (26.06.1942)", mbid = "27da189a-008a-4a39-a7f6-512a428276a4" },
+  { n = 19, title = "Commentaire de Boris Vian", mbid = "a8f85183-da56-4959-a9cd-f03eca36c600" },
+  { n = 20, title = "Manteca (30.12.1947)", mbid = "e14a3bf3-76af-4808-b75c-78c54d75eee4" },
+  { n = 21, title = "Good Bait (30.12.1947)", mbid = "fa28b4b0-9e9f-4df8-a7b6-d54bddc78033" },
+  { n = 22, title = "Commentaire de Boris Vian, conclusion et portrait de Boris Vian par Frank Ténot", mbid = "1e0ce4a9-89ad-4058-a91a-531d3157dfcd" },
+  { n = 23, title = "J’suis snob (23.02.1955)", mbid = "ebefe607-712b-4c7f-9127-912b45d7afa1" },
+  { n = 24, title = "On n’est pas là pour se faire engu… (23.02.1955)", mbid = "0231f975-ee66-49f0-8d96-01192f192d2c" },
+  { n = 25, title = "Entretien Eddie Barclay et Boris Vian (mai 1959)", mbid = "f74c799d-b38a-42c0-92e8-4664eeb2768d" },
+  { n = 26, title = "Apprentissage et exécution de la chanson-danse « Poireau-Pomme de terre » (2.02.1957), version « bourrée »", mbid = "9d4651e2-5b11-436f-8e45-bd84945b668f" },
+  { n = 27, title = "Poireau-Pomme de terre, version « bourrée »", mbid = "11503911-9d81-47ab-aad9-b525a9424a44" },
+  { n = 28, title = "Poireau-Pomme de terre, version « bourrée »", mbid = "0f364acb-719b-41dd-91a3-f4894f9aa42b" },
+  { n = 29, title = "Poireau-Pomme de terre, version « jazz »", mbid = "22cad87e-85f7-41ba-a900-c81147ec3661" },
+  { n = 30, title = "« Tagada d'honneur »", mbid = "2ffda9ef-3eb2-46ae-a520-15dc3b304ec8" },
+]
+
+[[release]]
+mbid = "db9304ea-627a-4404-80f2-29237138c915"
+title = "Boris Vian : Je voudrais pas crever (Poètes & Chansons)"
+type = "album"
+date = "2005"
+tracks = [
+  { n = 1, title = "Je voudrais pas crever", mbid = "962bf42d-6fb1-4520-a51a-789f1b3440da" },
+  { n = 2, title = "Pourquoi que je vis", mbid = "35c6eedb-5d21-41fd-aae8-5be39f7e7908" },
+  { n = 3, title = "La vie, c'est comme une dent", mbid = "87e445c0-8c95-41f8-b562-b0fde746ce9a" },
+  { n = 4, title = "Y avait une lampe de cuivre", mbid = "d6d9fa2c-5e91-4b1a-a718-f22ff3bb42c5" },
+  { n = 5, title = "Quand j'aurai du vent dans mon crâne", mbid = "ef702013-1998-4b31-b452-ace803400c81" },
+  { n = 6, title = "Je n'ai plus très envie", mbid = "d1072b98-f9a5-47cd-8e8d-30735cf73470" },
+  { n = 7, title = "Si j'étais pohéteû", mbid = "98289901-32b7-42b0-8b87-3b163df6f8a2" },
+  { n = 8, title = "J'ai acheté du pain dur", mbid = "8977c138-752b-44e6-95ca-2d00bdbb9581" },
+  { n = 9, title = "Y a du soleil dans la rue", mbid = "aaee4deb-f04e-4533-a2c1-3e554161b17e" },
+  { n = 10, title = "Un homme tout nu marchait", mbid = "3db15b5a-ac20-4e91-968e-0af9ccb67577" },
+  { n = 11, title = "J'ai mal à ma rapière", mbid = "af8118af-f027-4af1-bc58-fdc7ab46ab23" },
+  { n = 12, title = "Ils cassent le monde", mbid = "6b452f42-f85b-42e0-a79c-87a5ab859467" },
+  { n = 13, title = "Un de plus", mbid = "25950f58-566a-401d-86e1-9ebdc1ef1285" },
+  { n = 14, title = "J'aimerais", mbid = "aca48897-6bfb-42cc-9481-317ae53ccc33" },
+  { n = 15, title = "Donnez le si", mbid = "8055de32-c36a-4506-b0a9-195795d59375" },
+  { n = 16, title = "Un poète", mbid = "06ab18d0-a294-49f4-a9ef-39ee0e6d3a68" },
+  { n = 17, title = "Si les poètes étaient moins bêtes", mbid = "e4eefba3-c663-4018-8cd8-ba0a82389ad0" },
+  { n = 18, title = "Elle serait là, si lourde", mbid = "082d0d20-c624-4452-953b-64bf63b12e91" },
+  { n = 19, title = "Y en a qui ont des trompinettes", mbid = "52d2c281-b09e-46b4-9a42-ea4309d02f9a" },
+  { n = 20, title = "Je veux une vie en forme d'arête", mbid = "6cf0e230-6d15-49e7-aae5-cbca13cc3fff" },
+  { n = 21, title = "Un jour", mbid = "add78324-ead9-4876-9b24-2c753b4de20d" },
+  { n = 22, title = "Tout a été dit cent fois", mbid = "ebd979e3-fbb1-440b-85ac-004cfa5586b6" },
+  { n = 23, title = "Je mourrai d'un cancer de la colonne vertébrale", mbid = "89d9b0cf-e564-433a-b627-addc1c3363a6" },
+]
+
+[[release]]
+mbid = "460bbd75-d0b7-4efe-b894-2c6dff9c0954"
+title = "En avant la zizique !"
+type = "album"
+date = "2008"
+tracks = [
+  { n = 1, title = "Cenere gialla", mbid = "80875452-575d-41a0-84a9-f1d947270253" },
+  { n = 2, title = "La java delle bombe atomiche", mbid = "a86bf7ba-9d44-472f-b760-8946bb09a750" },
+  { n = 3, title = "Barcelone", mbid = "dae3ef18-4a6f-44ed-9a32-1a72f0f7b8c5" },
+  { n = 4, title = "Piccolo commercio", mbid = "260b8be0-11d3-4ca0-b8ab-ab7e2e6b40fc" },
+  { n = 5, title = "Je bois", mbid = "ab3ac8a8-4225-4318-9bf9-5e1670e6517e" },
+  { n = 6, title = "La tiritera del progresso", mbid = "936adf80-882d-405f-8f62-a61a13dddf83" },
+  { n = 7, title = "Il tango degli allegri macellai", mbid = "a42fa432-d3cc-41b8-92a7-ee66d002c53b" },
+  { n = 8, title = "Son snob", mbid = "aef039ce-2b26-43a1-b982-5bbe3d0748f5" },
+  { n = 9, title = "Il disertore", mbid = "e5e282c4-4ebd-4a8b-8497-8c4c22f324bf" },
+  { n = 10, title = "Canzone contro la morte", mbid = "fe4c8fd5-cea2-4560-a7f9-b6782cd68f59" },
+  { n = 11, title = "Monsieur maquis", mbid = "e17dfd1e-48b3-4e3a-80c3-c9404d6b1542" },
+]
+
+[[release]]
+mbid = "9f836b8c-0a81-30b3-8387-3b8008d0fec0"
+title = "Boris Vian"
+type = "album"
+date = "2008-10-06"
+tracks = [
+  { n = 1, title = "¡Viva el progreso!", mbid = "e9c357a2-3655-43e3-92ec-3d6272c86f3b" },
+  { n = 2, title = "Rock'n Roll-mops", mbid = "913937e4-0c5c-4d9b-bb7f-8a8c4f91c7d4" },
+  { n = 3, title = "Beber", mbid = "010ecc62-74c1-45f5-b484-1ee0935b061c" },
+  { n = 4, title = "Snob", mbid = "0165a3fd-ab55-475c-96f4-0c5eac70844c" },
+  { n = 5, title = "Un euro con cincuenta", mbid = "64648e3c-2aa8-4796-908c-10e7ec262a61" },
+  { n = 6, title = "Relaciones peligrosas", mbid = "5a30a231-cf9c-4242-93bc-9b20369910a6" },
+  { n = 7, title = "Blues del dentista", mbid = "715fb834-26d7-437c-8210-6c5adfe10725" },
+  { n = 8, title = "4,50 €", mbid = "82618da8-0843-4966-903d-28bdb31e8faf" },
+  { n = 9, title = "El juerguista", mbid = "7f7630ee-a4c1-43e7-bd46-9142b6438129" },
+  { n = 10, title = "Java martienne", mbid = "69d69b96-51a8-41ed-a661-1afdec2aff92" },
+  { n = 11, title = "La mente obtusa", mbid = "983dcb13-a27e-418d-9666-d82ccb4725d3" },
+  { n = 12, title = "No quisiera morir", mbid = "5a8eddb4-c0d2-40b5-b0aa-2d95eba2138b" },
+  { n = 13, title = "7,50 €", mbid = "546522f4-5391-40a7-b974-123f61a4a89b" },
+  { n = 14, title = "The Deserter", mbid = "ee0caabc-978b-4c76-a51f-0fefa91e82b3" },
+  { n = 15, title = "10,50 €", mbid = "fc76cfea-3df4-4f11-9082-25503394b31c" },
+]
+
+[[release]]
+mbid = "fa2f263e-2496-4f4b-9313-7fa0ae30afc9"
+title = "Docteur Boris & Mister Vian"
+type = "album"
+date = "2009"
+tracks = [
+  { n = 1, title = "J’voudrais encore être amoureuse", mbid = "5b760e16-cb44-457c-b8f9-e82fec74b398" },
+  { n = 2, title = "Rue d’la Flemme", mbid = "8f7a8e5c-6ab2-4765-afb1-020d5de37f16" },
+  { n = 3, title = "Voyage au paradis", mbid = "f4ccbf52-aea2-400b-b2f2-fa0fe6db51c0" },
+  { n = 4, title = "J’en ai marre de l’amour", mbid = "9921941f-65bb-4687-bcfc-032ac9166ede" },
+  { n = 5, title = "Ma chansonnette", mbid = "3c3bf390-cc99-4905-8a10-18c19eaf6779" },
+  { n = 6, title = "Vous auriez bien pu", mbid = "b1c9510a-e4f6-4dbf-a4e0-fe71dc8d39c6" },
+  { n = 7, title = "Moi sans toi", mbid = "9a81759f-03a5-452d-829e-d90808728304" },
+  { n = 8, title = "Nanna’s Lied", mbid = "a7172f03-90f3-490b-a033-74ed8b837b35" },
+  { n = 9, title = "Lui, toi et moi", mbid = "813d6535-f6db-4a8c-be40-e25897a42f0a" },
+  { n = 10, title = "Toi qui as pris mon cœur", mbid = "79777d7f-82a2-412f-bc18-be0197ff3fc1" },
+  { n = 11, title = "Celui qui tient le monde dans ses mains", mbid = "7fbe33d5-6b18-4202-8849-0dd9d6117ef7" },
+]
+
+[[release]]
+mbid = "5ec187a3-ed68-43cf-9d6d-83d9333ca85a"
+title = "À Boris Vian : On n’est pas là pour se faire engueuler !"
+type = "album"
+date = "2009-06-22"
+tracks = [
+  { disc = 1, n = 1, title = "On n'est pas là pour se faire engueuler", mbid = "e0615449-65b6-4367-b091-bdf910fef8ed" },
+  { disc = 1, n = 2, title = "Complainte du progrès (Les Arts ménagers)", mbid = "f5f61437-5314-4487-affa-8bb3d3a98176" },
+  { disc = 1, n = 3, title = "Je bois", mbid = "e3154a07-bbcb-4436-9128-3d3e4b5a2183" },
+  { disc = 1, n = 4, title = "Les Joyeux Bouchers", mbid = "a50d3234-23c0-46d5-aa51-39e54a299525" },
+  { disc = 1, n = 5, title = "Natacha chien-chien", mbid = "8158d361-2dab-4cd3-9213-54a34fd740a8" },
+  { disc = 1, n = 6, title = "Blouse du dentiste", mbid = "a6797960-267b-44ea-9e42-5239a2abd949" },
+  { disc = 1, n = 7, title = "Cinématographe", mbid = "d5e41210-0170-482f-9415-898e564a19fa" },
+  { disc = 1, n = 8, title = "Bourrée de complexes", mbid = "d7dac397-41aa-4dc3-a959-e6afd4602322" },
+  { disc = 1, n = 9, title = "Fais-moi mal, Johnny", mbid = "4d7175f6-c992-4a1f-88bb-938ed27e940c" },
+  { disc = 1, n = 10, title = "La Java des bombes atomiques", mbid = "ebd77303-4cc6-4930-a9e3-84d6c1773781" },
+  { disc = 1, n = 11, title = "Ses baisers me grisaient (Kisses Sweeter Than Wine)", mbid = "69cbcc1d-f9cb-445d-9c71-52576cdebb39" },
+  { disc = 1, n = 12, title = "Quand j'aurai du vent dans mon crâne", mbid = "cd39d319-2e59-485e-8669-9430578663bd" },
+  { disc = 1, n = 13, title = "Rock and roll-mops", mbid = "7d25a8d6-1c52-45f0-8892-35707df7bda1" },
+  { disc = 1, n = 14, title = "Barcelone", mbid = "834bb95b-7ea1-496e-9ad9-26e968f17ed1" },
+  { disc = 1, n = 15, title = "J'suis snob", mbid = "83dd9da3-02e7-4aad-9b0f-291491510c09" },
+  { disc = 1, n = 16, title = "Monsieur le jazz", mbid = "06a0ec23-a668-4cc4-879c-70f978f92966" },
+  { disc = 1, n = 17, title = "L'Âme slave", mbid = "92c3b98e-d183-4c63-9d25-117af7db9cb9" },
+  { disc = 1, n = 18, title = "Faux frère (Bird Dog)", mbid = "22fa2fe1-9233-46be-b0e1-a1c381de67f7" },
+  { disc = 1, n = 19, title = "Le Déserteur", mbid = "7e36243b-2d89-4b56-a894-b219afe47d37" },
+  { disc = 2, n = 1, title = "C'est ici…", mbid = "bf69d3d8-8dc3-4ae1-bcfc-80f29c464aa0" },
+  { disc = 2, n = 2, title = "J'suis snob (version femme)", mbid = "8c4fa52d-3337-4782-aab2-b945da68515e" },
+  { disc = 2, n = 3, title = "Ballade du lapin", mbid = "9a96df29-5e8d-4769-bdb8-ee1d0d2f46f2" },
+  { disc = 2, n = 4, title = "Terre-Lune", mbid = "c319f856-3320-43e8-b3a1-b5c0ce5f40ea" },
+  { disc = 2, n = 5, title = "Casserole-sérénade", mbid = "effe0215-78c3-4065-ad88-d2bb16be53ae" },
+  { disc = 2, n = 6, title = "Elle serait là, si lourde", mbid = "7a5c5c49-ce9c-496f-8419-e55bf475e4b9" },
+  { disc = 2, n = 7, title = "Cantate des boîtes", mbid = "c8e58c2d-97ac-42f0-be31-097d37208c31" },
+  { disc = 2, n = 8, title = "S'il pleuvait des larmes", mbid = "4cc9f397-aa4a-432a-832d-77363de83123" },
+  { disc = 2, n = 9, title = "Il est tard", mbid = "2faa4167-3b8b-46b9-92eb-55b4841629f5" },
+  { disc = 2, n = 10, title = "L'Année à l'envers", mbid = "26f66532-fab4-422b-8d77-9c2a04aa0b11" },
+  { disc = 2, n = 11, title = "Pas pour moi", mbid = "c6843751-cb28-4f23-8b31-06935757e0ac" },
+  { disc = 2, n = 12, title = "Que tu es impatiente", mbid = "288b292a-8bb8-49e7-846b-d97db883bbef" },
+  { disc = 2, n = 13, title = "Je voudrais pas crever", mbid = "c9f7d10f-1c1c-4e07-b019-494e701160ad" },
+  { disc = 2, n = 14, title = "Bientôt", mbid = "98dbaa01-d5b9-45b5-8764-39dea3e5da37" },
+  { disc = 2, n = 15, title = "Les Isles", mbid = "39c92ec6-9277-4dfe-af1a-43c697d77c07" },
+  { disc = 2, n = 16, title = "Valse des mannequins", mbid = "0d73148a-67df-434a-8d32-54375eba7503" },
+  { disc = 2, n = 17, title = "Je mourrai d'un cancer de la colonne vertébrale", mbid = "ef71b35d-7d30-42fb-9f24-0f92a324dca0" },
+  { disc = 2, n = 18, title = "La Neige", mbid = "1d85e4e4-af5c-48f5-b2c4-1c267273ee6f" },
+  { disc = 2, n = 19, title = "La Marche du concombre", mbid = "d4a87194-3acf-4e83-bf17-6556de1a8f14" },
+]
+
+[[release]]
+mbid = "5e90b1ee-a32e-4539-823e-a0b889765529"
+title = "Boris Vian à toujours..."
+type = "album"
+date = "2011-06-06"
+tracks = [
+  { n = 1, title = "Lui, toi et moi (The Song Is You)", mbid = "f4c8b2d8-8a6e-4795-915c-cb26948839da" },
+  { n = 2, title = "Vous auriez bien pu (Bewitched, Bothered and Bewildered)", mbid = "d4149728-562e-4b62-ab00-39939ee1958a" },
+  { n = 3, title = "Prouve-le (Show Me)", mbid = "3bc36c2f-1d2d-48eb-bd01-3ec98311c369" },
+  { n = 4, title = "Tu triches (Fibbin')", mbid = "b66b4e9f-a168-4923-a4c2-6e440e358ddf" },
+  { n = 5, title = "Il faut me jurer de m'aimer", mbid = "cdb79e52-c0de-411f-b37b-bda862a74a51" },
+  { n = 6, title = "Chez Duke Ellington (Duke's Place)", mbid = "15a524ee-655f-47c1-b27c-4bc6058a0de6" },
+  { n = 7, title = "Autour de minuit ('Round Midnight)", mbid = "1d0db644-f6b2-4f80-859f-c30ecbf6e91b" },
+  { n = 8, title = "Paris la nuit", mbid = "cabcd9f1-1e43-4452-b9b2-55c522ecfb69" },
+  { n = 9, title = "J'suis mordue (I Got It Bad and That Ain't Good)", mbid = "f2f21959-f718-44a9-93ef-2a6917c8faf5" },
+  { n = 10, title = "Pour bercer ma peine", mbid = "6767d23e-52d4-4e4d-be2f-1a1ded1af321" },
+  { n = 11, title = "Essayons", mbid = "d7beda0d-ef35-404e-a56d-60d00a9d0c40" },
+  { n = 12, title = "Faut être gentils", mbid = "d2cd20ac-6101-4d44-a866-eaece8b3186d" },
+  { n = 13, title = "Mon Dieu quel plaisir de vieillir (I'm Glad I'm Not Young Anymore)", mbid = "5fa87645-9179-4797-afa2-ccbcf43be5ec" },
+  { n = 14, title = "Yvette", mbid = "8c08ae67-fa34-474e-94a0-a2592d7ca9b4" },
+  { n = 15, title = "Un oiseau", mbid = "d23001c0-cfdc-4a70-8d29-c256eee032eb" },
+  { n = 16, title = "Cueille la vie", mbid = "4c85671c-6a8c-4b49-8e7e-bf9735c00183" },
+  { n = 17, title = "Pour chercher une chanson", mbid = "38227f74-8ead-4629-a5d8-bbf25d58fae3" },
+  { n = 18, title = "Rue d'la Flemme (Easy Street)", mbid = "cd3d0fa0-fcce-44cc-9d52-7f9710724b62" },
+  { n = 19, title = "Sermonette", mbid = "4a92c565-bedd-47a5-8ccd-31b6cfeb9107" },
+  { n = 20, title = "Voyage au paradis (Get Happy)", mbid = "6f05cfc4-05fd-4468-81f3-87f1535003a9" },
+]
+
+[[release]]
+mbid = "c9f2d6ea-e4f3-46ea-b879-8653dc6d12ef"
+title = "Fais-moi mal Boris !"
+type = "ep"
+date = "2013-01-01"
+tracks = [
+  { n = 1, title = "Fais-moi mal, Johnny", mbid = "b5207f13-13ba-4c50-9754-270c12f1bb0d" },
+  { n = 2, title = "Complainte du progrès (Les Arts ménagers)", mbid = "e2e18c21-2396-4216-9817-f729e74afd5d" },
+  { n = 3, title = "Les Joyeux Bouchers", mbid = "ed7ce28c-c361-4d1e-9c13-3fa2a9ebc335" },
+  { n = 4, title = "L'Âme slave", mbid = "30b8a321-819b-4d4e-bb4c-e85033a23b07" },
+  { n = 5, title = "Quand j'aurai du vent dans mon crâne", mbid = "7382c163-f24b-4633-b7f4-93f20331c24b" },
+  { n = 6, title = "Alhambra rock", mbid = "b0966ace-b4da-43b5-a72f-ed553600976a" },
+]
+
+[[release]]
+mbid = "f4c8d6ec-4874-4dfd-bae1-47e4073ffdaa"
+title = "The French Jazz Legend (Remastered)"
+type = "album"
+date = "2020-03-20"
+tracks = [
+  { n = 1, title = "Le Déserteur (Remastered)", mbid = "d4422939-bfcc-42c9-974c-20954d4d1f63" },
+  { n = 2, title = "Cinématographe (Remastered)", mbid = "ede51de7-2db4-48f0-847f-578f597ddb3f" },
+  { n = 3, title = "Fais‐moi mal Johnny (Remastered)", mbid = "e6f246cc-8c01-45bc-8959-6c8051af16ed" },
+  { n = 4, title = "Je bois (Remastered)", mbid = "b9f604db-e11d-46b8-8079-4deae9a71131" },
+  { n = 5, title = "Java des bombes atomiques (Remastered)", mbid = "e665d140-58e4-45a6-895e-f9e18d1ac7da" },
+  { n = 6, title = "J’suis snob (Remastered)", mbid = "df19f31a-ecbe-4f6b-b59b-8ddf8d448819" },
+  { n = 7, title = "On n’est pas là (pour se faire engueuler) (Remastered)", mbid = "d4262867-c553-4bb4-9650-cf3b355e67d4" },
+  { n = 8, title = "Le Petit Commerce (Remastered)", mbid = "a41f6e89-7645-45c5-a4c6-b3b4d803952b" },
+  { n = 9, title = "Complainte du progrès (Remastered)", mbid = "6ff0d7c8-c3b2-47cc-bae5-2b6c3473f0ce" },
+  { n = 10, title = "Va t’faire cuire un œuf man (Remastered)", mbid = "057974b5-9d58-4bad-83b3-3e7a1b76cc1d" },
+  { n = 11, title = "Bourrée de complexes (Remastered)", mbid = "f2f2fe66-a53f-4da9-a99f-43cdf6998693" },
+  { n = 12, title = "La Java martienne (Remastered)", mbid = "de284dce-fb7f-44f2-8a37-db6d3dc52e8a" },
+  { n = 13, title = "Dis‐moi que tu m’aimes (Remastered)", mbid = "c9361077-6c47-42d6-ad0f-32b98dd46dd3" },
+  { n = 14, title = "Je n’peux pas m’empêcher (Remastered)", mbid = "f66b1f0c-e78e-48d0-ad0f-33eeee7c67dd" },
+  { n = 15, title = "Les Joyeux Bouchers (Remastered)", mbid = "508efcb2-2eac-4070-811f-637ee6723abe" },
+]
+
+[[release]]
+mbid = "7eda3644-9318-422c-8d74-b44e50ffe7e3"
+title = "S n o b"
+type = "album"
+date = "2020-05-28"
+tracks = [
+  { n = 1, title = "Je bois", mbid = "b9f604db-e11d-46b8-8079-4deae9a71131" },
+  { n = 2, title = "Le Petit Commerce", mbid = "400c32e9-8cd7-47d8-8eb1-ba439489bb1f" },
+  { n = 3, title = "Les Joyeux Bouchers", mbid = "508efcb2-2eac-4070-811f-637ee6723abe" },
+  { n = 4, title = "Bourrée de complexes", mbid = "f2f2fe66-a53f-4da9-a99f-43cdf6998693" },
+  { n = 5, title = "Complainte du progrès", mbid = "6ff0d7c8-c3b2-47cc-bae5-2b6c3473f0ce" },
+  { n = 6, title = "Le Déserteur", mbid = "d4422939-bfcc-42c9-974c-20954d4d1f63" },
+  { n = 7, title = "On n’est pas là", mbid = "d4262867-c553-4bb4-9650-cf3b355e67d4" },
+  { n = 8, title = "Cinématographe", mbid = "ede51de7-2db4-48f0-847f-578f597ddb3f" },
+  { n = 9, title = "Java des bombes atomiques", mbid = "e665d140-58e4-45a6-895e-f9e18d1ac7da" },
+  { n = 10, title = "J’suis snob", mbid = "df19f31a-ecbe-4f6b-b59b-8ddf8d448819" },
+  { n = 11, title = "Fais‐moi mal Johnny", mbid = "e6f246cc-8c01-45bc-8959-6c8051af16ed" },
+  { n = 12, title = "Strip rock", mbid = "415d35c6-4f7f-47f1-b212-ad40fe137919" },
+  { n = 13, title = "Rock and roll mops", mbid = "db0ea336-000a-4577-961d-d2e6d9beb641" },
+  { n = 14, title = "Va t’faire cuire un œuf", mbid = "ed91a773-7fe8-4d0c-8176-1158cfc98687" },
+  { n = 15, title = "Faut rigoler", mbid = "b29afcd5-83a3-456a-be37-3a5426c7a526" },
+  { n = 16, title = "Le Blouse du dentiste", mbid = "ce300a7b-8d8d-4465-b4f6-d2ff24ebd375" },
+  { n = 17, title = "Une bonne paire de claques", mbid = "cc08098b-d086-40b7-ac18-ddb59989dcf7" },
+  { n = 18, title = "Musique mécanique", mbid = "5eb7a556-a5f0-4613-88bc-b89920c07827" },
+  { n = 19, title = "Pan, pan, poireaux pom’de terre !", mbid = "2a3b7b54-f0cf-4b29-af40-03476e8a952c" },
+  { n = 20, title = "Le Tango interminable des perceurs de coffres‐forts", mbid = "a70f0817-0f3b-4d8b-bbc9-3ebba2d86f45" },
+]

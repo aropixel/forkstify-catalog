@@ -1,0 +1,13 @@
+format = 1
+name = "Black Sabbath"
+mbid = "5182c1d9-c7d2-4dad-afa0-ccfeada921a8"
+spotify = "5M52tdBnJaKSvOpJGz8mfZ"
+begin = "1968"
+end = "2025"
+origin = "Birmingham"
+
+tags = ["uk", "60s"]
+
+links = [
+  { to = "ozzy-osbourne", type = "member", note = "member (1997–…)" },
+]

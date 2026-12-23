@@ -1,0 +1,432 @@
+format = 1
+
+[[release]]
+mbid = "a671458d-982b-32ab-b68f-71c79a5cab7e"
+title = "Solo John / Solo Scott"
+type = "ep"
+date = "1966"
+tracks = [
+  { n = 1, title = "Sunny", mbid = "b88bf4b4-b344-4db5-849b-39ebcbe14e1f" },
+  { n = 2, title = "Come Rain or Come Shine", mbid = "b722d2ef-5928-4565-b4b6-3c09d179ed78" },
+  { n = 3, title = "The Gentle Rain", mbid = "cb4cae3c-a31f-4b00-9ac7-305963348832" },
+  { n = 4, title = "Mrs Murphy", mbid = "0160ff71-ddd7-4b42-a674-b67216184519" },
+]
+
+[[release]]
+mbid = "53b96207-668b-45f4-b17c-70491eb62ea4"
+title = "Jackie / The Plague"
+type = "single"
+date = "1967"
+tracks = [
+  { n = 1, title = "Jackie", mbid = "24183bde-5914-45e0-9af2-67a252bfbee8" },
+  { n = 2, title = "The Plague", mbid = "53550a54-5982-4522-a840-a13c57121672" },
+]
+
+[[release]]
+mbid = "68f9e639-3eef-35be-a9ff-bd75b4204e92"
+title = "Scott"
+type = "album"
+date = "1967-08"
+spotify = "7e5g6Abbfe8APJn0KSpZb0"
+tracks = [
+  { n = 1, title = "Mathilde", mbid = "e5cb39f9-737e-41f7-81ae-34a673b8854d" },
+  { n = 2, title = "Montague Terrace (in Blue)", mbid = "340dd0d3-a355-492e-8dc6-a7d1b78bc56c" },
+  { n = 3, title = "Angelica", mbid = "23f6b2d4-9e27-41bb-ac2b-69ccedc2d6ab" },
+  { n = 4, title = "The Lady Came From Baltimore", mbid = "177f92f6-dbed-4280-974d-f5354d6f13c6" },
+  { n = 5, title = "When Joanna Loved Me", mbid = "078a5e68-c831-4eb9-8b16-81e88e6fa5d1" },
+  { n = 6, title = "My Death", mbid = "e812be93-d371-4eab-b2ad-d20850842961" },
+  { n = 7, title = "The Big Hurt", mbid = "4af2ec59-e79b-497a-bc3d-ab26da084855" },
+  { n = 8, title = "Such a Small Love", mbid = "f8852772-63b8-4b50-afaa-ed0425f9e971" },
+  { n = 9, title = "You’re Gonna Hear From Me", mbid = "7a776d5e-6972-40a5-b942-ee558c14b2ae" },
+  { n = 10, title = "Through a Long and Sleepless Night", mbid = "473c234a-fe18-464a-8a51-a0adf512abc8" },
+  { n = 11, title = "Always Coming Back to You", mbid = "44a4f800-b543-4a09-bcc7-ecd6759efe09" },
+  { n = 12, title = "Amsterdam", mbid = "6ab2b7fd-a437-467f-96e9-51c4469ff146" },
+]
+
+[[release]]
+mbid = "dbab065a-1cfc-390c-aedb-d7205f0507e8"
+title = "Joanna"
+type = "single"
+date = "1968"
+tracks = [
+  { n = 1, title = "Joanna", mbid = "b70deab7-9b81-4222-aee5-1b3c2717f766" },
+  { n = 2, title = "Always Coming Back to You", mbid = "44a4f800-b543-4a09-bcc7-ecd6759efe09" },
+]
+
+[[release]]
+mbid = "e14cb590-dbcb-34fe-9860-881e1a0a1bda"
+title = "Scott 2"
+type = "album"
+date = "1968-03"
+spotify = "4bGsY4hGvqBf9XrAzA1gZ2"
+tracks = [
+  { n = 1, title = "Jackie", mbid = "d0f2f3f3-4fbb-4e1d-aafd-46a4146b2fe5" },
+  { n = 2, title = "Best of Both Worlds", mbid = "c397a432-020c-45a4-a032-303c66713fb3" },
+  { n = 3, title = "Black Sheep Boy", mbid = "0bd43407-1b99-4239-9855-5a760a8d33d3" },
+  { n = 4, title = "The Amorous Humphrey Plugg", mbid = "032d2424-1cc0-4aef-9ee2-5a1377e4c6e4" },
+  { n = 5, title = "Next", mbid = "349d1da4-70f0-4b92-9f46-addac3dc38cc" },
+  { n = 6, title = "The Girls From the Streets", mbid = "6b8d603d-8251-4b55-bace-9fd33d33160f" },
+  { n = 7, title = "Plastic Palace People", mbid = "3941cfda-f47a-454b-858f-a31279735f1b" },
+  { n = 8, title = "Wait Until Dark", mbid = "5acd10ef-82c0-4937-8877-25c72f2bc2f0" },
+  { n = 9, title = "The Girls and the Dogs", mbid = "96b249c1-3992-4964-99b2-85d7e996dd5e" },
+  { n = 10, title = "Windows of the World", mbid = "f86342f9-38f9-45de-b453-bc02f12ac7a1" },
+  { n = 11, title = "The Bridge", mbid = "1cceed7f-c1ee-4620-be2c-29f077922e1e" },
+  { n = 12, title = "Come Next Spring", mbid = "55f6cdad-5a79-4eb0-b44f-9ab276300f7b" },
+]
+
+[[release]]
+mbid = "841ff81e-1a4d-4597-bd0a-0ef0a1422406"
+title = "Lights of Cincinnati / Two Weeks Since You’ve Gone"
+type = "single"
+date = "1969"
+tracks = [
+  { n = 1, title = "Lights of Cincinnati", mbid = "5a9c36ef-d016-4a94-bfd1-98b32427c875" },
+  { n = 2, title = "Two Weeks Since You’ve Gone", mbid = "0f1254f1-f8b8-4a3b-b8f2-01965a0cfcb5" },
+]
+
+[[release]]
+mbid = "4b5d4c65-0f46-49d2-bb9c-e7ff679e7a16"
+title = "Une corde, un colt (The Rope and the Colt)"
+type = "single"
+date = "1969"
+tracks = [
+  { n = 1, title = "Une corde, un colt (The Rope and the Colt)", mbid = "6da88bcf-8828-4ac8-8400-45443d4e3513" },
+  { n = 2, title = "Concerto pour guitare (Scène d’amour)", mbid = "1ed8cfac-9595-45ca-bd90-4067a61e17a9" },
+]
+
+[[release]]
+mbid = "8aa07274-9614-3e32-9d59-79bb22a87162"
+title = "Scott 3"
+type = "album"
+date = "1969-03"
+spotify = "5ofQcOqaopFUp7VO5UYzpI"
+tracks = [
+  { n = 1, title = "It’s Raining Today", mbid = "d3737b29-f8fc-4761-9fc2-fdd5b049b913" },
+  { n = 2, title = "Copenhagen", mbid = "4e011612-8615-401b-97c3-918d237c0aa6" },
+  { n = 3, title = "Rosemary", mbid = "9f9a3bc4-6240-4026-9b73-4bcfceb271b6" },
+  { n = 4, title = "Big Louise", mbid = "d21d3d3a-6ae0-4046-89cf-7f3ff1575c9d" },
+  { n = 5, title = "We Came Through", mbid = "eca614d7-9729-46a9-b1e1-66228030783e" },
+  { n = 6, title = "Butterfly", mbid = "34a39b08-9ec2-40c9-a92e-28373bedc993" },
+  { n = 7, title = "Two Ragged Soldiers", mbid = "e53aed06-625b-44b4-a8ab-b6874f99a0d8" },
+  { n = 8, title = "30 Century Man", mbid = "38cf3bcd-a022-49b5-b2f3-9ec877d3012e" },
+  { n = 9, title = "Winter Night", mbid = "dc6773dc-26d9-480b-b77f-ea02c0acfd42" },
+  { n = 10, title = "Two Weeks Since You’ve Gone", mbid = "0f1254f1-f8b8-4a3b-b8f2-01965a0cfcb5" },
+  { n = 11, title = "Sons Of", mbid = "01c322a2-1a51-46de-bdd1-8b8af5c597fc" },
+  { n = 12, title = "Funeral Tango", mbid = "9d040f57-5609-4c21-9146-965ed82c61a4" },
+  { n = 13, title = "If You Go Away", mbid = "fbd89aae-343c-4ce6-837f-a6c37b7f6420" },
+]
+
+[[release]]
+mbid = "d160c554-cc1e-4c9e-b431-b32a6a0e3f83"
+title = "Sings Songs From His T.V. Series"
+type = "album"
+date = "1969-07"
+tracks = [
+  { n = 1, title = "Will You Still Be Mine", mbid = "b4444166-b84c-405d-bb56-77d5bc379b59" },
+  { n = 2, title = "I Have Dreamed", mbid = "176aeb35-6116-4af3-a3ba-7b4e09c735a5" },
+  { n = 3, title = "When the World Was Young", mbid = "6deb4bcc-dc97-46be-9d9a-18cf29a1c39d" },
+  { n = 4, title = "Who (Will Take My Place)", mbid = "db3bab7f-05e5-4a5f-ae61-961fc3d36f3f" },
+  { n = 5, title = "If She Walked Into My Life", mbid = "80b78060-bcd0-4281-a657-394a426b72c1" },
+  { n = 6, title = "The Impossible Dream", mbid = "fcd76867-b4da-40bb-a1e7-333366aecc7a" },
+  { n = 7, title = "The Song Is You", mbid = "89a85ed7-f1f8-4d68-b12a-ccd079611367" },
+  { n = 8, title = "The Look of Love", mbid = "36d78dc6-9faf-4b26-833b-d1463e27f002" },
+  { n = 9, title = "Country Girl", mbid = "0088759d-9f75-4832-b9b1-89ca013b0f0f" },
+  { n = 10, title = "Someone to Light Up My Life", mbid = "aa51fb1c-a292-46e5-ba08-7f41bd96af0d" },
+  { n = 11, title = "Only the Young", mbid = "ac2b8f80-345c-4d1f-89cd-7aef64c33d50" },
+  { n = 12, title = "Lost in the Stars", mbid = "5a2a295c-5ede-457a-9895-908289f5b8f0" },
+]
+
+[[release]]
+mbid = "c33d96bd-94fa-30ba-a83a-8809f34e9f76"
+title = "Scott 4"
+type = "album"
+date = "1969-11"
+spotify = "7uU2qrFZQSdQacicLXMnaJ"
+tracks = [
+  { n = 1, title = "The Seventh Seal", mbid = "0673f8f8-68c0-4b58-ba8d-5799b3910896" },
+  { n = 2, title = "On Your Own Again", mbid = "668ae095-59cc-4784-a505-19540d3bb309" },
+  { n = 3, title = "The World’s Strongest Man", mbid = "3bc7a44a-d8bd-4563-a24c-e5e98b93188a" },
+  { n = 4, title = "Angels of Ashes", mbid = "bd840c92-37b5-47fc-ae09-92143e6bd37c" },
+  { n = 5, title = "Boy Child", mbid = "5b1b98b9-fc65-49a1-858e-66f54850e950" },
+  { n = 6, title = "Hero of the War", mbid = "47a6263a-fde6-41e3-bfb2-3b680355e46e" },
+  { n = 7, title = "The Old Man’s Back Again (Dedicated to the Neo‐Stalinist Regime)", mbid = "dd30b7e0-eb60-447d-b5f8-82774ca86f3f" },
+  { n = 8, title = "Duchess", mbid = "33593fda-d7d5-47c3-9b3b-002eb18a4142" },
+  { n = 9, title = "Get Behind Me", mbid = "44213b16-aa96-46d8-9353-741612dff9b4" },
+  { n = 10, title = "Rhymes of Goodbye", mbid = "ec3df4f9-4385-4667-9fe5-ca2db0548043" },
+]
+
+[[release]]
+mbid = "c27e0b44-9ee8-39ef-89d3-172c09f7b18e"
+title = "’Til the Band Comes In"
+type = "album"
+date = "1970-12"
+spotify = "0czQnz2RGGBjpnc9cCPObL"
+tracks = [
+  { n = 1, title = "Prologue", mbid = "86660dee-a584-46ea-b121-18cd0af3bed6" },
+  { n = 2, title = "Little Things (That Keep Us Together)", mbid = "493ce513-b1e1-4e81-b2e8-c98b0e70a28d" },
+  { n = 3, title = "Joe", mbid = "e06aaa61-a064-4ef1-bfc4-7afd631de250" },
+  { n = 4, title = "Thanks for Chicago Mr James", mbid = "249cba36-2092-41d5-b5c7-768eadb7349f" },
+  { n = 5, title = "Long About Now", mbid = "3eb46147-9327-40b1-ab0a-cc4716a9092d" },
+  { n = 6, title = "Time Operator", mbid = "9cecc86a-2ee8-4f59-87b5-23ba580ffae7" },
+  { n = 7, title = "Jean the Machine", mbid = "4bb3c560-bcad-41df-be29-0f022ebbe1d1" },
+  { n = 8, title = "Cowbells Shakin’", mbid = "39e27fcb-db45-4e64-9c45-9d641cb08b12" },
+  { n = 9, title = "’Til the Band Comes In", mbid = "7f437a5f-3de0-4371-8a67-f76745398c3c" },
+  { n = 10, title = "The War Is Over (Epilogue)", mbid = "e16fea87-8e3f-44ca-b27b-a11bcd991bcb" },
+  { n = 11, title = "Stormy", mbid = "b3b110a3-8395-4b34-aa38-3387907ff7de" },
+  { n = 12, title = "The Hills of Yesterday", mbid = "1e0ba9ba-d627-448a-aced-16dd5bb872ae" },
+  { n = 13, title = "Reuben James", mbid = "cec15e9b-160c-4100-87e7-4cbd704d854a" },
+  { n = 14, title = "What Are You Doing the Rest of Your Life", mbid = "0db44146-80d6-40eb-8fb2-dbe680d2eecf" },
+  { n = 15, title = "It’s Over", mbid = "8d9d3986-84e6-44f0-936e-c85b2c7cb8f5" },
+]
+
+[[release]]
+mbid = "eaf562f4-6520-4111-8bcf-fb1d1003f441"
+title = "I Still See You / My Way Home"
+type = "single"
+date = "1971"
+tracks = [
+  { n = 1, title = "I Still See You", mbid = "fe21d991-4dbe-4920-acdc-b2931ca5e59d" },
+  { n = 2, title = "My Way Home", mbid = "87132479-cbd7-48d7-ac1e-1561ff2c6308" },
+]
+
+[[release]]
+mbid = "ee3b995a-ee57-3704-92f5-d1d1723a91b1"
+title = "The Moviegoer"
+type = "album"
+date = "1972-10"
+tracks = [
+  { n = 1, title = "This Way Mary", mbid = "a57520db-e951-441c-972d-e9da8061b395" },
+  { n = 2, title = "Speak Softly Love", mbid = "e27d68a4-dc5a-47ff-b5f4-12656e3e7325" },
+  { n = 3, title = "Glory Road", mbid = "2d12ea3a-a2dd-411e-a1d6-7dc6b07d751d" },
+  { n = 4, title = "That Night", mbid = "c7285184-e458-4417-a365-96eeeef74315" },
+  { n = 5, title = "The Summer Knows", mbid = "9df22d88-dd53-4377-8abc-122949fc3866" },
+  { n = 6, title = "The Ballad of Sacco and Vanzetti", mbid = "d8d99075-6d5f-4fbb-9b53-cf5225d80e17" },
+  { n = 7, title = "A Face in the Crowd", mbid = "0dae10bc-d8a4-49a9-9f61-8e286b961dd9" },
+  { n = 8, title = "Joe Hill", mbid = "65dda390-ab58-43da-ad5c-771497fcb9c0" },
+  { n = 9, title = "Loss of Love", mbid = "4c752b95-230e-47b8-8d9b-b23ae15dfb09" },
+  { n = 10, title = "All His Children", mbid = "3efb3586-5938-4d61-a685-6c1886e53580" },
+  { n = 11, title = "Come Saturday Morning", mbid = "395ad1c2-9a21-419a-9617-c257e913ede5" },
+  { n = 12, title = "Easy Come Easy Go", mbid = "87714f58-dd6e-413b-bc5a-8b02beb0ddcf" },
+]
+
+[[release]]
+mbid = "b3902a14-ca94-456f-a642-80d697da1b7f"
+title = "Any Day Now"
+type = "album"
+date = "1973-05"
+tracks = [
+  { n = 1, title = "Any Day Now", mbid = "490f157d-2948-4939-9cfb-b8456973fca7" },
+  { n = 2, title = "All My Love’s Laughter", mbid = "ce1f2e59-4a5e-462b-91ba-c57aa2f421a2" },
+  { n = 3, title = "Do I Love You?", mbid = "f3305cad-3646-4d02-aff1-1531d418e79a" },
+  { n = 4, title = "Maria Bethania", mbid = "6db8e7e9-0d6f-4c7a-ab4c-da1e7a257304" },
+  { n = 5, title = "Cowboy", mbid = "f24836fc-d04f-4533-b943-8f9be937405b" },
+  { n = 6, title = "When You Get Right Down to It", mbid = "38ca532a-268b-47df-b67d-a5f65d9cb197" },
+  { n = 7, title = "If", mbid = "a91a788a-d042-4821-ae6c-9deda3aeaa84" },
+  { n = 8, title = "Ain’t No Sunshine", mbid = "d241cf5a-7ae6-46ef-a2a6-ddc3a5ec2704" },
+  { n = 9, title = "The Me I Never Knew", mbid = "e7547089-faba-4715-ac2b-3b5ff3879dd6" },
+  { n = 10, title = "If Ships Were Made to Sail", mbid = "30200d8c-3d3b-4f03-a2b1-977bed64b55c" },
+  { n = 11, title = "We Could Be Flying", mbid = "4fafc5e0-abb2-4305-be07-05d38d3f9ea3" },
+]
+
+[[release]]
+mbid = "cd3eb232-d8ed-3fb7-ba87-889a4366db67"
+title = "Stretch"
+type = "album"
+date = "1973-11"
+spotify = "4Pg8RnSsGJ0OcWwm2jsiZ0"
+tracks = [
+  { n = 1, title = "Sunshine", mbid = "5b23ea6b-203b-4bb2-8bc5-cabb6496b497" },
+  { n = 2, title = "Just One Smile", mbid = "283cb14e-f91a-4eae-94da-ecc5d04b5311" },
+  { n = 3, title = "A Woman Left Lonely", mbid = "a4a50fb6-9804-4f69-865f-509edfde3c04" },
+  { n = 4, title = "No Easy Way Down", mbid = "fbd67e65-e8f8-4014-b91f-c63354c23f47" },
+  { n = 5, title = "That’s How I Got to Memphis", mbid = "e897c5fc-db19-4b69-b4fd-7689cc5ad923" },
+  { n = 6, title = "Use Me", mbid = "013e0793-0d64-40d3-8769-9dd213ef4006" },
+  { n = 7, title = "Frisco Depot", mbid = "f63680cf-080c-45a4-9c62-f7f8d22c164a" },
+  { n = 8, title = "Someone Who Cared", mbid = "0ed253d1-5639-4e24-9993-f2005b56658d" },
+  { n = 9, title = "Where Does Brown Begin?", mbid = "3b0bbc6b-63f4-4aad-a0e8-2d6f4ac08988" },
+  { n = 10, title = "Where Love Has Died", mbid = "ace08351-cffd-4b4c-aac5-538d0388b846" },
+  { n = 11, title = "I’ll Be Home", mbid = "457cbd81-1bcd-4342-9fed-29f970da0da1" },
+]
+
+[[release]]
+mbid = "4e39775c-7211-35e2-a498-95b0b22bef7e"
+title = "We Had It All"
+type = "album"
+date = "1974-08"
+spotify = "00bypchbISlmRJp2qiRNAu"
+tracks = [
+  { n = 1, title = "Low Down Freedom", mbid = "67f5c3c3-9d3b-4ff2-8da3-0869ee04773f" },
+  { n = 2, title = "We Had It All", mbid = "b57c0f87-bdd7-4bc9-a5d8-aa6953ea2bfa" },
+  { n = 3, title = "Black Rose", mbid = "f81dfad3-284c-47eb-aef9-a13403a55437" },
+  { n = 4, title = "Ride Me Down Easy", mbid = "f2541e51-5079-49ff-ab93-5fe93b26d164" },
+  { n = 5, title = "You’re Young and You’ll Forget", mbid = "08f5c6f2-08f9-405f-aa66-5c4d2895807e" },
+  { n = 6, title = "The House Song", mbid = "5c502b81-4186-4892-b1c2-cb1555b9d508" },
+  { n = 7, title = "What Ever Happened to Saturday Night", mbid = "31308147-1bd6-4e59-911d-d3bd04f7b9bf" },
+  { n = 8, title = "Sundown", mbid = "fb765e01-dd1a-49f7-bd22-c1fea5566acf" },
+  { n = 9, title = "Old Five and Dimers Like Me", mbid = "17f7633a-857f-4633-b239-2fce2e99b29b" },
+  { n = 10, title = "Delta Dawn", mbid = "7ef03118-c280-448f-9280-c6b1ea0e4146" },
+]
+
+[[release]]
+mbid = "e9377647-700a-483f-9173-cb5f1efc28e8"
+title = "Track Three"
+type = "single"
+date = "1984"
+tracks = [
+  { n = 1, title = "Track Three", mbid = "e25c16f1-9e49-43cc-ab41-6891eceb752a" },
+  { n = 2, title = "Blanket Roll Blues", mbid = "cd27516f-4dbc-45a1-bf85-3d4bc405cd94" },
+]
+
+[[release]]
+mbid = "79ddeaa9-7199-33ad-8f2d-29cdb27d777d"
+title = "Climate of Hunter"
+type = "album"
+date = "1984-03"
+tracks = [
+  { n = 1, title = "Rawhide", mbid = "dd7004fb-a858-4346-9afe-66239dc627af" },
+  { n = 2, title = "Dealer", mbid = "91f73071-4a44-4ab6-9710-5feb32d48cbd" },
+  { n = 3, title = "Track Three", mbid = "e25c16f1-9e49-43cc-ab41-6891eceb752a" },
+  { n = 4, title = "Sleepwalkers Woman", mbid = "0a795e6c-16f4-4086-b7d1-cecfd0c6eec3" },
+  { n = 5, title = "Track Five", mbid = "38f119cc-2ddd-45d1-9dac-6a02e615ff8e" },
+  { n = 6, title = "Track Six", mbid = "ce8a1ea8-27c8-4ff0-a207-85da73097a62" },
+  { n = 7, title = "Track Seven", mbid = "8a6357b5-f9a6-4bf8-8f59-ba0eab07f61c" },
+  { n = 8, title = "Blanket Roll Blues", mbid = "cd27516f-4dbc-45a1-bf85-3d4bc405cd94" },
+]
+
+[[release]]
+mbid = "56e1672a-cc92-451d-b0f4-3c928428e167"
+title = "Man From Reno"
+type = "single"
+date = "1993"
+tracks = [
+  { n = 1, title = "Man From Reno", mbid = "5408f8c8-eb94-45ce-8808-7e07c2224295" },
+  { n = 2, title = "Indecent Sacrifice", mbid = "890f5675-497b-4b38-8dba-aa0e0f4787bd" },
+]
+
+[[release]]
+mbid = "8026eb94-f8a6-357b-bf36-7b036c5555c3"
+title = "Tilt"
+type = "album"
+date = "1995-05-08"
+tracks = [
+  { n = 1, title = "Farmer in the City", mbid = "93f57fda-17ba-4e7f-a5c4-df7776fdfab5" },
+  { n = 2, title = "The Cockfighter", mbid = "8d8ff0f6-3991-4dd8-976e-cbf3a53cf222" },
+  { n = 3, title = "Bouncer See Bouncer…", mbid = "430d9555-c665-4a60-9dd5-83d16c915609" },
+  { n = 4, title = "Manhattan", mbid = "5649d824-c580-4ea7-8518-0be3ce7fe265" },
+  { n = 5, title = "Face on Breast", mbid = "4a653d5a-6400-4828-bef4-f4467e6c9c6b" },
+  { n = 6, title = "Bolivia ’95", mbid = "c52e287d-d72a-4f60-baaf-4618198caa67" },
+  { n = 7, title = "Patriot (A Single)", mbid = "86a00554-1bc6-447a-aef2-566b9f5f6476" },
+  { n = 8, title = "Tilt", mbid = "2ea5876f-a8c1-410d-9e09-eae23298a010" },
+  { n = 9, title = "Rosary", mbid = "36a6862d-f553-4f13-9a4a-b698c20e37a6" },
+]
+
+[[release]]
+mbid = "f9d59d04-c77b-3c53-aaf4-c6ae912da69e"
+title = "The Drift"
+type = "album"
+date = "2006-05-08"
+spotify = "3sVEXeNRjZngHef8wbgFwn"
+tracks = [
+  { n = 1, title = "Cossacks Are", mbid = "207aa612-cc6f-49f3-aa47-939fb120ffe4" },
+  { n = 2, title = "Clara", mbid = "51612c80-88f0-4de4-81ce-a805f0a78d6d" },
+  { n = 3, title = "Jesse", mbid = "30e27b1f-af41-48be-b909-9ea6f6534647" },
+  { n = 4, title = "Jolson and Jones", mbid = "00cb5469-7d7d-4b39-9ea7-d936c4d74327" },
+  { n = 5, title = "Cue", mbid = "c76417d6-6e3f-4f5f-b4bb-a18e8cb16f47" },
+  { n = 6, title = "Hand Me Ups", mbid = "845372b8-5e77-4db3-a7c5-852d04c22e82" },
+  { n = 7, title = "Buzzers", mbid = "3f61a5f0-9bed-443d-b279-5428bee0bdff" },
+  { n = 8, title = "Psoriatic", mbid = "21bc4fc2-30a5-4a9d-80e7-20b039acb927" },
+  { n = 9, title = "The Escape", mbid = "a2557500-f167-4dc3-911b-8eab7a906cb2" },
+  { n = 10, title = "A Lover Loves", mbid = "c110833f-6af3-4e1a-8464-8832b28c81de" },
+]
+
+[[release]]
+mbid = "3e774d0f-6923-35c8-8de1-b5bc053dd95d"
+title = "And Who Shall Go to the Ball? And What Shall Go to the Ball?"
+type = "ep"
+date = "2007-10-01"
+spotify = "5KDPVrLUPG6lWSEi8gOBgu"
+tracks = [
+  { n = 1, title = "And Who Shall Go to the Ball? And What Shall Go to the Ball? Part 1", mbid = "4367c42a-5c8a-4eec-89b6-5e5d4ec25f00" },
+  { n = 2, title = "And Who Shall Go to the Ball? And What Shall Go to the Ball? Part 2", mbid = "c24ccd0c-b3f5-4ba8-be5f-3cde8fef3379" },
+  { n = 3, title = "And Who Shall Go to the Ball? And What Shall Go to the Ball? Part 3", mbid = "118bc1f8-94a5-4254-9995-b4cfda09e44d" },
+  { n = 4, title = "And Who Shall Go to the Ball? And What Shall Go to the Ball? Part 4", mbid = "4432ee42-18e7-4d05-a8a4-8bc41740b57e" },
+]
+
+[[release]]
+mbid = "a4c2a53c-c14b-453b-a7d5-f60790d3f0a4"
+title = "Bish Bosch"
+type = "album"
+date = "2012-12-03"
+spotify = "4oWUnRY3vid51jMl8oXKtE"
+tracks = [
+  { n = 1, title = "‘See You Don’t Bump His Head’", mbid = "15911c88-c280-415c-bc51-7b4fa5d1868c" },
+  { n = 2, title = "Corps De Blah", mbid = "cd2d32d4-9697-46f1-82bc-ccf0f15e237d" },
+  { n = 3, title = "Phrasing", mbid = "2cb57024-70ea-41ae-8d72-42eef5ed2b84" },
+  { n = 4, title = "SDSS1416+13B (Zercon, a Flagpole Sitter)", mbid = "a6086391-4c4e-4a05-af92-17261c988e75" },
+  { n = 5, title = "Epizootics!", mbid = "3859c10d-acfb-48ba-aa95-debf1c4341e7" },
+  { n = 6, title = "Dimple", mbid = "3eb0f40d-8e94-4408-b900-d3205b81ee3e" },
+  { n = 7, title = "Tar", mbid = "6169287d-7a72-4ade-bb02-fc11ad803c74" },
+  { n = 8, title = "Pilgrim", mbid = "67a940eb-7f55-413a-b97a-e2a20fc52ef4" },
+  { n = 9, title = "The Day the “Conducator” Died", mbid = "6d1c8879-3842-43a7-a5e9-abff81d8aabe" },
+]
+
+[[release]]
+mbid = "e5e162a7-f0a4-4ed4-8592-5ca29811f675"
+title = "Soused"
+type = "album"
+date = "2014-10-20"
+spotify = "42qjH8L7pQW89nZjRGrUM5"
+tracks = [
+  { n = 1, title = "Brando", mbid = "28368a0f-8606-4027-aa1b-db1b0e56f3df" },
+  { n = 2, title = "Herod 2014", mbid = "07f5ac07-4f18-4643-a6c4-f1c0702dfa14" },
+  { n = 3, title = "Bull", mbid = "856adb9a-c790-4e16-a877-a86042cb240f" },
+  { n = 4, title = "Fetish", mbid = "5b674f89-2255-4ab4-ada0-dc2289ac182f" },
+  { n = 5, title = "Lullaby", mbid = "023f7b16-cb4b-41a4-add9-9bb19941cccb" },
+]
+
+[[release]]
+mbid = "a6f9d466-c761-42b8-86e8-b6e011ca4c26"
+title = "The Childhood of a Leader"
+type = "album"
+date = "2016-08-19"
+spotify = "3Cuk9jmpD2yFQ3wAo4QOUY"
+tracks = [
+  { n = 1, title = "Orchestral Tuning Up", mbid = "4d39cbf3-b99b-467a-aae0-155196f5996e" },
+  { n = 2, title = "Opening", mbid = "285db56e-ac37-49aa-a800-3088ca160278" },
+  { n = 3, title = "Dream Sequence", mbid = "492ff92c-d16f-4f61-8842-a33bc757ba2d" },
+  { n = 4, title = "Village Walk", mbid = "602b6d24-cbaa-490e-a4a8-34a2e3049366" },
+  { n = 5, title = "Run", mbid = "fa71a935-0152-4208-9f8b-84050b62ba46" },
+  { n = 6, title = "Down the Stairs", mbid = "3b1b191a-c71a-4aa1-9f43-c1932b5cb477" },
+  { n = 7, title = "Up the Stairs", mbid = "a30fe5b2-58ec-4d6a-bca5-494e63afda89" },
+  { n = 8, title = "The Letter", mbid = "37e46cc3-30b8-4ae3-975a-252c6334981c" },
+  { n = 9, title = "Versailles", mbid = "4d535d65-cbb6-419f-9efd-92cedd05dae9" },
+  { n = 10, title = "Cutting Flowers", mbid = "f5ad5f3a-181d-42e4-856c-9dddf9e936d9" },
+  { n = 11, title = "Boy, Mirror, Cars Arriving", mbid = "9e48589d-1b52-4341-aca2-59a16d0536ac" },
+  { n = 12, title = "Third Tantrum", mbid = "dec0bbe0-7f38-4aea-abd0-3215bf8e5f86" },
+  { n = 13, title = "Printing Press", mbid = "b4177ac9-33b4-42cd-bf57-05cc3577ace0" },
+  { n = 14, title = "On the Way to the Meeting", mbid = "5f47b661-5b52-4a9a-8407-b5670e2f9a6d" },
+  { n = 15, title = "The Meeting", mbid = "d93fe60c-8b58-4085-b8aa-cad8a1f79f70" },
+  { n = 16, title = "Post Meeting", mbid = "086f3b35-53b1-40dd-bdea-54f26cd30d97" },
+  { n = 17, title = "Finale", mbid = "f475f509-674b-45d0-a64d-d4838546e54c" },
+  { n = 18, title = "New Dawn (Synth Layout for Cut Scene)", mbid = "c78a0621-c5c2-4f58-9074-f68f27fbb51d" },
+]
+
+[[release]]
+mbid = "27196eba-0240-4fd7-86c9-37933fc47470"
+title = "I Threw It All Away"
+type = "single"
+date = "2020-03-27"
+spotify = "2nvvuX0tUFZtATmyz2VEJ4"
+tracks = [
+  { n = 1, title = "I Threw It All Away", mbid = "b1efbe20-a70c-40a8-b865-bf3611909aa2" },
+]
+
+[[release]]
+mbid = "98afa656-d6fe-43ab-8c31-62496c5a4241"
+title = "A Woman Left Lonely"
+type = "single"
+date = "2021-01-22"
+spotify = "6CPMihcZGOYvtxCDES22Qc"
+tracks = [
+  { n = 1, title = "A Woman Left Lonely (2009 remaster)", mbid = "a4a50fb6-9804-4f69-865f-509edfde3c04" },
+]

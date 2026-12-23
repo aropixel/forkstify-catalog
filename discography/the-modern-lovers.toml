@@ -1,0 +1,68 @@
+format = 1
+
+[[release]]
+mbid = "91e1f88a-f081-3639-9972-0d46b3d3b616"
+title = "The Modern Lovers"
+type = "album"
+date = "1976-08"
+spotify = "7ro1W6lc4tuTaRyA8rnVm1"
+tracks = [
+  { n = 1, title = "Roadrunner", mbid = "f2ca3aa1-6e33-491f-bf6f-08795880d9c4" },
+  { n = 2, title = "Astral Plane", mbid = "3c7fb158-cc0d-4cfa-a2e9-51520cec5d1c" },
+  { n = 3, title = "Old World", mbid = "e6907134-c17d-4752-acee-830b11377852" },
+  { n = 4, title = "Pablo Picasso", mbid = "7bd6b1a1-817c-40d8-8128-444b79912a15" },
+  { n = 5, title = "She Cracked", mbid = "7d643f50-e692-4c18-a3b6-741cdcb4ed21" },
+  { n = 6, title = "Hospital", mbid = "542ec33b-a7e2-404a-a12d-ac9bbb8d4c92" },
+  { n = 7, title = "Someone I Care About", mbid = "d38e8812-a1a9-4333-b1bc-7c650c2739cb" },
+  { n = 8, title = "Girl Friend", mbid = "e39a22f6-503c-4c86-9744-db65a12aadee" },
+  { n = 9, title = "Modern World", mbid = "e03706fa-7d73-4aca-827e-23bd18285252" },
+]
+
+[[release]]
+mbid = "a7445702-7da2-4457-bd4e-8c627d093e4d"
+title = "Roadrunner"
+type = "single"
+date = "1977"
+tracks = [
+  { n = 1, title = "Roadrunner (Once)", mbid = "51dea81a-7b76-4e1a-930e-6149f59b08f0" },
+  { n = 2, title = "Roadrunner (Twice)", mbid = "f2ca3aa1-6e33-491f-bf6f-08795880d9c4" },
+]
+
+[[release]]
+mbid = "0bd6d92c-fde5-384e-95f0-c18fbefcc091"
+title = "Rock 'n' Roll With The Modern Lovers"
+type = "album"
+date = "1977"
+tracks = [
+  { n = 1, title = "The Sweeping Wind (Kwa Ti Feng)", mbid = "ba59857a-afdc-4959-a35c-5f2493e3aa64" },
+  { n = 2, title = "Ice Cream Man", mbid = "920941ce-1ddb-4e2c-ae8f-308be019c6e2" },
+  { n = 3, title = "Rockin' Rockin' Leprechauns", mbid = "564f311e-6740-419c-a039-be2fe1fc1ae5" },
+  { n = 4, title = "Summer Morning", mbid = "45396208-9ac8-4487-91fc-191dd35d2775" },
+  { n = 5, title = "Afternoon", mbid = "b38c1562-9e08-4c11-a562-158b2f3d565d" },
+  { n = 6, title = "Fly Into the Mystery", mbid = "c62c085e-087f-4d35-899f-56e419a7f6fd" },
+  { n = 7, title = "South American Folk Song", mbid = "2561d55b-ef2f-4ac5-aa00-bca7662cb163" },
+  { n = 8, title = "Roller Coaster by the Sea", mbid = "07656d46-a206-4382-a2b4-71eb9cdcb5b3" },
+  { n = 9, title = "Dodge Veg-O-Matic", mbid = "25aa1770-85eb-4eed-9e59-2ca55b90081c" },
+  { n = 10, title = "Egyptian Reggae", mbid = "7c99b65c-f4b5-404c-9fd2-60b86cdd9079" },
+  { n = 11, title = "Coomyah", mbid = "32c4743b-01ba-402c-af58-a374994ec81e" },
+  { n = 12, title = "The Wheels on the Bus", mbid = "84681407-fd85-4b45-8939-f785c273adf7" },
+  { n = 13, title = "Angels Watching Over Me", mbid = "eef9a59a-308a-480a-976e-4b682ade0dac" },
+]
+
+[[release]]
+mbid = "cecc35c5-8988-3e0d-9fd2-506f3b95a9d1"
+title = "The Original Modern Lovers"
+type = "album"
+date = "1981-07"
+tracks = [
+  { n = 1, title = "Roadrunner #1", mbid = "fb087f4e-36f1-45a3-bab5-1e955200f33b" },
+  { n = 2, title = "She Cracked", mbid = "633f91f5-ee10-422e-85d9-462ffd82ea6a" },
+  { n = 3, title = "Astral Plain", mbid = "331df659-b2c0-4bfa-b4dc-d8948d3f773f" },
+  { n = 4, title = "I'm Straight", mbid = "718a3595-926d-44ff-8365-6290de59ff4e" },
+  { n = 5, title = "Walk Up the Street", mbid = "187526e7-6951-4db0-8666-22abdcbdc096" },
+  { n = 6, title = "I Wanna Sleep in Your Arms", mbid = "6cdcbe1b-2647-4098-88ac-e6dc4bacff70" },
+  { n = 7, title = "Don't Let Our Youth Go to Waste", mbid = "2c10851e-7d81-406b-8c7c-65077fb6fe45" },
+  { n = 8, title = "Dance With Me", mbid = "0a64e5ec-5f3b-4717-a732-c032377c16c0" },
+  { n = 9, title = "Girlfren", mbid = "411911ca-729a-4c13-bbb9-9e8029e1a002" },
+  { n = 10, title = "Roadrunner #2", mbid = "b951e6d0-52f9-4ec0-a11e-d0a3982173ea" },
+]

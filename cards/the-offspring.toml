@@ -1,0 +1,12 @@
+format = 1
+name = "The Offspring"
+mbid = "23a03e33-a603-404e-bcbf-2c00159d7067"
+spotify = "5LfGQac0EIXyAN8aUwmNAQ"
+begin = "1984"
+origin = "Huntington Beach"
+
+tags = ["us", "80s"]
+
+links = [
+  { to = "rancid", type = "collab" },
+]
