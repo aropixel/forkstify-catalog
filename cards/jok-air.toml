@@ -5,4 +5,24 @@ spotify = "2kIs76sEGiulKeqetZq6ua"
 begin = "1991"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["trap", "hip-hop", "pop-rap", "fr"]
+
+tops = [
+  "Mon Survet",
+  "Big Daddy Jok",
+  "Squale",
+  "Jok'Pololo",
+  "Hypocrite",
+  "Les yeux sont sur nous",
+  "Jok’travolta",
+  "Amiants",
+  "Alléluia",
+  "Une maman qui pleure",
+]
+
+links = [
+  { to = "josman", type = "similar", proximity = 4, note = "Melodic Paris trap rapper of the same generation, with the same stylish swagger." },
+  { to = "hamza", type = "similar", proximity = 3, note = "Sung, sensual trap at the meeting point of rap and R&B." },
+  { to = "joke", type = "similar", proximity = 3, note = "Flamboyant, playful French trap with a strong persona." },
+  { to = "alkpote", type = "scene", proximity = 3, note = "Île-de-France rapper and frequent collaborator in the same underground circles." },
+]

@@ -5,4 +5,25 @@ spotify = "6Te49r3A6f5BiIgBRxH7FH"
 begin = "1996"
 origin = "Longjumeau"
 
-tags = ["fr"]
+tags = ["trap", "pop-rap", "hip-hop", "fr"]
+
+tops = [
+  "Goutte d'eau",
+  "La vie qu'on mène",
+  "Jefe",
+  "Grand bain",
+  "Millions",
+  "Maman ne le sait pas",
+  "Paris c'est magique",
+  "Binks to Binks 6",
+  "Tokarev",
+  "Lové",
+]
+
+links = [
+  { to = "werenoi", type = "similar", proximity = 4, note = "Hugely successful Île-de-France street trap with steady, melodic flows." },
+  { to = "sdm", type = "similar", proximity = 4, note = "Street rap from the Paris suburbs with melodic hooks, very close in tone." },
+  { to = "niska", type = "scene", proximity = 4, note = "Rapper from Essonne in the same era who often works with Ninho." },
+  { to = "tiakola", type = "similar", proximity = 3, note = "Melodic French street rap that tops the same charts." },
+  { to = "gazo", type = "scene", proximity = 3, note = "Commercial heavyweight of the same French rap generation." },
+]

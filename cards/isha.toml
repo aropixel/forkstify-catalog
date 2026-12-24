@@ -5,4 +5,24 @@ spotify = "0dSh0CIa0HPd9kJmJSmGQo"
 begin = "1986"
 origin = "Woluwe-Saint-Lambert / Sint-Lambrechts-Woluwe"
 
-tags = ["be"]
+tags = ["hip-hop", "boom-bap", "conscious-hip-hop", "be"]
+
+tops = [
+  "La vie augmente",
+  "Les magiciens",
+  "Idole",
+  "Durag",
+  "Clope sur la lune",
+  "Labrador bleu",
+  "Si tu savais",
+  "Décorer les murs",
+  "L'ENTERREMENT D'UN VOYOU",
+  "Une maman qui pleure",
+]
+
+links = [
+  { to = "caballero-jeanjass", type = "scene", proximity = 4, note = "Brussels lyricists of the same Belgian rap wave." },
+  { to = "damso", type = "scene", proximity = 3, note = "Brussels rapper of Congolese roots from the same Belgian rap boom." },
+  { to = "romeo-elvis", type = "scene", proximity = 3, note = "Leading name of the same Brussels scene." },
+  { to = "hamza", type = "scene", proximity = 3, note = "Brussels rapper of the same era." },
+]

@@ -5,4 +5,25 @@ spotify = "3NH8t45zOTqzlZgBvZRjvB"
 begin = "2015"
 origin = "Corbeil-Essonnes"
 
-tags = ["fr", "2010s"]
+tags = ["cloud-rap", "trap", "hip-hop", "fr", "2010s"]
+
+tops = [
+  "Au DD",
+  "Onizuka",
+  "Le monde ou rien",
+  "Deux frères",
+  "À l'Ammoniaque",
+  "Naha",
+  "J'vends",
+  "Tchiki Tchiki",
+  "Jusqu’au dernier gramme",
+  "La vie est belle",
+]
+
+links = [
+  { to = "sch", type = "similar", proximity = 4, note = "Dark, Auto-Tuned French street rap full of melancholy." },
+  { to = "hamza", type = "similar", proximity = 4, note = "Hazy, Auto-Tuned French-language trap from the same generation." },
+  { to = "djadja-and-dinaz", type = "similar", proximity = 4, note = "Another duo of rapper brothers from Île-de-France making melancholic cloud rap in PNL's mould." },
+  { to = "laylow", type = "similar", proximity = 3, note = "Atmospheric, introspective French rap that leans on mood." },
+  { to = "josman", type = "similar", proximity = 3, note = "Moody, melodic French cloud rap." },
+]

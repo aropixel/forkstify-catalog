@@ -6,4 +6,23 @@ begin = "1998"
 end = "2022"
 origin = "Guinea"
 
-tags = ["fr"]
+tags = ["cloud-rap", "trap", "emo-rap", "fr"]
+
+tops = [
+  "Kurt",
+  "Crystal Lake",
+  "Smith & Wesson",
+  "Les Borgia",
+  "Super Saïyen 1",
+  "Hadès",
+  "Blue Ferrari",
+  "Tatooine",
+  "Picsou",
+]
+
+links = [
+  { to = "freeze-corleone", type = "similar", proximity = 4, note = "Dense, dark French trap full of manga and Star Wars imagery." },
+  { to = "osirus-jack", type = "similar", proximity = 3, note = "Underground French trap with a playful, referential flow." },
+  { to = "kekra", type = "similar", proximity = 3, note = "Atmospheric, autotuned French cloud trap." },
+  { to = "ashe-22", type = "similar", proximity = 3, note = "Dark, menacing new-school French trap." },
+]

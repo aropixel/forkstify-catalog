@@ -5,4 +5,25 @@ spotify = "1QPdp5duV6lV4XINCzjwQ2"
 begin = "1993"
 origin = "Cameroon"
 
-tags = ["fr"]
+tags = ["hip-hop", "conscious-hip-hop", "pop-rap", "trap", "fr"]
+
+tops = [
+  "Helsinki",
+  "Hiver 2004",
+  "Flashé",
+  "XNXX",
+  "Les pleurs du mal",
+  "Moins un",
+  "Namek",
+  "Quand les cailleras prient",
+  "Iceberg Slim",
+  "Rue sans nom",
+]
+
+links = [
+  { to = "nekfeu", type = "similar", proximity = 4, note = "Lyric-focused, introspective French rap that also reaches the charts." },
+  { to = "damso", type = "similar", proximity = 4, note = "Dark, introspective French-language rap with Congolese and Cameroonian ties." },
+  { to = "lomepal", type = "similar", proximity = 3, note = "Melancholic, confessional French rap of the same generation." },
+  { to = "josman", type = "similar", proximity = 3, note = "Moody, melodic French rap with a writer's eye." },
+  { to = "laylow", type = "similar", proximity = 3, note = "Atmospheric, introspective French rap." },
+]

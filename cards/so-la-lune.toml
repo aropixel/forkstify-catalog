@@ -3,4 +3,21 @@ name = "So La Lune"
 mbid = "142b484a-599e-4009-a17d-f6107ab9b860"
 spotify = "4ZW7BptOWzjNFLEqRiNCT7"
 
-tags = ["fr"]
+tags = ["hip-hop", "pop-rap", "trap", "fr"]
+
+tops = [
+  "Billy",
+  "Doudou",
+  "Mode bateau",
+  "Comme un gant",
+  "Seven Up",
+  "Zodiac",
+  "Tsukito",
+  "Belle",
+]
+
+links = [
+  { to = "jolagreen23", type = "scene", proximity = 3, note = "Same wave of melodic, introspective French rap of the early 2020s." },
+  { to = "tiakola", type = "scene", proximity = 3, note = "Paris rap from the same years, sung and melodic." },
+  { to = "kerchak", type = "scene", proximity = 3, note = "Came up in the same streaming-era generation of French rap." },
+]
