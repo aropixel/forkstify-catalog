@@ -5,4 +5,24 @@ spotify = "20pbz4TbpkBUr5JwYfGgPS"
 begin = "1987"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["trap", "cloud-rap", "hardcore-hip-hop", "fr"]
+
+tops = [
+  "Vréalité",
+  "Wing Chun",
+  "Chut",
+  "Iverson",
+  "Pull Up 2.0",
+  "Ici",
+  "Murda",
+  "Stratos",
+  "Phénomène",
+  "Saoulé",
+]
+
+links = [
+  { to = "hamza", type = "similar", proximity = 4, note = "Melodic, auto-tuned French-language trap with a strong focus on texture and atmosphere." },
+  { to = "freeze-corleone", type = "scene", proximity = 3, note = "A fellow independent Paris-area rapper who helped shape the dark, uncompromising trap of the late 2010s." },
+  { to = "josman", type = "similar", proximity = 3, note = "Moody, atmospheric French trap from the same years." },
+  { to = "zola", type = "scene", proximity = 3, note = "A Hauts-de-Seine/Essonne trap peer with the same hard-hitting, melodic flows." },
+]

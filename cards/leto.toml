@@ -5,4 +5,25 @@ spotify = "6HCBnyTBSLdb3TFn2ayulY"
 begin = "1997"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["trap", "drill", "hip-hop", "fr"]
+
+tops = [
+  "Macaroni",
+  "Tristesse",
+  "Double Binks",
+  "Train de vie",
+  "Mapessa",
+  "Paris c'est magique",
+  "Trafiquants",
+  "Mozart",
+  "Gangsta et célèbre",
+  "Big Money",
+]
+
+links = [
+  { to = "tiakola", type = "scene", proximity = 4, note = "Comes from the same Paris crew and street-rap scene." },
+  { to = "ninho", type = "similar", proximity = 4, note = "Melodic street trap; a frequent collaborator." },
+  { to = "gazo", type = "similar", proximity = 3, note = "Parisian drill and trap from the same generation." },
+  { to = "sdm", type = "similar", proximity = 4, note = "The same blend of street toughness and catchy hooks." },
+  { to = "niska", type = "similar", proximity = 3, note = "Energetic Île-de-France trap." },
+]

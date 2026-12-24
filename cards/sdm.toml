@@ -5,4 +5,26 @@ spotify = "0LKAV3zJ8a8AIGnyc5OvfB"
 begin = "1995"
 origin = "Meudon"
 
-tags = ["fr"]
+tags = ["trap", "hip-hop", "drill", "fr"]
+
+tops = [
+  "Bolide allemand",
+  "Ragnar",
+  "Daddy",
+  "La vie de rêve",
+  "Mr. Ocho",
+  "Hier encore",
+  "CARTIER SANTOS",
+  "Yakalelo",
+  "Van Damme",
+  "Roro",
+]
+
+links = [
+  { to = "ninho", type = "similar", proximity = 4, note = "Melodic street rap from the Paris suburbs with the same hit-making formula." },
+  { to = "niska", type = "similar", proximity = 4, note = "Rough-voiced Île-de-France trap with street anthems." },
+  { to = "leto", type = "similar", proximity = 4, note = "Same generation of Parisian street trap and drill." },
+  { to = "gazo", type = "scene", proximity = 3, note = "A leading figure of the same early-2020s French street rap wave." },
+  { to = "werenoi", type = "similar", proximity = 4, note = "Hard, dark Parisian street rap from the same years." },
+  { to = "kaaris", type = "influence", proximity = 3, note = "Kaaris's heavy 92i-era trap set the template SDM builds on." },
+]

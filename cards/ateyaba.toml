@@ -5,4 +5,24 @@ spotify = "281AuR0rWkBECMeaAB0pSA"
 begin = "1989"
 origin = "Narbonne"
 
-tags = ["fr"]
+tags = ["cloud-rap", "trap", "hip-hop", "fr"]
+
+tops = [
+  "Triumph",
+  "Tokyo Narita",
+  "Django",
+  "Scorpion",
+  "Kyoto",
+  "MTP Anthem",
+  "Shenron",
+  "Cokein",
+  "Majeur en l'air",
+  "Tire Sur Nous",
+]
+
+links = [
+  { to = "hamza", type = "similar", proximity = 4, note = "Hazy, US-influenced French-language trap from the same wave." },
+  { to = "kekra", type = "similar", proximity = 3, note = "Underground cloud trap with stylish flows." },
+  { to = "josman", type = "similar", proximity = 3, note = "Laid-back, Americanized French rap." },
+  { to = "a-ap-rocky", type = "influence", proximity = 4, note = "A$AP Rocky's cloud-rap aesthetic clearly shapes Joke's early sound." },
+]

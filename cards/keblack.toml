@@ -5,4 +5,26 @@ spotify = "7x3eTVPlBiPjXHn3qotY86"
 begin = "1992"
 origin = "Creil"
 
-tags = ["fr"]
+tags = ["afro-trap", "pop-rap", "afrobeats", "contemporary-r-and-b", "fr"]
+
+tops = [
+  "Bazardée",
+  "Premier étage",
+  "Bercé par la street",
+  "J'ai déconné",
+  "Viva La Vida",
+  "Mood",
+  "LAISSE MOI",
+  "Melrose Place",
+  "Ekoti",
+  "Dinguerie",
+]
+
+links = [
+  { to = "naza", type = "similar", proximity = 5, note = "French-Congolese Afro-trap; frequent partners in the Bomayé circle." },
+  { to = "franglish", type = "scene", proximity = 4, note = "Same French Afro-pop and R&B scene; they made a joint album." },
+  { to = "mhd", type = "scene", proximity = 4, note = "Pioneers of the mid-2010s French Afro-trap wave." },
+  { to = "dadju", type = "similar", proximity = 3, note = "Sung French Afro-pop with Congolese roots." },
+  { to = "niska", type = "scene", proximity = 3, note = "Festive Afro-trap hits of the same years." },
+  { to = "tayc", type = "similar", proximity = 3, note = "Melodic French Afro-R&B." },
+]
