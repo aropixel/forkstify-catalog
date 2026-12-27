@@ -6,4 +6,28 @@ begin = "1915"
 end = "1992"
 origin = "Vicksburg"
 
-tags = ["us"]
+tags = ["chicago-blues", "electric-blues", "blues", "us"]
+
+tops = [
+  "I’m Your Hoochie Coochie Man",
+  "Spoonful",
+  "Back Door Man",
+  "The Little Red Rooster",
+  "I Just Want to Make Love to You",
+  "I Can’t Quit You, Baby",
+  "Wang Dang Doodle",
+  "Bring It On Home",
+  "I Ain’t Superstitious",
+  "You Shook Me",
+]
+
+links = [
+  { to = "muddy-waters", type = "scene", proximity = 5, note = "The voice of Chess Records' Chicago blues, who made Dixon's Hoochie Coochie Man a standard." },
+  { to = "howlin-wolf", type = "scene", proximity = 5, note = "Recorded many of Dixon's greatest songs at Chess, from Spoonful to Back Door Man." },
+  { to = "memphis-slim", type = "similar", proximity = 5, note = "Pianist and duo partner with whom Dixon recorded and toured around 1960." },
+  { to = "little-walter", type = "scene", proximity = 4, note = "Chess harmonica star whose biggest vocal hit, My Babe, was written by Dixon." },
+  { to = "koko-taylor", type = "scene", proximity = 4, note = "Chicago blues singer discovered and produced by Dixon, who gave them Wang Dang Doodle." },
+  { to = "otis-rush", type = "scene", proximity = 4, note = "West Side bluesman whose first hit, I Can't Quit You Baby, was written and produced by Dixon." },
+  { to = "sonny-boy-williamson-ii", type = "scene", proximity = 4, note = "Chess harmonica player who first recorded Dixon's Bring It On Home." },
+  { to = "led-zeppelin", type = "influence", proximity = 3, note = "Their early albums draw heavily on Dixon's songs, such as You Shook Me." },
+]

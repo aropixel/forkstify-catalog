@@ -4,4 +4,25 @@ mbid = "e37d165a-0114-499a-988c-22c0ba79eaf2"
 spotify = "5Tz4zMiRWqiQVAymWZz99a"
 origin = "West Palm Beach"
 
-tags = ["us"]
+tags = ["experimental-hip-hop", "hip-house", "ballroom-house", "industrial-hip-hop", "us"]
+
+tops = [
+  "Ima Read (Mao remix)",
+  "Tear the House Up",
+  "1 Bad Bitch",
+  "IN IN IN",
+  "ISH",
+  "LICK IT N SPLIT",
+  "Hello Hi",
+  "Blk Diamond",
+  "BLK & WHT",
+  "Winter Titty",
+]
+
+links = [
+  { to = "le1f", type = "scene", proximity = 5, note = "New York queer rapper of the same 2012 wave, also over dark club beats." },
+  { to = "cakes-da-killa", type = "scene", proximity = 5, note = "Queer rap tied to house and ballroom, from the same New York moment." },
+  { to = "mykki-blanco", type = "scene", proximity = 5, note = "Experimental, theatrical queer rap from the same New York scene." },
+  { to = "house-of-ladosha", type = "scene", proximity = 4, note = "New York queer collective mixing rap with ballroom language." },
+  { to = "azealia-banks", type = "scene", proximity = 3, note = "New York rapper who brought hip house and ballroom culture back in the same years." },
+]
