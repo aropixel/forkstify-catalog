@@ -3,4 +3,23 @@ name = "DJ Marfox"
 mbid = "408a8848-3b4b-49ae-8733-cfaebca74fdc"
 spotify = "4XG3TgASrkAnYdp58tWvLb"
 
-tags = []
+tags = ["batida", "kuduro", "afro-house"]
+
+tops = [
+  "Eu Sei Quem Sou",
+  "Lucky Punch",
+  "2685",
+  "Terra Batida",
+  "Subliminar",
+  "Beat and Break",
+  "Tarraxo Everyday",
+  "Cobra preta",
+]
+
+links = [
+  { to = "dj-nigga-fox", type = "scene", proximity = 5, note = "Fellow Príncipe producer from Lisbon's batida scene, with a stranger, more acidic take on the same rhythms." },
+  { to = "dj-firmeza", type = "scene", proximity = 5, note = "Lisbon batida on the same Príncipe label, driven by dense, hypnotic percussion." },
+  { to = "nidia", type = "scene", proximity = 4, note = "Younger Príncipe producer who carries the Lisbon batida sound forward." },
+  { to = "dj-lycox", type = "scene", proximity = 4, note = "Príncipe producer mixing batida and tarraxo with a more melodic touch." },
+  { to = "buraka-som-sistema", type = "scene", proximity = 3, note = "The Lisbon group that took kuduro-based club music to an international audience." },
+]

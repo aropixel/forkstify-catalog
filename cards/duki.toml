@@ -5,4 +5,26 @@ spotify = "1bAftSH8umNcGZ0uyV7LMg"
 begin = "1996"
 origin = "Buenos Aires"
 
-tags = ["ar"]
+tags = ["trap-latino", "trap", "reggaeton", "hip-hop", "ar"]
+
+tops = [
+  "Goteo",
+  "She Don't Give a Fo",
+  "Rockstar",
+  "Loca",
+  "Hello Cotto",
+  "Malbec",
+  "Si Me Sobrara el Tiempo",
+  "Antes de Perderte",
+  "GiGi",
+  "Duki: Bzrp Music Sessions, Vol. 50",
+]
+
+links = [
+  { to = "ysy-a", type = "scene", proximity = 5, note = "Fellow pioneer of Argentine trap, from the same Buenos Aires freestyle battles." },
+  { to = "neo-pistea", type = "scene", proximity = 4, note = "Argentine trap from the same first wave, and a frequent partner." },
+  { to = "khea", type = "scene", proximity = 4, note = "Broke through at the same time with melodic Argentine trap, notably on Loca." },
+  { to = "bizarrap", type = "scene", proximity = 4, note = "The producer at the centre of the same Argentine urban wave." },
+  { to = "trueno", type = "scene", proximity = 4, note = "Buenos Aires rapper who also rose from freestyle battles to big stages." },
+  { to = "bad-bunny", type = "influence", proximity = 3, note = "Led the Latin trap wave that opened the way for Argentina's version." },
+]

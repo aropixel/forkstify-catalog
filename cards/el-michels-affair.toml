@@ -5,4 +5,25 @@ spotify = "0cLrgpG3pW4MX4nD8h6qCc"
 begin = "2001"
 origin = "New York"
 
-tags = ["us", "2000s"]
+tags = ["deep-funk", "soul", "instrumental-hip-hop", "psychedelic-soul", "us", "2000s"]
+
+tops = [
+  "C.R.E.A.M.",
+  "Glorious Game",
+  "Shimmy Shimmy Ya",
+  "Bring Da Ruckus",
+  "Detroit Twice",
+  "Murkit Gem",
+  "Dhuaan",
+  "Enfant",
+  "Villa",
+]
+
+links = [
+  { to = "menahan-street-band", type = "scene", proximity = 5, note = "Brooklyn instrumental soul with the same cinematic warmth and shared players." },
+  { to = "badbadnotgood", type = "similar", proximity = 4, note = "A live band moving between instrumental groove and hip hop, also paired with Wu-Tang rappers." },
+  { to = "the-budos-band", type = "scene", proximity = 4, note = "New York instrumental funk from the same revival scene, with heavy horns and dark moods." },
+  { to = "adrian-younge", type = "similar", proximity = 4, note = "Vintage, soundtrack-like soul made with hip hop in mind, including work with Ghostface Killah." },
+  { to = "wu-tang-clan", type = "influence", proximity = 4, note = "Their beats are the source of the two 37th Chamber albums of instrumental covers." },
+  { to = "isaac-hayes", type = "influence", proximity = 3, note = "His lush, cinematic soul is a clear model, honoured on a whole tribute EP." },
+]
