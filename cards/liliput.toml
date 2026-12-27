@@ -6,4 +6,21 @@ begin = "1979"
 end = "1983"
 origin = "Zurich"
 
-tags = ["ch", "70s"]
+tags = ["post-punk", "art-punk", "new-wave", "ch", "70s"]
+
+tops = [
+  "Die Matrosen",
+  "Split",
+  "Eisiger Wind",
+  "When the Cat's Away Then the Mice Will Play",
+  "You Did It",
+  "The Jatz",
+]
+
+links = [
+  { to = "the-raincoats", type = "similar", proximity = 4, note = "Women's post-punk on Rough Trade, just as free and off-kilter." },
+  { to = "the-slits", type = "similar", proximity = 4, note = "Playful, rhythmic and unruly female post-punk of the same moment." },
+  { to = "delta-5", type = "similar", proximity = 4, note = "Angular Rough Trade post-punk with chanted female vocals." },
+  { to = "essential-logic", type = "similar", proximity = 4, note = "Rough Trade post-punk with squalling saxophone and yelped vocals." },
+  { to = "malaria", type = "similar", proximity = 3, note = "All-female German-speaking post-punk from the same early 1980s." },
+]

@@ -5,4 +5,26 @@ spotify = "3mXI2gpwWnNO9qbQG3n3EP"
 begin = "1968"
 origin = "Tlaxiaco"
 
-tags = ["mx"]
+tags = ["ranchera", "latin", "cumbia-mexicana", "world-fusion", "mx"]
+
+tops = [
+  "La cumbia del mole",
+  "Zapata se queda",
+  "La llorona",
+  "Palomo del comalito",
+  "Mezcalito",
+  "Peligrosa",
+  "Cariñito",
+  "Balas y chocolate",
+  "La sandunga",
+  "Vámonos",
+]
+
+links = [
+  { to = "chavela-vargas", type = "influence", proximity = 4, note = "The raw, dramatic ranchera voice whose repertoire Lila Downs carries on." },
+  { to = "natalia-lafourcade", type = "similar", proximity = 4, note = "Another Mexican singer-songwriter renewing the traditional songbook." },
+  { to = "eugenia-leon", type = "similar", proximity = 4, note = "A powerful Mexican voice moving between folk song, bolero and ranchera." },
+  { to = "susana-harp", type = "scene", proximity = 4, note = "Fellow Oaxacan singer devoted to the region's songs and indigenous languages." },
+  { to = "toto-la-momposina", type = "similar", proximity = 3, note = "A Latin American singer bringing regional roots music to world stages." },
+  { to = "mercedes-sosa", type = "influence", proximity = 3, note = "The great model of the Latin American folk singer with a social conscience." },
+]
