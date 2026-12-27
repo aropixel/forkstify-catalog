@@ -4,4 +4,20 @@ mbid = "6db65f03-207a-4974-86d8-6abbd471a649"
 spotify = "3b31cCPqCClE0mYRj1epTh"
 begin = "2010"
 
-tags = ["au", "2010s"]
+tags = ["noise-rock", "instrumental-rock", "post-punk", "electronic-rock", "au", "2010s"]
+
+tops = [
+  "Run Overdrive",
+  "Less Unless",
+  "Lights on a Leash",
+  "Airspray",
+  "Street Trap",
+  "Fuck Youth",
+  "The Hunt",
+]
+
+links = [
+  { to = "holy-fuck", type = "similar", proximity = 4, note = "Instrumental, noisy and danceable music mixing live rock energy with battered electronics." },
+  { to = "ratatat", type = "similar", proximity = 3, note = "An instrumental duo building melodic guitar hooks over programmed beats." },
+  { to = "fuck-buttons", type = "similar", proximity = 3, note = "A duo turning noise and electronics into euphoric instrumentals." },
+]
