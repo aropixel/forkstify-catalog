@@ -5,4 +5,24 @@ spotify = "5RaQ9nmVGoTye2SI76x3yw"
 begin = "1990"
 origin = "Marseille"
 
-tags = ["fr"]
+tags = ["gangsta-rap", "trap", "hardcore-hip-hop", "fr"]
+
+tops = [
+  "Bande organisée",
+  "Maître Cohen",
+  "Genèse",
+  "Santé & Bonheur",
+  "Booska Noir",
+  "V",
+  "Trop Bizarre",
+  "Tant mieux",
+  "Micro chargé",
+]
+
+links = [
+  { to = "sch", type = "scene", proximity = 4, note = "Marseille rapper with a dark, cinematic gangster style, also on Bande organisée." },
+  { to = "naps", type = "scene", proximity = 4, note = "Marseille street rapper of the same circle and a frequent partner." },
+  { to = "soso-maness", type = "scene", proximity = 4, note = "Gritty stories of Marseille's housing estates from the same generation." },
+  { to = "jul", type = "scene", proximity = 3, note = "Leader of the Marseille scene who gathered Kofs and others for Bande organisée." },
+  { to = "l-algerino", type = "scene", proximity = 3, note = "Marseille rapper of Algerian roots from the preceding generation." },
+]

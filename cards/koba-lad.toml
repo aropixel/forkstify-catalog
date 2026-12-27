@@ -5,4 +5,25 @@ spotify = "1q7T9rFQ2a2ukA1PU51fo3"
 begin = "2000"
 origin = "Saint-Denis"
 
-tags = ["fr"]
+tags = ["trap", "pop-rap", "gangsta-rap", "fr"]
+
+tops = [
+  "RR 9.1",
+  "FeFe",
+  "Train de vie",
+  "La C",
+  "Aventador",
+  "Ténébreux #1",
+  "Cellophané",
+  "Daddy chocolat",
+  "Coffre plein",
+  "Doudou",
+]
+
+links = [
+  { to = "zola", type = "similar", proximity = 4, note = "Another young star of the late-2010s Essonne wave, with the same bouncing trap." },
+  { to = "ninho", type = "similar", proximity = 4, note = "Melodic street rap from Essonne, and a collaborator on record." },
+  { to = "plk", type = "similar", proximity = 3, note = "Same generation of French trap rappers balancing street themes and hits." },
+  { to = "maes", type = "similar", proximity = 3, note = "Drug-trade stories sung over melodic trap, at the same moment in French rap." },
+  { to = "niska", type = "scene", proximity = 3, note = "The Évry rapper who put Essonne's energetic trap on the map just before." },
+]

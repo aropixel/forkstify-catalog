@@ -5,4 +5,26 @@ spotify = "1plioVQ0mcgAO7uhvWkJJy"
 begin = "1981"
 origin = "Salinas"
 
-tags = ["us"]
+tags = ["soul", "contemporary-r-and-b", "neo-soul", "hip-hop-soul", "us"]
+
+tops = [
+  "Make It Hot",
+  "Piece Of Me",
+  "Guilty",
+  "Do It Again",
+  "Under The Sun",
+  "Through It All",
+  "Joy & Pain",
+  "Smiling",
+  "Storms",
+  "Come On In",
+]
+
+links = [
+  { to = "lee-fields", type = "similar", proximity = 4, note = "Raw, vintage-sounding soul from the same Big Crown circle." },
+  { to = "sharon-jones-and-the-dap-kings", type = "similar", proximity = 4, note = "Powerful gospel-rooted singing over New York retro soul." },
+  { to = "el-michels-affair", type = "scene", proximity = 4, note = "Leon Michels's group, whose sound is that of her solo soul records." },
+  { to = "missy-elliott", type = "influence", proximity = 4, note = "Launched her in the 1990s and features on Make It Hot." },
+  { to = "aaliyah", type = "similar", proximity = 3, note = "Late-1990s R&B from the same Missy Elliott and Timbaland world." },
+  { to = "brainstory", type = "scene", proximity = 3, note = "Big Crown labelmates playing warm, vintage soul." },
+]
