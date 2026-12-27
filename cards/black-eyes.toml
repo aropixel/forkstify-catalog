@@ -4,4 +4,23 @@ mbid = "50d90400-e7ea-4465-92a5-404605e51ee7"
 spotify = "2e15fjOtGIotsBNAXR3vSl"
 begin = "2001"
 
-tags = ["us", "2000s"]
+tags = ["post-hardcore", "dance-punk", "noise-rock", "experimental-rock", "us", "2000s"]
+
+tops = [
+  "A Pack of Wolves",
+  "Deformative",
+  "Speaking in Tongues",
+  "Someone Has His Fingers Broken",
+  "Some Boys",
+  "Cough, Cough",
+  "Eternal Life",
+  "Drums",
+]
+
+links = [
+  { to = "q-and-not-u", type = "scene", proximity = 5, note = "Washington, D.C. labelmates on Dischord, making equally rhythmic and angular post-hardcore in the same years." },
+  { to = "el-guapo", type = "scene", proximity = 4, note = "Another experimental Washington, D.C. band on Dischord at the start of the 2000s." },
+  { to = "fugazi", type = "influence", proximity = 4, note = "The central Dischord band, whose dub-minded post-hardcore opened the way; Ian MacKaye also recorded Black Eyes." },
+  { to = "the-pop-group", type = "influence", proximity = 4, note = "The model for mixing punk, funk, dub and free jazz into something abrasive." },
+  { to = "liars", type = "similar", proximity = 3, note = "Early 2000s dance-punk that soon turned towards noise and percussion." },
+]

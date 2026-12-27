@@ -5,4 +5,22 @@ spotify = "6FZfkhy0yUI4DAkrN8wZrd"
 begin = "1972"
 end = "2015"
 
-tags = ["fr", "70s"]
+tags = ["folk", "world-fusion", "klezmer", "gypsy-jazz", "fr", "70s"]
+
+tops = [
+  "Nane Tsora",
+  "Rien dans les poches",
+  "Mangeur de lune",
+  "Er Nemo Klantz",
+  "Bi Divanosko",
+  "Sari Siroun Yar",
+  "On a rendez-vous",
+  "Ederlezi",
+]
+
+links = [
+  { to = "les-yeux-noirs", type = "similar", proximity = 5, note = "A French group blending Romani and Yiddish music with the same festive spirit." },
+  { to = "les-ogres-de-barback", type = "scene", proximity = 4, note = "French chanson band fond of Eastern European sounds, and stage companions of Bratsch." },
+  { to = "taraf-de-haidouks", type = "similar", proximity = 3, note = "Romanian Romani string music, one of the traditions Bratsch drew from." },
+  { to = "django-reinhardt", type = "influence", proximity = 3, note = "His gypsy swing runs through the group's guitar and violin playing." },
+]
