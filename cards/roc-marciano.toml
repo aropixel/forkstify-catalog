@@ -5,4 +5,27 @@ spotify = "5X0V59ipZnbvnubW0rQVri"
 begin = "1978"
 origin = "New York"
 
-tags = ["us"]
+tags = ["drumless-hip-hop", "east-coast-hip-hop", "hardcore-hip-hop", "underground-hip-hop", "us"]
+
+tops = [
+  "Snow",
+  "Pop",
+  "76",
+  "Emeralds",
+  "Thug's Prayer",
+  "Tek to a Mack",
+  "Deeper",
+  "We Do It",
+  "Flash Gordon",
+  "Marcberg",
+]
+
+links = [
+  { to = "ka", type = "similar", proximity = 5, note = "New York kin and collaborator, with the same hushed, dense rhymes over nearly drumless loops." },
+  { to = "westside-gunn", type = "influence", proximity = 4, note = "Griselda's luxurious, sparse street rap builds on the sound Marcberg brought back." },
+  { to = "the-alchemist", type = "similar", proximity = 4, note = "Producer of the joint album The Elephant Man's Bones, master of the same dusty, stripped loops." },
+  { to = "boldy-james", type = "similar", proximity = 4, note = "Deadpan, detailed street tales over minimal, soulful beats." },
+  { to = "mach-hommy", type = "similar", proximity = 4, note = "Cryptic, elegant underground rap over drumless loops." },
+  { to = "raekwon", type = "influence", proximity = 4, note = "His slang-heavy, cinematic mafioso rap is a direct ancestor." },
+  { to = "the-prodigy", type = "influence", proximity = 3, note = "The cold, quiet menace of Mobb Deep's New York echoes in his delivery." },
+]
