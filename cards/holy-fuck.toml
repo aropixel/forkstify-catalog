@@ -5,4 +5,25 @@ spotify = "6Q0gMZJNIebNFFaJeonc11"
 begin = "2004"
 origin = "Toronto"
 
-tags = ["ca", "2000s"]
+tags = ["electronica", "electronic-rock", "experimental-rock", "krautrock", "ca", "2000s"]
+
+tops = [
+  "Lovely Allen",
+  "Red Lights",
+  "Tom Tom",
+  "Super Inuit",
+  "The Pulse",
+  "Royal Gregory",
+  "Latin America",
+  "Stilettos",
+  "Free Gloss",
+  "Luxe",
+]
+
+links = [
+  { to = "fuck-buttons", type = "similar", proximity = 4, note = "Euphoric, noisy instrumental electronics built from battered gear and pounding rhythms." },
+  { to = "battles", type = "similar", proximity = 4, note = "A live band playing loop-like, drum-driven instrumental music with a dancefloor pull." },
+  { to = "trans-am", type = "similar", proximity = 4, note = "Motorik drums and vintage synths played as a rock band." },
+  { to = "errors", type = "similar", proximity = 3, note = "Mostly instrumental mix of indie rock playing and dance electronics." },
+  { to = "neu", type = "influence", proximity = 3, note = "The steady motorik beat behind many Holy Fuck tracks comes from here." },
+]
