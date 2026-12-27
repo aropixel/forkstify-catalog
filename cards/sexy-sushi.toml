@@ -3,4 +3,25 @@ name = "Sexy Sushi"
 mbid = "e2a43d9f-4503-4668-be98-44e86242925d"
 spotify = "6yNXUzxIakMVY5LoVgZGHG"
 
-tags = ["fr"]
+tags = ["electroclash", "electropunk", "electronic", "fr"]
+
+tops = [
+  "Cheval",
+  "Sex Appeal",
+  "Petit PD",
+  "Oublie-moi",
+  "À bien regarder; Rachida",
+  "Toute la haine qui m’incarne",
+  "Meurs, meurs, Jean-Pierre Pernault",
+  "J’aime mon pays (Même si c'est plus ce que c’était)",
+  "Je refuse de travailler",
+  "Retour de bâton (version sereine)",
+]
+
+links = [
+  { to = "mansfield-tya", type = "scene", proximity = 4, note = "Julia Lanoë's other duo from Nantes, darker and more melancholic." },
+  { to = "vitalic", type = "similar", proximity = 3, note = "Hard-edged French electro; he remixed the duo and worked with its singer." },
+  { to = "kompromat", type = "similar", proximity = 3, note = "Rebeka Warrior's later duo, with the same raw, dark electronic energy." },
+  { to = "peaches", type = "similar", proximity = 4, note = "Crude, provocative and sexual electroclash over minimal machines." },
+  { to = "le-tigre", type = "similar", proximity = 3, note = "Militant, playful electronic punk with a queer and feminist edge." },
+]

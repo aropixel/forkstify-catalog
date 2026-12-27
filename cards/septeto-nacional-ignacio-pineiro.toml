@@ -4,4 +4,26 @@ mbid = "e6fc8e52-bd47-47a8-8fd9-dfb346ed5f83"
 spotify = "5qiN4a3Vf62zWPlq68ZVhj"
 begin = "1927"
 
-tags = ["cu", "20s"]
+tags = ["son-cubano", "guajira", "bolero-son", "guaguanco", "cu", "20s"]
+
+tops = [
+  "Echale salsita",
+  "Suavecito",
+  "Esas no son cubanos",
+  "Mayeya, no juegues con los santos",
+  "Bardo",
+  "Guanajo relleno",
+  "Castigador",
+  "Entre preciosos palmares",
+  "Alma guajira",
+  "Lejana campina",
+]
+
+links = [
+  { to = "sexteto-habanero", type = "scene", proximity = 5, note = "The other founding son group of 1920s Havana, and the Nacional's great rival." },
+  { to = "septeto-habanero", type = "scene", proximity = 5, note = "Same trumpet-led septet format and same golden age of Havana son." },
+  { to = "trio-matamoros", type = "scene", proximity = 4, note = "Santiago's great son and bolero group of the same years." },
+  { to = "arsenio-rodriguez", type = "influence", proximity = 4, note = "Expanded the septet son into the bigger conjunto sound." },
+  { to = "septeto-santiaguero", type = "similar", proximity = 4, note = "A modern septet keeping the same traditional son alive." },
+  { to = "buena-vista-social-club", type = "similar", proximity = 3, note = "Brought the classic son and bolero repertoire back to a worldwide audience." },
+]
