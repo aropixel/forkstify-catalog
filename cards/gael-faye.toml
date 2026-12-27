@@ -5,4 +5,26 @@ spotify = "69irZ4R8OsrLHjr6VmMmMg"
 begin = "1982"
 origin = "Bujumbura"
 
-tags = ["fr"]
+tags = ["conscious-hip-hop", "hip-hop", "chanson-francaise", "jazz-rap", "fr"]
+
+tops = [
+  "Petit Pays",
+  "Tôt le matin",
+  "Paris métèque",
+  "Respire",
+  "Chalouper",
+  "Seuls et vaincus",
+  "Métis",
+  "A‐France",
+  "Boomer",
+  "Taxiphone",
+]
+
+links = [
+  { to = "ben-mazue", type = "similar", proximity = 4, note = "Tender, literary songs between rap and chanson; they made the album Éphémère together with Grand Corps Malade." },
+  { to = "grand-corps-malade", type = "similar", proximity = 4, note = "French slam with carefully written texts, and a partner on the album Éphémère." },
+  { to = "oxmo-puccino", type = "similar", proximity = 4, note = "Poetic French rap, open to jazz and live instruments." },
+  { to = "abd-al-malik", type = "similar", proximity = 4, note = "A rapper and writer who also joins rap, chanson and literature." },
+  { to = "hocus-pocus", type = "similar", proximity = 3, note = "Warm, jazzy French hip hop played with a live band and thoughtful lyrics." },
+  { to = "mc-solaar", type = "influence", proximity = 3, note = "He opened the way for a literary, melodic French rap." },
+]
