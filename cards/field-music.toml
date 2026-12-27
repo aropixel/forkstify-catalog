@@ -5,4 +5,25 @@ spotify = "5P1tdwsQdI6z9MXXfmYRDS"
 begin = "2004"
 origin = "Sunderland"
 
-tags = ["uk", "2000s"]
+tags = ["art-rock", "indie-rock", "indie-pop", "progressive-pop", "uk", "2000s"]
+
+tops = [
+  "The Noisy Days Are Over",
+  "Disappointed",
+  "Count It Up",
+  "Them That Do Nothing",
+  "A House Is Not a Home",
+  "(I Keep Thinking About) A New Thing",
+  "In Context",
+  "Orion From the Street",
+  "Time in Joy",
+  "If Only the Moon Were Up",
+]
+
+links = [
+  { to = "the-futureheads", type = "scene", proximity = 4, note = "Fellow Sunderland band of the same years, with the same angular guitars and stacked vocal harmonies." },
+  { to = "xtc", type = "influence", proximity = 4, note = "The clever, twisting English art pop that Field Music's songs are most often compared to." },
+  { to = "maximo-park", type = "scene", proximity = 3, note = "North East England contemporaries from the same circle of Newcastle and Sunderland bands." },
+  { to = "dutch-uncles", type = "similar", proximity = 4, note = "Northern English art pop built on odd time signatures and precise, funky arrangements." },
+  { to = "10cc", type = "influence", proximity = 3, note = "Witty, studio-crafted 1970s art pop that echoes through their arrangements." },
+]

@@ -5,4 +5,25 @@ spotify = "74fkl73HDlCXw0l6cemB89"
 begin = "1992"
 origin = "Philadelphia"
 
-tags = ["us", "90s"]
+tags = ["alternative-hip-hop", "blues-rock", "blues", "jam-band", "us", "90s"]
+
+tops = [
+  "Cold Beverage",
+  "Baby's Got Sauce",
+  "Rodeo Clowns",
+  "Blues Music",
+  "Stepping Stones",
+  "I-76",
+  "Kiss and Tell",
+  "This Ain't Livin'",
+  "Garbage Man",
+  "Peace, Love and Happiness",
+]
+
+links = [
+  { to = "jack-johnson", type = "similar", proximity = 4, note = "Laid-back acoustic grooves; Johnson wrote and sang on Rodeo Clowns before his own debut." },
+  { to = "beck", type = "similar", proximity = 3, note = "Another 1990s American crossing slide-guitar blues with slacker rapping." },
+  { to = "citizen-cope", type = "similar", proximity = 3, note = "Soulful, half-spoken songs mixing blues, folk and hip hop beats." },
+  { to = "donavon-frankenreiter", type = "similar", proximity = 3, note = "Easygoing surf-side acoustic soul from the same Brushfire Records family." },
+  { to = "john-hammond", type = "influence", proximity = 3, note = "The acoustic country blues singer whose records shaped G. Love's guitar and harmonica style." },
+]

@@ -5,4 +5,25 @@ spotify = "0zg9mF9dX2knvdTKnL22T1"
 begin = "1996"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["breaks", "big-beat", "nu-skool-breaks", "breakbeat", "uk", "90s"]
+
+tops = [
+  "Push Up",
+  "B-Boy Stance",
+  "Ruffneck",
+  "Cracks",
+  "Get a Life",
+  "Here We Go",
+  "Don’t Stop",
+  "Boom Blast",
+  "In Love With You",
+  "Painkiller",
+]
+
+links = [
+  { to = "stanton-warriors", type = "similar", proximity = 4, note = "Leading British breaks duo with the same bass-heavy, vocal-led club sound." },
+  { to = "krafty-kuts", type = "similar", proximity = 4, note = "Party breakbeat steeped in old-school hip hop, from the same UK breaks circuit." },
+  { to = "plump-djs", type = "scene", proximity = 4, note = "London breaks duo of the same era who also remixed the Freestylers." },
+  { to = "bentley-rhythm-ace", type = "similar", proximity = 3, note = "Playful late-1990s big beat built from samples and breakbeats." },
+  { to = "the-prodigy", type = "similar", proximity = 3, note = "British breakbeat with ragga vocals and rave energy, played by a full live band." },
+]
