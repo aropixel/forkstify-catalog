@@ -5,4 +5,25 @@ spotify = "5YCc6xS5Gpj3EkaYGdjyNK"
 begin = "1998"
 origin = "Buenos Aires"
 
-tags = ["ar"]
+tags = ["hip-hop", "rap-rock", "alternative-hip-hop", "trap", "ar"]
+
+tops = [
+  "Canguro",
+  "Arrancarmelo",
+  "Púrpura",
+  "Melón vino",
+  "Mugre",
+  "Que se mejoren",
+  "Alma dinamita",
+  "Culpa",
+  "Descartable",
+  "Morfeo",
+]
+
+links = [
+  { to = "trueno", type = "scene", proximity = 5, note = "Another Buenos Aires freestyle champion turned recording star, with the same taste for live-band rap." },
+  { to = "dillom", type = "scene", proximity = 4, note = "Same Buenos Aires generation, mixing rap with rock and dark humour." },
+  { to = "ca7riel", type = "scene", proximity = 4, note = "Buenos Aires musician who also fuses rap, rock and funk, and has recorded with WOS." },
+  { to = "acru", type = "scene", proximity = 4, note = "Argentine rapper from the same freestyle battles, with a similar care for lyrics." },
+  { to = "duki", type = "scene", proximity = 3, note = "Came out of the same El Quinto Escalón battles before leading Argentine trap." },
+]

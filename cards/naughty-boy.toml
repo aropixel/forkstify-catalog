@@ -5,4 +5,24 @@ spotify = "1bT7m67vi78r2oqvxrP3X5"
 begin = "1981"
 origin = "Watford"
 
-tags = ["uk"]
+tags = ["contemporary-r-and-b", "dance-pop", "electronic", "hip-hop", "uk"]
+
+tops = [
+  "La La La",
+  "Runnin’ (Lose It All)",
+  "Lifted",
+  "Wonder",
+  "Think About It",
+  "Home",
+  "No One’s Here to Sleep",
+  "Should've Been Me",
+  "Never Be Your Woman",
+]
+
+links = [
+  { to = "emeli-sande", type = "scene", proximity = 4, note = "His closest songwriting partner, whose soulful pop he produced and who sings on his own singles." },
+  { to = "sam-smith", type = "scene", proximity = 3, note = "British soul-pop singer who broke through at the same moment, notably on La La La." },
+  { to = "rudimental", type = "similar", proximity = 4, note = "British production act of the same years pairing guest soul singers with dance beats." },
+  { to = "labrinth", type = "similar", proximity = 4, note = "British producer and artist blending orchestral pop, R&B and hip hop in the same charts." },
+  { to = "disclosure", type = "scene", proximity = 3, note = "British producers of the same early-2010s wave, also built on guest vocalists." },
+]

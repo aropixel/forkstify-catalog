@@ -5,4 +5,25 @@ spotify = "3VHAySZQPlfGlNLslzXYpN"
 begin = "1995"
 origin = "Luján"
 
-tags = ["es"]
+tags = ["latin-pop", "alternative-r-and-b", "hip-hop", "salsa", "es"]
+
+tops = [
+  "Nathy Peluso: Bzrp Music Sessions, Vol. 36",
+  "Ateo",
+  "Mafiosa",
+  "Business Woman",
+  "Sana sana",
+  "Delito",
+  "Buenos Aires",
+  "Vivir así es morir de amor",
+  "Aprender a amar",
+  "Corashe",
+]
+
+links = [
+  { to = "ca7riel-and-paco-amoroso", type = "similar", proximity = 4, note = "Argentine peers mixing rap, funk and Latin styles with the same theatrical humour." },
+  { to = "c-tangana", type = "scene", proximity = 4, note = "Madrid rapper turned Latin pop stylist, and her partner on the bachata Ateo." },
+  { to = "rosalia", type = "similar", proximity = 4, note = "Spain-based contemporary who also bends traditional Latin and Spanish forms into modern urban pop." },
+  { to = "tokischa", type = "similar", proximity = 3, note = "Provocative, bodily Spanish-language rap with a strong stage persona." },
+  { to = "trueno", type = "scene", proximity = 3, note = "Argentine rapper of the same generation, rooted in classic hip hop." },
+]

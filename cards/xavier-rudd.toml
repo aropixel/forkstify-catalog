@@ -5,4 +5,26 @@ spotify = "5lbM4g6bhxjNX7R5QHP2nD"
 begin = "1978"
 origin = "Victoria"
 
-tags = ["au"]
+tags = ["contemporary-folk", "folk-rock", "roots-reggae", "singer-songwriter", "au"]
+
+tops = [
+  "Follow the Sun",
+  "Spirit Bird",
+  "Messages",
+  "Let Me Be",
+  "Come Let Go",
+  "Better People",
+  "Walk Away",
+  "Storm Boy",
+  "Bow Down",
+  "Fortune Teller",
+]
+
+links = [
+  { to = "john-butler-trio", type = "similar", proximity = 5, note = "Australian roots music built on virtuoso guitar, jams and environmental conviction." },
+  { to = "ben-harper", type = "similar", proximity = 4, note = "Lap slide guitar, folk, reggae and spiritual protest songs in the same spirit." },
+  { to = "ash-grunwald", type = "scene", proximity = 4, note = "Australian surf-and-roots contemporary with a stomping, bluesy solo style." },
+  { to = "nahko-and-medicine-for-the-people", type = "similar", proximity = 4, note = "Uplifting folk with world rhythms, about the earth and Indigenous peoples." },
+  { to = "trevor-hall", type = "similar", proximity = 4, note = "Acoustic folk and reggae with a similar spiritual bent." },
+  { to = "donavon-frankenreiter", type = "similar", proximity = 3, note = "Laid-back acoustic songs from the same surf culture." },
+]

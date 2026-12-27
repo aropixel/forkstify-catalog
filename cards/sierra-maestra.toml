@@ -4,4 +4,26 @@ mbid = "017f5df4-c30c-4799-95f7-997bd5b88df7"
 spotify = "32OTrprNFum0TuyKD0OtLW"
 begin = "1976"
 
-tags = ["cu", "70s"]
+tags = ["son-cubano", "son-montuno", "guaracha", "guaguanco", "cu", "70s"]
+
+tops = [
+  "Dundunbanza",
+  "Tibiri tábara",
+  "Juana Peña",
+  "Coco mai mai",
+  "Rumbero soy",
+  "Cangrejo fue a estudiar",
+  "No me llores más",
+  "El Gago",
+  "Bururu barara",
+  "Al vaivén de mi carreta",
+]
+
+links = [
+  { to = "septeto-nacional-ignacio-pineiro", type = "influence", proximity = 5, note = "The classic son septet whose sound and line-up Sierra Maestra set out to revive." },
+  { to = "arsenio-rodriguez", type = "influence", proximity = 4, note = "His son montuno is the backbone of the Dundunbanza album." },
+  { to = "buena-vista-social-club", type = "scene", proximity = 4, note = "The same return to classic Cuban son, brought to the world in the 1990s." },
+  { to = "afro-cuban-all-stars", type = "scene", proximity = 4, note = "Havana's golden-age repertoire replayed under the direction of a former Sierra Maestra member." },
+  { to = "septeto-habanero", type = "influence", proximity = 4, note = "A founding son group of the 1920s, a model for the band's traditional style." },
+  { to = "cuarteto-patria", type = "similar", proximity = 3, note = "Traditional eastern Cuban son kept alive with guitars, tres and voices." },
+]

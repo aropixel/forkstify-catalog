@@ -6,4 +6,24 @@ begin = "1981"
 end = "1988"
 origin = "Tel Aviv"
 
-tags = ["il", "80s"]
+tags = ["post-punk", "new-wave", "dark-wave", "art-rock", "il", "80s"]
+
+tops = [
+  "Statik Dancin'",
+  "Next One Is Real",
+  "Deadly Weapons",
+  "When I Go",
+  "Not Knowing",
+  "Raging Souls",
+  "Babylonian Tower",
+  "My Will",
+  "Autumn Leaves",
+  "Nil-Nil",
+]
+
+links = [
+  { to = "tuxedomoon", type = "scene", proximity = 5, note = "Fellow expatriates in Brussels on Crammed Discs, with the same arty, nocturnal post-punk." },
+  { to = "colin-newman", type = "influence", proximity = 4, note = "The Wire singer produced Raging Souls and joined their Brussels circle." },
+  { to = "wire", type = "similar", proximity = 3, note = "Angular, cerebral post-punk with a comparable taste for tension and restraint." },
+  { to = "bauhaus", type = "similar", proximity = 3, note = "Dark, bass-driven post-punk with a theatrical voice." },
+]

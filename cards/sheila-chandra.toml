@@ -5,4 +5,24 @@ spotify = "7eYoqLpLD211aYrxb64AzN"
 begin = "1965"
 origin = "London"
 
-tags = ["uk"]
+tags = ["world-fusion", "drone", "worldbeat", "indian-pop", "uk"]
+
+tops = [
+  "Ever So Lonely/Eyes/Ocean",
+  "Speaking in Tongues I",
+  "Speaking in Tongues II",
+  "Nana & The Dreaming",
+  "Lament of McCrimmon / Song of the Banshee",
+  "Roots and Wings (Traditional mix)",
+  "ABoneCroneDrone 1",
+  "Nada Brahma (Sound is God)",
+  "La Sagesse (Women, I’m Calling You)",
+  "Quiet 1",
+]
+
+links = [
+  { to = "najma-akhtar", type = "similar", proximity = 4, note = "Another British singer of Indian heritage who carried South Asian vocal tradition into 1980s fusion." },
+  { to = "susheela-raman", type = "similar", proximity = 4, note = "A London singer who likewise blends Indian devotional song with Western forms." },
+  { to = "natacha-atlas", type = "similar", proximity = 3, note = "A voice moving between Eastern ornament and British fusion production in the same 1990s world music circuit." },
+  { to = "lisa-gerrard", type = "similar", proximity = 3, note = "Solo voice over drones, drawing on several ancient traditions at once." },
+]

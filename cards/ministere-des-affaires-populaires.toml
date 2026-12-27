@@ -6,4 +6,23 @@ begin = "2002"
 end = "2010"
 origin = "Roubaix"
 
-tags = ["fr", "2000s"]
+tags = ["political-hip-hop", "conscious-hip-hop", "hip-hop", "chanson-francaise", "fr", "2000s"]
+
+tops = [
+  "Elle est belle la France",
+  "Debout là d’dans",
+  "Lillo",
+  "Balle populaire",
+  "Salutations révolutionnaires",
+  "Les bronzés font du ch'ti",
+  "Appelle-moi camarade",
+  "Palestine (N'har Jedid)",
+]
+
+links = [
+  { to = "zebda", type = "similar", proximity = 4, note = "Festive, militant songs mixing rap, North African sounds and French working-class life." },
+  { to = "la-rumeur", type = "similar", proximity = 3, note = "Politically uncompromising French rap about immigration and colonial memory." },
+  { to = "mouss-et-hakim", type = "similar", proximity = 3, note = "Guests on Salutations révolutionnaires, they share its blend of Maghrebi heritage and activism." },
+  { to = "keny-arkana", type = "similar", proximity = 3, note = "Activist French rap of the same years, close to social movements." },
+  { to = "hk-and-les-saltimbanks", type = "similar", proximity = 5, note = "HK's next band carried on the same protest songs, with rap, chanson and Maghrebi colours." },
+]

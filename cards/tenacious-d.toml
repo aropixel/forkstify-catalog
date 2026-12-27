@@ -5,4 +5,25 @@ spotify = "1XpDYCrUJnvCo9Ez6yeMWh"
 begin = "1994"
 origin = "Los Angeles"
 
-tags = ["us", "90s"]
+tags = ["comedy-rock", "hard-rock", "acoustic-rock", "heavy-metal", "us", "90s"]
+
+tops = [
+  "Tribute",
+  "Wonderboy",
+  "Fuck Her Gently",
+  "Kickapoo",
+  "Master Exploder",
+  "Beelzeboss (The Final Showdown)",
+  "The Metal",
+  "POD",
+  "Rize of the Fenix",
+  "Dio",
+]
+
+links = [
+  { to = "flight-of-the-conchords", type = "similar", proximity = 4, note = "An acoustic comedy duo who also moved from the stage to their own television series." },
+  { to = "steel-panther", type = "similar", proximity = 4, note = "Los Angeles rockers who parody metal's excess while playing it with real skill." },
+  { to = "spinal-tap", type = "influence", proximity = 4, note = "The model for a fictional, self-important rock band that plays its own jokes straight." },
+  { to = "dio", type = "influence", proximity = 3, note = "Their song Dio salutes Ronnie James Dio, who then appeared in their film The Pick of Destiny." },
+  { to = "the-lonely-island", type = "similar", proximity = 3, note = "Comedians making crude, carefully produced songs that stand up as music." },
+]

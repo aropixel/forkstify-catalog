@@ -5,4 +5,17 @@ spotify = "0GtJweTzG1ECJ78loPQxzl"
 begin = "1995"
 end = "2009"
 
-tags = ["fr", "90s"]
+tags = ["chanson-francaise", "comedy", "chanson-a-texte", "fr", "90s"]
+
+tops = [
+  "La Petite Olive",
+  "Petit Navire",
+  "Ah bah ouais mais bon",
+]
+
+links = [
+  { to = "les-fatals-picards", type = "similar", proximity = 4, note = "French humorous songwriting mixing satire, absurdity and social comment." },
+  { to = "oldelaf-et-monsieur-d", type = "similar", proximity = 4, note = "Comic, theatrical French chanson from the same years, with the same taste for black humour." },
+  { to = "les-ogres-de-barback", type = "scene", proximity = 3, note = "Same independent French chanson circuit of the late 1990s and 2000s." },
+  { to = "les-freres-jacques", type = "influence", proximity = 3, note = "The earlier model of the costumed, staged vocal group singing comic chanson." },
+]

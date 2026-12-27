@@ -6,4 +6,26 @@ begin = "1905"
 end = "1935"
 origin = "Nashville"
 
-tags = ["us"]
+tags = ["piano-blues", "blues", "classic-blues", "us"]
+
+tops = [
+  "How Long ‐ How Long Blues",
+  "Blues Before Sunrise",
+  "Mean Mistreater Mama",
+  "When the Sun Goes Down",
+  "Midnight Hour Blues",
+  "Prison Bound Blues",
+  "Naptown Blues",
+  "Sloppy Drunk Blues",
+  "Papa’s on the House Top",
+  "Rocks in My Bed",
+]
+
+links = [
+  { to = "scrapper-blackwell", type = "scene", proximity = 5, note = "The Indianapolis guitarist whose sharp single-string lines answer Carr's piano on most of the records." },
+  { to = "big-bill-broonzy", type = "similar", proximity = 3, note = "Urbane, smoothly sung blues of the same prewar years." },
+  { to = "tampa-red", type = "similar", proximity = 3, note = "Polished city blues of the late twenties and thirties, with a similar relaxed delivery." },
+  { to = "robert-johnson", type = "influence", proximity = 3, note = "Johnson drew on Carr's melodies and phrasing for several songs." },
+  { to = "charles-brown", type = "influence", proximity = 3, note = "A later master of the intimate, late-night piano blues that Carr helped to invent." },
+  { to = "bumble-bee-slim", type = "influence", proximity = 4, note = "A thirties blues singer who modelled a relaxed vocal style closely on Carr's." },
+]

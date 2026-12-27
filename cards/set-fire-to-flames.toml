@@ -4,4 +4,23 @@ mbid = "08f401e4-0aad-4265-a3c0-c8161487cbc3"
 spotify = "7N0ceyBaroraISr1hoECzv"
 begin = "1999"
 
-tags = ["ca", "90s"]
+tags = ["post-rock", "experimental", "drone", "ambient", "ca", "90s"]
+
+tops = [
+  "Omaha",
+  "Steal Compass / Drive North / Disappear",
+  "Vienna Arcweld / Fucked Gamelan / Rigid Tracking",
+  "Love Song for 15 Ontario (w/ Singing Police Car)",
+  "When I First Get to Phoenix",
+  "Shit‐Heap‐Gloria of the New Town Planning",
+  "When Sorrow Shoots Her Darts",
+  "In Prelight Isolate",
+]
+
+links = [
+  { to = "godspeed-you-black-emperor", type = "scene", proximity = 5, note = "Shares members, Montreal roots and the same bleak, cinematic post-rock." },
+  { to = "silver-mt-zion", type = "scene", proximity = 4, note = "Montreal kin with the same fragile strings and worn, intimate sound." },
+  { to = "fly-pan-am", type = "scene", proximity = 4, note = "Experimental Montreal band of the same years and circle of musicians." },
+  { to = "hrsta", type = "scene", proximity = 4, note = "Mike Moya's haunted, slow-burning project from the same Montreal circle." },
+  { to = "esmerine", type = "scene", proximity = 3, note = "Montreal chamber post-rock built on strings and percussion." },
+]

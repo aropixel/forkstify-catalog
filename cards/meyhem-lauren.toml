@@ -5,4 +5,24 @@ spotify = "4lph4e07jjlKkioG1bQx95"
 begin = "1989"
 origin = "Queens"
 
-tags = ["us"]
+tags = ["east-coast-hip-hop", "boom-bap", "hardcore-hip-hop", "underground-hip-hop", "us"]
+
+tops = [
+  "Street Religion",
+  "Got the Fever",
+  "Red Pesto",
+  "Special Effects",
+  "Szechuan Peppercorns",
+  "Aquatic Violence",
+  "Hashashin",
+  "Murder Rap",
+]
+
+links = [
+  { to = "action-bronson", type = "scene", proximity = 5, note = "His longtime friend and partner from Queens, with the same rich talk of food, luxury and street life." },
+  { to = "roc-marciano", type = "similar", proximity = 4, note = "Opulent, hard-boiled New York street rap over dusty loops." },
+  { to = "westside-gunn", type = "similar", proximity = 4, note = "Grimy East Coast rap obsessed with fashion and fine things." },
+  { to = "conway-the-machine", type = "similar", proximity = 3, note = "Tough, heavy-voiced New York State rap on raw beats, often made with the same producers." },
+  { to = "kool-g-rap", type = "influence", proximity = 3, note = "The Queens forefather of vivid, hard-edged street rhyming." },
+  { to = "dj-muggs", type = "scene", proximity = 4, note = "Producer of \"Gems from the Equinox\", whose dark loops define some of Meyhem's best work." },
+]

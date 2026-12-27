@@ -4,4 +4,25 @@ mbid = "546b225b-162d-4b81-b649-032616736db7"
 spotify = "677sHrkjhB7IP4YwjzZyc4"
 begin = "2008"
 
-tags = ["au", "2000s"]
+tags = ["indie-rock", "indie-pop", "dance-rock", "au", "2000s"]
+
+tops = [
+  "Zoom",
+  "Honolulu",
+  "Apollo (Demo)",
+  "Eleven",
+  "Sense",
+  "Dominos",
+  "Andy",
+  "Time & Place",
+  "FMU",
+  "Weekend",
+]
+
+links = [
+  { to = "two-door-cinema-club", type = "similar", proximity = 4, note = "The same bright, fast guitar lines over danceable indie rock drums." },
+  { to = "the-jungle-giants", type = "scene", proximity = 4, note = "Brisbane contemporaries who also moved from guitar indie pop towards the dancefloor." },
+  { to = "phoenix", type = "similar", proximity = 3, note = "Polished, melodic guitar pop with a crisp, danceable pulse." },
+  { to = "hippo-campus", type = "similar", proximity = 3, note = "Sunny, nimble guitar indie pop with clean, interlocking riffs." },
+  { to = "foals", type = "similar", proximity = 3, note = "Intricate, high-necked guitar patterns set to dance-minded rhythms." },
+]

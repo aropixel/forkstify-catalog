@@ -6,4 +6,27 @@ begin = "1930"
 end = "1970"
 origin = "Jackson"
 
-tags = ["us"]
+tags = ["chicago-blues", "piano-blues", "electric-blues", "blues", "us"]
+
+tops = [
+  "The Hard Way",
+  "Must Have Been the Devil",
+  "Otis in the Dark",
+  "Country Boy",
+  "Worried Life Blues",
+  "The Blues Never Die",
+  "Spann’s Boogie",
+  "Walkin’",
+  "Blues Is a Botheration",
+  "T’Aint Nobody’s Bizness If I Do",
+]
+
+links = [
+  { to = "muddy-waters", type = "scene", proximity = 5, note = "Spann was the pianist of his band for years and helped define its Chicago sound." },
+  { to = "big-maceo", type = "influence", proximity = 5, note = "The Chicago pianist who was Spann's main model, with the same heavy left hand." },
+  { to = "pinetop-perkins", type = "similar", proximity = 5, note = "Mississippi-born pianist who took over Spann's chair with Muddy Waters." },
+  { to = "memphis-slim", type = "similar", proximity = 4, note = "Major singing blues pianist of the Chicago scene." },
+  { to = "sunnyland-slim", type = "scene", proximity = 4, note = "Elder of postwar Chicago blues piano, from the same Mississippi background." },
+  { to = "james-cotton", type = "scene", proximity = 4, note = "Harmonica player beside him in Muddy Waters' band and on The Blues Never Die!" },
+  { to = "little-brother-montgomery", type = "influence", proximity = 3, note = "Older southern pianist settled in Chicago whose repertoire fed the city's blues piano." },
+]

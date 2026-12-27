@@ -3,4 +3,23 @@ name = "Zone Libre"
 mbid = "eaef6588-0a75-43a6-b07c-8c347acc382a"
 spotify = "0lIUORZT9f2HVxJ0pID5Rb"
 
-tags = ["fr"]
+tags = ["experimental-rock", "noise-rock", "rap-rock", "post-rock", "fr"]
+
+tops = [
+  "L’Angle mort",
+  "La Chanson du mort‐vivant",
+  "Les Mains noires",
+  "Purger ma peine",
+  "Vengeance",
+  "Les Contes du chaos",
+  "Aiguise-moi ça",
+  "Debout dans les cordages",
+]
+
+links = [
+  { to = "ausgang", type = "similar", proximity = 5, note = "Casey's rap over heavy, abrasive rock guitars directly extends what was begun on the Zone Libre albums." },
+  { to = "la-canaille", type = "similar", proximity = 4, note = "Marc Nammour's politically charged rap, backed by rock instruments, shares the voice and anger of the later Zone Libre records." },
+  { to = "la-rumeur", type = "scene", proximity = 4, note = "Hamé's group belongs to the same uncompromising French rap circle that Zone Libre joined on L'Angle mort." },
+  { to = "programme", type = "similar", proximity = 3, note = "Dark spoken French words set against noise and tense, experimental backing." },
+  { to = "experience", type = "similar", proximity = 3, note = "French noise-leaning rock with half-spoken, socially angry lyrics and an openness to hip hop." },
+]

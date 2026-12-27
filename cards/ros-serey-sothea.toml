@@ -7,4 +7,20 @@ begin = "1948"
 end = "1977"
 origin = "Baat Dambang [Bătdâmbâng]"
 
-tags = ["kh"]
+tags = ["psychedelic-rock", "garage-rock", "asian-rock", "ballad", "kh"]
+
+tops = [
+  "ឆ្នាំអូន១៦",
+  "ចាំនៅតែចាំ",
+  "យុវជនត្រូវក្រោករាំ",
+  "អូនចង់រាំលេង",
+  "ខ្ញុំអៀនណាស់",
+  "ជីវិតអស់សង្ឃឹម",
+]
+
+links = [
+  { to = "sinn-sisamouth", type = "scene", proximity = 5, note = "The leading male voice of Cambodia's golden age, and her frequent duet partner." },
+  { to = "pen-ran", type = "scene", proximity = 5, note = "The other great female voice of 1960s and 70s Phnom Penh rock, in a more mischievous style." },
+  { to = "yol-aularong", type = "scene", proximity = 4, note = "Garage rocker of the same Phnom Penh scene in the early 1970s." },
+  { to = "dengue-fever", type = "influence", proximity = 4, note = "Californian band that began by reviving the Cambodian rock songs of her era, several of hers among them." },
+]

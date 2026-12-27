@@ -4,4 +4,25 @@ mbid = "23b19bc5-813e-4456-bbae-ac3ca118f535"
 spotify = "1uRxRKC7d9zwYGSRflTKDR"
 begin = "2019"
 
-tags = ["uk", "2010s"]
+tags = ["neo-soul", "r-and-b", "funk", "afrobeat", "uk", "2010s"]
+
+tops = [
+  "Wildfires",
+  "Free",
+  "Why Why Why Why Why",
+  "Masterpiece",
+  "Don’t Waste My Time",
+  "Let Me Go",
+  "Hard Life",
+  "Son Shine",
+  "I Just Want to Dance",
+  "Bitter Streets",
+]
+
+links = [
+  { to = "cleo-sol", type = "similar", proximity = 5, note = "The main voice of SAULT, whose solo albums share the same producer and the same warm soul." },
+  { to = "little-simz", type = "scene", proximity = 4, note = "London rapper whose key albums were produced by Inflo, and a guest on SAULT's \"NINE\" era sound." },
+  { to = "michael-kiwanuka", type = "scene", proximity = 4, note = "London soul singer whose albums with Inflo share the same vintage grain and Black consciousness." },
+  { to = "jungle", type = "similar", proximity = 3, note = "London collective with a similar retro funk and soul groove, and an early taste for anonymity." },
+  { to = "children-of-zeus", type = "similar", proximity = 3, note = "British soul steeped in hip hop, with the same laid-back warmth." },
+]

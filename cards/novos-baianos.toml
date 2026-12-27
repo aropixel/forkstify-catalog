@@ -6,4 +6,26 @@ begin = "1969"
 end = "1979"
 origin = "Salvador"
 
-tags = ["br", "60s"]
+tags = ["mpb", "samba-rock", "tropicalia", "psychedelic-rock", "br", "60s"]
+
+tops = [
+  "Preta pretinha",
+  "A menina dança",
+  "Mistério do planeta",
+  "Brasil pandeiro",
+  "Acabou chorare",
+  "Tinindo trincando",
+  "Besta é tu",
+  "Swing de Campo Grande",
+  "Dê Um Rolê",
+  "Ferro na boneca",
+]
+
+links = [
+  { to = "os-mutantes", type = "similar", proximity = 4, note = "Brazilian psychedelic rock group with the same playful mix of electric guitars and national styles." },
+  { to = "gilberto-gil", type = "influence", proximity = 4, note = "Bahian tropicalist whose fusion of rock and Brazilian rhythms opened the way for them." },
+  { to = "caetano-veloso", type = "influence", proximity = 4, note = "Bahian leader of tropicália, the movement they grew out of." },
+  { to = "joao-gilberto", type = "influence", proximity = 4, note = "His visits to the group turned them towards samba and shaped Acabou chorare." },
+  { to = "secos-and-molhados", type = "scene", proximity = 3, note = "Another early-1970s Brazilian group joining rock, folk and theatrical freedom." },
+  { to = "jorge-ben-jor", type = "similar", proximity = 3, note = "Joyful, guitar-driven meeting of samba and rock in the same years." },
+]

@@ -6,4 +6,27 @@ begin = "1978"
 end = "2021"
 origin = "Kingston"
 
-tags = ["jm", "70s"]
+tags = ["dub", "reggae", "dancehall", "roots-reggae", "jm", "70s"]
+
+tops = [
+  "Boops (Here to Go)",
+  "Fire",
+  "Night Nurse (Jah Wobble radio mix)",
+  "Don't Stop the Music",
+  "Sitting and Watching",
+  "Make 'em Move",
+  "Bass and Trouble",
+  "Language Barrier",
+  "Unmetered Taxi",
+  "Triplet",
+]
+
+links = [
+  { to = "black-uhuru", type = "scene", proximity = 5, note = "The duo were the rhythm section and producers behind the group's classic albums." },
+  { to = "the-revolutionaries", type = "scene", proximity = 5, note = "The Channel One studio band where their militant rockers beat took shape." },
+  { to = "roots-radics", type = "scene", proximity = 4, note = "The rival Kingston rhythm section of the early 1980s." },
+  { to = "king-tubby", type = "influence", proximity = 4, note = "The inventor of dub mixing, whose approach shaped their dub records." },
+  { to = "grace-jones", type = "scene", proximity = 4, note = "They drove her Compass Point albums, where reggae met new wave and funk." },
+  { to = "prince-jammy", type = "scene", proximity = 4, note = "A Kingston dub mixer who worked on many of their rhythms." },
+  { to = "aston-family-man-barrett", type = "influence", proximity = 3, note = "The Wailers bassist who mentored Robbie Shakespeare." },
+]

@@ -5,8 +5,26 @@ spotify = "0LIll5i3kwo5A3IDpipgkS"
 begin = "1993"
 origin = "Chapel Hill"
 
-tags = ["us", "90s"]
+tags = ["swing-revival", "swing", "jazz", "dixieland", "us", "90s"]
 
 links = [
   { to = "andrew-bird", type = "member", note = "member (…–…)" },
+  { to = "cherry-poppin-daddies", type = "similar", proximity = 4, note = "They brought swing back to American radio in the same late-1990s wave." },
+  { to = "big-bad-voodoo-daddy", type = "similar", proximity = 4, note = "A leading band of the 1990s swing revival, with a brassier big-band sound." },
+  { to = "royal-crown-revue", type = "similar", proximity = 3, note = "Pioneers of the American swing revival." },
+  { to = "cab-calloway", type = "influence", proximity = 4, note = "His theatrical hot jazz echoes through their devilish, humorous songs." },
+  { to = "fats-waller", type = "influence", proximity = 3, note = "A model for their playful, small-group 1930s jazz." },
+]
+
+tops = [
+  "Hell",
+  "Put a Lid on It",
+  "Ghost of Stephen Foster",
+  "Suits Are Picking Up the Bill",
+  "Blue Angel",
+  "Prince Nez",
+  "Bad Businessman",
+  "Trou Macacq",
+  "Good Enough for Granddad",
+  "Lover's Lane",
 ]

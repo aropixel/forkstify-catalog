@@ -5,4 +5,26 @@ spotify = "5NCKpzuowtihcIrIHFjKbJ"
 begin = "1964"
 origin = "Camberwell"
 
-tags = ["uk"]
+tags = ["world-fusion", "downtempo", "electronica", "trip-hop", "uk"]
+
+tops = [
+  "Sunset",
+  "Homelands",
+  "Nadia",
+  "Letting Go",
+  "Immigrant",
+  "Broken Skin",
+  "Falling",
+  "Rainfall",
+  "Prophesy",
+  "Tides",
+]
+
+links = [
+  { to = "talvin-singh", type = "scene", proximity = 5, note = "The other leading figure of the 1990s British Asian underground, joining tabla and electronics." },
+  { to = "karsh-kale", type = "similar", proximity = 4, note = "Blends Indian classical music with electronic production in the same spirit." },
+  { to = "badmarsh-and-shri", type = "scene", proximity = 4, note = "London duo of the same scene mixing Indian instruments with breakbeats and downtempo." },
+  { to = "joi", type = "scene", proximity = 4, note = "Bengali-British pioneers of Asian dance fusion in London." },
+  { to = "state-of-bengal", type = "scene", proximity = 4, note = "London Asian underground act fusing South Asian sounds with drum and bass." },
+  { to = "thievery-corporation", type = "similar", proximity = 3, note = "Downtempo with guest singers and borrowings from Indian and Brazilian music." },
+]

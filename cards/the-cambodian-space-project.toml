@@ -5,4 +5,20 @@ spotify = "4gO9ETDJYvep5fHWkGynqS"
 begin = "2009"
 origin = "Phnom Penh"
 
-tags = ["kh", "2000s"]
+tags = ["psychedelic-rock", "garage-rock", "asian-rock", "world-fusion", "kh", "2000s"]
+
+tops = [
+  "Knyom Mun Sok Jet Te - I'm Unsatisfied",
+  "Whisky Cambodia",
+  "Not Easy Rock and Roll",
+  "Mean Visa Kmean Bai | Have Visa, No Have Rice",
+  "Chnam Oun Dop Pram Mouy | I'm Sixteen",
+  "If You Go, I Come Too",
+]
+
+links = [
+  { to = "dengue-fever", type = "similar", proximity = 5, note = "Another band reviving 1960s Cambodian psychedelic rock with a Khmer singer up front." },
+  { to = "ros-serey-sothea", type = "influence", proximity = 4, note = "The golden voice of pre-war Cambodian pop, whose repertoire the band brought back to the stage." },
+  { to = "pen-ran", type = "influence", proximity = 4, note = "Her cheeky 1960s and 70s rock songs are a direct source of the band's repertoire." },
+  { to = "sinn-sisamouth", type = "influence", proximity = 4, note = "The leading figure of the Cambodian golden age that the band pays tribute to." },
+]

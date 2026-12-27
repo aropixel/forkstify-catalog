@@ -6,4 +6,21 @@ begin = "1981"
 end = "1982"
 origin = "Düsseldorf"
 
-tags = ["de", "80s"]
+tags = ["ebm", "neue-deutsche-welle", "minimal-synth", "electro", "de", "80s"]
+
+tops = [
+  "Los niños del parque",
+  "Peut être ... pas",
+  "Mystère dans le brouillard",
+  "Etre assis ou danser",
+  "Avant-après mars",
+  "Aperitif de la mort",
+]
+
+links = [
+  { to = "deutsch-amerikanische-freundschaft", type = "similar", proximity = 5, note = "The same Düsseldorf blend of hard sequencers, sweat and minimal vocals." },
+  { to = "die-krupps", type = "scene", proximity = 4, note = "Düsseldorf contemporaries building early electronic body music." },
+  { to = "front-242", type = "similar", proximity = 3, note = "Belgian pioneers of the same sequencer-driven body music." },
+  { to = "nitzer-ebb", type = "influence", proximity = 3, note = "Took the stripped, pounding German sequencer sound further into EBM." },
+  { to = "der-plan", type = "scene", proximity = 3, note = "Düsseldorf electronic new wave of the same years." },
+]

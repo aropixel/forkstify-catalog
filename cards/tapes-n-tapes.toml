@@ -5,4 +5,24 @@ spotify = "3PjtmMdeYx3Dg49ZRLS27J"
 begin = "2003"
 origin = "Minneapolis"
 
-tags = ["us", "2000s"]
+tags = ["indie-rock", "us", "2000s"]
+
+tops = [
+  "Insistor",
+  "Cowbell",
+  "The Iliad",
+  "Just Drums",
+  "Manitoba",
+  "Omaha",
+  "10 Gallon Ascots",
+  "Hang Them All",
+  "Freak Out",
+]
+
+links = [
+  { to = "pavement", type = "influence", proximity = 4, note = "The loose guitars and offhand singing of The Loon come largely from them." },
+  { to = "pixies", type = "influence", proximity = 4, note = "Their jumps from quiet to loud and nervous energy run through the band's songs." },
+  { to = "clap-your-hands-say-yeah", type = "similar", proximity = 4, note = "Another nervy indie rock band lifted from self-release to fame by music blogs in 2005 and 2006." },
+  { to = "wolf-parade", type = "similar", proximity = 3, note = "Jittery, ragged mid-2000s indie rock with keyboards and strained vocals." },
+  { to = "cold-war-kids", type = "similar", proximity = 3, note = "Raw, rhythm-driven indie rock that rose through the same blogs at the same moment." },
+]

@@ -5,4 +5,27 @@ spotify = "1gIa65d5ICT2xVWiUJ3u27"
 begin = "1936"
 origin = "Irará"
 
-tags = ["br"]
+tags = ["tropicalia", "mpb", "experimental", "samba", "br"]
+
+tops = [
+  "Tô",
+  "Augusta, Angélica e Consolação",
+  "Mã",
+  "Se o Caso é Chorar",
+  "São São Paulo",
+  "Jimmy, Renda-Se",
+  "Parque Industrial",
+  "Hein?",
+  "Senhor Cidadão",
+  "Todos os olhos",
+]
+
+links = [
+  { to = "os-mutantes", type = "scene", proximity = 4, note = "Fellow tropicalists with the same humour and taste for sonic experiment." },
+  { to = "caetano-veloso", type = "scene", proximity = 4, note = "Fellow Bahian and leader of the tropicália movement they launched together." },
+  { to = "gilberto-gil", type = "scene", proximity = 4, note = "Bahian companion of the tropicália years, also mixing northeastern rhythms and modern sounds." },
+  { to = "jards-macale", type = "similar", proximity = 4, note = "Another irreverent outsider of Brazilian song, twisting samba with dissonance and irony." },
+  { to = "itamar-assumpcao", type = "similar", proximity = 4, note = "São Paulo experimenter with broken grooves and theatrical wordplay in a kindred spirit." },
+  { to = "arrigo-barnabe", type = "similar", proximity = 3, note = "São Paulo avant-garde composer joining popular song and modern composition." },
+  { to = "david-byrne", type = "influence", proximity = 3, note = "He rediscovered Tom Zé's records and brought them to the world on his label Luaka Bop." },
+]

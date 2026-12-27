@@ -5,4 +5,25 @@ spotify = "2dsXb3lvdajcCHgWZS4vxr"
 begin = "2001"
 origin = "Omaha"
 
-tags = ["us", "2000s"]
+tags = ["indie-pop", "twee-pop", "indie-folk", "us", "2000s"]
+
+tops = [
+  "Sing Songs Along",
+  "Beat Control",
+  "Pot Kettle Black",
+  "Nights of the Living Dead",
+  "Rainbows in the Dark",
+  "Bad Education",
+  "The Freest Man",
+  "Reckless",
+  "Lost Girls",
+  "Love Riot",
+]
+
+links = [
+  { to = "bright-eyes", type = "scene", proximity = 4, note = "Central Omaha act whose Conor Oberst released Tilly's first records on his label Team Love." },
+  { to = "rilo-kiley", type = "similar", proximity = 3, note = "Melodic, confessional indie pop close to the same Omaha circle." },
+  { to = "los-campesinos", type = "similar", proximity = 3, note = "Exuberant group vocals and youthful, shouted indie pop." },
+  { to = "architecture-in-helsinki", type = "similar", proximity = 3, note = "Playful collective pop with many voices and unusual percussion." },
+  { to = "mates-of-state", type = "similar", proximity = 3, note = "Joyful indie pop built on intertwined shouted harmonies." },
+]

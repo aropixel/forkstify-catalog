@@ -5,4 +5,24 @@ spotify = "57dN52uHvrHOxijzpIgu3E"
 begin = "2001"
 origin = "Brooklyn"
 
-tags = ["us", "2000s"]
+tags = ["indietronica", "electronic-rock", "instrumental-rock", "electronica", "us", "2000s"]
+
+tops = [
+  "Seventeen Years",
+  "Loud Pipes",
+  "Wildcat",
+  "Cream on Chrome",
+  "Lex",
+  "Abrasive",
+  "Shempi",
+  "Mirando",
+  "Party With Children",
+  "Drugs",
+]
+
+links = [
+  { to = "e-vax", type = "similar", proximity = 4, note = "Evan Mast's solo electronica, the softer source of Ratatat's melodies and beats." },
+  { to = "daft-punk", type = "influence", proximity = 3, note = "Harmonised, processed guitar leads over electronic beats, a path Discovery opened." },
+  { to = "holy-fuck", type = "similar", proximity = 3, note = "Instrumental electronic music played with the energy of a live rock band." },
+  { to = "justice", type = "similar", proximity = 3, note = "Electronic riffs with the swagger and tone of classic rock guitars." },
+]

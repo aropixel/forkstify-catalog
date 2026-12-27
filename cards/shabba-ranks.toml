@@ -5,4 +5,28 @@ spotify = "3j7Sw80qzL2FJlryUhI3wG"
 begin = "1966"
 origin = "Sturge Town"
 
-tags = ["jm"]
+tags = ["dancehall", "ragga", "ragga-hip-hop", "reggae", "jm"]
+
+tops = [
+  "Mr. Lover Man",
+  "Ting-A-Ling",
+  "Housecall (Your Body Can't Lie to Me)",
+  "Dem Bow",
+  "Wicked in Bed",
+  "Trailer Load a Girls",
+  "Slow and Sexy",
+  "Twice My Age",
+  "The Jam",
+  "Roots & Culture",
+]
+
+links = [
+  { to = "buju-banton", type = "scene", proximity = 5, note = "Fellow gravel-voiced deejay who ruled early 1990s dancehall." },
+  { to = "super-cat", type = "scene", proximity = 5, note = "Rival deejay of the same era who also crossed over to hip hop." },
+  { to = "ninjaman", type = "scene", proximity = 4, note = "His great sound clash rival around 1990." },
+  { to = "cutty-ranks", type = "scene", proximity = 4, note = "Tough, deep-voiced deejay on the same early 1990s digital rhythms." },
+  { to = "mad-cobra", type = "scene", proximity = 4, note = "Dancehall deejay who reached the US charts in the same years." },
+  { to = "josey-wales", type = "influence", proximity = 4, note = "The older deejay who shaped his style and helped him get started." },
+  { to = "chaka-demus-and-pliers", type = "scene", proximity = 3, note = "Took early 1990s dancehall to the international pop charts." },
+  { to = "bounty-killer", type = "similar", proximity = 3, note = "Hard, commanding deejay of the generation that followed." },
+]
