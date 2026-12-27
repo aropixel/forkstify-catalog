@@ -4,4 +4,10 @@ mbid = "47863009-9ffd-466b-873e-97b89f861242"
 spotify = "0Y230EoHUMs48wcVC18EMz"
 origin = "Seine-Saint-Denis"
 
-tags = ["fr"]
+tags = ["world-fusion", "electronic", "worldbeat", "fr"]
+
+links = [
+  { to = "shantel", type = "similar", proximity = 4, note = "Balkan and Romani music reworked for the club; he also remixed DJ ClicK." },
+  { to = "gaetano-fabri", type = "similar", proximity = 4, note = "Balkan and Romani brass turned into dance music; he also remixed DJ ClicK." },
+  { to = "dunkelbunt", type = "similar", proximity = 3, note = "Producer blending Balkan, klezmer and oriental sounds with club beats." },
+]
