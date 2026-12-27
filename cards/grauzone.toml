@@ -6,8 +6,24 @@ begin = "1979"
 end = "1982"
 origin = "Bern"
 
-tags = ["ch", "70s"]
+tags = ["neue-deutsche-welle", "post-punk", "minimal-wave", "coldwave", "ch", "70s"]
 
 links = [
   { to = "stephan-eicher", type = "member", note = "member (…–…)" },
+  { to = "deutsch-amerikanische-freundschaft", type = "similar", proximity = 4, note = "Stark, repetitive German-language electronics and post-punk of the same years." },
+  { to = "liaisons-dangereuses", type = "similar", proximity = 4, note = "Cold 1981 synth music that, like \"Film 2\", found a second life in clubs." },
+  { to = "fehlfarben", type = "similar", proximity = 3, note = "Tense German-language post-punk from the first Neue Deutsche Welle." },
+  { to = "malaria", type = "similar", proximity = 3, note = "Dark, icy post-punk from the same German-language underground." },
+  { to = "liliput", type = "scene", proximity = 3, note = "Leading Swiss post-punk contemporaries, from Zurich." },
+]
+
+tops = [
+  "Eisbär",
+  "Film 2",
+  "Raum",
+  "Moskau",
+  "Wütendes Glas",
+  "Hinter den Bergen",
+  "Ich lieb sie",
+  "Marmelade und Himbeereis",
 ]

@@ -5,4 +5,20 @@ spotify = "2EaYvd5IQJYvfc7o44RKJi"
 begin = "2000"
 end = "2010"
 
-tags = ["fr", "2000s"]
+tags = ["alternative-hip-hop", "musette", "chanson-francaise", "fr", "2000s"]
+
+tops = [
+  "Sex accordéon et alcool",
+  "Le Poil",
+  "Pépètes",
+  "Métro",
+  "Dieu",
+  "Hawaï",
+  "Mots dits français",
+]
+
+links = [
+  { to = "ministere-des-affaires-populaires", type = "similar", proximity = 4, note = "French rap built on accordion and popular song, with humour and social bite." },
+  { to = "svinkels", type = "similar", proximity = 3, note = "Boozy, wisecracking French rap from the same Paris years." },
+  { to = "la-rue-ketanou", type = "scene", proximity = 3, note = "Accordion-led, street-minded French song of the early 2000s." },
+]
