@@ -5,4 +5,21 @@ spotify = "3FhFU7OY04rGgChgHv14cs"
 begin = "1981"
 origin = "Lyon"
 
-tags = ["fr", "80s"]
+tags = ["minimal-wave", "coldwave", "minimal-synth", "synth-pop", "fr", "80s"]
+
+tops = [
+  "Game and Performance",
+  "Felicita",
+  "Europe",
+  "Paris/Orly",
+  "Golden Dreams",
+  "Lassitude",
+]
+
+links = [
+  { to = "ruth", type = "similar", proximity = 4, note = "French early eighties synth oddity with cool spoken vocals, rediscovered by the same collectors." },
+  { to = "martin-dupont", type = "scene", proximity = 4, note = "French synth and cold wave group of the same years, with male and female voices." },
+  { to = "kas-product", type = "scene", proximity = 3, note = "French male-female electronic duo of the same era, more abrasive." },
+  { to = "linear-movement", type = "similar", proximity = 3, note = "Home-made Belgian synth pop of the early eighties, also revived by Minimal Wave." },
+  { to = "oppenheimer-analysis", type = "similar", proximity = 3, note = "Early eighties minimal synth duo, another emblem of the Minimal Wave label." },
+]

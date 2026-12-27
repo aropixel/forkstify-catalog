@@ -5,4 +5,26 @@ spotify = "4qvXg7WxzF9JImuoRt3yGl"
 begin = "1982"
 origin = "Warsaw"
 
-tags = ["pl", "80s"]
+tags = ["hardcore-punk", "punk-rock", "anarcho-punk", "punk", "pl", "80s"]
+
+tops = [
+  "Spytaj milicjanta",
+  "Ku przyszłości",
+  "Szara rzeczywistość",
+  "Uległość",
+  "Kolaboracja",
+  "Budujesz faszyzm przez nietolerancję",
+  "Ile procent duszy?",
+  "Polska Złota Młodzież",
+  "Prawo do bycia idiotą",
+  "Jeśli chcesz zmieniać świat",
+]
+
+links = [
+  { to = "moskwa", type = "scene", proximity = 4, note = "Fast Polish hardcore punk of the eighties, from the same Jarocin festival generation." },
+  { to = "siekiera", type = "scene", proximity = 4, note = "Brutal early punk from the same Polish scene, before its turn to cold wave." },
+  { to = "post-regiment", type = "similar", proximity = 4, note = "Warsaw hardcore punk with the same political anger, a decade later." },
+  { to = "armia", type = "scene", proximity = 3, note = "A pillar of Polish hardcore born in Warsaw in the mid eighties." },
+  { to = "ksu", type = "scene", proximity = 3, note = "One of the founding names of Polish punk under communism." },
+  { to = "dead-kennedys", type = "similar", proximity = 3, note = "Sarcastic political punk played fast, with lyrics at the centre." },
+]
