@@ -4,4 +4,9 @@ mbid = "fdf31a82-9112-4b00-ba54-a117aadc5bbb"
 spotify = "6bcVuNO2JKqacO1ITmA6jK"
 begin = "2016"
 
-tags = ["fr", "2010s"]
+tags = ["pop", "fr", "2010s"]
+
+links = [
+  { to = "bertrand-burgalat", type = "scene", proximity = 4, note = "Released on Tricatel, Burgalat's label, with the same taste for playful, orchestrated pop." },
+  { to = "l-imperatrice", type = "similar", proximity = 3, note = "Paris pop groups of the late 2010s built on groove and stagecraft." },
+]

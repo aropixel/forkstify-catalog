@@ -5,3 +5,9 @@ spotify = "0wWnXw1ZkmXAWEXbyHPfcR"
 begin = "2001"
 
 tags = ["chanson-francaise", "punk-rock", "fr", "2000s"]
+
+links = [
+  { to = "la-ruda-salska", type = "similar", proximity = 3, note = "Festive French rock with brass, street spirit and social lyrics." },
+  { to = "les-amis-d-ta-femme", type = "similar", proximity = 3, note = "French chanson played with a punk drive." },
+  { to = "les-ogres-de-barback", type = "similar", proximity = 3, note = "Acoustic, festive French chanson of the 2000s." },
+]

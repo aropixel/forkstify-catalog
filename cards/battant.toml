@@ -8,3 +8,8 @@ tags = ["post-punk", "electroclash", "electronic"]
 tops = [
   "Radio Rod",
 ]
+
+links = [
+  { to = "ivan-smagghe", type = "scene", proximity = 4, note = "Battant recorded for Kill the DJ, the Paris label Smagghe is tied to." },
+  { to = "kap-bambino", type = "similar", proximity = 3, note = "Raw electronic punk led by a female voice, late 2000s." },
+]

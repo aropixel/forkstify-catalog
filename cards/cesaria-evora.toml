@@ -20,3 +20,9 @@ tops = [
   "Carnaval de São Vicente",
   "Nho antone escaderode",
 ]
+
+links = [
+  { to = "salif-keita", type = "scene", proximity = 4, note = "They sang Yamore together." },
+  { to = "caetano-veloso", type = "scene", proximity = 4, note = "They recorded É preciso perdoar together." },
+  { to = "buena-vista-social-club", type = "similar", proximity = 3, note = "Veteran voices of Atlantic island music, brought to the world in the 1990s." },
+]

@@ -12,3 +12,8 @@ tops = [
   "Dust",
   "Stones",
 ]
+
+links = [
+  { to = "placebo", type = "similar", proximity = 3, note = "British alternative rock of the late 1990s, tense and melodic guitars." },
+  { to = "skunk-anansie", type = "similar", proximity = 3, note = "Heavy, hook-led British alternative rock of the same years." },
+]
