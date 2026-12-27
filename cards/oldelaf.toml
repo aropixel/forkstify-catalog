@@ -5,4 +5,23 @@ spotify = "7GBufLo5czrJHbWuo6gD7P"
 begin = "1975"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "comedy", "comedy-rock", "fr"]
+
+tops = [
+  "La Tristitude",
+  "C'est Michel",
+  "Vendredi",
+  "Nancy",
+  "Le monde est beau",
+  "Je mange",
+  "Stockholm",
+  "Les filles qui s’appellent Valérie",
+  "Courseulles‐sur‐Mer",
+]
+
+links = [
+  { to = "les-fatals-picards", type = "similar", proximity = 4, note = "Humorous French songs with satire, absurdity and a pop-rock band sound." },
+  { to = "les-wriggles", type = "similar", proximity = 4, note = "Theatrical comic chanson that mixes black humour and tenderness." },
+  { to = "giedre", type = "similar", proximity = 4, note = "Innocent-sounding tunes carrying very dark, funny lyrics." },
+  { to = "benabar", type = "similar", proximity = 3, note = "Witty chanson built on small scenes of everyday life." },
+]

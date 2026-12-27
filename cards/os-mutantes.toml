@@ -5,4 +5,28 @@ spotify = "5C0gCCG8N5Dh5dZytIgzLX"
 begin = "1966"
 origin = "São Paulo"
 
-tags = ["br", "60s"]
+tags = ["tropicalia", "psychedelic-rock", "psychedelic-pop", "progressive-rock", "br", "60s"]
+
+tops = [
+  "A minha menina",
+  "Panis et circenses",
+  "Ando meio desligado",
+  "Balada do louco",
+  "Bat macumba",
+  "Baby",
+  "Top Top",
+  "El justiciero",
+  "Fuga №II dos Mutantes",
+  "Ave Lúcifer",
+]
+
+links = [
+  { to = "gilberto-gil", type = "scene", proximity = 5, note = "Fellow tropicalist who wrote for them and had them as his backing band in 1967 and 1968." },
+  { to = "caetano-veloso", type = "scene", proximity = 5, note = "Co-leader of Tropicália, author of Baby and co-author of Panis et circenses and Bat macumba." },
+  { to = "tom-ze", type = "scene", proximity = 4, note = "Tropicália's other great prankster, with the same taste for experiment and satire." },
+  { to = "gal-costa", type = "scene", proximity = 4, note = "Sang alongside them on the Tropicália manifesto album and took the same psychedelic turn." },
+  { to = "secos-and-molhados", type = "similar", proximity = 3, note = "Theatrical São Paulo rock group of the 1970s mixing Brazilian song with glam and psychedelia." },
+  { to = "novos-baianos", type = "similar", proximity = 3, note = "Brazilian group that also fused electric rock with national traditions in the wake of Tropicália." },
+  { to = "the-beatles", type = "influence", proximity = 4, note = "Their studio experiments of 1966 and 1967 were the trio's main rock model." },
+  { to = "beck", type = "influence", proximity = 3, note = "An avowed admirer whose song Tropicalia pays tribute to their sound." },
+]

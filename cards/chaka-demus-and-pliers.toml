@@ -4,4 +4,24 @@ mbid = "449f264b-1a94-4ef8-b601-2ffccbbedefa"
 spotify = "6RQkaOWddQmiLLJqSgnTbm"
 begin = "1992"
 
-tags = ["jm", "90s"]
+tags = ["dancehall", "ragga", "reggae-pop", "reggae", "jm", "90s"]
+
+tops = [
+  "Murder She Wrote",
+  "Tease Me",
+  "She Don’t Let Nobody",
+  "Twist and Shout",
+  "I Wanna Be Your Man",
+  "Gal Wine",
+  "Bam Bam",
+  "Every Kinda People",
+]
+
+links = [
+  { to = "shaggy", type = "similar", proximity = 4, note = "Dancehall deejaying with pop hooks that crossed over to the charts in the same years." },
+  { to = "shabba-ranks", type = "scene", proximity = 4, note = "A leading Jamaican deejay of the same early-90s dancehall wave that reached an international audience." },
+  { to = "inner-circle", type = "similar", proximity = 3, note = "Jamaican reggae-pop that filled the European charts at the same moment." },
+  { to = "sly-and-robbie", type = "influence", proximity = 4, note = "The rhythm duo produced their breakthrough hits and gave them their bhangra-tinged beat." },
+  { to = "buju-banton", type = "scene", proximity = 3, note = "Another major voice of Kingston dancehall in the early 90s." },
+  { to = "chevelle-franklyn", type = "scene", proximity = 3, note = "A Jamaican singer of the same 90s dancehall scene, known for sung hooks beside deejays." },
+]

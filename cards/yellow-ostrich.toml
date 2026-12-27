@@ -6,4 +6,20 @@ begin = "2009"
 end = "2014"
 origin = "Appleton"
 
-tags = ["us", "2000s"]
+tags = ["indie-rock", "indie-pop", "lo-fi", "us", "2000s"]
+
+tops = [
+  "Whale",
+  "Mary",
+  "Marathon Runner",
+  "The Shakedown",
+  "Elephant King",
+  "Any Wonder",
+  "Shades",
+  "Ghost",
+]
+
+links = [
+  { to = "death-cab-for-cutie", type = "similar", proximity = 3, note = "Melodic American indie rock, both released on Barsuk." },
+  { to = "local-natives", type = "similar", proximity = 3, note = "Layered voices over rhythmic indie rock, same years." },
+]

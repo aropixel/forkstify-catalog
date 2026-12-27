@@ -5,4 +5,25 @@ spotify = "3wFHDAXLsjvclEtifEV7F5"
 begin = "2001"
 origin = "Los Angeles"
 
-tags = ["us", "2000s"]
+tags = ["psychedelic-rock", "world-fusion", "garage-rock", "surf-rock", "us", "2000s"]
+
+tops = [
+  "Tiger Phone Card",
+  "One Thousand Tears of a Tarantula",
+  "Sni Bong",
+  "Seeing Hands",
+  "Sober Driver",
+  "Uku",
+  "Cement Slippers",
+  "Tokay",
+  "Integratron",
+  "Ethanopium",
+]
+
+links = [
+  { to = "the-cambodian-space-project", type = "similar", proximity = 5, note = "Another modern band reviving 1960s Cambodian psychedelic rock around a Khmer singer." },
+  { to = "ros-serey-sothea", type = "influence", proximity = 5, note = "The great voice of 1960s Cambodian rock, whose repertoire the band set out to revive." },
+  { to = "sinn-sisamouth", type = "influence", proximity = 4, note = "The central figure of the golden-age Khmer pop that shaped the band's sound." },
+  { to = "pan-ron", type = "influence", proximity = 4, note = "Her playful Cambodian rock and pop of the 1960s and 70s is a direct model for the band." },
+  { to = "khruangbin", type = "similar", proximity = 3, note = "An American band that also builds psychedelic grooves from vintage Southeast Asian pop and surf guitar." },
+]

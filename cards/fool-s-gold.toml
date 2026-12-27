@@ -5,4 +5,23 @@ spotify = "4cAaMbr6CLIXAokpayCEOL"
 begin = "2007"
 origin = "Los Angeles"
 
-tags = ["us", "2000s"]
+tags = ["indie-pop", "worldbeat", "afro-rock", "indie-rock", "us", "2000s"]
+
+tops = [
+  "Surprise Hotel",
+  "Nadine",
+  "Ha dvash",
+  "Poseidon",
+  "The Dive",
+  "Wild Window",
+  "Street Clothes",
+  "Leave No Trace",
+  "I'm in Love",
+]
+
+links = [
+  { to = "vampire-weekend", type = "similar", proximity = 4, note = "American indie pop of the same years built on bright, African-inspired guitars." },
+  { to = "extra-golden", type = "similar", proximity = 4, note = "An American-Kenyan band that also blends indie rock with rolling African guitar grooves." },
+  { to = "tinariwen", type = "influence", proximity = 3, note = "Their Tuareg desert guitar can be heard in the band's long, circling riffs." },
+  { to = "mahmoud-ahmed", type = "influence", proximity = 3, note = "A star of the golden-age Ethiopian music that feeds the band's scales and horns." },
+]

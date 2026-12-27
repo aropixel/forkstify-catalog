@@ -5,4 +5,26 @@ spotify = "60eT7q88iLWKnuSXed1AGr"
 begin = "2000"
 origin = "Melbourne"
 
-tags = ["au", "2000s"]
+tags = ["indie-pop", "indietronica", "twee-pop", "synth-pop", "au", "2000s"]
+
+tops = [
+  "Heart It Races",
+  "Do the Whirlwind",
+  "Contact High",
+  "That Beep",
+  "Hold Music",
+  "It'5",
+  "Wishbone",
+  "Escapee",
+  "Maybe You Can Owe Me",
+  "I Might Survive",
+]
+
+links = [
+  { to = "the-go-team", type = "similar", proximity = 4, note = "The same exuberant, many-voiced pop, full of shouted choruses, brass and playground energy." },
+  { to = "of-montreal", type = "similar", proximity = 4, note = "Playful indie pop that likewise moved from whimsical chamber arrangements to colourful synth-driven dance." },
+  { to = "tilly-and-the-wall", type = "similar", proximity = 4, note = "Joyful mid-2000s collective indie pop with group vocals and homemade percussion." },
+  { to = "i-m-from-barcelona", type = "similar", proximity = 3, note = "A large, cheerful ensemble making singalong indie pop in the same years." },
+  { to = "cut-copy", type = "scene", proximity = 3, note = "Melbourne contemporaries who share the taste for bright 1980s-style synth pop, especially close to Moment Bends." },
+  { to = "los-campesinos", type = "similar", proximity = 3, note = "Hyperactive 2000s indie pop with traded boy-girl vocals and glockenspiel." },
+]

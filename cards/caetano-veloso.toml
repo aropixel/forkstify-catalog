@@ -5,4 +5,28 @@ spotify = "7HGNYPmbDrMkylWqeFCOIQ"
 begin = "1942"
 origin = "Santo Amaro"
 
-tags = ["br"]
+tags = ["mpb", "tropicalia", "bossa-nova", "singer-songwriter", "br"]
+
+tops = [
+  "Alegria, alegria",
+  "Sampa",
+  "O leãozinho",
+  "Tropicália",
+  "Voce é linda",
+  "Cajuína",
+  "London, London",
+  "Coração vagabundo",
+  "Baby",
+  "Qualquer coisa",
+]
+
+links = [
+  { to = "gilberto-gil", type = "scene", proximity = 5, note = "His fellow founder of Tropicália, companion in exile and partner on Tropicália 2." },
+  { to = "gal-costa", type = "scene", proximity = 5, note = "She shared his debut album Domingo and was a leading voice for his songs." },
+  { to = "tom-ze", type = "scene", proximity = 4, note = "Another Bahian of the Tropicália movement, on its more experimental side." },
+  { to = "chico-buarque", type = "similar", proximity = 4, note = "The other great songwriter of his MPB generation, with whom he shared a live album." },
+  { to = "os-mutantes", type = "scene", proximity = 4, note = "The psychedelic rock band of Tropicália, who backed him on É Proibido Proibir." },
+  { to = "joao-gilberto", type = "influence", proximity = 4, note = "The bossa nova master whose singing and guitar he names as his founding inspiration." },
+  { to = "milton-nascimento", type = "similar", proximity = 3, note = "A major MPB singer and songwriter of the same generation." },
+  { to = "jorge-ben-jor", type = "similar", proximity = 3, note = "A contemporary close to the Tropicália circle whose songs he recorded, such as Charles Anjo 45." },
+]

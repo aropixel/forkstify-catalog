@@ -5,4 +5,23 @@ spotify = "6UWiE4V9p2HK4C74A0CGKB"
 begin = "2008"
 origin = "Ronchin"
 
-tags = ["fr", "2000s"]
+tags = ["alternative-rock", "punk-rock", "dance-punk", "funk-rock", "fr", "2000s"]
+
+tops = [
+  "Ghost",
+  "Nameless World",
+  "Bastard Song",
+  "Give Me Your Life",
+  "Cup of Coffee",
+  "People in the Shadow",
+  "Être heureux",
+  "Damn Cool",
+  "Antislavery",
+  "P.I.L.",
+]
+
+links = [
+  { to = "shaka-ponk", type = "scene", proximity = 4, note = "French festival contemporaries with the same high-energy mix of rock, funk and electronics." },
+  { to = "bloc-party", type = "similar", proximity = 3, note = "Nervy, danceable guitar rock carried by an urgent voice." },
+  { to = "no-one-is-innocent", type = "scene", proximity = 3, note = "French stage rock with a similar punch and social message." },
+]

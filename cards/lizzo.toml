@@ -5,4 +5,25 @@ spotify = "56oDRnqbIiwx4mymNEv7dS"
 begin = "1988"
 origin = "Detroit"
 
-tags = ["us"]
+tags = ["pop", "contemporary-r-and-b", "pop-rap", "funk", "us"]
+
+tops = [
+  "Truth Hurts",
+  "About Damn Time",
+  "Good as Hell",
+  "Juice",
+  "Tempo",
+  "Rumors",
+  "Cuz I Love You",
+  "2 Be Loved (Am I Ready)",
+  "Boys",
+  "Special",
+]
+
+links = [
+  { to = "missy-elliott", type = "influence", proximity = 4, note = "Lizzo's playful, body-confident rap owes much to her, and she guests on Tempo." },
+  { to = "doja-cat", type = "similar", proximity = 3, note = "Both move easily between rapping and singing on bright, disco-tinged pop hits." },
+  { to = "janelle-monae", type = "similar", proximity = 3, note = "Both blend funk, rap and pop with Prince's legacy and a message of self-affirmation." },
+  { to = "prince", type = "influence", proximity = 3, note = "The Minneapolis funk master invited Lizzo to record early on and marks the sound of Juice." },
+  { to = "megan-thee-stallion", type = "similar", proximity = 3, note = "Bold, funny, self-assured rap from the same years and with roots in Houston." },
+]

@@ -3,4 +3,9 @@ name = "Gaia Mesiah"
 mbid = "3ed05a64-5fac-46b3-81e6-56caecf9b5fe"
 spotify = "4eogJBqD0oPXv1ZhtSF5CM"
 
-tags = ["cz"]
+tags = ["alternative-rock", "funk-rock", "cz"]
+
+links = [
+  { to = "skunk-anansie", type = "similar", proximity = 3, note = "Heavy, groove-driven alternative rock carried by a powerful female voice." },
+  { to = "guano-apes", type = "similar", proximity = 3, note = "Female-fronted crossover rock mixing funk grooves and loud guitars." },
+]

@@ -5,4 +5,26 @@ spotify = "7gRhy3MIPHQo5CXYfWaw9I"
 begin = "1991"
 origin = "Harlem"
 
-tags = ["us"]
+tags = ["hip-house", "hip-hop", "dance-pop", "house", "us"]
+
+tops = [
+  "212",
+  "Liquorice",
+  "Luxury",
+  "Anna Wintour",
+  "Heavy Metal and Reflective",
+  "Yung Rapunxel",
+  "Van Vogue",
+  "Chasing Time",
+  "The Big Big Beat",
+  "ATM Jam",
+]
+
+links = [
+  { to = "zebra-katz", type = "scene", proximity = 4, note = "New York rapper of the same early-2010s moment, also rapping over dark, ballroom-inspired club beats." },
+  { to = "cakes-da-killa", type = "similar", proximity = 4, note = "Rapid-fire, brash rapping over house and ballroom beats." },
+  { to = "le1f", type = "scene", proximity = 4, note = "New York rapper of the same years who mixed hip hop with experimental club music." },
+  { to = "rye-rye", type = "similar", proximity = 3, note = "Energetic female rap set to club music of the same era." },
+  { to = "m-i-a", type = "similar", proximity = 3, note = "Confrontational rapping over global, electronic dance beats." },
+  { to = "lil-kim", type = "influence", proximity = 3, note = "The New York model for her explicit, swaggering delivery." },
+]

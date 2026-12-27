@@ -4,4 +4,26 @@ mbid = "1a4c8b49-4a55-4299-b1c8-82e33e319f33"
 spotify = "2bToe6WyGvADJftreuXh2K"
 begin = "2004"
 
-tags = ["us", "2000s"]
+tags = ["soul", "deep-soul", "funk", "southern-soul", "us", "2000s"]
+
+tops = [
+  "Honey Dove",
+  "Faithful Man",
+  "My World",
+  "Ladies",
+  "It Rains Love",
+  "Special Night",
+  "Never Be Another You",
+  "Wish You Were Here",
+  "You're the Kind of Girl",
+  "Make This World",
+]
+
+links = [
+  { to = "charles-bradley", type = "similar", proximity = 5, note = "Another veteran singer with a raw voice, revealed late by the New York soul revival." },
+  { to = "sharon-jones-and-the-dap-kings", type = "scene", proximity = 5, note = "The leading group of the same New York soul and funk revival, with the same vintage sound." },
+  { to = "el-michels-affair", type = "scene", proximity = 4, note = "Leon Michels's instrumental soul group, from the same Truth & Soul and Big Crown circle." },
+  { to = "james-brown", type = "influence", proximity = 4, note = "The model for Lee Fields, whose voice and stage style earned the nickname Little JB." },
+  { to = "menahan-street-band", type = "scene", proximity = 4, note = "Brooklyn players of the same circle, making the same warm, cinematic soul." },
+  { to = "lady-wray", type = "scene", proximity = 4, note = "Soul singer on the same Big Crown label, with the same analogue production." },
+]

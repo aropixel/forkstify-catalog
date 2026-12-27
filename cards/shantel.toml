@@ -5,4 +5,26 @@ spotify = "0F8l1raRpXvRCsTrfSVocA"
 begin = "1968"
 origin = "Mannheim"
 
-tags = ["de"]
+tags = ["electronic", "worldbeat", "downtempo", "dance", "de"]
+
+tops = [
+  "Disko Partizani",
+  "Disko Boy",
+  "Bucovina Original",
+  "Planet Paprika",
+  "Citizen of Planet Paprika",
+  "Manolis",
+  "Marko i Shantel",
+  "Donna Diaspora",
+  "Ciganka Medley",
+  "The Kiez Is Alright",
+]
+
+links = [
+  { to = "balkan-beat-box", type = "similar", proximity = 4, note = "Balkan brass and Mediterranean melodies turned into club music." },
+  { to = "goran-bregovic", type = "influence", proximity = 4, note = "Brought Balkan brass to a worldwide audience before the club wave." },
+  { to = "fanfare-ciocarlia", type = "similar", proximity = 3, note = "The fast Romanian brass sound at the heart of Balkan club nights." },
+  { to = "boban-markovic-orkestar", type = "influence", proximity = 3, note = "Serbian brass band whose sound fed the Bucovina Club repertoire." },
+  { to = "gogol-bordello", type = "similar", proximity = 3, note = "Eastern European tunes made into a riotous, borderless party." },
+  { to = "dj-click", type = "similar", proximity = 3, note = "A producer who also mixes Balkan and Romani music with electronics." },
+]

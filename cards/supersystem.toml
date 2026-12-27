@@ -6,4 +6,22 @@ begin = "2004"
 end = "2006"
 origin = "Washington, D.C."
 
-tags = ["us", "2000s"]
+tags = ["dance-punk", "indie-rock", "electronic-rock", "us", "2000s"]
+
+tops = [
+  "Born Into the World",
+  "Miracle",
+  "Defcon",
+  "Everybody Sings",
+  "Click-Click",
+  "Not the Concept",
+  "White Light White Light",
+]
+
+links = [
+  { to = "q-and-not-u", type = "scene", proximity = 4, note = "Washington contemporaries who also pushed Dischord post-hardcore towards dance rhythms." },
+  { to = "the-rapture", type = "similar", proximity = 4, note = "The same 2000s collision of punk guitars and club beats." },
+  { to = "out-hud", type = "similar", proximity = 4, note = "Punk-rooted musicians making groove-driven electronic dance music in the same years." },
+  { to = "black-eyes", type = "scene", proximity = 3, note = "Percussive, danceable post-punk from the same early-2000s Washington circle." },
+  { to = "radio-4", type = "similar", proximity = 3, note = "Politically minded dance-punk of the same moment." },
+]

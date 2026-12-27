@@ -5,4 +5,26 @@ spotify = "5aj3LEYRbuaabjjHkj5oE1"
 begin = "1994"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["electronic", "electronic-rock", "neo-psychedelia", "trip-hop", "uk", "90s"]
+
+tops = [
+  "Dirge",
+  "Hands Around My Throat",
+  "Scorpio Rising",
+  "Aisha",
+  "Girls",
+  "Dirt",
+  "Rekkit",
+  "Your Loft My Acid",
+  "Help Yourself",
+  "Consequences of Love",
+]
+
+links = [
+  { to = "primal-scream", type = "similar", proximity = 4, note = "The same meeting of dark rock, psychedelia and electronics around the turn of the 2000s." },
+  { to = "unkle", type = "similar", proximity = 4, note = "London studio project setting guest rock voices over cinematic, brooding beats." },
+  { to = "the-chemical-brothers", type = "scene", proximity = 3, note = "Part of the same 90s London big beat circuit, mixing breakbeats with psychedelic rock." },
+  { to = "two-lone-swordsmen", type = "similar", proximity = 3, note = "British electronic duo that also moved between murky techno and gritty rock." },
+  { to = "the-jesus-and-mary-chain", type = "influence", proximity = 3, note = "Its feedback drones and cool menace run through the group's rock side." },
+  { to = "chris-and-cosey", type = "influence", proximity = 3, note = "Their minimal, sensual electronics guided the group's later synth records." },
+]

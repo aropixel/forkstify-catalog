@@ -6,8 +6,26 @@ begin = "1996"
 end = "2015"
 origin = "La Habana"
 
-tags = ["cu", "90s"]
+tags = ["son-cubano", "bolero", "guajira", "danzon", "cu", "90s"]
 
 links = [
   { to = "ry-cooder", type = "member", note = "member (…–…)" },
+  { to = "afro-cuban-all-stars", type = "scene", proximity = 5, note = "The sister big band recorded at the same Havana sessions with many of the same veterans." },
+  { to = "sierra-maestra", type = "similar", proximity = 4, note = "Havana group that led the revival of traditional son." },
+  { to = "vieja-trova-santiaguera", type = "similar", proximity = 4, note = "Veteran musicians from Santiago reviving old son and trova in the same decade." },
+  { to = "septeto-nacional-ignacio-pineiro", type = "similar", proximity = 4, note = "A historic son septet that keeps the same classic repertoire alive." },
+  { to = "arsenio-rodriguez", type = "influence", proximity = 3, note = "The bandleader who shaped the son these musicians grew up playing." },
+]
+
+tops = [
+  "Chan chan",
+  "El cuarto de Tula",
+  "Dos gardenias",
+  "Candela",
+  "Veinte años",
+  "El carretero",
+  "Pueblo Nuevo",
+  "¿Y tú qué has hecho?",
+  "De camino a la vereda",
+  "Murmullo",
 ]

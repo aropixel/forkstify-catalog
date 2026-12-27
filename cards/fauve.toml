@@ -5,4 +5,24 @@ spotify = "3Qei3mnDY6LrmJK6sYJdxo"
 begin = "2010"
 origin = "Paris"
 
-tags = ["fr", "2010s"]
+tags = ["spoken-word", "indie-rock", "alternative-hip-hop", "fr", "2010s"]
+
+tops = [
+  "Blizzard",
+  "Nuits fauves",
+  "Sainte Anne",
+  "4.000 îles",
+  "Kané",
+  "Voyous",
+  "Haut les cœurs / Rag #2",
+  "Infirmière",
+  "Les Hautes Lumières",
+  "Azulejos",
+]
+
+links = [
+  { to = "diabologum", type = "influence", proximity = 4, note = "They paved the way in the 1990s for raw French spoken texts over tense rock." },
+  { to = "odezenne", type = "similar", proximity = 4, note = "A French band of the same years, also between rap, spoken word and indie music." },
+  { to = "michel-cloup-duo", type = "similar", proximity = 3, note = "Intimate French texts, half spoken, carried by electric guitar and drums." },
+  { to = "georgio", type = "scene", proximity = 3, note = "A young Paris rapper of the same moment, with a similar confessional tone, who guests on Voyous." },
+]

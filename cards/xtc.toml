@@ -6,4 +6,28 @@ begin = "1976"
 end = "2006"
 origin = "Swindon"
 
-tags = ["uk", "70s"]
+tags = ["new-wave", "art-pop", "post-punk", "psychedelic-pop", "uk", "70s"]
+
+tops = [
+  "Making Plans for Nigel",
+  "Senses Working Overtime",
+  "Dear God",
+  "Generals and Majors",
+  "The Mayor of Simpleton",
+  "Life Begins at the Hop",
+  "Respectable Street",
+  "Love on a Farmboy’s Wages",
+  "Earn Enough for Us",
+  "This Is Pop",
+]
+
+links = [
+  { to = "the-kinks", type = "influence", proximity = 4, note = "Ray Davies's wry, melodic portraits of English life are a model for XTC's songwriting." },
+  { to = "the-beatles", type = "influence", proximity = 4, note = "XTC's later records build on the harmonies and studio colour of the Beatles' psychedelic period." },
+  { to = "squeeze", type = "similar", proximity = 4, note = "Witty, tuneful English new wave with a pair of gifted songwriters at its core." },
+  { to = "elvis-costello", type = "similar", proximity = 3, note = "Sharp-tongued, wordy songwriting that grew from new wave into ornate pop." },
+  { to = "talking-heads", type = "similar", proximity = 3, note = "The same nervous, angular and brainy take on new wave in the late 1970s." },
+  { to = "the-beach-boys", type = "influence", proximity = 3, note = "Brian Wilson's layered harmonies and arrangements echo through Skylarking and Oranges & Lemons." },
+  { to = "blur", type = "influence", proximity = 3, note = "Blur's satirical, very English guitar pop owes a clear debt to XTC." },
+  { to = "field-music", type = "influence", proximity = 4, note = "Their intricate, angular art pop is often heard as a descendant of XTC." },
+]

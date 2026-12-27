@@ -5,4 +5,23 @@ spotify = "5sTzirFL1wjNa3GuSiUHsy"
 begin = "2002"
 origin = "Paris"
 
-tags = ["fr", "2000s"]
+tags = ["indie-rock", "alternative-rock", "post-punk-revival", "fr", "2000s"]
+
+tops = [
+  "Let’s Go",
+  "Toy Boy",
+  "Brother",
+  "Ouais",
+  "Shoot Shoot",
+  "Never on the Radio",
+  "Pursuit",
+  "Bandruptcy",
+  "Miracle",
+]
+
+links = [
+  { to = "bloc-party", type = "similar", proximity = 4, note = "The same nervy, high-pitched mid-2000s indie rock built on sharp guitars and urgent drums." },
+  { to = "hushpuppies", type = "scene", proximity = 3, note = "Another English-singing rock band of the mid-2000s Paris scene." },
+  { to = "pixies", type = "influence", proximity = 3, note = "Their quiet-loud dynamics and strained vocals echo through the band's early records." },
+  { to = "the-strokes", type = "similar", proximity = 3, note = "Tight, melodic guitar rock from the same 2000s indie revival." },
+]

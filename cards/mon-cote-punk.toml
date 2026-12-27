@@ -4,4 +4,8 @@ mbid = "a39a163a-fa88-41c4-8128-93b362c31cb3"
 spotify = "6gGKHWCiPR1xXMTVoLSckV"
 begin = "2003"
 
-tags = ["fr", "2000s"]
+tags = ["chanson-francaise", "world-fusion", "fr", "2000s"]
+
+links = [
+  { to = "la-rue-ketanou", type = "scene", proximity = 5, note = "The same festive, acoustic street chanson, with singers in common." },
+]

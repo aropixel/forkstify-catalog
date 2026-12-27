@@ -6,4 +6,27 @@ begin = "1999"
 end = "2014"
 origin = "Montréal"
 
-tags = ["ca", "90s"]
+tags = ["post-rock", "chamber-pop", "experimental-rock", "art-rock", "ca", "90s"]
+
+tops = [
+  "Movie (Never Made)",
+  "13 Angels Standing Guard ’Round the Side of Your Bed",
+  "God Bless Our Dead Marines",
+  "Horses in the Sky",
+  "The Triumph of Our Tired Eyes.",
+  "I Built Myself a Metal Bird",
+  "What We Loved Was Not Enough",
+  "Fuck Off Get Free (For the Island of Montreal)",
+  "Mountains Made of Steam",
+  "BlindBlindBlind",
+]
+
+links = [
+  { to = "godspeed-you-black-emperor", type = "scene", proximity = 5, note = "The Montréal sister band, sharing players, strings, slow crescendos and political anger." },
+  { to = "set-fire-to-flames", type = "scene", proximity = 4, note = "Montréal collective from the same circle, with the same strings, drones and field recordings." },
+  { to = "do-make-say-think", type = "scene", proximity = 4, note = "Constellation labelmates building long, layered instrumental post-rock." },
+  { to = "hrsta", type = "scene", proximity = 4, note = "Constellation band from the same Montréal circle, mixing fragile songs with drone." },
+  { to = "fly-pan-am", type = "scene", proximity = 3, note = "Montréal labelmates on the more abrasive, repetitive side of the same post-rock scene." },
+  { to = "carla-bozulich", type = "similar", proximity = 3, note = "Raw, dramatic voice over dark strings and drones, recorded with the same Constellation musicians." },
+  { to = "dirty-three", type = "similar", proximity = 3, note = "Violin-led, ragged and mournful music that swells the same way." },
+]

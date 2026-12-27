@@ -6,8 +6,29 @@ begin = "1959"
 end = "1974"
 origin = "Washington Heights"
 
-tags = ["us", "50s"]
+tags = ["brill-building", "pop", "r-and-b", "pop-soul", "us", "50s"]
 
 links = [
   { to = "phil-spector", type = "collab" },
+  { to = "the-crystals", type = "similar", proximity = 5, note = "The other great girl group of Phil Spector's Philles label, with the same Wall of Sound." },
+  { to = "darlene-love", type = "scene", proximity = 5, note = "A leading voice of the same Philles sessions, heard beside them on Spector's Christmas album." },
+  { to = "the-shangri-las", type = "similar", proximity = 4, note = "New York girl group of the same years, with the same teenage drama and tough image." },
+  { to = "the-chiffons", type = "similar", proximity = 4, note = "New York girl group with the same early-sixties harmony pop." },
+  { to = "the-shirelles", type = "similar", proximity = 4, note = "They opened the way for the girl group sound the Ronettes took to its peak." },
+  { to = "the-dixie-cups", type = "similar", proximity = 4, note = "Girl group who had the hit with Chapel of Love, a song the Ronettes also recorded." },
+  { to = "the-beach-boys", type = "influence", proximity = 3, note = "Be My Baby was a lasting obsession for Brian Wilson, and the group covered I Can Hear Music." },
+  { to = "amy-winehouse", type = "influence", proximity = 3, note = "Her beehive look and the girl group sound of Back to Black draw openly on the Ronettes." },
+]
+
+tops = [
+  "Be My Baby",
+  "Baby, I Love You",
+  "Walking in the Rain",
+  "Do I Love You",
+  "The Best Part of Breaking Up",
+  "I Can Hear Music",
+  "Is This What I Get for Loving You?",
+  "I Wish I Never Saw the Sunshine",
+  "Born to Be Together",
+  "You Baby",
 ]

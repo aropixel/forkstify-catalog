@@ -3,4 +3,9 @@ name = "Joey le Soldat"
 mbid = "2dcacb03-f0ea-44a0-b0f9-b285b4ab5cf3"
 spotify = "5aIrzUTXlhroJxtpQBSgmq"
 
-tags = ["bf"]
+tags = ["hip-hop", "conscious-hip-hop", "political-hip-hop", "bf"]
+
+links = [
+  { to = "art-melody", type = "similar", proximity = 5, note = "A Burkinabè rapper with the same raw, socially engaged rap in local languages, and a regular partner." },
+  { to = "smockey", type = "scene", proximity = 3, note = "A leading voice of politically committed rap in Ouagadougou." },
+]

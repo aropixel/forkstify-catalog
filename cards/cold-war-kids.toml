@@ -5,4 +5,25 @@ spotify = "6VDdCwrBM4qQaGxoAyxyJC"
 begin = "2004"
 origin = "Fullerton"
 
-tags = ["us", "2000s"]
+tags = ["indie-rock", "alternative-rock", "blues-rock", "us", "2000s"]
+
+tops = [
+  "First",
+  "Hang Me Up to Dry",
+  "Hospital Beds",
+  "We Used to Vacation",
+  "Love Is Mystical",
+  "Miracle Mile",
+  "Something Is Not Right With Me",
+  "Complainer",
+  "So Tied Up",
+  "Can We Hang On?",
+]
+
+links = [
+  { to = "spoon", type = "similar", proximity = 4, note = "Lean, rhythmic American indie rock built on piano stabs, space and a soulful rasp." },
+  { to = "delta-spirit", type = "scene", proximity = 4, note = "Southern Californian band of the same years with a similarly raw, soulful indie rock." },
+  { to = "the-walkmen", type = "similar", proximity = 3, note = "Clattering vintage piano and guitars behind an impassioned, straining voice." },
+  { to = "local-natives", type = "scene", proximity = 3, note = "Indie rock from the Orange County and Los Angeles area, a few years younger." },
+  { to = "young-the-giant", type = "scene", proximity = 3, note = "Another Orange County band that took big-voiced indie rock to alternative radio." },
+]

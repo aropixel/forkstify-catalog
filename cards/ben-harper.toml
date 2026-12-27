@@ -5,4 +5,27 @@ spotify = "45lorWzrKLxfKlWpV7r9CN"
 begin = "1969"
 origin = "Pomona"
 
-tags = ["us"]
+tags = ["folk-rock", "blues-rock", "roots-rock", "singer-songwriter", "us"]
+
+tops = [
+  "Steal My Kisses",
+  "Diamonds on the Inside",
+  "Burn One Down",
+  "Walk Away",
+  "Waiting on an Angel",
+  "With My Own Two Hands",
+  "Another Lonely Day",
+  "Forever",
+  "Amen Omen",
+  "Ground On Down",
+]
+
+links = [
+  { to = "john-butler-trio", type = "similar", proximity = 4, note = "Socially minded roots rock built on virtuoso acoustic and slide guitar." },
+  { to = "xavier-rudd", type = "similar", proximity = 4, note = "Lap-steel folk with reggae touches and a spiritual, activist message." },
+  { to = "jack-johnson", type = "similar", proximity = 4, note = "Warm acoustic songs from a friend and collaborator with the same laid-back audience." },
+  { to = "taj-mahal", type = "influence", proximity = 4, note = "The elder bluesman he toured with early on, who also blends blues with reggae and world roots." },
+  { to = "keb-mo", type = "similar", proximity = 3, note = "A contemporary Californian take on acoustic blues, folk and soul." },
+  { to = "g-love-and-special-sauce", type = "similar", proximity = 3, note = "A relaxed 1990s blend of blues, funk and hip hop-tinged grooves." },
+  { to = "bob-marley-and-the-wailers", type = "influence", proximity = 3, note = "A clear source for his reggae songs and protest lyrics." },
+]

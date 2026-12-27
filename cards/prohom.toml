@@ -4,4 +4,9 @@ mbid = "215b0c10-0fbc-47ca-a645-ea8cbce5f744"
 spotify = "2oJhMFkmKwLkTDJlAYs23u"
 begin = "1998"
 
-tags = ["fr", "90s"]
+tags = ["chanson-francaise", "electronic-rock", "fr", "90s"]
+
+links = [
+  { to = "dominique-a", type = "similar", proximity = 3, note = "Intimate French songwriting set to spare electronics and tense guitars." },
+  { to = "miossec", type = "similar", proximity = 3, note = "Raw, plain-spoken French songs with a rock edge about failings and relationships." },
+]

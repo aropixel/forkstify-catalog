@@ -5,4 +5,23 @@ spotify = "5SbkVQYYzlw1kte75QIabH"
 begin = "2006"
 origin = "Atlanta"
 
-tags = ["us", "2000s"]
+tags = ["neo-soul", "alternative-r-and-b", "psychedelic-soul", "alternative-hip-hop", "us", "2000s"]
+
+tops = [
+  "Crazy",
+  "Smiley Faces",
+  "Gone Daddy Gone",
+  "Run (I’m a Natural Disaster)",
+  "Going On",
+  "Who’s Gonna Save My Soul",
+  "Just a Thought",
+  "St. Elsewhere",
+  "Who Cares?",
+]
+
+links = [
+  { to = "broken-bells", type = "similar", proximity = 4, note = "Danger Mouse's other duo, with the same retro, cinematic pop production." },
+  { to = "outkast", type = "scene", proximity = 4, note = "Atlanta kin who also bent hip hop towards funk, soul and eccentric pop." },
+  { to = "gorillaz", type = "similar", proximity = 3, note = "A playful mix of hip hop, soul and pop, with Danger Mouse producing Demon Days." },
+  { to = "janelle-monae", type = "similar", proximity = 3, note = "Theatrical, genre-hopping soul with an Atlanta connection." },
+]

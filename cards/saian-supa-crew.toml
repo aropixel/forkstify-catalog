@@ -6,4 +6,24 @@ begin = "1997"
 end = "2007"
 origin = "19e arrondissement de Paris"
 
-tags = ["fr", "90s"]
+tags = ["hip-hop", "alternative-hip-hop", "ragga-hip-hop", "beatboxing", "fr", "90s"]
+
+tops = [
+  "Angela",
+  "Raz de marée",
+  "À demi-nue",
+  "La Preuve par 3",
+  "Ring My Bell",
+  "X raisons",
+  "Polices",
+  "Soldat 2",
+  "Si j’avais su",
+  "La Patte",
+]
+
+links = [
+  { to = "triptik", type = "scene", proximity = 3, note = "Paris-area group of the same turn-of-the-century wave, with a similarly playful, flow-driven rap." },
+  { to = "svinkels", type = "scene", proximity = 3, note = "Humorous, offbeat French rap from the same years." },
+  { to = "java", type = "scene", proximity = 3, note = "Parisian contemporaries who also mixed rap with other styles and plenty of wit." },
+  { to = "the-pharcyde", type = "similar", proximity = 3, note = "A crew of contrasting, cartoonish voices moving freely between rapping and singing." },
+]

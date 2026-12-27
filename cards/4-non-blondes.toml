@@ -5,4 +5,24 @@ spotify = "0Je74SitssvJg1w4Ra2EK7"
 begin = "1989"
 origin = "San Francisco"
 
-tags = ["us", "80s"]
+tags = ["alternative-rock", "rock", "pop-rock", "us", "80s"]
+
+tops = [
+  "What’s Up",
+  "Spaceman",
+  "Dear Mr. President",
+  "Superfly",
+  "Drifting",
+  "Train",
+  "Morphine & Chocolate",
+  "Pleasantly Blue",
+  "Misty Mountain Hop",
+]
+
+links = [
+  { to = "melissa-etheridge", type = "similar", proximity = 4, note = "Raspy, full-throated rock anthems from the same early-1990s American radio." },
+  { to = "alannah-myles", type = "similar", proximity = 3, note = "Big-voiced, blues-tinged rock from the same years." },
+  { to = "concrete-blonde", type = "similar", proximity = 3, note = "Californian alternative rock led by a powerful, dramatic female voice." },
+  { to = "joan-osborne", type = "similar", proximity = 3, note = "Soulful, bluesy 1990s rock, also widely known for one huge hit." },
+  { to = "led-zeppelin", type = "influence", proximity = 3, note = "A clear root of the band's bluesy hard rock, which covered 'Misty Mountain Hop'." },
+]

@@ -3,4 +3,20 @@ name = "Ausgang"
 mbid = "df079ac7-e6db-4e89-ad6e-c742af97f000"
 spotify = "02sS3W8DneIaxX8VH3TbkJ"
 
-tags = ["fr"]
+tags = ["rap-rock", "hip-hop", "rock", "fr"]
+
+tops = [
+  "Chuck Berry",
+  "Gangrène",
+  "Bonne Conduite",
+  "Crapule",
+  "Aidez-moi",
+  "Ma complice",
+  "Élite",
+]
+
+links = [
+  { to = "zone-libre", type = "similar", proximity = 5, note = "The earlier noisy rock and rap encounter in which Casey already rapped over saturated guitars." },
+  { to = "la-rumeur", type = "scene", proximity = 3, note = "Paris-area rap with the same dark, uncompromising writing on racism and colonial history, and a close ally of Casey." },
+  { to = "rage-against-the-machine", type = "similar", proximity = 3, note = "Political rap delivered in anger over a live, heavy rock band." },
+]

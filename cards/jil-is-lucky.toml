@@ -5,4 +5,20 @@ spotify = "4O82966S46TGCDsAzRFlku"
 begin = "1984"
 origin = "Nice"
 
-tags = ["fr"]
+tags = ["indie-folk", "indie-pop", "folk-pop", "fr"]
+
+tops = [
+  "The Wanderer",
+  "Hovering Machine",
+  "J.E.S.U.S. Said…",
+  "Judah Loew’s Mistake",
+  "I May Be Late",
+  "Winter Is Over",
+  "Stand All Night",
+]
+
+links = [
+  { to = "cocoon", type = "similar", proximity = 4, note = "French indie folk sung in English, with the same melodic warmth and the same late-2000s moment." },
+  { to = "herman-dune", type = "similar", proximity = 3, note = "English-language folk pop from France with an offbeat, handmade charm." },
+  { to = "revolver", type = "scene", proximity = 3, note = "Part of the same late-2000s French wave of English-sung folk pop." },
+]

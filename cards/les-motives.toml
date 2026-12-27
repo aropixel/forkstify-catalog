@@ -3,4 +3,23 @@ name = "Les Motivés"
 mbid = "05251e8b-7300-41ca-a0ba-a49902f8bc2c"
 spotify = "746xFau8DOtNcVLtnd4enN"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "world-fusion", "folk", "fr"]
+
+tops = [
+  "Motivés",
+  "Bella ciao",
+  "Hasta siempre",
+  "L'estaca",
+  "Le Temps des cerises",
+  "El paso del Ebro",
+  "La Butte rouge",
+  "Bandiera rossa",
+  "Nicaragüita",
+]
+
+links = [
+  { to = "la-rue-ketanou", type = "similar", proximity = 3, note = "Festive, socially minded French chanson sung with the same street-party energy." },
+  { to = "massilia-sound-system", type = "scene", proximity = 3, note = "Southern French militants of the same era, turning politics and local roots into a party." },
+  { to = "hk-and-les-saltimbanks", type = "similar", proximity = 4, note = "Later French group whose festive songs are likewise sung at demonstrations." },
+  { to = "les-amis-d-ta-femme", type = "similar", proximity = 3, note = "Also revived the old songs of workers and anarchists in a festive style." },
+]

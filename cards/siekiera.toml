@@ -6,4 +6,26 @@ begin = "1983"
 end = "2011"
 origin = "Puławy"
 
-tags = ["pl", "80s"]
+tags = ["post-punk", "coldwave", "hardcore-punk", "punk", "pl", "80s"]
+
+tops = [
+  "Nowa Aleksandria",
+  "Ludzie wschodu",
+  "Idziemy przez las",
+  "Misiowie puszyści",
+  "Jest bezpiecznie",
+  "Bez końca",
+  "Idziemy na skraj",
+  "Czerwony pejzaż",
+  "Tak dużo, tak mocno",
+  "Już blisko",
+]
+
+links = [
+  { to = "killing-joke", type = "influence", proximity = 4, note = "The pounding drums and cold, abrasive guitars of \"Nowa Aleksandria\" owe much to them." },
+  { to = "dezerter", type = "scene", proximity = 3, note = "A leading Polish punk band of the same Jarocin festival years." },
+  { to = "armia", type = "scene", proximity = 3, note = "Came out of the same Polish punk scene and was co-founded by Siekiera's first singer." },
+  { to = "1984", type = "similar", proximity = 4, note = "Polish cold wave from the same years, just as dark and tense." },
+  { to = "variete", type = "similar", proximity = 3, note = "Bleak, poetic Polish post-punk of the 1980s." },
+  { to = "the-exploited", type = "influence", proximity = 3, note = "A model for the raw, brutal punk of the band's first period." },
+]

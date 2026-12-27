@@ -3,4 +3,10 @@ name = "Tue‐Loup"
 mbid = "4a0280b8-a5b5-4e69-856a-f7a02ff48173"
 spotify = "02jPN60oNlulurb9sW7OQt"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "folk-rock", "indie-rock", "fr"]
+
+links = [
+  { to = "dominique-a", type = "similar", proximity = 4, note = "French songwriting of the same generation, spare and literary with a rock backbone." },
+  { to = "jean-louis-murat", type = "similar", proximity = 4, note = "Rural, poetic French song carried by American-tinged folk and rock." },
+  { to = "bertrand-belin", type = "similar", proximity = 3, note = "Elliptical French lyrics over refined, folk-coloured guitars." },
+]

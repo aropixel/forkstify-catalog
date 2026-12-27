@@ -5,8 +5,27 @@ spotify = "4FZdtzXycKH3gwStYJrx18"
 begin = "1975"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["conscious-hip-hop", "hip-hop", "jazz-rap", "chanson-francaise", "fr"]
 
 links = [
   { to = "bilal", type = "family" },
+  { to = "oxmo-puccino", type = "similar", proximity = 4, note = "Literary French rap that moved towards jazz musicians and chanson." },
+  { to = "grand-corps-malade", type = "similar", proximity = 4, note = "Spoken, text-first songs that brought slam to a wide French audience in the same year." },
+  { to = "mc-solaar", type = "similar", proximity = 3, note = "Poetic, jazz-friendly French rap with a taste for wordplay and literature." },
+  { to = "kery-james", type = "similar", proximity = 3, note = "Conscious French rap concerned with faith, the suburbs and citizenship." },
+  { to = "jacques-brel", type = "influence", proximity = 3, note = "A declared model for the dramatic, spoken delivery; 'Les Autres' reworks Brel's 'Ces gens-là'." },
+  { to = "roce", type = "similar", proximity = 3, note = "Thoughtful French rap about identity, set to jazz." },
+]
+
+tops = [
+  "Gibraltar",
+  "12 Septembre 2001",
+  "Soldat de plomb",
+  "Les Autres",
+  "C'est du lourd !",
+  "Roméo et Juliette",
+  "Ma jolie",
+  "Céline",
+  "Le Marseillais",
+  "Paris mais…",
 ]

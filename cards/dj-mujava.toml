@@ -3,4 +3,12 @@ name = "DJ Mujava"
 mbid = "565eef0d-e708-42e8-9f45-cd11849e233a"
 spotify = "5lwkumgV9KuPaGGRKxgdVu"
 
-tags = ["za"]
+tags = ["bacardi", "house", "kwaito", "za"]
+
+tops = [
+  "Township Funk",
+]
+
+links = [
+  { to = "dj-spoko", type = "scene", proximity = 5, note = "A fellow Pretoria producer and pioneer of the same raw, drum-heavy Bacardi house." },
+]

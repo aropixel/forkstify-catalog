@@ -5,4 +5,21 @@ spotify = "1lB3I3SI30v2ZOpR4XQqzJ"
 begin = "1999"
 origin = "Asnières-sur-Seine"
 
-tags = ["fr"]
+tags = ["pop-rap", "trap", "hip-hop", "fr"]
+
+tops = [
+  "Popopop",
+  "Hé oh",
+  "Makak 3",
+  "Oulalah",
+  "La Guenav",
+  "Hess",
+  "Dans l'espace",
+  "MACINTOSH",
+]
+
+links = [
+  { to = "heuss-l-enfoire", type = "similar", proximity = 4, note = "Festive, tongue-in-cheek French rap hits from the same late-2010s moment." },
+  { to = "naps", type = "similar", proximity = 3, note = "Sunny, melodic French rap made for parties and singalong hooks." },
+  { to = "koba-lad", type = "scene", proximity = 3, note = "Another very young rapper from the Paris suburbs who broke through at the same time." },
+]

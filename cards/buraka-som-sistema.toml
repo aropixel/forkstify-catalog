@@ -5,4 +5,25 @@ spotify = "6zUiRChNyL3HEezOd1Wjam"
 begin = "2006"
 origin = "Amadora"
 
-tags = ["pt", "2000s"]
+tags = ["kuduro", "batida", "electronic", "dance", "pt", "2000s"]
+
+tops = [
+  "Kalemba (Wegue Wegue)",
+  "Sound of Kuduro",
+  "Hangover (Bababa)",
+  "(We Stay) Up All Night",
+  "Yah!",
+  "IC19",
+  "Stoopid",
+  "Vuvuzela (Carnaval)",
+  "Aqui para vocês",
+]
+
+links = [
+  { to = "m-i-a", type = "similar", proximity = 4, note = "She appears on Sound of Kuduro and shares its clash of global club rhythms and rapping." },
+  { to = "batida", type = "scene", proximity = 4, note = "Another Lisbon project that rebuilds Angolan kuduro and older Angolan samples for the club." },
+  { to = "dj-marfox", type = "scene", proximity = 4, note = "A pioneer of the Afro-Portuguese club sound from the suburbs of Lisbon." },
+  { to = "major-lazer", type = "similar", proximity = 3, note = "Party music built the same way, from dancehall and other global bass styles." },
+  { to = "diplo", type = "scene", proximity = 3, note = "His Mad Decent circle championed and remixed the group in the global bass years." },
+  { to = "bonde-do-role", type = "similar", proximity = 3, note = "Portuguese-language party rap over raw club beats, from the same late-2000s wave." },
+]
