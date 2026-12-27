@@ -5,4 +5,24 @@ spotify = "2EsL7l54h5MZm34uFVsRQi"
 begin = "2001"
 origin = "Bordeaux"
 
-tags = ["fr", "2000s"]
+tags = ["electropunk", "electroclash", "synth-pop", "digital-hardcore", "fr", "2000s"]
+
+tops = [
+  "Dead Lazers",
+  "Batcaves",
+  "Red Sign",
+  "Blacklist",
+  "Acid Eyes",
+  "Hey!",
+  "Save",
+  "Devotion",
+  "Under Tender",
+  "Erase",
+]
+
+links = [
+  { to = "crystal-castles", type = "similar", proximity = 5, note = "A producer and a screaming frontwoman, with the same distorted, lo-fi and frantic electronics in the same years." },
+  { to = "alice-glass", type = "similar", proximity = 4, note = "Harsh, dark synth-pop carried by the same kind of fierce, processed voice." },
+  { to = "sexy-sushi", type = "similar", proximity = 4, note = "A French electropunk duo of the same era, known for equally wild concerts." },
+  { to = "atari-teenage-riot", type = "similar", proximity = 3, note = "An earlier model of shouted punk energy over saturated electronic beats." },
+]

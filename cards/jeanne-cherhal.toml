@@ -5,4 +5,26 @@ spotify = "782B4UZNgZiVf5uVS5P35h"
 begin = "1978"
 origin = "Nantes"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "singer-songwriter", "piano-rock", "fr"]
+
+tops = [
+  "Un couple normal",
+  "Douze fois par an",
+  "Voilà",
+  "Canicule",
+  "Le Petit Voisin",
+  "Madame Suzie",
+  "Quand c'est non c'est non",
+  "J'ai faim",
+  "Noxolo",
+  "L'An 40",
+]
+
+links = [
+  { to = "vincent-delerm", type = "similar", proximity = 4, note = "Piano-led, wry and finely observed songs from the same early-2000s wave of French chanson." },
+  { to = "emily-loizeau", type = "similar", proximity = 4, note = "Another singer-pianist of the same generation, moving between chanson, humour and pop." },
+  { to = "la-grande-sophie", type = "scene", proximity = 4, note = "A fellow singer-songwriter of the 2000s French scene who has shared the stage with Cherhal." },
+  { to = "albin-de-la-simone", type = "similar", proximity = 3, note = "Delicate, literate keyboard-based chanson from the same Paris circle." },
+  { to = "camille", type = "scene", proximity = 3, note = "Emerged in the same years with playful, theatrical and personal French songs." },
+  { to = "veronique-sanson", type = "influence", proximity = 4, note = "A model of the singer at the piano, whose album Amoureuse Cherhal performed in full on stage." },
+]
