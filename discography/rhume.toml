@@ -1,0 +1,38 @@
+format = 1
+
+[[release]]
+mbid = "ebe794df-7a2a-4242-a637-3fc1166527c1"
+title = "Rhume"
+type = "album"
+date = "2013-04-22"
+tracks = [
+  { n = 1, title = "Début", mbid = "488efadd-281f-4115-bff4-b0491b4aac1e" },
+  { n = 2, title = "Biarritz", mbid = "2baaeb8f-215e-489f-aeaf-92836037b307" },
+  { n = 3, title = "BBF expulsés", mbid = "6750d268-d88b-4dca-861b-16b542474d47" },
+  { n = 4, title = "Tempête dans un verre d'eau", mbid = "5fe0517d-1c5c-4eb9-9081-13818a14344e" },
+  { n = 5, title = "Le Pétrole", mbid = "2d56a74e-9bad-4b26-abc6-61030e34fe28" },
+  { n = 6, title = "Le Sexe des femmes", mbid = "cf26b1a5-049e-41f7-8549-7f3e6029d78c" },
+  { n = 7, title = "Trompe-l'oeil", mbid = "90622214-4805-415c-aed1-538d234023b4" },
+  { n = 8, title = "Les Baignots", mbid = "7ef32039-2726-4d8e-b9a2-53c557a0b348" },
+  { n = 9, title = "Liquide l'après-midi", mbid = "2b96311a-bac4-4512-9f9a-4ef7b7eaa7ec" },
+  { n = 10, title = "Rictus & aérosol", mbid = "a97bd038-bbae-449e-b2ce-1b47fdb0fc0f" },
+  { n = 11, title = "Je vais pas me coucher comme ça", mbid = "41fd5e7e-76f0-44c5-ac02-f3d4481e9d7f" },
+]
+
+[[release]]
+mbid = "672db1fd-4de8-4296-8a2f-3b299ba327ff"
+title = "Vigilance rose"
+type = "album"
+date = "2021-10-01"
+tracks = [
+  { n = 1, title = "Au lit!", mbid = "4f133677-eb8d-45d5-aed6-0e1313bef5a3" },
+  { n = 2, title = "Centres nerveux", mbid = "a28f9ec6-cbc2-4663-90a5-e985d2cbd75e" },
+  { n = 3, title = "Funerarium", mbid = "944ff6b3-e2b5-4a5a-b2af-733b2e37b3d4" },
+  { n = 4, title = "Pharaon", mbid = "92966f0c-e452-4940-bf6c-752ef45a4088" },
+  { n = 5, title = "Attention cheval", mbid = "c3a0cc86-9452-433c-9fc0-afaebe016e70" },
+  { n = 6, title = "Dans tes yeux", mbid = "79d332ba-765a-4e1a-940c-32b37437b061" },
+  { n = 7, title = "Train fantôme", mbid = "e45454df-e199-4dd7-97e4-4b2af1b93a08" },
+  { n = 8, title = "In situ", mbid = "536801c6-6f55-4da9-9258-aaee7174192b" },
+  { n = 9, title = "Cinq minutes avant la fonte", mbid = "a71b6e1f-f22f-4058-8615-95a11769d1a7" },
+  { n = 10, title = "Vigilance rose", mbid = "cd35d65e-bf3b-486d-9786-8beb37ae99bc" },
+]

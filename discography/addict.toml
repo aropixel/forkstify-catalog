@@ -1,0 +1,44 @@
+format = 1
+
+[[release]]
+mbid = "ced95e9a-a2f7-4a2b-a923-1867aa4c8cbb"
+title = "Monster Side"
+type = "single"
+date = "1998"
+tracks = [
+  { n = 1, title = "Monster Side", mbid = "365a06fb-f2c5-4d43-8a96-db0e76e67088" },
+  { n = 2, title = "No Place Like Home", mbid = "d5f6ddfc-9955-428d-851c-2dfebbb0d3a3" },
+  { n = 3, title = "So Far Gone", mbid = "459a4794-343e-4650-b8e2-fbd9a6ef500e" },
+]
+
+[[release]]
+mbid = "9b22fde7-bca2-35fd-b9e6-e4004a73921c"
+title = "Stones"
+type = "album"
+date = "1998-05-04"
+spotify = "2yDqVW1JGlSgX5gLNoDkJr"
+tracks = [
+  { n = 1, title = "Dust", mbid = "d7ec3448-07ac-42f5-8291-f35a8027160e" },
+  { n = 2, title = "Monster Side", mbid = "365a06fb-f2c5-4d43-8a96-db0e76e67088" },
+  { n = 3, title = "All Change", mbid = "1a3fe7ca-c3f5-4fc7-b845-87fb4975ad7b" },
+  { n = 4, title = "Red Bird", mbid = "c9d68ad3-25a4-4bf5-aaa3-ca0cf0112e60" },
+  { n = 5, title = "Heavy", mbid = "a4c062c7-4ce8-434a-86f2-4646b25f2321" },
+  { n = 6, title = "Teenage Angel", mbid = "b5632f91-b251-40d9-93a2-895d21bacb7a" },
+  { n = 7, title = "Caned", mbid = "2d8f9897-5ed7-403b-bc7d-395c2c04dd89" },
+  { n = 8, title = "Underneath", mbid = "e4da4787-c131-497e-a2f6-acc82463f4ab" },
+  { n = 9, title = "Nobody Knows", mbid = "d41fe3a7-1b34-48b7-9654-610246db9842" },
+  { n = 10, title = "Stones", mbid = "0c88d7c2-ccba-4d37-b25f-cf810683a401" },
+  { n = 11, title = "Black Hole", mbid = "e0b83622-f2e8-4f53-81f1-19dfdcd14435" },
+  { n = 12, title = "Abused", mbid = "ff7aa672-bd04-4e8a-bcb1-c3d3bf134f47" },
+]
+
+[[release]]
+mbid = "d3c75d30-9d62-4e5c-9c6f-2b02c8fcef16"
+title = "Red Bird"
+type = "single"
+tracks = [
+  { n = 1, title = "Red Bird (Radio Edit)", mbid = "139386af-dc75-44fe-8acd-575949f9d564" },
+  { n = 2, title = "95 Below", mbid = "f1d828a4-f994-481f-a8f4-7fa74df60ffe" },
+  { n = 3, title = "Easy Meet", mbid = "990ea257-a324-4b2f-b7d7-b7564341e590" },
+  { n = 4, title = "Red Bird (Album Version)", mbid = "6f71f4de-7041-4c89-8c32-a607072ce782" },
+]

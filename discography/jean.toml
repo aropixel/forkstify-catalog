@@ -1,0 +1,53 @@
+format = 1
+
+[[release]]
+mbid = "513e0ae6-5b9a-4437-9a09-7fbfb5495427"
+title = "RIRE"
+type = "ep"
+date = "2021-03-11"
+spotify = "5BsZAwmnystoIhFGgw02Fk"
+tracks = [
+  { n = 1, title = "Super-héros (intro)", mbid = "00b8a970-3645-46e4-b84c-b4c84d018962" },
+  { n = 2, title = "NANANA, pt. 1", mbid = "4ba32d74-ac09-437b-a553-c364aecd7b66" },
+  { n = 3, title = "ZOO, pt. 2", mbid = "96c5c56a-8865-4489-af21-ac56a07f21b7" },
+  { n = 4, title = "Piste 4, pt. 3", mbid = "a3ed8b07-1067-4809-9a98-c07a9e1c3fc7" },
+  { n = 5, title = "FALAISE", mbid = "026a04c4-6c45-419d-9a6d-738edd4cc929" },
+  { n = 6, title = "rire.mp3", mbid = "6f0cba39-8e35-4823-9d5e-8865c0780825" },
+]
+
+[[release]]
+mbid = "2790c43b-0502-471e-b87f-fb97ce9fdf81"
+title = "LOOP"
+type = "ep"
+date = "2023-08-30"
+spotify = "3qCReuu6XWn1B4IIRx2VsL"
+tracks = [
+  { n = 1, title = "DISQUETTES", mbid = "6e23e2ef-cb59-4042-bc4b-b29d9a91828a" },
+  { n = 2, title = "Tu m'as dit", mbid = "1b2d93bb-78a9-4773-88a1-b28903fba670" },
+  { n = 3, title = "THCœur", mbid = "399b8ac4-2055-46f1-8def-f07dd690d931" },
+  { n = 4, title = "FAIM", mbid = "c79d8a71-7f65-45b2-8af8-3ec8115370c0" },
+  { n = 5, title = "Interlude", mbid = "3c361bc8-20c0-4c28-9caa-ed78b32b262e" },
+  { n = 6, title = "Les non-dits", mbid = "d14f466d-baad-4645-ae84-fc31915f899e" },
+  { n = 7, title = "Ça fait longtemps qu'j'ai pas vu la mer", mbid = "8992a894-9c8a-40ad-a00c-1c2d9fabfeaa" },
+  { n = 8, title = "LOOP", mbid = "1ae60c8b-a6bc-4863-956f-6849189f79c6" },
+]
+
+[[release]]
+mbid = "4243653b-ebbf-4d59-bdd4-be570759d52d"
+title = "C'est quand même bizarre"
+type = "album"
+date = "2025-05-23"
+tracks = [
+  { n = 1, title = "Décidément", mbid = "7230ef81-590b-4221-81ae-541e3e680bfd" },
+  { n = 2, title = "Arrête de faire comme si", mbid = "3e5c7e09-326c-4906-9ab7-784a45b6a181" },
+  { n = 3, title = "Les voisins du dessous", mbid = "e8192070-9e00-41e4-979c-ad812bde25f9" },
+  { n = 4, title = "?", mbid = "3457f3c2-debb-411c-96b0-768ee2f930d8" },
+  { n = 5, title = "Céline", mbid = "0d200648-59f0-433b-ade4-856a1e551922" },
+  { n = 6, title = "Mouillé", mbid = "539c56f9-105f-4f5c-910b-4d8e2c3bd47d" },
+  { n = 7, title = "Jour de fête", mbid = "677d3b03-423d-447f-87c5-b4f3b062c0de" },
+  { n = 8, title = "ARTICULE !", mbid = "57730fa3-b8ca-4756-b42b-f6b25d075879" },
+  { n = 9, title = "À quelques grammes près", mbid = "4526d25e-be41-4f72-a6d5-512a10617411" },
+  { n = 10, title = "Décrocher", mbid = "59c4fae6-f645-4a22-a39e-55333c071512" },
+  { n = 11, title = "Monique", mbid = "908a2fb7-da4c-44e0-9608-79526bb8a6df" },
+  { n = 12, title = "Cordialement", mbid = "24cebacf-fb10-4cee-87b1-928c4b304119" },
+]
