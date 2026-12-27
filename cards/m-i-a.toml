@@ -5,4 +5,26 @@ spotify = "0QJIPDAEDILuo8AIq3pMuU"
 begin = "1975"
 origin = "Hounslow"
 
-tags = ["uk"]
+tags = ["alternative-hip-hop", "electronic", "worldbeat", "electroclash", "uk"]
+
+tops = [
+  "Paper Planes",
+  "Bad Girls",
+  "Galang",
+  "Boyz",
+  "Bucky Done Gun",
+  "Sunshowers",
+  "XXXO",
+  "BORN FREE",
+  "Borders",
+  "Jimmy",
+]
+
+links = [
+  { to = "santigold", type = "similar", proximity = 5, note = "The same collision of dub, new wave, electro and hip hop, with producers in common." },
+  { to = "major-lazer", type = "similar", proximity = 4, note = "Diplo's and Switch's dancehall-driven project grew out of the same global club sound." },
+  { to = "buraka-som-sistema", type = "similar", proximity = 4, note = "Their kuduro-fuelled club music shares M.I.A.'s energy, and M.I.A. appears on Sound of Kuduro." },
+  { to = "peaches", type = "influence", proximity = 4, note = "Peaches' raw groovebox electro pushed M.I.A. to start making music on a Roland MC-505." },
+  { to = "rye-rye", type = "similar", proximity = 4, note = "A Baltimore club rapper signed to M.I.A.'s own label and close to the sound of Kala." },
+  { to = "die-antwoord", type = "similar", proximity = 3, note = "Another brash mix of rap and rave with a provocative visual world." },
+]

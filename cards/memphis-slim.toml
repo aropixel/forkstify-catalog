@@ -6,4 +6,27 @@ begin = "1915"
 end = "1988"
 origin = "Memphis"
 
-tags = ["us"]
+tags = ["piano-blues", "boogie-woogie", "chicago-blues", "jump-blues", "us"]
+
+tops = [
+  "Every Day I Have the Blues",
+  "Mother Earth",
+  "Beer Drinking Woman",
+  "The Comeback",
+  "Grinder Man Blues",
+  "Steppin' Out",
+  "Rockin' the Pad",
+  "Blue and Lonesome",
+  "Born With the Blues",
+  "Pinetop’s Boogie Woogie",
+]
+
+links = [
+  { to = "roosevelt-sykes", type = "influence", proximity = 5, note = "His rolling barrelhouse piano was the main model for the young Memphis Slim." },
+  { to = "sunnyland-slim", type = "similar", proximity = 5, note = "Another powerful singing pianist who went from the Memphis area to the heart of Chicago blues." },
+  { to = "champion-jack-dupree", type = "similar", proximity = 4, note = "A fellow blues pianist and storyteller who also made a second career in Europe." },
+  { to = "big-bill-broonzy", type = "influence", proximity = 4, note = "Slim was his pianist in Chicago in the early 1940s and was urged by him to find a style of his own." },
+  { to = "otis-spann", type = "similar", proximity = 4, note = "The other great postwar Chicago blues pianist, with the same deep left hand." },
+  { to = "willie-dixon", type = "scene", proximity = 4, note = "The Chicago bassist and songwriter recorded and toured with Slim as a duo around 1960." },
+  { to = "leroy-carr", type = "influence", proximity = 3, note = "His urbane piano blues shaped the next generation, and Slim recorded his songs." },
+]

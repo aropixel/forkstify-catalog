@@ -6,4 +6,24 @@ begin = "1972"
 end = "2010"
 origin = "Big Indian"
 
-tags = ["ca"]
+tags = ["latin", "world-fusion", "singer-songwriter", "folk", "ca"]
+
+tops = [
+  "El desierto",
+  "De cara a la pared",
+  "Con toda palabra",
+  "La Marée haute",
+  "La Confession",
+  "Anywhere on This Road",
+  "El pájaro",
+  "Rising",
+  "Los peces",
+  "Is Anything Wrong",
+]
+
+links = [
+  { to = "lila-downs", type = "similar", proximity = 4, note = "Another Mexican-American singer who recasts ranchera and Mexican folk song in a dramatic modern setting." },
+  { to = "chavela-vargas", type = "influence", proximity = 4, note = "Her raw, wounded way with rancheras stands behind the mood of La Llorona." },
+  { to = "tindersticks", type = "similar", proximity = 3, note = "They share a nocturnal, smoky chamber sound, and their singer Stuart Staples recorded duets with Lhasa." },
+  { to = "patrick-watson", type = "scene", proximity = 3, note = "A fellow Montreal songwriter with the same hushed, dreamlike intimacy." },
+]
