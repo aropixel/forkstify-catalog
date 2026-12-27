@@ -5,4 +5,20 @@ spotify = "7mJ39b6DNnEJ263UqTvKmc"
 begin = "1974"
 origin = "Spanish Town"
 
-tags = ["jm"]
+tags = ["dancehall", "gospel-reggae", "reggae", "contemporary-gospel", "jm"]
+
+tops = [
+  "Dancehall Queen (Bonzai mix)",
+  "Nice & Naughty",
+  "Serious Girl",
+  "Joy",
+  "Walk Holy",
+  "Good Shepherd",
+]
+
+links = [
+  { to = "papa-san", type = "scene", proximity = 5, note = "Another Jamaican dancehall star who turned to gospel." },
+  { to = "lieutenant-stitchie", type = "scene", proximity = 4, note = "A dancehall deejay who made the same move to Christian music in the late 1990s." },
+  { to = "carlene-davis", type = "scene", proximity = 4, note = "A Jamaican reggae singer who became a leading voice of gospel reggae." },
+  { to = "beenie-man", type = "scene", proximity = 3, note = "Her partner on Dancehall Queen, from the same 1990s dancehall scene." },
+]
