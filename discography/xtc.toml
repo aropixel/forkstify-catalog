@@ -1,0 +1,763 @@
+format = 1
+
+[[release]]
+mbid = "b03dfee3-9c87-4679-803e-7854c54c5850"
+title = "Science Friction"
+type = "single"
+date = "1977"
+tracks = [
+  { n = 1, title = "Science Friction", mbid = "ae81b2cb-94c1-43e4-b7e1-a155b4c79582" },
+  { n = 2, title = "She’s So Square", mbid = "628f5206-cd9e-4de5-916b-d58304d08d0a" },
+]
+
+[[release]]
+mbid = "b9365f44-d5a0-38d7-892c-94922c5b62ef"
+title = "3D EP"
+type = "ep"
+date = "1977-10-07"
+tracks = [
+  { n = 1, title = "Science Friction", mbid = "ae81b2cb-94c1-43e4-b7e1-a155b4c79582" },
+  { n = 2, title = "She’s So Square", mbid = "628f5206-cd9e-4de5-916b-d58304d08d0a" },
+  { n = 3, title = "Dance Band", mbid = "962de367-ec63-4867-b77d-7baa4268424a" },
+  { n = 4, title = "Goodnight, Sucker", mbid = "60846235-b6c9-486d-a299-d4d9d0dbacd3" },
+]
+
+[[release]]
+mbid = "c01d3486-3fd8-3eca-bb55-74d467d79cdc"
+title = "Statue of Liberty"
+type = "single"
+date = "1978-01-06"
+tracks = [
+  { n = 1, title = "Statue of Liberty", mbid = "5dbb9d8e-e1bc-4279-bf0b-c117e7391609" },
+  { n = 2, title = "Hang On to the Night", mbid = "a22761eb-97e0-439b-a930-c82564b4fe7a" },
+]
+
+[[release]]
+mbid = "576e4598-dfdd-3888-bc7c-6ab01aa28a06"
+title = "White Music"
+type = "album"
+date = "1978-01-20"
+spotify = "65Al3RSB7zeQeYcinysMxJ"
+tracks = [
+  { n = 1, title = "Radios in Motion", mbid = "c002e953-8556-4981-a55a-52d42361eb58" },
+  { n = 2, title = "Cross Wires", mbid = "94dcc42a-3ef2-42a7-957e-03387ed2ccf9" },
+  { n = 3, title = "This Is Pop", mbid = "896ecb72-f57b-4778-b242-6014910c32d6" },
+  { n = 4, title = "Do What You Do", mbid = "a25a6622-4c8e-4594-89d7-b17992e12e9a" },
+  { n = 5, title = "Statue of Liberty", mbid = "9b477886-4609-4170-93eb-c94e23ddd7c3" },
+  { n = 6, title = "All Along the Watchtower", mbid = "be423897-bf1b-4f1a-93e8-fcda7d313e75" },
+  { n = 7, title = "Into the Atom Age", mbid = "bd7e7c32-efc5-4dc9-957a-7adca5f622f8" },
+  { n = 8, title = "I’ll Set Myself on Fire", mbid = "9721cf5a-1fdb-4fee-9702-954925426521" },
+  { n = 9, title = "I’m Bugged", mbid = "af1e00ca-3d7b-4142-a405-569534352c24" },
+  { n = 10, title = "New Town Animal in a Furnished Cage", mbid = "409a774c-30e1-4dc8-aa18-23dd5f4c1b9f" },
+  { n = 11, title = "Spinning Top", mbid = "f809cf03-b246-498d-9cf5-e79115c0251e" },
+  { n = 12, title = "Neon Shuffle", mbid = "3cafc10c-a302-4210-abd0-567627e7d5b7" },
+]
+
+[[release]]
+mbid = "1a049efe-3560-3f5f-9556-8bbe4f4fc3d7"
+title = "This Is Pop?"
+type = "single"
+date = "1978-04-21"
+tracks = [
+  { n = 1, title = "This Is Pop?", mbid = "896ecb72-f57b-4778-b242-6014910c32d6" },
+  { n = 2, title = "Heatwave", mbid = "e87531d1-0a11-40cd-92d5-12f4010ea0d9" },
+]
+
+[[release]]
+mbid = "386655f3-9aaf-3eec-8c18-bdd4d13762e0"
+title = "Go 2"
+type = "album"
+date = "1978-10-06"
+spotify = "4HWzj6tf8nXvH7GzXAl1ld"
+tracks = [
+  { n = 1, title = "Meccanik Dancing (Oh We Go!)", mbid = "c27ea401-1b6a-4f88-b2b0-b0ed1e6e39c8" },
+  { n = 2, title = "Battery Brides (Andy Paints Brian)", mbid = "878cff38-3998-448d-bd1a-ed7e67c7a6e8" },
+  { n = 3, title = "Buzzcity Talking", mbid = "e93aa367-fb3a-4df7-905c-29219a0fd3be" },
+  { n = 4, title = "Crowded Room", mbid = "3a0a8478-48dd-4e4c-aae2-be01d22b4e66" },
+  { n = 5, title = "The Rhythm", mbid = "d823e49c-19c6-4338-919f-f124bf4994c5" },
+  { n = 6, title = "Are You Receiving Me?", mbid = "e64827e9-d575-4651-8877-04056d69b2ee" },
+  { n = 7, title = "Red", mbid = "8a6e1e3d-bf84-4b9f-a86c-3b98babf0074" },
+  { n = 8, title = "Beatown", mbid = "23287526-e51e-41a3-8e20-7caff2497403" },
+  { n = 9, title = "Life Is Good in the Greenhouse", mbid = "57a88408-fa69-49be-9225-ed1f310f01ab" },
+  { n = 10, title = "Jumping in Gomorrah", mbid = "f06f6a69-deb9-4921-9516-9bf351eb6167" },
+  { n = 11, title = "My Weapon", mbid = "05707662-70c8-4467-b90d-2003d3485266" },
+  { n = 12, title = "Super‐Tuff", mbid = "82da36b4-0965-4f7f-b762-618aed7e6c82" },
+  { n = 13, title = "I Am the Audience", mbid = "5aa2e0b1-aeed-438e-973a-4eef09613468" },
+]
+
+[[release]]
+mbid = "8aa75356-003e-3a78-931d-09bd32625b26"
+title = "Are You Receiving Me?"
+type = "single"
+date = "1978-10-27"
+tracks = [
+  { n = 1, title = "Are You Receiving Me?", mbid = "e64827e9-d575-4651-8877-04056d69b2ee" },
+  { n = 2, title = "Instant Tunes", mbid = "5807a4ff-7eea-4606-82cb-1836a65bdeed" },
+]
+
+[[release]]
+mbid = "81541748-8c64-34e5-b10d-5986e8217fa6"
+title = "Life Begins at the Hop"
+type = "single"
+date = "1979-05-04"
+tracks = [
+  { n = 1, title = "Life Begins at the Hop", mbid = "cb844d86-3244-45bd-a7a5-ac362fb46ca8" },
+  { n = 2, title = "Homo Safari", mbid = "94ff136e-efbf-4a6c-906a-92f77e8b1e2c" },
+]
+
+[[release]]
+mbid = "b2b0f57f-2caf-31b4-a2b1-ad245c3c7af2"
+title = "Drums and Wires"
+type = "album"
+date = "1979-08-17"
+spotify = "4S6y2iTYbGONSlNJHYyrVl"
+tracks = [
+  { disc = 1, n = 1, title = "Making Plans for Nigel", mbid = "83002522-b1b1-4ecc-945a-1d63c6fa4d8f" },
+  { disc = 1, n = 2, title = "Helicopter", mbid = "2cf6d1ed-a84b-4180-b83c-bc3955f792a5" },
+  { disc = 1, n = 3, title = "Life Begins at the Hop", mbid = "cb844d86-3244-45bd-a7a5-ac362fb46ca8" },
+  { disc = 1, n = 4, title = "When You’re Near Me I Have Difficulty", mbid = "e803cefa-e307-4638-8cbb-e156ed416fd7" },
+  { disc = 1, n = 5, title = "Ten Feet Tall", mbid = "c452d3b1-d977-4fbe-b29b-4f98e5efae9f" },
+  { disc = 1, n = 6, title = "Roads Girdle the Globe", mbid = "aef56852-cb45-4fa3-a051-2e6fabc27854" },
+  { disc = 1, n = 7, title = "Real by Reel", mbid = "11494cfd-272e-4c16-9e46-8f38e359d07a" },
+  { disc = 1, n = 8, title = "Millions", mbid = "5fc34b1c-a318-44f8-8d4f-58b75cb90572" },
+  { disc = 1, n = 9, title = "That Is the Way", mbid = "bb164a83-45e7-493f-9c57-71f1c0f95a18" },
+  { disc = 1, n = 10, title = "Outside World", mbid = "35c7aeb1-6493-4599-b0cb-f9f10f5817fb" },
+  { disc = 1, n = 11, title = "Scissor Man", mbid = "c1acebbd-6814-410f-8dff-a8215ff16f8d" },
+  { disc = 1, n = 12, title = "Complicated Game", mbid = "e31bc0bb-0152-41dc-bd54-96e8d450b241" },
+  { disc = 2, n = 1, title = "Chain of Command", mbid = "75c9747f-1a43-420d-b00e-9e16f57577c7" },
+  { disc = 2, n = 2, title = "Limelight", mbid = "78dcb538-32d0-4cad-889c-4266ace7557a" },
+]
+
+[[release]]
+mbid = "5b0c843d-9c02-30a2-a450-d57c3a20b6f7"
+title = "Making Plans for Nigel"
+type = "single"
+date = "1979-09"
+tracks = [
+  { n = 1, title = "Making Plans for Nigel", mbid = "83002522-b1b1-4ecc-945a-1d63c6fa4d8f" },
+  { n = 2, title = "Bushman President", mbid = "5409412a-11a0-4353-92e6-f6e4e36ae153" },
+  { n = 3, title = "Pulsing Pulsing", mbid = "03fd1310-4d98-4292-9f87-762343c61710" },
+]
+
+[[release]]
+mbid = "a466e2f9-0e61-374e-8474-f25f1a1b0f9e"
+title = "Sgt. Rock (Is Going to Help Me)"
+type = "single"
+date = "1980"
+tracks = [
+  { n = 1, title = "Sgt Rock (Is Going to Help Me)", mbid = "7d571626-9b38-4952-bc29-fde195e42ade" },
+  { n = 2, title = "Strange Tales, Strange Tails", mbid = "514dd108-edd6-4f9c-a45e-f5bc4b354b26" },
+  { n = 3, title = "Officer Blue", mbid = "e3017baa-7d4e-4771-88a3-bbd7403d7a11" },
+]
+
+[[release]]
+mbid = "7074daa0-26af-36c6-b7ec-287196a70583"
+title = "Take This Town / Babylon’s Burning"
+type = "single"
+date = "1980"
+tracks = [
+  { n = 1, title = "Take This Town", mbid = "d3758a4c-855f-4ba4-9fd7-1e8708ae2a52" },
+  { n = 2, title = "Babylon’s Burning", mbid = "6cec2ddd-fe02-423f-93ba-9882f5ed02c5" },
+]
+
+[[release]]
+mbid = "92c0deb3-e61a-4d70-9852-c3f323454b25"
+title = "Ten Feet Tall"
+type = "single"
+date = "1980-02"
+tracks = [
+  { n = 1, title = "Ten Feet Tall", mbid = "c452d3b1-d977-4fbe-b29b-4f98e5efae9f" },
+  { n = 2, title = "Helicopter", mbid = "2cf6d1ed-a84b-4180-b83c-bc3955f792a5" },
+  { n = 3, title = "The Somnambulist", mbid = "66a35296-0ad1-43d6-8ee7-4aa6fcdb5d7a" },
+]
+
+[[release]]
+mbid = "e8f80f50-fbb5-377d-b787-60b8e8211497"
+title = "Wait Till Your Boat Goes Down"
+type = "single"
+date = "1980-03-14"
+tracks = [
+  { n = 1, title = "Wait Till Your Boat Goes Down", mbid = "8e8e08e4-9aec-4f6b-ae78-c5b3776db966" },
+  { n = 2, title = "Ten Feet Tall", mbid = "c452d3b1-d977-4fbe-b29b-4f98e5efae9f" },
+]
+
+[[release]]
+mbid = "9235b2f6-1729-4ab4-8bfb-ba6c7dc8fb13"
+title = "The Olympian / Ten Feet Tall"
+type = "single"
+date = "1980-03-20"
+tracks = [
+  { n = 1, title = "The Olympian", mbid = "4d1571db-5628-4933-a7c2-2c73544e8326" },
+  { n = 2, title = "Ten Feet Tall", mbid = "64aeb071-3f73-4140-891d-7bdb779c83c8" },
+]
+
+[[release]]
+mbid = "f7be2e31-8ebd-3d9b-b535-7fc15b5e2308"
+title = "Generals and Majors"
+type = "single"
+date = "1980-08-29"
+tracks = [
+  { n = 1, title = "Generals and Majors", mbid = "68632d5a-2b4a-4f84-abdb-6204d731a8b5" },
+  { n = 2, title = "The Somnambulist", mbid = "c4c0bc38-ac21-4834-9eaa-301ff4df846c" },
+]
+
+[[release]]
+mbid = "3219729b-5773-3d4f-a32c-99144d6680be"
+title = "Black Sea"
+type = "album"
+date = "1980-09-12"
+spotify = "6sLuXZdrb1cmsAnfrmgbrU"
+tracks = [
+  { n = 1, title = "Respectable Street", mbid = "6762374b-2f4d-4e2b-ad73-2bd81c6f12dc" },
+  { n = 2, title = "Generals and Majors", mbid = "ef42f800-5ce6-4779-ae0a-e39d669ae41b" },
+  { n = 3, title = "Living Through Another Cuba", mbid = "29f2aaac-4fed-49d0-a7d3-378c269fabe6" },
+  { n = 4, title = "Love at First Sight", mbid = "cdc323b2-9532-4162-94f6-63760ef89a76" },
+  { n = 5, title = "Rocket From a Bottle", mbid = "48a73c09-395c-4783-a955-98b26fd0f8d5" },
+  { n = 6, title = "No Language in Our Lungs", mbid = "003e24e2-9763-4126-a7cb-4b9339c8f036" },
+  { n = 7, title = "Towers of London", mbid = "bc8376c2-4fd2-41ca-a173-7c01dfb3b7ea" },
+  { n = 8, title = "Paper and Iron (Notes and Coins)", mbid = "958c18ab-a2ff-4dbf-b837-34f2a88604e1" },
+  { n = 9, title = "Burning With Optimism’s Flames", mbid = "f2713c24-8f4b-4a94-aebf-e894c04d71f4" },
+  { n = 10, title = "Sgt. Rock (Is Going to Help Me)", mbid = "7d571626-9b38-4952-bc29-fde195e42ade" },
+  { n = 11, title = "Travels in Nihilon", mbid = "1926e74d-02de-4342-ad1c-c928b959dbca" },
+]
+
+[[release]]
+mbid = "6b26a37b-8e25-3ce1-be24-0d3c243fe238"
+title = "Towers of London"
+type = "single"
+date = "1980-10-10"
+tracks = [
+  { n = 1, title = "Towers of London", mbid = "bc8376c2-4fd2-41ca-a173-7c01dfb3b7ea" },
+  { n = 2, title = "Battery Brides", mbid = "6c633316-1b2c-49b7-b87b-492993d39321" },
+]
+
+[[release]]
+mbid = "096e7bc7-dee7-36ec-beaa-cc0aaed17f66"
+title = "Respectable Street"
+type = "single"
+date = "1981-03-13"
+tracks = [
+  { n = 1, title = "Respectable Street", mbid = "d7089cd8-e5fe-47ad-aed6-f904f6853ec7" },
+  { n = 2, title = "Strange Tales, Strange Tails", mbid = "514dd108-edd6-4f9c-a45e-f5bc4b354b26" },
+  { n = 3, title = "Officer Blue", mbid = "e3017baa-7d4e-4771-88a3-bbd7403d7a11" },
+]
+
+[[release]]
+mbid = "dfaefc97-1d5b-4845-b27f-1e67e0aa6170"
+title = "5 Senses"
+type = "ep"
+date = "1981-09-18"
+tracks = [
+  { n = 1, title = "Smokeless Zone", mbid = "2a6662fb-c1d5-4909-83d8-775b71f86085" },
+  { n = 2, title = "Officer Blue", mbid = "71c82aa1-7510-4add-ab49-443b0d6a9412" },
+  { n = 3, title = "Wait Till Your Boat Goes Down", mbid = "ff3c10c1-147d-4e40-b19e-cf8664ceae74" },
+  { n = 4, title = "Don’t Lose Your Temper", mbid = "38b2c216-ed3e-4036-bfe5-91a60ad337aa" },
+  { n = 5, title = "Strange Tales, Strange Tails", mbid = "49e6a981-9fc6-471c-94fa-16da639f36ad" },
+]
+
+[[release]]
+mbid = "090c7882-58ef-4d72-84d3-d9c5aa12778e"
+title = "Looking for Footprints"
+type = "single"
+date = "1982"
+tracks = [
+  { n = 1, title = "Looking for Footprints", mbid = "c2aad34b-ef4b-4f19-89fc-23c065649c48" },
+]
+
+[[release]]
+mbid = "6d8bd84e-e118-395a-a333-73722a69b32a"
+title = "Senses Working Overtime"
+type = "single"
+date = "1982-01-08"
+tracks = [
+  { n = 1, title = "Senses Working Overtime", mbid = "c97c3272-0362-4a05-9cdd-8f6590d8b652" },
+  { n = 2, title = "Blame the Weather", mbid = "373f6464-c746-4981-be9b-8ff1581128db" },
+  { n = 3, title = "Tissue Tigers (The Arguers)", mbid = "62aade5c-b7bc-4e99-87c0-8a2b33d7ca7e" },
+]
+
+[[release]]
+mbid = "d1cf6125-2cbb-3be0-81fb-a60c9491e9a5"
+title = "English Settlement"
+type = "album"
+date = "1982-02-12"
+spotify = "2fDm6GpssR8S6uQnDE4MKM"
+tracks = [
+  { n = 1, title = "Runaways", mbid = "613279ca-4bfd-4fcf-801c-a1d610bc5f9e" },
+  { n = 2, title = "Ball and Chain", mbid = "b37fba0d-53f2-4da3-a81d-6429f9a3aa0d" },
+  { n = 3, title = "Senses Working Overtime", mbid = "0b6394a4-24f7-49f8-a6dc-bdd736f76b2a" },
+  { n = 4, title = "Jason and the Argonauts", mbid = "317ea239-69b5-45da-a6bd-dafd55bf345d" },
+  { n = 5, title = "Snowman", mbid = "f05f063f-231a-4ab0-ba6c-ef5aaa5b1ce0" },
+  { n = 6, title = "Melt the Guns", mbid = "d0f44802-451f-458b-85d3-911a2c096774" },
+  { n = 7, title = "No Thugs in Our House", mbid = "9ef91328-18b4-4e27-a264-aa4b3a4b624b" },
+  { n = 8, title = "Yacht Dance", mbid = "23f69cc9-d50b-432d-ba4f-358f1194b263" },
+  { n = 9, title = "English Roundabout", mbid = "a3424f85-59c8-4eb9-a48b-1e39c47771b8" },
+  { n = 10, title = "All of a Sudden (It’s Too Late)", mbid = "b1d8b713-c48e-4857-ac56-2189c4d7c18f" },
+]
+
+[[release]]
+mbid = "8d9c42d4-c629-4ee8-8284-308f75848937"
+title = "Ball and Chain"
+type = "single"
+date = "1982-02-26"
+tracks = [
+  { n = 1, title = "Ball and Chain", mbid = "b37fba0d-53f2-4da3-a81d-6429f9a3aa0d" },
+  { n = 2, title = "Punch and Judy", mbid = "0c11ca5f-ac29-4f56-886d-c77ddf3c099f" },
+  { n = 3, title = "Heaven Is Paved With Broken Glass", mbid = "752e2ae5-7a09-4ff6-9ddc-ff933f9d2f98" },
+]
+
+[[release]]
+mbid = "7cb19dc3-5629-4359-a972-7e0799937559"
+title = "No Thugs in Our House"
+type = "single"
+date = "1982-05-14"
+tracks = [
+  { n = 1, title = "No Thugs in Our House (edit)", mbid = "0c4979f4-6d66-4d5d-bfcb-a09ec59c2f42" },
+  { n = 2, title = "Chain of Command", mbid = "a9494dbd-9b94-48a8-8fa2-62604f4b6cd6" },
+  { n = 3, title = "Limelight", mbid = "97ab1c12-0937-49f6-bf6c-5850061de27b" },
+  { n = 4, title = "Over Rusty Water", mbid = "d7a0906a-0498-4eeb-a371-f8ea07a5c800" },
+]
+
+[[release]]
+mbid = "f0969c6a-ede8-450e-aa6c-f46ae18471f2"
+title = "Thanks for Christmas"
+type = "single"
+date = "1983"
+tracks = [
+  { n = 1, title = "Thanks for Christmas", mbid = "f7c7567f-bc8f-4dee-8ddc-0bb2e519440d" },
+  { n = 2, title = "Countdown to Christmas Party Time", mbid = "b5d6ffe5-6893-4b1e-98b5-f8f955828a73" },
+]
+
+[[release]]
+mbid = "b300d8ec-ffd6-4b05-8833-a81d19f15786"
+title = "Wonderland"
+type = "single"
+date = "1983"
+tracks = [
+  { n = 1, title = "Wonderland", mbid = "96da92cc-5391-461b-81df-687254a829bd" },
+  { n = 2, title = "Jump", mbid = "165be531-fec3-4106-bd02-c85bd3d4ce66" },
+]
+
+[[release]]
+mbid = "81c318a2-9746-4ef9-835c-dfef152f44fe"
+title = "Great Fire"
+type = "single"
+date = "1983-04-22"
+tracks = [
+  { n = 1, title = "Great Fire", mbid = "c6dd236b-c9b7-44dd-be90-5bf4566c10fa" },
+  { n = 2, title = "Gold", mbid = "47dae75c-1a40-46be-8074-875fab427744" },
+]
+
+[[release]]
+mbid = "bb2cab31-fa60-3f3a-b116-9e32a395276d"
+title = "Mummer"
+type = "album"
+date = "1983-08-30"
+spotify = "7jArveDNywiBbEqax0f2vn"
+tracks = [
+  { n = 1, title = "Beating of Hearts", mbid = "71a666fb-4174-4cc3-80c8-e2fd658ae96e" },
+  { n = 2, title = "Wonderland", mbid = "1cf62363-1694-4e73-93d9-bc73ff1b9df0" },
+  { n = 3, title = "Love on a Farmboy’s Wages", mbid = "fb0c8be2-0654-4ade-a872-042e7c69d03b" },
+  { n = 4, title = "Great Fire", mbid = "cdffbedf-5b57-43db-a15b-5353b1cadbf7" },
+  { n = 5, title = "Deliver Us From the Elements", mbid = "098369d8-8434-4283-9201-7b2b355b361e" },
+  { n = 6, title = "Human Alchemy", mbid = "3e2e0a27-93f8-45de-86ef-f941514f34bc" },
+  { n = 7, title = "Ladybird", mbid = "572cac1e-4ab4-4027-ba9a-f1fde712a3d2" },
+  { n = 8, title = "In Loving Memory of a Name", mbid = "4b8f5eaf-02cf-4881-99d6-48d07f372d54" },
+  { n = 9, title = "Me and the Wind", mbid = "e67769e2-811f-4cbf-9da9-b94bc357ea53" },
+  { n = 10, title = "Funk Pop a Roll", mbid = "c0ac064b-c409-4764-a66e-c1e71c678083" },
+]
+
+[[release]]
+mbid = "b7be4077-7f5c-4670-9775-23a63d54cc4e"
+title = "Love on a Farmboy’s Wages"
+type = "single"
+date = "1983-09-19"
+tracks = [
+  { n = 1, title = "Love on a Farmboy’s Wages", mbid = "fb0c8be2-0654-4ade-a872-042e7c69d03b" },
+  { n = 2, title = "In Loving Memory of a Name", mbid = "4b8f5eaf-02cf-4881-99d6-48d07f372d54" },
+]
+
+[[release]]
+mbid = "87ed8e49-79a6-4cc3-81cd-f98ad38a4b61"
+title = "All You Pretty Girls"
+type = "single"
+date = "1984-09-10"
+tracks = [
+  { n = 1, title = "All You Pretty Girls", mbid = "faf01423-e6db-4c0e-a666-91f6135f3d5f" },
+  { n = 2, title = "Washaway", mbid = "02f6256e-4c2c-4b1a-8e6c-a90010013f0c" },
+]
+
+[[release]]
+mbid = "51e05970-e3a1-397e-8528-fdc5b3194458"
+title = "The Big Express"
+type = "album"
+date = "1984-10-15"
+spotify = "6NgvwdZguEc8uyAUkyEbhu"
+tracks = [
+  { n = 1, title = "Wake Up", mbid = "40a09475-82a0-4856-8cf6-fb3d7db58cce" },
+  { n = 2, title = "All You Pretty Girls", mbid = "4efab771-5b3d-4872-ae4d-17094f9febd2" },
+  { n = 3, title = "Shake You Donkey Up", mbid = "b87ddf3e-d8dd-4133-b8aa-0adb756aadff" },
+  { n = 4, title = "Seagulls Screaming Kiss Her, Kiss Her", mbid = "cd246401-6858-464f-8111-d52bd65ca10a" },
+  { n = 5, title = "This World Over", mbid = "01444231-ec57-46be-adae-c8ffed37f230" },
+  { n = 6, title = "(The Everyday Story of) Smalltown", mbid = "4ab241d5-499c-4450-96e8-8f38e24e0080" },
+  { n = 7, title = "I Bought Myself a Liarbird", mbid = "03b49cd2-c278-4680-bc55-e9f1256c801e" },
+  { n = 8, title = "Reign of Blows (Vote No Violence!)", mbid = "0e0b1ae9-a129-4c1c-bf38-594b90b6fac5" },
+  { n = 9, title = "You’re the Wish You Are I Had", mbid = "60a1988a-b1b0-4a5f-b0e6-fa81c36b4985" },
+  { n = 10, title = "I Remember the Sun", mbid = "53fd730b-b7d2-4448-bc74-39e6ea41c9d7" },
+  { n = 11, title = "Train Running Low on Soul Coal", mbid = "36c1d85b-43b9-480c-9df8-f796f157653e" },
+]
+
+[[release]]
+mbid = "41be689b-0ef3-324e-aede-bfa8915f9553"
+title = "This World Over"
+type = "single"
+date = "1984-10-29"
+tracks = [
+  { n = 1, title = "This World Over (full‐length version)", mbid = "e013479d-5a8d-45da-bb51-aef0a025db37" },
+  { n = 2, title = "Blue Overall", mbid = "ebdf3bee-6e11-4a86-a5d5-0c4e9ea89303" },
+]
+
+[[release]]
+mbid = "0ce23704-b76f-47fd-a20d-753fdd044087"
+title = "Wake Up"
+type = "single"
+date = "1985-01-28"
+tracks = [
+  { n = 1, title = "Wake Up (edit)", mbid = "be7b9a1f-6ca7-46ba-9ed1-3b2469b2a271" },
+  { n = 2, title = "Take This Town", mbid = "5af25c28-5c96-4366-b2a0-604b3377cb8f" },
+  { n = 3, title = "Mantis on Parole (Homo Safari Series No. 4)", mbid = "072cc097-2a1f-419e-bca1-6291cd107f7c" },
+]
+
+[[release]]
+mbid = "5e64b59f-f1a2-4b2e-a487-c9bfc47f6865"
+title = "Earn Enough for Us"
+type = "single"
+date = "1986"
+tracks = [
+  { n = 1, title = "Earn Enough for Us", mbid = "7ba83d3b-e3fe-43b8-ac5c-2d54cbd2f1d2" },
+  { n = 2, title = "Sacrificial Bonfire", mbid = "f7cf2ce9-4eae-4f3c-8385-afebcc2c658e" },
+]
+
+[[release]]
+mbid = "276b5813-a40a-4b70-8db6-e9aaf0e3348f"
+title = "Grass"
+type = "single"
+date = "1986-08"
+tracks = [
+  { n = 1, title = "Grass", mbid = "4cfa5be5-86bc-4f7f-8e61-c63af7111efc" },
+  { n = 2, title = "Dear God", mbid = "41a0137b-d279-4d34-89e8-b15ab5cca8d1" },
+]
+
+[[release]]
+mbid = "507d4ab2-03f0-3b8a-a076-cb37d0f970c7"
+title = "Skylarking"
+type = "album"
+date = "1986-10-27"
+spotify = "3FVsJiQMI7dp0RfTBdWtMW"
+tracks = [
+  { n = 1, title = "Summer’s Cauldron", mbid = "4b2375fc-86be-4ce7-8711-46e42814b031" },
+  { n = 2, title = "Grass", mbid = "2bc0b9aa-15fc-46ff-829b-8236ebbbb581" },
+  { n = 3, title = "The Meeting Place", mbid = "9a25006a-6145-43c1-a733-b1326a8a7d89" },
+  { n = 4, title = "That’s Really Super, Supergirl", mbid = "efed1544-d5d6-4628-93a2-c39f46d6c818" },
+  { n = 5, title = "Ballet for a Rainy Day", mbid = "d368f60e-ea43-47c7-a571-abcd7e83e56c" },
+  { n = 6, title = "1000 Umbrellas", mbid = "2f6fd4e4-49ec-4e61-9477-263b799f7768" },
+  { n = 7, title = "Season Cycle", mbid = "0b643e21-a859-423e-915f-1c9c8ce0d2cc" },
+  { n = 8, title = "Earn Enough for Us", mbid = "5bc595d8-568e-43e0-a6db-ccb932cc3768" },
+  { n = 9, title = "Big Day", mbid = "9ca67ada-2b2e-4a88-867c-fd054345cabc" },
+  { n = 10, title = "Another Satellite", mbid = "e450fb23-c274-4883-86cf-60df7a6f2700" },
+  { n = 11, title = "Mermaid Smiled", mbid = "be38a64e-050e-44d6-a180-e167726fc397" },
+  { n = 12, title = "The Man Who Sailed Around His Soul", mbid = "fc9e9697-fad2-4de7-8365-12343837b493" },
+  { n = 13, title = "Dying", mbid = "02035461-9805-4f05-a0d8-6aa7760962e1" },
+  { n = 14, title = "Sacrificial Bonfire", mbid = "d0f2b28d-d1f0-4cbd-acb3-72d5ccb76912" },
+]
+
+[[release]]
+mbid = "c4c8d061-98ab-4a4f-b5e7-34fe3ff33ea3"
+title = "The Meeting Place"
+type = "single"
+date = "1987-02-02"
+tracks = [
+  { n = 1, title = "The Meeting Place", mbid = "9a25006a-6145-43c1-a733-b1326a8a7d89" },
+  { n = 2, title = "The Man Who Sailed Around His Soul", mbid = "fc9e9697-fad2-4de7-8365-12343837b493" },
+]
+
+[[release]]
+mbid = "8477e0b4-467a-30c7-8bdf-84df67b24f56"
+title = "Dear God"
+type = "ep"
+date = "1987-06-01"
+tracks = [
+  { n = 1, title = "Dear God", mbid = "41a0137b-d279-4d34-89e8-b15ab5cca8d1" },
+  { n = 2, title = "Big Day", mbid = "9ca67ada-2b2e-4a88-867c-fd054345cabc" },
+]
+
+[[release]]
+mbid = "a8a22eec-b5b5-3f0a-86d9-9180e69330ed"
+title = "Mayor of Simpleton"
+type = "single"
+date = "1989-01-16"
+tracks = [
+  { n = 1, title = "Mayor of Simpleton", mbid = "69989802-7e50-4b77-a1df-dc80b2a8dfc4" },
+  { n = 2, title = "Ella Guru", mbid = "6f32b93b-c01c-4637-9bc9-be13a8f3e8b0" },
+  { n = 3, title = "Living in a Haunted Heart (home demo)", mbid = "85399357-49e1-45cf-b16d-56b2346eff7b" },
+  { n = 4, title = "The Good Things (home demo)", mbid = "d9e66c8d-2151-4ebc-bec6-818909cab369" },
+]
+
+[[release]]
+mbid = "d61ff3c3-52dc-3211-a8b4-26c4402270db"
+title = "Oranges & Lemons"
+type = "album"
+date = "1989-02-21"
+spotify = "3suXBde2fATz1UzA6f7UoA"
+tracks = [
+  { n = 1, title = "Garden of Earthly Delights", mbid = "635a200b-314e-445a-9c0e-66d006e5ce59" },
+  { n = 2, title = "The Mayor of Simpleton", mbid = "94877f93-745a-4485-8583-52da9dea3e66" },
+  { n = 3, title = "King for a Day", mbid = "401557f2-d6cc-4fbe-b236-cd2e35698ece" },
+  { n = 4, title = "Here Comes President Kill Again", mbid = "6766e833-93d9-4378-9cbc-87339903b249" },
+  { n = 5, title = "The Loving", mbid = "2262ba26-d975-4e28-a423-48e001e210f9" },
+  { n = 6, title = "Poor Skeleton Steps Out", mbid = "0892c1f4-80da-4deb-90c3-6dbbe869f4be" },
+  { n = 7, title = "One of the Millions", mbid = "80b93f16-1520-4f27-9960-c7279f189653" },
+  { n = 8, title = "Scarecrow People", mbid = "09307682-b3cd-40f6-b206-194fb4eb9d37" },
+  { n = 9, title = "Merely a Man", mbid = "daf596ef-6b08-4f1a-aa3f-afb746d2f109" },
+  { n = 10, title = "Cynical Days", mbid = "182b88a9-5253-4d83-b32b-a46529f22311" },
+  { n = 11, title = "Across This Antheap", mbid = "d48758a4-17ec-4be9-be13-e4f72fdd74c3" },
+  { n = 12, title = "Hold Me My Daddy", mbid = "d077476a-6ee9-4625-a3b0-dba325be94c0" },
+  { n = 13, title = "Pink Thing", mbid = "2f625237-abbb-41ca-9d18-7da4ebb34751" },
+  { n = 14, title = "Miniature Sun", mbid = "933c0cc4-2fb2-4da9-a6a6-cb170d2fd367" },
+  { n = 15, title = "Chalkhills and Children", mbid = "969247ec-0084-4051-a320-aec03f033eb7" },
+]
+
+[[release]]
+mbid = "48b9aba0-4060-3598-af17-4af978c0a048"
+title = "King for a Day"
+type = "single"
+date = "1989-06-21"
+tracks = [
+  { n = 1, title = "King for a Day (7″ version)", mbid = "30622383-85ef-425c-bf0b-e4c5d4f32824" },
+  { n = 2, title = "King for a Day (12″ version)", mbid = "5b575eb1-b9b6-4c74-b691-f29e48575782" },
+  { n = 3, title = "My Paint Heroes (home demo)", mbid = "c8958ffc-403a-4212-9ca5-0f0d88608699" },
+  { n = 4, title = "Skeletons (home demo)", mbid = "7a340d9d-1c13-4035-b14e-b1468d129c7b" },
+]
+
+[[release]]
+mbid = "3a76130b-4728-4d72-8948-fd4754eba076"
+title = "The Loving"
+type = "single"
+date = "1989-08-29"
+tracks = [
+  { n = 1, title = "The Loving", mbid = "2ba5c2a0-13f3-437e-8c99-938e88c2dc5c" },
+  { n = 2, title = "Cynical Days", mbid = "182b88a9-5253-4d83-b32b-a46529f22311" },
+  { n = 3, title = "The World Is Full of Angry Young Men", mbid = "66af5b82-6332-4a7c-abc9-deee366013a3" },
+]
+
+[[release]]
+mbid = "067ca2a9-93cf-45d1-9f47-52ea70abb401"
+title = "Wrapped in Grey"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "Wrapped in Grey", mbid = "55fe09b3-ccb1-4852-8c07-282fc2af792f" },
+  { n = 2, title = "Bungalow (demo)", mbid = "48965726-f8f8-4014-8069-32ac6e305f61" },
+  { n = 3, title = "Bungalow", mbid = "c4dc5842-bb34-47b9-88fd-e6dc6e426de9" },
+  { n = 4, title = "Rip Van Ruben (demo)", mbid = "335f69e5-ff75-4df1-8de2-1e936c262371" },
+]
+
+[[release]]
+mbid = "12d9cd6a-912a-3c61-bf80-ef9c1a2e3288"
+title = "The Disappointed"
+type = "single"
+date = "1992-03-23"
+tracks = [
+  { n = 1, title = "The Disappointed", mbid = "3f78a304-dac5-4b10-b689-662958cafc0e" },
+  { n = 2, title = "The Smartest Monkeys", mbid = "0c2da98d-f82f-4c6e-9aad-7a3ad13ba3e6" },
+  { n = 3, title = "Humble Daisy", mbid = "5be81cef-2302-4d37-ae1b-a51879448847" },
+]
+
+[[release]]
+mbid = "e6f05a66-b6f7-4d91-9dde-03209dd8ee3f"
+title = "Rip Van Rueben / Moving to the Sun"
+type = "single"
+date = "1992-04"
+tracks = [
+  { n = 1, title = "Rip Van Rueben (home demo)", mbid = "2111d41b-70f4-489a-b53e-bf111cb131ea" },
+  { n = 2, title = "Moving to the Sun", mbid = "846cbca5-8278-455f-b1a3-ad6fc95ea929" },
+]
+
+[[release]]
+mbid = "657f5aa0-e25e-35fb-83b8-5ba4fc1f2f2c"
+title = "Nonsuch"
+type = "album"
+date = "1992-04-01"
+spotify = "6WK4H6AhFAt4RhuTzLFJws"
+tracks = [
+  { n = 1, title = "La balada de Peter Pumpkinhead", mbid = "6697861e-701d-4bf6-a247-9dd065841afb" },
+  { n = 2, title = "Mi pájaro actua", mbid = "2a3925c6-393c-4e14-839b-55180be5ed66" },
+  { n = 3, title = "Querida Señora Barnum", mbid = "4d2b119d-25e1-4e1d-b1aa-437b5affdabe" },
+  { n = 4, title = "Humilde Margarita", mbid = "b72f430d-14de-4ba6-828b-1ab450f2bb50" },
+  { n = 5, title = "Los monos mas intelligences", mbid = "5a596e26-69d5-45bd-8f4b-475e1d25b340" },
+  { n = 6, title = "Los decepcionados", mbid = "f9e9cfb1-232d-4a20-adb0-a207de157991" },
+  { n = 7, title = "Sigue adelante Poppy", mbid = "55992f35-b112-464d-8149-7ba9e88690e1" },
+  { n = 8, title = "Cocodrilo", mbid = "4e58611f-baaf-4847-bc5f-08a255c59beb" },
+  { n = 9, title = "Principiante", mbid = "2f7f113b-7f5a-4c32-acdd-0967aecb4799" },
+  { n = 10, title = "Omnibus", mbid = "0063add6-bb23-411b-9ada-71653606ce00" },
+  { n = 11, title = "Esa ola", mbid = "f8c56f3d-0cba-457c-81c6-3330eeb17f8d" },
+  { n = 12, title = "Entonces ella apareció", mbid = "21153b63-0b66-49a0-94fa-856850e70a9a" },
+  { n = 13, title = "Danza de guerra", mbid = "b75ee0b9-17c1-4a51-a4a0-13ba38f81135" },
+  { n = 14, title = "Envuelo en gris", mbid = "55fe09b3-ccb1-4852-8c07-282fc2af792f" },
+  { n = 15, title = "El horrible interior", mbid = "f5cd5231-a5d0-4511-920a-68d571f672b3" },
+  { n = 16, title = "Bungalow", mbid = "d82b1d09-d275-4352-8148-115415308c41" },
+  { n = 17, title = "Los libros se queman", mbid = "7ea4b07f-32cf-4916-b308-e62b8e868c9b" },
+]
+
+[[release]]
+mbid = "546ca094-38be-3b99-9e69-8407798e817b"
+title = "The Ballad of Peter Pumpkinhead"
+type = "single"
+date = "1992-05"
+tracks = [
+  { n = 1, title = "The Ballad of Peter Pumpkinhead", mbid = "29ed9a93-8005-4a79-abc4-839dea2c3d6c" },
+  { n = 2, title = "Wardance", mbid = "12c1add7-4b67-46a9-a1d5-83d3c80ba3b9" },
+  { n = 3, title = "My Bird Performs (demo)", mbid = "2f9dd932-a159-424e-9af8-9c027fe9c597" },
+  { n = 4, title = "Always Winter Never Christmas (demo)", mbid = "d5c92f4b-954c-42d9-8027-49b3bad3855d" },
+]
+
+[[release]]
+mbid = "32113648-d4fe-45b7-b7e5-5cfb1f7b5cae"
+title = "The Disappointed"
+type = "ep"
+date = "1992-06-22"
+tracks = [
+  { n = 1, title = "The Disappointed", mbid = "e3c0085b-3333-4332-9e7c-f3e07d7613d9" },
+  { n = 2, title = "Making Plans for Nigel", mbid = "83002522-b1b1-4ecc-945a-1d63c6fa4d8f" },
+  { n = 3, title = "Generals and Majors", mbid = "d1669e90-e756-4e89-ba18-6874d04aae4c" },
+  { n = 4, title = "Senses Working Overtime", mbid = "0b6394a4-24f7-49f8-a6dc-bdd736f76b2a" },
+  { n = 5, title = "The Smartest Monkeys", mbid = "6714b550-74cb-4133-b1b8-ad9945f6fd58" },
+]
+
+[[release]]
+mbid = "955bc23e-4ae3-3623-a1ea-0f0ee6043055"
+title = "Apple Venus, Volume 1"
+type = "album"
+date = "1999-02-17"
+spotify = "0BOGd3GkLblP0N9koqXtmd"
+tracks = [
+  { n = 1, title = "River of Orchids", mbid = "ce220189-f38a-4600-8909-7ec43126f653" },
+  { n = 2, title = "I’d Like That", mbid = "22fb6d59-570e-4a99-8970-083232042928" },
+  { n = 3, title = "Easter Theatre", mbid = "f8c9d83e-04e6-4a68-a24f-afd967c29e58" },
+  { n = 4, title = "Knights in Shining Karma", mbid = "490dbd82-dc7c-4d3d-be6f-51920fd26181" },
+  { n = 5, title = "Frivolous Tonight", mbid = "46be02dd-3f8a-43e0-9f15-04fd466de5e1" },
+  { n = 6, title = "Greenman", mbid = "2bd60213-1faf-4d93-b3d6-aebb9fbe6b63" },
+  { n = 7, title = "Your Dictionary", mbid = "567f9482-b9c7-48f5-a702-e35370560dff" },
+  { n = 8, title = "Fruit Nut", mbid = "c5ef8c87-779b-4012-a861-e4e65e813eb0" },
+  { n = 9, title = "I Can’t Own Her", mbid = "e84733c2-88ba-4605-972e-739a2a2744f4" },
+  { n = 10, title = "Harvest Festival", mbid = "ba463b6a-03f8-44a6-8c6b-d1c72babf147" },
+  { n = 11, title = "The Last Balloon", mbid = "bf5a949b-fd61-4645-9af9-90fda31352c8" },
+]
+
+[[release]]
+mbid = "65e9f363-decf-33d0-9dc2-5e2011a6a2ef"
+title = "Easter Theatre"
+type = "single"
+date = "1999-04-05"
+tracks = [
+  { n = 1, title = "Easter Theatre", mbid = "6078d30e-354c-4d9b-b83d-1f67fc17ec4b" },
+  { n = 2, title = "Easter Theatre (home demo)", mbid = "a8aa7acf-d8a8-4fcd-aeb8-a082bcedf8bb" },
+  { n = 3, title = "How Easter Theatre Came to Be", mbid = "9d5622a5-8a97-4a86-b1ae-4bb9dd7f0bba" },
+]
+
+[[release]]
+mbid = "42d9e25e-a5b9-37a5-a0fb-fb58caa30da4"
+title = "I’d Like That"
+type = "single"
+date = "1999-06-14"
+tracks = [
+  { n = 1, title = "I’d Like That", mbid = "2b34f0a0-cd59-47f3-927c-3dfdaab8405b" },
+  { n = 2, title = "I’d Like That (home demo)", mbid = "673add6b-4bbf-4d4f-ba46-613f1bfad4ff" },
+  { n = 3, title = "How I’d Like That Came to Be", mbid = "a9d61f61-edf9-4ec0-b2ed-efa658ab9e44" },
+]
+
+[[release]]
+mbid = "d6185a54-615b-3809-876a-63be77cb6bea"
+title = "I’m the Man Who Murdered Love"
+type = "single"
+date = "2000-05"
+tracks = [
+  { n = 1, title = "I’m the Man Who Murdered Love", mbid = "609f9025-7d79-4c2f-a9d8-17ddcc7dfe12" },
+  { n = 2, title = "I’m the Man Who Murdered Love (home demo)", mbid = "298a6534-bccb-4337-aca9-762951c2cebc" },
+  { n = 3, title = "Didn’t Hurt a Bit (home demo)", mbid = "192327e0-0cdd-44b3-86ea-4631f8eb32ab" },
+]
+
+[[release]]
+mbid = "2699c584-3b5f-380c-bb64-6b853ce5c1e3"
+title = "Apple Venus, Volume 2: Wasp Star"
+type = "album"
+date = "2000-05-17"
+spotify = "5Jpxb9N0W4N8s0ITNzd1eG"
+tracks = [
+  { n = 1, title = "Playground", mbid = "ed1a5c39-ed4e-4d3c-b340-46c39f23587c" },
+  { n = 2, title = "Stupidly Happy", mbid = "e3795f58-f1f6-4584-ba10-b00e10acac2c" },
+  { n = 3, title = "In Another Life", mbid = "2382706b-ed15-427a-a959-b7dcd55c1eef" },
+  { n = 4, title = "My Brown Guitar", mbid = "466fa3f0-0e09-4d78-b3ad-3241aa57b49c" },
+  { n = 5, title = "Boarded Up", mbid = "bdb51e5b-a982-4c60-9354-67d445c55ae4" },
+  { n = 6, title = "I’m the Man Who Murdered Love", mbid = "290bef44-a3ce-4c3d-84b1-edc5c9767fe0" },
+  { n = 7, title = "We’re All Light", mbid = "00127bd5-87c4-425f-b304-daa83c32d0d0" },
+  { n = 8, title = "Standing In for Joe", mbid = "44eb5b63-d423-482f-b36d-3fd4e454aa7f" },
+  { n = 9, title = "Wounded Horse", mbid = "d5cff96c-b435-4f35-b44f-0d7a21e2a123" },
+  { n = 10, title = "You and the Clouds Will Still Be Beautiful", mbid = "a8a27677-758e-41b8-b31b-29123a094c2b" },
+  { n = 11, title = "Church of Women", mbid = "a4b3a272-4911-474e-b697-56dbc8e7b150" },
+  { n = 12, title = "The Wheel and the Maypole", mbid = "2d0ecc41-f558-4efa-9b3e-27a0c35359a3" },
+]
+
+[[release]]
+mbid = "a8586825-d061-3e92-b1ef-e19dab873e83"
+title = "Instruvenus"
+type = "album"
+date = "2002-10-17"
+tracks = [
+  { n = 1, title = "River of Orchids", mbid = "1791d243-10d8-409b-a6e6-73d5a72eb2c7" },
+  { n = 2, title = "I’d Like That", mbid = "854e0b79-fd0c-432d-82cc-c7db31fea1a6" },
+  { n = 3, title = "Easter Theatre", mbid = "db470c07-eb6c-4128-b9fe-386ce075c4ee" },
+  { n = 4, title = "Knights in Shining Karma", mbid = "42a59f11-afb1-4e49-b9f8-c4396c2f972f" },
+  { n = 5, title = "Frivolous Tonight", mbid = "f9edd903-f83e-42c3-b98e-f550938457f0" },
+  { n = 6, title = "Greenman", mbid = "2820ddc8-fed4-4eed-8026-cc93fe231a74" },
+  { n = 7, title = "Your Dictionary", mbid = "6a9a02db-672c-4499-845e-025cbeaaf234" },
+  { n = 8, title = "Fruit Nut", mbid = "47816c4f-6c3f-4563-b45a-25289fe2af99" },
+  { n = 9, title = "I Can’t Own Her", mbid = "92020a70-e4b0-4756-8c28-ec206d20c40e" },
+  { n = 10, title = "Harvest Festival", mbid = "f6c88685-0967-48f2-8403-b6600c8b699f" },
+  { n = 11, title = "The Last Balloon", mbid = "927ba5ea-d5c0-40b9-b542-a1f3933124a1" },
+]
+
+[[release]]
+mbid = "3886cef3-2d6c-3fa6-a69c-debbced1070a"
+title = "Waspstrumental"
+type = "album"
+date = "2002-10-17"
+tracks = [
+  { n = 1, title = "Playground", mbid = "2fbe7442-4554-4d0b-98f5-b72c743064b9" },
+  { n = 2, title = "Stupidly Happy", mbid = "835ade1c-05c4-48d3-9a44-a054458ab9de" },
+  { n = 3, title = "In Another Life", mbid = "5ebe305b-4256-4a16-bccf-da2de13ae158" },
+  { n = 4, title = "My Brown Guitar", mbid = "0d8cca93-8d96-49f3-a7d4-71ef0d87212f" },
+  { n = 5, title = "Boarded Up", mbid = "a8adef0d-28d0-4a4a-a5c9-1d484c212367" },
+  { n = 6, title = "I’m the Man Who Murdered Love", mbid = "a3714eed-3ab7-4a5b-8991-d422e3dcd1c4" },
+  { n = 7, title = "We’re All Light", mbid = "13c57016-3b82-4abf-adf4-b240b03f593c" },
+  { n = 8, title = "Standing in for Joe", mbid = "de706683-af31-4183-a30a-d2024791d023" },
+  { n = 9, title = "Wounded Horse", mbid = "cedbc860-79b3-404d-a293-7b74e975a8b0" },
+  { n = 10, title = "You and the Clouds Will Still Be Beautiful", mbid = "d1aaeede-d2f5-4db9-91e4-88506cbb5f01" },
+  { n = 11, title = "Church of Women", mbid = "f3be068c-9634-4f49-b189-10e5e1722ccb" },
+  { n = 12, title = "The Wheel and the Maypole", mbid = "10589f33-a766-4b4a-b021-c8fddceebedc" },
+]
+
+[[release]]
+mbid = "c0110edc-d855-3bea-9d32-08a6d65e336e"
+title = "Apple Bite"
+type = "ep"
+date = "2005-10-31"
+tracks = [
+  { n = 1, title = "Spiral", mbid = "8f4f20bb-af23-4c7c-9d8b-727e8ffa8292" },
+  { n = 2, title = "Say It", mbid = "ba679f03-634e-400b-b165-eba7e7a928bb" },
+  { n = 3, title = "Easter Theatre", mbid = "a4323161-69ed-4292-86e8-b94a35a761cb" },
+  { n = 4, title = "Frivolous Tonight", mbid = "46be02dd-3f8a-43e0-9f15-04fd466de5e1" },
+  { n = 5, title = "Greenman", mbid = "2bd60213-1faf-4d93-b3d6-aebb9fbe6b63" },
+  { n = 6, title = "Stupidly Happy", mbid = "595e112f-d4f1-4bef-b0d9-30b3c0df10a2" },
+  { n = 7, title = "In Another Life", mbid = "24d7b990-3bd6-4cf4-ba67-7399cc4cb96a" },
+  { n = 8, title = "The Wheel and the Maypole", mbid = "2d0ecc41-f558-4efa-9b3e-27a0c35359a3" },
+]

@@ -1,0 +1,194 @@
+format = 1
+
+[[release]]
+mbid = "2fcd7b99-9ee3-460d-8116-1ca61342411e"
+title = "Makak 3"
+type = "single"
+date = "2018-12-02"
+tracks = [
+  { n = 1, title = "Makak 3", mbid = "80fde5ec-0093-4529-a032-cfa14b76a87a" },
+]
+
+[[release]]
+mbid = "4ef5a22c-6a04-429d-a4df-564a94795451"
+title = "C'est moi Mbappé"
+type = "single"
+date = "2019-02-03"
+tracks = [
+  { n = 1, title = "C'est moi Mbappé", mbid = "3cf7fcc6-b0b6-40ee-9777-073114be6b42" },
+]
+
+[[release]]
+mbid = "2cced33f-f625-49d1-aa85-ffc384113b45"
+title = "Hess"
+type = "single"
+date = "2019-03-15"
+tracks = [
+  { n = 1, title = "Hess", mbid = "3a048c72-66d8-4de2-aea5-c70b03a4396f" },
+]
+
+[[release]]
+mbid = "b3439c2e-3d27-43f2-a9c2-eb4b05e28ea7"
+title = "La Guenav"
+type = "single"
+date = "2019-05-10"
+tracks = [
+  { n = 1, title = "La Guenav", mbid = "ac98999b-6313-4ec8-82c9-6c6fdd8048a4" },
+]
+
+[[release]]
+mbid = "ddbd07a2-9869-4842-9dae-835423684c11"
+title = "Oulalah"
+type = "single"
+date = "2019-06-28"
+tracks = [
+  { n = 1, title = "Oulalah", mbid = "70b2e695-eba7-4938-8699-b5a35105947a" },
+]
+
+[[release]]
+mbid = "e3551d17-5b1c-40e3-a3ce-37c4b5247dda"
+title = "Hé oh"
+type = "single"
+date = "2019-08-09"
+tracks = [
+  { n = 1, title = "Hé oh", mbid = "2d63eccb-8a05-44ba-bcc5-ed97d3b33426" },
+]
+
+[[release]]
+mbid = "af15a7dd-130f-40b2-9d92-0e490181dd22"
+title = "Popopop"
+type = "single"
+date = "2019-10-04"
+tracks = [
+  { n = 1, title = "Popopop", mbid = "5668f929-2cf7-43ac-8df5-21e5ed604813" },
+]
+
+[[release]]
+mbid = "29f1aa54-c501-4912-92cd-061e8f233e2d"
+title = "Tout doux - La Relève"
+type = "single"
+date = "2019-10-15"
+tracks = [
+  { n = 1, title = "Tout doux - La Relève", mbid = "dd48cf1a-2871-421d-b9fc-87e62c198553" },
+]
+
+[[release]]
+mbid = "3bbf383c-90dc-4a64-97cd-7810bd0131e9"
+title = "Stevez"
+type = "single"
+date = "2019-11-07"
+tracks = [
+  { n = 1, title = "Stevez", mbid = "10cdca64-8f08-4319-897e-57d92de831fa" },
+]
+
+[[release]]
+mbid = "ff2dc506-63f3-4e10-849c-cf0b82e2be12"
+title = "Dans l'espace"
+type = "single"
+date = "2020-01-17"
+spotify = "6KhrJtiRG9m3Nobrbu1fI3"
+tracks = [
+  { n = 1, title = "Dans l'espace", mbid = "f2619298-436e-4891-b9cc-74398e5cc933" },
+]
+
+[[release]]
+mbid = "fa864012-cda8-42f2-832b-1bee38685242"
+title = "LA VIE EST BELLE"
+type = "album"
+date = "2020-07-09"
+spotify = "3kvyr49ZyZbUSlDF4ty3IK"
+tracks = [
+  { n = 1, title = "VIVRE", mbid = "ba536306-8537-41ae-a190-02cecc80fa68" },
+  { n = 2, title = "MACINTOSH", mbid = "22bc6673-f3bb-46b0-aa3d-2c2abd13e7eb" },
+  { n = 3, title = "POPOPOP", mbid = "5668f929-2cf7-43ac-8df5-21e5ed604813" },
+  { n = 4, title = "PUFF PUFF PUFF", mbid = "f99089b2-0564-461a-99d9-ab35c60948a1" },
+  { n = 5, title = "FESTIVAL", mbid = "1590cf43-6402-4bab-be9c-eb1f7b0c2d4c" },
+  { n = 6, title = "BIENVENUE", mbid = "cad5c8ec-e094-4407-bbca-54da8e4392e6" },
+  { n = 7, title = "HÉ OH", mbid = "2d63eccb-8a05-44ba-bcc5-ed97d3b33426" },
+  { n = 8, title = "OUH", mbid = "faa6fe45-5534-4c02-a4dc-f3779587657a" },
+  { n = 9, title = "J’DEVIENS FOU", mbid = "d10ccfa9-0221-4e22-8a1c-7354f7cc297e" },
+  { n = 10, title = "LA VIE EST BELLE", mbid = "5cc781e8-0fad-440c-855d-a63cd65b891d" },
+  { n = 11, title = "LOIN D’ICI", mbid = "f75fed5c-c30c-4fcb-8d2b-cda05c11a92b" },
+  { n = 12, title = "PARIS LA NUIT", mbid = "e40cabf5-fe30-4fbb-8be3-2ff803d3bdd8" },
+  { n = 13, title = "ON S’TAILLE", mbid = "297f1e82-c1b4-4fa4-be91-a76f1156cf89" },
+  { n = 14, title = "CÔTE D’AZUR", mbid = "784f6c6f-cbc9-42db-8275-65de3cf76cb3" },
+  { n = 15, title = "MERCI LA HESS", mbid = "b5fd99fa-3fc0-4474-9f97-43bfb1097cad" },
+]
+
+[[release]]
+mbid = "ea46e2af-9bc9-4312-85fc-701e59ab0952"
+title = "HÉHÉ HÉ"
+type = "single"
+date = "2021-11-12"
+spotify = "5Ja9Da9rK2h6NwaMSe9Eor"
+tracks = [
+  { n = 1, title = "HÉHÉ HÉ", mbid = "7e6809a8-9760-4a79-9816-700fc99ac354" },
+]
+
+[[release]]
+mbid = "85fd3305-0f13-49d3-bfeb-25faba0d1c53"
+title = "Khedma"
+type = "single"
+date = "2022-11-18"
+spotify = "6UV3fpxBn5xw8zbYVbBQ1R"
+tracks = [
+  { n = 1, title = "Khedma", mbid = "fbae061e-f6ee-42be-b10f-880412290326" },
+]
+
+[[release]]
+mbid = "268fb0d3-2790-4d62-8280-69111eddf88e"
+title = "N’A STRAGIA"
+type = "album"
+date = "2023-06-09"
+spotify = "4PxIHIjXAGQz2bYqy0CLtX"
+tracks = [
+  { n = 1, title = "START N GO", mbid = "ad82136c-e528-417f-a23f-900cc033c0a9" },
+  { n = 2, title = "1234", mbid = "eb91c3a1-740a-47cd-b0be-f2481f2b3e32" },
+  { n = 3, title = "J’EN VEUX PLUS", mbid = "e9ae2574-17a6-47d0-af35-bc64151a00ea" },
+  { n = 4, title = "NUIT ÉTERNELLE", mbid = "431b4a5b-9289-4d20-b949-363ab65325da" },
+  { n = 5, title = "BBM", mbid = "071d4155-b858-4bd1-babe-28101fe665c4" },
+  { n = 6, title = "À L’ADRESSE", mbid = "31986bf5-5232-48dc-b92f-ce3e7de91d5c" },
+  { n = 7, title = "GUETTE", mbid = "cbc2d144-735c-4413-91e3-1f960695fad6" },
+  { n = 8, title = "ARRIVEDERCI", mbid = "aec6111b-0890-4504-be51-063a523b5ba1" },
+  { n = 9, title = "SALES IDÉES (INTERLUDE)", mbid = "591a7f2f-8d54-454b-8cb5-7f9b9ad05595" },
+  { n = 10, title = "C’EST PAS POSSIBLE", mbid = "2eabbaa3-a3f0-4043-bc94-68c06917f795" },
+  { n = 11, title = "J’AI NIQUÉ MA VIE", mbid = "1c2e0806-8148-42fe-8f72-da149823b9d5" },
+  { n = 12, title = "VIDA", mbid = "86ddd6ed-d51b-4a6d-af35-13e199ae2e0a" },
+  { n = 13, title = "MAÑANA", mbid = "46367eff-5260-45de-a874-d397a713398f" },
+  { n = 14, title = "DEBIEL", mbid = "4270fcf6-f660-4a68-a005-afe6f6bd79cd" },
+  { n = 15, title = "PPP", mbid = "31a3b2c2-2fe6-4208-ab8a-1ad45ce3b388" },
+  { n = 16, title = "UN DOS TRES", mbid = "901aeae3-a701-41bf-91c5-cde8d106f48b" },
+  { n = 17, title = "PETETE", mbid = "c594ff8f-a38e-4046-8a4e-3d40e2c3bc02" },
+  { n = 18, title = "WEEKEND", mbid = "e93a8f93-e3b1-44b5-8a9d-3b3ae5c7024f" },
+  { n = 19, title = "À PERTE", mbid = "9b976b12-cbb2-4409-a3cd-c45aa0725f7a" },
+]
+
+[[release]]
+mbid = "c15279c2-b137-4064-aa6c-df4d55c91f3c"
+title = "Bonjour"
+type = "single"
+date = "2023-08-18"
+spotify = "3sBZDZM9mAEVN9mV3s8yj7"
+tracks = [
+  { n = 1, title = "Bonjour", mbid = "12254f76-fc62-4458-9c75-63a6bdfc8bf9" },
+]
+
+[[release]]
+mbid = "abf29246-9261-4ddc-9bb2-c27b7cbc72d7"
+title = "Tentation"
+type = "single"
+date = "2024-08-23"
+spotify = "33Cvwo6OSmVMtrEwnvsTdP"
+tracks = [
+  { n = 1, title = "Tentation", mbid = "a9269e45-e19d-4270-aa66-875eefb170ac" },
+]
+
+[[release]]
+mbid = "0eb2c095-24d6-430b-a5fa-ea478a57dfcc"
+title = "Vous me plaisez"
+type = "single"
+date = "2025-07-25"
+spotify = "3x2pplJOrnz0YRJO0y2q2T"
+tracks = [
+  { n = 1, title = "Vous me plaisez", mbid = "3539b4f4-d7a0-48f2-bf75-00175a22a0e6" },
+]

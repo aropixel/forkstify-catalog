@@ -1,0 +1,73 @@
+format = 1
+
+[[release]]
+mbid = "cf2c30d7-a667-4592-9a12-9a6fcd6b319c"
+title = "Enigme"
+type = "ep"
+date = "2018-11-23"
+tracks = [
+  { n = 1, title = "Enigme", mbid = "ae57b8e6-7dd1-4e4b-8eda-179a8598846b" },
+  { n = 2, title = "La Bête", mbid = "e4fcf892-9f29-4b73-b4e5-36caae8618f0" },
+  { n = 3, title = "Nos démons", mbid = "8f340c0a-6668-4c65-88a5-565b056b593c" },
+  { n = 4, title = "Sous un pont", mbid = "0abfdf7c-b9a6-4561-b285-28c7be8589f9" },
+  { n = 5, title = "Tomber", mbid = "95b32659-254a-465c-9cfd-937b8364a13a" },
+  { n = 6, title = "Untitled", mbid = "e7b89429-17f9-4e08-9161-f5951c4691c4" },
+  { n = 7, title = "Vieille armoir", mbid = "a6be5b9f-2e37-4c47-9360-c9ff60833754" },
+]
+
+[[release]]
+mbid = "e39af32d-e47f-4877-9584-ecd01f3920b6"
+title = "Sarabande à deux"
+type = "ep"
+date = "2020-01-16"
+tracks = [
+  { n = 1, title = "Visage espiègle", mbid = "f3e0f5ed-2d6c-4f21-bd78-c2c7776f3a17" },
+  { n = 2, title = "Un chien de brigands", mbid = "be772ce7-d29f-4865-b1ab-bc3a69f2f049" },
+  { n = 3, title = "S.P.O.", mbid = "206145a7-e94b-42d9-97dd-55ac0722d9dc" },
+  { n = 4, title = "Léon", mbid = "580fce0a-8c56-4ce5-975b-8bad636fe90e" },
+  { n = 5, title = "Melancholia", mbid = "048e66cb-c831-48f3-a305-223497012741" },
+  { n = 6, title = "Boss DR55", mbid = "a47187d2-291a-4e1f-8aa8-5f9e25821a5d" },
+]
+
+[[release]]
+mbid = "794bc948-1e60-4d60-8d75-265ed6c5120c"
+title = "Leviosa"
+type = "album"
+date = "2021-02-01"
+spotify = "4dZlnblHaQxVDbUKkdVuL3"
+tracks = [
+  { n = 1, title = "Le flot de ces Mots", mbid = "3618d86d-d26e-4c2a-b7e0-508140737bb6" },
+  { n = 2, title = "De ma Tour", mbid = "70e39014-7b5d-4641-8a78-af36be6ee165" },
+  { n = 3, title = "Je te tiens, Tu me tiens", mbid = "c1158ec6-e64c-4808-935d-3123af51d6d1" },
+  { n = 4, title = "Au Rythme de l'Ennui", mbid = "b94bd908-47d1-4bcf-916a-f8657717564a" },
+  { n = 5, title = "Six Pouces", mbid = "40d28dec-15e7-4ee8-b9e9-f11e22210658" },
+  { n = 6, title = "Holly Mother", mbid = "b066a4e5-ac66-4f06-9d75-bc99fa26c718" },
+  { n = 7, title = "Dans l'Oregon", mbid = "f8fb81b3-f489-4e2d-89f4-ad10dbbc6d0b" },
+  { n = 8, title = "Boris&Marcel", mbid = "a591fbd6-3fb0-4c0b-942d-a46a00721a91" },
+  { n = 9, title = "Valse pour un Con", mbid = "f95c48b1-30e2-4880-b27a-49563ab36328" },
+  { n = 10, title = "Daya", mbid = "6d868237-9561-4044-bcc8-4d7c9ae77b71" },
+  { n = 11, title = "Holly Ama", mbid = "2e6d4243-aae2-4099-bf3a-2eb007c2d602" },
+]
+
+[[release]]
+mbid = "a430ac05-ca36-4664-825a-6b8821543dce"
+title = "NoLand"
+type = "album"
+date = "2024-09-18"
+spotify = "3yRZueMQ0MJCdUhr1NphiM"
+tracks = [
+  { n = 1, title = "Intro", mbid = "2763a36b-c6ed-4610-bb35-48625fd45b44" },
+  { n = 2, title = "He’s Changing", mbid = "8cbf742a-c513-49bf-a562-01b92e2907ef" },
+  { n = 3, title = "On a Pulse", mbid = "22bb236a-b084-4923-bbba-79dce22d49e6" },
+  { n = 4, title = "Dix mois", mbid = "7cb7627f-857c-4ae2-9d1e-d5030b8d16ba" },
+  { n = 5, title = "Hors‐série", mbid = "c248009c-3951-4ddf-a8e4-19aee0628dfc" },
+  { n = 6, title = "Documentary", mbid = "3092d821-10d6-401d-86be-ceb837ecdc49" },
+  { n = 7, title = "Sans éveil", mbid = "ea03d0a2-78aa-4e76-bf53-43c71d861c78" },
+  { n = 8, title = "Interlude", mbid = "2c9b0bf3-ae1c-4a63-a8da-735b2326fbd6" },
+  { n = 9, title = "A l’éternelle", mbid = "579f5189-3a08-422b-9c69-d1b8b4b3e1fd" },
+  { n = 10, title = "L’Odeur du tabac froid", mbid = "bc44085b-17dd-4c79-b8ce-c2eaf434e1ac" },
+  { n = 11, title = "2 Dreams in a Night", mbid = "a0cdba62-adf8-4012-9b5c-f0f7f28626c4" },
+  { n = 12, title = "Partir sans dormir", mbid = "1b02440e-a8c9-4765-885e-9dc3842c1cef" },
+  { n = 13, title = "Sleepy Time", mbid = "dce2625d-69dd-474d-9190-05eb381d7481" },
+  { n = 14, title = "La Scène", mbid = "415c7caf-4e1a-479d-b94c-314392e5c650" },
+]

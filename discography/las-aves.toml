@@ -1,0 +1,70 @@
+format = 1
+
+[[release]]
+mbid = "3b612228-8ebf-47d3-8ea3-2fa1795e3792"
+title = "L.A."
+type = "ep"
+date = "2015-01-26"
+tracks = [
+  { n = 1, title = "Gasoline", mbid = "8c1cab82-ba63-4354-95d9-af36ee03fddf" },
+  { n = 2, title = "Los Angeles", mbid = "e48c089e-d522-4eae-a728-9922cdf37dfe" },
+  { n = 3, title = "Banshee", mbid = "5e5f258a-63e2-4936-b2dd-ce34809e31ee" },
+  { n = 4, title = "Acid Years", mbid = "a030e200-a8c2-4e70-a311-66ffa4fe456d" },
+]
+
+[[release]]
+mbid = "261df5a4-b350-4a03-a7c7-8d8162112b09"
+title = "Die in Shanghai"
+type = "album"
+date = "2016-05-27"
+tracks = [
+  { n = 1, title = "Leo", mbid = "87e66b1f-eaf0-4c90-8a13-dc7fb0e81403" },
+  { n = 2, title = "First Aid Blanket", mbid = "b013cd6d-13b4-407d-a3fa-f0f6f34e4f14" },
+  { n = 3, title = "Die in Shanghai", mbid = "dd4e860c-38b6-4835-bcfe-abc937c69933" },
+  { n = 4, title = "N.E.M.", mbid = "7d191830-2a0a-4400-8400-d92e755d2353" },
+  { n = 5, title = "Heartbeats", mbid = "134eb985-3f0b-46cc-8f24-d2068173ded0" },
+  { n = 6, title = "Perfect Mess", mbid = "161d306e-b037-41ca-8ffe-8c963edc582f" },
+  { n = 7, title = "Perfect Mess, Pt. II", mbid = "d5caa4f0-ff81-49af-b3a3-b9973f988a97" },
+  { n = 8, title = "Blue", mbid = "a58291ac-e81d-4163-90f4-056452f0e34c" },
+  { n = 9, title = "Gasoline", mbid = "88c2e7d5-4659-4307-89aa-becd1ee60938" },
+  { n = 10, title = "Lioness", mbid = "153cf974-2dd0-454d-9f07-e8eeec5e58b4" },
+  { n = 11, title = "I Dreamed", mbid = "9199f0fb-40ad-4410-ae16-eee9dc746bad" },
+]
+
+[[release]]
+mbid = "773c83d7-598a-4e42-aa4a-864a68fd5dfe"
+title = "Antistar"
+type = "single"
+date = "2017-05-10"
+spotify = "7uuf0iH64iiwxJW70rI1zQ"
+tracks = [
+  { n = 1, title = "Antistar", mbid = "f241a2ee-3f52-430f-a134-a5c861abb75d" },
+]
+
+[[release]]
+mbid = "e1ffcd0d-5ba1-4ac8-b3f5-a5a1b9f9277c"
+title = "A Change Of Heart"
+type = "single"
+date = "2019-05-28"
+tracks = [
+  { n = 1, title = "A Change of Heart", mbid = "1817f275-d64c-4d0f-a591-18ecdad7f2e3" },
+]
+
+[[release]]
+mbid = "6d24e5b5-0a13-45f0-bb95-513e3b73f794"
+title = "I’ll Never Give Up on Love Until I Can Put a Name on It"
+type = "album"
+date = "2019-08-30"
+tracks = [
+  { n = 1, title = "You Need a Dog", mbid = "74278834-2cbd-4a20-b6af-f8881f6301ff" },
+  { n = 2, title = "A Change of Heart", mbid = "1817f275-d64c-4d0f-a591-18ecdad7f2e3" },
+  { n = 3, title = "Baby", mbid = "f3b32e14-fc8d-4666-9b1f-e067a6cad36e" },
+  { n = 4, title = "Worth It", mbid = "1acaf58a-11ba-457a-934e-918f36355f91" },
+  { n = 5, title = "+", mbid = "02151b33-009f-4645-9f69-7b799711089b" },
+  { n = 6, title = "Tomorrow", mbid = "647d33a8-2f45-40f0-bded-8fba24b81296" },
+  { n = 7, title = "Cancel on Me", mbid = "d94252c7-2c71-4018-8937-a3c4ea882b22" },
+  { n = 8, title = "Fuck da Shit", mbid = "53a00ac9-0db6-4493-bf33-b1b327c4ea87" },
+  { n = 9, title = "Latin Lover", mbid = "4b827958-e789-4bae-a045-fca10e92bcad" },
+  { n = 10, title = "Where Did You Go?", mbid = "c559cf99-3d08-4d4c-974a-458e5fbdbbc2" },
+  { n = 11, title = "Thank You", mbid = "289602d0-83ae-44a0-88cb-74a149639e42" },
+]
