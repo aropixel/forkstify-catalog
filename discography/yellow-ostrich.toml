@@ -1,0 +1,311 @@
+format = 1
+
+[[release]]
+mbid = "fc7ff5e1-50e7-4a97-ad79-a1747e04630a"
+title = "Yellow Ostrich"
+type = "album"
+date = "2009-03-17"
+tracks = [
+  { n = 1, title = "Fog", mbid = "4c9e9ec9-4b7a-4e7f-b000-66dd03fc044f" },
+  { n = 2, title = "Be Back Soon", mbid = "62f62298-5f9f-485b-92b3-7eefabd321ee" },
+  { n = 3, title = "Time to Kill", mbid = "478ddc71-229d-49a8-b415-200d56b76e34" },
+  { n = 4, title = "Tumbledown", mbid = "78eec65d-7153-4164-862f-97561007e4af" },
+  { n = 5, title = "The Pillowman", mbid = "b48dd908-d1c0-425a-af9c-3e42d2f16b60" },
+  { n = 6, title = "Seven", mbid = "3ef10069-31ea-446c-9ed7-a933994fd01b" },
+  { n = 7, title = "Lost Love's Voice", mbid = "b648f395-ad71-437a-907d-69cc99416826" },
+  { n = 8, title = "I Am a Savior", mbid = "475a5697-515a-4b7c-9fa7-b61e69039cb9" },
+  { n = 9, title = "Red Ribbon", mbid = "15b8ce5f-a7f0-402d-8734-152df55ba1e9" },
+]
+
+[[release]]
+mbid = "d5d338b1-a787-4fd3-86dc-a487d1cfa82b"
+title = "Carousels"
+type = "ep"
+date = "2009-05-12"
+tracks = [
+  { n = 1, title = "Time Machines, Part 1", mbid = "e69cfcc1-fcd3-41c8-90da-7f9c82bc572f" },
+  { n = 2, title = "Happy Birthday", mbid = "7b5eab57-bd22-476d-9473-88e722d91768" },
+  { n = 3, title = "Strings That Tie to You (Jon Brion)", mbid = "7865ad78-e88c-4286-8217-7a5b17385aaf" },
+  { n = 4, title = "Paper Dress", mbid = "9bd9c30d-1587-416e-91aa-aa54a556e6c0" },
+  { n = 5, title = "In the Garden", mbid = "ee60cd3f-994a-40b5-9c00-b2a56b1ed1a3" },
+]
+
+[[release]]
+mbid = "80bd6377-a8ce-4171-9aab-da05eaa83000"
+title = "Wild Comfort"
+type = "album"
+date = "2010-01-05"
+tracks = [
+  { n = 1, title = "How Long", mbid = "5f0e1646-edd5-4e4c-9c54-e78cbe7ba139" },
+  { n = 2, title = "Whale", mbid = "419d681e-28b0-4d5b-92a3-f91aa3ad35bb" },
+  { n = 3, title = "Barefooted", mbid = "28a46852-519f-48a2-9335-b8da6c6b74a9" },
+  { n = 4, title = "Twenty One", mbid = "e003b6d7-ef23-4d04-a9af-7dc778f1f916" },
+  { n = 5, title = "Little Tired", mbid = "fc184863-8d9e-46db-8eb9-3933196e376e" },
+  { n = 6, title = "Spider", mbid = "0243ccb4-aab4-43ed-b5af-ebcacdc3e9ae" },
+  { n = 7, title = "Run Monster Run", mbid = "eeb92715-df8a-4dc1-bf6d-b143c811186b" },
+  { n = 8, title = "Dmitri's Foxes", mbid = "d6500271-487c-41b0-b4d4-8c0f6bf4d0dd" },
+  { n = 9, title = "Til I Disappear", mbid = "1902395c-eddd-4181-8588-fb00643d6ca9" },
+]
+
+[[release]]
+mbid = "9dfeb441-2884-41f3-8bc8-88ad4af58077"
+title = 'Whalemary 7"'
+type = "single"
+date = "2010-03-08"
+tracks = [
+  { n = 1, title = "WHALE", mbid = "c4dc46e7-c8af-4024-add3-25725e71e667" },
+  { n = 2, title = "Mary", mbid = "7dd818b2-b86f-4b85-a0fe-f0712d3ecb0a" },
+]
+
+[[release]]
+mbid = "ce5e41dc-fb27-4be4-9df0-30653f2607c4"
+title = "Fade Cave EP"
+type = "ep"
+date = "2010-08-04"
+tracks = [
+  { n = 1, title = "Bread", mbid = "67b8031a-a7b6-41a7-9532-eabba759f521" },
+  { n = 2, title = "Firefly", mbid = "b32ec0b0-41c1-4e8b-bf04-bf8dad88e85e" },
+  { n = 3, title = "In the Past I Was an Astronaut", mbid = "b17c6966-7454-4c4f-85c7-8a8a7faf068f" },
+  { n = 4, title = "Fog", mbid = "0710c6f8-a783-4ffe-abdc-eaec3d18238c" },
+  { n = 5, title = "Getting Lost/Staying Lost", mbid = "826642b0-974d-4fa5-b690-a31f1323ff86" },
+  { n = 6, title = "I'll Run", mbid = "525a3e75-e2bb-4469-86f8-c84bed7e1f63" },
+]
+
+[[release]]
+mbid = "8594cb76-e9b6-40b2-a5cb-6fca2459f470"
+title = "The Morgan Freeman EP"
+type = "ep"
+date = "2010-08-08"
+tracks = [
+  { n = 1, title = "Morgan Freeman's Early Life", mbid = "a53e79ee-fdb2-4cd0-8adc-9a332efd31d9" },
+  { n = 2, title = "Morgan Freeman's Debut Roles", mbid = "672128eb-fec0-4073-a226-98c2dca5d14e" },
+  { n = 3, title = "Morgan Freeman's Automobile Accident", mbid = "3293f624-38df-4c37-8d23-b5f00017b319" },
+  { n = 4, title = "Morgan Freeman's Alleged Relationship With His Step-Granddaughter", mbid = "5426a3c3-cd07-4704-9831-9c9fd1fd9040" },
+  { n = 5, title = "Morgan Freeman's Selected Filmography", mbid = "e4713c8e-77aa-44e9-a476-2f44583dbccf" },
+  { n = 6, title = "What Is Morgan Doing Now?", mbid = "10be4e8d-d78b-4e7e-a233-3bfe81520e8b" },
+]
+
+[[release]]
+mbid = "644c265d-6cde-49ff-af77-7dec0de428e3"
+title = "The Serious Kids EP"
+type = "ep"
+date = "2010-08-12"
+tracks = [
+  { n = 1, title = "He-Horses and She-Horses", mbid = "3b4ac0a3-2fdb-40b0-8395-2c363f21cb88" },
+  { n = 2, title = "Young Love", mbid = "6f8a8f06-3d15-4210-9eac-b072df95f5d6" },
+  { n = 3, title = "Seven Umbrellas", mbid = "8e4b2a69-ded2-45dd-a048-82a34282bec4" },
+  { n = 4, title = "They're All Joining Hands", mbid = "8a77b85e-a516-46e8-b567-64d1172ba05e" },
+  { n = 5, title = "We Are Kids", mbid = "6ac6a6d6-ea74-4ee5-ae29-ab70f3c1155a" },
+  { n = 6, title = "Storm", mbid = "50663e8c-863c-4ab7-8611-c7d45b7a4c58" },
+]
+
+[[release]]
+mbid = "f9c2429d-5ad6-4c60-9325-bf1cba357ae1"
+title = "The Mistress"
+type = "album"
+date = "2010-10-13"
+spotify = "6KB7bxNFsxYxTuBxLrzzgF"
+tracks = [
+  { n = 1, title = "I Think U Are Great", mbid = "f20f982c-76d1-4ac9-8635-28623f65a5ca" },
+  { n = 2, title = "WHALE", mbid = "c4dc46e7-c8af-4024-add3-25725e71e667" },
+  { n = 3, title = "Hate Me Soon", mbid = "6a630f39-dda5-45bd-a201-282013ec4ef4" },
+  { n = 4, title = "Hold On", mbid = "4c565fdc-3834-4c22-b6bd-31dc98017581" },
+  { n = 5, title = "Libraries", mbid = "ddbc7727-30eb-45e5-995b-7b5ac915d74b" },
+  { n = 6, title = "Hahahaohhoho", mbid = "35da225f-11ee-464c-aba0-a67281741710" },
+  { n = 7, title = "I'll Run", mbid = "4dfb2f84-9bf4-4a8d-ab21-6810b66b958b" },
+  { n = 8, title = "Campaign", mbid = "89e47a41-8141-438d-8dfa-1ee5da350e17" },
+  { n = 9, title = "Mary", mbid = "ea8cfc58-ff26-4440-8c7c-2654696f8b9e" },
+  { n = 10, title = "Slow Paddle", mbid = "c0e56e58-1aa1-495d-b410-4cf0677a6007" },
+]
+
+[[release]]
+mbid = "f4cb454e-5674-4122-938a-172f3aa635a3"
+title = "Strange Land"
+type = "album"
+date = "2012-03-01"
+tracks = [
+  { n = 1, title = "Elephant King", mbid = "1882822d-668c-4436-908c-713572e21fd5" },
+  { n = 2, title = "Daughter", mbid = "cf0c14c9-707a-4232-b2ce-e014aebd1183" },
+  { n = 3, title = "Marathon Runner", mbid = "45fbed4f-3bd0-4d95-8da9-31c7815b9118" },
+  { n = 4, title = "I Got No Time for You", mbid = "3af8891d-7eff-4851-b1a7-dc38fa8ce88d" },
+  { n = 5, title = "Stay at Home", mbid = "4e5bf30c-cfaf-498e-96b9-96750e411718" },
+  { n = 6, title = "I Want Yr Love", mbid = "26c4cdbd-6f96-4865-bac7-fe95d53a31f7" },
+  { n = 7, title = "The Shakedown", mbid = "d247ba16-c534-4396-98d8-8ff853ae025b" },
+  { n = 8, title = "Wear Suits", mbid = "01ca1d6e-b10b-45c8-ac8b-5f34734ae031" },
+  { n = 9, title = "Up in the Mountains", mbid = "30373622-e960-4ebe-b452-1e714e3cd64a" },
+  { n = 10, title = "When All Is Dead", mbid = "39a2c5e2-2ec3-45b7-b5c9-a3076af66d98" },
+]
+
+[[release]]
+mbid = "ae39e79f-358b-411c-9652-d7cce84035e3"
+title = "Ghost"
+type = "ep"
+date = "2012-10-22"
+spotify = "0lFA9rcGQoooNVoKhtNeEY"
+tracks = [
+  { n = 1, title = "Ghost", mbid = "69f189f2-f146-4515-a000-1738d66b72bd" },
+  { n = 2, title = "Here Today", mbid = "13066887-201e-4f7d-92e4-72e68aae324f" },
+  { n = 3, title = "Won't Fade Away", mbid = "83771e2e-7958-4a21-9e85-69f2af438a61" },
+  { n = 4, title = "Chills", mbid = "af8114d3-2f58-448f-b54b-de556530b2d3" },
+  { n = 5, title = "USA", mbid = "4f4c0a7e-3c7c-43f4-bd2c-baf1d0ee845d" },
+  { n = 6, title = "Already Gone", mbid = "6c9f250d-9fbf-423f-b891-ee0bbbc1a19d" },
+]
+
+[[release]]
+mbid = "36ff2ca0-6edd-4b6b-9df4-e754d5ffdeb0"
+title = "Shades"
+type = "single"
+date = "2013-12-17"
+spotify = "0lrSoXzK2KIyj4cIlUQu92"
+tracks = [
+  { n = 1, title = "Shades", mbid = "a6c29ee9-bb41-4a4e-adc9-1a309bdb0a82" },
+]
+
+[[release]]
+mbid = "836c8773-0ddb-433c-9712-133c4db53872"
+title = "Cosmos"
+type = "album"
+date = "2014-02-01"
+tracks = [
+  { n = 1, title = "Terrors", mbid = "365d13e6-f6d6-47f0-9762-ccd5e2cd8a1a" },
+  { n = 2, title = "Neon Fists", mbid = "db9fcba1-a82b-443c-882f-9a39e3b4b0c7" },
+  { n = 3, title = "Shades", mbid = "a6c29ee9-bb41-4a4e-adc9-1a309bdb0a82" },
+  { n = 4, title = "My Moons", mbid = "0e5c9cf5-a91a-4b7e-ac06-8004e7b02027" },
+  { n = 5, title = "You Are The Stars", mbid = "c31b7ef8-c7c3-4105-8d4e-88cc83cf584b" },
+  { n = 6, title = "In The Dark", mbid = "971f59bd-b20d-4d16-8709-40b922c1dfc6" },
+  { n = 7, title = "Any Wonder", mbid = "3199489e-950d-41f4-99ea-27c0de6f75c8" },
+  { n = 8, title = "How Do You Do It", mbid = "3b9f4adb-3fdf-4635-81b1-3442b41192d7" },
+  { n = 9, title = "Things Are Fallin'", mbid = "fff0def9-6eb8-40cb-920c-2cd5eea9a424" },
+  { n = 10, title = "Don't Be Afraid", mbid = "2b6caac5-0b4c-49f7-bf18-e8b542fff10f" },
+]
+
+[[release]]
+mbid = "bc460070-0565-49c0-ab39-e1abd819e81f"
+title = "Any Wonder"
+type = "single"
+date = "2014-02-04"
+spotify = "2wYmSlPd11jzUTBeLWXm60"
+tracks = [
+  { n = 1, title = "Any Wonder", mbid = "3199489e-950d-41f4-99ea-27c0de6f75c8" },
+]
+
+[[release]]
+mbid = "b3e308ba-9bbc-4b83-a5f8-73d6cc8eb2e6"
+title = "Specks on the Specks"
+type = "single"
+date = "2014-11-21"
+tracks = [
+  { n = 1, title = "Specks on the Specks", mbid = "3f128282-458a-4d17-a58e-8b4b74627908" },
+]
+
+[[release]]
+mbid = "9f741027-9411-482b-9495-38e65f3d37c4"
+title = "Ghost (alternate acoustic version)"
+type = "single"
+date = "2014-11-28"
+tracks = [
+  { n = 1, title = "Ghost (alternate acoustic version)", mbid = "f43868b2-7796-4b0d-8991-9f3e0744c3a7" },
+]
+
+[[release]]
+mbid = "fa1f6995-0b31-4b25-8567-4ed310f52663"
+title = "Charles Lindberg"
+type = "single"
+date = "2014-12-05"
+tracks = [
+  { n = 1, title = "Charles Lindberg", mbid = "570432ce-8fec-4c87-9974-ae2468a9ddc3" },
+]
+
+[[release]]
+mbid = "916101d5-1cc1-46fa-a76c-c5da7802e0ba"
+title = "How Do You Do It (Keith Sweaty remix)"
+type = "single"
+date = "2018-11-09"
+spotify = "0hVHV2kRM6igh8JtL9VvAs"
+tracks = [
+  { n = 1, title = "How Do You Do It (Keith Sweaty Remix)", mbid = "860e8204-f5b8-4cf0-b5bd-7eccf40de507" },
+]
+
+[[release]]
+mbid = "36da0049-4c8e-4b6e-816d-fb7afa73b965"
+title = "Zebra"
+type = "single"
+date = "2021-01-29"
+spotify = "2fpTDOJmuKgSMDrWUM7Rui"
+tracks = [
+  { n = 1, title = "Zebra", mbid = "38ef91dd-6080-4a4c-82f9-a030c94ddc2b" },
+]
+
+[[release]]
+mbid = "9ba00614-afd2-4493-b48d-6eecb6120787"
+title = "River '93"
+type = "single"
+date = "2021-02-26"
+spotify = "7o5t8vd8L8ujIMD2T62Rt1"
+tracks = [
+  { n = 1, title = "River '93", mbid = "8ec93ba3-46f3-4b37-874e-f2b375874dac" },
+]
+
+[[release]]
+mbid = "d6b378c9-5f1f-474d-8347-60b5eea97b52"
+title = "Birds"
+type = "single"
+date = "2021-04-08"
+spotify = "7AdBuHku5brv0oejfDuoNC"
+tracks = [
+  { n = 1, title = "Birds", mbid = "d1ae30da-f10d-4b1a-bce5-327cb945b5ee" },
+  { n = 2, title = "Julia", mbid = "3a5bf96a-b292-481a-aab0-5c0f05ca7014" },
+]
+
+[[release]]
+mbid = "e10f1d57-829f-4787-9ad3-b5c42ccec725"
+title = "Soft"
+type = "album"
+date = "2021-04-23"
+spotify = "736fa42NV3H1lZtT2mypes"
+tracks = [
+  { n = 1, title = "Body of Mine", mbid = "826bb331-c34b-4022-8b19-3ab2d90e178f" },
+  { n = 2, title = "Julia", mbid = "3a5bf96a-b292-481a-aab0-5c0f05ca7014" },
+  { n = 3, title = "Timothy", mbid = "31ba245a-09b6-4f45-a4c8-6e867e0f1353" },
+  { n = 4, title = "Birds", mbid = "d1ae30da-f10d-4b1a-bce5-327cb945b5ee" },
+  { n = 5, title = "John", mbid = "2cd32d1a-2856-4092-b818-f3b853c0a2e1" },
+  { n = 6, title = "Yr Flaws", mbid = "229dc288-201e-4299-baa5-fd6e2f72fac9" },
+  { n = 7, title = "Last Summer", mbid = "d32eb4f5-2979-40ac-a896-411e551ef660" },
+  { n = 8, title = "Unlikely Skies", mbid = "829d14e8-f12a-4a1e-af1c-745d6ae80a3d" },
+  { n = 9, title = "Los Angeles", mbid = "8eaf56c3-c0cd-4e05-a48f-132e4135e199" },
+  { n = 10, title = "Too Much Love", mbid = "a5797bcd-fce9-42c7-8fc4-4b423c47fbbb" },
+]
+
+[[release]]
+mbid = "14b5037a-3243-4fca-bb77-63d27536fc84"
+title = "Make It Make Sense"
+type = "ep"
+date = "2023-01-27"
+tracks = [
+  { n = 1, title = "Remind Me", mbid = "9421465b-9f73-4d4d-bbf7-c4eb2646d04e" },
+  { n = 2, title = "Muscle Memory", mbid = "d35f8d75-b1a2-4040-ba6b-cd1f4fe3ea99" },
+  { n = 3, title = "Gravity", mbid = "51dff316-46ef-4137-980a-76c3043213cb" },
+  { n = 4, title = "How To Need People", mbid = "032e0920-0dfd-4388-bcbb-61f0d2c3cfc0" },
+]
+
+[[release]]
+mbid = "9415832e-7f33-424e-8050-492bc9710414"
+title = "TRYING"
+type = "album"
+date = "2025-09-05"
+tracks = [
+  { n = 1, title = "Self Defense", mbid = "f60ab156-6110-48ab-8f22-686a6dd439ad" },
+  { n = 2, title = "Ranger", mbid = "9e7899fe-26e0-4d8c-a0de-a8a36820b2fa" },
+  { n = 3, title = "American Spirits", mbid = "1d4e07ae-3ea9-479f-bb3c-73edf71e852f" },
+  { n = 4, title = "Surrounded", mbid = "a8e9242a-27d5-4769-94b7-ebf2989f779d" },
+  { n = 5, title = "I Wanna Believe", mbid = "3aa41302-4d37-40af-8d2b-b9f0bf3340db" },
+  { n = 6, title = "That Ain't Me Babe", mbid = "df3c9977-1b65-455f-85f2-5870e636fb32" },
+  { n = 7, title = "Constant Alibi", mbid = "871c7770-ae80-4263-83bd-c2d291964d7f" },
+  { n = 8, title = "Fantasy", mbid = "6ccceec1-c7d6-492f-b457-89d974eb7589" },
+  { n = 9, title = "Sylvia", mbid = "067f0085-baa8-423c-aea4-d873fc6256af" },
+  { n = 10, title = "Up to My Neck", mbid = "5814d391-7101-4e0d-b052-06473f27f500" },
+  { n = 11, title = "No Villains", mbid = "d9e2846e-d78e-430c-92d8-9437401dfda9" },
+  { n = 12, title = "Run It Dry", mbid = "6864e823-65d2-4113-a73b-6c659dd436c2" },
+  { n = 13, title = "Muscle Memory (alt)", mbid = "178beda0-9bff-4ed4-9138-273a7efbef06" },
+  { n = 14, title = "3AM", mbid = "b8b784a6-ada5-4ba6-8334-4cd4d865d2c2" },
+]

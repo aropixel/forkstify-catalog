@@ -1,0 +1,39 @@
+format = 1
+
+[[release]]
+mbid = "70f1372f-824f-3400-806b-c987aceff8fe"
+title = "No Head"
+type = "album"
+date = "2009-02-23"
+spotify = "6vJSjdheBj9Nj9GBmL08xq"
+tracks = [
+  { n = 1, title = "Mark Twain", mbid = "d977ff3e-6e42-42a5-b2c5-e6ddbf83fa06" },
+  { n = 2, title = "Highway Hopeful", mbid = "7c50f692-acf0-4eef-8324-bcf99a5f8e03" },
+  { n = 3, title = "Rerinse", mbid = "382a672d-30bf-4556-9549-33464d218425" },
+  { n = 4, title = "The Lurker", mbid = "7fce771f-2d13-41d0-8e93-4e5283d4e9ff" },
+  { n = 5, title = "Yokohama RC", mbid = "5d5e0bb9-2165-4aa8-858c-f5c0c1e9d2e6" },
+  { n = 6, title = "The Butcher", mbid = "688a0171-eb0e-422a-8bb4-79def8836a96" },
+  { n = 7, title = "Radio Rod", mbid = "cf3f7ed3-b30d-410b-9200-c86fc858317b" },
+  { n = 8, title = "Socket", mbid = "e6c41b72-96c3-45be-8988-524fff0a86dd" },
+  { n = 9, title = "Human Rug", mbid = "7d877c54-ac7e-4ba6-8022-df6c7eb69791" },
+  { n = 10, title = "Bruise", mbid = "b317b29c-e3cc-42e1-a955-232b00d7d8f8" },
+]
+
+[[release]]
+mbid = "a68d6629-8c7e-4c2e-bcae-8408bde4b463"
+title = "As I Ride With No Horse"
+type = "album"
+date = "2011-10-03"
+tracks = [
+  { n = 1, title = "As I Ride With No Horse", mbid = "1c2d354d-2fd2-4c02-841e-d9afaadb42ff" },
+  { n = 2, title = "Shutter", mbid = "ca0ffac4-fe5d-4116-8cf9-095778ca4827" },
+  { n = 3, title = "Doll and Chain", mbid = "d6ada3f6-2be2-4304-afa8-c3157dcbf1e1" },
+  { n = 4, title = "Modern Days", mbid = "74c2e50d-1d60-4aa6-885b-9a8f8e6b688d" },
+  { n = 5, title = "Clearcut", mbid = "88d64db5-2a57-4fd2-a44a-ef1765cc0d1f" },
+  { n = 6, title = "Scarlet", mbid = "2ed22a9b-a579-4b14-81ff-9a3d20c31ba5" },
+  { n = 7, title = "Farmer's Ode to Wife", mbid = "e91429a9-c8c5-4843-b8ff-aa384c350100" },
+  { n = 8, title = "Hubble", mbid = "7e1ae418-28cb-4d37-8eca-3610acfbde0e" },
+  { n = 9, title = "Being One", mbid = "a5f43641-966e-4dec-8a39-a4a8cf66f6c1" },
+  { n = 10, title = "Pester", mbid = "08ab0644-ec89-45a9-964c-040563ff400b" },
+  { n = 11, title = "Fossil Fuel", mbid = "1a3f4eea-db35-477d-9cd3-7ff0fe5932a1" },
+]

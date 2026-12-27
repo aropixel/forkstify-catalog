@@ -1,0 +1,389 @@
+format = 1
+
+[[release]]
+mbid = "639cb2fb-13dc-4e31-9c3b-364d06f2df05"
+title = "Pochon bleu"
+type = "album"
+date = "2017-05-19"
+tracks = [
+  { n = 1, title = "À part ça", mbid = "b3140f02-d39e-4217-b54a-56ed81fd0d35" },
+  { n = 2, title = "Vroum vroum", mbid = "0ea37e85-c283-4969-8efc-ae86d339dac5" },
+  { n = 3, title = "Je repense à tout", mbid = "b8c9b077-3633-4ab7-9e4d-7572d0e53edb" },
+  { n = 4, title = "Zeillo", mbid = "aa411174-b8bc-4099-abae-22c24890c489" },
+  { n = 5, title = "Histoire de", mbid = "47ec8386-3d3f-400b-a658-a3ecc21ed731" },
+  { n = 6, title = "Folle", mbid = "42bac31c-ef16-4516-a5df-76ae0330d73f" },
+  { n = 7, title = "Pas bella", mbid = "a7bd1364-be2e-4585-9733-382e4910e595" },
+  { n = 8, title = "Elvira", mbid = "4e235fc4-b9b1-454e-8d1f-742b1d892481" },
+  { n = 9, title = "LV", mbid = "b21ec0f0-e587-4386-af64-036ab4d432e5" },
+  { n = 10, title = "Hasta Luego", mbid = "0c2652ec-df49-4418-bb85-91aa13a813a0" },
+  { n = 11, title = "Ciao", mbid = "a2b159b2-07cc-4e9c-86e2-66a48317e9b2" },
+  { n = 12, title = "Ces temps-ci", mbid = "431cd1a7-78af-4b18-ad2e-f1a27d404ed4" },
+  { n = 13, title = "Capuchés", mbid = "e9d2e13f-8fa3-4f06-a0ac-3d94a28da068" },
+  { n = 14, title = "Tu m'aimes pas", mbid = "a4caf79b-bee4-4817-85b2-dce9d74e8046" },
+  { n = 15, title = "Pochon bleu", mbid = "16ac083c-a1da-475c-aff1-7b5b56a5c994" },
+  { n = 16, title = "4 anneaux", mbid = "4a498040-f65f-4798-a0b5-0b36003e284c" },
+  { n = 17, title = "T-shirt croco", mbid = "c6121ef8-b73e-448b-8179-ce1572d906fa" },
+  { n = 18, title = "Il est où mon pote", mbid = "612212d3-9f7f-4802-aa7b-0d9e709a0830" },
+  { n = 19, title = "Le zin / La zine", mbid = "3da8513f-fc47-4f17-9245-1e57542a92aa" },
+  { n = 20, title = "Elle t'a piqué", mbid = "3187cbce-e2cc-44f5-ad6c-8f7e656b71b3" },
+]
+
+[[release]]
+mbid = "d89ec24c-601a-490e-bc98-c257acb6780b"
+title = "Angelina"
+type = "single"
+date = "2017-06-23"
+tracks = [
+  { n = 1, title = "Angelina", mbid = "5e699537-0eb8-40e1-bba1-d139dbaa48f9" },
+]
+
+[[release]]
+mbid = "8f7f1eff-dd4e-47b9-b6c6-2c24e153f7cf"
+title = "À l’instinct"
+type = "album"
+date = "2018-03-09"
+tracks = [
+  { n = 1, title = "La Cuenta", mbid = "ccbef5e4-c4b4-4df9-809c-28cb2a58b5e5" },
+  { n = 2, title = "Mektoub", mbid = "409add35-1c4a-4666-b388-17da02166f4d" },
+  { n = 3, title = "Coché", mbid = "970efe9d-8db3-4f06-8978-01996656550f" },
+  { n = 4, title = "Non non", mbid = "2de484f6-ca82-4cd3-a673-70b9fc7600cc" },
+  { n = 5, title = "Parle pas de nous", mbid = "e7a2b6f7-43dd-4771-9a65-91be92db8e60" },
+  { n = 6, title = "Marseille City", mbid = "16a9d148-079f-489e-88d8-b5e34f080a3f" },
+  { n = 7, title = "Recherché", mbid = "66b58e5d-d3fa-4a01-b2ae-391b58b2b521" },
+  { n = 8, title = "9 milli", mbid = "9d87d735-04e8-4bcd-9757-4766ff49d1f9" },
+  { n = 9, title = "Dans le block", mbid = "665bfc47-2f61-4857-a076-e5ce22424149" },
+  { n = 10, title = "Poto", mbid = "1761a706-10eb-44b9-8203-c55e4f0f8cc5" },
+  { n = 11, title = "Le fixe", mbid = "1f63a4f5-0a8a-430e-b1e9-7b0576e44368" },
+  { n = 12, title = "Favela", mbid = "6d4f0ee9-158f-47d8-a094-81fa061842c2" },
+  { n = 13, title = "Drive", mbid = "46c72d9d-ff83-4f6c-b229-32e65af0fa0c" },
+  { n = 14, title = "Drogua", mbid = "4ed4f67e-1868-4069-b7d5-952b17f3c59d" },
+  { n = 15, title = "Abandonne", mbid = "f9b61987-611c-49e1-b8c0-a8ce3773fe2f" },
+  { n = 16, title = "Ma Bella", mbid = "bd1caedc-f098-4f96-86c4-d2c2b455d12f" },
+  { n = 17, title = "Je suis", mbid = "2a93949b-a9c5-4240-9894-418eb74e45a8" },
+  { n = 18, title = "Mauvais garçon", mbid = "64e23eaf-b037-4bac-9b0c-000b84a6fc3a" },
+  { n = 19, title = "Piste blanche", mbid = "f3e229fe-8027-4ac7-ba77-c77c9a04506d" },
+  { n = 20, title = "Oulala", mbid = "d3fcfa0c-cc21-4c6d-8c7c-35a14d801057" },
+  { n = 21, title = "Des fois", mbid = "6e25fb17-01b7-4433-90fa-3c7e9790d0f6" },
+]
+
+[[release]]
+mbid = "c0becc95-d235-489a-a080-07e05f177d99"
+title = "On est fait pour ça"
+type = "album"
+date = "2019-06-28"
+tracks = [
+  { disc = 1, n = 1, title = "On est fait pour ça", mbid = "890e2ba3-0190-4c63-ad0f-96eedf86856b" },
+  { disc = 1, n = 2, title = "Evidemment", mbid = "19a70cb7-eddf-481b-837a-93b1d1f7c2c6" },
+  { disc = 1, n = 3, title = "C'est la guerre", mbid = "6da9f9c8-9ac2-4062-a8be-e3cd87b8918a" },
+  { disc = 1, n = 4, title = "Tokyo", mbid = "79a64ba2-f799-4493-9581-721adb43c13c" },
+  { disc = 1, n = 5, title = "Destination", mbid = "171f7e28-5b6d-41bb-93fc-1b31dc1df700" },
+  { disc = 1, n = 6, title = "Vovo", mbid = "c4e030d7-b9e4-4f50-949a-b6ff170ce1f4" },
+  { disc = 1, n = 7, title = "Malade", mbid = "1330b321-2547-4c27-9575-071bc2e3a23d" },
+  { disc = 1, n = 8, title = "Sur le banc", mbid = "271e8235-621f-42a1-b0b5-e84e86463b5f" },
+  { disc = 1, n = 9, title = "Jnouné", mbid = "e70f9da2-48bd-4e1e-9b9d-b0d115a6e2d5" },
+  { disc = 1, n = 10, title = "Rappelle-toi", mbid = "15188cce-f6bc-41a4-a09b-99be1b63e93d" },
+  { disc = 1, n = 11, title = "Selecta", mbid = "f34efdf4-3ce3-49e3-aedc-2703dca52551" },
+  { disc = 1, n = 12, title = "Fortuné", mbid = "0713d8fd-78fa-40bd-9bbb-c62cca870573" },
+  { disc = 1, n = 13, title = "Cap Canaveral", mbid = "d9b0c196-e594-4d56-abc2-528ba8d79261" },
+  { disc = 1, n = 14, title = "On passe le temps", mbid = "3ac32217-5604-409a-b866-651fe79612f3" },
+  { disc = 1, n = 15, title = "Pétou", mbid = "7a136848-7ec5-4034-907f-f58efa304cb8" },
+  { disc = 1, n = 16, title = "Tu m'connais d'où", mbid = "910e8123-bc7d-47f1-8bc5-52b823309aec" },
+  { disc = 1, n = 17, title = "L'été", mbid = "6de4a6c9-7fc6-463f-8fb7-b3fbf66fcc38" },
+  { disc = 1, n = 18, title = "Carnalita", mbid = "69006706-3a31-4fd5-a1bd-c1a90dc79cf5" },
+  { disc = 1, n = 19, title = "La chica", mbid = "e16ce5b8-2290-4bd8-9189-1ae8d7d025cc" },
+  { disc = 1, n = 20, title = "Hashtag", mbid = "bbb0c677-90e4-42c3-95fd-861d730d4c3d" },
+  { disc = 2, n = 1, title = "Vito", mbid = "791a3f6d-9d5e-4be1-96bc-11fe97b5398f" },
+  { disc = 2, n = 2, title = "Medellin", mbid = "96dfef66-d659-47ae-b733-19bf70768d9e" },
+  { disc = 2, n = 3, title = "Ex", mbid = "26f61633-a5d3-43e8-a972-37625835cfe3" },
+  { disc = 2, n = 4, title = "En détente", mbid = "1c160f12-29c0-4af2-af5a-dc8745c2d43e" },
+  { disc = 2, n = 5, title = "Callage", mbid = "ec1fd575-ffe6-4f77-b830-a54c25f24478" },
+  { disc = 2, n = 6, title = "Ninetta", mbid = "98e8f172-84bd-4aa2-9d58-61b38b59a1f4" },
+  { disc = 2, n = 7, title = "Contrôle", mbid = "de321fb8-6d02-4e19-afc8-24320b0e1ebf" },
+  { disc = 2, n = 8, title = "Ça fait du bien", mbid = "cd695ff9-55a6-46fc-bce2-ee06a5b01034" },
+  { disc = 2, n = 9, title = "La vida", mbid = "4b48aa9c-aab9-4ce3-b07f-b4a7e6464286" },
+  { disc = 2, n = 10, title = "Balade", mbid = "4e19ef9f-9df7-4e99-a19d-96d1e166f963" },
+  { disc = 2, n = 11, title = "Quatro", mbid = "c5f140ea-9286-41c8-89d0-38670132dca9" },
+  { disc = 2, n = 12, title = "Ah oué", mbid = "9348ccec-2312-43e3-bd8a-a8ccbdda8b6c" },
+  { disc = 2, n = 13, title = "Le pactole ou le maton", mbid = "d1f40350-4b55-4d11-911f-e9a1fe466c7e" },
+  { disc = 2, n = 14, title = "Polo kenzo", mbid = "272bf512-9907-4e71-95a4-310516a77d10" },
+  { disc = 2, n = 15, title = "Mi amor", mbid = "76e04d69-b7df-41ea-a1c9-6f9d77db81a5" },
+  { disc = 2, n = 16, title = "Du Sud au Nord", mbid = "8cdcb543-809c-4daf-8464-231da1e5467b" },
+  { disc = 2, n = 17, title = "Tu me manques", mbid = "fb8dcc0a-f43e-44fe-bb9c-d118c3dcc741" },
+  { disc = 2, n = 18, title = "Où ça ?", mbid = "196c954c-1c04-477e-9d73-1f295027e310" },
+  { disc = 2, n = 19, title = "À la tienne", mbid = "aab75f0e-9c3d-40b7-9115-1aa926ce1b2a" },
+  { disc = 2, n = 20, title = "Charbon", mbid = "a3538a33-9ce6-4cb0-85ab-ec58b2895486" },
+]
+
+[[release]]
+mbid = "248e626e-1eaa-46ac-8657-19e41e291616"
+title = "Ti amo"
+type = "single"
+date = "2019-09-27"
+tracks = [
+  { n = 1, title = "Ti amo", mbid = "f9718e97-d770-46b5-a0fe-1a41ce1898ec" },
+]
+
+[[release]]
+mbid = "30640177-14de-46f2-9bb4-cd60748735b5"
+title = "Carré vip"
+type = "album"
+date = "2020-02-28"
+tracks = [
+  { n = 1, title = "Dans la villa", mbid = "1bd5b8f0-b296-452c-b2bf-5c97d96c3a04" },
+  { n = 2, title = "Sans toi", mbid = "f09833ed-2c31-4b47-91c7-2a78d6c1a192" },
+  { n = 3, title = "En fumette", mbid = "e42944f4-55be-4b8c-8289-12c4b59fabb2" },
+  { n = 4, title = "Pour eux", mbid = "a5331a22-65d1-440a-b09c-12bf08a0a3e5" },
+  { n = 5, title = "C'est ça les z'hommes", mbid = "e0274135-191d-407c-b542-d6807f1bacda" },
+  { n = 6, title = "Monica", mbid = "7469b3e7-4a82-4bf7-b723-fa423f1d14bd" },
+  { n = 7, title = "Poropop", mbid = "db402b27-9ccc-4c7b-8609-1e458586d48e" },
+  { n = 8, title = "En boucle", mbid = "d2185e9e-a53f-4075-8fd7-201a5185df31" },
+  { n = 9, title = "Carré VIP", mbid = "103f719f-c196-496a-875e-d2240997aecb" },
+  { n = 10, title = "6.3", mbid = "79b1df04-da0c-438a-88a7-246aeebfcfaa" },
+  { n = 11, title = "Polia", mbid = "ddac339d-a6d0-4fa2-8f72-1c7795c6f782" },
+  { n = 12, title = "Carbone", mbid = "8ebeeda6-6a12-40fc-9ecb-419f033d989e" },
+  { n = 13, title = "Varadero", mbid = "469d0db7-e68e-47a0-adc9-9591288800fb" },
+  { n = 14, title = "Pourcent", mbid = "2693c161-7682-41d4-8f34-5bb3aba012e3" },
+  { n = 15, title = "Cœur sur la main", mbid = "2e1444a1-b477-4423-970b-5098f9a90707" },
+  { n = 16, title = "À la mama", mbid = "099bf1ce-3caa-495e-a8d6-baced3821e5d" },
+  { n = 17, title = "Matrixé", mbid = "1c445200-c463-4cc0-ab01-89d225a31327" },
+  { n = 18, title = "Coffre-fort", mbid = "610e0c81-8609-4a85-a1e6-00c2dc7f3fc2" },
+  { n = 19, title = "Vaisseau", mbid = "5411342d-2a9d-42f3-ba24-a8ae4646146c" },
+  { n = 20, title = "T'as grandi", mbid = "e7322594-6328-44a6-b6de-fa4a30314970" },
+  { n = 21, title = "Rs3", mbid = "c742cb0d-1d83-473b-8cf4-8d48787db59d" },
+]
+
+[[release]]
+mbid = "df3955b6-b357-4c9e-a25b-1692d807ffe0"
+title = "J'me casse"
+type = "single"
+date = "2020-07-03"
+tracks = [
+  { n = 1, title = "J'me casse", mbid = "017e0939-6f30-4f9f-a966-6066f66415cc" },
+]
+
+[[release]]
+mbid = "6dc74214-1931-41e0-bd6f-20875fe74b0f"
+title = "Bande organisée"
+type = "single"
+date = "2020-08-15"
+tracks = [
+  { n = 1, title = "Bande organisée", mbid = "12e78636-31c7-4f63-98f4-b8b0e645298c" },
+]
+
+[[release]]
+mbid = "03817d5f-0ae2-4c29-a629-4dad8e1e5a67"
+title = "La kiffance"
+type = "single"
+date = "2021-02-26"
+tracks = [
+  { n = 1, title = "La kiffance", mbid = "4b48d477-aee3-4f55-8056-d214aa693f71" },
+]
+
+[[release]]
+mbid = "39f54b7b-31b3-4536-91ab-dcdcab205eca"
+title = "Les mains faites pour l'or"
+type = "album"
+date = "2021-04-02"
+tracks = [
+  { n = 1, title = "Tu connais les bails", mbid = "a3f77f83-ac45-4047-833c-61560d9b7347" },
+  { n = 2, title = "J'fais la passe", mbid = "03019835-bc3d-4a14-b4fd-cdc4f2e08f3c" },
+  { n = 3, title = "La kiffance", mbid = "4b48d477-aee3-4f55-8056-d214aa693f71" },
+  { n = 4, title = "Sans limites", mbid = "570c7811-5b48-43a2-9c3e-a54a01a83338" },
+  { n = 5, title = "Bandit crush", mbid = "1bb63a22-f693-4b74-b647-09fb6b1b55eb" },
+  { n = 6, title = "5G", mbid = "fc50452b-a360-40c5-a897-c3e5cc6ac4ad" },
+  { n = 7, title = "Montagne d'euros", mbid = "bb2e8d7a-fdc3-43cc-87ba-f5906de96f80" },
+  { n = 8, title = "Elle", mbid = "8c6c7652-209d-42e1-9cf2-2952fbc48897" },
+  { n = 9, title = "Comme un homme", mbid = "36a22d09-ea69-4eda-9f69-0ed91aa76d85" },
+  { n = 10, title = "Mek du binks", mbid = "b93154bf-65aa-4184-87b7-d1e53c67bca6" },
+  { n = 11, title = "Vodka cerise", mbid = "d21699c4-fe3e-4db8-961b-e31bca21c43e" },
+  { n = 12, title = "Paroles paroles", mbid = "04ee5466-3077-426d-a968-c624716a912f" },
+  { n = 13, title = "Viano", mbid = "20330c4f-645d-4296-9635-e9173603097d" },
+  { n = 14, title = "La danse des bandits", mbid = "79946589-f6e6-41e2-992e-6df87ff617d6" },
+  { n = 15, title = "Wesh wesh", mbid = "260f6c66-92f4-40f1-b494-38f05d040018" },
+  { n = 16, title = "GTR", mbid = "4be40282-48fc-4cbb-af2b-c3ed9aa964e2" },
+  { n = 17, title = "Nairobi", mbid = "f7e74c02-9693-4d2b-8470-3ab69c283803" },
+  { n = 18, title = "Facetime", mbid = "bcdaf823-ca70-4f14-9114-1e08ad735c07" },
+  { n = 19, title = "Mani", mbid = "c66a40af-078b-45a3-a50a-bc90a3e1d61f" },
+  { n = 20, title = "Formentera", mbid = "4c450d3d-0cc3-4b10-9c59-44a5dec84353" },
+  { n = 21, title = "Tagada", mbid = "2a8c9507-2abb-498c-9dc5-36019ba5402b" },
+  { n = 22, title = "Palette", mbid = "24e50722-35ec-4491-900b-3d3dc9132a40" },
+  { n = 23, title = "C'est carré", mbid = "a66e425f-530d-4f89-adae-92b2fab1d873" },
+  { n = 24, title = "Monaco", mbid = "5f81372b-bed5-4da3-b4ef-62e9f23e8b77" },
+  { n = 25, title = "Les mains faites pour l'or", mbid = "f1153754-e989-45ee-8188-a53aeb7249d9" },
+  { n = 26, title = "Guerre de bouteilles", mbid = "3432e2df-fea6-4a3d-b1bd-22a4440e39ac" },
+  { n = 27, title = "Perquè", mbid = "84a9cf2b-3214-4ccf-8238-a20baf913981" },
+]
+
+[[release]]
+mbid = "77f9ac8e-fc73-4711-a25c-f8a9ec916e92"
+title = "Les Galactiques"
+type = "single"
+date = "2021-04-11"
+tracks = [
+  { n = 1, title = "Les Galactiques", mbid = "4453496e-5c69-44ab-b86b-cd7ba3e9f5f8" },
+]
+
+[[release]]
+mbid = "865452dd-f35b-45ba-925b-2824db2a0d96"
+title = "Best Life"
+type = "single"
+date = "2021-09-29"
+spotify = "1IpPktwZNSSm7Bmd8j3Lbx"
+tracks = [
+  { n = 1, title = "Best Life", mbid = "40629c79-45e9-4e3f-a369-478f9ff79b87" },
+]
+
+[[release]]
+mbid = "29875cc5-9ee6-40cb-a202-288c2e38ac10"
+title = "Best Life"
+type = "album"
+date = "2021-10-08"
+tracks = [
+  { n = 1, title = "C'est rien c'est la rue", mbid = "4948aa3e-fe57-4bab-92da-0381cb1724c5" },
+  { n = 2, title = "Chiron", mbid = "51c4b963-cfe6-44ba-8204-3872bb37a639" },
+  { n = 3, title = "Avengers", mbid = "de4426d6-c521-4c6c-a9cb-8967dd6c8fe8" },
+  { n = 4, title = "Best Life", mbid = "40629c79-45e9-4e3f-a369-478f9ff79b87" },
+  { n = 5, title = "Chicha kaloud", mbid = "02b1d696-3d84-4a94-8cce-35fb9db53676" },
+  { n = 6, title = "Nous aussi", mbid = "b4408b8f-a37c-4d39-ac15-cd5e668fee79" },
+  { n = 7, title = "Ma wife", mbid = "b2c8ad53-36ac-4991-8129-94c648617d67" },
+  { n = 8, title = "J'dis ça j'dis rien", mbid = "fb332b96-50c5-49cb-ac55-2cb1a019377e" },
+  { n = 9, title = "Jet privé", mbid = "7a9fc4bd-b200-4827-aa7f-0824d633125e" },
+  { n = 10, title = "Ambiance vandale", mbid = "f010ab7f-8983-4374-b8dc-251e9d56a127" },
+  { n = 11, title = "Okay okay", mbid = "7025de66-05d4-45db-8cce-8ba827802b8c" },
+  { n = 12, title = "Artiste", mbid = "03cc9d63-22f2-4fe2-adec-3866ecacaab7" },
+  { n = 13, title = "Vie de reusta", mbid = "a7ae5ca6-feeb-4c37-b2e5-f395d1671884" },
+  { n = 14, title = "A / R", mbid = "4a945a02-90b0-43c4-919b-6fa6c75cf2bf" },
+  { n = 15, title = "Certification", mbid = "cb5d28f4-cc25-4d8a-a85a-5ab52f94a863" },
+  { n = 16, title = "Bestah", mbid = "da1185eb-d00e-4202-9042-e3b9cae492aa" },
+  { n = 17, title = "Top artiste", mbid = "16387028-acb9-4809-a1ca-243360262ae6" },
+  { n = 18, title = "Pépita", mbid = "deafa51b-f29b-4c90-9cec-d17938022d6d" },
+  { n = 19, title = "Ma life", mbid = "9c207196-d84b-40b2-8f4b-31dcb4d1c8bb" },
+  { n = 20, title = "Je suis cramé", mbid = "3a9e8670-413c-4518-b4d1-1b0995c838d2" },
+]
+
+[[release]]
+mbid = "9e690244-4ec0-456e-8773-44b38ceeb842"
+title = "G700"
+type = "single"
+date = "2022-06-16"
+spotify = "0KoPJNFOqRADuBttgnuHd7"
+tracks = [
+  { n = 1, title = "G700", mbid = "9aea8929-9feb-4da6-ad01-8307af8d00d0" },
+]
+
+[[release]]
+mbid = "d95ccdfd-7ccc-48e2-a294-684db748ae9f"
+title = "La TN (Team Naps)"
+type = "album"
+date = "2022-06-17"
+spotify = "7rPzo2ZCfXv8s3P5TSNY8q"
+tracks = [
+  { n = 1, title = "La Maxance", mbid = "0261e9e3-05db-4844-954c-7b362cd811c5" },
+  { n = 2, title = "Vamos", mbid = "d126fc71-32ef-450b-ada0-6a2bfa3e2782" },
+  { n = 3, title = "Sensas", mbid = "7a79f7cf-b725-4b5c-bdd3-7616e9976ca2" },
+  { n = 4, title = "Ma best", mbid = "a52b7a48-e1d0-42ab-97f4-dca5a9167e55" },
+  { n = 5, title = "Faut s'tailler", mbid = "7420787b-aa7a-4c1f-b130-4424d555918e" },
+  { n = 6, title = "Bogota", mbid = "29bc8aa0-fd03-45e9-96ae-49c1cd15422f" },
+  { n = 7, title = "Diadia", mbid = "1ea1eaa3-db73-4e9b-bf54-deb0a836bc33" },
+  { n = 8, title = "Qnqs", mbid = "30cff35e-7755-46d8-9c94-791623417025" },
+  { n = 9, title = "4 anneaux gris", mbid = "06b18a78-3351-4a5c-93da-be9cd66fbb1f" },
+  { n = 10, title = "Target", mbid = "08316ac6-5e1e-4e8d-ba86-3523d9829f59" },
+  { n = 11, title = "Rooftop", mbid = "acef2a24-ab01-4173-bcb4-2f9511f8fc90" },
+  { n = 12, title = "Dreamlife", mbid = "1e47be96-22c7-41e5-9fe2-e2a4b10fa010" },
+  { n = 13, title = "La Pyra", mbid = "a51d9861-d179-49cf-91b8-c5e986c7554f" },
+  { n = 14, title = "Devant la mer", mbid = "ceb9bcb1-5152-450b-b97f-d89eaffaa673" },
+  { n = 15, title = "Critikal", mbid = "d11acc66-faf9-4d19-a971-6b596437f7fc" },
+  { n = 16, title = "Bouillant", mbid = "24598afb-c754-4017-8109-0f72b52546ea" },
+  { n = 17, title = "La mala", mbid = "a4f1d06a-b0d4-4838-bd88-5d00e31098a6" },
+  { n = 18, title = "VVS", mbid = "1252ba88-346d-4b7e-a882-3baa83a015e6" },
+  { n = 19, title = "G700", mbid = "9aea8929-9feb-4da6-ad01-8307af8d00d0" },
+]
+
+[[release]]
+mbid = "bb573204-e141-4826-af77-0e64b7b6d655"
+title = "En temps réel"
+type = "album"
+date = "2023-04-28"
+spotify = "3Axd0NV5EcNnWzkvHqijzQ"
+tracks = [
+  { n = 1, title = "En temps réel", mbid = "0abdbedb-1764-46aa-9e0b-d0292cb0e4dd" },
+  { n = 2, title = "C’est carré le S", mbid = "e65a4072-f515-4893-a03b-09086a8c7995" },
+  { n = 3, title = "Ma belleuh", mbid = "23d468a2-4471-4e57-84ad-2304438f9839" },
+  { n = 4, title = "Purple", mbid = "4015bd04-7b4f-4e07-be38-5b007f57fecb" },
+  { n = 5, title = "Le fruit de mon époque", mbid = "ae846716-461e-4d7e-8a80-a9aa96039b7c" },
+  { n = 6, title = "Benef max", mbid = "62696294-d789-498e-b22e-2fb2ea862ef5" },
+  { n = 7, title = "C’est toute ma life", mbid = "80615346-2756-470c-8f66-dafe104e97b2" },
+  { n = 8, title = "La danse du roro", mbid = "a28a9e59-986b-4dc6-a67a-242d9af37d5c" },
+  { n = 9, title = "Le sang de la veine", mbid = "0a0674bc-1f61-4105-9a04-faf8f4adb23b" },
+  { n = 10, title = "Casa de Papel", mbid = "1e0864f1-b49b-4b8d-a9e3-48977a8a4e57" },
+  { n = 11, title = "Fast Life", mbid = "1b73d48f-6bf9-41c2-a1c4-0f34043f78a0" },
+  { n = 12, title = "Vie sur nous", mbid = "bbee67fc-9915-435d-99d5-94119acb2a33" },
+  { n = 13, title = "Dua Lipa", mbid = "11097fc3-f5a1-4f77-8689-2ef0848bcf51" },
+  { n = 14, title = "J’kiff ma Life", mbid = "18420ad5-4b58-41d3-a335-b383c246c584" },
+  { n = 15, title = "M’en aller", mbid = "a66cd7bc-abbd-48a8-82e0-c0d99bf51480" },
+  { n = 16, title = "Mamacita", mbid = "18a47386-1fc8-446e-b6a2-45df78948017" },
+  { n = 17, title = "Ça soutient fort", mbid = "f4f763a8-8cc0-4e0f-b63d-9e3db64cd89d" },
+  { n = 18, title = "Coachella", mbid = "c45b80c3-2527-440d-9be3-f430964cc960" },
+  { n = 19, title = "Kassocita", mbid = "ded4aa7e-1c5c-4bca-b9b8-c9015db4dc7e" },
+  { n = 20, title = "Sativa", mbid = "cc47a625-140a-484a-bebb-6de774523683" },
+  { n = 21, title = "Brouncha", mbid = "93bab516-8814-42bb-8fec-048c453f8dd2" },
+  { n = 22, title = "Frero", mbid = "a83355a3-53d8-436f-98f3-a4dd03f481c9" },
+]
+
+[[release]]
+mbid = "b98ab05b-0884-4de1-98ac-026651f6124c"
+title = "MEC DE CITÉ SIMPLE"
+type = "album"
+date = "2024-06-21"
+spotify = "1VF9TOozMuDyuFU5maRA6M"
+tracks = [
+  { n = 1, title = "ÇA ARRIVE FORT", mbid = "ade4418b-2370-4325-94ba-12d972abc2ff" },
+  { n = 2, title = "CŒUR DE ICE", mbid = "14dcf78f-b0f4-4ab0-9522-cedde6004679" },
+  { n = 3, title = "RSQ3", mbid = "1893c30d-753b-42f6-8d08-f36b2003ee9d" },
+  { n = 4, title = "TU SAIS C'EST QUOI", mbid = "75580192-96c0-4cb4-9941-43abb168b6b8" },
+  { n = 5, title = "À QUOI TU JOUES", mbid = "ab0262ce-8b2b-4ccb-8337-3046bd05835e" },
+  { n = 6, title = "ON PLIE LE JEU", mbid = "6c885d14-6c75-4337-837d-a66b3ef217a3" },
+  { n = 7, title = "FULL ACCESS", mbid = "4af69e36-f8f9-4b52-a54d-13b8892326d0" },
+  { n = 8, title = "DANS LE PORSCHE", mbid = "428336f9-541a-4654-91a4-ad148cc5c2a3" },
+  { n = 9, title = "CDG", mbid = "e5c92d62-396e-43fa-a153-9a4b39743eec" },
+  { n = 10, title = "ON EST PRÊT", mbid = "d059c3e3-6eec-4f3a-a8d2-21dd0b83f731" },
+  { n = 11, title = "T'AS FAIT LE CON", mbid = "8b410f71-bd61-4be8-aa17-2e95ef77d11a" },
+  { n = 12, title = "10M", mbid = "a45ddfec-9f7d-487f-836f-68a84f624df7" },
+  { n = 13, title = "MEC DE CITÉ SIMPLE", mbid = "95e52a19-40e4-4b42-9eb1-205ac9f903d4" },
+  { n = 14, title = "EN RAPIDE", mbid = "7b4b2d29-048c-41dd-b575-4bc4ae0ab7d7" },
+  { n = 15, title = "LE PLUS STYLÉ", mbid = "5c9d3889-0536-489b-a9eb-217e88568fa9" },
+  { n = 16, title = "TOUJOURS BIEN FAIT", mbid = "f09b2dd6-29a8-4a10-811d-849ae5ab20d3" },
+  { n = 17, title = "MISSION", mbid = "8649d435-cfe7-4466-b2a5-e4daec506bf3" },
+  { n = 18, title = "CHACUN SON TOUR", mbid = "047a8eaf-a3a1-4045-a950-490811a07b01" },
+  { n = 19, title = "J'AI L'HABITUDE", mbid = "14c7608b-a670-45c1-9b7f-b5582615105c" },
+  { n = 20, title = "SUITE PRÉSIDENTIELLE", mbid = "de4ce78a-7d65-493a-ac8a-057ab5eec7e4" },
+]
+
+[[release]]
+mbid = "0ff7aa5d-0603-4963-a44c-efb6002c4a7a"
+title = "TOUT EST OR"
+type = "album"
+date = "2025-07-25"
+spotify = "7v8KYj2T5fayMEITikvM60"
+tracks = [
+  { n = 1, title = "Tout est Or", mbid = "9571f41d-1733-4876-b507-345501e0efce" },
+  { n = 2, title = "Te amo", mbid = "7d153dff-514b-4364-b3a5-1d9868d6d853" },
+  { n = 3, title = "Gazage", mbid = "18ab2c49-53ee-4bb2-86b4-5958ffb9d907" },
+  { n = 4, title = "C'est dark", mbid = "50e0d4ba-6ac8-4d93-81c3-7ef4eab5265d" },
+  { n = 5, title = "Ma lifeuh", mbid = "ee1452bc-35a4-4937-81ee-187da212a21f" },
+  { n = 6, title = "Dans la légende", mbid = "aedd8e84-1902-45b6-a5a1-62876b73efbe" },
+  { n = 7, title = "Parle pas trop", mbid = "9f34926b-9981-45b2-b779-9f862699d3c1" },
+  { n = 8, title = "C'est réel", mbid = "fff71778-cefc-40ee-a8da-71bb39668787" },
+  { n = 9, title = "Mon cata", mbid = "8ddb698c-a1e0-40df-94ca-1da3fb57cdfb" },
+  { n = 10, title = "Nwar", mbid = "e535267f-7162-4def-b3cd-5ab8a9aa88e8" },
+  { n = 11, title = "C'est Harr", mbid = "b984705a-1d9b-40a4-9685-549626b6caaf" },
+  { n = 12, title = "Niveau fini", mbid = "ab56de47-2405-4183-873a-76ccc77f5ebb" },
+  { n = 13, title = "Ma misseuh", mbid = "327838a5-11e5-4bc0-ba36-9d795bc3d08a" },
+  { n = 14, title = "Hype", mbid = "a31e410d-c63e-4a20-985f-a33ffd93fcfd" },
+  { n = 15, title = "Comme une balle", mbid = "9495499c-c8bc-4aac-8a1e-89ff215668ea" },
+  { n = 16, title = "Cardio", mbid = "59e2df80-1ad7-41d8-a3a3-878cef6d8d7b" },
+  { n = 17, title = "Boosté", mbid = "c8eb8835-477a-4f17-b1f3-1c6fc0e25784" },
+  { n = 18, title = "Dans l'hélico", mbid = "d14ef23d-2332-4a69-89e1-5c2ca11ebcc5" },
+  { n = 19, title = "Danser", mbid = "b770110a-2f5c-479b-b379-3ecc24f1b4b5" },
+  { n = 20, title = "32 mesures", mbid = "60dce6bf-0574-4067-9577-3373a0b158e7" },
+]

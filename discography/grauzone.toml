@@ -1,0 +1,53 @@
+format = 1
+
+[[release]]
+mbid = "fa165d77-ab48-3e49-87ed-bcd24d28d8db"
+title = "Eisbær"
+type = "single"
+date = "1981"
+tracks = [
+  { n = 1, title = "Eisbär", mbid = "3a6446f7-bd57-45fc-865c-726478d4af60" },
+  { n = 2, title = "Ich lieb sie", mbid = "43345a60-6a0e-4f10-b57a-f6c49887cafc" },
+  { n = 3, title = "Film 2", mbid = "7ddda31b-99c0-4e5e-8ffc-b9ca17d71307" },
+]
+
+[[release]]
+mbid = "dc2e19fb-e781-3261-91c0-7adf4a139478"
+title = "Grauzone"
+type = "album"
+date = "1981"
+tracks = [
+  { n = 1, title = "Film 2", mbid = "a5f36114-c2e0-4a20-98d8-f2dde9c8a04e" },
+  { n = 2, title = "Schlachtet!", mbid = "401da934-7a0b-4a1e-a845-cd45df0134ed" },
+  { n = 3, title = "Hinter den Bergen", mbid = "422edc80-f012-4a37-988d-c9cf7022a11a" },
+  { n = 4, title = "Maikäfer flieg", mbid = "a81b6b5e-d6c9-4b86-beb9-0331f49f72c5" },
+  { n = 5, title = "Marmelade und Himbeereis", mbid = "e5c39a10-e207-4e01-b93f-031fdc08d554" },
+  { n = 6, title = "Wütendes Glas", mbid = "48d1d152-c900-47eb-9c09-4715b9b3e992" },
+  { n = 7, title = "Kälte kriecht", mbid = "daf567af-794b-480a-80a7-fcab9e873e8d" },
+  { n = 8, title = "Kunstgewerbe", mbid = "1e8d1646-fe4c-4cae-bb1c-dc6485c35150" },
+  { n = 9, title = "Der Weg zu zweit", mbid = "7abb3a0c-9d78-4688-be02-2f230e35647f" },
+  { n = 10, title = "In der Nacht", mbid = "6a9e7fc3-d17b-4df2-ab1c-9fb6b5c2c323" },
+]
+
+[[release]]
+mbid = "91636d3a-8a4c-4500-b53a-f97144395940"
+title = "Moskau"
+type = "single"
+date = "1981"
+tracks = [
+  { n = 1, title = "Moskau", mbid = "b3997a29-f06b-40d8-889d-abf30360bb20" },
+  { n = 2, title = "Ein Tanz mit dem Tod", mbid = "5b56f09b-732c-40ff-8bdd-4a90955b360e" },
+  { n = 3, title = "Ich lieb sie", mbid = "f1dbba08-ecc2-4348-8ead-55302687eb1e" },
+]
+
+[[release]]
+mbid = "364652fd-80a3-4d9e-b93a-c6cfb95322be"
+title = "Raum"
+type = "single"
+date = "2019-12-06"
+tracks = [
+  { n = 1, title = "Raum", mbid = "28221a5c-8f9a-41d5-aa20-836733375034" },
+  { n = 2, title = "Raum (Naum Gabo rework)", mbid = "b8dbe05c-7e0e-4fbf-9d8f-5328f0ec7a27" },
+  { n = 3, title = "Raum (Ata's extended edit)", mbid = "ff956175-4f79-437c-82c9-bb16410854b4" },
+  { n = 4, title = "Raum (Naum Gaubo rework - radio edit)", mbid = "391872d9-ee8d-4702-bb28-3a242680cfb7" },
+]

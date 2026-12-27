@@ -1,0 +1,334 @@
+format = 1
+
+[[release]]
+mbid = "ee339cc3-e4f8-36d9-a991-cb30ed8473d8"
+title = "Berlin-Style"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "Der Zug um 7.40 Uhr", mbid = "8d5fb0ac-c5a8-430e-a537-e84e5d8902f5" },
+  { n = 2, title = "Bourrée dite d’Aurore Sand", mbid = "5250c0b5-a276-4c3a-a41a-8ff472bb72cf" },
+  { n = 3, title = "Galerón", mbid = "f6ce9f64-5103-4da3-a81c-eb6f2aa3f36c" },
+  { n = 4, title = "Valse à Cadet", mbid = "b6efeab8-8e6b-46e7-bf54-6c1d1b3a87bc" },
+  { n = 5, title = "Who Stole the Keeshka", mbid = "52758b7e-308d-455f-a729-683e3356b13e" },
+  { n = 6, title = "A Scuttiscia", mbid = "60bd3920-1fc5-4862-bf0b-6aaa04a8e754" },
+  { n = 7, title = "Mustafa", mbid = "9b15fe8e-e1d1-48ea-a468-be3e5d8ef8ce" },
+  { n = 8, title = "Le Waltz", mbid = "af31cf77-3fb7-4ee4-8dca-8e1ba246c243" },
+  { n = 9, title = "Folk Song", mbid = "9985edda-69fb-4685-87de-150a425c11df" },
+  { n = 10, title = "Shalom Alechem", mbid = "2865d031-1c8e-4c18-8cf1-bf3623ac313d" },
+  { n = 11, title = "Arriba muchacho", mbid = "9d3113a8-7c8f-4f89-8fd4-97be334ea989" },
+  { n = 12, title = "King Arthur’s Liver", mbid = "ed856943-9e00-43e5-a6a2-c1c684d3fe5a" },
+  { n = 13, title = "Jovano Jovanke", mbid = "b8616dc6-2657-47fc-b209-e5e94d2872b2" },
+  { n = 14, title = "Chassidic Song", mbid = "7625e238-9278-4254-b769-4043068c48df" },
+  { n = 15, title = "Die Ungarn-Nummer", mbid = "59487989-32ef-4dea-99f5-4e2cf17ab651" },
+  { n = 16, title = "Csillagok", mbid = "7f269d25-c528-480c-b7a8-c77d55cae167" },
+  { n = 17, title = "Der Song von Mandelay", mbid = "69df66db-d4b7-4c02-bac6-87efadf1fbfa" },
+]
+
+[[release]]
+mbid = "25490cc6-85e9-47d0-8872-00cf86e39112"
+title = "Marlène"
+type = "single"
+date = "2002"
+tracks = [
+  { n = 1, title = "Marlène", mbid = "135772f1-c395-4e86-8c96-1a3a75630794" },
+  { n = 2, title = "Gator's Grin", mbid = "9e90d563-179e-4a7e-be7c-b7eb507fa85b" },
+]
+
+[[release]]
+mbid = "8ef23b54-e1fe-4c69-8cd6-3bbdc15c5c76"
+title = "Sirba"
+type = "ep"
+date = "2002"
+tracks = [
+  { n = 1, title = "Vallée de Sirba", mbid = "60e55780-058a-4049-9c82-8c6b0648e73b" },
+  { n = 2, title = "Marlène", mbid = "1527f09e-efdc-4e2c-ac67-a12a1ec6238d" },
+  { n = 3, title = "Mad Bad Cat", mbid = "9d4a636d-3e4b-4a44-9a5b-7f4c972a299b" },
+  { n = 4, title = "Eine Sirba (Live au Divan du Monde, Paris 03.05.02)", mbid = "a16cd0b5-75ca-42ed-aff4-8caa5d300ed1" },
+]
+
+[[release]]
+mbid = "267e49ca-09c4-3b2a-86c4-6c242ee9d99c"
+title = "Soundtrack zum Film Halbe Treppe"
+type = "album"
+date = "2002-09-30"
+tracks = [
+  { n = 1, title = "Oros I", mbid = "22970bd9-90df-46f8-a1c8-e8e8d3066dcf" },
+  { n = 2, title = "Gelb zwo drei", mbid = "64fb2d5f-8c37-4c75-8212-86964de5ab53" },
+  { n = 3, title = "Isabeau …", mbid = "510ffc2d-59cd-474e-86dc-94290c75b99b" },
+  { n = 4, title = "Kein Feuerzeichen", mbid = "6a1da967-1fda-48d7-8b80-9b67e3280101" },
+  { n = 5, title = "Sandgate", mbid = "6961351f-7542-4ac4-9151-efd9a58f4da6" },
+  { n = 6, title = "Fische", mbid = "5f677c21-6c72-4b85-b4b4-86bb2bc4431b" },
+  { n = 7, title = "Elf-Achtel", mbid = "d49e41e6-8eb4-442f-b651-1508e0b34f49" },
+  { n = 8, title = "Tanz des Bauern mit den dicksten Kartoffeln", mbid = "0d746b69-855b-4523-bb11-548487b3f8b9" },
+  { n = 9, title = "Gabis Lied", mbid = "0ccbae3d-fe69-490d-89db-784d90d09674" },
+  { n = 10, title = "Isa auf der Brücke", mbid = "3dcbea82-c99c-4eda-b08e-e9d1b59c5f48" },
+  { n = 11, title = "Die Oros", mbid = "651a9a08-8f9e-4f5b-84b0-bb3d40a4a884" },
+  { n = 12, title = "Immer noch kein Feuerzeichen", mbid = "55f90c2e-b6a4-45df-a92e-a2975aef47ad" },
+  { n = 13, title = "Dorfwalzer", mbid = "e59f6e4f-f715-48ca-8b6f-0a4977348f6d" },
+  { n = 14, title = "Fahrstuhlmusik", mbid = "432d4872-b369-4f52-a495-1e3e2cd15d1e" },
+  { n = 15, title = "Im Schnee", mbid = "498ddfe9-32db-4a8b-b239-eecacd08b615" },
+  { n = 16, title = "El Balado", mbid = "379a1212-160f-45ad-a172-139af728abb2" },
+  { n = 17, title = "Gator’s Grin", mbid = "a5fad0d2-470e-475e-a908-b6b0b977e7d8" },
+  { n = 18, title = "E major I", mbid = "9c881051-c643-4090-9212-0de3b199a7da" },
+  { n = 19, title = "Vespa", mbid = "8f8847a1-56f0-4d35-9787-79ed31058331" },
+  { n = 20, title = "Kolomeyke", mbid = "3feb5e90-9cb8-4eb1-b6b6-d941d356c2ea" },
+  { n = 21, title = "E major II", mbid = "f9b53c60-b39a-42f4-989a-0398ce3673ea" },
+  { n = 22, title = "Mad Bad Cat", mbid = "c1510b83-44c2-460a-8ed0-f9f462b14660" },
+]
+
+[[release]]
+mbid = "ba4bf0f6-ce99-3e75-89a6-8f535fd716af"
+title = "Hardcore Trobadors"
+type = "ep"
+date = "2004"
+tracks = [
+  { n = 1, title = "Jah Schneider", mbid = "e062f6c5-95b8-42aa-9c67-ce748bc02bc6" },
+  { n = 2, title = "Sexy Mariachi", mbid = "89608eb6-b64a-4fde-b767-b7435de4407b" },
+  { n = 3, title = "Time Has Left Me, Ma belle", mbid = "2584487d-5f32-4d8e-b807-0f648733e4d3" },
+  { n = 4, title = "Leolos Blues", mbid = "3b33b873-0429-425f-a744-656bf3acbdd5" },
+  { n = 5, title = "Mixeur", mbid = "6f545db0-9928-4035-9fb1-51a27e920e83" },
+  { n = 6, title = "Ifni", mbid = "2c2b2250-e493-4b38-a0e2-1bdfb50782f7" },
+]
+
+[[release]]
+mbid = "7623b6e2-d404-366f-9b97-774dddaea32b"
+title = "Ifni"
+type = "album"
+date = "2004-01-26"
+tracks = [
+  { disc = 1, n = 1, title = "Frau von ungefähr", mbid = "eab9e6b3-b1d8-444a-9765-b65d6e62136b" },
+  { disc = 1, n = 2, title = "Eine Sirba", mbid = "34f234e0-7d74-4aee-9364-25b7d819366e" },
+  { disc = 1, n = 3, title = "Paso doble", mbid = "0635ae44-0fd2-45df-891b-c7dd4e2407a6" },
+  { disc = 1, n = 4, title = "Ifni", mbid = "08228275-4a3e-44ee-820a-dcbd48601114" },
+  { disc = 1, n = 5, title = "Karsilamas", mbid = "16cd3a8c-d0f8-4043-abac-4a78b63705b3" },
+  { disc = 1, n = 6, title = "Was bleibt", mbid = "610a5e23-863d-46a1-9325-1cfbdeda8b4a" },
+  { disc = 1, n = 7, title = "Cube", mbid = "6559712f-fc2a-4fef-af38-39aac97aa542" },
+  { disc = 1, n = 8, title = "Marlène", mbid = "f556ee1f-5e01-4fb3-9357-645d5f8df5b7" },
+  { disc = 1, n = 9, title = "Besho", mbid = "7a378bd5-9add-4418-bdf5-95f034c5b0ba" },
+  { disc = 1, n = 10, title = "Saint Behind the Glass", mbid = "962bccc3-c4ef-487b-8930-1b3efb10492f" },
+  { disc = 1, n = 11, title = "Valser nel bosco", mbid = "0e6c9648-51e3-4f1f-b602-853feed76aa1" },
+  { disc = 1, n = 12, title = "Hotel Cazane", mbid = "34462ab3-31a5-46ac-af36-f993d37cf90c" },
+  { disc = 1, n = 13, title = "Hoyaka Suite: Intro", mbid = "3424cd36-0df3-4795-a7c6-3b1b560849e1" },
+  { disc = 1, n = 14, title = "Hoyaka Suite: Hoyaka", mbid = "8c62cdcc-1b08-4f67-9f22-fd4ac5b7d58f" },
+  { disc = 1, n = 15, title = "Hoyaka Suite: Soy em gadde", mbid = "390761d6-1fc2-443b-a6f2-f9872f8faa72" },
+  { disc = 1, n = 16, title = "Marlène", mbid = "9845a6be-a286-4751-a24d-0a6a78b8b7d6" },
+  { disc = 2, n = 1, title = "Jah Schneider", mbid = "e062f6c5-95b8-42aa-9c67-ce748bc02bc6" },
+  { disc = 2, n = 2, title = "Sexy Mariachi", mbid = "89608eb6-b64a-4fde-b767-b7435de4407b" },
+  { disc = 2, n = 3, title = "Time Has Left Me, Ma belle", mbid = "2584487d-5f32-4d8e-b807-0f648733e4d3" },
+]
+
+[[release]]
+mbid = "d20d11f7-38c4-4fb9-9ded-37b08a605513"
+title = "Lautlos"
+type = "ep"
+date = "2006"
+tracks = [
+  { n = 1, title = "Lautlos (!Deladap-Remix4Radio)", mbid = "976cf115-4e87-48dc-baa9-88547b2b814c" },
+  { n = 2, title = "Lautlos (Album Version)", mbid = "ab87762d-bf55-4b8e-9849-7ddad59cb109" },
+  { n = 3, title = "Goldregen (NOHA-Mix / Extended-Club-Version)", mbid = "eb3b56e0-9440-46da-8b53-b69df6a22763" },
+  { n = 4, title = "Lautlos (Jeremia-Remix)", mbid = "060112b8-6b6c-4472-bb57-684554675b8e" },
+  { n = 5, title = "Lautlos ([dunkelbunt]-Remix)", mbid = "baed39fe-3f9a-41b5-9c5a-f1e326dcbd6a" },
+  { n = 6, title = "Lautlos (!Deladap-Remix4Club)", mbid = "4d432fc4-2481-47b1-a953-f53e25f1a9af" },
+]
+
+[[release]]
+mbid = "d94cbda6-183b-3793-9f4c-071024c53c02"
+title = "Sirba"
+type = "album"
+date = "2006"
+tracks = [
+  { n = 1, title = "Die Oros", mbid = "4b2c2c32-fabf-4cd9-b045-f71d16310f3a" },
+  { n = 2, title = "Mad Bad Cat", mbid = "9103c63b-ca5e-4fcf-87ad-c13bc101e995" },
+  { n = 3, title = "Isa auf der Brücke", mbid = "3dcbea82-c99c-4eda-b08e-e9d1b59c5f48" },
+  { n = 4, title = "Ershter Tants (live)", mbid = "4cc2cafa-64a0-4799-b27a-60a1f0c1ae29" },
+  { n = 5, title = "Eine Sirba (live)", mbid = "22437baa-e5e1-4ff5-a892-45303a7397c5" },
+  { n = 6, title = "Marlène", mbid = "940d82aa-3fd2-4032-8749-cafd1b7be6d0" },
+  { n = 7, title = "Elf-Achtel", mbid = "d49e41e6-8eb4-442f-b651-1508e0b34f49" },
+  { n = 8, title = "Gelb zwo drei", mbid = "ba60e771-9dee-4fae-b256-11da91916890" },
+  { n = 9, title = "Tanz des Bauern", mbid = "87b9d92e-9d9c-47da-8fd0-a98948bbe214" },
+  { n = 10, title = "Saragina Rumba (live)", mbid = "97579556-28d0-4a6e-8df4-f4e0c0d23a8d" },
+  { n = 11, title = "Chassidic Song (live)", mbid = "2ac8e266-8e35-4191-b75c-12d48379b6e0" },
+  { n = 12, title = "Sandgate", mbid = "6a711391-c563-420e-be32-90153cb4a5a3" },
+  { n = 13, title = "Fahrstuhlmusik", mbid = "da7842bd-614f-43c7-9191-c20b2c38abef" },
+  { n = 14, title = "Vallée de Sirba", mbid = "0b89843d-b674-4f22-8e3f-1f02f7965fa6" },
+  { n = 15, title = "Freilachs (live)", mbid = "579126c5-d0ee-47c9-aa9a-d938c110d56a" },
+  { n = 16, title = "Gator’s Grin", mbid = "223ee6e1-0228-4373-9ccb-2b45c4bb08e8" },
+  { n = 17, title = "Kolomeyke", mbid = "3feb5e90-9cb8-4eb1-b6b6-d941d356c2ea" },
+  { n = 18, title = "E major", mbid = "7c67b94a-b955-434e-9caa-8cb9ed5c3d88" },
+]
+
+[[release]]
+mbid = "615fc2f2-8401-3a6c-887e-93a44d2c1566"
+title = "Heimlich"
+type = "album"
+date = "2007-02-23"
+tracks = [
+  { n = 1, title = "Schattenmann", mbid = "0a0fa06f-c0ac-4d62-b864-3a91d7a839eb" },
+  { n = 2, title = "Son mystère", mbid = "7fc3c9a3-4a83-410a-a9bf-61118834d63d" },
+  { n = 3, title = "Wann war das?", mbid = "b5fb130c-243e-4990-ab7f-25a13215b6b1" },
+  { n = 4, title = "Deine Tränen", mbid = "2fa9d6d1-1a83-4e92-97b9-387129f4bea9" },
+  { n = 5, title = "Teschko", mbid = "cb42c8b7-5a12-4cd3-8dec-4703ffc723b4" },
+  { n = 6, title = "Tick Tack", mbid = "5f7788ac-f24f-461e-bf92-ba81d85e8581" },
+  { n = 7, title = "The Moving Song", mbid = "cc086272-1a08-436e-9132-d21134fceda8" },
+  { n = 8, title = "Apache", mbid = "d2b56161-5cc6-4809-b2bb-6301c33d0585" },
+  { n = 9, title = "Heimlich", mbid = "40248aa4-766c-49a4-856c-df9875a31e45" },
+  { n = 10, title = "Just Like You", mbid = "c7aded01-3c2c-47fb-b5a5-8a6be2b6d289" },
+  { n = 11, title = "Madame", mbid = "eac22863-e180-462e-8e19-e53642c7ece7" },
+  { n = 12, title = "Rustemul", mbid = "46484729-d48c-4e68-9432-a43e9e62b471" },
+]
+
+[[release]]
+mbid = "c8a6b7dc-f7ef-3c88-83ae-9bfd1e288263"
+title = "El Dorado"
+type = "album"
+date = "2009-01-30"
+tracks = [
+  { n = 1, title = "Uz", mbid = "a334c349-7789-4f55-8706-2dc7d02aa5ce" },
+  { n = 2, title = "Adieu", mbid = "621a0079-e633-4cc1-8faf-067b42c51919" },
+  { n = 3, title = "Welcome to My World", mbid = "c4aa5a72-4424-40ca-8201-ab07a8cf7164" },
+  { n = 4, title = "La zona drom", mbid = "0a4e999c-c8e3-4426-8a60-f667392d57bd" },
+  { n = 5, title = "Atchafalaya", mbid = "02ba408e-4c40-43ad-829c-ff07c8678423" },
+  { n = 6, title = "Arcanul", mbid = "fe54b9d5-b6fb-48f9-800c-8544e4fd8f07" },
+  { n = 7, title = "Solitaire", mbid = "4e9286e3-7c24-4473-b537-9cb56f746066" },
+  { n = 8, title = "Stern am Ende der Welt", mbid = "8cb09cd2-3675-492a-8452-6d627ee18473" },
+  { n = 9, title = "Six Green Bottles", mbid = "4c19e8e5-7116-4e77-ad7a-483848b2ea84" },
+  { n = 10, title = "El Dorado", mbid = "96a5f477-41d2-4115-a4a1-fa5b4865f8d8" },
+  { n = 11, title = "Kaukapol", mbid = "bcf38955-c0ce-4752-9b5d-1648a7fcb6e1" },
+  { n = 12, title = "Bound for Morning", mbid = "2f89b287-7bdb-454c-9ce1-7a745380dfc4" },
+]
+
+[[release]]
+mbid = "09bc13f6-3a3c-426f-90b7-2b6500933e87"
+title = "Phantom Songs"
+type = "album"
+date = "2011-04-15"
+tracks = [
+  { n = 1, title = "Ton étrangère", mbid = "14c6d99d-ebbe-442a-8bee-8cb1246acc94" },
+  { n = 2, title = "Lazy Friends & Promises", mbid = "5044a282-14aa-46da-b799-37e5742b5a6d" },
+  { n = 3, title = "Biese Bouwe", mbid = "07fbbbd5-c880-4a30-b9e1-88e4c17771f5" },
+  { n = 4, title = "Jolies filles", mbid = "a660d482-5948-4777-9893-65d31be8d0c1" },
+  { n = 5, title = "Across Waters", mbid = "e803a28d-7a66-4292-8a31-d5c9e374e6c7" },
+  { n = 6, title = "Gimme Dat Harp Boy", mbid = "776aa22e-e4ed-488f-8ff8-d3ee3db5e2bd" },
+  { n = 7, title = "Dorn", mbid = "5e2d97ed-f520-4cd4-94ef-a3171282bffb" },
+  { n = 8, title = "Singapore", mbid = "c6b721a5-0233-4cfc-8c8c-c62a52d008d0" },
+  { n = 9, title = "Blumen im Glas", mbid = "f6916e74-4e58-4b79-8c91-75f1cb12a87f" },
+  { n = 10, title = "Mädchen im Glück", mbid = "0dd01986-c262-4e1e-96f5-ec43a010c31e" },
+  { n = 11, title = "Moi", mbid = "6a460ad6-d3d3-4a1e-908d-2b59ad9b07df" },
+  { n = 12, title = "The Train", mbid = "f28f33fe-c2a9-4082-96f9-7c3e303e568f" },
+  { n = 13, title = "Herz auf der Zunge", mbid = "f88554ac-550b-406f-826a-9f9da5d8dba9" },
+]
+
+[[release]]
+mbid = "f20b8952-8e08-43b1-ab2f-5f76acbbcec3"
+title = "Für Kinder: Titus träumt"
+type = "album"
+date = "2013-10-18"
+tracks = [
+  { n = 1, title = "Titus schläft ein …", mbid = "f4f9f24e-011b-4344-a1a9-3f12551fceed" },
+  { n = 2, title = "Frau Lamouche und ihr Grammophon", mbid = "0ba3c199-ae4a-4cb3-8340-4826bef936c2" },
+  { n = 3, title = "Der traurige Froschkönig", mbid = "55692d68-ce44-4d8e-a9d0-d2e2c5fc0806" },
+  { n = 4, title = "Vom Mädchen aus Schnee", mbid = "992389b1-dabf-4bd6-a385-83d2c2fc2f56" },
+  { n = 5, title = "Kaperfahrt", mbid = "d009b492-4231-4f7e-873c-9f0fcc703a7e" },
+  { n = 6, title = "Mein Tisch, mein Bett, mein Stuhl und ich", mbid = "fd222f32-faff-4cee-ac0b-f52f2e5620be" },
+  { n = 7, title = "Schweinchen bunt", mbid = "e899e726-20ef-494d-9cdd-51e186bd45ef" },
+  { n = 8, title = "Wenn die Turmuhr 12 schlägt", mbid = "c2164609-4a5c-4645-8785-e5c3cfa02e04" },
+  { n = 9, title = "Jemand stahl die Kieschka", mbid = "ee744f85-97e4-4a79-a8fa-aadeef12fee3" },
+  { n = 10, title = "Drei Mexikaner", mbid = "ba36fa52-3b63-43ef-9860-128f302bf0ac" },
+  { n = 11, title = "Das Kamel auf dem Motorrad", mbid = "79c1012c-0370-4d42-8bcf-0671c746e3bb" },
+  { n = 12, title = "Cowboy Jim und sein Pferd", mbid = "cccbbef9-f0e7-4c7a-9c7b-307b32cee67e" },
+  { n = 13, title = "Titus wacht auf …", mbid = "ee0f9548-2914-4b1d-bf14-97be56738a9b" },
+]
+
+[[release]]
+mbid = "393efd8c-33b2-41e5-8940-d8ef3088d366"
+title = "Biester"
+type = "album"
+date = "2014-05-23"
+tracks = [
+  { n = 1, title = "Geamparalele", mbid = "37951863-456b-473a-9797-7f6ef4d007f5" },
+  { n = 2, title = "So leicht", mbid = "d9c49c81-fe21-4c42-b86b-c41140b232d6" },
+  { n = 3, title = "Ajsino", mbid = "8f97c40c-eaa8-4bed-b20c-cc45717de54c" },
+  { n = 4, title = "Jamais tout", mbid = "54dfffe0-41c9-4d23-83d3-be7b070b6399" },
+  { n = 5, title = "Peaches en regalia", mbid = "dc9ba4b0-6d90-4186-87e1-e360c7fadcd0" },
+  { n = 6, title = "The Beast on Your Tracks", mbid = "f94d900e-1605-4a97-a577-82454b776d7a" },
+  { n = 7, title = "Worksong", mbid = "706aa417-444b-4b88-a31e-46658de2ad04" },
+  { n = 8, title = "Hand vorm Gesicht", mbid = "d84e87c0-b94a-4397-918f-b198f38d9cf9" },
+  { n = 9, title = "Zapateado", mbid = "7ed5ba1b-e139-41f3-b3b0-c3382f95bf0a" },
+  { n = 10, title = "Yèkèrmo sèw", mbid = "56ba9816-2bc1-4fd0-a6ce-1ba2dd5115e9" },
+  { n = 11, title = "Hinter den Hügeln", mbid = "40926a59-53a7-4fca-bf4c-5be393bb0ea9" },
+  { n = 12, title = "In Memory of Elizabeth Reed", mbid = "dfeed094-073e-453f-9bd5-42f51aabbffd" },
+]
+
+[[release]]
+mbid = "4ecd56ce-f7b2-4b10-8f9a-3926d8149f13"
+title = "Gold"
+type = "single"
+date = "2018-10-12"
+tracks = [
+  { n = 1, title = "Gold", mbid = "2f2321f4-39a8-4806-b064-82a0d8286abc" },
+]
+
+[[release]]
+mbid = "25519d10-e371-4fff-bbb3-43818d840e03"
+title = "Kirschenzeit"
+type = "album"
+date = "2018-11-23"
+tracks = [
+  { n = 1, title = "Unterm Kirschbaum", mbid = "913df008-9e52-4f74-83fe-eed62fb40ca4" },
+  { n = 2, title = "Gold", mbid = "c66ae998-d021-41f8-a982-c7c337f4c867" },
+  { n = 3, title = "La Droguiste", mbid = "ea34fb24-8802-4464-a8f6-e7cc63be27ab" },
+  { n = 4, title = "If the Wind Blew Me Away", mbid = "bff7da54-6d5e-486f-88c2-7969e83f868b" },
+  { n = 5, title = "Wach vor Liebe", mbid = "85ead776-6b05-4b7f-9dd2-b0e2834ea65e" },
+  { n = 6, title = "Licht aus", mbid = "b9f9f930-8fff-4769-863a-290d67ab7099" },
+  { n = 7, title = "Pierre et Blanche", mbid = "de53b9eb-84a9-430d-8f6a-48b8426d9961" },
+  { n = 8, title = "Going Crazy", mbid = "9ef8b821-3c56-4b58-b4a7-a6ee0652a8f9" },
+  { n = 9, title = "Wie ein Tier auf deinem Arm", mbid = "c2073186-6838-4741-89a8-c3d4d139e43a" },
+  { n = 10, title = "Zwei Fische", mbid = "aeed0c34-be72-4d8f-b264-0e953a7684de" },
+  { n = 11, title = "You Can’t Kill Yesterday / [untitled]", mbid = "8bf707db-debd-476c-a3fc-361dd74685b7" },
+]
+
+[[release]]
+mbid = "f9e5e401-5bbf-4830-a3f5-2567968091e0"
+title = "9.000 Nächte"
+type = "album"
+date = "2023-02-23"
+spotify = "6rh4HLIummVD4dxpYabWMB"
+tracks = [
+  { n = 1, title = "Singapore", mbid = "c1272710-941b-409f-9709-71eba64832c4" },
+  { n = 2, title = "El Dorado", mbid = "f5b65bfc-a077-4275-a670-c854d5606796" },
+  { n = 3, title = "La Zona Drom I", mbid = "d9bf0eae-9254-45d2-ab6b-bf51c9eb1249" },
+  { n = 4, title = "Atchafalaya", mbid = "d8193ec7-c831-4277-bf8f-7d40a183ff4c" },
+  { n = 5, title = "Ifni", mbid = "5031b348-fdbe-4435-9d5d-adbe7d172d8b" },
+  { n = 6, title = "Ajsino", mbid = "0d77b819-cd8e-403a-9220-6c927ea97809" },
+  { n = 7, title = "Across Waters", mbid = "ca89ca7a-4f28-46ed-b71a-e79fa014f8f7" },
+  { n = 8, title = "Dreh dich nicht um", mbid = "1e68b39a-4e52-4cc6-b3fe-993992456698" },
+  { n = 9, title = "Worksong", mbid = "67a2dec8-b421-4c72-99cb-c186f7bba16e" },
+  { n = 10, title = "Blumen im Glas", mbid = "9a507a43-6884-4fe4-886f-422b8984bbb0" },
+  { n = 11, title = "Teschko", mbid = "5b1e2cb9-cd40-4aed-adcd-37674e0a4df6" },
+  { n = 12, title = "Mad Bad Cat", mbid = "f5315e1d-8375-40ae-a102-edcade0ede9f" },
+  { n = 13, title = "Solitaire", mbid = "dad4dcf0-f7bc-4a37-a1bf-749b84b63b8c" },
+  { n = 14, title = "Hand vorm Gesicht", mbid = "4dbc9476-7f19-4f7a-af9f-1c87ea8d66e6" },
+  { n = 15, title = "La Zona Drom II", mbid = "c28a1c15-5afa-40d8-a2f9-9ddebcc92cb3" },
+  { n = 16, title = "Bound for Morning", mbid = "1ead8f28-77cd-41e0-9db7-f20219574cdc" },
+  { n = 17, title = "Kaukapol", mbid = "eac6115c-621d-4943-aa0c-d0770843de50" },
+]
+
+[[release]]
+mbid = "9bf5cd31-56e7-4f2e-8511-350c41153660"
+title = "Clowns & Angels"
+type = "album"
+date = "2025-02-07"
+tracks = [
+  { n = 1, title = "Clowns & Angels", mbid = "0e260368-91e2-48bb-88c0-1ccc2d63e86e" },
+  { n = 2, title = "Das Model", mbid = "d6f1fc58-ed59-49dd-b620-e8721cca365d" },
+  { n = 3, title = "Fahnen und Parolen", mbid = "72436389-4acf-4d18-8b3d-f9dd850ab3e8" },
+  { n = 4, title = "Tempelhof Haydays", mbid = "e277b9e1-d13d-440e-bf3d-ad90a603a78e" },
+  { n = 5, title = "Je démissionne", mbid = "97a4159c-f188-4cdd-9737-b94f8d30c117" },
+  { n = 6, title = "Tanz mit mir", mbid = "66652d43-0f36-4aa1-bd41-8e88352808b5" },
+  { n = 7, title = "Medde noi", mbid = "6732b703-6bdd-4158-94cc-1fe59a271f89" },
+  { n = 8, title = "Not me, not I", mbid = "5186b48b-0b4d-47c3-a1dc-f8a4c7550cab" },
+  { n = 9, title = "Forró Brasil", mbid = "8f81061b-1e26-4147-956a-5fc825ed807c" },
+  { n = 10, title = "Gisèle", mbid = "04240b02-a707-40b6-bc56-a72bfe9ff4cf" },
+  { n = 11, title = "Escudilla Waltz", mbid = "a8ee6655-3acc-4384-96b0-161942c2bc25" },
+]

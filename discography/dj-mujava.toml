@@ -1,0 +1,23 @@
+format = 1
+
+[[release]]
+mbid = "73948379-0f53-38a2-9f76-48f100b7338f"
+title = "Township Funk"
+type = "single"
+date = "2008-08-11"
+spotify = "3luAwCNNb1nLAwq2oMUhJi"
+tracks = [
+  { n = 1, title = "Township Funk", mbid = "a5a70215-6465-4f40-9d08-68829726316d" },
+  { n = 2, title = "Township Funk (DJ Nonsense mix)", mbid = "2d05ae09-f4d8-4974-9ce3-43e2cf5835a1" },
+]
+
+[[release]]
+mbid = "2d2b46f0-de87-4c73-b1be-14d7d26e0a0a"
+title = "Township Funk (Remixes)"
+type = "ep"
+date = "2008-12-28"
+tracks = [
+  { n = 1, title = "Township Funk (Radioclit Remix)", mbid = "43825362-e29d-49ad-ab46-4417aaa01a19" },
+  { n = 2, title = "Township Funk (Sinden Remix)", mbid = "50686fff-54f1-4818-926e-ff65c37c790d" },
+  { n = 3, title = "Township Funk (Ashley Beedle's Africanz On Mars Re-Edit)", mbid = "eb62a0e9-1fbd-41e8-9bb3-af29501db6ed" },
+]

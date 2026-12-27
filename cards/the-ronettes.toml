@@ -1,0 +1,13 @@
+format = 1
+name = "The Ronettes"
+mbid = "393e5448-896f-43e9-b80b-4ee58e1e71a4"
+spotify = "7CyeXFnOrfC1N6z4naIpgo"
+begin = "1959"
+end = "1974"
+origin = "Washington Heights"
+
+tags = ["us", "50s"]
+
+links = [
+  { to = "phil-spector", type = "collab" },
+]

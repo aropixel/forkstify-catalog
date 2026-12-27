@@ -1,0 +1,64 @@
+format = 1
+
+[[release]]
+mbid = "db568fc9-4c26-3ddd-9411-6aaf00f321a7"
+title = "Dear Mr. President"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "Dear Mr. President", mbid = "a049832e-e605-4f21-a9e0-94291cdc4f1a" },
+  { n = 2, title = "Superfly", mbid = "dfa56e68-123a-461f-a59d-5d0ae4e7d5de" },
+  { n = 3, title = "Drifting", mbid = "c7848a1e-b50a-43a8-a66a-4a7ac3ce8405" },
+]
+
+[[release]]
+mbid = "0d26ee11-05f3-3a02-ba40-1414fa325554"
+title = "Bigger, Better, Faster, More!"
+type = "album"
+date = "1992-10-13"
+spotify = "2P8M5eo4zWFD0JJtH4D0iA"
+tracks = [
+  { n = 1, title = "Train", mbid = "524a2cff-add2-459e-a355-6f4912536b38" },
+  { n = 2, title = "Superfly", mbid = "dfa56e68-123a-461f-a59d-5d0ae4e7d5de" },
+  { n = 3, title = "What’s Up", mbid = "bc23c596-e68a-4ac3-ad45-a29ce0d678d1" },
+  { n = 4, title = "Pleasantly Blue", mbid = "5d3caa77-1d30-4781-8d5a-2a269244bb52" },
+  { n = 5, title = "Morphine & Chocolate", mbid = "70a1b671-b14c-436e-af2e-a7f2cc670be2" },
+  { n = 6, title = "Spaceman", mbid = "b5d4026d-df69-4b02-8a92-935aa7c1fc96" },
+  { n = 7, title = "Old Mr. Heffer", mbid = "91719821-c56d-4633-aa88-48d7f0b114b2" },
+  { n = 8, title = "Calling All the People", mbid = "67a16dad-eaa5-43ab-afac-45ea8579f86c" },
+  { n = 9, title = "Dear Mr. President", mbid = "a049832e-e605-4f21-a9e0-94291cdc4f1a" },
+  { n = 10, title = "Drifting", mbid = "c7848a1e-b50a-43a8-a66a-4a7ac3ce8405" },
+  { n = 11, title = "No Place Like Home", mbid = "ca139d8c-debc-4061-b62b-de7a80ee15e6" },
+]
+
+[[release]]
+mbid = "a3b0e1fc-d119-3420-898f-c9423d60ca84"
+title = "What’s Up?"
+type = "single"
+date = "1993-06-11"
+tracks = [
+  { n = 1, title = "What’s Up? (edit)", mbid = "bdca3a66-673f-47e0-aa7c-4cdcc6040945" },
+  { n = 2, title = "What’s Up? (piano version)", mbid = "e12124fe-ed61-45c9-ad21-a7f715aa3a6f" },
+]
+
+[[release]]
+mbid = "46dc349b-ba70-3a61-a947-8440dd04c3c6"
+title = "Spaceman"
+type = "single"
+date = "1993-12-16"
+tracks = [
+  { n = 1, title = "Spaceman", mbid = "b5d4026d-df69-4b02-8a92-935aa7c1fc96" },
+  { n = 2, title = "Strange", mbid = "0bea65b2-46e0-4b16-9021-d105ae938f94" },
+]
+
+[[release]]
+mbid = "91c4cb80-6a17-4dd8-8c19-667929aedee5"
+title = "Misty Mountain Hop"
+type = "single"
+date = "1995"
+tracks = [
+  { n = 1, title = "Misty Mountain Hop (radio edit)", mbid = "53662611-4edc-45a9-9d0f-6d3c94b60bd4" },
+  { n = 2, title = "Mary’s House", mbid = "3a54e21a-6cf9-45f6-b80a-593e17c00569" },
+  { n = 3, title = "Custard Pie", mbid = "35bc589b-c77b-40dc-bb39-0fb4d019302b" },
+  { n = 4, title = "Misty Mountain Hop", mbid = "ddbeedfe-bcb1-4997-89fb-8a8b1b8509e8" },
+]

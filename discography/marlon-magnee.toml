@@ -1,0 +1,63 @@
+format = 1
+
+[[release]]
+mbid = "bbca298b-c335-4df8-80cc-fee6838b063e"
+title = "Nuage Gris"
+type = "single"
+date = "2025-11-12"
+tracks = [
+  { n = 1, title = "Nuage Gris", mbid = "6148b106-2356-41dc-b675-cc6400ed84ad" },
+]
+
+[[release]]
+mbid = "52a48949-a485-4391-bd04-44478b0ffea2"
+title = "Plus fort que toi"
+type = "single"
+date = "2025-12-10"
+spotify = "7fkxpUqnPNTSnNiUJvI2Hx"
+tracks = [
+  { n = 1, title = "Plus fort que toi", mbid = "2994b669-1e56-42c9-a47e-9d62540766be" },
+]
+
+[[release]]
+mbid = "ef14efdb-2dd9-4755-8d24-2cb814f07e22"
+title = "By My Side"
+type = "single"
+date = "2026-01-08"
+spotify = "0IXlTgFTZuN73vfQOxED6N"
+tracks = [
+  { n = 1, title = "By My Side", mbid = "17f24400-bd50-4352-ac8d-dac182e5a656" },
+]
+
+[[release]]
+mbid = "c1c66764-3892-4593-af83-67a855621acc"
+title = "Dark Star"
+type = "album"
+date = "2026-03-06"
+tracks = [
+  { n = 1, title = "Nuage Gris", mbid = "6148b106-2356-41dc-b675-cc6400ed84ad" },
+  { n = 2, title = "Plus fort que toi", mbid = "96134fdb-ee32-4a4c-98c7-aca3366df0bb" },
+  { n = 3, title = "People Are Affraid", mbid = "baae4731-3756-483c-bab7-e0e55af4a86a" },
+  { n = 4, title = "Viens en moi", mbid = "2f6a0714-5725-4bec-abc9-af4a45131f7e" },
+  { n = 5, title = "Opération destruction", mbid = "2589ede2-8d9a-420c-a63b-192414deea03" },
+  { n = 6, title = "I Have a Big Crush on You", mbid = "e2adbec5-110e-48d6-9866-739106053130" },
+  { n = 7, title = "La première", mbid = "ad5b57c4-09ce-415d-929a-8732e4a5fecf" },
+  { n = 8, title = "La fureur d’Annie", mbid = "436727fe-0600-4696-bd2c-f6e7a82a59a9" },
+  { n = 9, title = "Le son de ta voix", mbid = "a2e1611a-c4bc-4931-9e9b-5aae73d7dcf2" },
+  { n = 10, title = "Dévastée", mbid = "58d6566a-759d-4ffe-82cf-84796f6cc122" },
+  { n = 11, title = "Do You Miss me", mbid = "df9c8a44-5dea-48df-9ef6-cef64d0cd845" },
+  { n = 12, title = "Ciao la vie", mbid = "e1a083e7-feea-4924-94f6-1e9dc164471f" },
+  { n = 13, title = "Dark Star", mbid = "6aa2bb93-b581-403e-b55f-79d68fefde83" },
+  { n = 14, title = "Cause There Is No Time", mbid = "0fd6a1f4-ead3-43ff-bfe5-e0ad2613ce0e" },
+]
+
+[[release]]
+mbid = "3d242dd5-f363-4644-9ea6-880bb75d00f0"
+title = "Side Effects"
+type = "single"
+date = "2026-11-05"
+spotify = "4TGVopp4tRQHbr8SQpbPqC"
+tracks = [
+  { n = 1, title = "Side Effects", mbid = "5fda6bdf-e95d-4b8e-a8bd-f82bab8a18d2" },
+  { n = 2, title = "Side Effects", mbid = "89a84f4e-a85e-4703-ba92-1228326d3f91" },
+]
