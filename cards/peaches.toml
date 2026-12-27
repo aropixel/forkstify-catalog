@@ -5,4 +5,27 @@ spotify = "1gkSl4XpHIHI4I1WQbfXOE"
 begin = "1966"
 origin = "Toronto"
 
-tags = ["de"]
+tags = ["electroclash", "electropunk", "electronic", "dance-punk", "de"]
+
+tops = [
+  "Fuck the Pain Away",
+  "Boys Wanna Be Her",
+  "Set It Off",
+  "Kick It",
+  "Downtown",
+  "Lovertits",
+  "Talk to Me",
+  "Shake Yer Dix",
+  "Operate",
+  "Dick in the Air",
+]
+
+links = [
+  { to = "chicks-on-speed", type = "scene", proximity = 4, note = "Electroclash made in Germany in the same years, with the same feminist, do-it-yourself provocation." },
+  { to = "le-tigre", type = "similar", proximity = 4, note = "Feminist, queer punk built on drum machines and slogans." },
+  { to = "chilly-gonzales", type = "scene", proximity = 4, note = "Canadian friend and collaborator who moved to Berlin in the same period and shared its small electronic scene." },
+  { to = "miss-kittin", type = "scene", proximity = 4, note = "Another defining voice of electroclash, deadpan and sexual over raw electro." },
+  { to = "fischerspooner", type = "scene", proximity = 3, note = "Electroclash as theatre, at the same moment." },
+  { to = "suicide", type = "influence", proximity = 3, note = "Their minimal, confrontational machine punk paved the way for hers." },
+  { to = "planningtorock", type = "scene", proximity = 3, note = "Berlin-based queer electronic artist and remixer of Peaches." },
+]

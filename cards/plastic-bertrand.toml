@@ -5,4 +5,24 @@ spotify = "1KeIof0zqga5ojkmOKg88P"
 begin = "1954"
 origin = "Brussels"
 
-tags = ["be"]
+tags = ["new-wave", "punk-rock", "pop-rock", "synth-pop", "be"]
+
+tops = [
+  "Ça plane pour moi",
+  "Stop ou encore",
+  "Tout petit la planète",
+  "Super Cool",
+  "Sentimentale moi",
+  "Hula Hoop",
+  "Pogo Pogo",
+  "Bambino",
+  "Sha la la la lee",
+  "Jacques Cousteau",
+]
+
+links = [
+  { to = "elton-motello", type = "similar", proximity = 4, note = "Jet Boy, Jet Girl uses the same backing track as Ça plane pour moi, from the same Belgian studio circle." },
+  { to = "telex", type = "scene", proximity = 3, note = "Brussels contemporaries with the same tongue-in-cheek take on pop." },
+  { to = "lio", type = "scene", proximity = 3, note = "Playful French-language new wave pop from Brussels at the turn of the 1980s." },
+  { to = "ramones", type = "influence", proximity = 3, note = "The fast, bubblegum side of punk that his early singles turn into a cartoon." },
+]

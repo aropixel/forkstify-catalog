@@ -5,4 +5,24 @@ spotify = "5HYNPEO2NNBONQkp3Mvwvc"
 begin = "2012"
 origin = "New York"
 
-tags = ["us", "2010s"]
+tags = ["swing-revival", "vocal-jazz", "traditional-pop", "doo-wop", "us", "2010s"]
+
+tops = [
+  "Creep",
+  "All About That Bass",
+  "Royals",
+  "Seven Nation Army",
+  "Thrift Shop",
+  "We Can’t Stop",
+  "Sweet Child o’ Mine",
+  "Black Hole Sun",
+  "My Heart Will Go On",
+  "Oops!… I Did It Again",
+]
+
+links = [
+  { to = "richard-cheese", type = "similar", proximity = 4, note = "Modern rock and pop hits turned into lounge and swing, played more for laughs." },
+  { to = "the-baseballs", type = "similar", proximity = 4, note = "Current pop hits redone in a 1950s rock and roll style." },
+  { to = "nouvelle-vague", type = "similar", proximity = 3, note = "A rotating cast of singers recasting well-known songs in a vintage style, here bossa nova." },
+  { to = "the-puppini-sisters", type = "similar", proximity = 3, note = "1940s close harmony applied to pop songs of later decades." },
+]

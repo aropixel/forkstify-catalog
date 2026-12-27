@@ -5,4 +5,23 @@ spotify = "5xDjKV6UvzyrI3RnwHq02G"
 begin = "1995"
 origin = "Paris"
 
-tags = ["fr", "90s"]
+tags = ["chanson-francaise", "gypsy-jazz", "swing", "world-fusion", "fr", "90s"]
+
+tops = [
+  "Living‐room",
+  "Señor",
+  "Attraction",
+  "Moi, mon âme et ma conscience",
+  "On n'a pas besoin",
+  "Istanbul",
+  "Je te vois partout",
+  "Tako tsubo",
+  "Notre vie comme un western",
+]
+
+links = [
+  { to = "pink-martini", type = "similar", proximity = 4, note = "The same retro, cosmopolitan cabaret mixing swing, Latin rhythms and French song." },
+  { to = "les-primitifs-du-futur", type = "similar", proximity = 3, note = "Parisian musicians blending musette, gypsy jazz and world music with the same love of old songs." },
+  { to = "django-reinhardt", type = "influence", proximity = 3, note = "His gypsy swing runs through the band's guitar playing." },
+  { to = "tetes-raides", type = "scene", proximity = 3, note = "Part of the same 1990s Paris revival of acoustic, cabaret-flavoured chanson." },
+]
