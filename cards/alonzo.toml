@@ -5,8 +5,16 @@ spotify = "2z2TRvloJt4EfUNQp9rHAi"
 begin = "1982"
 origin = "Marseille"
 
-tags = ["fr"]
+tags = ["pop-rap", "trap", "gangsta-rap", "hip-hop", "fr"]
 
 links = [
   { to = "psy-4-de-la-rime", type = "member", note = "member (…–…)" },
+]
+
+tops = [
+  "La Belle Vie",
+  "Petit génie",
+  "Trop Bizarre",
+  "Assurance vie",
+  "Les Galactiques",
 ]
