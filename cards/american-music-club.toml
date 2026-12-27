@@ -5,4 +5,25 @@ spotify = "6uHjKRsYGaElOrKWlSEji3"
 begin = "1982"
 origin = "San Francisco"
 
-tags = ["us", "80s"]
+tags = ["slowcore", "indie-rock", "alternative-rock", "americana", "us", "80s"]
+
+tops = [
+  "Johnny Mathis’ Feet",
+  "Wish the World Away",
+  "Why Won’t You Stay",
+  "Rise",
+  "Western Sky",
+  "Blue and Grey Shirt",
+  "Sick of Food",
+  "Firefly",
+  "Outside This Bar",
+  "Can You Help Me",
+]
+
+links = [
+  { to = "red-house-painters", type = "scene", proximity = 5, note = "The other great San Francisco band of slow, confessional sadness, active in the same years." },
+  { to = "smog", type = "similar", proximity = 3, note = "Bleak, dry-witted songwriting set to spare, slow American indie rock." },
+  { to = "low", type = "similar", proximity = 3, note = "A fellow pillar of slowcore, built on hushed tempos and emotional weight." },
+  { to = "codeine", type = "similar", proximity = 3, note = "Slow, despairing guitar rock from the same early years of slowcore." },
+  { to = "lambchop", type = "similar", proximity = 3, note = "Literate, melancholy songs that bend country and lounge into indie rock." },
+]

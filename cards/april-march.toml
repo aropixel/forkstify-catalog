@@ -5,4 +5,25 @@ spotify = "0bbvrSsm0Dh4erBbE1dhHD"
 begin = "1965"
 origin = "San Francisco"
 
-tags = ["us"]
+tags = ["ye-ye", "indie-pop", "french-house", "us"]
+
+tops = [
+  "Chick Habit",
+  "Laisse tomber les filles",
+  "Garçon glaçon",
+  "Mignonette",
+  "Sugar",
+  "Mon petit ami",
+  "Le temps de l'amour",
+  "La Chanson de Prévert",
+  "Sometimes When I Stretch",
+  "Attention Chérie",
+]
+
+links = [
+  { to = "france-gall", type = "influence", proximity = 5, note = "The yé-yé star whose Laisse tomber les filles became April March's signature song, Chick Habit." },
+  { to = "serge-gainsbourg", type = "influence", proximity = 4, note = "Wrote the songs covered on Gainsbourgsion! and the original behind Chick Habit." },
+  { to = "bertrand-burgalat", type = "scene", proximity = 4, note = "Produced Chrominance Decoder and shares its retro, orchestrated French pop." },
+  { to = "francoise-hardy", type = "influence", proximity = 3, note = "Sang Le temps de l'amour, one of the 1960s French songs April March covered." },
+  { to = "stereo-total", type = "similar", proximity = 4, note = "Playful, multilingual garage pop in love with 1960s French songs." },
+]
