@@ -6,4 +6,23 @@ begin = "1994"
 end = "2001"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["big-beat", "trip-hop", "instrumental-hip-hop", "breakbeat", "uk", "90s"]
+
+tops = [
+  "Ooh La La",
+  "Start the Commotion",
+  "Casino \"Sans Pareil\"",
+  "The Sound You Hear",
+  "Nil by Mouth",
+  "We Keep On",
+  "Too Easy",
+  "Cowboy '78",
+]
+
+links = [
+  { to = "propellerheads", type = "similar", proximity = 5, note = "Labelmates on Wall of Sound, with the same sample-heavy, cinematic big beat." },
+  { to = "fatboy-slim", type = "similar", proximity = 4, note = "Same era of British big beat built on catchy samples and hip hop breaks." },
+  { to = "bentley-rhythm-ace", type = "similar", proximity = 4, note = "Playful late-nineties British big beat made from crate-digging samples." },
+  { to = "freestylers", type = "similar", proximity = 4, note = "London act of the same years mixing old school hip hop with big beat." },
+  { to = "les-rythmes-digitales", type = "scene", proximity = 3, note = "Shared the Wall of Sound label and its late-nineties London club scene." },
+]

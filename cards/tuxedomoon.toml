@@ -5,4 +5,25 @@ spotify = "4zn0m3hBUQVl6Nf36Sb0A6"
 begin = "1977"
 origin = "San Francisco"
 
-tags = ["us", "70s"]
+tags = ["post-punk", "experimental-rock", "new-wave", "art-rock", "us", "70s"]
+
+tops = [
+  "No Tears",
+  "In a Manner of Speaking",
+  "What Use?",
+  "Desire",
+  "59 to 1",
+  "Some Guys",
+  "Dark Companion",
+  "Time to Lose",
+  "The Waltz",
+  "Jinx",
+]
+
+links = [
+  { to = "minimal-compact", type = "similar", proximity = 5, note = "Fellow expatriates on Crammed Discs, with the same cosmopolitan, nocturnal post-punk." },
+  { to = "the-residents", type = "scene", proximity = 4, note = "San Francisco experimenters whose Ralph Records released Tuxedomoon's first albums." },
+  { to = "chrome", type = "scene", proximity = 3, note = "Part of the same late-seventies San Francisco underground of art-damaged electronics and rock." },
+  { to = "factrix", type = "scene", proximity = 3, note = "San Francisco post-punk experimenters of the same moment, dark and electronic." },
+  { to = "cabaret-voltaire", type = "similar", proximity = 3, note = "Post-punk contemporaries blending electronics, tapes and an avant-garde attitude." },
+]
