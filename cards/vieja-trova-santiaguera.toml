@@ -4,4 +4,25 @@ mbid = "0b8a2d1f-7536-4087-8284-682f35913bdb"
 spotify = "2t7ndReOwR0bTqTaDxYa9G"
 begin = "1994"
 
-tags = ["cu", "90s"]
+tags = ["son-cubano", "trova", "bolero", "guaracha", "cu", "90s"]
+
+tops = [
+  "Lágrimas negras",
+  "Son de la loma",
+  "El paralítico",
+  "El tren",
+  "La cleptómana",
+  "Longina",
+  "A la loma de Belén",
+  "María Cristina",
+  "El huerfanito",
+  "Capullito de alhelí",
+]
+
+links = [
+  { to = "buena-vista-social-club", type = "similar", proximity = 5, note = "Cuban veterans reviving classic son and bolero for the world in the same decade." },
+  { to = "compay-segundo", type = "scene", proximity = 5, note = "Santiago-rooted veteran of son and trova, rediscovered in Spain in the same years." },
+  { to = "cuarteto-patria", type = "scene", proximity = 4, note = "Santiago group keeping traditional son and trova alive, led by Eliades Ochoa." },
+  { to = "trio-matamoros", type = "influence", proximity = 4, note = "The founding Santiago trio, whose songs are at the heart of their repertoire." },
+  { to = "septeto-santiaguero", type = "scene", proximity = 3, note = "Traditional son from Santiago, played by a younger generation from the 1990s on." },
+]

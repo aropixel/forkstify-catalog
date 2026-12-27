@@ -5,4 +5,24 @@ spotify = "1kV5hkTEJ76EPsr1MG0Jc8"
 begin = "1994"
 origin = "Nanterre"
 
-tags = ["fr", "90s"]
+tags = ["hip-hop", "boom-bap", "jazz-rap", "fr", "90s"]
+
+tops = [
+  "Panam’",
+  "Bouge tes cheveux",
+  "Star System",
+  "Le hip hop est ma flamme",
+  "L’Interview",
+  "Tombeurs de mouches",
+  "Les Vrais",
+  "Panik’",
+  "TR‐303",
+]
+
+links = [
+  { to = "les-sages-poetes-de-la-rue", type = "scene", proximity = 4, note = "Hauts-de-Seine rap of the same years, with the same loose flow over jazzy, sampled beats." },
+  { to = "hocus-pocus", type = "similar", proximity = 4, note = "Warm, groove-minded French hip hop rooted in jazz, soul and funk." },
+  { to = "saian-supa-crew", type = "scene", proximity = 3, note = "Playful, technical Paris-area rap from the turn of the 2000s." },
+  { to = "scred-connexion", type = "scene", proximity = 3, note = "Independent Paris rap of the same era, faithful to boom bap." },
+  { to = "la-caution", type = "scene", proximity = 3, note = "Part of the same independent Paris-area rap wave around 2000." },
+]

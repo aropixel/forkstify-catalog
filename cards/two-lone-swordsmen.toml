@@ -5,4 +5,26 @@ spotify = "33Ztukerf3He8FeKk5acn8"
 begin = "1996"
 origin = "London"
 
-tags = ["uk", "90s"]
+tags = ["electro", "idm", "downtempo", "techno", "uk", "90s"]
+
+tops = [
+  "Sex Beat",
+  "Rico's Helly",
+  "Hope We Never Surface",
+  "Glide by Shooting",
+  "Shack 54",
+  "The Lurch",
+  "Faux",
+  "Sick When We Kiss",
+  "Patient Saints",
+  "Get Out Of My Kingdom",
+]
+
+links = [
+  { to = "the-sabres-of-paradise", type = "similar", proximity = 5, note = "Andrew Weatherall's previous group, whose dark, dubby electronics lead straight into this one." },
+  { to = "radioactive-man", type = "similar", proximity = 4, note = "Keith Tenniswood's solo electro, with the same heavy bass and dry machine funk." },
+  { to = "autechre", type = "similar", proximity = 3, note = "Abstract, electro-rooted machine music, also on Warp in the same years." },
+  { to = "drexciya", type = "influence", proximity = 3, note = "The deep, aquatic Detroit electro echoed in the duo's Tiny Reminders period." },
+  { to = "red-snapper", type = "scene", proximity = 3, note = "London labelmates on Warp, mixing dark downtempo grooves with live playing." },
+  { to = "gun-club", type = "influence", proximity = 3, note = "The punk blues band whose \"Sex Beat\" they covered when they turned towards rock." },
+]
