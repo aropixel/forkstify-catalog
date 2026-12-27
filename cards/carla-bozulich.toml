@@ -5,4 +5,25 @@ spotify = "1J1ZZtNJAhoc2PJ3y5Un4Q"
 begin = "1965"
 origin = "New York"
 
-tags = ["us"]
+tags = ["experimental-rock", "art-rock", "alternative-country", "experimental", "us"]
+
+tops = [
+  "Evangelista I",
+  "Evangelista II",
+  "Baby, That's the Creeps",
+  "Steal Away",
+  "Pissing",
+  "Blue Eyes Crying in the Rain",
+  "Red Headed Stranger",
+  "Time of the Preacher",
+  "Can I Sleep In Your Arms?",
+  "Outside of Town",
+]
+
+links = [
+  { to = "silver-mt-zion", type = "scene", proximity = 3, note = "Constellation labelmates from Montreal, some of whose musicians played on her album Evangelista." },
+  { to = "jarboe", type = "similar", proximity = 4, note = "She has the same extreme, incantatory voice over dark experimental rock." },
+  { to = "diamanda-galas", type = "similar", proximity = 3, note = "Both turn gospel and blues into harrowing vocal performance." },
+  { to = "lydia-lunch", type = "similar", proximity = 3, note = "Both mix confrontational voice, spoken intensity and noisy art rock." },
+  { to = "xiu-xiu", type = "similar", proximity = 3, note = "They share a raw emotional exposure set against abrasive experimental sound." },
+]

@@ -4,4 +4,25 @@ mbid = "5b9f4aeb-48eb-45b4-b231-c5e2a5bd77d5"
 spotify = "6MoQZOH2KnQrJhVtO9VoXC"
 origin = "Teaneck"
 
-tags = ["us"]
+tags = ["hip-house", "hip-hop", "ballroom-house", "house", "us"]
+
+tops = [
+  "Don Dada",
+  "I Run This Club",
+  "Serve it Up",
+  "Svengali",
+  "Sip of My Sip",
+  "W4TN",
+  "Cakewalk",
+  "Luv Me Nots",
+  "New Phone (Who Dis)",
+  "Mind Reader",
+]
+
+links = [
+  { to = "le1f", type = "scene", proximity = 5, note = "Another openly gay rapper of the 2010s New York wave, rapping fast over club beats." },
+  { to = "mykki-blanco", type = "scene", proximity = 4, note = "They emerged together in the queer New York rap scene of the early 2010s." },
+  { to = "zebra-katz", type = "scene", proximity = 4, note = "He shares the New York ballroom references and dark club rap of the same moment." },
+  { to = "azealia-banks", type = "similar", proximity = 4, note = "She also raps with rapid-fire wit over house and ballroom beats." },
+  { to = "big-freedia", type = "similar", proximity = 3, note = "A fellow queer performer who makes commanding, high-energy rap for the dancefloor." },
+]

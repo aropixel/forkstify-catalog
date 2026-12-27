@@ -6,4 +6,27 @@ begin = "1910"
 end = "1992"
 origin = "New Orleans"
 
-tags = ["de"]
+tags = ["piano-blues", "boogie-woogie", "new-orleans-blues", "blues", "de"]
+
+tops = [
+  "Junker Blues",
+  "Walking the Blues",
+  "Nasty Boogie",
+  "T.B. Blues",
+  "Can’t Kick the Habit",
+  "Shake Baby Shake",
+  "Warehouse Man Blues",
+  "Dupree Shake Dance",
+  "Bad Blood",
+  "Stack‐o‐Lee",
+]
+
+links = [
+  { to = "fats-domino", type = "influence", proximity = 4, note = "His first hit, The Fat Man, reworks the melody of Dupree's Junker Blues." },
+  { to = "professor-longhair", type = "scene", proximity = 4, note = "Another New Orleans pianist rooted in the city's barrelhouse tradition, who drew on Junker Blues for Tipitina." },
+  { to = "memphis-slim", type = "similar", proximity = 4, note = "A blues and boogie pianist who also settled in Europe and built his later career there." },
+  { to = "roosevelt-sykes", type = "similar", proximity = 4, note = "A barrelhouse blues pianist with the same rolling style and bawdy humour." },
+  { to = "leroy-carr", type = "influence", proximity = 4, note = "His piano blues shaped Dupree, who recorded How Long Blues and other songs of his." },
+  { to = "sunnyland-slim", type = "similar", proximity = 3, note = "A pianist of the same generation who carried Southern barrelhouse piano into postwar blues." },
+  { to = "dr-john", type = "influence", proximity = 3, note = "He carried on the New Orleans junker piano tradition that Dupree put on record." },
+]

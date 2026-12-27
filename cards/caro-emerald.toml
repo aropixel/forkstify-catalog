@@ -5,4 +5,25 @@ spotify = "492hDmhPyuIjP3MgTcIqgm"
 begin = "1981"
 origin = "Amsterdam"
 
-tags = ["nl"]
+tags = ["jazz-pop", "electro-swing", "vocal-jazz", "pop", "nl"]
+
+tops = [
+  "A Night Like This",
+  "Back It Up",
+  "That Man",
+  "Stuck",
+  "Tangled Up",
+  "Liquid Lunch",
+  "Dr. Wanna Do",
+  "Riviera Life",
+  "Paris",
+  "Quicksand",
+]
+
+links = [
+  { to = "parov-stelar", type = "similar", proximity = 4, note = "He too brought vintage swing to modern dance beats and a wide European audience." },
+  { to = "caravan-palace", type = "similar", proximity = 4, note = "Leading electro swing band of the same years, who also remixed her Pack Up the Louie." },
+  { to = "swingrowers", type = "similar", proximity = 4, note = "They pair retro swing, a female voice and modern beats, and remixed her One Day." },
+  { to = "paloma-faith", type = "similar", proximity = 3, note = "She has a comparable retro glamour and jazz-tinged pop drama." },
+  { to = "imelda-may", type = "similar", proximity = 3, note = "She likewise revived 1950s sounds and style for a contemporary pop audience." },
+]
