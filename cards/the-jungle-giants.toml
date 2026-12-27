@@ -4,4 +4,25 @@ mbid = "5f57853c-8e3c-4ed3-b71c-a67787ab58c9"
 spotify = "6wFwvxJkurQPU2UdeD4qVt"
 begin = "2011"
 
-tags = ["au", "2010s"]
+tags = ["indie-pop", "indie-rock", "alternative-dance", "au", "2010s"]
+
+tops = [
+  "Heavy Hearted",
+  "Used to Be in Love",
+  "Feel the Way I Do",
+  "Sending Me Ur Loving",
+  "In Her Eyes",
+  "Treat You Right",
+  "She's a Riot",
+  "Bad Dream",
+  "On Your Way Down",
+  "Trippin Up",
+]
+
+links = [
+  { to = "ball-park-music", type = "scene", proximity = 4, note = "Brisbane indie pop band of the same generation, bright and melodic." },
+  { to = "san-cisco", type = "similar", proximity = 4, note = "Breezy Australian indie pop that also moved from guitars towards the dancefloor." },
+  { to = "lime-cordiale", type = "scene", proximity = 3, note = "Sunny, catchy Australian indie pop from the same festival circuit." },
+  { to = "two-door-cinema-club", type = "similar", proximity = 3, note = "Nimble guitar lines and danceable indie pop choruses." },
+  { to = "parcels", type = "similar", proximity = 3, note = "Australians who likewise blend band playing with disco and house grooves." },
+]

@@ -5,4 +5,27 @@ spotify = "2NOhotupwYbKRNJF7LMDPG"
 begin = "1991"
 origin = "New York"
 
-tags = ["us", "90s"]
+tags = ["punk-blues", "garage-rock", "blues-rock", "alternative-rock", "us", "90s"]
+
+tops = [
+  "Bellbottoms",
+  "Talk About the Blues",
+  "2 Kindsa Love",
+  "Magical Colors",
+  "Wail",
+  "Flavor",
+  "She Said",
+  "Blues X Man",
+  "Afro",
+  "Chicken Dog",
+]
+
+links = [
+  { to = "r-l-burnside", type = "influence", proximity = 4, note = "The Mississippi bluesman recorded A Ass Pocket of Whiskey with them." },
+  { to = "the-gories", type = "similar", proximity = 4, note = "Bass-less trio playing blues as primitive, dirty garage punk." },
+  { to = "the-cramps", type = "influence", proximity = 4, note = "Their trashy, theatrical take on old rock and roll paved the way for Spencer's." },
+  { to = "gun-club", type = "influence", proximity = 4, note = "Pioneers of the collision between punk and the blues." },
+  { to = "the-immortal-lee-county-killers", type = "similar", proximity = 4, note = "Southern punk blues with the same explosive distortion." },
+  { to = "the-white-stripes", type = "similar", proximity = 3, note = "Bass-less blues rock stripped to raw riffs and showmanship." },
+  { to = "the-black-keys", type = "similar", proximity = 3, note = "Gritty garage blues drawing on the same Mississippi hill country sources." },
+]

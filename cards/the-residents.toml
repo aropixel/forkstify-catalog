@@ -5,4 +5,26 @@ spotify = "0X7nkgtJrvXcn1W8lN9Mtm"
 begin = "1966"
 origin = "Shreveport"
 
-tags = ["us", "60s"]
+tags = ["experimental-rock", "avant-garde-pop", "art-rock", "experimental", "us", "60s"]
+
+tops = [
+  "Constantinople",
+  "Hello Skinny",
+  "Diskomo",
+  "Sinister Exaggerator",
+  "Blue Rosebuds",
+  "Smelly Tongues",
+  "Bach Is Dead",
+  "Semolina",
+  "Laughing Song",
+  "Satisfaction",
+]
+
+links = [
+  { to = "snakefinger", type = "scene", proximity = 5, note = "Their closest collaborator, a guitarist who recorded with them and on their label Ralph Records." },
+  { to = "renaldo-and-the-loaf", type = "similar", proximity = 5, note = "Ralph Records duo with the same warped voices, who made Title in Limbo with them." },
+  { to = "captain-beefheart-and-his-magic-band", type = "influence", proximity = 4, note = "Beefheart's crooked rhythms and surreal blues were an early model for them." },
+  { to = "tuxedomoon", type = "scene", proximity = 3, note = "San Francisco experimentalists released on Ralph Records at the turn of the 80s." },
+  { to = "primus", type = "influence", proximity = 3, note = "Bay Area oddballs who covered several Residents songs, including Hello Skinny." },
+  { to = "negativland", type = "similar", proximity = 3, note = "Bay Area satirists who also cut up and mock American pop culture." },
+]
