@@ -5,4 +5,27 @@ spotify = "0eVyjRhzZKke2KFYTcDkeu"
 begin = "1977"
 origin = "Beverly Hills"
 
-tags = ["us"]
+tags = ["hip-hop", "east-coast-hip-hop", "drumless-hip-hop", "instrumental-hip-hop", "us"]
+
+tops = [
+  "Hold You Down",
+  "Lose Your Life",
+  "The Type",
+  "Smoke Break",
+  "Scottie Pippen",
+  "E Coli",
+  "1985",
+  "That’ll Work",
+  "Calypso Gene",
+]
+
+links = [
+  { to = "roc-marciano", type = "similar", proximity = 5, note = "Shares the sparse, loop-driven street rap sound, and made The Elephant Man's Bones with him." },
+  { to = "boldy-james", type = "similar", proximity = 5, note = "His cold Detroit narratives are closely tied to Alchemist's beats, from The Price of Tea in China to Bo Jackson." },
+  { to = "mobb-deep", type = "influence", proximity = 4, note = "Alchemist became one of the main producers of their dark Queensbridge sound in the 2000s." },
+  { to = "dj-muggs", type = "influence", proximity = 4, note = "The Soul Assassins leader mentored him, and both make murky, psychedelic sample loops." },
+  { to = "madlib", type = "similar", proximity = 4, note = "Another Californian crate digger known for dusty, eccentric loops and full albums with a single rapper." },
+  { to = "evidence", type = "scene", proximity = 4, note = "A Los Angeles rapper and producer, and his longtime partner in Step Brothers." },
+  { to = "freddie-gibbs", type = "similar", proximity = 4, note = "Their joint albums Fetti and Alfredo set his hard rapping over Alchemist's soulful loops." },
+  { to = "westside-gunn", type = "similar", proximity = 4, note = "Griselda's grimy, drum-light rap lives in the same world as Alchemist's productions." },
+]

@@ -5,8 +5,26 @@ spotify = "7rewR1TVjhisjI6gauUamf"
 begin = "1960"
 origin = "New York"
 
-tags = ["us", "60s"]
+tags = ["brill-building", "pop", "r-and-b", "doo-wop", "us", "60s"]
 
 links = [
   { to = "phil-spector", type = "collab" },
+  { to = "the-ronettes", type = "scene", proximity = 5, note = "Labelmates at Philles, wrapped in the same Phil Spector Wall of Sound." },
+  { to = "darlene-love", type = "similar", proximity = 5, note = "The powerful Philles voice actually heard on He's a Rebel and He's Sure the Boy I Love." },
+  { to = "bob-b-soxx-and-the-blue-jeans", type = "scene", proximity = 4, note = "Another Philles act of 1962 and 1963 made with the same producer and studio musicians." },
+  { to = "the-chiffons", type = "scene", proximity = 5, note = "New York girl-group contemporaries with the same joyful teenage pop." },
+  { to = "the-shirelles", type = "influence", proximity = 4, note = "Their success set the model for the girl groups that followed." },
+  { to = "the-shangri-las", type = "similar", proximity = 4, note = "New York girl-group pop taken toward teenage melodrama." },
+]
+
+tops = [
+  "Then He Kissed Me",
+  "Da Doo Ron Ron",
+  "He's a Rebel",
+  "Uptown",
+  "He’s Sure the Boy I Love",
+  "There's No Other (Like My Baby)",
+  "He Hit Me (and It Felt Like a Kiss)",
+  "Little Boy",
+  "All Grown Up",
 ]
