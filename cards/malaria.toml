@@ -6,4 +6,25 @@ begin = "1981"
 end = "1984"
 origin = "Berlin"
 
-tags = ["de", "80s"]
+tags = ["neue-deutsche-welle", "post-punk", "dark-wave", "experimental", "de", "80s"]
+
+tops = [
+  "Kaltes klares Wasser",
+  "Your Turn to Run",
+  "Geld – Money",
+  "You You",
+  "Thrash Me",
+  "How Do You Like My New Dog?",
+  "Zarah",
+  "Eifersucht",
+]
+
+links = [
+  { to = "mania-d", type = "scene", proximity = 5, note = "The Berlin all-female group from which Malaria! directly grew, with the same raw, angular sound." },
+  { to = "matador", type = "similar", proximity = 4, note = "The Berlin trio that carried Malaria!'s dark, icy sound on into the 1980s." },
+  { to = "einsturzende-neubauten", type = "scene", proximity = 4, note = "Fellow figures of the early 1980s West Berlin underground, equally stark and physical." },
+  { to = "xmal-deutschland", type = "similar", proximity = 4, note = "Dark, driving German-language post-punk from a band founded by women in the same years." },
+  { to = "liaisons-dangereuses", type = "scene", proximity = 3, note = "Cold, hypnotic German electronics from the same early 1980s underground." },
+  { to = "die-todliche-doris", type = "scene", proximity = 3, note = "Art-minded provocateurs of the same West Berlin scene." },
+  { to = "chicks-on-speed", type = "influence", proximity = 3, note = "Their cover of \"Kaltes klares Wasser\" brought Malaria! to the electroclash generation." },
+]

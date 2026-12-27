@@ -5,4 +5,28 @@ spotify = "181bsRPaVXVlUKXrxwZfHK"
 begin = "1995"
 origin = "San Antonio"
 
-tags = ["us"]
+tags = ["southern-hip-hop", "trap", "hardcore-hip-hop", "pop-rap", "us"]
+
+tops = [
+  "Savage (remix)",
+  "WAP",
+  "Body",
+  "Savage",
+  "Hot Girl Summer",
+  "Mamushi",
+  "HISS",
+  "Big Ole Freak",
+  "Thot Shit",
+  "Sweetest Pie",
+]
+
+links = [
+  { to = "cardi-b", type = "similar", proximity = 5, note = "Her partner on \"WAP\" and \"Bongos\", with the same brash, explicit and chart-topping rap." },
+  { to = "city-girls", type = "similar", proximity = 4, note = "Southern women rapping about sex, money and confidence over bouncing club beats." },
+  { to = "glorilla", type = "similar", proximity = 4, note = "A forceful Southern voice who joined her on \"Wanna Be\" and on tour." },
+  { to = "latto", type = "similar", proximity = 4, note = "Sharp, assertive Southern rap from the same generation of women." },
+  { to = "nicki-minaj", type = "influence", proximity = 3, note = "She opened the pop charts to the generation of women rappers Megan belongs to." },
+  { to = "pimp-c", type = "influence", proximity = 4, note = "The Texas rapper she cites as a main inspiration, down to her Tina Snow alter ego." },
+  { to = "three-6-mafia", type = "influence", proximity = 3, note = "Their dark, raunchy Memphis rap runs through her beats and samples." },
+  { to = "trina", type = "influence", proximity = 3, note = "A Southern pioneer of the explicit, self-assured rap Megan took to the top." },
+]
