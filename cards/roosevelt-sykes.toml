@@ -6,4 +6,27 @@ begin = "1906"
 end = "1983"
 origin = "Arkansas"
 
-tags = ["us"]
+tags = ["piano-blues", "boogie-woogie", "blues", "jump-blues", "us"]
+
+tops = [
+  "\"44\" Blues",
+  "Night Time Is the Right Time",
+  "Drivin' Wheel",
+  "Sweet Old Chicago",
+  "Dirty Mother for You",
+  "Ice Cream Freezer",
+  "Boot That Thing",
+  "Henry Ford Blues",
+  "Set the Meat Outdoors",
+  "Gulf Port Boogie",
+]
+
+links = [
+  { to = "memphis-slim", type = "influence", proximity = 5, note = "Memphis Slim modelled his early piano style on Sykes, and both carried barrelhouse blues from the South to Chicago and Europe." },
+  { to = "little-brother-montgomery", type = "similar", proximity = 5, note = "Fellow Southern barrelhouse pianist, tied to the same \"44 Blues\" / \"Vicksburg Blues\" theme." },
+  { to = "sunnyland-slim", type = "similar", proximity = 4, note = "Another rolling, big-voiced blues pianist who went from the Delta to Chicago." },
+  { to = "walter-davis", type = "scene", proximity = 4, note = "St. Louis blues singer whom Sykes accompanied on piano on his first records." },
+  { to = "champion-jack-dupree", type = "similar", proximity = 4, note = "Humorous, hard-driving barrelhouse piano blues of the same generation." },
+  { to = "big-maceo", type = "similar", proximity = 4, note = "A leading piano bluesman of the 1940s, with the same powerful left hand." },
+  { to = "peetie-wheatstraw", type = "scene", proximity = 4, note = "Singer and pianist of the same St. Louis blues scene in the 1930s." },
+]
