@@ -5,4 +5,24 @@ spotify = "2feDdbD5araYcm6JhFHHw7"
 begin = "1989"
 origin = "Hackney"
 
-tags = ["uk"]
+tags = ["alternative-r-and-b", "electropop", "electronic", "cinematic-classical", "uk"]
+
+tops = [
+  "Jealous",
+  "Beneath Your Beautiful",
+  "Earthquake",
+  "Mount Everest",
+  "Still Don’t Know My Name",
+  "Formula",
+  "All For Us",
+  "Let the Sun Shine",
+  "Express Yourself",
+  "Never Felt So Alone",
+]
+
+links = [
+  { to = "tinie-tempah", type = "scene", proximity = 4, note = "London rapper of the same 2010s chart wave, whose breakthrough hit Pass Out Labrinth produced." },
+  { to = "emeli-sande", type = "scene", proximity = 3, note = "British soul-pop voice of the same early 2010s moment, singing on Labrinth's Beneath Your Beautiful." },
+  { to = "naughty-boy", type = "scene", proximity = 3, note = "British producer-artist of the same years, mixing soul vocals with big electronic pop." },
+  { to = "james-blake", type = "similar", proximity = 3, note = "London singer-producer who also sets a fragile soul voice against bold electronics." },
+]

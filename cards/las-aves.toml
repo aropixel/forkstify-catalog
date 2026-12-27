@@ -4,4 +4,19 @@ mbid = "92455d3c-2f65-473c-a71e-e23d55705d9e"
 spotify = "0bbL6moYLUu792U2ZdWgXU"
 begin = "2015"
 
-tags = ["fr", "2010s"]
+tags = ["indie-pop", "electropop", "synth-pop", "fr", "2010s"]
+
+tops = [
+  "N.E.M.",
+  "Die in Shanghai",
+  "Gasoline",
+  "Los Angeles",
+  "Antistar",
+  "A Change of Heart",
+  "You Need a Dog",
+  "Latin Lover",
+]
+
+links = [
+  { to = "la-femme", type = "scene", proximity = 3, note = "French band of the same 2010s indie generation, mixing synths, guitars and pop." },
+]

@@ -6,4 +6,9 @@ begin = "1996"
 end = "2005"
 origin = "Nancy"
 
-tags = ["fr", "90s"]
+tags = ["chanson-francaise", "folk-punk", "fr", "90s"]
+
+links = [
+  { to = "les-ogres-de-barback", type = "similar", proximity = 3, note = "French festive chanson of the same years, with acoustic instruments and a rebellious spirit." },
+  { to = "les-motives", type = "similar", proximity = 3, note = "Also gave old workers' and protest songs a festive new life, around the same time." },
+]
