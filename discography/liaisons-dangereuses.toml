@@ -1,0 +1,31 @@
+format = 1
+
+[[release]]
+mbid = "4c468ee9-0bda-385e-8c6e-07ad5ef07d9f"
+title = "Liaisons dangereuses"
+type = "album"
+date = "1981"
+spotify = "0CLrs7DbW00X29zA5XueEi"
+tracks = [
+  { n = 1, title = "Mystère dans le brouillard", mbid = "d7909e33-1a79-4fea-872a-8eaf37b358a4" },
+  { n = 2, title = "Los niños del parque", mbid = "7a5aaf17-f4fa-4706-938d-492d285232da" },
+  { n = 3, title = "Etre assis ou danser", mbid = "c34c2b68-3a8c-4547-88f8-96f259d56eb5" },
+  { n = 4, title = "Aperitif de la mort", mbid = "c7c0ee1d-9ca0-40fb-8848-0d92643b88e2" },
+  { n = 5, title = "Kess kill fé show", mbid = "290c2e1c-ed81-41b9-8ad4-8feb13fcbbae" },
+  { n = 6, title = "Peut être ... pas", mbid = "7002d092-d76e-4189-b3e6-8fae00bbf221" },
+  { n = 7, title = "Avant-après mars", mbid = "cd77585b-908e-4d1e-8c11-d52b07b5c3ec" },
+  { n = 8, title = "El macho y la nena", mbid = "5f6f4739-71b9-405b-91a5-c916fb9bcdfc" },
+  { n = 9, title = "Dupont", mbid = "7fae52a1-52b3-423b-a5dd-58999cc6ac26" },
+  { n = 10, title = "Liaisons dangereuses", mbid = "1e3d6836-e117-47a2-a859-4ed68cc6282f" },
+]
+
+[[release]]
+mbid = "9d9aff7d-55ef-3605-a0ff-d5cec9081520"
+title = "Los niños del parque"
+type = "single"
+date = "1981"
+tracks = [
+  { n = 1, title = "Los niños del parque", mbid = "7a5aaf17-f4fa-4706-938d-492d285232da" },
+  { n = 2, title = "Etre assis ou danser", mbid = "d4a975ae-83d3-4041-9566-a167c3eba6b8" },
+  { n = 3, title = "Mystère dans le brouillard", mbid = "dd70b2e5-4e55-457d-a385-d4a6cb12beda" },
+]

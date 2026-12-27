@@ -1,0 +1,65 @@
+format = 1
+
+[[release]]
+mbid = "b3711ee8-1b99-3be4-a865-02b2090aaf4c"
+title = "Debout là d’dans"
+type = "album"
+date = "2006-04-24"
+tracks = [
+  { n = 1, title = "Il était une fois", mbid = "8a30e38d-212a-4cf8-b583-56c0c5f7a406" },
+  { n = 2, title = "Balle populaire", mbid = "c12a942e-64b8-43c8-8b21-ad0a310d0947" },
+  { n = 3, title = "Lillo", mbid = "a8c4af21-aabf-469a-a635-0b856dfa53da" },
+  { n = 4, title = "Debout là d’dans", mbid = "75a93032-c982-4b1d-a046-f3731ed9db16" },
+  { n = 5, title = "Manich Mena", mbid = "740689e0-f169-49f9-b7be-2488ca1c5096" },
+  { n = 6, title = "Nos affaires", mbid = "811aae4b-12fc-4aec-984a-f8be767e6d24" },
+  { n = 7, title = "Avancer", mbid = "986658d4-20c6-45e3-ac63-e29e8066136b" },
+  { n = 8, title = "Torture Academy", mbid = "7c04a3c1-9247-4b86-ba50-b8b345d98e91" },
+  { n = 9, title = "Donnez-nous", mbid = "ef4edf73-23bc-488e-975d-ade2b929f3ba" },
+  { n = 10, title = "En haut de l’affiche", mbid = "bcdf836b-4360-45be-b26d-17cb835634ba" },
+  { n = 11, title = "Bagdad by Night", mbid = "59862f8d-a954-4057-9226-7e811d8ab621" },
+  { n = 12, title = "Sheherazade", mbid = "924694b4-e8ff-4089-8663-8913f56bd6c3" },
+  { n = 13, title = "Je ne suis pas un numéro", mbid = "449acc0e-c1ef-4383-9696-72125b3d7453" },
+  { n = 14, title = "Elle est belle la France", mbid = "65b03750-0f17-439b-98b1-94756ab81891" },
+  { n = 15, title = "Fallait pas nous inviter", mbid = "0c560cbb-bc02-45b4-8bbf-f7f541453560" },
+  { n = 16, title = "Si c’était le dernier...", mbid = "f69e6dde-e625-4411-96f0-d8afcc1a3445" },
+]
+
+[[release]]
+mbid = "cd487f7f-1f94-4210-9f3f-62a402c83f20"
+title = "Grain d'sel"
+type = "ep"
+date = "2007"
+tracks = [
+  { n = 1, title = "Grain d'sel", mbid = "c8fdc4fc-1c39-44d0-ac4c-0c550c7ff84e" },
+  { n = 2, title = "Dégage", mbid = "58f67b3a-7af5-43fb-b12e-f26a671b18c9" },
+  { n = 3, title = "Salutations révolutionnaires (feat Mouss & Hakim)", mbid = "363b3152-1e7b-49cf-82b6-5d35a4c430a2" },
+  { n = 4, title = "Ah si j'étais président (feat Jean-Michel Vermouten)", mbid = "30fbf367-8b16-4520-ba0c-6f66e7b942c0" },
+]
+
+[[release]]
+mbid = "94e79683-3808-367f-8787-b3ecfad32aeb"
+title = "Les bronzés font du ch'ti"
+type = "album"
+date = "2009-04-14"
+spotify = "6z4DSkOssF62TSLiOqk9M4"
+tracks = [
+  { n = 1, title = "Map de retour (intro)", mbid = "527732a6-b841-4b73-abc3-b014bf1655b5" },
+  { n = 2, title = "À l'abordage (Mazel-Na Thouar)", mbid = "20d1d0da-0012-48d1-b14f-32840e1fdcd1" },
+  { n = 3, title = "Appelle-moi camarade", mbid = "99b121db-9af2-4b03-8229-9af6e21be584" },
+  { n = 4, title = "La Merde du nord (Ch'tite interlude)", mbid = "1e5d535a-01bd-4e1c-8756-4664c3fe37c3" },
+  { n = 5, title = "Les bronzés font du ch'ti", mbid = "79bec72d-b4ad-4dd3-9d96-80f49b720fd1" },
+  { n = 6, title = "Chouffou Ma Sar (La Lettre)", mbid = "d6d7676c-fa27-449f-97b1-74b441242573" },
+  { n = 7, title = "Combien ça coute l'indifférence", mbid = "328435b0-1b7b-4c49-b0f5-a92367945f6a" },
+  { n = 8, title = "Profession saltimbanque, Part 1", mbid = "c66bf3ad-9c1d-4f3c-b667-a14dfdd39d26" },
+  { n = 9, title = "Profession saltimbanque, Part 2", mbid = "372e6785-a7b3-4320-aafc-56147927caf8" },
+  { n = 10, title = "Gduferavek", mbid = "623f21c7-d18e-4580-b581-38fc7dc312ed" },
+  { n = 11, title = "Bon dimanche sous vos applaudissements", mbid = "c4036828-2d9c-4473-afee-c92390c9217d" },
+  { n = 12, title = "La vie c'est pas facile", mbid = "ab91aedb-d0ad-4906-a4a0-5793e0aac977" },
+  { n = 13, title = "Palestine (N'har Jedid)", mbid = "6face6bd-2002-4fcc-bb08-bdee0d576386" },
+  { n = 14, title = "Ils disaient", mbid = "5f9a6105-fdda-4f89-b3f8-b0b4ea2b34d8" },
+  { n = 15, title = "Faudra faire avec", mbid = "7fd73dbe-eea6-4a34-ad13-cdbb87cdf827" },
+  { n = 16, title = "La chasse est ouverte", mbid = "c43d262e-683d-4af5-8b91-5a530d04c16b" },
+  { n = 17, title = "Un air de révolution", mbid = "a9cdfcf8-d828-449b-99d0-3b444f0ef958" },
+  { n = 18, title = "Pendant ce temps-là (outro)", mbid = "2c4bda91-b62d-4160-9131-0e9d4704f13a" },
+  { n = 19, title = "Salutations révolutionnaires", mbid = "363b3152-1e7b-49cf-82b6-5d35a4c430a2" },
+]

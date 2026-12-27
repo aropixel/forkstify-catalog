@@ -1,0 +1,215 @@
+format = 1
+
+[[release]]
+mbid = "c122e738-d3bb-4bb1-9196-601fde7cee43"
+title = "The High Road"
+type = "single"
+date = "2009-12-22"
+spotify = "3TK75CH42DheYwnxfYwuVr"
+tracks = [
+  { n = 1, title = "The High Road", mbid = "bd1599ab-10e4-4e40-9329-33d939af70fb" },
+]
+
+[[release]]
+mbid = "30a6e26d-055c-4be3-bcd2-c5b2a4ed147f"
+title = "Vaporize"
+type = "single"
+date = "2010-02-11"
+spotify = "02idCZ4f9aYsLqIFranXby"
+tracks = [
+  { n = 1, title = "Vaporize", mbid = "1ab79466-00b5-46b0-be2a-c2d395003bf9" },
+]
+
+[[release]]
+mbid = "56adea3a-ef22-47c0-a55a-50177092e30f"
+title = "Broken Bells"
+type = "album"
+date = "2010-03-05"
+spotify = "0X7WyEKdm5afGj1fmD7Blx"
+tracks = [
+  { n = 1, title = "The High Road", mbid = "bd1599ab-10e4-4e40-9329-33d939af70fb" },
+  { n = 2, title = "Vaporize", mbid = "1ab79466-00b5-46b0-be2a-c2d395003bf9" },
+  { n = 3, title = "Your Head Is on Fire", mbid = "0d3e516c-bc7a-4b7c-b98f-9ea9e068d2b2" },
+  { n = 4, title = "The Ghost Inside", mbid = "c618a091-e850-44a1-9e7e-ec90dfd0f312" },
+  { n = 5, title = "Sailing to Nowhere", mbid = "91a725e2-214f-4a84-bdbb-54dca40e5d7a" },
+  { n = 6, title = "Trap Doors", mbid = "15658687-52c8-4c9d-82f3-e7aa7d313650" },
+  { n = 7, title = "Citizen", mbid = "21a5606e-41c2-4603-8b17-087767872797" },
+  { n = 8, title = "October", mbid = "7f6488da-979c-4d21-a7a8-a48036aceb7a" },
+  { n = 9, title = "Mongrel Heart", mbid = "c44aa3f5-fb9f-44d7-a062-d4a96c617747" },
+  { n = 10, title = "The Mall & Misery", mbid = "89d84c6d-f577-4190-9cff-79372b42b90d" },
+]
+
+[[release]]
+mbid = "fb6317ad-631d-4b3f-a14f-994c229957c0"
+title = "The Ghost Inside"
+type = "single"
+date = "2010-06-25"
+spotify = "6qHUxOanTzC3zF9SFx01lS"
+tracks = [
+  { n = 1, title = "The Ghost Inside", mbid = "c618a091-e850-44a1-9e7e-ec90dfd0f312" },
+  { n = 2, title = "Meyrin Fields", mbid = "931c1bc2-feb3-4b15-8c25-4d881a1e9488" },
+]
+
+[[release]]
+mbid = "93e55019-53c6-406e-8c07-c7c7dfda78dc"
+title = "Meyrin Fields"
+type = "single"
+date = "2010-11-12"
+spotify = "7An0egewVhqmkkAbUl2MW1"
+tracks = [
+  { n = 1, title = "Meyrin Fields", mbid = "931c1bc2-feb3-4b15-8c25-4d881a1e9488" },
+]
+
+[[release]]
+mbid = "a667c877-4696-4b10-a9e7-264407d4b602"
+title = "Meyrin Fields"
+type = "ep"
+date = "2011-03-29"
+spotify = "74Duvq6GksnldghnjwYRdB"
+tracks = [
+  { n = 1, title = "Meyrin Fields", mbid = "931c1bc2-feb3-4b15-8c25-4d881a1e9488" },
+  { n = 2, title = "Windows", mbid = "169d5e5c-6c17-4adb-a159-b1c7a21287d3" },
+  { n = 3, title = "An Easy Life", mbid = "4ffc09a7-5423-427a-a946-4a68f98825aa" },
+  { n = 4, title = "Heartless Empire", mbid = "889117aa-74d9-44c5-b2a8-b518c06b1d1e" },
+]
+
+[[release]]
+mbid = "fa90ac9a-0d53-4191-8998-9aeb76b032e8"
+title = "Holding On for Life"
+type = "single"
+date = "2013-11-05"
+spotify = "5AwxvYfWQtz0RriJfLJDYK"
+tracks = [
+  { n = 1, title = "Holding On for Life", mbid = "002b47ba-4343-4243-bf29-c44e48993d9e" },
+]
+
+[[release]]
+mbid = "dfab7032-b932-41ec-afa1-2a7cff4198bf"
+title = "After the Disco"
+type = "single"
+date = "2014-01-07"
+spotify = "0FSewyWQcGXldg7piFwMV3"
+tracks = [
+  { n = 1, title = "After the Disco", mbid = "c4f029ae-1b25-4973-87d7-0f33ff297fa5" },
+]
+
+[[release]]
+mbid = "0267ecaf-1fbc-4e0e-bc07-86520172b269"
+title = "After the Disco"
+type = "album"
+date = "2014-01-30"
+spotify = "0cjMGmZKB9ZWzcb0VcASpf"
+tracks = [
+  { n = 1, title = "Perfect World", mbid = "39a85180-b8d3-47e1-a62d-72d250e6c1a4" },
+  { n = 2, title = "After the Disco", mbid = "c4f029ae-1b25-4973-87d7-0f33ff297fa5" },
+  { n = 3, title = "Holding on for Life", mbid = "002b47ba-4343-4243-bf29-c44e48993d9e" },
+  { n = 4, title = "Leave It Alone", mbid = "f371e4ef-67ee-4c04-b6e6-a99df4fc67a2" },
+  { n = 5, title = "The Changing Lights", mbid = "a7ddebd0-616c-4419-8f18-1fb107cc0da8" },
+  { n = 6, title = "Control", mbid = "4d5c970c-bd7e-48c1-8afa-d3c7a3bda581" },
+  { n = 7, title = "Lazy Wonderland", mbid = "af4d1553-be85-4e8f-b266-093bdd4a9ada" },
+  { n = 8, title = "Medicine", mbid = "a49368df-0391-44af-8c3f-93330091fe8e" },
+  { n = 9, title = "No Matter What You’re Told", mbid = "5d960fb3-88b1-433c-ba42-3953cb210183" },
+  { n = 10, title = "The Angel and the Fool", mbid = "6ee15730-28df-440e-97d6-674bb2cbb9f1" },
+  { n = 11, title = "The Remains of Rock & Roll", mbid = "5aecedaa-028c-42d8-98ab-f45df66d3eca" },
+]
+
+[[release]]
+mbid = "6bcd42c4-f619-4b8c-a2e0-93a3dc712f3d"
+title = "Perfect World"
+type = "single"
+date = "2014-01-31"
+spotify = "16L4hYjRoilob62k91seBJ"
+tracks = [
+  { n = 1, title = "Perfect World", mbid = "39a85180-b8d3-47e1-a62d-72d250e6c1a4" },
+]
+
+[[release]]
+mbid = "70e26e68-1085-491f-b653-9216c941c3dc"
+title = "Control"
+type = "single"
+date = "2014-08-25"
+tracks = [
+  { n = 1, title = "Control (Album Version)", mbid = "4d5c970c-bd7e-48c1-8afa-d3c7a3bda581" },
+  { n = 2, title = "Control (Midnight Mix)", mbid = "62a69929-29af-4bd3-ba4c-4e74ce2c1b0a" },
+]
+
+[[release]]
+mbid = "a0861b77-bdd5-473d-8562-1202c80b7e4d"
+title = "It’s That Talk Again"
+type = "single"
+date = "2015-09-25"
+spotify = "7JI8FoL3XNiXp0lRdFGCta"
+tracks = [
+  { n = 1, title = "It’s That Talk Again", mbid = "f8b0414b-b7cc-4025-89ca-8a9c724448ee" },
+]
+
+[[release]]
+mbid = "4e61cfd0-c80b-4a2c-993e-ab430990e12c"
+title = "Shelter"
+type = "single"
+date = "2018-12-07"
+spotify = "4mYvYnX8cLr4w2UjmkpjnU"
+tracks = [
+  { n = 1, title = "Shelter", mbid = "806fd123-33ed-4d7b-94c6-92ca83fa7222" },
+]
+
+[[release]]
+mbid = "718b9cc9-8d44-49f3-9f9c-9f86cda79faf"
+title = "Good Luck"
+type = "single"
+date = "2019-09-27"
+spotify = "1HXt6ZlEaXQEEt1YjxHUPy"
+tracks = [
+  { n = 1, title = "Good Luck", mbid = "218aa9b7-5838-466f-b448-f0b76f460094" },
+]
+
+[[release]]
+mbid = "b0e65358-06e1-49e0-abdd-cab8c05d0137"
+title = "We’re Not In Orbit Yet…"
+type = "single"
+date = "2022-06-29"
+spotify = "1BvFdIWtys20Hm0sFVeqeT"
+tracks = [
+  { n = 1, title = "We’re Not In Orbit Yet…", mbid = "5466d5ed-a9af-49f7-b275-f5e918bec942" },
+]
+
+[[release]]
+mbid = "98367310-7fa4-47b8-b1b6-6a47b576dcd1"
+title = "Saturdays"
+type = "single"
+date = "2022-08-10"
+spotify = "26yeOGjAAvWuonpIdyDBcO"
+tracks = [
+  { n = 1, title = "Saturdays", mbid = "ff37061a-8e2e-49cd-9d59-7371851acb2a" },
+  { n = 2, title = "We’re Not In Orbit Yet…", mbid = "5466d5ed-a9af-49f7-b275-f5e918bec942" },
+]
+
+[[release]]
+mbid = "f1f1ee09-ce17-4770-a2af-bf320b832bf2"
+title = "Love on the Run"
+type = "single"
+date = "2022-09-21"
+spotify = "6aVblMt9BkzGxjEhx3Ul8g"
+tracks = [
+  { n = 1, title = "Love on the Run", mbid = "1043f827-9da7-4042-8ff3-458455c87c30" },
+  { n = 2, title = "Saturdays", mbid = "ff37061a-8e2e-49cd-9d59-7371851acb2a" },
+  { n = 3, title = "We’re Not In Orbit Yet…", mbid = "5466d5ed-a9af-49f7-b275-f5e918bec942" },
+]
+
+[[release]]
+mbid = "f7df8939-e3ba-4ec7-a434-4bbc16110360"
+title = "Into the Blue"
+type = "album"
+date = "2022-10-07"
+spotify = "2CKqapMPL6O0T8cqvFmyVz"
+tracks = [
+  { n = 1, title = "Into the Blue", mbid = "21136eb3-e9f7-44cf-aabe-40e7f048b079" },
+  { n = 2, title = "We’re Not in Orbit Yet…", mbid = "5466d5ed-a9af-49f7-b275-f5e918bec942" },
+  { n = 3, title = "Invisible Exit", mbid = "12459fc9-71de-4ea0-ae16-a418f5e3bd25" },
+  { n = 4, title = "Love on the Run", mbid = "1043f827-9da7-4042-8ff3-458455c87c30" },
+  { n = 5, title = "One Night", mbid = "90dc1e7b-72a3-4999-a2a7-c9c5cba21d37" },
+  { n = 6, title = "Saturdays", mbid = "ff37061a-8e2e-49cd-9d59-7371851acb2a" },
+  { n = 7, title = "Forgotten Boy", mbid = "3fcfd3fa-57d1-4c36-aeed-de2b3ce01970" },
+  { n = 8, title = "The Chase", mbid = "880e7596-eeb2-415e-8019-4ea726eab21a" },
+  { n = 9, title = "Fade Away", mbid = "33342dc0-fbf6-4246-bf82-d51be8fe36a0" },
+]

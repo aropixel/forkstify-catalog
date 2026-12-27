@@ -1,0 +1,302 @@
+format = 1
+
+[[release]]
+mbid = "0f0a12f8-fd66-43da-9b42-c6595887d331"
+title = "My Body"
+type = "single"
+date = "2010-09-28"
+spotify = "7Lyz9naTTPu0V8jOJS6Cqi"
+tracks = [
+  { n = 1, title = "My Body", mbid = "36ea278a-3a02-4d47-b0df-08d91b50a5be" },
+]
+
+[[release]]
+mbid = "e6636bee-0c8d-422f-8926-1b6e4f2591bd"
+title = "Young the Giant"
+type = "album"
+date = "2010-10-25"
+spotify = "2ww7MYrkExsljnKhcINDse"
+tracks = [
+  { n = 1, title = "Apartment", mbid = "36b69ee6-3a18-4acd-9a37-a30a8d042e82" },
+  { n = 2, title = "My Body", mbid = "36ea278a-3a02-4d47-b0df-08d91b50a5be" },
+  { n = 3, title = "I Got", mbid = "9d850353-cb20-40cf-9d2a-bd6503910700" },
+  { n = 4, title = "Cough Syrup", mbid = "e7b133cb-1be6-441d-8d62-99b859681283" },
+  { n = 5, title = "God Made Man", mbid = "50fc6dae-04c4-4de1-a2bf-eaa4955d7908" },
+  { n = 6, title = "12 Fingers", mbid = "e60629b1-706e-46a2-a873-b7fc7a21d0cb" },
+  { n = 7, title = "Strings", mbid = "93bbdd2b-d9b5-4a0c-9021-87d81e1e4a40" },
+  { n = 8, title = "Your Side", mbid = "09bf58fe-5e6e-4117-887b-92c95addeed5" },
+  { n = 9, title = "Garands", mbid = "7820566f-d413-424b-af65-6ef20884d178" },
+  { n = 10, title = "St. Walker", mbid = "c1985d08-e0f5-4a7e-8d7c-51bf47a5072f" },
+  { n = 11, title = "Islands", mbid = "25fc172c-eb51-4de2-b1e3-115148203d1b" },
+  { n = 12, title = "Guns Out", mbid = "f00146d9-d904-41e7-be50-9b7ac6602ff7" },
+]
+
+[[release]]
+mbid = "a2697e26-51c6-4908-9557-2ee8bdfe37f0"
+title = "Cough Syrup"
+type = "single"
+date = "2011-08-19"
+tracks = [
+  { n = 1, title = "Cough Syrup", mbid = "46a5d8a4-3bbb-4d6d-b7d2-5cfb57a5933c" },
+]
+
+[[release]]
+mbid = "841184a2-ba8c-4383-8e3f-6bc06c870228"
+title = "Remix EP"
+type = "ep"
+date = "2011-09"
+tracks = [
+  { n = 1, title = "My Body (Two Door Cinema club remix)", mbid = "2fc6222e-919f-492f-a87e-fbe37b0825b8" },
+  { n = 2, title = "My Body (Tokyo Police club remix)", mbid = "3446d081-4e4f-46fb-bc70-abc0491df8bf" },
+  { n = 3, title = "Cough Syrup (Ra Ra Riot remix)", mbid = "fed4de47-5216-4a71-8b96-47139df64003" },
+  { n = 4, title = "Apartment (Captain Cuts remix)", mbid = "4b04a63d-fe02-4961-81a1-a799eef54622" },
+  { n = 5, title = "My Body (K. Flay remix)", mbid = "88d55b18-ab34-4cc4-a464-b6767613b3a2" },
+  { n = 6, title = "Islands (Tapioca and the Flea remix)", mbid = "8db21012-cd6d-4386-8f12-d2437b328bf0" },
+  { n = 7, title = "I Got (DADO remix)", mbid = "1694b431-d84a-46de-92ac-1ad7cb998027" },
+  { n = 8, title = "Islands (Cahb remix)", mbid = "184afeeb-0914-4493-a49e-7ddc222b4f9f" },
+]
+
+[[release]]
+mbid = "0a57ce2e-9c35-4466-8917-9a47fd762210"
+title = "Mind Over Matter"
+type = "album"
+date = "2014-01-21"
+spotify = "3cSzKBfylctgJwqorcNEo2"
+tracks = [
+  { n = 1, title = "Slow Dive", mbid = "6c0782fe-b60e-4fc8-8ee7-c50e270abc71" },
+  { n = 2, title = "Anagram", mbid = "8b60a2d6-b495-42a6-8e71-9676c57d8061" },
+  { n = 3, title = "It's About Time", mbid = "884d7c0d-c927-4ea0-9acc-a59c255de4d0" },
+  { n = 4, title = "Crystallized", mbid = "b4b4e0bf-dd6d-49d6-8b0e-7b2beb18a085" },
+  { n = 5, title = "Mind Over Matter", mbid = "1f85b212-e062-46b7-b8bc-ec278293f657" },
+  { n = 6, title = "Daydreamer", mbid = "48b98f2c-fd3f-4400-b98b-1265af34ad11" },
+  { n = 7, title = "Firelight", mbid = "8976a9bb-d1e1-42de-9df6-8317756aa31a" },
+  { n = 8, title = "Camera", mbid = "da4ee6e0-997a-44b9-9038-a719117f91fd" },
+  { n = 9, title = "In My Home", mbid = "45233424-cf45-4cfd-a5df-51e6f8019595" },
+  { n = 10, title = "Eros", mbid = "92fc0d01-3eeb-4a05-8680-56030f4ffc4d" },
+  { n = 11, title = "Teachers", mbid = "458b9030-78cc-40f1-93fc-1d98dea3180f" },
+  { n = 12, title = "Waves", mbid = "9a8f45f6-5d29-40b3-9045-6f6a11ab7e53" },
+  { n = 13, title = "Paralysis", mbid = "ef1dbb5d-5b65-4d68-83c3-00c74ae8eff2" },
+]
+
+[[release]]
+mbid = "c3b87ab1-8612-4671-a69c-99269f405300"
+title = "Mirrorball"
+type = "single"
+date = "2015-04-18"
+tracks = [
+  { n = 1, title = "Mirrorball", mbid = "293b6e66-e079-4f56-aefb-4460d6df7eb7" },
+  { n = 2, title = "Mind Over Matter (Evolution Tour version)", mbid = "8fdd7fa1-1dcc-4d22-8abd-6b07e16eb0f1" },
+]
+
+[[release]]
+mbid = "d83c538b-fb29-49d4-8f37-f13a7c40dcbb"
+title = "Home of the Strange"
+type = "album"
+date = "2016-08-12"
+spotify = "3PYk8e7eo2t5CA1Y3AvhaG"
+tracks = [
+  { n = 1, title = "Amerika", mbid = "9d249459-ab76-4b8d-9b22-ab78d649abe2" },
+  { n = 2, title = "Something to Believe In", mbid = "0e8b08b3-bf84-4ca2-ad15-ddd5c979e2c0" },
+  { n = 3, title = "Elsewhere", mbid = "673877b3-a651-4226-8765-c518d061796c" },
+  { n = 4, title = "Mr. Know‐It‐All", mbid = "81e69714-9717-4572-83bc-5da3e99bd2a6" },
+  { n = 5, title = "Jungle Youth", mbid = "54659009-948d-4ae6-8f98-cf55019d20cc" },
+  { n = 6, title = "Titus Was Born", mbid = "5bc749c8-f1b2-4a5d-9f31-3d16c040afbf" },
+  { n = 7, title = "Repeat", mbid = "f6999d6a-46c8-4590-aa09-496f9f949f08" },
+  { n = 8, title = "Silvertongue", mbid = "7f6c6f02-ee59-4dce-9667-24afbf868e77" },
+  { n = 9, title = "Art Exhibit", mbid = "b8f7f65f-7e87-4e81-a0cd-3df779574eae" },
+  { n = 10, title = "Nothing’s Over", mbid = "ec8711a8-4486-49ff-aecd-9f39d9637d01" },
+  { n = 11, title = "Home of the Strange", mbid = "a8eab56e-56fd-4cdf-8a67-5850e5685d65" },
+]
+
+[[release]]
+mbid = "42b362e1-9ecf-4489-aa6c-a56375b1080c"
+title = "Simplify"
+type = "single"
+date = "2018-06-14"
+tracks = [
+  { n = 1, title = "Simplify", mbid = "0a3d1ec0-026d-4533-adf5-e5c1194aeac9" },
+]
+
+[[release]]
+mbid = "26d21e99-ee23-4d93-b986-1d14357447a1"
+title = "Heat of the Summer"
+type = "single"
+date = "2018-09-21"
+tracks = [
+  { n = 1, title = "Heat of the Summer", mbid = "47797273-1523-430c-a1de-64de3b5a4252" },
+]
+
+[[release]]
+mbid = "ac1046bb-b0e0-4339-9bee-75d01201991a"
+title = "Mirror Master"
+type = "album"
+date = "2018-10-12"
+spotify = "6blMxezujKgPe8HjHNveuG"
+tracks = [
+  { n = 1, title = "Superposition", mbid = "e2bee8f8-5d2e-45c8-8399-d1c93d052493" },
+  { n = 2, title = "Simplify", mbid = "0a3d1ec0-026d-4533-adf5-e5c1194aeac9" },
+  { n = 3, title = "Call Me Back", mbid = "51ee78bd-1a7a-4830-9d22-a6b24b0d0890" },
+  { n = 4, title = "Heat of the Summer", mbid = "47797273-1523-430c-a1de-64de3b5a4252" },
+  { n = 5, title = "Oblivion", mbid = "e589d853-92be-4d42-bfbe-d59d7a7c79ac" },
+  { n = 6, title = "Darkest Shade of Blue", mbid = "140b1933-72c4-46a6-9f0d-49c5c48cde23" },
+  { n = 7, title = "Brother’s Keeper", mbid = "08a4c9d4-f1eb-4664-8037-6d09910cdd2e" },
+  { n = 8, title = "Glory", mbid = "57eeb069-27d8-4dd1-9817-412bc60de9f3" },
+  { n = 9, title = "Tightrope", mbid = "cfdd86a2-d3b2-439f-acc1-aa374205ca26" },
+  { n = 10, title = "Panoramic Girl", mbid = "925dd594-96d9-46d9-9593-08194c073ad3" },
+  { n = 11, title = "You + I", mbid = "aa8b08da-6e03-4ae2-8434-5f0530c73314" },
+  { n = 12, title = "Mirror Master", mbid = "e79281e5-5c71-4bbe-9aa8-8a96471462d4" },
+]
+
+[[release]]
+mbid = "f4fabbc7-bcf3-4dd1-b878-ff74ab5be5c8"
+title = "Superposition"
+type = "single"
+date = "2019-04-12"
+spotify = "5At8QTL1UoVfkMbK1QyN5N"
+tracks = [
+  { n = 1, title = "Superposition (Reflection)", mbid = "0e96edd6-442b-4f87-88cb-4a1711accd02" },
+  { n = 2, title = "Superposition", mbid = "e2bee8f8-5d2e-45c8-8399-d1c93d052493" },
+  { n = 3, title = "Superposition (reprise)", mbid = "72f1c603-b56d-4d2a-8571-b8448022da1f" },
+]
+
+[[release]]
+mbid = "f17ddc90-47b3-4b00-b4fc-f02f60f8c857"
+title = "Wake Up"
+type = "single"
+date = "2022-06-15"
+spotify = "635iu3VXqCVPvUJvOoCDB9"
+tracks = [
+  { n = 1, title = "Wake Up", mbid = "3e84da2c-4abb-4b8a-903a-b030cc7e579b" },
+]
+
+[[release]]
+mbid = "7ed4c81f-a884-4fa0-9468-9692ac6a688b"
+title = "ACT I: ORIGINS"
+type = "ep"
+date = "2022-07-15"
+spotify = "68azlgNVhA5BdkZlMtF1z8"
+tracks = [
+  { n = 1, title = "American Bollywood", mbid = "1993d1ba-e2f3-4605-91ee-51dc4f0b2a3e" },
+  { n = 2, title = "Wake Up", mbid = "3e84da2c-4abb-4b8a-903a-b030cc7e579b" },
+  { n = 3, title = "Tomorrow", mbid = "57adf545-fc11-4614-8400-9442bd18c025" },
+  { n = 4, title = "Guardian Angel", mbid = "d23a81ec-3b01-48f7-b584-298457550fd6" },
+]
+
+[[release]]
+mbid = "658041ed-a3f4-4e12-9c7a-018851e7d31e"
+title = "ACT II: EXILE"
+type = "ep"
+date = "2022-08-12"
+spotify = "2N3H5myg0DidN2t5XejOWT"
+tracks = [
+  { n = 1, title = "My Way", mbid = "51ee8c70-004e-48ae-9551-9038146e0dc2" },
+  { n = 2, title = "Insomnia", mbid = "638c21ef-c033-48ab-88c7-41007d65472d" },
+  { n = 3, title = "Tonight", mbid = "11d78d9b-a5f1-4ce4-be2b-2a91823126e5" },
+  { n = 4, title = "The Walk Home", mbid = "f4d77f23-2183-49e2-80f4-cc008f9c199f" },
+]
+
+[[release]]
+mbid = "f6d61657-5276-41ff-859d-610dd4b6c25a"
+title = "ACT III: BATTLE"
+type = "ep"
+date = "2022-10-07"
+spotify = "5T2o07VH54oFcmkbwQOlGF"
+tracks = [
+  { n = 1, title = "Dollar $tore", mbid = "36e43454-547a-42ea-8848-68ddf2b4649d" },
+  { n = 2, title = "Cult of Personality", mbid = "7f9e9cec-99aa-46b8-87c1-81cd0bffd187" },
+  { n = 3, title = "I Bite", mbid = "7ea74289-7fd4-4296-afec-f45034abfeb2" },
+  { n = 4, title = "Dancing in the Rain", mbid = "ab60d11d-02c3-41ac-be97-079e67ce0f6a" },
+]
+
+[[release]]
+mbid = "0b904cf1-fdd6-4b77-a461-d08adea79fb8"
+title = "American Bollywood"
+type = "album"
+date = "2022-11-16"
+spotify = "78F0kmsAMlPgTYqdr8VaDd"
+tracks = [
+  { n = 1, title = "American Bollywood", mbid = "1993d1ba-e2f3-4605-91ee-51dc4f0b2a3e" },
+  { n = 2, title = "Wake Up", mbid = "3e84da2c-4abb-4b8a-903a-b030cc7e579b" },
+  { n = 3, title = "Tomorrow", mbid = "57adf545-fc11-4614-8400-9442bd18c025" },
+  { n = 4, title = "Guardian Angel", mbid = "d23a81ec-3b01-48f7-b584-298457550fd6" },
+  { n = 5, title = "My Way", mbid = "51ee8c70-004e-48ae-9551-9038146e0dc2" },
+  { n = 6, title = "Insomnia", mbid = "638c21ef-c033-48ab-88c7-41007d65472d" },
+  { n = 7, title = "Tonight", mbid = "11d78d9b-a5f1-4ce4-be2b-2a91823126e5" },
+  { n = 8, title = "The Walk Home", mbid = "f4d77f23-2183-49e2-80f4-cc008f9c199f" },
+  { n = 9, title = "Dollar $tore", mbid = "36e43454-547a-42ea-8848-68ddf2b4649d" },
+  { n = 10, title = "Cult of Personality", mbid = "7f9e9cec-99aa-46b8-87c1-81cd0bffd187" },
+  { n = 11, title = "I Bite", mbid = "7ea74289-7fd4-4296-afec-f45034abfeb2" },
+  { n = 12, title = "Dancing in the Rain", mbid = "ab60d11d-02c3-41ac-be97-079e67ce0f6a" },
+  { n = 13, title = "Happy", mbid = "90c8a3bc-0f13-4464-8f4b-471cf628d135" },
+  { n = 14, title = "Commotion", mbid = "79051496-deff-4edb-962e-e150b52bc56e" },
+  { n = 15, title = "Otherside", mbid = "40aa70c2-9574-4224-8f3b-7d76ac2913ca" },
+  { n = 16, title = "Same Folk", mbid = "963f6958-edab-4c45-ab02-0da2e0c3af47" },
+]
+
+[[release]]
+mbid = "bef1f32a-522d-4392-b85a-eedc71de145a"
+title = "Both Sides"
+type = "ep"
+date = "2023-06-02"
+tracks = [
+  { n = 1, title = "Dancing in the Rain (live at Sunset Sound)", mbid = "bfee49f0-8937-4fb6-b055-ad2233beeea3" },
+  { n = 2, title = "The Walk Home (acoustic)", mbid = "416b08c4-dda2-4bc2-b5fd-2a6a4698f336" },
+  { n = 3, title = "Both Sides Now (live at Sunset Sound)", mbid = "1f6850b5-ad9a-4b61-ad88-08dd61594215" },
+  { n = 4, title = "The Walk Home (Reflections)", mbid = "f19d5912-617b-47b3-b872-f44dc429c7fa" },
+]
+
+[[release]]
+mbid = "8af0c392-ffcc-424e-a100-1475c00c1adb"
+title = "Mind Over Matter (In the Open)"
+type = "single"
+date = "2025-08-01"
+tracks = [
+  { n = 1, title = "Mind Over Matter (In the Open)", mbid = "5939c493-d10f-4449-a0dc-51e74a5a31cd" },
+]
+
+[[release]]
+mbid = "c5cfe510-37e2-4fe6-a61a-652394d3c7b7"
+title = "Firelight"
+type = "single"
+date = "2025-12-12"
+tracks = [
+  { n = 1, title = "Firelight", mbid = "09346aec-a4c4-4a1e-a28c-5ba1cfb0b9e1" },
+]
+
+[[release]]
+mbid = "1bf2e345-bd65-4d95-9df4-0cfc317743cf"
+title = "Different Kind of Love"
+type = "single"
+date = "2026-02-06"
+tracks = [
+  { n = 1, title = "Different Kind of Love", mbid = "d3c27e06-9635-4dea-be0d-7288c0c53015" },
+]
+
+[[release]]
+mbid = "ca30e521-cd8b-4c84-8568-a43d5fd3ea2e"
+title = "Bitter Fruit"
+type = "single"
+date = "2026-03-20"
+tracks = [
+  { n = 1, title = "Bitter Fruit", mbid = "54054848-3c44-45db-8374-a2730fc52d27" },
+]
+
+[[release]]
+mbid = "38b92b79-fc00-4084-8f96-6218f1f322bf"
+title = "Victory Garden"
+type = "album"
+date = "2026-04-24"
+spotify = "70ch2R18v3Zho0SlcN4CAN"
+tracks = [
+  { n = 1, title = "Evergreen", mbid = "38c0aa6b-a12a-42cc-ace3-375ca0aaf10c" },
+  { n = 2, title = "Different Kind of Love", mbid = "72963941-9cf4-435f-9c2e-e9e416ea62a7" },
+  { n = 3, title = "Bitter Fruit", mbid = "b795afae-23ad-45e8-9bfb-b3ce8e1196ab" },
+  { n = 4, title = "Already There", mbid = "44232668-ebe6-439f-a511-a997147dea5d" },
+  { n = 5, title = "Ships Passing", mbid = "62c8c920-6b23-444d-a3f3-5ba6b296f8e1" },
+  { n = 6, title = "This Too Shall Pass", mbid = "f3b89e88-6bba-4354-985b-29ef8d5260c3" },
+  { n = 7, title = "Mona Lisa", mbid = "1508ede4-1643-4a9d-8a2f-7295d97717a7" },
+  { n = 8, title = "God as Witness", mbid = "99a41b8e-f683-4cbf-ba45-8d2a0c54ab77" },
+  { n = 9, title = "Are You With Me?", mbid = "48922a7e-48a6-457c-96f4-6a66e4c5e30a" },
+  { n = 10, title = "The Garden", mbid = "1fe48010-f648-45fb-9017-f50509ddd215" },
+  { n = 11, title = "Life Is a Long Goodbye", mbid = "d7b4a081-d28b-411e-b262-bf74f6c063e4" },
+]
