@@ -3,4 +3,16 @@ name = "Astaffort Mods"
 mbid = "ab94692b-e413-4fbc-b42f-41702e741a93"
 spotify = "3nvPQyMKNkfmvoQjmPtNPz"
 
-tags = []
+tags = ["post-punk", "electropunk", "comedy"]
+
+tops = [
+  "Piqueboufigue",
+  "Le 47",
+  "Champignon",
+  "CR47",
+  "Le Shift",
+]
+
+links = [
+  { to = "sleaford-mods", type = "influence", proximity = 5, note = "The duo's name and formula, ranting speech over raw minimal loops, come straight from the Nottingham pair." },
+]

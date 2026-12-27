@@ -5,4 +5,24 @@ spotify = "0kg7oDpSOP5V6IClysbqEp"
 begin = "1974"
 origin = "Paris"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "chamber-pop", "art-pop", "fr"]
+
+tops = [
+  "France culture",
+  "Je vais au cinéma",
+  "Mémé 68",
+  "L'Origine du monde",
+  "Reproductions",
+  "My Space Oddity",
+  "Imbécile heureux",
+  "Risotto aux courgettes",
+  "Pépé 44",
+  "Portrait du jeune homme en artiste",
+]
+
+links = [
+  { to = "benjamin-biolay", type = "similar", proximity = 4, note = "Literate, orchestrated French pop of the same generation, half sung and half spoken." },
+  { to = "vincent-delerm", type = "similar", proximity = 4, note = "Songs steeped in cinema, cultural references and the manners of the French middle class." },
+  { to = "bertrand-burgalat", type = "similar", proximity = 3, note = "Elegant Parisian pop with retro arrangements inherited from 1960s and 1970s soundtracks." },
+  { to = "sebastien-tellier", type = "scene", proximity = 3, note = "A Parisian contemporary who also blends lush 1970s-style strings and keyboards with ironic character pop." },
+]
