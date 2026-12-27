@@ -5,4 +5,26 @@ spotify = "1GJ1uwDfaA8GVVpVc2I2d2"
 begin = "2013"
 origin = "Wollongong"
 
-tags = ["au", "2010s"]
+tags = ["indie-rock", "garage-rock", "surf-rock", "slacker-rock", "au", "2010s"]
+
+tops = [
+  "I Need a Woman",
+  "Seaweed",
+  "So Tired",
+  "Join the Club",
+  "Homely Feeling",
+  "I Wanna Be Everybody",
+  "I Missed Out",
+  "Itch",
+  "Jump the Gun",
+  "Good Eye",
+]
+
+links = [
+  { to = "skegss", type = "scene", proximity = 5, note = "Coastal New South Wales surf and garage rock of the same generation." },
+  { to = "dune-rats", type = "scene", proximity = 4, note = "Australian garage punk with the same laid-back, party-loving spirit." },
+  { to = "the-gooch-palms", type = "scene", proximity = 3, note = "Garage duo from the New South Wales coast, active in the same years." },
+  { to = "wavves", type = "similar", proximity = 4, note = "Fuzzy, sunny surf-tinged garage rock with catchy melodies." },
+  { to = "fidlar", type = "similar", proximity = 3, note = "Skate and surf garage punk with rowdy choruses." },
+  { to = "violent-soho", type = "scene", proximity = 3, note = "Australian guitar band of the same era with loud, grunge-leaning anthems." },
+]
