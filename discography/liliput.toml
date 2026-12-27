@@ -1,0 +1,67 @@
+format = 1
+
+[[release]]
+mbid = "5554cae7-d93e-3364-9be4-325d167f78fd"
+title = "Die Matrosen"
+type = "single"
+date = "1980"
+tracks = [
+  { n = 1, title = "Die Matrosen", mbid = "99093a8b-fb4a-4b19-a854-8644d0812f80" },
+  { n = 2, title = "Split", mbid = "de7374c7-e440-4568-ba41-e1a4d1dec8c6" },
+]
+
+[[release]]
+mbid = "16228271-3c2e-3211-ad35-01bfe1c46ecd"
+title = "Eisiger Wind"
+type = "single"
+date = "1980"
+tracks = [
+  { n = 1, title = "Eisiger Wind", mbid = "69f8e0b2-300a-4189-9845-550c3eb318c3" },
+  { n = 2, title = "When the Cat's Away Then the Mice Will Play", mbid = "11abf048-1e91-4a72-8cc7-71c938898007" },
+]
+
+[[release]]
+mbid = "0ba97f5e-617c-3d66-a62d-536cc1e4fabf"
+title = "LiLiPUT"
+type = "album"
+date = "1982"
+tracks = [
+  { n = 1, title = "Do You Mind My Dream", mbid = "f39e347b-9b81-4881-9c82-352496cef638" },
+  { n = 2, title = "In a Mess", mbid = "7fd44291-eccb-49ed-b8ee-ea224049d5be" },
+  { n = 3, title = "Birdy", mbid = "025d5bda-3c48-4a10-84ae-5937e0caebda" },
+  { n = 4, title = "Feel Like Snakes, Twisting Through the Fog", mbid = "fb82a5e9-b36f-4b49-b454-7ae1a082bdf0" },
+  { n = 5, title = "Tschik-Mo", mbid = "f9c41375-62ee-4c7e-94fe-306c611b52f4" },
+  { n = 6, title = "Outburst", mbid = "1d94d0f2-6deb-4af6-97b8-66e2d32af238" },
+  { n = 7, title = "Umamm", mbid = "4e905a7f-d8e3-440b-b1be-3e6816cdacd4" },
+  { n = 8, title = "Might Is Right", mbid = "f7b8e5c8-af7b-428d-bc52-5795150cb29d" },
+  { n = 9, title = "Like or Lump It", mbid = "a7b37b9a-0150-4023-bc73-4cf56f11d4f2" },
+  { n = 10, title = "Ichor", mbid = "88ec95d7-8981-404c-a5ae-6a0dd6a1bfa1" },
+  { n = 11, title = "Tong-Tong", mbid = "a5be9617-8f6d-463d-8090-aba24e132de7" },
+]
+
+[[release]]
+mbid = "68e9bd62-19d8-360d-83af-fb57af72fb72"
+title = "You Did It / The Jatz"
+type = "single"
+date = "1983"
+tracks = [
+  { n = 1, title = "You Did It", mbid = "2cd91533-098d-492b-8c24-f02baa4514d0" },
+  { n = 2, title = "The Jatz", mbid = "e55200c8-8e7c-45bc-9a0f-b17d9783f3c0" },
+]
+
+[[release]]
+mbid = "3040a406-8b7b-32ed-bf7d-6b8256fd95e8"
+title = "Some Songs"
+type = "album"
+date = "1983-10"
+tracks = [
+  { n = 1, title = "Ring-A-Ding-Dong", mbid = "01a3ab4b-6845-42c2-9eee-50ac971e493d" },
+  { n = 2, title = "A Silver Key Can Open an Iron Lock Somewhere", mbid = "909867be-9ed9-44d6-82cf-24e0cd0de121" },
+  { n = 3, title = "Yours Is Mine", mbid = "f3fc75ec-c620-4103-8a2c-f4536673584d" },
+  { n = 4, title = "Blue Is All in Rush", mbid = "dcaa360c-f54e-421c-8f3d-bd65cac987a0" },
+  { n = 5, title = "Terrified", mbid = "f0e3aa05-6a26-4bc0-823f-fddd141085c3" },
+  { n = 6, title = "Étoile", mbid = "b88f668c-c7ca-4308-a2d6-f454a107cda4" },
+  { n = 7, title = "On Streets Without Names", mbid = "9108e527-6aec-443c-887b-0befc7f0a308" },
+  { n = 8, title = "Boatsong", mbid = "3e0288ca-b52e-4a02-a779-7d9ae2594b6e" },
+  { n = 9, title = "His Head All Red", mbid = "6e99f2f3-79fd-46d5-83a7-fb1d0a9a1c23" },
+]

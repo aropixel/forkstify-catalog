@@ -1,0 +1,55 @@
+format = 1
+
+[[release]]
+mbid = "412c3607-c163-4766-8f97-42ceee4e141a"
+title = "Scheintot"
+type = "album"
+date = "1981"
+tracks = [
+  { n = 1, title = "Eerie Lights", mbid = "9594faeb-101a-4483-ae12-e56abc36ecd2" },
+  { n = 2, title = "Heavy Breathing", mbid = "7a0caf76-a524-4b72-bb71-c770c83ee58c" },
+  { n = 3, title = "Center of the Doll", mbid = "fc873ce9-07b1-4724-a379-fdcc942c06e1" },
+  { n = 4, title = "Thin Line", mbid = "b6f8f357-4140-4483-bf71-cffc10eaf4a8" },
+  { n = 5, title = "Anemone Housing", mbid = "36065c69-8ec6-405a-82c7-df09d1fa4249" },
+  { n = 6, title = "Over My Shoulder (And Out of My Life)", mbid = "1af1afef-d22d-47f7-b1ce-ec2fdb98cb22" },
+  { n = 7, title = "Ballad of the Grim Rider", mbid = "ff583aa9-dc05-4632-a1a2-274ca3756927" },
+  { n = 8, title = "Snuff Box", mbid = "b5a525de-dd9f-40dd-b02d-976d6649b5fc" },
+  { n = 9, title = "Phantom Pain", mbid = "1306c3ea-a7d1-4209-91cc-a2d7fc430253" },
+]
+
+[[release]]
+mbid = "465fb934-a333-33d3-bd01-2d260d47e725"
+title = "Artifact"
+type = "album"
+date = "2003"
+tracks = [
+  { disc = 1, n = 1, title = "Empire of Passion", mbid = "21e0bf67-3060-4a83-8d35-703f2327da6d" },
+  { disc = 1, n = 2, title = "Splice of Life", mbid = "ea4a6ed6-27ef-4044-8f3f-d5e00d955c7f" },
+  { disc = 1, n = 3, title = "Eerie Lights", mbid = "ca85cf85-759f-49c8-ba8b-c9b1342bcfa9" },
+  { disc = 1, n = 4, title = "Heavy Breathing", mbid = "b55dc67c-bee9-45d5-9e9c-30dc0cb1d384" },
+  { disc = 1, n = 5, title = "Center of the Doll", mbid = "a649ef81-5718-48e7-9913-59346256e46f" },
+  { disc = 1, n = 6, title = "Thin Line", mbid = "03acb955-d3de-47b1-98d3-c0aee7380fe6" },
+  { disc = 1, n = 7, title = "Anemone Housing", mbid = "ca7be7a0-c0ae-408e-acb5-0dd1f2212227" },
+  { disc = 1, n = 8, title = "Over My Shoulder (And Out of My Life)", mbid = "7072dd91-9b0b-4ebb-94cd-d78668da4f05" },
+  { disc = 1, n = 9, title = "Ballad of the Grim Rider", mbid = "48106e38-e3f7-41e9-a464-4628f6dea36e" },
+  { disc = 1, n = 10, title = "Snuff Box", mbid = "6ef99438-58b7-41aa-8335-502407447d65" },
+  { disc = 1, n = 11, title = "Phantom Pain", mbid = "ef275040-5ee6-458d-9ba7-c07529d4c8f0" },
+  { disc = 1, n = 12, title = "Southern Exposure", mbid = "a8b5e570-217b-4dd9-91dc-313db61b9e63" },
+  { disc = 1, n = 13, title = "Snuff Box (Alternative)", mbid = "7652dd6f-1e9a-401b-aba1-4692c3026030" },
+  { disc = 2, n = 1, title = "Over My Shoulder (And Out Of My Life)", mbid = "d7dd6141-c099-474f-afeb-1da256a90687" },
+  { disc = 2, n = 2, title = "Burning Sand (Excerpt)", mbid = "70664bbd-d0cd-4536-887c-0fac337d5bd2" },
+  { disc = 2, n = 3, title = "Obsession", mbid = "ac4d3df0-9d77-418e-adb1-e6599d428d85" },
+  { disc = 2, n = 4, title = "Ballad of the Grim Rider", mbid = "c23261d0-afd4-42dd-ac41-110b288c88ea" },
+  { disc = 2, n = 5, title = "Death by Hanging", mbid = "b11504d6-3083-49a3-89bc-4c6e82a2634f" },
+  { disc = 2, n = 6, title = "No Trees", mbid = "de672d95-3cf4-46e6-9ab4-0b9ddd4bde94" },
+  { disc = 2, n = 7, title = "ProManSon", mbid = "e325cc2f-f974-4172-99da-913664ea1977" },
+  { disc = 2, n = 8, title = "Good Trying, No? (Excerpt)", mbid = "6c35cb15-60ac-4b43-8d48-676c6e0cc541" },
+  { disc = 2, n = 9, title = "Trollop", mbid = "9c95821e-912c-4762-a711-f71ad1c4f36a" },
+  { disc = 2, n = 10, title = "Sleeping Giant (Excerpt)", mbid = "b8ea956d-766c-4386-b65b-11ec9665e478" },
+  { disc = 2, n = 11, title = "Noctimbre", mbid = "644e20b2-d55c-471d-8b2c-be7c8b5f5cb9" },
+  { disc = 2, n = 12, title = "Deb-U-Taunt Ball (Excerpt)", mbid = "37987248-af85-4378-8bf2-9ad250f150c1" },
+  { disc = 2, n = 13, title = "Live In Death Valley (Excerpt)", mbid = "c9e35b54-f5b4-4763-9b5f-3ff677c0ca56" },
+  { disc = 2, n = 14, title = "Theme From NOW!", mbid = "f3c9f47a-82fd-4d73-a9a8-c9058d626588" },
+  { disc = 2, n = 15, title = "Silver River", mbid = "c8b73012-21de-425f-b8fc-ab2fb04652d8" },
+  { disc = 2, n = 16, title = "Beginning to See the Light", mbid = "e1f5c7e6-7912-4209-8f68-6232e1c02b5f" },
+]
