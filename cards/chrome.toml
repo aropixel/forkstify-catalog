@@ -6,4 +6,25 @@ begin = "1976"
 end = "1982"
 origin = "San Francisco"
 
-tags = ["us", "70s"]
+tags = ["industrial-rock", "post-punk", "experimental-rock", "acid-rock", "us", "70s"]
+
+tops = [
+  "Chromosome Damage",
+  "TV as Eyes",
+  "March of the Chrome Police (A Cold Clamey Bombing)",
+  "Zombie Warfare (Can’t Let You Down)",
+  "Firebomb",
+  "3rd From the Sun",
+  "New Age",
+  "Eyes on Mars",
+  "Half Machine Lip Moves",
+]
+
+links = [
+  { to = "helios-creed", type = "similar", proximity = 5, note = "The guitarist's solo records carry on the same corroded, sci-fi acid-punk sound." },
+  { to = "the-residents", type = "scene", proximity = 3, note = "Fellow San Francisco experimentalists of the late 1970s, equally fond of tape manipulation and strangeness." },
+  { to = "factrix", type = "scene", proximity = 4, note = "San Francisco contemporaries mixing post-punk with early industrial noise." },
+  { to = "cabaret-voltaire", type = "similar", proximity = 3, note = "Same era, same mix of tape cut-ups, processed vocals and rough rock rhythms." },
+  { to = "butthole-surfers", type = "influence", proximity = 3, note = "Their deranged psychedelic punk follows a path Chrome opened." },
+  { to = "hawkwind", type = "similar", proximity = 3, note = "Science-fiction space rock with driving riffs, a precursor to Chrome's harsher version." },
+]

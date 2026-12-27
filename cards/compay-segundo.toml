@@ -6,8 +6,26 @@ begin = "1907"
 end = "2003"
 origin = "Siboney"
 
-tags = ["cu"]
+tags = ["son-cubano", "bolero", "trova", "guajira", "cu"]
 
 links = [
   { to = "buena-vista-social-club", type = "member", note = "member (…–…)" },
+  { to = "ibrahim-ferrer", type = "scene", proximity = 5, note = "Fellow veteran singer from the Santiago area, brought to world fame by the same Buena Vista sessions." },
+  { to = "eliades-ochoa", type = "similar", proximity = 5, note = "Guitarist and singer of eastern Cuban son who recorded Chan Chan with Compay." },
+  { to = "omara-portuondo", type = "scene", proximity = 4, note = "The great bolero voice of the Buena Vista generation." },
+  { to = "ruben-gonzalez", type = "scene", proximity = 4, note = "Veteran Cuban pianist rediscovered in the same late-1990s revival." },
+  { to = "nico-saquito", type = "similar", proximity = 4, note = "Santiago songwriter of witty guarachas and sones in the same tradition." },
+  { to = "trio-matamoros", type = "influence", proximity = 4, note = "The Santiago trio set the model for the guitar-based son that Compay played." },
+]
+
+tops = [
+  "Chan Chan",
+  "Sarandonga",
+  "La negra Tomasa",
+  "Macusa",
+  "Saludo Compay",
+  "El camisón de Pepa",
+  "Guajira guantanamera",
+  "Voy pa' Mayari",
+  "La juma de ayer",
 ]

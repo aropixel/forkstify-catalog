@@ -6,4 +6,24 @@ begin = "1982"
 end = "2012"
 origin = "Los Angeles"
 
-tags = ["us", "80s"]
+tags = ["alternative-rock", "gothic-rock", "us", "80s"]
+
+tops = [
+  "Joey",
+  "Bloodletting (The Vampire Song)",
+  "Tomorrow, Wendy",
+  "Caroline",
+  "Everybody Knows",
+  "God Is a Bullet",
+  "Still in Hollywood",
+  "Ghost of a Texas Ladies' Man",
+  "Heal It Up",
+  "Mexican Moon",
+]
+
+links = [
+  { to = "xxxtentacion", type = "scene", proximity = 3, note = "Los Angeles band with the same punk roots and dark portraits of the city." },
+  { to = "wall-of-voodoo", type = "scene", proximity = 3, note = "Los Angeles new wave neighbours sharing a taste for noir and desert imagery." },
+  { to = "pretenders", type = "similar", proximity = 3, note = "Tough, melodic guitar rock carried by a commanding female voice." },
+  { to = "throwing-muses", type = "similar", proximity = 3, note = "American alternative rock of the same years with an intense woman singer and writer." },
+]
