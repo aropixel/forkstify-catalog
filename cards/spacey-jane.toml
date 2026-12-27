@@ -5,4 +5,26 @@ spotify = "6V70yeZQCoSR2M3fyW8qiA"
 begin = "2016"
 origin = "Perth"
 
-tags = ["au", "2010s"]
+tags = ["indie-rock", "indie-pop", "garage-rock", "jangle-pop", "au", "2010s"]
+
+tops = [
+  "Booster Seat",
+  "Lots of Nothing",
+  "Skin",
+  "Good for You",
+  "Sitting Up",
+  "Hardlight",
+  "Feeding the Family",
+  "Lunchtime",
+  "It’s Been a Long Day",
+  "Good Grief",
+]
+
+links = [
+  { to = "ball-park-music", type = "similar", proximity = 4, note = "Australian indie band with the same warm, singalong guitar pop." },
+  { to = "lime-cordiale", type = "scene", proximity = 3, note = "Australian indie pop band of the same festival and triple j generation." },
+  { to = "san-cisco", type = "scene", proximity = 4, note = "Bright indie pop from Fremantle, next door to Perth." },
+  { to = "the-jungle-giants", type = "similar", proximity = 3, note = "Australian indie band whose early records share the same upbeat guitars." },
+  { to = "hockey-dad", type = "similar", proximity = 4, note = "Sunny, slightly rough Australian garage pop about growing up." },
+  { to = "skegss", type = "similar", proximity = 3, note = "Laid-back Australian garage rock from the same years and stages." },
+]

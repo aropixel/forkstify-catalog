@@ -5,4 +5,25 @@ spotify = "0K1q0nXQ8is36PzOKAMbNe"
 begin = "1994"
 origin = "Austin"
 
-tags = ["us", "90s"]
+tags = ["indie-rock", "art-rock", "alternative-rock", "post-punk-revival", "us", "90s"]
+
+tops = [
+  "The Underdog",
+  "I Turn My Camera On",
+  "The Way We Get By",
+  "Inside Out",
+  "Do You",
+  "Hot Thoughts",
+  "Don’t You Evah",
+  "You Got Yr. Cherry Bomb",
+  "I Summon You",
+  "Everything Hits at Once",
+]
+
+links = [
+  { to = "wire", type = "influence", proximity = 4, note = "Their clipped, minimal post-punk shaped Spoon's early sound." },
+  { to = "pixies", type = "influence", proximity = 3, note = "The tense, jagged guitars of Spoon's first records come largely from them." },
+  { to = "wolf-parade", type = "similar", proximity = 3, note = "Nervy, rhythmic indie rock of the 2000s with a rasping voice." },
+  { to = "the-walkmen", type = "similar", proximity = 4, note = "Indie rock of the same era, built on space, vintage sounds and a strained voice." },
+  { to = "ted-leo-and-the-pharmacists", type = "similar", proximity = 3, note = "Taut, melodic 2000s indie rock rooted in punk and mod." },
+]

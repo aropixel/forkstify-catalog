@@ -5,4 +5,26 @@ spotify = "0oeiA5U9u1U45Gos5cywUU"
 begin = "1987"
 origin = "Marseille"
 
-tags = ["fr"]
+tags = ["gangsta-rap", "trap", "hip-hop", "pop-rap", "fr"]
+
+tops = [
+  "Petrouchka",
+  "Bande organisée",
+  "So Maness",
+  "Zumba Cafew",
+  "Les Derniers Marioles",
+  "Mistral",
+  "Rescapé",
+  "TP",
+  "L'hymne du pogo",
+  "DLB 13",
+]
+
+links = [
+  { to = "sch", type = "scene", proximity = 4, note = "Marseille-area street rapper of the same years, alongside Soso Maness on Bande organisée." },
+  { to = "jul", type = "scene", proximity = 4, note = "The central figure of Marseille rap, who gathered the city's rappers for Bande organisée." },
+  { to = "naps", type = "scene", proximity = 4, note = "Marseille rapper mixing neighbourhood stories with danceable, sunny hooks." },
+  { to = "l-algerino", type = "scene", proximity = 3, note = "Marseille rapper of the same extended family, with a festive melodic side." },
+  { to = "alonzo", type = "scene", proximity = 3, note = "Marseille rap veteran who moves between street narratives and club tracks." },
+  { to = "plk", type = "similar", proximity = 3, note = "French rapper of the same generation, who shares the hit Petrouchka with Soso Maness." },
+]
