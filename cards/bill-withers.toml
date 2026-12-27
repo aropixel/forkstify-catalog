@@ -6,4 +6,26 @@ begin = "1938"
 end = "2020"
 origin = "Slab Fork"
 
-tags = ["us"]
+tags = ["soul", "r-and-b", "funk", "singer-songwriter", "us"]
+
+tops = [
+  "Ain't No Sunshine",
+  "Lean on Me",
+  "Lovely Day",
+  "Just the Two of Us",
+  "Use Me",
+  "Grandma's Hands",
+  "Who Is He (And What Is He to You)?",
+  "Harlem",
+  "Kissing My Love",
+  "Hope She'll Be Happier",
+]
+
+links = [
+  { to = "terry-callier", type = "similar", proximity = 4, note = "Warm, acoustic soul where folk writing meets jazz and gospel." },
+  { to = "donny-hathaway", type = "similar", proximity = 4, note = "Deep, gospel-rooted early 1970s soul with the same gravity and warmth." },
+  { to = "curtis-mayfield", type = "similar", proximity = 3, note = "Gentle-voiced soul songwriter with a social conscience and supple grooves." },
+  { to = "al-green", type = "similar", proximity = 3, note = "Intimate, understated soul from the same early 1970s years." },
+  { to = "bobby-womack", type = "similar", proximity = 3, note = "Earthy, guitar-based soul from a singer who writes like a storyteller." },
+  { to = "michael-kiwanuka", type = "influence", proximity = 4, note = "His acoustic, folk-tinged soul clearly descends from Withers's first albums." },
+]
