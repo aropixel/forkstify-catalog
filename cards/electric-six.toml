@@ -8,7 +8,6 @@ origin = "Detroit"
 tags = ["dance-punk", "garage-rock-revival", "comedy-rock", "dance-rock", "us", "90s"]
 
 links = [
-  { to = "m", type = "member", note = "member (…–2004)" },
   { to = "eagles-of-death-metal", type = "similar", proximity = 4, note = "Tongue-in-cheek, strutting garage rock made for dancing." },
   { to = "the-dirtbombs", type = "scene", proximity = 3, note = "Detroit garage rock of the same years, also fed on soul and dance music." },
   { to = "the-darkness", type = "similar", proximity = 3, note = "Flamboyant, humorous rock that broke through in Britain in 2003 as well." },

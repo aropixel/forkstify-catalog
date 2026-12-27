@@ -8,6 +8,10 @@ origin = "Marseille"
 tags = ["pop-rap", "trap", "gangsta-rap", "hip-hop", "fr"]
 
 links = [
+  { to = "soprano", type = "similar", proximity = 4, note = "His partner in Psy 4 de la Rime, with the same move from Marseille rap to pop." },
+  { to = "jul", type = "scene", proximity = 4, note = "Marseille rap, melodic and made for the summer." },
+  { to = "l-algerino", type = "scene", proximity = 4, note = "A Marseille rapper of the same generation, at the same crossing of rap and pop." },
+  { to = "kofs", type = "scene", proximity = 3, note = "Marseille street rap." },
   { to = "psy-4-de-la-rime", type = "member", note = "member (…–…)" },
 ]
 
