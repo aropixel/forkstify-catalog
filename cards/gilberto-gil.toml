@@ -5,4 +5,28 @@ spotify = "7oEkUINVIj1Nr3Wnj8tzqr"
 begin = "1942"
 origin = "Salvador"
 
-tags = ["br"]
+tags = ["mpb", "tropicalia", "samba", "reggae", "br"]
+
+tops = [
+  "Aquele abraço",
+  "Domingo No Parque",
+  "Expresso 2222",
+  "Andar com fé",
+  "Palco",
+  "Toda menina baiana",
+  "Vamos fugir",
+  "Drão",
+  "Tempo rei",
+  "Não chore mais (No Woman, No Cry)",
+]
+
+links = [
+  { to = "caetano-veloso", type = "scene", proximity = 5, note = "Co-founder of Tropicália with him, companion in London exile and partner on Tropicália 2." },
+  { to = "gal-costa", type = "scene", proximity = 5, note = "A fellow Bahian tropicalist who sang many of his songs." },
+  { to = "jorge-ben-jor", type = "similar", proximity = 4, note = "A master of rhythmic, guitar-driven Afro-Brazilian song who recorded Gil e Jorge with him." },
+  { to = "os-mutantes", type = "scene", proximity = 4, note = "They backed him on Domingo no Parque and on his 1968 album." },
+  { to = "milton-nascimento", type = "similar", proximity = 4, note = "A major MPB songwriter of the same generation, with whom he recorded Gil & Milton." },
+  { to = "luiz-gonzaga", type = "influence", proximity = 4, note = "The king of baião was Gil's childhood idol and the root of his northeastern songs." },
+  { to = "bob-marley-and-the-wailers", type = "influence", proximity = 3, note = "Gil brought his reggae to Brazil and devoted the album Kaya N'Gan Daya to his songs." },
+  { to = "joao-gilberto", type = "influence", proximity = 3, note = "Hearing his bossa nova led Gil to take up the guitar, and Gilbertos Samba pays tribute to him." },
+]

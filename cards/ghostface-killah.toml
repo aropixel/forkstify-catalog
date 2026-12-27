@@ -5,8 +5,29 @@ spotify = "6FD0unjzGQhX3b6eMccMJe"
 begin = "1970"
 origin = "Staten Island"
 
-tags = ["us"]
+tags = ["east-coast-hip-hop", "hardcore-hip-hop", "mafioso-rap", "boom-bap", "us"]
 
 links = [
   { to = "wu-tang-clan", type = "member", note = "member (1992–…)" },
+  { to = "raekwon", type = "similar", proximity = 5, note = "His closest rhyme partner, with the same slang-heavy crime stories on Only Built 4 Cuban Linx and Ironman." },
+  { to = "gza", type = "scene", proximity = 4, note = "A fellow Wu-Tang rapper whose solo classics share RZA's dark, soul-sampling sound." },
+  { to = "method-man", type = "scene", proximity = 4, note = "A Wu-Tang partner from Staten Island who shared the Wu-Massacre album with him." },
+  { to = "mf-doom", type = "similar", proximity = 4, note = "An abstract, dense lyricist who produced several tracks on Fishscale and More Fish." },
+  { to = "rza", type = "influence", proximity = 4, note = "The Wu-Tang producer who shaped the sound of Ironman and Supreme Clientele." },
+  { to = "mobb-deep", type = "scene", proximity = 3, note = "Gritty New York street rap from the same mid-1990s era." },
+  { to = "westside-gunn", type = "influence", proximity = 3, note = "His luxurious, grimy street rap draws openly on the Ghostface and Raekwon style." },
+  { to = "action-bronson", type = "influence", proximity = 3, note = "A New York rapper often compared to Ghostface for his voice and vivid, food-filled imagery." },
+]
+
+tops = [
+  "All That I Got Is You",
+  "Daytona 500",
+  "Cherchez LaGhost",
+  "Apollo Kids",
+  "Mighty Healthy",
+  "Nutmeg",
+  "Back Like That",
+  "Shakey Dog",
+  "Winter Warz",
+  "The Champ",
 ]

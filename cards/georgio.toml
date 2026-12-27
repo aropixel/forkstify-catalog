@@ -5,4 +5,24 @@ spotify = "6Xc0KDqzw5u6EQLgdfeoKO"
 begin = "1993"
 origin = "Les Lilas"
 
-tags = ["fr"]
+tags = ["hip-hop", "conscious-hip-hop", "pop-rap", "fr"]
+
+tops = [
+  "Héra",
+  "Bleu noir",
+  "Malik",
+  "Brûle",
+  "L'espoir meurt en dernier",
+  "Svetlana et Maïakovski",
+  "6 avril 93",
+  "Hier",
+  "Miroir",
+  "Les Anges dans des robes rouges",
+]
+
+links = [
+  { to = "nekfeu", type = "scene", proximity = 4, note = "A Paris rapper of the same generation with a similarly literary, introspective pen." },
+  { to = "lomepal", type = "scene", proximity = 4, note = "He came up in the same Paris rap scene and also moved from boom bap to melodic confessions." },
+  { to = "hugo-tsr", type = "scene", proximity = 3, note = "Dark, melancholic rap rooted in the 18th arrondissement of Paris." },
+  { to = "vald", type = "scene", proximity = 3, note = "A French rapper who broke through in the same mid-2010s wave." },
+]
