@@ -5,4 +5,25 @@ spotify = "4EKJxXaAZapG14Q5FTZoxm"
 begin = "1971"
 origin = "São Paulo"
 
-tags = ["br", "70s"]
+tags = ["mpb", "glam-rock", "psychedelic-rock", "folk-rock", "br", "70s"]
+
+tops = [
+  "Sangue latino",
+  "O vira",
+  "Rosa de Hiroshima",
+  "Flores astrais",
+  "Primavera nos dentes",
+  "Amor",
+  "Assim assado",
+  "Fala",
+  "O patrão nosso de cada dia",
+  "Mulher barriguda",
+]
+
+links = [
+  { to = "os-mutantes", type = "similar", proximity = 4, note = "São Paulo's other great theatrical, irreverent rock band, just before them." },
+  { to = "novos-baianos", type = "similar", proximity = 4, note = "Brazilian contemporaries who also fused rock with national traditions." },
+  { to = "rita-lee", type = "scene", proximity = 3, note = "Glam and provocative rock from São Paulo in the same years." },
+  { to = "raul-seixas", type = "scene", proximity = 3, note = "Brought rock to a mass Brazilian audience in the same year, 1973." },
+  { to = "sa-rodrix-and-guarabyra", type = "scene", proximity = 3, note = "Acoustic Brazilian folk rock with vocal harmonies from the early 1970s." },
+]

@@ -5,4 +5,24 @@ spotify = "6dgwEwnK0YtDfS9XhRwBTG"
 begin = "2009"
 origin = "Los Angeles"
 
-tags = ["us", "2000s"]
+tags = ["indie-rock", "alternative-rock", "indie-pop", "space-rock", "us", "2000s"]
+
+tops = [
+  "The High Road",
+  "Holding On for Life",
+  "The Ghost Inside",
+  "After the Disco",
+  "Vaporize",
+  "October",
+  "Perfect World",
+  "Shelter",
+  "Good Luck",
+  "Saturdays",
+]
+
+links = [
+  { to = "the-shins", type = "similar", proximity = 4, note = "James Mercer's voice and melodies are at the heart of both bands." },
+  { to = "gnarls-barkley", type = "similar", proximity = 3, note = "Danger Mouse's other famous duo, with the same retro and cinematic production." },
+  { to = "danger-mouse-and-daniele-luppi", type = "similar", proximity = 3, note = "Danger Mouse's Rome project shares the vintage, film-score atmosphere." },
+  { to = "mgmt", type = "similar", proximity = 3, note = "Psychedelic indie pop with synthesizers from the same years." },
+]

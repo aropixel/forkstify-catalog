@@ -5,4 +5,26 @@ spotify = "6ueGR6SWhUJfvEhqkvMsVs"
 begin = "1985"
 origin = "Kansas City"
 
-tags = ["us"]
+tags = ["contemporary-r-and-b", "neo-soul", "progressive-soul", "funk", "us"]
+
+tops = [
+  "Make Me Feel",
+  "Tightrope",
+  "PYNK",
+  "Q.U.E.E.N.",
+  "Cold War",
+  "I Like That",
+  "Django Jane",
+  "Electric Lady",
+  "Primetime",
+  "Lipstick Lover",
+]
+
+links = [
+  { to = "prince", type = "influence", proximity = 5, note = "Mentor whose funk, freedom and stagecraft run through Monáe's records; he guests on The Electric Lady." },
+  { to = "outkast", type = "influence", proximity = 4, note = "Atlanta innovators who gave Monáe an early platform on Idlewild; Big Boi appears on Tightrope." },
+  { to = "erykah-badu", type = "similar", proximity = 4, note = "Adventurous, Afrofuturist soul; the two share Q.U.E.E.N." },
+  { to = "solange", type = "similar", proximity = 4, note = "Conceptual, art-minded R&B; also a guest on The Electric Lady." },
+  { to = "jidenna", type = "scene", proximity = 3, note = "Artist of Monáe's Wondaland label and partner on Yoga." },
+  { to = "st-beauty", type = "scene", proximity = 3, note = "Atlanta duo nurtured in the same Wondaland collective." },
+]

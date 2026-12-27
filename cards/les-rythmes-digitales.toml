@@ -5,4 +5,25 @@ spotify = "02zMQvIvPXbVOLDdFqbFUn"
 begin = "1977"
 origin = "Bedale"
 
-tags = ["uk"]
+tags = ["house", "big-beat", "electro", "french-house", "uk"]
+
+tops = [
+  "Jacques Your Body (Make Me Sweat)",
+  "(Hey You) What's That Sound",
+  "Music Makes You Lose Control",
+  "Sometimes",
+  "From: Disco To: Disco",
+  "Take a Little Time",
+  "Hypnotise",
+  "Soft Machine",
+  "Kontakte",
+  "About Funk",
+]
+
+links = [
+  { to = "mirwais", type = "similar", proximity = 3, note = "Glossy, chopped-up electro-pop of the same turn-of-the-century moment." },
+  { to = "daft-punk", type = "similar", proximity = 4, note = "Filtered, playful house in love with disco and eighties electronics." },
+  { to = "cassius", type = "similar", proximity = 4, note = "Funky late-nineties house built on samples, filters and big hooks." },
+  { to = "fatboy-slim", type = "scene", proximity = 3, note = "British contemporary from the big beat years, with the same party spirit and sample-driven hooks." },
+  { to = "mr-oizo", type = "similar", proximity = 3, note = "Quirky, squelching electronic grooves from the same late-nineties period." },
+]

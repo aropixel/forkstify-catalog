@@ -5,4 +5,26 @@ spotify = "05sIdEkXAYDbDDdv3T56Oj"
 begin = "1960"
 origin = "The Bronx"
 
-tags = ["us", "60s"]
+tags = ["brill-building", "pop", "doo-wop", "r-and-b", "us", "60s"]
+
+tops = [
+  "He's So Fine",
+  "One Fine Day",
+  "Sweet Talkin' Guy",
+  "I Have a Boyfriend",
+  "Nobody Knows What’s Goin’ On (in My Mind but Me)",
+  "A Love so Fine",
+  "Out of This World",
+  "Oh My Lover",
+  "Why Am I So Shy",
+  "My Sweet Lord",
+]
+
+links = [
+  { to = "the-shirelles", type = "influence", proximity = 5, note = "The group that opened the way for the New York girl groups, with the same tender harmonies." },
+  { to = "the-crystals", type = "scene", proximity = 5, note = "New York contemporaries singing teenage romance over Brill Building songs." },
+  { to = "the-cookies", type = "scene", proximity = 5, note = "A New York girl group that also sang Goffin and King songs in the same years." },
+  { to = "the-ronettes", type = "scene", proximity = 4, note = "Another New York girl group of 1963, with a bigger and more dramatic sound." },
+  { to = "the-angels", type = "similar", proximity = 4, note = "Bright 1963 girl-group pop, best known for My Boyfriend's Back." },
+  { to = "the-dixie-cups", type = "similar", proximity = 4, note = "Light, close girl-group harmonies on songs from the same New York writers' world." },
+]

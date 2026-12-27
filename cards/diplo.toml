@@ -5,8 +5,27 @@ spotify = "5fMUXHkw8R8eOP2RNVYEZX"
 begin = "1978"
 origin = "Tupelo"
 
-tags = ["us"]
+tags = ["edm", "moombahton", "dancehall", "house", "us"]
 
 links = [
   { to = "major-lazer", type = "member", note = "member (2008–…)" },
+  { to = "skrillex", type = "similar", proximity = 5, note = "His partner in Jack Ü, with the same bass-heavy festival sound and pop crossovers." },
+  { to = "dj-snake", type = "similar", proximity = 4, note = "Festival trap and dancehall-tinged hits, close to Major Lazer's formula." },
+  { to = "switch", type = "similar", proximity = 4, note = "Co-founder of Major Lazer and fellow producer of M.I.A., with the same global club approach." },
+  { to = "m-i-a", type = "scene", proximity = 4, note = "Their early work together, up to \"Paper Planes\", shaped both of their sounds." },
+  { to = "dillon-francis", type = "similar", proximity = 4, note = "Moombahton and trap producer who came up through Diplo's label Mad Decent." },
+  { to = "a-trak", type = "similar", proximity = 3, note = "DJ and label head who also bridged hip hop and club music in the 2000s." },
+]
+
+tops = [
+  "Express Yourself",
+  "Revolution",
+  "On My Mind",
+  "Heartless",
+  "Be Right There",
+  "Get It Right",
+  "Electricity",
+  "Looking For Me",
+  "Don’t Forget My Love",
+  "Color Blind",
 ]

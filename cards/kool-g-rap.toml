@@ -5,4 +5,28 @@ spotify = "099tLNCZZvtjC7myKD0mFp"
 begin = "1968"
 origin = "Corona"
 
-tags = ["us"]
+tags = ["mafioso-rap", "east-coast-hip-hop", "hardcore-hip-hop", "gangsta-rap", "us"]
+
+tops = [
+  "Road to the Riches",
+  "Streets of New York",
+  "Ill Street Blues",
+  "Poison",
+  "Fast Life",
+  "On the Run",
+  "Men at Work",
+  "Rikers Island",
+  "Talk Like Sex",
+  "It’s a Demo",
+]
+
+links = [
+  { to = "big-daddy-kane", type = "scene", proximity = 5, note = "Fellow Juice Crew virtuoso, with the same fast, multi-syllable rhyming." },
+  { to = "nas", type = "influence", proximity = 4, note = "Queens heir to his dense street narratives, and his guest on Fast Life." },
+  { to = "raekwon", type = "influence", proximity = 4, note = "Built his mafia-themed rap on the ground Kool G Rap had opened." },
+  { to = "mobb-deep", type = "influence", proximity = 4, note = "Queens duo whose cold crime rap follows directly from his." },
+  { to = "rakim", type = "similar", proximity = 4, note = "Peer of the late 1980s who likewise raised the technical level of rhyming." },
+  { to = "big-pun", type = "influence", proximity = 4, note = "Took up his breathless multi-syllable flow." },
+  { to = "az", type = "similar", proximity = 3, note = "Intricate rhymes and mafioso imagery in 1990s New York." },
+  { to = "marley-marl", type = "scene", proximity = 3, note = "Juice Crew producer who shaped his first records." },
+]

@@ -5,4 +5,26 @@ spotify = "3YwqjMyrRfuixi2pbgTGCE"
 begin = "1992"
 origin = "Gennevilliers"
 
-tags = ["fr"]
+tags = ["hip-hop", "trap", "pop-rap", "fr"]
+
+tops = [
+  "Moulaga",
+  "Khapta",
+  "Aristocrate",
+  "Les Méchants",
+  "G.M.T.B",
+  "Benda",
+  "L’Enfoiré",
+  "Dans l'espace",
+  "Matrixé",
+  "Saiyan",
+]
+
+links = [
+  { to = "soolking", type = "similar", proximity = 3, note = "Melodic, danceable rap with North African colours, popular in France at the same time." },
+  { to = "jul", type = "similar", proximity = 4, note = "Festive, melodic French street rap made for dancing; he guests on Moulaga." },
+  { to = "vald", type = "scene", proximity = 3, note = "French rapper with a shared taste for absurd humour, and a partner on Matrixé." },
+  { to = "sofiane", type = "scene", proximity = 4, note = "Rapper from the Paris suburbs who helped bring him to a wide audience." },
+  { to = "gazo", type = "scene", proximity = 3, note = "French rap star of the same years, heard with him on Saiyan." },
+  { to = "naps", type = "similar", proximity = 3, note = "Sunny, party-minded French street rap with sung hooks." },
+]

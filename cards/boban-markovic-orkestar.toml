@@ -4,4 +4,23 @@ mbid = "17b3b9ac-50d2-45a8-9319-1a7ffba14a14"
 spotify = "7zOeqrVhezb7ogyGfeclqV"
 origin = "Vladičin Han"
 
-tags = ["rs"]
+tags = ["brass-band", "folk", "rs"]
+
+tops = [
+  "Mundo Cocek",
+  "Hani Rumba",
+  "Bubamara/Ne kuni me/Kalasnjikov",
+  "Otpisani",
+  "Go Marko Go",
+  "Khelipe E Cheasa",
+  "Obecanje (The Promise)",
+  "Devla",
+  "Sat [Time]",
+]
+
+links = [
+  { to = "fanfare-ciocarlia", type = "similar", proximity = 5, note = "The other great Romani brass band of the Balkans, and their partner on Balkan Brass Battle." },
+  { to = "kocani-orkestar", type = "similar", proximity = 5, note = "Romani brass from neighbouring North Macedonia, with the same čoček dance repertoire." },
+  { to = "goran-bregovic", type = "similar", proximity = 4, note = "Brought Balkan Romani brass to a worldwide audience through film music and his wedding and funeral band." },
+  { to = "taraf-de-haidouks", type = "similar", proximity = 3, note = "Virtuoso Romani music from Romania, played on strings rather than brass." },
+]

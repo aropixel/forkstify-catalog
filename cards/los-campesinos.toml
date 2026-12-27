@@ -5,4 +5,26 @@ spotify = "6FlOCziOXI157pvUREAh3E"
 begin = "2006"
 origin = "Cardiff"
 
-tags = ["uk", "2000s"]
+tags = ["indie-pop", "indie-rock", "twee-pop", "midwest-emo", "uk", "2000s"]
+
+tops = [
+  "You! Me! Dancing!",
+  "The Sea Is a Good Place to Think of the Future",
+  "Romance Is Boring",
+  "By Your Hand",
+  "We Are Beautiful, We Are Doomed",
+  "Death to Los Campesinos!",
+  "My Year in Lists",
+  "Avocado, Baby",
+  "Knee Deep at ATP",
+  "Feast of Tongues",
+]
+
+links = [
+  { to = "johnny-foreigner", type = "scene", proximity = 4, note = "British peers of the late 2000s with the same shouted boy-girl vocals and frantic, wordy indie rock." },
+  { to = "tullycraft", type = "influence", proximity = 3, note = "American twee pop whose playful, reference-filled songs fed the band's early sound." },
+  { to = "pavement", type = "influence", proximity = 3, note = "A formative influence, whose \"Frontwards\" the band covered on an early EP." },
+  { to = "the-beautiful-south", type = "influence", proximity = 3, note = "Bitter, witty lyrics set to bright pop melodies, a model for Gareth's writing." },
+  { to = "art-brut", type = "similar", proximity = 3, note = "Talkative, self-mocking British indie rock delivered at a sprint." },
+  { to = "the-hotelier", type = "similar", proximity = 3, note = "Emo built on cathartic group shouts and literate lyrics, sharing much of the same audience." },
+]

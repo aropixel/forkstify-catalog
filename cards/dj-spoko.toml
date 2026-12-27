@@ -6,4 +6,20 @@ begin = "1982"
 end = "2018"
 origin = "Limpopo"
 
-tags = ["za"]
+tags = ["bacardi", "afro-house", "house", "za"]
+
+tops = [
+  "Ghost of Dombolo",
+  "War God",
+  "Dirty Dancing",
+  "Sound of Our 4Fathers",
+  "Taxi Rank",
+  "Bula Ma",
+  "Angels and Demons",
+]
+
+links = [
+  { to = "dj-mujava", type = "scene", proximity = 5, note = "Pretoria township house from the same circle, known worldwide for Township Funk." },
+  { to = "machepies", type = "scene", proximity = 4, note = "Fellow producer from the Pretoria Bacardi house scene." },
+  { to = "dj-mujava-and-dj-spoko", type = "similar", proximity = 3, note = "The shared Bacardi house sound of the two Pretoria producers." },
+]

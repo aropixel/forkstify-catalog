@@ -6,4 +6,25 @@ begin = "1948"
 end = "2017"
 origin = "Gainesville"
 
-tags = ["us"]
+tags = ["deep-soul", "soul", "funk", "r-and-b", "us"]
+
+tops = [
+  "Changes",
+  "The World (Is Going Up in Flames)",
+  "Strictly Reserved for You",
+  "Why Is It So Hard?",
+  "Heartaches And Pain",
+  "Lovin' You, Baby",
+  "Victim of Love",
+  "Ain’t It a Sin",
+  "Golden Rule",
+  "You Put the Flame on It",
+]
+
+links = [
+  { to = "sharon-jones-and-the-dap-kings", type = "scene", proximity = 5, note = "The other great late-blooming voice of the Daptone label in Brooklyn, with the same vintage soul sound." },
+  { to = "lee-fields", type = "similar", proximity = 5, note = "A raw veteran soul singer revived by the same Brooklyn circle of musicians." },
+  { to = "james-brown", type = "influence", proximity = 4, note = "Bradley's lifelong model, whom he impersonated on stage for years before recording under his own name." },
+  { to = "otis-redding", type = "influence", proximity = 4, note = "The same pleading, torn delivery over Southern soul horns." },
+  { to = "the-budos-band", type = "scene", proximity = 3, note = "Daptone labelmates who backed him on his version of Changes." },
+]

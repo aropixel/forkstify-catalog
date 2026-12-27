@@ -6,4 +6,21 @@ begin = "1911"
 end = "1971"
 origin = "Güira de Macurijes"
 
-tags = ["cu"]
+tags = ["son-montuno", "son-cubano", "guaguanco", "afro-cuban-jazz", "cu"]
+
+tops = [
+  "Bruca Maniguá",
+  "El reloj de Pastora",
+  "Vaya p’al monte",
+  "Hay fuego en el 23",
+  "La fonda de bienvenido",
+  "Mami te gusto",
+  "Hachero pa'un palo",
+  "Papa Upa",
+  "Adórenla como Martí",
+  "Yo no engaño a las nenas",
+]
+
+links = [
+  { to = "arsenio-rodriguez-y-su-conjunto", type = "similar", proximity = 5, note = "His own conjunto, the band that fixed the son montuno sound." },
+]

@@ -5,4 +5,24 @@ spotify = "28EZh7WvdbWwfOrf5lkvCk"
 begin = "1997"
 origin = "Birmingham"
 
-tags = ["uk", "90s"]
+tags = ["big-beat", "breakbeat", "electronic", "uk", "90s"]
+
+tops = [
+  "Bentleys Gonna Sort You Out",
+  "Theme From 'Gutbuster'",
+  "Midlander (There Can Only Be One...)",
+  "How’d I Do Dat???",
+  "Return of the Carbootechnodiscohardcore Jumble Roadshow",
+  "Run on the Spot",
+  "Late Train 2 Bentley on C",
+  "Let There Be Flutes",
+]
+
+links = [
+  { to = "fatboy-slim", type = "similar", proximity = 5, note = "Playful, sample-stuffed party breakbeats from the heart of the big beat years." },
+  { to = "lo-fidelity-allstars", type = "scene", proximity = 4, note = "Skint labelmates mixing breakbeats, funk and samples in the late 1990s." },
+  { to = "propellerheads", type = "similar", proximity = 4, note = "Big beat built on retro samples and spy-film swagger." },
+  { to = "midfield-general", type = "scene", proximity = 4, note = "The project of Skint's founder, with the same humorous big beat." },
+  { to = "the-wiseguys", type = "similar", proximity = 4, note = "Crate-digging, funky breakbeats made for the same dance floors." },
+  { to = "the-chemical-brothers", type = "scene", proximity = 3, note = "The leading act of the British big beat wave, in a heavier register." },
+]

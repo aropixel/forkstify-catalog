@@ -5,4 +5,25 @@ spotify = "6wX80LLylzviIaxow8IDf0"
 begin = "1984"
 origin = "Warsaw"
 
-tags = ["pl", "80s"]
+tags = ["punk-rock", "hardcore-punk", "progressive-rock", "pl", "80s"]
+
+tops = [
+  "Niezwyciężony",
+  "Opowieść zimowa",
+  "Aguirre",
+  "Trzy znaki",
+  "Niewidzialna armia",
+  "Legenda",
+  "Nie ja",
+  "Przebłysk 5",
+  "To moja zemsta",
+  "Kochaj mnie",
+]
+
+links = [
+  { to = "siekiera", type = "scene", proximity = 4, note = "Fierce Polish punk band of the mid-1980s, and Tomasz Budzyński's group before Armia." },
+  { to = "izrael", type = "scene", proximity = 3, note = "Robert Brylewski's reggae band from the same Warsaw circle, sharing players with Armia." },
+  { to = "brygada-kryzys", type = "scene", proximity = 3, note = "Warsaw new wave pioneers led by Robert Brylewski, a founder of Armia." },
+  { to = "dezerter", type = "scene", proximity = 3, note = "Leading Warsaw hardcore punk band of the same decade." },
+  { to = "moskwa", type = "scene", proximity = 3, note = "Fast Polish hardcore punk from the same 1980s festival generation." },
+]

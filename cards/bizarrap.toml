@@ -5,4 +5,25 @@ spotify = "716NhGYqD1jl2wI1Qkgq36"
 begin = "1998"
 origin = "Ramos Mejía"
 
-tags = ["ar"]
+tags = ["latin", "trap-latino", "electronic", "reggaeton", "ar"]
+
+tops = [
+  "Shakira: Bzrp Music Sessions, Vol. 53",
+  "Quevedo: Bzrp Music Sessions, Vol. 52",
+  "Peso Pluma: Bzrp Music Sessions, Vol. 55",
+  "Nathy Peluso: Bzrp Music Sessions, Vol. 36",
+  "Residente: Bzrp Music Sessions, Vol. 49",
+  "Nicki Nicole: Bzrp Music Sessions, Vol. 13",
+  "Villano Antillano: Bzrp Music Sessions, Vol. 51",
+  "Mamichula",
+  "L-Gante: Bzrp Music Sessions, Vol. 38",
+  "Milo J: Bzrp Music Sessions, Vol. 57",
+]
+
+links = [
+  { to = "duki", type = "scene", proximity = 4, note = "Leading voice of the Argentine trap wave that Bizarrap grew up with and produced." },
+  { to = "trueno", type = "scene", proximity = 4, note = "Argentine rapper of the same generation, a session guest and partner on Mamichula." },
+  { to = "nicki-nicole", type = "scene", proximity = 4, note = "Her session was an early breakthrough for both, at the heart of the new Argentine urban scene." },
+  { to = "ysy-a", type = "scene", proximity = 3, note = "A founder of the Buenos Aires freestyle and trap scene from which the sessions came." },
+  { to = "tainy", type = "similar", proximity = 3, note = "Another star producer who shapes Latin urban hits around guest voices." },
+]

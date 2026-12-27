@@ -5,4 +5,27 @@ spotify = "4wLAjfeqAsV66AocWNcowA"
 begin = "1973"
 origin = "Kingston"
 
-tags = ["jm"]
+tags = ["dancehall", "roots-reggae", "reggae", "ragga", "jm"]
+
+tops = [
+  "Wanna Be Loved",
+  "Untold Stories",
+  "Murderer",
+  "Champion",
+  "Hills and Valleys",
+  "Destiny",
+  "Love Me Brownin",
+  "Driver A",
+  "Not an Easy Road",
+  "'Til I'm Laid to Rest",
+]
+
+links = [
+  { to = "capleton", type = "similar", proximity = 5, note = "A dancehall deejay who made the same turn to Rastafari in the 1990s." },
+  { to = "sizzla", type = "similar", proximity = 4, note = "Moves between fiery dancehall and spiritual roots reggae, as Buju Banton does." },
+  { to = "bounty-killer", type = "scene", proximity = 4, note = "Another gruff-voiced giant of 1990s Kingston dancehall." },
+  { to = "beenie-man", type = "scene", proximity = 4, note = "A leading rival and contemporary in 1990s Kingston dancehall." },
+  { to = "garnett-silk", type = "influence", proximity = 4, note = "The singer whose Rastafarian message helped inspire Buju Banton's turn to conscious reggae." },
+  { to = "shabba-ranks", type = "influence", proximity = 4, note = "The deep-voiced deejay who dominated dancehall just before Buju Banton's rise." },
+  { to = "luciano", type = "scene", proximity = 3, note = "A leading voice of the 1990s Rastafarian revival in reggae." },
+]

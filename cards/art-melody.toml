@@ -5,4 +5,9 @@ spotify = "63fXaoFyNgiLQdVvGoDtok"
 begin = "1978"
 origin = "Burkina Faso"
 
-tags = ["fr"]
+tags = ["hip-hop", "conscious-hip-hop", "fr"]
+
+links = [
+  { to = "joey-le-soldat", type = "scene", proximity = 4, note = "A rapper from Burkina Faso who also raps in Mooré over raw beats." },
+  { to = "smockey", type = "scene", proximity = 4, note = "A leading voice of Burkina Faso's outspoken rap." },
+]

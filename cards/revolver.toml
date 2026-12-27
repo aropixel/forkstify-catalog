@@ -5,4 +5,25 @@ spotify = "2ERWfqqrtdXicQJ9wcOONf"
 begin = "2006"
 origin = "Paris"
 
-tags = ["fr", "2000s"]
+tags = ["indie-pop", "chamber-pop", "baroque-pop", "folk-pop", "fr", "2000s"]
+
+tops = [
+  "Get Around Town",
+  "Wind Song",
+  "Balulalow",
+  "Birds in Dm",
+  "Leave Me Alone",
+  "Losing You",
+  "Let's Get Together",
+  "Parallel Lives",
+  "Back to You",
+  "A Song She Wrote",
+]
+
+links = [
+  { to = "the-beatles", type = "influence", proximity = 4, note = "The vocal harmonies and melodic writing come straight from them, as the band's name suggests." },
+  { to = "cocoon", type = "scene", proximity = 4, note = "French contemporaries singing delicate folk pop in English." },
+  { to = "simon-and-garfunkel", type = "influence", proximity = 3, note = "Close vocal harmonies over acoustic guitars." },
+  { to = "elliott-smith", type = "influence", proximity = 3, note = "Hushed, melancholy pop with Beatles-like chord changes." },
+  { to = "syd-matters", type = "scene", proximity = 3, note = "Parisian indie folk in English from the same decade." },
+]

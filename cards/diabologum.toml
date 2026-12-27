@@ -6,8 +6,27 @@ begin = "1993"
 end = "1998"
 origin = "Toulouse"
 
-tags = ["fr", "90s"]
+tags = ["experimental-rock", "noise-rock", "indie-rock", "spoken-word", "fr", "90s"]
 
 links = [
   { to = "michel-cloup", type = "member", note = "member (1993–1998)" },
+  { to = "programme", type = "similar", proximity = 5, note = "Arnaud Michniak's next group pushes the spoken, accusing side of Diabologum further." },
+  { to = "experience", type = "similar", proximity = 5, note = "Michel Cloup's next band carries on the mix of loud guitars and spoken French." },
+  { to = "mendelson", type = "scene", proximity = 4, note = "French nineties rock with long, stark, half-spoken texts." },
+  { to = "fauve", type = "influence", proximity = 3, note = "A later French spoken-word rock group often heard as an heir of Diabologum." },
+  { to = "dominique-a", type = "scene", proximity = 3, note = "The same French independent scene of the nineties; Diabologum covered his Le Courage des oiseaux." },
+  { to = "sonic-youth", type = "influence", proximity = 3, note = "Its dissonant guitars and noise are a clear model for the group's sound." },
+]
+
+tops = [
+  "La Maman et la Putain",
+  "De la neige en été",
+  "Il faut",
+  "À découvrir absolument",
+  "365 jours ouvrables",
+  "Les garçons ont toujours raison",
+  "Les Angles",
+  "Une histoire de séduction",
+  "Dernier étage",
+  "Un instant précis",
 ]

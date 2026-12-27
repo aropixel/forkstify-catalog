@@ -5,4 +5,23 @@ spotify = "4cJD9t5QBFTUQcd3xfbOb2"
 begin = "2000"
 origin = "Buenos Aires"
 
-tags = ["ar"]
+tags = ["alternative-hip-hop", "trap", "experimental-hip-hop", "alternative-rock", "ar"]
+
+tops = [
+  "Dillom: Bzrp Music Sessions, Vol. 9",
+  "OPA",
+  "Pelotuda",
+  "Post Mortem",
+  "Sauce",
+  "Dudade",
+  "220",
+  "Cirugía",
+  "Buenos tiempos",
+  "La carie",
+]
+
+links = [
+  { to = "ill-quentin", type = "scene", proximity = 4, note = "Fellow member of the Buenos Aires Rip Gang crew, with the same offbeat trap." },
+  { to = "wos", type = "scene", proximity = 3, note = "Buenos Aires rapper of the same generation who also moved from rap towards rock." },
+  { to = "tyler-the-creator", type = "influence", proximity = 3, note = "Dark humour, horror imagery and a do-it-yourself crew spirit that Dillom's early work recalls." },
+]

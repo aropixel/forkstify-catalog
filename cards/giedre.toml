@@ -5,4 +5,24 @@ spotify = "71sWuTGW07sLDSjq0z5Fan"
 begin = "1985"
 origin = "Vilnius"
 
-tags = ["fr"]
+tags = ["comedy", "chanson-a-texte", "chanson-francaise", "fr"]
+
+tops = [
+  "On fait tous caca",
+  "Pisser debout",
+  "Toutes des putes",
+  "Ton corps sur le dancefloor",
+  "Et toc",
+  "Ôde à la contraception",
+  "L'Amour à l'envers",
+  "Jacky le nain",
+  "La Bande à Jacky",
+  "Les Questions",
+]
+
+links = [
+  { to = "oldelaf", type = "similar", proximity = 4, note = "Humorous French songs that hide dark comedy behind cheerful tunes." },
+  { to = "les-fatals-picards", type = "similar", proximity = 3, note = "Satirical French songs that mix jokes with social commentary." },
+  { to = "didier-super", type = "similar", proximity = 4, note = "Deliberately crude, provocative comic songs with a bare acoustic setup." },
+  { to = "georges-brassens", type = "influence", proximity = 3, note = "The model for irreverent, bawdy French songs carried by a voice and an acoustic guitar." },
+]

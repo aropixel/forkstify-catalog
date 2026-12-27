@@ -6,4 +6,25 @@ begin = "2006"
 end = "2017"
 origin = "Toronto"
 
-tags = ["ca", "2000s"]
+tags = ["electropunk", "witch-house", "synth-pop", "bitpop", "ca", "2000s"]
+
+tops = [
+  "Crimewave",
+  "Not in Love",
+  "Vanished",
+  "Untrust Us",
+  "Celestica",
+  "Alice Practice",
+  "Kerosene",
+  "Baptism",
+  "Courtship Dating",
+  "Transgender",
+]
+
+links = [
+  { to = "health", type = "similar", proximity = 4, note = "Noise and electronics from the same moment, joined to Crystal Castles by Crimewave." },
+  { to = "salem", type = "similar", proximity = 4, note = "Murky, menacing synths and buried voices close to Crystal Castles' darker records." },
+  { to = "sidewalks-and-skeletons", type = "influence", proximity = 3, note = "Witch house producer whose icy synths owe much to the duo's sound." },
+  { to = "purity-ring", type = "similar", proximity = 3, note = "Canadian electronic duo pairing a high female voice with chopped, dark synths." },
+  { to = "the-knife", type = "similar", proximity = 3, note = "Cold, eerie electronic pop with a disguised female voice." },
+]

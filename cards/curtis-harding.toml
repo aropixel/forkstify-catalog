@@ -5,4 +5,25 @@ spotify = "0CUpzKPDfIVzYqMn47jiV3"
 begin = "1979"
 origin = "Detroit"
 
-tags = ["us"]
+tags = ["soul", "psychedelic-soul", "r-and-b", "garage-rock", "us"]
+
+tops = [
+  "On and On",
+  "Need Your Love",
+  "Keep on Shining",
+  "Hopeful",
+  "Face Your Fear",
+  "Next Time",
+  "Heaven’s on the Other Side",
+  "Till the End",
+  "I Won’t Let You Down",
+  "Where We Are",
+]
+
+links = [
+  { to = "michael-kiwanuka", type = "similar", proximity = 4, note = "Modern psychedelic soul with vintage warmth and rock guitars." },
+  { to = "black-pumas", type = "similar", proximity = 4, note = "Retro-minded soul with psychedelic touches and a strong lead voice." },
+  { to = "leon-bridges", type = "similar", proximity = 3, note = "Another American singer who brought classic soul back in the 2010s." },
+  { to = "curtis-mayfield", type = "influence", proximity = 4, note = "His falsetto and orchestrated soul are a clear model for Harding." },
+  { to = "lee-fields", type = "similar", proximity = 3, note = "Raw, vintage-style soul singing with live-band grooves." },
+]

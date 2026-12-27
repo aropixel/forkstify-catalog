@@ -6,4 +6,22 @@ begin = "1996"
 end = "2005"
 origin = "Montréal"
 
-tags = ["ca", "90s"]
+tags = ["post-rock", "experimental-rock", "krautrock", "noise-rock", "ca", "90s"]
+
+tops = [
+  "L’espace au sol est redessiné par d’immenses panneaux bleus",
+  "Et aussi l’éclairage de plastique au centre de tout ces compartiments latéraux",
+  "Dans ses cheveux soixante circuits",
+  "Bibi à Nice, 1921",
+  "Nice est en feu!",
+  "Rompre l'indifference de l'inexitable avant que l'on vienne rompre le sommeil de l'inanime",
+  "Brûlez suivant, suivante !",
+  "Distance Dealer",
+]
+
+links = [
+  { to = "godspeed-you-black-emperor", type = "scene", proximity = 4, note = "Montréal labelmates on Constellation at the same time, sharing a guitarist." },
+  { to = "do-make-say-think", type = "scene", proximity = 3, note = "Canadian instrumental post-rock on the same Constellation label in the same years." },
+  { to = "neu", type = "influence", proximity = 3, note = "The motorik, endlessly repeated grooves behind the band's early pieces." },
+  { to = "this-heat", type = "influence", proximity = 3, note = "A model for mixing rock playing with tape cuts and sonic sabotage." },
+]

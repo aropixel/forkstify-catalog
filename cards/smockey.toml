@@ -5,4 +5,20 @@ spotify = "6R21tRaEcddZXlabOvqJ5U"
 begin = "1971"
 origin = "Ouagadougou"
 
-tags = ["bf"]
+tags = ["political-hip-hop", "conscious-hip-hop", "hip-hop", "bf"]
+
+tops = [
+  "Le Président, Ma Moto Et Moi",
+  "On Passe À L'attaque",
+  "Dossier Zongo",
+  "Opération Mana Mana",
+  "Insoumission",
+  "Combattants Oubliés",
+]
+
+links = [
+  { to = "didier-awadi", type = "similar", proximity = 5, note = "A Senegalese rapper with the same pan-African, Sankara-inspired political engagement." },
+  { to = "sams-k-le-jah", type = "scene", proximity = 4, note = "A reggae singer from Ouagadougou and fellow voice of the 2014 uprising." },
+  { to = "keur-gui", type = "similar", proximity = 4, note = "Senegalese rappers who also turned their protest into a citizens' movement." },
+  { to = "tiken-jah-fakoly", type = "similar", proximity = 3, note = "Francophone West African protest song aimed at corrupt power, in reggae form." },
+]

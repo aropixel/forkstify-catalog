@@ -3,4 +3,25 @@ name = "HK et les saltimbanks"
 mbid = "5b8c7c19-34b5-4196-b9f8-5ff2b514282d"
 spotify = "4xsIQBB0sTOoXpENHzse10"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "world-fusion", "reggae", "political-hip-hop", "fr"]
+
+tops = [
+  "On lâche rien",
+  "Danser encore",
+  "Citoyen du monde",
+  "Indignez-vous",
+  "Salam alaykoum",
+  "Niquons la planète",
+  "Les Temps Modernes",
+  "Sans haine, sans armes, et sans violences",
+  "Rallumeurs d’étoiles",
+  "Toi et moi, ma liberté",
+]
+
+links = [
+  { to = "zebda", type = "similar", proximity = 4, note = "Festive, politically engaged French songs mixing rap, reggae and North African sounds." },
+  { to = "tryo", type = "similar", proximity = 3, note = "Acoustic, reggae-tinged French protest songs with a festive mood." },
+  { to = "la-rue-ketanou", type = "similar", proximity = 4, note = "Travelling, street-theatre French song with accordion and guitars." },
+  { to = "massilia-sound-system", type = "similar", proximity = 3, note = "Popular, activist reggae rooted in local French culture." },
+  { to = "les-ogres-de-barback", type = "similar", proximity = 3, note = "Independent, festive and committed French song with folk instruments." },
+]

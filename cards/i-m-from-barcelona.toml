@@ -5,4 +5,25 @@ spotify = "1LiML7wd2CE9dYq6JSeTjl"
 begin = "2005"
 origin = "Jönköping"
 
-tags = ["se", "2000s"]
+tags = ["indie-pop", "twee-pop", "chamber-pop", "se", "2000s"]
+
+tops = [
+  "We're From Barcelona",
+  "Treehouse",
+  "Collection of Stamps",
+  "Oversleeping",
+  "Chicken Pox",
+  "Britney",
+  "Paper Planes",
+  "Get in Line",
+  "Always Spring",
+  "Battleships",
+]
+
+links = [
+  { to = "the-polyphonic-spree", type = "similar", proximity = 5, note = "Another huge choir-like pop group singing joyful, sunny singalongs." },
+  { to = "architecture-in-helsinki", type = "similar", proximity = 4, note = "Playful many-handed indie pop with brass, handclaps and group vocals." },
+  { to = "loney-dear", type = "scene", proximity = 4, note = "Swedish indie pop of the same years, and a guest on one of their songs." },
+  { to = "hello-saferide", type = "scene", proximity = 3, note = "Warm, witty Swedish indie pop from the same mid-2000s wave." },
+  { to = "los-campesinos", type = "similar", proximity = 3, note = "Exuberant twee-leaning indie pop with shouted group choruses." },
+]

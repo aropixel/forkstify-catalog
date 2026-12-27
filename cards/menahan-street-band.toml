@@ -5,4 +5,25 @@ spotify = "1PryMSya1JnSAlcwYawCxp"
 begin = "2007"
 origin = "Brooklyn"
 
-tags = ["us", "2000s"]
+tags = ["deep-funk", "soul", "funk", "instrumental", "us", "2000s"]
+
+tops = [
+  "Make the Road by Walking",
+  "The Traitor",
+  "Tired of Fighting",
+  "The Crossing",
+  "Home Again!",
+  "Lights Out",
+  "Midnight Morning",
+  "Queens Highway",
+  "The World (Is Going Up in Flames)",
+]
+
+links = [
+  { to = "el-michels-affair", type = "scene", proximity = 5, note = "Cinematic instrumental soul from the same circle of New York musicians." },
+  { to = "the-budos-band", type = "scene", proximity = 4, note = "Horn-heavy instrumental funk from the same Daptone family." },
+  { to = "charles-bradley", type = "scene", proximity = 5, note = "The soul singer whose albums they wrote and played on as his studio band." },
+  { to = "the-dap-kings", type = "scene", proximity = 4, note = "The Daptone house band, sharing players and a vintage analog soul sound." },
+  { to = "badbadnotgood", type = "similar", proximity = 3, note = "Moody instrumental grooves loved by hip hop producers and soul listeners alike." },
+  { to = "antibalas", type = "scene", proximity = 3, note = "Brooklyn's afrobeat band, sharing musicians and the same groove-first approach." },
+]

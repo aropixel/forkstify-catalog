@@ -6,4 +6,27 @@ begin = "1893"
 end = "1958"
 origin = "Jefferson County"
 
-tags = ["us"]
+tags = ["country-blues", "chicago-blues", "acoustic-blues", "blues", "us"]
+
+tops = [
+  "Key to the Highway",
+  "Hey, Hey",
+  "Black, Brown And White",
+  "I Feel So Good",
+  "Just a Dream",
+  "All by Myself",
+  "Long Tall Mama",
+  "Trucking Little Woman",
+  "When I Been Drinking",
+  "Glory of Love",
+]
+
+links = [
+  { to = "tampa-red", type = "scene", proximity = 4, note = "Friend and fellow pillar of the pre-war Chicago blues on the Bluebird label." },
+  { to = "washboard-sam", type = "scene", proximity = 4, note = "Regular recording partner in Chicago, with Broonzy's guitar on many of the sides." },
+  { to = "memphis-minnie", type = "scene", proximity = 4, note = "Guitarist and singer of the same Chicago clubs, moving from country to city blues." },
+  { to = "josh-white", type = "similar", proximity = 4, note = "Another bluesman who carried acoustic blues and protest songs to folk audiences." },
+  { to = "muddy-waters", type = "influence", proximity = 4, note = "Helped by Broonzy on arriving in Chicago, he later recorded a tribute album to him." },
+  { to = "brownie-mcghee", type = "similar", proximity = 3, note = "Supple acoustic blues that found a second public in the folk revival." },
+  { to = "eric-clapton", type = "influence", proximity = 3, note = "Took up Key to the Highway and Hey Hey, and names Broonzy among his models." },
+]

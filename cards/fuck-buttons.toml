@@ -6,4 +6,25 @@ begin = "2004"
 end = "2015"
 origin = "Bristol"
 
-tags = ["uk", "2000s"]
+tags = ["drone", "experimental-electronic", "noise", "electronica", "uk", "2000s"]
+
+tops = [
+  "Surf Solar",
+  "Olympians",
+  "Sweet Love for Planet Earth",
+  "Bright Tomorrow",
+  "The Red Wing",
+  "Brainfreeze",
+  "Flight of the Feathered Serpent",
+  "Space Mountain",
+  "Hidden Xs",
+  "Colours Move",
+]
+
+links = [
+  { to = "mogwai", type = "influence", proximity = 3, note = "Slow-building walls of noise and melody; Fuck Buttons covered their Mogwai Fear Satan." },
+  { to = "black-dice", type = "similar", proximity = 4, note = "Noise turned into colourful, rhythmic electronics from battered gear." },
+  { to = "holy-fuck", type = "similar", proximity = 3, note = "Loud, hands-on electronics with toy instruments and driving rhythms." },
+  { to = "factory-floor", type = "similar", proximity = 3, note = "British contemporaries joining noise and hypnotic, repetitive dance pulses." },
+  { to = "growing", type = "similar", proximity = 3, note = "A duo making bright, pulsing drones that grow from ambient to overwhelming." },
+]

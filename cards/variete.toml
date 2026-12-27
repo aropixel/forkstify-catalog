@@ -4,4 +4,21 @@ mbid = "c1bc859d-b7d4-49b9-beca-b829c22b20cc"
 spotify = "4Ql0QYFmhiCSiwy3Konrti"
 begin = "1983"
 
-tags = ["pl", "80s"]
+tags = ["post-punk", "coldwave", "art-rock", "pl", "80s"]
+
+tops = [
+  "Klaszczę w dłonie",
+  "Bydgoszcz",
+  "Gdy przyniosą cud",
+  "Ziemia i wiara",
+  "Pociągi na wietrze",
+  "Jak srebro",
+  "Piosenka kolonistów",
+]
+
+links = [
+  { to = "siekiera", type = "scene", proximity = 4, note = "Polish band of the mid-1980s whose cold, stark post-punk shares the same climate." },
+  { to = "made-in-poland", type = "scene", proximity = 4, note = "Polish cold wave from the same years and the same festival circuit." },
+  { to = "1984", type = "scene", proximity = 4, note = "Fellow Polish cold wave band of the 1980s, equally sombre and tense." },
+  { to = "joy-division", type = "influence", proximity = 3, note = "The model of bleak, bass-led post-punk behind the Polish cold wave." },
+]

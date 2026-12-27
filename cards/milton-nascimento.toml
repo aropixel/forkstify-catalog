@@ -5,4 +5,28 @@ spotify = "3Bnq7jiU506HcPjRgQ43TM"
 begin = "1942"
 origin = "Rio de Janeiro"
 
-tags = ["br"]
+tags = ["mpb", "jazz-fusion", "folk-pop", "br"]
+
+tops = [
+  "Travessia",
+  "Maria, Maria",
+  "Canção da América",
+  "Nada será como antes",
+  "Cais",
+  "Ponta de areia",
+  "Tudo que você podia ser",
+  "Coração de estudante",
+  "Caçador de mim",
+  "Nos bailes da vida",
+]
+
+links = [
+  { to = "lo-borges", type = "scene", proximity = 5, note = "Co-author of the Clube da Esquina album, from the same Belo Horizonte circle." },
+  { to = "beto-guedes", type = "scene", proximity = 5, note = "A central voice of the Clube da Esquina movement in Minas Gerais." },
+  { to = "toninho-horta", type = "scene", proximity = 4, note = "Clube da Esquina guitarist and composer with the same jazz-tinged Minas harmonies." },
+  { to = "wayne-shorter", type = "influence", proximity = 4, note = "Their shared album Native Dancer brought Milton's songs into American jazz." },
+  { to = "elis-regina", type = "scene", proximity = 4, note = "She was the first major singer to record his songs and remained one of their great interpreters." },
+  { to = "chico-buarque", type = "scene", proximity = 4, note = "A fellow giant of 1970s MPB, co-writer of O cio da terra and duet partner." },
+  { to = "gilberto-gil", type = "scene", proximity = 3, note = "Of the same MPB generation, he shared the album Gil & Milton." },
+  { to = "esperanza-spalding", type = "influence", proximity = 3, note = "A jazz singer and bassist shaped by his music, with whom she made Milton + Esperanza." },
+]

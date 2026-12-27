@@ -5,4 +5,26 @@ spotify = "1xVWSPiw5B0OduIC0DSu3V"
 begin = "2005"
 origin = "San Diego"
 
-tags = ["us", "2000s"]
+tags = ["indie-rock", "indie-folk", "americana", "folk-rock", "us", "2000s"]
+
+tops = [
+  "Trashcan",
+  "People C'mon",
+  "Bushwick Blues",
+  "California",
+  "Strange Vine",
+  "White Table",
+  "People, Turn Around!",
+  "From Now On",
+  "Ode to Sunshine",
+  "Tear It Up",
+]
+
+links = [
+  { to = "dr-dog", type = "similar", proximity = 4, note = "Ragged, soulful indie rock steeped in sixties sounds, made for the stage." },
+  { to = "cold-war-kids", type = "scene", proximity = 4, note = "Southern California band of the same years, with bluesy piano and strained, fervent vocals." },
+  { to = "deer-tick", type = "similar", proximity = 4, note = "Rough-voiced roots rock from the same late 2000s indie circuit." },
+  { to = "middle-brother", type = "similar", proximity = 4, note = "The folk rock trio in which Delta Spirit's singer shares the songs." },
+  { to = "dawes", type = "scene", proximity = 3, note = "Californian roots rock of the same generation, close friends of the band." },
+  { to = "the-walkmen", type = "similar", proximity = 3, note = "Impassioned vocals over vintage-sounding, reverberating indie rock." },
+]

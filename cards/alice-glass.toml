@@ -5,4 +5,24 @@ spotify = "4ukk0IyB7vL97QirpOcNr3"
 begin = "1988"
 origin = "Toronto"
 
-tags = ["ca"]
+tags = ["electropop", "electro-industrial", "dark-wave", "witch-house", "ca"]
+
+tops = [
+  "Stillbirth",
+  "Without Love",
+  "Forgiveness",
+  "CEASE AND DESIST",
+  "Mine",
+  "SUFFER AND SWALLOW",
+  "BABY TEETH",
+  "FAIR GAME",
+  "LOVE IS VIOLENCE",
+  "NIGHTMARES",
+]
+
+links = [
+  { to = "salem", type = "similar", proximity = 4, note = "Dark, distorted electronics from the same witch house world." },
+  { to = "pictureplane", type = "similar", proximity = 4, note = "Gothic, rave-tinged electronics; he also remixed her song White Lies." },
+  { to = "health", type = "similar", proximity = 4, note = "They too set a soft voice against violent noise and industrial beats." },
+  { to = "zola-jesus", type = "similar", proximity = 3, note = "Gothic electronic songs with a strong female voice; she remixed Stillbirth." },
+]

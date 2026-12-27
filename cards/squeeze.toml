@@ -5,4 +5,27 @@ spotify = "6Jrj26oAY96EEC2lqC6fua"
 begin = "1974"
 origin = "London"
 
-tags = ["uk", "70s"]
+tags = ["new-wave", "power-pop", "pop-rock", "pub-rock", "uk", "70s"]
+
+tops = [
+  "Tempted",
+  "Up the Junction",
+  "Cool for Cats",
+  "Pulling Mussels (From the Shell)",
+  "Black Coffee in Bed",
+  "Another Nail in My Heart",
+  "Hourglass",
+  "Labelled With Love",
+  "Take Me I’m Yours",
+  "Is That Love",
+]
+
+links = [
+  { to = "elvis-costello", type = "similar", proximity = 4, note = "Witty, literate new wave songwriting from the same London years; Costello co-produced East Side Story." },
+  { to = "nick-lowe", type = "similar", proximity = 4, note = "Clever, classic pop craft that came out of pub rock into new wave." },
+  { to = "crowded-house", type = "similar", proximity = 3, note = "Finely built melodic pop in the line of Lennon and McCartney." },
+  { to = "madness", type = "scene", proximity = 3, note = "London band of the same years, telling everyday English life with humour." },
+  { to = "xtc", type = "similar", proximity = 4, note = "English new wave turned into inventive, very melodic pop." },
+  { to = "the-kinks", type = "influence", proximity = 4, note = "Their sketches of ordinary London lives are the model for Squeeze's stories." },
+  { to = "joe-jackson", type = "similar", proximity = 3, note = "Sharp, melodic British new wave with sardonic lyrics." },
+]

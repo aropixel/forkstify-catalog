@@ -5,4 +5,27 @@ spotify = "0Tob4H0FLtEONHU1MjpUEp"
 begin = "1988"
 origin = "Plumstead"
 
-tags = ["uk"]
+tags = ["pop-rap", "hip-hop", "grime", "electro-house", "uk"]
+
+tops = [
+  "Pass Out",
+  "Written in the Stars",
+  "Not Letting Go",
+  "Girls Like",
+  "Frisky",
+  "Miami 2 Ibiza",
+  "Tsunami (Jump)",
+  "Invincible",
+  "Trampoline",
+  "Turn the Music Louder (Rumble) (radio edit)",
+]
+
+links = [
+  { to = "tinchy-stryder", type = "similar", proximity = 5, note = "London MC who took the same path from grime to chart-topping dance-pop at the same time." },
+  { to = "chip", type = "similar", proximity = 4, note = "London grime MC who crossed over to the pop charts in the same years, then as Chipmunk." },
+  { to = "dizzee-rascal", type = "influence", proximity = 4, note = "He opened the way from grime to club-driven number ones." },
+  { to = "example", type = "similar", proximity = 4, note = "London rapper and singer mixing rap with festival electronics around 2010." },
+  { to = "wretch-32", type = "scene", proximity = 4, note = "London rapper of the same early-2010s wave of British chart rap." },
+  { to = "professor-green", type = "scene", proximity = 3, note = "London rapper with big sung hooks who broke through in the same year." },
+  { to = "labrinth", type = "scene", proximity = 3, note = "London producer and singer who shaped the sound of Pass Out and Frisky." },
+]

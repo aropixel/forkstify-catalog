@@ -5,4 +5,26 @@ spotify = "0ABk515kENDyATUdpCKVfW"
 begin = "1982"
 origin = "Buffalo"
 
-tags = ["us"]
+tags = ["hardcore-hip-hop", "drumless-hip-hop", "boom-bap", "east-coast-hip-hop", "us"]
+
+tops = [
+  "327",
+  "George Bondo",
+  "Mr. T",
+  "Gustavo",
+  "Dudley Boyz",
+  "Shower Shoe Lords",
+  "Elizabeth",
+  "Euro Step",
+  "Allah Sent Me",
+]
+
+links = [
+  { to = "conway-the-machine", type = "scene", proximity = 5, note = "Griselda partner from Buffalo, with the same grim street rap over dusty loops." },
+  { to = "benny-the-butcher", type = "scene", proximity = 5, note = "The third Griselda voice from Buffalo, a constant presence on his records." },
+  { to = "mach-hommy", type = "similar", proximity = 4, note = "Early collaborator with the same rarefied, drumless, art-minded underground rap." },
+  { to = "roc-marciano", type = "influence", proximity = 4, note = "He set the template of luxurious street rap over loops with few or no drums." },
+  { to = "rome-streetz", type = "similar", proximity = 4, note = "New York lyricist signed to Griselda, rapping over the same raw loops." },
+  { to = "boldy-james", type = "similar", proximity = 4, note = "Detroit street rapper who joined Griselda, at home on the same sparse beats." },
+  { to = "ghostface-killah", type = "influence", proximity = 4, note = "The Wu-Tang model for his high-pitched delivery and vivid, fashion-filled crime rap." },
+]

@@ -5,4 +5,23 @@ spotify = "6IYnSXO40Bh7Zdqhf6rQoj"
 begin = "1958"
 origin = "Toronto"
 
-tags = ["ca"]
+tags = ["blues-rock", "pop-rock", "hard-rock", "ca"]
+
+tops = [
+  "Black Velvet",
+  "Love Is",
+  "Lover of Mine",
+  "Still Got This Thing",
+  "Song Instead of a Kiss",
+  "Our World Our Times",
+  "Living on a Memory (edit)",
+  "Family Secret",
+  "Rock This Joint",
+]
+
+links = [
+  { to = "sass-jordan", type = "scene", proximity = 4, note = "A husky Canadian voice on bluesy rock, in the same years." },
+  { to = "melissa-etheridge", type = "similar", proximity = 4, note = "Raw-voiced, blues-tinged rock that broke through at the same time." },
+  { to = "amanda-marshall", type = "scene", proximity = 4, note = "A powerful Toronto voice who also worked with producer David Tyson." },
+  { to = "lee-aaron", type = "scene", proximity = 3, note = "A Canadian woman fronting radio-friendly hard rock in the same era." },
+]

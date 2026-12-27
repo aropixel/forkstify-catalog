@@ -4,4 +4,23 @@ mbid = "39c1c3b0-e38d-4bce-9114-2c58588b253d"
 spotify = "7dMS87WEVya2xX0RgVHLMC"
 begin = "2001"
 
-tags = ["ca", "2000s"]
+tags = ["post-rock", "psychedelic-folk", "experimental-rock", "ca", "2000s"]
+
+tops = [
+  "Lime Kiln",
+  "L’Éclat du ciel était insoutenable",
+  "City of Gold",
+  "Swallow's Tail",
+  "...and We Climb",
+  "Blood on the Sun",
+  "Beau Village",
+  "The Orchard",
+  "Entre la mer et l’eau douce",
+]
+
+links = [
+  { to = "silver-mt-zion", type = "scene", proximity = 5, note = "Same Montreal Constellation circle, with fragile vocals over mournful, swelling post-rock." },
+  { to = "godspeed-you-black-emperor", type = "scene", proximity = 4, note = "The Montreal band HṚṢṬA grew out of, sharing its desolate guitars and drones." },
+  { to = "fly-pan-am", type = "scene", proximity = 3, note = "Montreal experimental rock labelmates on Constellation in the same years." },
+  { to = "set-fire-to-flames", type = "scene", proximity = 4, note = "Montreal collective of the same era, making hushed, decaying drones and post-rock." },
+]

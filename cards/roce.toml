@@ -5,4 +5,25 @@ spotify = "1mlXC2UctbgiM3aEdgYn3p"
 begin = "1977"
 origin = "Alger"
 
-tags = ["fr"]
+tags = ["conscious-hip-hop", "political-hip-hop", "jazz-rap", "hip-hop", "fr"]
+
+tops = [
+  "Appris par cœur",
+  "Changer le monde",
+  "On s'habitue",
+  "Je chante la France",
+  "Besoin d'oxygène",
+  "Identité en crescendo",
+  "Des questions à vos réponses",
+  "Si peu comprennent",
+  "Habitus",
+  "Actuel",
+]
+
+links = [
+  { to = "oxmo-puccino", type = "similar", proximity = 4, note = "Literate Parisian rap that also opened itself to live jazz musicians." },
+  { to = "la-rumeur", type = "similar", proximity = 4, note = "Demanding, political French rap concerned with colonial memory and identity." },
+  { to = "casey", type = "similar", proximity = 4, note = "Sharp, uncompromising writing on race, history and France." },
+  { to = "medine", type = "similar", proximity = 3, note = "French rap built on history, identity and political argument." },
+  { to = "hocus-pocus", type = "similar", proximity = 3, note = "Thoughtful French rap of the 2000s steeped in jazz." },
+]

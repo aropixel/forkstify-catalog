@@ -5,4 +5,20 @@ spotify = "5rILRopfIgqH4Cg6Ean6AJ"
 begin = "1974"
 origin = "Huambo"
 
-tags = ["pt"]
+tags = ["kuduro", "electronic", "pt"]
+
+links = [
+  { to = "buraka-som-sistema", type = "similar", proximity = 4, note = "Lisbon electronic music built on Angolan kuduro." },
+  { to = "dj-marfox", type = "scene", proximity = 3, note = "Lisbon's Afro-Portuguese dance music; he remixed Bazuka." },
+  { to = "konono-n1", type = "similar", proximity = 3, note = "They made an album together, Konono N°1 Meets Batida." },
+]
+
+tops = [
+  "Alegria",
+  "Bazuka (Quem me rusgou?)",
+  "Yumbala",
+  "Pobre e Rico",
+  "Luxo",
+  "Tribalismo",
+  "Puxa",
+]

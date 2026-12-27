@@ -5,4 +5,22 @@ spotify = "115KcJpRFQWDqnZkqruT1k"
 begin = "2002"
 origin = "Paris"
 
-tags = ["fr", "2000s"]
+tags = ["garage-rock-revival", "indie-rock", "garage-rock", "psychedelic-rock", "fr", "2000s"]
+
+tops = [
+  "You're Gonna Say Yeah!",
+  "Packt Up Like Sardines in a Crushtin Box",
+  "1975",
+  "Single",
+  "Bad Taste and Gold on the Doors",
+  "Love Bandit",
+  "Lost Organ",
+  "Moloko Sound Club",
+  "Frozen Battle",
+]
+
+links = [
+  { to = "the-hives", type = "similar", proximity = 3, note = "Sharp-dressed, high-energy garage rock with shouted hooks." },
+  { to = "the-horrors", type = "similar", proximity = 3, note = "Their early records share the sixties garage organ and dark, nervy drive." },
+  { to = "naast", type = "scene", proximity = 3, note = "Part of the mid-2000s Paris rock revival, also drawing on sixties garage." },
+]

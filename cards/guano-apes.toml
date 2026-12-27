@@ -5,4 +5,25 @@ spotify = "4whxX965DKKqYkXmk33b4E"
 begin = "1994"
 origin = "Göttingen"
 
-tags = ["de", "90s"]
+tags = ["alternative-rock", "alternative-metal", "nu-metal", "funk-metal", "de", "90s"]
+
+tops = [
+  "Open Your Eyes",
+  "Lords of the Boards",
+  "Big in Japan",
+  "Rain",
+  "No Speech",
+  "Living in a Lie",
+  "Pretty in Scarlet",
+  "You Can’t Stop Me",
+  "Quietly",
+  "Don’t You Turn Your Back on Me",
+]
+
+links = [
+  { to = "skunk-anansie", type = "similar", proximity = 4, note = "Heavy 1990s alternative rock led by a powerful, versatile female voice." },
+  { to = "h-blockx", type = "scene", proximity = 4, note = "German crossover band of the same decade, mixing rap, funk and heavy guitars." },
+  { to = "die-happy", type = "scene", proximity = 4, note = "German female-fronted alternative rock from the same years." },
+  { to = "exilia", type = "similar", proximity = 3, note = "European nu metal with a raw female voice." },
+  { to = "clawfinger", type = "similar", proximity = 3, note = "European crossover of rap and metal from the 1990s." },
+]

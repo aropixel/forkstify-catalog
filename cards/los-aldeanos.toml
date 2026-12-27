@@ -3,4 +3,21 @@ name = "Los Aldeanos"
 mbid = "b1ba1556-bddd-4028-a8f1-7beb3f310be7"
 spotify = "4Y6VI2Mfdhvb1RImggzOiY"
 
-tags = ["cu"]
+tags = ["conscious-hip-hop", "political-hip-hop", "underground-hip-hop", "hip-hop", "cu"]
+
+tops = [
+  "A veces sueño",
+  "Ya nos cansamos",
+  "Niñito cubano",
+  "El atropello",
+  "Mangos bajitos",
+  "La naranja se picó",
+  "Héroes del hip hop",
+]
+
+links = [
+  { to = "escuadron-patriota", type = "scene", proximity = 4, note = "Outspoken, socially critical rap from the same Cuban underground." },
+  { to = "obsesion", type = "scene", proximity = 3, note = "A Havana rap duo central to the island's conscious hip hop." },
+  { to = "orishas", type = "scene", proximity = 3, note = "Cuba's best-known rap group, on a more melodic side." },
+  { to = "canserbero", type = "similar", proximity = 3, note = "Dense, socially critical Spanish-language rap with a similar following." },
+]

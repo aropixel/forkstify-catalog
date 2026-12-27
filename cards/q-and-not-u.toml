@@ -6,4 +6,24 @@ begin = "1998"
 end = "2005"
 origin = "Washington, D.C."
 
-tags = ["us", "90s"]
+tags = ["post-hardcore", "dance-punk", "art-punk", "indie-rock", "us", "90s"]
+
+tops = [
+  "Soft Pyramids",
+  "Wonderful People",
+  "X-Polynation",
+  "Fever Sleeves",
+  "Hooray for Humans",
+  "Kiss Distinctly American",
+  "End the Washington Monument (Blinks) Goodnight",
+  "So Many Animal Calls",
+]
+
+links = [
+  { to = "black-eyes", type = "scene", proximity = 5, note = "Washington, D.C. contemporaries on Dischord, with the same jagged, percussive and danceable post-hardcore." },
+  { to = "fugazi", type = "influence", proximity = 4, note = "The D.C. elders whose angular guitars and funk-minded rhythm section set the template, on the same label." },
+  { to = "el-guapo", type = "scene", proximity = 4, note = "D.C. peers on Dischord who also pushed post-punk towards odd, dancing shapes." },
+  { to = "the-dismemberment-plan", type = "scene", proximity = 4, note = "D.C. neighbours who mixed nervous indie rock with funk and dance rhythms." },
+  { to = "faraquet", type = "scene", proximity = 3, note = "Another turn-of-the-2000s Dischord band with intricate, angular guitars." },
+  { to = "les-savy-fav", type = "similar", proximity = 3, note = "Same era of wiry, art-minded post-hardcore made to move a crowd." },
+]

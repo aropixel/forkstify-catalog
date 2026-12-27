@@ -5,8 +5,24 @@ spotify = "4xNadaO5ZZLVJdqDIVVIua"
 begin = "1996"
 origin = "Detroit"
 
-tags = ["us", "90s"]
+tags = ["dance-punk", "garage-rock-revival", "comedy-rock", "dance-rock", "us", "90s"]
 
 links = [
-  { to = "m", type = "member", note = "member (…–2004)" },
+  { to = "eagles-of-death-metal", type = "similar", proximity = 4, note = "Tongue-in-cheek, strutting garage rock made for dancing." },
+  { to = "the-dirtbombs", type = "scene", proximity = 3, note = "Detroit garage rock of the same years, also fed on soul and dance music." },
+  { to = "the-darkness", type = "similar", proximity = 3, note = "Flamboyant, humorous rock that broke through in Britain in 2003 as well." },
+  { to = "louis-xiv", type = "similar", proximity = 3, note = "Sleazy, half-spoken 2000s rock with a glam swagger." },
+]
+
+tops = [
+  "Danger! High Voltage",
+  "Gay Bar",
+  "Dance Commander",
+  "Improper Dancing",
+  "I Buy the Drugs",
+  "Synthesizer",
+  "She's White",
+  "Down at McDonnelzzz",
+  "Radio Ga Ga",
+  "I'm the Bomb",
 ]

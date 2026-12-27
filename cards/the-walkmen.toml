@@ -5,4 +5,26 @@ spotify = "6kFay2DQ5aZfeu5OsrF3Pw"
 begin = "2000"
 origin = "New York"
 
-tags = ["us", "2000s"]
+tags = ["indie-rock", "post-punk-revival", "alternative-rock", "us", "2000s"]
+
+tops = [
+  "The Rat",
+  "In the New Year",
+  "We’ve Been Had",
+  "Heaven",
+  "Angela Surf City",
+  "Little House of Savages",
+  "Louisiana",
+  "Juveniles",
+  "On the Water",
+  "Thinking of a Dream I Had",
+]
+
+links = [
+  { to = "the-national", type = "similar", proximity = 4, note = "New York-based indie rock of the same era, with a brooding singer and slow-building drama." },
+  { to = "interpol", type = "scene", proximity = 4, note = "Early-2000s New York rock with a similar nocturnal tension." },
+  { to = "the-strokes", type = "scene", proximity = 3, note = "The leading band of the New York rock revival in which The Walkmen emerged." },
+  { to = "spoon", type = "similar", proximity = 3, note = "Lean, vintage-sounding indie rock driven by rhythm and a raspy voice." },
+  { to = "french-kicks", type = "scene", proximity = 4, note = "New York indie band of the same circle and years, with Washington, D.C. roots too." },
+  { to = "wolf-parade", type = "similar", proximity = 3, note = "Ragged, urgent mid-2000s indie rock with prominent keyboards and strained vocals." },
+]

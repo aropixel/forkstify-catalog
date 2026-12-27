@@ -5,4 +5,23 @@ spotify = "1ououJVWgWsHWMYDLvT7sH"
 begin = "2008"
 origin = "Brisbane"
 
-tags = ["au", "2000s"]
+tags = ["indie-rock", "indie-pop", "au", "2000s"]
+
+links = [
+  { to = "the-jungle-giants", type = "scene", proximity = 4, note = "Brisbane indie pop of the same years." },
+  { to = "san-cisco", type = "similar", proximity = 4, note = "Sunny Australian indie pop with a wry sense of humour." },
+  { to = "last-dinosaurs", type = "scene", proximity = 3, note = "Another Brisbane guitar band of the early 2010s." },
+]
+
+tops = [
+  "It's Nice to Be Alive",
+  "Exactly How You Are",
+  "The End Times",
+  "Cherub",
+  "She Only Loves Me When I'm There",
+  "Everything Is Shit Except My Friendship With You",
+  "Literally Baby",
+  "Coming Down",
+  "Surrender",
+  "All I Want Is You",
+]

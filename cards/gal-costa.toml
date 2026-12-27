@@ -6,4 +6,28 @@ begin = "1945"
 end = "2022"
 origin = "Salvador"
 
-tags = ["br"]
+tags = ["mpb", "tropicalia", "bossa-nova", "psychedelic-rock", "br"]
+
+tops = [
+  "Baby",
+  "Divino, maravilhoso",
+  "Vapor barato",
+  "Não identificado",
+  "Que pena (ele já não gosta mais de mim)",
+  "Meu nome é Gal",
+  "Festa do interior",
+  "Índia",
+  "Chuva de prata",
+  "Um dia de domingo",
+]
+
+links = [
+  { to = "caetano-veloso", type = "scene", proximity = 5, note = "They debuted together on Domingo, and she was the leading voice of the songs he wrote for Tropicália." },
+  { to = "maria-bethania", type = "scene", proximity = 5, note = "The other great singer from Bahia of the same generation, and her partner in Doces Bárbaros." },
+  { to = "gilberto-gil", type = "scene", proximity = 5, note = "A fellow Bahian of the Tropicália movement who wrote and arranged for her early records." },
+  { to = "elis-regina", type = "similar", proximity = 4, note = "The other defining female voice of MPB in the 1970s." },
+  { to = "os-mutantes", type = "scene", proximity = 4, note = "They share the psychedelic side of Tropicália and the collective album of 1968." },
+  { to = "joao-gilberto", type = "influence", proximity = 4, note = "His hushed bossa nova singing was the model for her early style." },
+  { to = "tom-ze", type = "scene", proximity = 3, note = "A fellow Bahian tropicalist who appears with her on the movement's manifesto album." },
+  { to = "marisa-monte", type = "influence", proximity = 3, note = "A later MPB singer whose eclectic repertoire and clear voice follow Gal's path." },
+]

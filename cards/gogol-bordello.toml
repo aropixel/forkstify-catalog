@@ -5,4 +5,27 @@ spotify = "2SVw939fwuqSobLjF8u78b"
 begin = "1999"
 origin = "New York"
 
-tags = ["us", "90s"]
+tags = ["gypsy-punk", "folk-punk", "punk-rock", "world-fusion", "us", "90s"]
+
+tops = [
+  "Start Wearing Purple",
+  "Wonderlust King",
+  "Not a Crime",
+  "Immigrant Punk",
+  "American Wedding",
+  "Think Locally, Fuck Globally",
+  "My Companjera",
+  "Pala Tute",
+  "Immigraniada (We Comin' Rougher)",
+  "Alcohol",
+]
+
+links = [
+  { to = "devotchka", type = "similar", proximity = 4, note = "American band mixing Eastern European and Romani folk with indie rock." },
+  { to = "balkan-beat-box", type = "scene", proximity = 4, note = "Same New York scene, blending Balkan and Mediterranean music with a dance-floor energy." },
+  { to = "firewater", type = "scene", proximity = 4, note = "New York punk band steeped in klezmer, cabaret and Romani music." },
+  { to = "mano-negra", type = "influence", proximity = 4, note = "Multilingual, border-crossing punk that paved the way; Gogol Bordello cover their Mala Vida." },
+  { to = "manu-chao", type = "similar", proximity = 3, note = "Festive, multilingual songs about migrants and borders." },
+  { to = "flogging-molly", type = "similar", proximity = 3, note = "Folk instruments played at punk speed, with the same rowdy live spirit." },
+  { to = "the-pogues", type = "influence", proximity = 3, note = "They set the model of an immigrant folk tradition turned into punk." },
+]

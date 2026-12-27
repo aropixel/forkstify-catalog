@@ -4,4 +4,24 @@ mbid = "7744962e-b74f-47e0-b77f-83a2d31dfd31"
 spotify = "5cvnQ2gtwZraxeE99Y8aOg"
 begin = "1996"
 
-tags = ["cu", "90s"]
+tags = ["son-cubano", "guaguanco", "son-montuno", "afro-cuban-jazz", "cu", "90s"]
+
+tops = [
+  "A toda Cuba le gusta",
+  "Amor verdadero",
+  "Alto songo",
+  "Habana del Este",
+  "Fiesta de la rumba",
+  "Los sitio' asere",
+  "Pío mentiroso",
+  "María Caracoles",
+  "Clasiqueando con Rubén",
+  "Distinto, diferente",
+]
+
+links = [
+  { to = "buena-vista-social-club", type = "scene", proximity = 5, note = "Recorded in the same Havana sessions of 1996 with many of the same musicians." },
+  { to = "sierra-maestra", type = "similar", proximity = 4, note = "Juan de Marcos González's earlier group, which revived the traditional son." },
+  { to = "cubanismo", type = "similar", proximity = 4, note = "Another Cuban all-star big band of the late 1990s that plays the classic styles." },
+  { to = "arsenio-rodriguez", type = "influence", proximity = 4, note = "He shaped the son montuno and the brass-led conjunto sound the band celebrates." },
+]

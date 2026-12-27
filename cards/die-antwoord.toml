@@ -4,4 +4,24 @@ mbid = "7e07ffb5-c0f6-4891-a74d-a5e12a247785"
 spotify = "6urkHDoIVO1WO8vNIwcJmM"
 begin = "2008"
 
-tags = ["za", "2000s"]
+tags = ["alternative-hip-hop", "hip-house", "rave", "electro-hop", "za", "2000s"]
+
+tops = [
+  "Enter the Ninja",
+  "I Fink U Freeky",
+  "Baby’s on Fire",
+  "Ugly Boy",
+  "Banana Brain",
+  "Cookie Thumper!",
+  "Pitbull Terrier",
+  "Fatty Boom Boom",
+  "Alien",
+  "Rich Bitch",
+]
+
+links = [
+  { to = "jack-parow", type = "scene", proximity = 4, note = "Fellow Afrikaans rapper of the same Cape Town zef wave, and a guest on \"Wat pomp\"." },
+  { to = "little-big", type = "similar", proximity = 4, note = "Rave-rap with grotesque humour and provocative videos, often called the Russian answer to Die Antwoord." },
+  { to = "spoek-mathambo", type = "scene", proximity = 3, note = "South African rapper-producer who also mixed hip hop with electronic club music around 2010." },
+  { to = "m-i-a", type = "similar", proximity = 3, note = "Confrontational rap over global club beats with a strong visual identity." },
+]

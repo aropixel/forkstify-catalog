@@ -6,4 +6,21 @@ begin = "1988"
 end = "1998"
 origin = "Berlin"
 
-tags = ["de", "80s"]
+tags = ["indie-pop", "pop-rock", "de", "80s"]
+
+tops = [
+  "Die Pärchenlüge",
+  "Hamburg",
+  "Mein Freund hat mit mir Schluß gemacht",
+  "Liebe wird oft überbewertet",
+  "Loswerden",
+  "Jeder ist in seiner eigenen Welt",
+  "Leben in der Bar",
+  "Ist das wieder so 'ne Phase",
+]
+
+links = [
+  { to = "die-braut-haut-ins-auge", type = "similar", proximity = 4, note = "Women-led German-language guitar pop of the same years, with the same wry look at love." },
+  { to = "die-sterne", type = "scene", proximity = 3, note = "Clever German-language indie pop of the 1990s, from the neighbouring Hamburg scene." },
+  { to = "element-of-crime", type = "scene", proximity = 3, note = "Berlin band of the same era with melancholy, ironic German lyrics." },
+]

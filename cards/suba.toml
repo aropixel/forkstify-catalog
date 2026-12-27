@@ -6,4 +6,22 @@ begin = "1961"
 end = "1999"
 origin = "Novi Sad"
 
-tags = ["br"]
+tags = ["downtempo", "electronica", "bossa-nova", "trip-hop", "br"]
+
+tops = [
+  "Felicidade",
+  "Samba do gringo paulista",
+  "Tantos desejos",
+  "Você gosta",
+  "Segredo",
+  "Na neblina",
+  "Antropófagos",
+  "Sereia",
+]
+
+links = [
+  { to = "bebel-gilberto", type = "influence", proximity = 5, note = "Suba produced her album Tanto Tempo, which carried his blend of bossa nova and electronics to the world." },
+  { to = "cibelle", type = "scene", proximity = 4, note = "The São Paulo singer heard on São Paulo Confessions went on to make the same kind of hazy electronic Brazilian pop." },
+  { to = "zuco-103", type = "similar", proximity = 3, note = "Brazilian song and rhythm set to club electronics in the same years." },
+  { to = "bossacucanova", type = "similar", proximity = 3, note = "Bossa nova reworked with electronic beats at the turn of the 2000s." },
+]

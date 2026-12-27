@@ -6,4 +6,27 @@ begin = "1906"
 end = "1995"
 origin = "Vance"
 
-tags = ["us"]
+tags = ["chicago-blues", "piano-blues", "electric-blues", "boogie-woogie", "us"]
+
+tops = [
+  "Johnson Machine Gun",
+  "It's You Baby",
+  "Brownskin Woman",
+  "The Devil Is a Busy Man",
+  "Slim's Shout",
+  "Sunnyland Special",
+  "Be Careful How You Vote",
+  "Got a Thing Going On",
+  "Going Back to Memphis",
+  "Everytime I Get to Drinking",
+]
+
+links = [
+  { to = "otis-spann", type = "similar", proximity = 5, note = "The other great pianist of postwar Chicago blues, with the same rolling Delta-rooted playing." },
+  { to = "memphis-slim", type = "similar", proximity = 4, note = "A singing blues pianist who also came from the South to Chicago and recorded in the same years." },
+  { to = "roosevelt-sykes", type = "similar", proximity = 4, note = "A barrelhouse pianist and big-voiced singer from the generation that shaped Chicago piano blues." },
+  { to = "muddy-waters", type = "scene", proximity = 4, note = "Sunnyland Slim brought him to Aristocrat Records in 1947, and they played together in the early Chicago scene." },
+  { to = "big-maceo", type = "similar", proximity = 4, note = "His heavy left hand set the model for Chicago blues piano in the 1940s." },
+  { to = "little-brother-montgomery", type = "similar", proximity = 4, note = "A Southern barrelhouse pianist turned Chicago fixture, sharing the Vicksburg Blues tradition." },
+  { to = "pinetop-perkins", type = "similar", proximity = 4, note = "A Mississippi-born pianist of the same generation, equally at home in boogie and Chicago blues." },
+]

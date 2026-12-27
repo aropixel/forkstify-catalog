@@ -5,4 +5,24 @@ spotify = "391oLRVmoTkumiN79HkTWu"
 begin = "1941"
 origin = "Los Angeles"
 
-tags = ["us"]
+tags = ["brill-building", "pop-soul", "r-and-b", "christmas-music", "us"]
+
+tops = [
+  "Christmas (Baby, Please Come Home)",
+  "(Today I Met) The Boy I'm Gonna Marry",
+  "Wait Til' My Bobby Gets Home",
+  "A Fine Fine Boy",
+  "(It’s a) Marshmallow World",
+  "All Alone on Christmas (album version)",
+  "Among the Believers",
+  "Forbidden Nights",
+]
+
+links = [
+  { to = "the-ronettes", type = "scene", proximity = 5, note = "Labelmates at Philles, with the same Phil Spector Wall of Sound and the same Christmas album." },
+  { to = "the-crystals", type = "scene", proximity = 5, note = "Philles girl group whose hit He's a Rebel was actually sung by Darlene Love." },
+  { to = "ronnie-spector", type = "similar", proximity = 4, note = "The other great lead voice of Spector's productions, with a similar later comeback." },
+  { to = "the-shirelles", type = "similar", proximity = 3, note = "Early sixties girl-group pop with a soulful lead voice." },
+  { to = "lesley-gore", type = "similar", proximity = 3, note = "Teenage romance pop of 1963, from the same Brill Building world of songwriters." },
+  { to = "tina-turner", type = "similar", proximity = 3, note = "A powerful gospel-rooted voice that also met Spector's Wall of Sound." },
+]

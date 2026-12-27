@@ -5,8 +5,25 @@ spotify = "0aVJmlOwIxTZeHzhFiFL5Y"
 begin = "1964"
 origin = "Schaerbeek / Schaarbeek"
 
-tags = ["uk"]
+tags = ["world-fusion", "worldbeat", "electronic", "downtempo", "uk"]
 
 links = [
   { to = "transglobal-underground", type = "member", note = "member (…–…)" },
+  { to = "jah-wobble", type = "scene", proximity = 4, note = "She sang and co-wrote on Rising Above Bedlam, a dub and world fusion landmark." },
+  { to = "nitin-sawhney", type = "scene", proximity = 3, note = "A London contemporary fusing electronics with non-Western traditions, and a remixer and collaborator of hers." },
+  { to = "rachid-taha", type = "similar", proximity = 3, note = "Joined Arabic song to electronic beats for the same 1990s audience." },
+  { to = "yasmine-hamdan", type = "similar", proximity = 3, note = "Sings Arabic repertoire over modern, sensual electronic arrangements." },
+]
+
+tops = [
+  "Mon amie la rose",
+  "Leysh Nat'arak",
+  "Yalla Chant",
+  "Amulet",
+  "Kidda",
+  "Moustahil",
+  "I Put A Spell On You",
+  "Diaspora",
+  "Eye of the Duck",
+  "When I Close My Eyes",
 ]

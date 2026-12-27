@@ -5,4 +5,26 @@ spotify = "7kyIBL1EYouLqC8vw7IOui"
 begin = "1981"
 origin = "Marseille"
 
-tags = ["fr"]
+tags = ["pop-rap", "hip-hop", "rai", "fr"]
+
+tops = [
+  "Les menottes",
+  "Va Bene",
+  "Banderas",
+  "Panama",
+  "Savastano",
+  "Bambina",
+  "Adios",
+  "Marakech St Tropez",
+  "BAWA",
+  "Moonlight",
+]
+
+links = [
+  { to = "soprano", type = "scene", proximity = 4, note = "Marseille rapper of the same generation who also moved from rap to sung hits." },
+  { to = "alonzo", type = "scene", proximity = 4, note = "Marseille contemporary mixing street rap and danceable singles." },
+  { to = "lartiste", type = "similar", proximity = 4, note = "Sunny pop rap with North African and Latin colours." },
+  { to = "naps", type = "scene", proximity = 3, note = "Festive Marseille rap made for summer." },
+  { to = "rim-k", type = "similar", proximity = 3, note = "French rapper of Algerian roots who blends rap with raï." },
+  { to = "akhenaton", type = "influence", proximity = 3, note = "The IAM elder who supported his beginnings in Marseille." },
+]

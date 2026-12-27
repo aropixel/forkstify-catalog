@@ -5,4 +5,26 @@ spotify = "6tOsSffQQIXmK8TqsDck8t"
 begin = "1944"
 origin = "Rio de Janeiro"
 
-tags = ["br"]
+tags = ["mpb", "samba", "bossa-nova", "br"]
+
+tops = [
+  "Construção",
+  "Apesar de você",
+  "A banda",
+  "Cálice",
+  "Roda viva",
+  "O que será (À flor da terra)",
+  "Cotidiano",
+  "Olhos nos olhos",
+  "Vai passar",
+]
+
+links = [
+  { to = "caetano-veloso", type = "scene", proximity = 4, note = "A fellow giant of the MPB generation, with whom he recorded a famous live album." },
+  { to = "gilberto-gil", type = "scene", proximity = 4, note = "Co-writer of Cálice and a fellow songwriter under the dictatorship's censorship." },
+  { to = "edu-lobo", type = "scene", proximity = 5, note = "His songwriting partner on O grande circo místico, with the same refined, theatrical MPB." },
+  { to = "antonio-carlos-jobim", type = "influence", proximity = 4, note = "His musical master and co-writer of songs such as Retrato em branco e preto." },
+  { to = "milton-nascimento", type = "scene", proximity = 4, note = "A friend of the same generation who sang O que será and Cálice with him." },
+  { to = "noel-rosa", type = "influence", proximity = 4, note = "The witty 1930s samba chronicler whose urban storytelling he carries on." },
+  { to = "vinicius-de-moraes", type = "influence", proximity = 4, note = "The poet of bossa nova, a family friend and co-writer of Valsinha and Gente humilde." },
+]

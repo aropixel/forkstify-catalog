@@ -5,4 +5,26 @@ spotify = "3qnGvpP8Yth1AqSBMqON5x"
 begin = "1989"
 origin = "Atlanta"
 
-tags = ["us"]
+tags = ["soul", "r-and-b", "neo-soul", "us"]
+
+tops = [
+  "Coming Home",
+  "River",
+  "Texas Sun",
+  "Beyond",
+  "Bad Bad News",
+  "Better Man",
+  "Smooth Sailin’",
+  "Motorbike",
+  "Lisa Sawyer",
+  "Sweeter",
+]
+
+links = [
+  { to = "sam-cooke", type = "influence", proximity = 4, note = "The smooth early-sixties soul that Coming Home openly recalls." },
+  { to = "michael-kiwanuka", type = "similar", proximity = 4, note = "Warm, reflective modern soul rooted in the sounds of the sixties and seventies." },
+  { to = "durand-jones-and-the-indications", type = "similar", proximity = 4, note = "Contemporary retro soul with the same care for vintage sound and tender ballads." },
+  { to = "khruangbin", type = "scene", proximity = 4, note = "Fellow Texans who share the hazy, slow-burning soul of the Texas Sun and Texas Moon EPs." },
+  { to = "black-pumas", type = "scene", proximity = 4, note = "Texas neighbours who also bring classic soul to a present-day audience." },
+  { to = "otis-redding", type = "influence", proximity = 3, note = "A model of the sixties southern soul that shaped the early songs." },
+]

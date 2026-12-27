@@ -5,4 +5,25 @@ spotify = "0S05AeePINj4CeTVMfysIu"
 begin = "1990"
 origin = "Maryland"
 
-tags = ["us"]
+tags = ["baltimore-club", "hip-hop", "dance-pop", "electropop", "us"]
+
+tops = [
+  "Sunshine",
+  "Bang",
+  "Never Will Be Mine (R3hab remix)",
+  "Boom Boom 3:22 $",
+  "21 Jump Street - Main Theme",
+  "Drop",
+  "Holla Holla",
+  "DNA",
+  "Shake Twist Drop",
+  "Crazy Bitch",
+]
+
+links = [
+  { to = "m-i-a", type = "influence", proximity = 5, note = "She signed Rye Rye to her N.E.E.T. label and features on \"Sunshine\" and \"Bang\"." },
+  { to = "blaqstarr", type = "scene", proximity = 5, note = "Baltimore club producer who discovered her and made her first tracks." },
+  { to = "azealia-banks", type = "similar", proximity = 4, note = "Quick, playful rapping over club beats in the same years." },
+  { to = "santigold", type = "similar", proximity = 3, note = "Colourful mix of rap, pop and global club sounds from the same circle of producers." },
+  { to = "kid-sister", type = "similar", proximity = 4, note = "Party rap over electro and club production, at the end of the 2000s." },
+]

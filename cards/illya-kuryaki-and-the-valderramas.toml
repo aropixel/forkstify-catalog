@@ -5,4 +5,25 @@ spotify = "2Rc3Tb5XUPF1YlnQwuPgjg"
 begin = "1990"
 origin = "Buenos Aires"
 
-tags = ["ar", "90s"]
+tags = ["funk", "latin-funk", "alternative-hip-hop", "funk-rock", "ar", "90s"]
+
+tops = [
+  "Abarajame",
+  "Jaguar House",
+  "Coolo",
+  "Jugo",
+  "Expedición al Klama Hama",
+  "Ula ula",
+  "Amor",
+  "Chaco",
+  "Remisero",
+  "Jennifer del estero",
+]
+
+links = [
+  { to = "los-tetas", type = "similar", proximity = 5, note = "Chilean contemporaries with the same Spanish-language blend of funk, rap and soul." },
+  { to = "molotov", type = "similar", proximity = 3, note = "Nineties Latin rap rock with irreverent Spanish lyrics and heavy grooves." },
+  { to = "red-hot-chili-peppers", type = "influence", proximity = 3, note = "Their funk rock and rapped vocals marked the duo's nineties sound." },
+  { to = "prince", type = "influence", proximity = 3, note = "A clear model for the duo's sensual funk and falsetto ballads." },
+  { to = "beastie-boys", type = "influence", proximity = 3, note = "A model for their early mix of rap, rock guitars and live funk." },
+]

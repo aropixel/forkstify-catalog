@@ -6,4 +6,25 @@ begin = "1919"
 end = "2012"
 origin = "Heredia"
 
-tags = ["mx"]
+tags = ["ranchera", "bolero", "corrido", "mx"]
+
+tops = [
+  "La Llorona",
+  "Macorina",
+  "Paloma negra",
+  "Piensa en mí",
+  "Un mundo raro",
+  "Luz de luna",
+  "Volver, volver",
+  "En el último trago",
+  "Las simples cosas",
+  "Que te vaya bonito",
+]
+
+links = [
+  { to = "jose-alfredo-jimenez", type = "influence", proximity = 5, note = "Her friend and drinking companion, whose rancheras form the heart of her repertoire." },
+  { to = "lila-downs", type = "influence", proximity = 4, note = "An heir who sings the same Mexican repertoire and has paid tribute to her." },
+  { to = "lola-beltran", type = "scene", proximity = 4, note = "A major ranchera voice of the same era, singing many of the same songs." },
+  { to = "cuco-sanchez", type = "scene", proximity = 3, note = "A singer and songwriter of the same bare, sorrowful ranchera tradition." },
+  { to = "agustin-lara", type = "influence", proximity = 3, note = "The bolero composer behind Piensa en mí and Noche de ronda, both central to her repertoire." },
+]

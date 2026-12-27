@@ -5,4 +5,26 @@ spotify = "4j56EQDQu5XnL7R3E9iFJT"
 begin = "2004"
 origin = "Irvine"
 
-tags = ["us", "2000s"]
+tags = ["indie-rock", "alternative-rock", "indie-pop", "us", "2000s"]
+
+tops = [
+  "Cough Syrup",
+  "My Body",
+  "Mind Over Matter",
+  "Superposition",
+  "Apartment",
+  "Something to Believe In",
+  "Silvertongue",
+  "It's About Time",
+  "Simplify",
+  "Strings",
+]
+
+links = [
+  { to = "grouplove", type = "scene", proximity = 4, note = "Southern California indie rock of the same years, with the same big singalong choruses." },
+  { to = "cage-the-elephant", type = "similar", proximity = 4, note = "American alternative rock band of the same radio era, energetic and melodic." },
+  { to = "local-natives", type = "scene", proximity = 4, note = "Fellow Orange County natives with warm, rhythmic indie rock." },
+  { to = "cold-war-kids", type = "scene", proximity = 4, note = "Southern California indie rock led by a soaring, soulful voice." },
+  { to = "foster-the-people", type = "scene", proximity = 3, note = "Los Angeles contemporaries who broke through on the same 2011 alternative radio." },
+  { to = "two-door-cinema-club", type = "similar", proximity = 3, note = "Bright, danceable guitar indie of the same moment; they also remixed My Body." },
+]

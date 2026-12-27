@@ -5,4 +5,21 @@ spotify = "2rmMyZC0sUD1a3jkDxp7iY"
 begin = "2003"
 origin = "New York"
 
-tags = ["us", "2000s"]
+tags = ["world-fusion", "worldbeat", "electronic", "gypsy-punk", "us", "2000s"]
+
+links = [
+  { to = "gogol-bordello", type = "scene", proximity = 4, note = "New York's Balkan and Romani party scene; Ori Kaplan played saxophone with them before founding the group." },
+  { to = "shantel", type = "similar", proximity = 4, note = "Balkan brass brought to the dance floor." },
+  { to = "dj-click", type = "similar", proximity = 3, note = "Balkan and Mediterranean music reworked with club beats." },
+]
+
+tops = [
+  "Bulgarian Chicks",
+  "Hermetico",
+  "Adir Adirim",
+  "Digital Monkey",
+  "Joro Boro",
+  "Move It",
+  "Blue Eyed Black Boy",
+  "Political F*ck",
+]

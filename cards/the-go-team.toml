@@ -5,4 +5,25 @@ spotify = "6veTV9sF06FBf2KN0xAdvo"
 begin = "2000"
 origin = "Brighton"
 
-tags = ["uk", "2000s"]
+tags = ["indie-pop", "sampledelia", "indietronica", "alternative-dance", "uk", "2000s"]
+
+tops = [
+  "Ladyflash",
+  "Huddle Formation",
+  "The Power Is On",
+  "Junior Kickstart",
+  "Bottle Rocket",
+  "Everyone’s a V.I.P to Someone",
+  "Grip Like a Vice",
+  "Doing It Right",
+  "Get It Together!",
+  "Buy Nothing Day",
+]
+
+links = [
+  { to = "the-avalanches", type = "similar", proximity = 4, note = "Joyful collages of old samples turned into sunny, danceable pop." },
+  { to = "architecture-in-helsinki", type = "similar", proximity = 3, note = "A colourful collective with the same playground exuberance and group vocals." },
+  { to = "cornelius", type = "similar", proximity = 3, note = "Playful cut-and-paste pop mixing noisy guitars and samples; Cornelius also remixed them." },
+  { to = "sleigh-bells", type = "similar", proximity = 3, note = "Overdriven guitars, hip hop beats and cheerleader chants." },
+  { to = "sonic-youth", type = "influence", proximity = 3, note = "A source of their noisy guitars, and they covered Bull in the Heather." },
+]

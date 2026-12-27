@@ -5,4 +5,24 @@ spotify = "7ICvZfP4VHAPZ5Wdt03772"
 begin = "1963"
 origin = "New Orleans"
 
-tags = ["us", "60s"]
+tags = ["brill-building", "pop", "r-and-b", "new-orleans-r-and-b", "us", "60s"]
+
+tops = [
+  "Chapel of Love",
+  "Iko Iko",
+  "People Say",
+  "You Should Have Seen the Way He Looked at Me",
+  "Little Bell",
+  "Gee the Moon Is Shining Bright",
+  "Gee Baby Gee",
+  "Two‐Way‐Poc‐a‐Way",
+]
+
+links = [
+  { to = "the-shangri-las", type = "scene", proximity = 4, note = "Labelmates at Red Bird, the girl-group label of the mid-1960s." },
+  { to = "the-jelly-beans", type = "scene", proximity = 4, note = "Another Red Bird group of 1964 singing Barry and Greenwich songs." },
+  { to = "the-chiffons", type = "similar", proximity = 4, note = "The same sweet, light girl-group harmonies about young love." },
+  { to = "the-crystals", type = "similar", proximity = 4, note = "Girl-group pop drawing on the same songwriters, Jeff Barry and Ellie Greenwich." },
+  { to = "the-ronettes", type = "similar", proximity = 4, note = "A key girl group of the same years, who also recorded Chapel of Love." },
+  { to = "james-sugar-boy-crawford", type = "influence", proximity = 3, note = "His New Orleans song Jock-A-Mo is the source of Iko Iko." },
+]

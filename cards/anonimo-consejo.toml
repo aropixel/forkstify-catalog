@@ -3,4 +3,11 @@ name = "Anónimo Consejo"
 mbid = "465cf7c3-bb3a-4812-9f75-f9275c967c89"
 spotify = "4VRa3gzRaDcvJNYlkEthHL"
 
-tags = ["cu"]
+tags = ["conscious-hip-hop", "political-hip-hop", "hip-hop", "cu"]
+
+links = [
+  { to = "obsesion", type = "scene", proximity = 5, note = "Havana rap duo of the same generation, with the same Afro-Cuban consciousness." },
+  { to = "los-aldeanos", type = "scene", proximity = 4, note = "Havana underground rap duo known for blunt social criticism." },
+  { to = "hermanos-de-causa", type = "scene", proximity = 4, note = "Havana rap duo of the same movement, outspoken about racism and daily life in Cuba." },
+  { to = "doble-filo", type = "scene", proximity = 4, note = "Another duo from the Havana hip hop movement of the late 1990s and 2000s." },
+]

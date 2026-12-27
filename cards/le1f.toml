@@ -5,4 +5,25 @@ spotify = "0e53LR6d2xTKZz9om9ZGyO"
 begin = "1989"
 origin = "Manhattan"
 
-tags = ["us"]
+tags = ["alternative-hip-hop", "hip-hop", "experimental-hip-hop", "electronic", "us"]
+
+tops = [
+  "Wut",
+  "Hey",
+  "Boom",
+  "Sup",
+  "Soda",
+  "Koi",
+  "Rage",
+  "Umami / Water",
+  "Taxi",
+  "Buzz",
+]
+
+links = [
+  { to = "mykki-blanco", type = "scene", proximity = 5, note = "A fellow figure of New York's queer rap wave of the early 2010s, with the same taste for club and experimental beats." },
+  { to = "cakes-da-killa", type = "scene", proximity = 5, note = "Fast, witty queer rap over club and ballroom beats, from the same New York area scene." },
+  { to = "zebra-katz", type = "scene", proximity = 4, note = "Dark, minimal rap tied to ballroom culture, from the same New York moment." },
+  { to = "house-of-ladosha", type = "scene", proximity = 4, note = "A New York queer rap and nightlife collective of the same years." },
+  { to = "azealia-banks", type = "scene", proximity = 3, note = "New York rapper of the same era who also put quick-fire verses over house and club tracks." },
+]

@@ -5,4 +5,25 @@ spotify = "1aTDTChWWyiJH3SEnYrdVp"
 begin = "1942"
 origin = "Harlem"
 
-tags = ["us"]
+tags = ["country-blues", "blues", "blues-rock", "world-fusion", "us"]
+
+tops = [
+  "Leaving Trunk",
+  "Statesboro Blues",
+  "She Caught the Katy and Left Me a Mule to Ride",
+  "Corinna",
+  "Fishin’ Blues",
+  "Queen Bee",
+  "Take a Giant Step",
+  "Cakewalk Into Town",
+]
+
+links = [
+  { to = "keb-mo", type = "similar", proximity = 5, note = "A warm modern heir to acoustic country blues, and his partner on the TajMo albums." },
+  { to = "ry-cooder", type = "scene", proximity = 5, note = "They played together in Rising Sons in Los Angeles, and both opened American roots music to the wider world." },
+  { to = "mississippi-john-hurt", type = "influence", proximity = 4, note = "His gentle fingerpicking is one of the sources of Taj Mahal's acoustic style." },
+  { to = "eric-bibb", type = "similar", proximity = 4, note = "Acoustic blues mixed with folk, gospel and African music in the same generous spirit." },
+  { to = "corey-harris", type = "similar", proximity = 4, note = "He also links country blues to its African and Caribbean relatives." },
+  { to = "toumani-diabate", type = "similar", proximity = 3, note = "The kora master with whom he recorded Kulanjan, joining the blues to Malian music." },
+  { to = "the-allman-brothers-band", type = "influence", proximity = 3, note = "His electric version of Statesboro Blues inspired theirs." },
+]

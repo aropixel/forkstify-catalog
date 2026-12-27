@@ -6,4 +6,27 @@ begin = "1958"
 end = "1982"
 origin = "Passaic"
 
-tags = ["us", "50s"]
+tags = ["pop-soul", "brill-building", "r-and-b", "doo-wop", "us", "50s"]
+
+tops = [
+  "Will You Love Me Tomorrow",
+  "Baby It's You",
+  "Soldier Boy",
+  "Mama Said",
+  "Dedicated to the One I Love",
+  "Tonight's the Night",
+  "Boys",
+  "Foolish Little Girl",
+  "I Met Him on a Sunday",
+  "Everybody Loves a Lover",
+]
+
+links = [
+  { to = "the-chiffons", type = "similar", proximity = 5, note = "New York-area girl group of the same early-60s moment, with the same light harmonies and Brill Building songs." },
+  { to = "the-crystals", type = "similar", proximity = 4, note = "Girl group hits of the same years, with a bigger Phil Spector production." },
+  { to = "the-chantels", type = "similar", proximity = 4, note = "Slightly earlier New York girl group that bridges doo-wop and the Shirelles' sound." },
+  { to = "the-marvelettes", type = "similar", proximity = 4, note = "Motown's first hit girl group, close to the Shirelles in teenage themes and call-and-response vocals." },
+  { to = "the-cookies", type = "similar", proximity = 4, note = "New York vocal group singing Goffin and King songs in the same style." },
+  { to = "the-ronettes", type = "similar", proximity = 4, note = "Another defining New York girl group, tougher in image and grander in sound." },
+  { to = "the-beatles", type = "influence", proximity = 3, note = "They covered both Boys and Baby It's You on their first album." },
+]

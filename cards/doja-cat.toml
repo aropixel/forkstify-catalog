@@ -5,4 +5,25 @@ spotify = "5cj0lLjcoR7YOSnhnX0Po5"
 begin = "1995"
 origin = "Tarzana"
 
-tags = ["us"]
+tags = ["pop-rap", "contemporary-r-and-b", "dance-pop", "hip-hop", "us"]
+
+tops = [
+  "Say So",
+  "Paint the Town Red",
+  "Kiss Me More",
+  "Woman",
+  "Need to Know",
+  "Streets",
+  "Agora Hills",
+  "Vegas",
+  "MOOO!",
+  "Boss Bitch",
+]
+
+links = [
+  { to = "megan-thee-stallion", type = "similar", proximity = 4, note = "Playful, explicit and confident rap from the same generation of women topping the charts." },
+  { to = "nicki-minaj", type = "influence", proximity = 4, note = "Set the model of switching between cartoonish rap voices and glossy pop hooks that Doja Cat builds on." },
+  { to = "saweetie", type = "scene", proximity = 4, note = "Californian pop rap of the same era, and her partner on Best Friend." },
+  { to = "sza", type = "similar", proximity = 4, note = "Modern R&B with a pop reach, heard together on Kiss Me More." },
+  { to = "tinashe", type = "similar", proximity = 3, note = "Los Angeles R&B with sleek, dance-minded pop production." },
+]

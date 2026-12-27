@@ -5,4 +5,27 @@ spotify = "2kS4yz85MaZlxp2VaS3BEe"
 begin = "1973"
 origin = "Sheffield"
 
-tags = ["uk", "70s"]
+tags = ["industrial", "post-punk", "electronic", "ebm", "uk", "70s"]
+
+tops = [
+  "Nag Nag Nag",
+  "Sensoria",
+  "Yashar",
+  "Just Fascination",
+  "Crackdown",
+  "Don’t Argue",
+  "I Want You",
+  "Seconds Too Late",
+  "James Brown",
+  "Spread the Virus",
+]
+
+links = [
+  { to = "throbbing-gristle", type = "similar", proximity = 5, note = "Fellow founders of British industrial music, whose label Industrial Records issued early Cabaret Voltaire recordings." },
+  { to = "clock-dva", type = "scene", proximity = 4, note = "Sheffield contemporaries who also moved from tape-driven post-punk to dark electronics." },
+  { to = "the-human-league", type = "scene", proximity = 3, note = "Their early records came out of the same late-1970s Sheffield synthesizer scene." },
+  { to = "23-skidoo", type = "similar", proximity = 4, note = "They share the blend of industrial tape collage, funk and dub rhythms." },
+  { to = "front-242", type = "influence", proximity = 3, note = "Their sample-laden electronic body music builds on Cabaret Voltaire's hard electronic funk." },
+  { to = "skinny-puppy", type = "influence", proximity = 3, note = "Their sampled voices and menacing electronics owe much to Cabaret Voltaire." },
+  { to = "severed-heads", type = "similar", proximity = 4, note = "They likewise went from tape loops and noise to danceable electronic music." },
+]

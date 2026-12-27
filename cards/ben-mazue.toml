@@ -5,4 +5,25 @@ spotify = "73BDzWqbf1grbgQ8xYn2ou"
 begin = "1981"
 origin = "Nice"
 
-tags = ["fr"]
+tags = ["chanson-francaise", "pop", "singer-songwriter", "pop-rap", "fr"]
+
+tops = [
+  "Quand je marche",
+  "J’attends",
+  "La Femme idéale",
+  "Les jours heureux",
+  "Nous deux contre le reste du monde",
+  "Dans le mille",
+  "Tu m'auras tellement plu",
+  "Vivant",
+  "10 Ans de nous",
+  "Des nouvelles",
+]
+
+links = [
+  { to = "gael-faye", type = "similar", proximity = 4, note = "Intimate French writing between song and rap, and a partner of Mazué on stage and on record." },
+  { to = "grand-corps-malade", type = "similar", proximity = 4, note = "Spoken, tender storytelling about family and everyday life; the three made the EP Éphémère together." },
+  { to = "pomme", type = "scene", proximity = 3, note = "Same generation of delicate, confessional French songwriting, and a duet partner." },
+  { to = "vincent-delerm", type = "similar", proximity = 3, note = "Conversational songs that observe couples and passing time, staged almost like theatre." },
+  { to = "oxmo-puccino", type = "influence", proximity = 3, note = "A poetic French rap whose storytelling opened the way to Mazué's sung-spoken style." },
+]
