@@ -4,4 +4,21 @@ mbid = "f07412b0-01ce-4033-8881-0e4e1f0562b4"
 spotify = "5gy6nEdic2H0Lun3duVGGb"
 begin = "1974"
 
-tags = ["uk"]
+tags = ["post-rock", "ambient", "shoegaze", "electronica", "uk"]
+
+tops = [
+  "Loop",
+  "Life Is Elsewhere",
+  "Hercules Climbs the White Mountain",
+  "The Hardest Party",
+  "Forgiveness",
+  "The Island (Roskañvel)",
+  "Argentina",
+  "Kerbonn Shogun",
+]
+
+links = [
+  { to = "mogwai", type = "similar", proximity = 3, note = "Guitar-led instrumental music that builds slowly and also serves film soundtracks." },
+  { to = "explosions-in-the-sky", type = "similar", proximity = 3, note = "Wordless, melodic and cinematic guitar crescendos." },
+  { to = "yann-tiersen", type = "scene", proximity = 3, note = "Another instrumental composer whose music is rooted in the landscapes of western Brittany." },
+]

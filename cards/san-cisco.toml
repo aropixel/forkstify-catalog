@@ -5,4 +5,26 @@ spotify = "0Ou0138wEd8XWebhc4j7O0"
 begin = "2009"
 origin = "Fremantle"
 
-tags = ["au", "2000s"]
+tags = ["indie-pop", "indie-rock", "au", "2000s"]
+
+tops = [
+  "Awkward",
+  "Fred Astaire",
+  "Too Much Time Together",
+  "Run",
+  "SloMo",
+  "When I Dream",
+  "Wild Things",
+  "Rocket Ship",
+  "Golden Revolver",
+  "Reasons",
+]
+
+links = [
+  { to = "ball-park-music", type = "similar", proximity = 4, note = "Bright, witty Australian indie pop from the same years." },
+  { to = "last-dinosaurs", type = "similar", proximity = 4, note = "Danceable, crisp guitar pop from the same Australian generation." },
+  { to = "the-jungle-giants", type = "similar", proximity = 4, note = "Sunny Australian indie that likewise drifted from guitars towards the dance floor." },
+  { to = "hockey-dad", type = "similar", proximity = 3, note = "Youthful, beach-side Australian indie rock." },
+  { to = "vampire-weekend", type = "influence", proximity = 3, note = "The clean guitars and springy rhythms of their early songs echo this band." },
+  { to = "spacey-jane", type = "scene", proximity = 3, note = "A later indie band from the same Fremantle scene." },
+]
