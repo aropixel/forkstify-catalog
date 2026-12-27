@@ -5,4 +5,22 @@ spotify = "3Tq2hRlRrQzA4Zq2ncYiiA"
 begin = "1995"
 origin = "Berlin"
 
-tags = ["de", "90s"]
+tags = ["folk", "world-fusion", "chanson-francaise", "klezmer", "de", "90s"]
+
+tops = [
+  "Marlène",
+  "Frau von ungefähr",
+  "Ifni",
+  "El Dorado",
+  "Adieu",
+  "Schattenmann",
+  "Der Zug um 7.40 Uhr",
+  "Son mystère",
+]
+
+links = [
+  { to = "beirut", type = "similar", proximity = 3, note = "Brass, accordion and ukulele songs that blend Balkan melodies with French chanson." },
+  { to = "devotchka", type = "similar", proximity = 3, note = "An acoustic band mixing Eastern European folk, mariachi colours and songwriting." },
+  { to = "les-negresses-vertes", type = "similar", proximity = 3, note = "A large, festive acoustic band mixing chanson with Mediterranean and world folk." },
+  { to = "bratsch", type = "similar", proximity = 3, note = "Playful acoustic travellers through klezmer, Romani and Balkan repertoires." },
+]
