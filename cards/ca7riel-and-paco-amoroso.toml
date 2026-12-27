@@ -5,4 +5,26 @@ spotify = "6I8TDGeUmmLom8auKPzMdX"
 begin = "2018"
 origin = "Buenos Aires"
 
-tags = ["ar", "2010s"]
+tags = ["latin", "trap-latino", "alternative-hip-hop", "funk", "ar", "2010s"]
+
+tops = [
+  "DUMBAI - Live at NPR MUSIC's Tiny Desk",
+  "La que puede, puede",
+  "Baby Gangsta",
+  "El único",
+  "Dumbai",
+  "IMPOSTOR",
+  "#TETAS",
+  "EL DÍA DEL AMIGO",
+  "OUKE",
+  "Jala jala",
+]
+
+links = [
+  { to = "dillom", type = "scene", proximity = 4, note = "A Buenos Aires rapper of the same generation who mixes trap, rock and dark humour." },
+  { to = "nathy-peluso", type = "similar", proximity = 4, note = "An Argentine performer with the same theatrical blend of rap, funk and Latin styles." },
+  { to = "wos", type = "scene", proximity = 3, note = "A Buenos Aires rapper of the same era who also performs with a live rock and funk band." },
+  { to = "illya-kuryaki-and-the-valderramas", type = "influence", proximity = 4, note = "The earlier Buenos Aires duo that set the model for playful rap mixed with funk and rock." },
+  { to = "duki", type = "scene", proximity = 3, note = "A leading name of the Argentine trap wave in which the duo first broke through." },
+  { to = "bizarrap", type = "scene", proximity = 3, note = "The Argentine producer who recorded one of his early sessions with Paco Amoroso." },
+]
