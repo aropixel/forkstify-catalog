@@ -5,4 +5,26 @@ spotify = "3GBPw9NK25X1Wt2OUvOwY3"
 begin = "1975"
 origin = "Hauʻula"
 
-tags = ["us"]
+tags = ["folk-rock", "singer-songwriter", "acoustic-rock", "soft-rock", "us"]
+
+tops = [
+  "Better Together",
+  "Banana Pancakes",
+  "Upside Down",
+  "Sitting, Waiting, Wishing",
+  "Flake",
+  "Good People",
+  "Bubble Toes",
+  "Breakdown",
+  "If I Had Eyes",
+  "You and Your Heart",
+]
+
+links = [
+  { to = "g-love", type = "scene", proximity = 4, note = "Recorded Rodeo Clowns with Johnson before his debut and later joined his Brushfire label." },
+  { to = "donavon-frankenreiter", type = "scene", proximity = 5, note = "Fellow surfer and friend, signed to Brushfire, with the same laid-back acoustic songs." },
+  { to = "ben-harper", type = "influence", proximity = 4, note = "His acoustic groove shaped Johnson, whom he took on tour early on." },
+  { to = "matt-costa", type = "scene", proximity = 3, note = "Californian songwriter of the Brushfire label with light, sunny folk-pop." },
+  { to = "john-butler-trio", type = "similar", proximity = 3, note = "Acoustic guitar grooves with a surf-and-nature outlook." },
+  { to = "jason-mraz", type = "similar", proximity = 3, note = "Easygoing acoustic pop with a relaxed, half-spoken flow." },
+]

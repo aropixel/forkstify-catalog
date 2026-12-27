@@ -4,4 +4,25 @@ mbid = "0a5c92c7-4aa7-4324-82ab-8e8e733507cb"
 spotify = "5os0Ltvz8Q8BvXOPOd1frx"
 begin = "1968"
 
-tags = ["jm", "60s"]
+tags = ["reggae", "reggae-pop", "roots-reggae", "dancehall", "jm", "60s"]
+
+tops = [
+  "Sweat (A La La La La Long)",
+  "Bad Boys",
+  "Games People Play",
+  "Rock With You",
+  "Everything Is Great",
+  "Black Roses",
+  "Bad to the Bone",
+  "Da Bomb",
+  "We 'a' Rockers",
+  "Summer Jammin'",
+]
+
+links = [
+  { to = "big-mountain", type = "similar", proximity = 4, note = "Sunny, radio-friendly reggae-pop that was all over the charts in the same early-1990s years." },
+  { to = "third-world", type = "scene", proximity = 4, note = "Kingston band of the same generation, with shared early members, mixing reggae with soul and disco." },
+  { to = "ub40", type = "similar", proximity = 3, note = "Smooth pop reggae and well-chosen covers aimed at a worldwide audience." },
+  { to = "maxi-priest", type = "similar", proximity = 3, note = "Polished reggae crossing into pop and R&B in the same period." },
+  { to = "chaka-demus-and-pliers", type = "scene", proximity = 3, note = "Jamaican act whose catchy dancehall-pop hits shared the 1993 charts with Sweat." },
+]

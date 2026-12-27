@@ -6,8 +6,28 @@ begin = "1931"
 end = "2019"
 origin = "Juazeiro"
 
-tags = ["br"]
+tags = ["bossa-nova", "samba", "mpb", "latin-jazz", "br"]
 
 links = [
   { to = "bebel-gilberto", type = "family" },
+  { to = "antonio-carlos-jobim", type = "scene", proximity = 5, note = "Composer and arranger of the songs with which Gilberto launched bossa nova." },
+  { to = "stan-getz", type = "scene", proximity = 4, note = "Saxophonist who shared Getz / Gilberto, the album that took bossa nova worldwide." },
+  { to = "caetano-veloso", type = "influence", proximity = 4, note = "Fellow Bahian who calls Gilberto his great master and produced João voz e violão." },
+  { to = "nara-leao", type = "scene", proximity = 4, note = "Hushed voice at the heart of Rio's bossa nova circle." },
+  { to = "carlos-lyra", type = "scene", proximity = 4, note = "First-generation bossa nova songwriter whose songs Gilberto recorded from the first album." },
+  { to = "roberto-menescal", type = "scene", proximity = 4, note = "Bossa nova guitarist and composer of O barquinho, which Gilberto sang in 1961." },
+  { to = "dorival-caymmi", type = "influence", proximity = 3, note = "Bahian songwriter whose sambas, such as Rosa morena, Gilberto made his own." },
+]
+
+tops = [
+  "Chega de saudade",
+  "The Girl From Ipanema",
+  "Desafinado",
+  "Corcovado",
+  "Bim bom",
+  "O pato",
+  "Águas de março",
+  "Doralice",
+  "Samba de uma nota só",
+  "'S Wonderful",
 ]

@@ -5,4 +5,25 @@ spotify = "0djV4iaxhNfYWpH60ia85o"
 begin = "1963"
 origin = "Anchorage"
 
-tags = ["us"]
+tags = ["roots-rock", "blues-rock", "singer-songwriter", "alternative-rock", "us"]
+
+tops = [
+  "One of Us",
+  "St. Teresa",
+  "Right Hand Man",
+  "Ladder",
+  "Pensacola",
+  "Dracula Moon",
+  "Spider Web",
+  "Crazy Baby",
+  "Love Is Alive",
+  "What Becomes of the Brokenhearted",
+]
+
+links = [
+  { to = "sheryl-crow", type = "similar", proximity = 4, note = "Rootsy American rock with a strong female voice, on the same mid-1990s radio." },
+  { to = "bonnie-raitt", type = "similar", proximity = 4, note = "Blues, soul and rock joined by an expressive voice and a gift for other people's songs." },
+  { to = "melissa-etheridge", type = "similar", proximity = 3, note = "Husky, full-throated heartland rock of the same decade." },
+  { to = "susan-tedeschi", type = "similar", proximity = 3, note = "Powerful blues and soul singing in a roots-rock setting." },
+  { to = "paula-cole", type = "scene", proximity = 3, note = "Singer-songwriter of the same 1990s wave and the Lilith Fair stages." },
+]
