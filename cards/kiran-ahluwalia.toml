@@ -4,4 +4,22 @@ mbid = "d0034685-6aa9-498f-b3df-8f8498f741bc"
 spotify = "56TtrCsrAouiZCjOX9x95d"
 origin = "Patna"
 
-tags = ["ca"]
+tags = ["ghazal", "world-fusion", "desert-blues", "ca"]
+
+tops = [
+  "Mustt Mustt",
+  "Vo Kuch (Passion)",
+  "Koka",
+  "Meri Gori Gori (Yellow Bangles)",
+  "Jo Dil",
+  "Rabbu Ru",
+  "Saffar",
+  "Hayat",
+]
+
+links = [
+  { to = "tinariwen", type = "influence", proximity = 4, note = "The Tuareg desert blues band that plays on Aam Zameen and shaped her later sound." },
+  { to = "nusrat-fateh-ali-khan", type = "influence", proximity = 3, note = "The qawwali master whose Mustt Mustt she reworked with Tuareg musicians." },
+  { to = "susheela-raman", type = "similar", proximity = 4, note = "A diaspora singer who also carries South Asian song into blues, rock and African sounds." },
+  { to = "azam-ali", type = "similar", proximity = 3, note = "A North American-based singer setting Persian and South Asian poetry to modern arrangements." },
+]

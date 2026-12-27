@@ -5,4 +5,26 @@ spotify = "6fBF4MULW5yMzyGaon1kUt"
 begin = "1998"
 origin = "Fremantle"
 
-tags = ["au", "90s"]
+tags = ["roots-rock", "blues-rock", "jam-band", "folk-rock", "au", "90s"]
+
+tops = [
+  "Zebra",
+  "Ocean",
+  "Better Than",
+  "Funky Tonight",
+  "Betterman",
+  "Treat Yo Mama",
+  "Somethings Gotta Give",
+  "Good Excuse",
+  "Used to Get High",
+  "One Way Road",
+]
+
+links = [
+  { to = "xavier-rudd", type = "similar", proximity = 5, note = "Australian roots music built on slide guitar, a surf-and-festival spirit and environmental themes." },
+  { to = "the-waifs", type = "scene", proximity = 4, note = "Independent folk-roots band from Western Australia, with whom the trio's leader shared the Jarrah label." },
+  { to = "ben-harper", type = "similar", proximity = 4, note = "Lap steel, blues, folk and funk joined to socially engaged songs." },
+  { to = "ash-grunwald", type = "scene", proximity = 4, note = "Australian blues and roots player from the same festival circuit and years." },
+  { to = "the-cat-empire", type = "scene", proximity = 3, note = "Another independent Australian live band that rose in the early 2000s on groove and jamming." },
+  { to = "dave-matthews-band", type = "similar", proximity = 3, note = "Acoustic guitar at the centre of a rhythmic, improvising rock band." },
+]

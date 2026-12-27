@@ -5,4 +5,27 @@ spotify = "5JYtpnUKxAzXfHEYpOeeit"
 begin = "1942"
 origin = "Rio de Janeiro"
 
-tags = ["br"]
+tags = ["samba-rock", "mpb", "samba-soul", "tropicalia", "br"]
+
+tops = [
+  "Mas, que nada!",
+  "Taj Mahal",
+  "País Tropical",
+  "Ponta de lança africano (Umbabarauma)",
+  "Chove, chuva",
+  "Fio maravilha",
+  "Os alquimistas estão chegando os alquimistas",
+  "Que Pena",
+  "Oba, lá vem ela",
+  "Jorge de Capadócia",
+]
+
+links = [
+  { to = "tim-maia", type = "similar", proximity = 4, note = "The other great figure of Brazilian soul and funk, from the same Rio youth scene." },
+  { to = "gilberto-gil", type = "similar", proximity = 4, note = "They share an Afro-Brazilian groove and improvised a whole album together, Gil e Jorge." },
+  { to = "trio-mocoto", type = "scene", proximity = 5, note = "His backing group around 1970, with whom the samba-rock beat took shape." },
+  { to = "caetano-veloso", type = "scene", proximity = 3, note = "A leader of Tropicália, the movement that embraced his music in the late 1960s." },
+  { to = "banda-black-rio", type = "similar", proximity = 3, note = "Samba fused with funk in 1970s Rio." },
+  { to = "seu-jorge", type = "influence", proximity = 4, note = "A later Rio singer whose samba, soul and funk blend follows directly from his." },
+  { to = "os-mutantes", type = "scene", proximity = 3, note = "The tropicalist band that recorded his song A Minha Menina." },
+]

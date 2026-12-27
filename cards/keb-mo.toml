@@ -5,4 +5,26 @@ spotify = "6iDaoPZVgxrTkndDCisX8F"
 begin = "1951"
 origin = "Los Angeles"
 
-tags = ["us"]
+tags = ["country-blues", "modern-blues", "delta-blues", "americana", "us"]
+
+tops = [
+  "Am I Wrong",
+  "She Just Wants to Dance",
+  "Just Like You",
+  "Every Morning",
+  "Tell Everybody I Know",
+  "Perpetual Blues Machine",
+  "More Than One Way Home",
+  "Suitcase",
+  "Life Is Beautiful",
+  "Henry",
+]
+
+links = [
+  { to = "taj-mahal", type = "influence", proximity = 5, note = "His elder in warm, open-minded acoustic blues, and his partner on TajMo and Room on the Porch." },
+  { to = "eric-bibb", type = "similar", proximity = 5, note = "Gentle, song-centred acoustic blues with touches of folk, gospel and soul." },
+  { to = "robert-johnson", type = "influence", proximity = 4, note = "The Delta bluesman whose songs he covers and whose style shaped his acoustic playing." },
+  { to = "guy-davis", type = "similar", proximity = 4, note = "A contemporary who also revived acoustic country blues in the 1990s." },
+  { to = "corey-harris", type = "scene", proximity = 4, note = "Part of the same 1990s generation returning to acoustic Delta blues." },
+  { to = "alvin-youngblood-hart", type = "scene", proximity = 3, note = "Another leading name of the 1990s country blues revival." },
+]

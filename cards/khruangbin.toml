@@ -4,4 +4,26 @@ mbid = "aea4c9b9-9f8d-49dc-b2ca-57d6f26e8634"
 spotify = "2mVVjNmdjXZZDvhgQWiakk"
 begin = "2004"
 
-tags = ["us", "2000s"]
+tags = ["psychedelic", "funk", "dub", "psychedelic-soul", "us", "2000s"]
+
+tops = [
+  "Texas Sun",
+  "Time (You and I)",
+  "White Gloves",
+  "Maria también",
+  "So We Won't Forget",
+  "People Everywhere (Still Alive)",
+  "Friday Morning",
+  "Pelota",
+  "Evan Finds the Third Room",
+  "May Ninth",
+]
+
+links = [
+  { to = "leon-bridges", type = "scene", proximity = 4, note = "Fellow Texan soul singer who made Texas Sun and Texas Moon with them." },
+  { to = "hermanos-gutierrez", type = "similar", proximity = 4, note = "Spacious, cinematic guitar instrumentals with a Latin and desert feel." },
+  { to = "el-michels-affair", type = "similar", proximity = 4, note = "Vintage-sounding, mostly instrumental soul-funk with a cinematic mood." },
+  { to = "skinshape", type = "similar", proximity = 4, note = "Laid-back psychedelic soul coloured by dub and global grooves." },
+  { to = "yin-yin", type = "similar", proximity = 4, note = "Instrumental psychedelic funk also inspired by 1960s and 1970s Thai music." },
+  { to = "vieux-farka-toure", type = "similar", proximity = 3, note = "Malian guitarist who recorded Ali with them, in a shared hypnotic guitar style." },
+]
