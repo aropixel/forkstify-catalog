@@ -5,4 +5,22 @@ spotify = "5MeQgwQf2pvqh6Tm2s2qAC"
 begin = "1992"
 end = "2001"
 
-tags = ["fr", "90s"]
+tags = ["noise-rock", "post-punk", "indie-rock", "fr", "90s"]
+
+tops = [
+  "Pop",
+  "Many Things",
+  "Exactly",
+  "First Animal",
+  "Game",
+  "Idolize",
+  "Seedman",
+  "White Blood",
+]
+
+links = [
+  { to = "shellac", type = "similar", proximity = 4, note = "Dry, cutting guitar and tense rhythms, with the sound of Steve Albini, who also recorded Sloy." },
+  { to = "the-jesus-lizard", type = "similar", proximity = 3, note = "Wiry, bass-driven noise rock with an unhinged voice." },
+  { to = "devo", type = "influence", proximity = 3, note = "The jerky rhythms and robotic, nervous singing echo Devo." },
+  { to = "les-thugs", type = "scene", proximity = 3, note = "French noisy guitar band of the same decade, singing in English." },
+]

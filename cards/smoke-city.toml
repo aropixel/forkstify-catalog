@@ -6,4 +6,23 @@ begin = "1996"
 end = "2002"
 origin = "London"
 
-tags = ["90s"]
+tags = ["trip-hop", "downtempo", "acid-jazz", "bossa-nova", "90s"]
+
+tops = [
+  "Underwater Love",
+  "Mr. Gorgeous (And Miss Curvaceous)",
+  "Aguas de Março (Joga Bossa)",
+  "With You",
+  "Flying Away",
+  "Devil Mood",
+  "Numbers",
+  "Dark Walk",
+]
+
+links = [
+  { to = "bebel-gilberto", type = "similar", proximity = 4, note = "Soft Brazilian singing laid over gentle electronic grooves." },
+  { to = "morcheeba", type = "scene", proximity = 4, note = "London contemporaries with a languid female voice over warm trip hop." },
+  { to = "zero-7", type = "similar", proximity = 3, note = "Mellow, sung British downtempo with a similar late-night feel." },
+  { to = "suba", type = "similar", proximity = 3, note = "Blends bossa nova and samba with slow, atmospheric electronics." },
+  { to = "thievery-corporation", type = "similar", proximity = 3, note = "Lounge-like downtempo with a strong taste for bossa nova." },
+]

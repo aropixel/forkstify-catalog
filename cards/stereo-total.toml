@@ -5,4 +5,26 @@ spotify = "662bj9rCw8Twt6JDAMmMDb"
 begin = "1993"
 end = "2021"
 
-tags = ["de", "90s"]
+tags = ["indie-pop", "synth-pop", "electroclash", "ye-ye", "de", "90s"]
+
+tops = [
+  "Liebe zu dritt",
+  "Schön von Hinten",
+  "L'Amour à 3 (Jammin' Unit remix - extended version)",
+  "Musique automatique",
+  "Miau Miau",
+  "Ich bin der Stricherjunge",
+  "Wir tanzen im 4-eck",
+  "Dactylo Rock",
+  "Holiday Innn",
+  "Do The Bambi",
+]
+
+links = [
+  { to = "die-lassie-singers", type = "scene", proximity = 3, note = "Witty, playful Berlin indie pop of the 1990s." },
+  { to = "jacno", type = "influence", proximity = 3, note = "Minimal French synth pop they openly celebrated, even recording with Jacno." },
+  { to = "plastic-bertrand", type = "similar", proximity = 3, note = "The same cheeky meeting of punk, pop and French-language nonsense." },
+  { to = "april-march", type = "similar", proximity = 4, note = "Revives sixties French pop with the same garage energy and humour." },
+  { to = "les-rita-mitsouko", type = "similar", proximity = 3, note = "An eccentric duo mixing French chanson, rock and cheap electronics." },
+  { to = "serge-gainsbourg", type = "influence", proximity = 3, note = "A songwriter they covered, and a model for their teasing French pop." },
+]
