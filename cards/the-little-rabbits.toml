@@ -6,4 +6,24 @@ begin = "1988"
 end = "2005"
 origin = "La Gaubretière"
 
-tags = ["fr", "80s"]
+tags = ["indie-rock", "indie-pop", "alternative-rock", "fr", "80s"]
+
+tops = [
+  "La Piscine",
+  "Yeah !",
+  "L'Amour",
+  "Pic Nic Boy",
+  "La Grande Musique",
+  "Roller Girl",
+  "Le Blé dans les fouilles",
+  "La mer",
+  "Dedalus",
+  "Karen",
+]
+
+links = [
+  { to = "dominique-a", type = "scene", proximity = 3, note = "A central figure of the same 1990s Nantes-area indie scene." },
+  { to = "diabologum", type = "similar", proximity = 3, note = "French 1990s indie rock that also moved to spoken French over noisy guitars and samples." },
+  { to = "beck", type = "similar", proximity = 3, note = "The same playful 1990s collage of lo-fi rock, funk, samples and deadpan talk." },
+  { to = "the-jon-spencer-blues-explosion", type = "similar", proximity = 3, note = "Raw, groove-heavy rock close to the band's Tucson-recorded late-1990s albums." },
+]

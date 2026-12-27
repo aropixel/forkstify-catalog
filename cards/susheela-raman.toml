@@ -5,4 +5,25 @@ spotify = "3uSVvh3bPDq5XMTHElgfC2"
 begin = "1973"
 origin = "Hendon"
 
-tags = ["uk"]
+tags = ["world-fusion", "carnatic-classical", "contemporary-folk", "uk"]
+
+tops = [
+  "Ganapati",
+  "Maya",
+  "Mamavatu",
+  "Salt Rain",
+  "Trust in Me",
+  "Love Trap",
+  "Nagumomo",
+  "Song to the Siren",
+  "Music for Crocodiles",
+  "Sharabi (Alcoholic)",
+]
+
+links = [
+  { to = "sheila-chandra", type = "similar", proximity = 4, note = "A British singer of South Indian descent who likewise joins Indian vocal tradition to Western forms." },
+  { to = "nitin-sawhney", type = "similar", proximity = 3, note = "British Asian music blending Indian classical elements with contemporary songwriting." },
+  { to = "najma-akhtar", type = "similar", proximity = 3, note = "A British Asian singer who recast South Asian song with jazz and Western arrangements." },
+  { to = "natacha-atlas", type = "similar", proximity = 3, note = "A European-based voice fusing inherited traditions with modern production and reworked Western covers." },
+  { to = "kiran-ahluwalia", type = "similar", proximity = 3, note = "A diaspora singer opening South Asian song to guitars and other world traditions." },
+]

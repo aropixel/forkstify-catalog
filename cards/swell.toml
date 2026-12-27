@@ -5,4 +5,25 @@ spotify = "4EaWgdL8zvu4JvDZY4ED5Q"
 begin = "1989"
 origin = "San Francisco"
 
-tags = ["us", "80s"]
+tags = ["indie-rock", "slowcore", "alternative-rock", "us", "80s"]
+
+tops = [
+  "Get High",
+  "Forget About Jesus",
+  "What I Always Wanted",
+  "(I Know) The Trip",
+  "Sunshine Everyday",
+  "At Long Last",
+  "Everything Is Good",
+  "Make Up Your Mind",
+  "Bitter Friends",
+  "This Is How It Starts",
+]
+
+links = [
+  { to = "red-house-painters", type = "scene", proximity = 3, note = "San Francisco contemporaries with a similarly slow, melancholy and introspective sound." },
+  { to = "american-music-club", type = "scene", proximity = 3, note = "Downcast, atmospheric songwriting from the same San Francisco years." },
+  { to = "acetone", type = "similar", proximity = 3, note = "Hushed, hazy Californian guitar music of the 1990s at an unhurried pace." },
+  { to = "grandaddy", type = "similar", proximity = 3, note = "Californian indie rock with the same weary voice and home-made textures." },
+  { to = "sparklehorse", type = "similar", proximity = 3, note = "Dusty, intimate 1990s indie rock that mixes murmured vocals and rough guitars." },
+]
