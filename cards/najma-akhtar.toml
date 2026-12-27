@@ -5,4 +5,20 @@ spotify = "0bRn1O3p5FjoQj6a02Naxn"
 begin = "1964"
 origin = "Chelmsford"
 
-tags = ["uk"]
+tags = ["ghazal", "world-fusion", "filmi", "indo-jazz", "uk"]
+
+tops = [
+  "Dil Laga Ya Tha",
+  "Neend Koyl",
+  "Apne Hathon",
+  "Jane Kis Tarha",
+  "Zikar Hai Apna",
+  "Har Sitam Aap Ka",
+  "Faithless Love",
+]
+
+links = [
+  { to = "sheila-chandra", type = "scene", proximity = 4, note = "Another British Asian singer who took Indian vocals into modern settings in the 1980s and 1990s." },
+  { to = "susheela-raman", type = "similar", proximity = 3, note = "A British singer blending South Asian song with blues, jazz and rock." },
+  { to = "asha-bhosle", type = "influence", proximity = 3, note = "A great voice of the film songs that Najma revisits on her S. D. Burman tribute." },
+]
