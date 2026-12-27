@@ -1,0 +1,574 @@
+format = 1
+
+[[release]]
+mbid = "1001fbc6-dfd2-38b9-922b-2b34a78923e0"
+title = "Chicago Blues Session"
+type = "album"
+date = "1960"
+tracks = [
+  { n = 1, title = "One Room Country Shack", mbid = "4e611a1d-bca6-4280-b6fc-b68f54601a82" },
+  { n = 2, title = "Trembling Blues", mbid = "31089ecb-a611-4bd1-94fc-6724ac46aa34" },
+  { n = 3, title = "Prison Bound", mbid = "d2d17750-6601-4a1b-bcee-f1ce14cafbd7" },
+  { n = 4, title = "My Electronical Invention Blues", mbid = "ebe6df8d-23cc-4136-a099-dce4b16c6851" },
+  { n = 5, title = "Brownskin Woman", mbid = "e446f0a6-3f76-440a-8efb-10c8a6c8c785" },
+  { n = 6, title = "La Salle St. Boogie", mbid = "b78acb91-f272-4890-925a-7f6cb4d718c9" },
+  { n = 7, title = "That's Why I Keep Drinkin'", mbid = "d7c9f004-ea8c-4bef-8411-dd569253a86e" },
+  { n = 8, title = "I Got the Blues About My Baby", mbid = "cc68065a-d2d6-4a8c-9b2b-28207c8efac0" },
+  { n = 9, title = "Bob Martin Blues", mbid = "1ae60a63-b6c3-4591-908b-1b2f7745275b" },
+  { n = 10, title = "Devil Is a Busy Man", mbid = "8df3e5e1-2175-4d11-84ca-277c9be36868" },
+  { n = 11, title = "No Special Rider", mbid = "f1d81e29-c472-46e5-ad17-550eb3282e99" },
+  { n = 12, title = "Everytime I Get to Drinkin'", mbid = "9e71cbe8-ad7d-4cbb-80c0-4375ad909f59" },
+]
+
+[[release]]
+mbid = "c9ce4e56-c208-30ff-88af-96a1f6817f8f"
+title = "Slim's Shout"
+type = "album"
+date = "1961"
+tracks = [
+  { n = 1, title = "I'm Prison Bound", mbid = "33406d4f-bc9b-4899-8633-86b95290c87d" },
+  { n = 2, title = "Slim's Shout", mbid = "eee88122-4dcd-4997-a21d-772b9a11d470" },
+  { n = 3, title = "The Devil Is a Busy Man", mbid = "4bb93a99-a8f4-4d6d-a8ef-6ae8cf2e9a85" },
+  { n = 4, title = "Brownskin Woman", mbid = "70c3ea34-09a5-457e-874e-05cc1d28c908" },
+  { n = 5, title = "Shake It", mbid = "e8c792a8-cc4b-49e1-993d-ab93b1559aa5" },
+  { n = 6, title = "Decoration Day", mbid = "ea8924e1-34b0-420e-947a-92c081c16366" },
+  { n = 7, title = "Baby How Long", mbid = "9e027781-7faf-4883-892e-c0d914fa4a81" },
+  { n = 8, title = "Sunnyland Special", mbid = "3e111410-082c-4424-9705-51ac15a64fb8" },
+  { n = 9, title = "Harlem Can't Be Heaven", mbid = "dc60d2ab-39aa-4cfa-9bd4-c84d8c41c390" },
+  { n = 10, title = "It's You Baby", mbid = "29ad35f4-2763-496c-a342-a4c5cd81a67c" },
+]
+
+[[release]]
+mbid = "fe7053a0-3bea-39ce-8d66-9cf23d6f30e7"
+title = "Hawk Squat"
+type = "album"
+date = "1968"
+tracks = [
+  { n = 1, title = "Speak My Mind", mbid = "265af37a-31c7-46cc-84a5-6c054902bdec" },
+  { n = 2, title = "If You Change Your Mind", mbid = "9f83f40f-85bc-4de1-97ac-0099224181c9" },
+  { n = 3, title = "Too Much Pride", mbid = "c7b6784c-8eae-4158-bf2c-0355f28bf716" },
+  { n = 4, title = "What Can You Get Outside That You Can’t Get at Home", mbid = "36b5ae94-edd7-4c4c-b063-f42de94cefe1" },
+  { n = 5, title = "The Same Mistake Twice", mbid = "2bc3d4bc-7855-4aec-9250-866a5268c903" },
+  { n = 6, title = "20% Alcohol", mbid = "2db3f3f4-2867-42d0-9990-eaa6f4a682f4" },
+  { n = 7, title = "Hip‐Shakin’", mbid = "c9a6b4b8-07b9-4366-91bd-84556797ea23" },
+  { n = 8, title = "The Feeling Is Gone", mbid = "3f69d4e0-24d1-4ea1-ba0c-5b377714f00f" },
+  { n = 9, title = "Notoriety Woman", mbid = "d1e00744-77ea-490b-963c-45440bd7c5e2" },
+  { n = 10, title = "Too Late", mbid = "e3ef7fd0-d5f6-421a-9a7f-7f428568c016" },
+  { n = 11, title = "Send Her Home to Me", mbid = "d55424e2-5315-4f3d-892c-6fdb1096fcf2" },
+  { n = 12, title = "Hawk Squat", mbid = "1df3d56f-2fb7-43f0-9d65-206da63b6516" },
+]
+
+[[release]]
+mbid = "29f1b509-28a0-461d-b27e-82c03b4898bf"
+title = "Slim's Got His Thing Goin' On"
+type = "album"
+date = "1969"
+tracks = [
+  { n = 1, title = "Going Back to Memphis", mbid = "e78a9281-4efc-41e5-b08a-2977c72933f0" },
+  { n = 2, title = "Miss Bessie Mae", mbid = "c9bb26ad-7fa8-4616-99f6-a87b564bf21f" },
+  { n = 3, title = "Got to Get to My Baby", mbid = "8031fb8b-7f56-483d-b0ca-1d70c98c637a" },
+  { n = 4, title = "You Used to Love Me", mbid = "925f2d03-3d01-43ca-ae01-032cd529820d" },
+  { n = 5, title = "She's Got a Thing Going On", mbid = "4a683430-5f01-4cc9-a8bb-223b5b468f96" },
+  { n = 6, title = "Substitute Woman", mbid = "0102011f-1c9b-4b3b-a69c-768fdb60f206" },
+  { n = 7, title = "Dust My Broom", mbid = "207f040d-d72e-4d21-9436-480a9e1cb315" },
+  { n = 8, title = "Everytime We Get to Drinkin'", mbid = "d7e45234-82c8-4967-816a-c3f90ef401e6" },
+  { n = 9, title = "Little Girl Blues", mbid = "d7611c8f-69a0-43d1-b288-da4bf45519bf" },
+  { n = 10, title = "Unlucky One", mbid = "e6c93521-b2b6-467b-9ad2-2fe9f3bb2eea" },
+  { n = 11, title = "My Past Life", mbid = "2f8abd38-1e3e-4ee8-9e1b-985eb96c4c05" },
+]
+
+[[release]]
+mbid = "b725553d-9d18-3471-94c7-8aa81448834c"
+title = "Sad and Lonesome"
+type = "album"
+date = "1972"
+tracks = [
+  { n = 1, title = "Got a Thing Going On", mbid = "d1bbf227-4609-4790-b4a9-c0ba750bb59b" },
+  { n = 2, title = "Smile on My Face", mbid = "a7622b08-e476-4ca9-b190-a24a61f5c8b5" },
+  { n = 3, title = "My Past Life", mbid = "3af8bc65-17e7-4d00-bf2a-0547d6a9b4e1" },
+  { n = 4, title = "Depression Blues", mbid = "c101d036-44c3-4783-8252-8b29b3a76bd1" },
+  { n = 5, title = "Got a Bad Break", mbid = "0489eee3-21a4-4940-b1f0-14d6fd418613" },
+  { n = 6, title = "Blow Walter Blow", mbid = "9e9524e7-e4e4-4463-a53a-a67411fd5dbd" },
+  { n = 7, title = "Brown Skin Woman", mbid = "4142be40-903a-4e26-b7f7-3acf583d9500" },
+  { n = 8, title = "Sad and Lonesome", mbid = "15c70737-bbcb-4c08-9aac-712ab36be26f" },
+  { n = 9, title = "Be My Baby", mbid = "5bcd53ae-dfc5-46ce-b849-cbe3c13dc000" },
+  { n = 10, title = "Your Fine Brown Frame", mbid = "5ae96e84-e0c5-4970-b0b6-c2ed5911cf0b" },
+  { n = 11, title = "Messin' Around With the Blues", mbid = "c7735fd6-3bfb-46f4-a8d4-e143eddca1b7" },
+  { n = 12, title = "It's You Baby", mbid = "346632b4-e2f1-4abe-ade6-d9dbf23c5bc1" },
+]
+
+[[release]]
+mbid = "7bee3baf-9dce-41fc-96b2-819d2684c69b"
+title = "Plays The Rag Time Blues"
+type = "album"
+date = "1973"
+tracks = [
+  { n = 1, title = "Get Hip to Yourself", mbid = "46ed9340-b528-4fbc-bef7-66353aace3df" },
+  { n = 2, title = "Mr. Cool", mbid = "abad7997-4b5a-4ed6-a4d2-a54eb56becce" },
+  { n = 3, title = "Bassology", mbid = "2ec0443a-d64a-4e34-a236-e7279a545b46" },
+  { n = 4, title = "Ain’t Gonna Drink No More", mbid = "38887955-1c1e-4012-8fd2-0db4b627fda3" },
+  { n = 5, title = "It’s You Baby", mbid = "6a62aa55-3b53-4cda-815c-60265e8ddf2b" },
+  { n = 6, title = "Everytime I Gets to Drinkin’", mbid = "034abd79-cbe6-44c5-b051-3b093cfdb07a" },
+  { n = 7, title = "Lonesome Ride", mbid = "77015a07-a0de-4d3d-84e3-036b0a55bae4" },
+  { n = 8, title = "Canadian Walk", mbid = "7ee9eba8-1605-47e8-b31c-8e5c4d26ee50" },
+  { n = 9, title = "Rice, Salmon and Black Eyed Peas", mbid = "55209306-32fe-40b4-8908-8a985a59ec91" },
+  { n = 10, title = "Got to Get to My Baby", mbid = "1b0aee99-d4f5-463c-824d-fd9da1524f66" },
+  { n = 11, title = "When Your Mama Quit Your Papa", mbid = "e3524cc1-9566-418f-9ed2-5b297e3e807b" },
+]
+
+[[release]]
+mbid = "5b5f735d-d882-428f-920b-37ad45b09921"
+title = "She Got the Jive"
+type = "album"
+date = "1977"
+tracks = [
+  { n = 1, title = "She Got That Jive", mbid = "db544b2c-09de-4aca-8031-8e49259c15a5" },
+  { n = 2, title = "I Done You Wrong", mbid = "c4a1fe28-1863-4f93-af36-ac7f2ee52125" },
+  { n = 3, title = "Levee Camp Moan", mbid = "d6be314d-d7dc-49e7-b4c1-965861d343cf" },
+  { n = 4, title = "Station Break", mbid = "453ab713-b777-468d-89f1-30290b33ad7a" },
+  { n = 5, title = "Ain’t Gonna Drink No More Whiskey", mbid = "392d08bd-9519-4c23-bf91-e8926fcd6205" },
+  { n = 6, title = "It’s You Baby", mbid = "b7d58b3e-48fc-4828-b240-6af46bbdd294" },
+  { n = 7, title = "Sad and Evil Woman", mbid = "711c1273-23a6-475e-81c8-131cce406d24" },
+  { n = 8, title = "Standing on the Corner", mbid = "2853d0c2-319d-4d14-8887-a15c751a4cad" },
+  { n = 9, title = "She’s Got a Thing Goin’ On", mbid = "b84a2e72-8a12-4083-8b00-5a1504eb1106" },
+  { n = 10, title = "See My Lawyer", mbid = "24f884d5-ce72-46b9-9b76-1f73bae2971b" },
+  { n = 11, title = "Depression Blues", mbid = "ee9b2d0d-5738-45b5-a75c-21246ca14c54" },
+]
+
+[[release]]
+mbid = "f4a78f3a-f571-41b2-b410-a4cde4faa3d9"
+title = "Rocking My Blues Away"
+type = "album"
+date = "1978"
+tracks = [
+  { n = 1, title = "Rocking My Blues Away", mbid = "9073b204-589a-465f-bb2e-91f4f694028e" },
+  { n = 2, title = "Black Cat Cross My Trail", mbid = "fe3942f7-20aa-4042-a223-863ddb976502" },
+  { n = 3, title = "We Gonna Jump", mbid = "95763e52-96f3-4041-837d-32c996cd42b1" },
+  { n = 4, title = "Patience Like Job", mbid = "1fd96107-1b4f-4de3-ae20-7fbc70ac2b56" },
+  { n = 5, title = "It’s You My Baby", mbid = "a6035c4f-b408-45e6-93e6-14a7746f19d5" },
+  { n = 6, title = "Long Tall Daddy", mbid = "bca7dac7-e30f-40f6-9f54-775d20e56b19" },
+  { n = 7, title = "Big Time Operator", mbid = "2ea52ef9-5e75-4784-91ef-26dc1c3aeb5f" },
+  { n = 8, title = "Levee Camp Moan", mbid = "80939755-533c-498f-b424-9a552bf0dab9" },
+  { n = 9, title = "Johnson Machine Gun", mbid = "a6edeb4f-b553-4340-8a3c-57b5dad788f9" },
+  { n = 10, title = "Midnight Jump", mbid = "9443a77a-6a56-4eed-9bf2-7b7d038952ed" },
+]
+
+[[release]]
+mbid = "bd87a116-e035-445e-9527-7a095f88301a"
+title = "Patience Like Job"
+type = "album"
+date = "1979"
+tracks = [
+  { n = 1, title = "Rocking My Blues Away", mbid = "acc029a0-f339-4493-b750-59a318d7ce58" },
+  { n = 2, title = "Black Cat Cross My Trail", mbid = "2f5d3a4f-91d4-4c4d-ace4-4b48cf6813ec" },
+  { n = 3, title = "Johnson Machine Gun", mbid = "1f5e9208-9533-4517-996e-21d5f9320168" },
+  { n = 4, title = "Mr. Cool", mbid = "f8d0bae9-2aa1-4bab-a5ad-847e8d04aba5" },
+  { n = 5, title = "Bassology", mbid = "e6b72d1c-9056-43d6-9aca-2e54a32cc277" },
+  { n = 6, title = "Long Tall Daddy", mbid = "33b1af84-37eb-4395-ae03-f2105b2184a9" },
+  { n = 7, title = "Big Time Operator", mbid = "8a5e7eec-ecd8-400e-89fb-c1cf8f7e5ffc" },
+  { n = 8, title = "Patience Like Job", mbid = "9f8945cb-af04-4d85-a1d5-9a1110db872b" },
+  { n = 9, title = "Midnight Jump", mbid = "be9083d9-c84d-4bb8-bd8e-8a1888640330" },
+  { n = 10, title = "I Done You Wrong", mbid = "08877761-cdaf-496a-9728-8568a853c80a" },
+]
+
+[[release]]
+mbid = "11491680-0935-3de2-9ed8-e71c610b3cab"
+title = "Blues Anytime!"
+type = "album"
+date = "1980"
+tracks = [
+  { n = 1, title = "It's You Baby", mbid = "d5e587c1-2a67-487a-88e8-fde98e69fdbd" },
+  { n = 2, title = "Love You Woman", mbid = "d4912e4e-3a0b-4f5d-8eb9-066ab146fe15" },
+  { n = 3, title = "Everytime I Get to Drinking", mbid = "0f15381c-f858-4c58-9177-cef00aad61a1" },
+  { n = 4, title = "When I Feel Better", mbid = "b2582f05-c16f-4e93-979d-9d5ec7028b68" },
+  { n = 5, title = "Blues Anytime", mbid = "a317716a-a6f3-4d9f-9515-6fa9d1dd5a77" },
+  { n = 6, title = "I Love", mbid = "d163525e-f353-417c-b625-97f2e9448eb2" },
+  { n = 7, title = "Levee Camp Moan", mbid = "85f92a9d-46c6-4e88-bbcb-6b78c82a9dbd" },
+  { n = 8, title = "My Babe", mbid = "74b292d8-086b-427e-955f-aa534b7b0657" },
+  { n = 9, title = "Hubert's Blues", mbid = "b4e460f6-2a0b-4fcc-b101-266a0403983e" },
+  { n = 10, title = "We Gonna Jump", mbid = "42743a4d-7cf6-4a94-be51-a4776faa0da7" },
+  { n = 11, title = "Big Legged Woman", mbid = "123a61c5-0292-457d-bdf4-d433e5c86543" },
+  { n = 12, title = "Too Late for Me to Pray", mbid = "2113e535-11a4-47e2-a6f1-9e526b35b5d6" },
+]
+
+[[release]]
+mbid = "24a5951c-1995-42ff-b42d-95d907513be2"
+title = "My Heart Is Bleeding"
+type = "album"
+date = "1980"
+tracks = [
+  { n = 1, title = "My Heart Is Bleeding", mbid = "8da6e5e1-346d-4462-a657-eccf02621d9a" },
+  { n = 2, title = "Going to Virginia", mbid = "fe4e4179-2f3f-43bb-adfc-d989e2640788" },
+  { n = 3, title = "So Bad", mbid = "e608cf70-1da7-4b0a-b7f3-1cea53c0fca2" },
+  { n = 4, title = "Lexington Breakdown", mbid = "9a17a4f4-a97e-4782-bc3c-5e886900200a" },
+  { n = 5, title = "Blow Wind Blow", mbid = "a4488a6b-aa44-4314-9568-981a41b4f25a" },
+  { n = 6, title = "Wreck on 83 Highway", mbid = "132b5f1f-770c-415d-9a5f-3c2a6da7605e" },
+  { n = 7, title = "Soul Brother", mbid = "0bfcee09-a50c-416b-a9f7-036770894e7b" },
+  { n = 8, title = "There’ll Be a Day", mbid = "7d544e5a-04e7-4463-96f4-d361d41cd498" },
+  { n = 9, title = "Lawndale Blues", mbid = "d045571e-9b47-44e2-afe4-e5906bdecb3b" },
+]
+
+[[release]]
+mbid = "c79a72b4-307e-435f-bea5-32243b5fdd8d"
+title = "Just You and Me"
+type = "album"
+date = "1981"
+tracks = [
+  { n = 1, title = "Have a Good Day Now", mbid = "97e2efb6-0802-4577-9e01-ecafa5f73d97" },
+  { n = 2, title = "You Can’t Have It All", mbid = "4c0dd01d-2da3-4ed3-b4ca-24ff0465c17c" },
+  { n = 3, title = "I’ve Been Workin’ Two Jobs", mbid = "3df26065-77a6-4376-9b93-483fcce3bf97" },
+  { n = 4, title = "Speak Once and Think Twice", mbid = "9097a4a3-01e3-47ff-b8c6-3881803e6c79" },
+  { n = 5, title = "Be Careful How You Vote", mbid = "3aafb6e0-22d4-43bc-8001-5c2a93c3b9f5" },
+  { n = 6, title = "Chicago Jump", mbid = "7c24f935-9edd-4555-8a47-adc228309e78" },
+  { n = 7, title = "Tired but I Can’t Get Started", mbid = "55454fb2-310f-41e7-96ec-27aabf3f5c4d" },
+  { n = 8, title = "Get Further Little Brother", mbid = "0cca083b-8613-4063-9f66-a8f2d350d40d" },
+  { n = 9, title = "Shake It Baby", mbid = "36885e1b-8e67-4f04-917a-fe726162ddb1" },
+  { n = 10, title = "Just You and Me", mbid = "ea7abc65-b4cd-49e1-91bc-a7af7d41ebba" },
+]
+
+[[release]]
+mbid = "a8ae76d3-23db-3bd6-9d00-26866d6f106c"
+title = "Old Friends"
+type = "album"
+date = "1981"
+tracks = [
+  { n = 1, title = "Apron Strings", mbid = "9348618b-acd2-495f-b310-10bea12264ae" },
+  { n = 2, title = "Gamblin' Man", mbid = "d49cbbfa-2c2d-4237-878c-de31887d9414" },
+  { n = 3, title = "43rd Street Jump", mbid = "5956892c-a0b8-4728-a2a6-fc7246661aa1" },
+  { n = 4, title = "Banty Rooster", mbid = "c7288e3b-a09a-4d9d-9ced-b8bcb87f37bb" },
+  { n = 5, title = "Mr. Freddy Blues", mbid = "166ec5e2-e538-47dc-8648-234c82a0891a" },
+  { n = 6, title = "When I Came In", mbid = "1e698fa3-7278-4cd3-bfac-09f1791de389" },
+  { n = 7, title = "I'm a Prisoner", mbid = "ba231e61-b895-4607-a418-0df36402698c" },
+  { n = 8, title = "Freedom Train", mbid = "9d2bdd28-fb79-48b6-a3be-36f8c815648f" },
+  { n = 9, title = "Lightning Struck the Poor House", mbid = "99d62296-e3d4-47ca-9099-59eb0ea74427" },
+  { n = 10, title = "Heartache", mbid = "01caf174-0877-4d2c-9f10-a592c25aa938" },
+  { n = 11, title = "I'm Going Back Home", mbid = "6a79b5ef-3dba-4a75-a668-fe199b84fb19" },
+]
+
+[[release]]
+mbid = "9af089e4-1e4b-4ff3-ab21-025e98cb9412"
+title = "Be Careful How You Vote"
+type = "album"
+date = "1983"
+tracks = [
+  { n = 1, title = "Be Careful How You Vote", mbid = "58926cd4-a147-4f7e-9c0e-196a071c0679" },
+  { n = 2, title = "I Done You Wrong", mbid = "a6990667-7ba6-415f-bcba-cd3c33dd6a60" },
+  { n = 3, title = "Sunnyland Train", mbid = "81f85bca-f173-4739-bafa-7cb55eaa65bc" },
+  { n = 4, title = "You Have Heard of a Woman", mbid = "4a5db057-89a3-4b1b-8c5f-9822a9c6a416" },
+  { n = 5, title = "Past Life", mbid = "ac0013aa-5ef4-4394-bf3a-61d48fd7c3c9" },
+  { n = 6, title = "She Got a Thing Going On", mbid = "37651560-38a7-49a5-b03b-387ab12a6eb4" },
+  { n = 7, title = "Going Back to Memphis", mbid = "96e510ac-22b8-4f62-acb4-197f2e7493d5" },
+  { n = 8, title = "The Devil Is a Busy Man", mbid = "19513b6a-8314-42f0-a0fc-e9f91a7229f6" },
+  { n = 9, title = "Woman Trouble Overnight", mbid = "1fa96c72-48ad-494a-afdf-dd7a223e1647" },
+  { n = 10, title = "We Gonna Jump", mbid = "10ed15b0-bc11-447f-8fe2-7a233ddf89f4" },
+  { n = 11, title = "Orphan Boy Blues", mbid = "d0fb982f-107a-40db-b3fe-1d6e2c25eb86" },
+]
+
+[[release]]
+mbid = "ad219bb5-3490-4059-aca6-7383345bca28"
+title = "Bluesmeeting in Chicago"
+type = "album"
+date = "1983"
+tracks = [
+  { n = 1, title = "Take a Walk With Me", mbid = "f954352c-64bb-41d3-a6de-035ed6206a8f" },
+  { n = 2, title = "'Bout the Break of Day", mbid = "4471a3db-38d3-45a9-860f-e9f46d3c0444" },
+  { n = 3, title = "How Long", mbid = "eb3e998d-809e-461d-8003-d621c4a932c1" },
+  { n = 4, title = "Left Handed Woman", mbid = "f00abbfc-ceeb-4caa-9d48-6312593ed731" },
+  { n = 5, title = "Pee Wee's Boogie", mbid = "6c2fa519-200b-4b76-bf32-5ebf6684b4d8" },
+  { n = 6, title = "Tough Times", mbid = "7786823a-03fb-451c-90b2-6447677cfe42" },
+  { n = 7, title = "Bad Boy", mbid = "1823e2ef-9a29-433e-a5bc-acd9ab2a2d95" },
+  { n = 8, title = "Fine Body", mbid = "cd5d6bef-94c7-429a-8807-a9052e45315d" },
+  { n = 9, title = "My Daddy Was a Jockey", mbid = "289ca282-2d3d-4b10-abf3-8e7cbced4dec" },
+  { n = 10, title = "West Helena Woman", mbid = "45c62800-0e2b-4968-ba72-ba0125563d8f" },
+  { n = 11, title = "Got a Thing Goin' On", mbid = "f1c40d20-d1b3-4a2d-b4bb-17a87c5fa949" },
+  { n = 12, title = "True Love", mbid = "1198d9be-e182-439c-8214-66750c93bb87" },
+]
+
+[[release]]
+mbid = "bdd21860-2f74-3106-9e7c-e47ad3f6ed9d"
+title = "Be Careful How You Vote"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "You Can't Have It All", mbid = "95425020-1bd2-42ae-a6c3-d1d07114d836" },
+  { n = 2, title = "Workin' Two Jobs", mbid = "37ece2e0-12e3-4692-a810-bd6a1cd9bba1" },
+  { n = 3, title = "Have a Good Day Now", mbid = "d7374412-7c7f-4092-a71b-2ce1a1284f47" },
+  { n = 4, title = "Chicago Jump", mbid = "3f1cc193-2615-47b6-a986-4e20928b8bc4" },
+  { n = 5, title = "Past Life", mbid = "d30f5782-9c98-4793-a1fe-3e2b1c54e660" },
+  { n = 6, title = "Be Careful How You Vote", mbid = "9cc5aa9f-83f4-4271-9b6f-5ac29cae7470" },
+  { n = 7, title = "Johnson Machine Gun", mbid = "84acc916-74cb-4fc3-9638-4af3a41aae3c" },
+  { n = 8, title = "Speak Once and Think Twice", mbid = "b9b8fe50-bf9b-43bc-9dea-5cadda36a71b" },
+  { n = 9, title = "Midnight Jump", mbid = "8bebeb7d-98e2-4db6-a404-51dfcee82546" },
+  { n = 10, title = "Patience Like Job", mbid = "d42dc76b-a09e-4f44-ae70-57f169cbfe4f" },
+]
+
+[[release]]
+mbid = "d650e679-bf8e-4202-baa8-d252a3f820bb"
+title = "Chicago Blues Session"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "One Room Country Shack", mbid = "1443ef99-ed39-4719-8be0-8ba19e2e5ecd" },
+  { n = 2, title = "Trembling Blues", mbid = "43fa9257-ddf5-483d-a08e-169ba982b915" },
+  { n = 3, title = "Prison Bound", mbid = "bef04e81-994c-4096-b8df-0fb2d2d80bc1" },
+  { n = 4, title = "My Electrical Invention Blues", mbid = "9e56857f-0598-4c6f-b2c5-2512d42d0d6a" },
+  { n = 5, title = "Brownskin Woman", mbid = "2d0fe7f2-8f08-4235-8bc8-bbc8e058f4e6" },
+  { n = 6, title = "La Salle St. Boogie", mbid = "51ea4f47-7429-4c32-918b-9ed9ce31b1ab" },
+  { n = 7, title = "That's Why I Keep Drinking", mbid = "3edbc776-fd15-411a-9acc-64a67abb44e5" },
+  { n = 8, title = "I Got The Blues About My Baby", mbid = "c59575e4-c8e6-4efb-b147-0e9e147f5775" },
+  { n = 9, title = "Bob Martin Blues", mbid = "b4e69247-7412-42c7-b87f-d8b3782f4322" },
+  { n = 10, title = "Devil Is A Busy Man", mbid = "6c3adb8b-722e-4618-ae98-d193aca19579" },
+  { n = 11, title = "No Special Rider", mbid = "a65fd92e-de95-4b5c-ad43-70623e058812" },
+  { n = 12, title = "Everytime I Get To Drinkin'", mbid = "993cd840-0cd3-4646-a577-82d8508a74fa" },
+  { n = 13, title = "Depression Blues", mbid = "3b506cc6-4f17-4570-8b2a-2aa5e4b2c7c8" },
+  { n = 14, title = "Sad And Lonesome", mbid = "f2424dc8-b90f-4c17-aacf-7cefa39123d4" },
+  { n = 15, title = "Disc Jockey Special", mbid = "b48c527f-3b18-447a-9612-e605e74f7e46" },
+  { n = 16, title = "Vicksburg Blues", mbid = "55922a60-4116-47b4-956e-063096f63fa2" },
+]
+
+[[release]]
+mbid = "350b735a-28ab-3bd8-81ab-1dc7cfea3c2b"
+title = "House Rent Party"
+type = "album"
+date = "1992-01-01"
+spotify = "3HuL9ZjOuJT9j6XG5rG3DS"
+tracks = [
+  { n = 1, title = "I’m Just a Lonesome Man", mbid = "6a651ff5-decb-4c23-8c62-f4887991dbb1" },
+  { n = 2, title = "Sad Old Sunday (Mother’s Day)", mbid = "ce45ec99-48bc-4c85-b780-1778bfb5daf1" },
+  { n = 3, title = "Boogie Man", mbid = "47f1aaa2-da32-49b7-87bc-7369f44a71f2" },
+  { n = 4, title = "Hard Time (When Mother’s Gone)", mbid = "ccf6f9fb-45aa-481a-89d9-4295cec6ed7d" },
+  { n = 5, title = "Chicago Woman", mbid = "9786b1f1-b59e-4d1f-8c9a-986d554b384d" },
+  { n = 6, title = "I’m in Love", mbid = "c432bd9b-078d-454a-89a2-47cc877801c3" },
+  { n = 7, title = "Bad Times (Cost of Living)", mbid = "a23d495d-8906-465c-8cd6-b6865ece8afa" },
+  { n = 8, title = "Nervous Breakdown", mbid = "1290d7f3-0561-467a-9ef0-b68db9a38766" },
+  { n = 9, title = "It Keeps Rainin’", mbid = "b1a0c7e6-daaa-44f0-aaf5-63a7ba8e1c4a" },
+  { n = 10, title = "Brown Skin Woman", mbid = "802c26dd-6fb0-4bff-9b7f-a2adcaed3b89" },
+  { n = 11, title = "Old Age Has Got Me", mbid = "ea3262de-3c48-4df1-9a64-2ded00cef55d" },
+  { n = 12, title = "That’s All Right", mbid = "2c22c8d5-63a3-42d3-8062-441b7e61098e" },
+  { n = 13, title = "Sad Old Sunday", mbid = "0a702b4b-6949-4567-a32e-0919f37d6898" },
+  { n = 14, title = "I’m Just a Lonesome Man", mbid = "24293fd8-545a-4d3e-ba4e-28ad06ee97f7" },
+  { n = 15, title = "Bad Times", mbid = "d70134a0-55d4-4178-ab8f-9b62b4c56fa7" },
+]
+
+[[release]]
+mbid = "5635b745-24f7-434d-8a9d-6e389bf2acd6"
+title = "Sunnyland Train"
+type = "album"
+date = "1995"
+tracks = [
+  { n = 1, title = "Sunnyland Train", mbid = "add5e58e-ecdc-43d2-a27c-59fa2266e8d2" },
+  { n = 2, title = "Be My Baby", mbid = "94577035-775f-4860-aa85-9d412c2ad9fb" },
+  { n = 3, title = "Sometime I Worry", mbid = "dace4d04-11f1-45dd-8dd0-48c29a31261e" },
+  { n = 4, title = "Decoration Day", mbid = "12cf7714-58b2-479d-a1cf-3934bd9a3011" },
+  { n = 5, title = "All My Life", mbid = "7318ab86-2245-4dc8-85bc-587d2790d6bb" },
+  { n = 6, title = "Tin Pan Alley", mbid = "dba4d924-4e7b-4af9-9c54-b277cb1a8bf6" },
+  { n = 7, title = "Unlucky One", mbid = "3aad2d36-d8b9-4bdf-8164-90b02cb3cbea" },
+  { n = 8, title = "Pinetop’s Boogie Woogie", mbid = "19f12bb7-4ece-46ee-9da6-432885137c31" },
+  { n = 9, title = "Worried About My Baby", mbid = "08fca8d5-88cb-41ad-ae03-9a5f9646fd31" },
+  { n = 10, title = "Highway 61", mbid = "f362e830-09b8-4399-9934-3616b66dab1a" },
+  { n = 11, title = "Backwater Blues", mbid = "65f82da0-a5db-4bff-9854-e65b6ec71a71" },
+  { n = 12, title = "Sad and Lonesome", mbid = "cd6ef9b1-0584-4f85-8649-3da169351411" },
+  { n = 13, title = "She Used to Love Me", mbid = "df09104d-0519-4121-9eff-24c042c1765e" },
+  { n = 14, title = "Sitting Here Thinking", mbid = "db5ac442-63bd-4462-8329-cc5eeef0d136" },
+  { n = 15, title = "I Feel So Good", mbid = "2303f0e5-edb3-4b0a-b37a-d45385d1c887" },
+  { n = 16, title = "Patience Like Job", mbid = "29a957da-2c79-4f29-a44d-1c47f0f826c4" },
+  { n = 17, title = "Goin’ Down Slow", mbid = "e4b59326-101d-413e-abb3-f0cae19c759f" },
+]
+
+[[release]]
+mbid = "1dff64b1-1d15-4dc4-bb40-b3bac16d6c6a"
+title = "She Got a Thing Goin’ On"
+type = "album"
+date = "1998"
+tracks = [
+  { n = 1, title = "She Got a Thing Goin’ On", mbid = "3e114c38-ef46-4fe2-9059-837f1f7f17b9" },
+  { n = 2, title = "Sad and Evil Woman", mbid = "ebacbdfc-a33d-489f-8a43-eac2601bf9d7" },
+  { n = 3, title = "Long Tall Daddy", mbid = "05f59ff1-6107-4215-8f2a-c82ef40b3d0a" },
+  { n = 4, title = "Rockin’ My Blues Away", mbid = "67d5348a-8779-49a5-9b62-474dd4ce6003" },
+  { n = 5, title = "Bus Station Blues", mbid = "26a16613-a937-4d16-be3f-c3342d68d40f" },
+  { n = 6, title = "Tryin’ to Make a Living", mbid = "1344f8f1-06b8-4145-af73-baac6c1c364f" },
+  { n = 7, title = "See My Lawyer", mbid = "8ba8188f-307b-41b5-ad38-8d3fd04e2a88" },
+  { n = 8, title = "Darling, Yes, I Love You", mbid = "d66d5fb6-a9c5-498b-ae86-3e2aceeb17da" },
+  { n = 9, title = "Feel Like Stroking", mbid = "be4050d4-150e-4306-8238-58da0113342e" },
+  { n = 10, title = "Goin’ Down Slow", mbid = "5797b840-2634-4a9d-bf9f-17e8242e32cd" },
+  { n = 11, title = "Big Time Operator", mbid = "1285eaff-38aa-4855-a304-e2930b840b6a" },
+  { n = 12, title = "Done You Wrong", mbid = "5e6b9032-8f9c-4c1c-839a-79ddf6fafe03" },
+  { n = 13, title = "She Got That Jive", mbid = "1f6384b8-c6a3-4375-aad0-6852f6fb7f20" },
+  { n = 14, title = "Black Cat Cross My Trail", mbid = "0aab0401-b563-4573-8873-46e56b87003c" },
+]
+
+[[release]]
+mbid = "344b8753-b349-3049-a21b-0c6e1a7b89e0"
+title = "Smile on My Face"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "Bessie Mae", mbid = "dfca810a-ba67-4116-9d4e-c2c0a12dadda" },
+  { n = 2, title = "Everytime I Get to Drinking", mbid = "5308d4ae-1ffd-4e05-8fea-7182aaabd061" },
+  { n = 3, title = "Hard Luck Blues", mbid = "e33444e7-3de3-45d8-848d-4eb93975ab24" },
+  { n = 4, title = "Smile on My Face", mbid = "803aebaa-b59d-455f-a77c-65a7ee67f42b" },
+  { n = 5, title = "I Had It Hard", mbid = "6ccf7e1f-ad8d-4ad4-aba5-42c07b7576f2" },
+  { n = 6, title = "Juanita", mbid = "bc95ad0c-bcd3-420b-a2a9-a333f51ebf82" },
+  { n = 7, title = "Be My Baby", mbid = "a515a28a-44c6-48f6-8bc9-49ce8b6a0e91" },
+  { n = 8, title = "Cryin' for My Baby", mbid = "5726e528-32d2-4479-a4ee-2147a7b65763" },
+  { n = 9, title = "Soft and Mellow Stella", mbid = "4271522e-c26f-44cd-bd4d-83591c4aff8e" },
+  { n = 10, title = "Lonely Girl", mbid = "a8cfd42b-87e4-4201-9cad-d0a7bacac593" },
+  { n = 11, title = "Depression Blues", mbid = "ae55e990-2111-4ed4-ae97-07b43376d49b" },
+  { n = 12, title = "Lee's Boogie", mbid = "8bfeaefc-a7d2-4e61-b0e9-ca32d5d3bc22" },
+  { n = 13, title = "Everytime I Get to Drinking", mbid = "f836100c-45ba-4ec9-8bbf-f4cf4e181df4" },
+]
+
+[[release]]
+mbid = "b1552ad3-6089-4983-af08-e6eeb383103b"
+title = "Travelin’"
+type = "album"
+date = "2002"
+tracks = [
+  { n = 1, title = "Miss Bessie Mae", mbid = "a598a59c-4839-450d-b980-dd67f5a23c6a" },
+  { n = 2, title = "Monologue", mbid = "fd90794a-0ef1-456b-afa2-2a005ebdbe61" },
+  { n = 3, title = "Throw This Old Dog a Bone", mbid = "eb1bacea-70cd-4246-a493-27a58451e004" },
+  { n = 4, title = "I Make Love", mbid = "0d4d0ee4-37a7-4f91-b683-3a97bf28b676" },
+  { n = 5, title = "Monologue", mbid = "af3088ef-d45d-48b8-b9d0-49edf7a709e4" },
+  { n = 6, title = "Goin’ Down Slow", mbid = "a445b9cb-7cdb-488f-ba78-913140f4fce5" },
+  { n = 7, title = "Monologue", mbid = "ce78c7d4-1094-489d-9478-fcdd5028f917" },
+  { n = 8, title = "Canadian Walk", mbid = "206227fb-f56b-47dd-a2c9-72181d1035fa" },
+  { n = 9, title = "Monologue", mbid = "b5a2b2fb-acc2-4111-a666-8d6fe507eb4e" },
+  { n = 10, title = "How Long Blues", mbid = "d7143585-7f32-429d-bed3-cad1fcc78730" },
+  { n = 11, title = "Monologue", mbid = "fb77d342-a439-4362-86c5-f9a13a0967c8" },
+  { n = 12, title = "Travelin’", mbid = "d3ad8f29-d25a-4f1f-8f21-49ed2ce853ee" },
+  { n = 13, title = "Monologue", mbid = "27f8ad36-1171-4d13-9e46-8f384bd5a66b" },
+  { n = 14, title = "For You My Love", mbid = "14c98195-541a-46b3-91d0-248271ac5295" },
+  { n = 15, title = "Prison Bound Blues", mbid = "c656ba7a-4e34-4386-ab80-26b56bac6895" },
+  { n = 16, title = "Monologue", mbid = "fb320845-dc1d-4d30-8412-75c8472b0889" },
+  { n = 17, title = "Levee Camp Blues", mbid = "b70d72fb-9ac1-4fb9-9048-19c78151b9cd" },
+  { n = 18, title = "Monologue", mbid = "2798d0d9-0a24-4752-b6a7-2be8a86d7993" },
+  { n = 19, title = "Dust My Broom", mbid = "7c6972e1-7af7-45e7-ba98-c0f80e9333ae" },
+  { n = 20, title = "Monologue", mbid = "2d97a2a3-28ec-4091-b66a-f08962daec1d" },
+  { n = 21, title = "One Room Country Shack", mbid = "00531981-839a-49dd-9982-36fc908db16f" },
+  { n = 22, title = "Sad and Lonesome Blues", mbid = "1feb5e83-f00a-49f0-80f2-ff32096a4b78" },
+  { n = 23, title = "Blue Shadow", mbid = "0d999296-38bc-4388-ad4a-92239914de5b" },
+  { n = 24, title = "Monologue", mbid = "b2913607-3695-4b5e-8fac-49b5551ed60c" },
+  { n = 25, title = "Harlem Can’t Be Heaven", mbid = "7c1c5f19-e534-4c70-888e-558dbb02f59d" },
+]
+
+[[release]]
+mbid = "c922e225-ed05-4ce4-9cdc-0b81beadb0f0"
+title = "J.B. Lenoir, Sunnyland Slim And Friends: Live In '63"
+type = "album"
+date = "2003"
+tracks = [
+  { n = 1, title = "Harlem Can't Be Heaven", mbid = "07fa66a1-f5c2-4169-8e93-249e8ecc566a" },
+  { n = 2, title = "I Want To Know", mbid = "5f1eef9f-59ee-4882-ba3c-0cc038a7a0d4" },
+  { n = 3, title = "It's You Baby", mbid = "d9c30071-7393-4057-9510-26fb298fc296" },
+  { n = 4, title = "Brown Skin Woman", mbid = "c96734b8-a365-49c3-96bd-dbb7c53b3154" },
+  { n = 5, title = "Lend Me Your Love", mbid = "7a4b03ae-eecc-4b98-a6fd-84b310cef857" },
+  { n = 6, title = "J.B.'S Harp-Rack Blues", mbid = "0209383d-fb04-4182-8145-f0434e4c5933" },
+  { n = 7, title = "Piney Brown Blues", mbid = "ddeee8b5-46c0-4a22-8d47-387790453a1f" },
+  { n = 8, title = "For You, My Love", mbid = "018b5dfb-134d-457b-a8fe-140dd19f628e" },
+  { n = 9, title = "My Dear Old Mother", mbid = "91f23ed2-a93e-4282-bd12-a5f6e48384f4" },
+  { n = 10, title = "I Had My Trouble", mbid = "9a818fd3-b290-4c46-bcc3-703a2a05d3f7" },
+  { n = 11, title = "J.L.'s Blues", mbid = "93d3b376-0540-4be8-89a1-bb9f41d565a6" },
+  { n = 12, title = "Everything's Gonna Be Alright", mbid = "26360d1d-692c-461d-a46e-114fa2403e83" },
+  { n = 13, title = "That's All Right", mbid = "5a28ce8b-445c-4b8d-bbaa-d329969b3298" },
+  { n = 14, title = "Louise", mbid = "34b79073-435c-4327-b820-6168a15e88a4" },
+  { n = 15, title = "Mojo Boogie", mbid = "d82719c3-9658-4f24-9cc9-b2835936d5c8" },
+  { n = 16, title = "The Devil Is A Busy Man", mbid = "99f6bde8-2ad4-436e-8a28-c9e83a6db18c" },
+  { n = 17, title = "Worried Life Blues", mbid = "8045316f-bfcd-4c6e-8c26-0140e324929c" },
+  { n = 18, title = "Sunnyland Blues", mbid = "5a37c2c7-a2e7-4904-ac9f-e065067ddcf6" },
+]
+
+[[release]]
+mbid = "7fa0fd5e-9d88-4633-8952-14bdf60238b2"
+title = "Long Tall Daddy"
+type = "album"
+date = "2004"
+tracks = [
+  { n = 1, title = "I’m Tore Up", mbid = "e686c4c3-5e4b-4140-aed0-0c8ac47faad2" },
+  { n = 2, title = "Talking", mbid = "e821b1d4-c2ef-478b-a838-981b08accaec" },
+  { n = 3, title = "Going Back to Memphis", mbid = "bd3bfed4-21b6-4b0b-ada3-51d8ce9d6a0e" },
+  { n = 4, title = "Talking", mbid = "9f4d0dfb-62bf-46c1-8834-e389d22d92c8" },
+  { n = 5, title = "The Devil Is a Busy Man", mbid = "853945e5-df39-48b6-94c9-1397067fef73" },
+  { n = 6, title = "Talking", mbid = "d281ce71-75b1-4416-84a1-a40a333924f6" },
+  { n = 7, title = "Dust My Broom", mbid = "5b606e34-20e3-41ac-891d-7b9114b5153f" },
+  { n = 8, title = "Talking", mbid = "8dd5ddbc-5765-4be0-ab06-a73a8bd40f2e" },
+  { n = 9, title = "The Dirty Dozens", mbid = "a1dba1be-d07d-4da5-8428-b86718a40d22" },
+  { n = 10, title = "Smile on My Face", mbid = "eda3f55a-4ce7-4f0b-a71c-a67bc2393bfb" },
+  { n = 11, title = "Prison Bound Blues", mbid = "84dc759c-3641-4753-b2ef-8977333a9e17" },
+  { n = 12, title = "Long Tall Daddy", mbid = "a0b57290-d85f-4a6c-aef0-f73aea1f6742" },
+  { n = 13, title = "Got to See My Baby", mbid = "e7bdd64f-4135-4fe6-b46e-4b8919f5eba7" },
+  { n = 14, title = "Talking", mbid = "b2409314-6294-43a6-b35c-b696d17c14d2" },
+  { n = 15, title = "Sarah Lee", mbid = "e44153fd-a5d0-44fd-aa26-287de78a5032" },
+  { n = 16, title = "Roll and Tumbling Blues", mbid = "390a76c1-3f32-4f54-a682-c1a1cec5770f" },
+  { n = 17, title = "Slim’s Boogie", mbid = "3e3149d2-e463-4f9a-b667-bd4cfc7dcc30" },
+]
+
+[[release]]
+mbid = "eb7cc880-66a2-4954-b68a-6db3b7e35b18"
+title = "Chicago Blues Festival 1974"
+type = "album"
+date = "2005"
+tracks = [
+  { n = 1, title = "Sweet Laura (Take 4)", mbid = "d30385f3-d959-4b66-a615-b307d085fd96" },
+  { n = 2, title = "Come to Me ( Take 3)", mbid = "ff3be827-9bf1-4c04-99cf-527cb0d781cc" },
+  { n = 3, title = "No More Troubles", mbid = "19d09abe-6995-4396-a246-ddbd4ab2bb8e" },
+  { n = 4, title = "Tell Me Woman", mbid = "62837b17-f298-4d82-9b35-d3b2292fda9b" },
+  { n = 5, title = "Don't Ever Leave Me Alone", mbid = "384927df-b9e9-48a4-988d-129c082a58b4" },
+  { n = 6, title = "Come to Me (Take 2)", mbid = "6d71eca4-14e1-4e30-b752-ee63a94d6d49" },
+  { n = 7, title = "Sweet Laura (Take 1)", mbid = "9fe355b2-f65a-4a9b-8c67-03b91049ded2" },
+  { n = 8, title = "Worried About My Baby", mbid = "8e693a78-d7db-4d31-80a3-46c09d7eade8" },
+  { n = 9, title = "She Used to Love Me", mbid = "4d654329-eb07-4b09-b6ba-90abbafbd7b9" },
+  { n = 10, title = "So Glad", mbid = "124f231c-afff-412f-83ec-626443d561e8" },
+  { n = 11, title = "She Is So Soft and So Mellow (Take 2)", mbid = "9603fb82-7cc5-4f17-b820-115cf5d8910a" },
+  { n = 12, title = "Levee Camp Blues", mbid = "0ffa6191-e57c-42a3-8e59-3c24f152f46a" },
+  { n = 13, title = "I Got to Quit My Baby", mbid = "402ab39d-baa5-4c2c-ba7c-dba47647650b" },
+  { n = 14, title = "Depression Blues", mbid = "b8d7395f-c7aa-4679-a5b0-ea8a556c2dcb" },
+  { n = 15, title = "See My Lawyer", mbid = "d328c063-82d9-4ef9-98fb-c2c330735896" },
+  { n = 16, title = "It's You Baby", mbid = "e786e3de-cc02-47ca-8862-2b255af51ec7" },
+  { n = 17, title = "No More Whiskey", mbid = "e9073c5c-585a-4504-93a6-addeb68087cc" },
+  { n = 18, title = "I Done You Wrong", mbid = "e430d69f-8781-4b29-a91f-40f9db261072" },
+  { n = 19, title = "Swingin' in Paris", mbid = "256d1103-0273-4b4d-9584-651668cad796" },
+  { n = 20, title = "She Is So Soft and So Mellow (Take 1)", mbid = "c1fa3e1b-0189-4663-817b-97ee6e0ab1c8" },
+  { n = 21, title = "Untitled Instrumental", mbid = "3e004159-2c4d-4b02-9885-981ad65e9b73" },
+]
+
+[[release]]
+mbid = "f2d50bda-ac2d-4d4d-8017-6e07b6f118a6"
+title = "That Ain't Right"
+type = "album"
+date = "2006-06-27"
+tracks = [
+  { n = 1, title = "In the Dark", mbid = "e7ec50de-f5b9-4393-861f-379fe4e87fb3" },
+  { n = 2, title = "She Is Mine", mbid = "2dc68fcf-8547-41e6-b1d9-72a4c6fee4b3" },
+  { n = 3, title = "Strange Things Happen", mbid = "0476a3ad-eb8a-4b0c-ada1-03e72ec41ad7" },
+  { n = 4, title = "Cummins Prison Farm", mbid = "953ecb0a-5471-4def-8dd3-897bcc10c93f" },
+  { n = 5, title = "Soul Blues", mbid = "09b1f452-568c-4ef9-bf7f-63934e2ac394" },
+  { n = 6, title = "Just to Be With You", mbid = "387e2d49-d1cc-49a2-a757-59b067901557" },
+  { n = 7, title = "I'm Worried", mbid = "76b0cfc3-91c5-43c3-865f-987e3b2d6d0c" },
+  { n = 8, title = "Anna Lee", mbid = "50572435-41ad-420f-9a5c-11d29c142dbd" },
+  { n = 9, title = "Sweet Home Chicago", mbid = "dba84126-8b04-4365-ae18-8a65800b5cfe" },
+  { n = 10, title = "Route 66", mbid = "9607a398-30da-4d74-949b-15b723aa6368" },
+  { n = 11, title = "Joe's Boogie", mbid = "f406fc1a-223f-4c07-8c3c-f86e8448776f" },
+  { n = 12, title = "Stormy Monday", mbid = "e2d25a1d-154a-4381-8182-3fdb5a6d1d06" },
+  { n = 13, title = "Bobby's Rock", mbid = "566721e1-0de4-4a1b-92a2-36c08b7a323b" },
+]
+
+[[release]]
+mbid = "bb755322-951e-4636-ba8a-0975ab97f36a"
+title = "Slim's Shout"
+type = "album"
+date = "2007-01-09"
+spotify = "1lPwuAhCm2ADtdSg0No8F6"
+tracks = [
+  { n = 1, title = "I'm Prison Bound", mbid = "33406d4f-bc9b-4899-8633-86b95290c87d" },
+  { n = 2, title = "Slim's Shout", mbid = "eee88122-4dcd-4997-a21d-772b9a11d470" },
+  { n = 3, title = "The Devil Is a Busy Man", mbid = "4bb93a99-a8f4-4d6d-a8ef-6ae8cf2e9a85" },
+  { n = 4, title = "Brown Skin Woman", mbid = "70c3ea34-09a5-457e-874e-05cc1d28c908" },
+  { n = 5, title = "Shake It", mbid = "e8c792a8-cc4b-49e1-993d-ab93b1559aa5" },
+  { n = 6, title = "Decoration Day", mbid = "ea8924e1-34b0-420e-947a-92c081c16366" },
+  { n = 7, title = "Baby How Long", mbid = "9e027781-7faf-4883-892e-c0d914fa4a81" },
+  { n = 8, title = "Sunnyland Special", mbid = "3e111410-082c-4424-9705-51ac15a64fb8" },
+  { n = 9, title = "Harlem Can't Be Heaven", mbid = "dc60d2ab-39aa-4cfa-9bd4-c84d8c41c390" },
+  { n = 10, title = "It's You Baby", mbid = "29ad35f4-2763-496c-a342-a4c5cd81a67c" },
+  { n = 11, title = "Everytime I Get to Drinking", mbid = "2a92295e-2b0b-45df-a9f7-7344a082c54e" },
+  { n = 12, title = "Tired of You Clowning", mbid = "97ca7003-c370-4bcf-badf-57667adaea65" },
+]

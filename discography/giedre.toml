@@ -1,0 +1,223 @@
+format = 1
+
+[[release]]
+mbid = "c6d2276e-852f-459e-864e-7bc8c4feb10a"
+title = "Mon premier CdVd"
+type = "ep"
+date = "2011"
+tracks = [
+  { n = 1, title = "L'Amour à l'envers", mbid = "6e862823-54a2-43ee-be00-ffbba1f348a1" },
+  { n = 2, title = "Ôde à la contraception", mbid = "716ae94c-2066-469b-a5fe-0d3d38f38dc7" },
+  { n = 3, title = "Les Questions", mbid = "721df384-d121-47f9-bf89-724ac4921780" },
+  { n = 4, title = "Les Petits enfants", mbid = "28185e48-c4ee-4c48-b4fe-653f2865d8a7" },
+  { n = 5, title = "Jolie chanson", mbid = "99bfee73-170e-400c-adfb-44b8ca69c951" },
+  { n = 6, title = "On fait tous caca", mbid = "eb21e308-b1be-4646-a549-5e1020477e23" },
+]
+
+[[release]]
+mbid = "9fd5c7ef-8caa-48c9-9e17-2d2f452b32de"
+title = "Mon 1er disque"
+type = "album"
+date = "2011-01-26"
+tracks = [
+  { n = 1, title = "La Belle au bois", mbid = "3765bfb8-8b44-417e-87f2-15cc239e1d4d" },
+  { n = 2, title = "L’Amour à l’envers", mbid = "297a5ad9-e424-43a9-8ebb-f1484fc69cde" },
+  { n = 3, title = "Pisser debout", mbid = "3c8dda40-1f6e-4c91-ae5e-2645319818b7" },
+  { n = 4, title = "La Petite Camionnette", mbid = "7524e1bf-4403-4933-bf52-99779b30bb67" },
+  { n = 5, title = "Les Questions", mbid = "c784a81e-a9df-4c44-a7f6-35503350a934" },
+  { n = 6, title = "Je ne suis pas méchante", mbid = "985f5eb3-b79c-433d-bf83-9e152b883cb0" },
+  { n = 7, title = "Quand tu dors", mbid = "16ef4778-7e80-43c8-a2b2-c57368e2445b" },
+]
+
+[[release]]
+mbid = "cee35a61-a177-4014-ad52-6494a0ef7f3d"
+title = "Mon premier album genre Panninni"
+type = "album"
+date = "2012"
+tracks = [
+  { n = 1, title = "Jacky le nain", mbid = "780cb75b-1beb-435a-ab3b-250f2582c3a5" },
+  { n = 2, title = "Henriette", mbid = "3e641faf-2cda-44e8-820e-cd5262bbf129" },
+  { n = 3, title = "Le Petit Vers de terre", mbid = "63b2c260-6d7b-4c27-a3ea-15872cef49ea" },
+  { n = 4, title = "L’Amour en prison", mbid = "6e862823-54a2-43ee-be00-ffbba1f348a1" },
+  { n = 5, title = "Le Pervers solitaire", mbid = "a6597f95-925c-4077-bda5-d0e76f82043f" },
+  { n = 6, title = "Les Petits Secrets", mbid = "18c10b44-51cf-4eda-aa24-3d87a2c6ff72" },
+  { n = 7, title = "L’Amour sans dessus dessous", mbid = "23fdb692-f9df-48a9-80e5-7d51934c5a90" },
+  { n = 8, title = "Mon petit chat mon petit loup", mbid = "6dd9472e-1267-47b4-b6c2-4ef4e28b2601" },
+  { n = 9, title = "Mon canard", mbid = "baab6248-b225-4ba4-8d33-e50617e07f6e" },
+  { n = 10, title = "La mort nous attends", mbid = "99c4fdd6-b7f8-42cb-8d12-04af7e9088f1" },
+  { n = 11, title = "Quand tu dors", mbid = "de5d0c20-16db-43b7-be4b-cc0a9549540a" },
+  { n = 12, title = "Pisser debout", mbid = "75391985-a87c-479d-a210-98737ac2d374" },
+  { n = 13, title = "Ode à la contraception", mbid = "716ae94c-2066-469b-a5fe-0d3d38f38dc7" },
+  { n = 14, title = "L’Amour à l’envers", mbid = "c70a3683-c8cc-4d66-899b-7b365c94c5ef" },
+  { n = 15, title = "Les Questions", mbid = "721df384-d121-47f9-bf89-724ac4921780" },
+  { n = 16, title = "Je ne suis pas méchante", mbid = "caa72db8-657e-4ee1-846b-32d4ce22661f" },
+  { n = 17, title = "On fait tous caca", mbid = "eb21e308-b1be-4646-a549-5e1020477e23" },
+  { n = 18, title = "Poète pouet pouet", mbid = "d0b35607-0066-4f9d-803c-9798c187828c" },
+  { n = 19, title = "OoOoh! une vidéooo!", mbid = "c0f15ed6-42fb-4fa2-8b26-2850b68d8ba2" },
+  { n = 20, title = "Jolie Chanson", mbid = "99bfee73-170e-400c-adfb-44b8ca69c951" },
+]
+
+[[release]]
+mbid = "4f22c1e6-c0dd-4a02-ae37-29bff5ccefc0"
+title = "Mon premier album vendu dans les vrais magasins"
+type = "album"
+date = "2013-04-08"
+tracks = [
+  { n = 1, title = "Avec le sourire", mbid = "7763bc9e-5302-4f6a-876e-b26c255f6292" },
+  { n = 2, title = "Ferme ta gueule et apporte-moi une bière", mbid = "3464c062-6ad7-4418-8339-b73dacc3aa0c" },
+  { n = 3, title = "Et toc", mbid = "5f0cd953-f71d-4be5-8de4-5381224d5763" },
+  { n = 4, title = "Chacun pour soi", mbid = "64205c36-b387-4f63-b0de-1285ad627ddf" },
+  { n = 5, title = "La Fenêtre", mbid = "03d4292c-d4ca-4a37-85f5-f6619354c669" },
+  { n = 6, title = "Est-ce que ça vaut bien la peine", mbid = "53743437-f63a-41fe-aa55-a450050fb62c" },
+  { n = 7, title = "Les gens se brossent les dents", mbid = "9bdfb09a-8ef9-4aa2-98af-2f7153f9a661" },
+  { n = 8, title = "Les Petits Signaux", mbid = "56340bbe-d02f-46d3-84fe-99cb2eda0154" },
+  { n = 9, title = "Les Priorités", mbid = "ee7b4391-816c-485a-a042-867c974b4d66" },
+  { n = 10, title = "Meurs", mbid = "d6e2a3ee-7b73-4578-9531-ccd8272ce11b" },
+  { n = 11, title = "Titre", mbid = "340911b2-1b11-44fc-a8bd-26e13432831b" },
+]
+
+[[release]]
+mbid = "3bae12c8-3ab5-48f3-9518-d586d4ac9b99"
+title = "Mon premier album avec d’autres instruments que juste la guitare"
+type = "album"
+date = "2014-01-20"
+spotify = "5QS8qgHoBFjMGpbNN5KljL"
+tracks = [
+  { n = 1, title = "Chut", mbid = "681d5ee4-2067-453f-8a58-9846fd70720e" },
+  { n = 2, title = "3 minutes", mbid = "5ebcd93e-e2c8-4cd5-8a72-47452f374215" },
+  { n = 3, title = "La vie c’est de la merde", mbid = "28f6d92e-3267-4ac4-94dc-10a1bfd9ef8f" },
+  { n = 4, title = "Les Poupées", mbid = "5f81deb9-8e48-4577-8245-7b812d0b711f" },
+  { n = 5, title = "Toutes des putes", mbid = "2894072f-2dee-4032-9ba8-62c58d6e02b2" },
+  { n = 6, title = "Eh venez on arrête", mbid = "cfb6d449-071f-46bd-9189-ba67b8522047" },
+  { n = 7, title = "On fait tous caca (remix dancefloor)", mbid = "7467f7a3-05bf-47c4-ab6c-1963c9ac9b99" },
+]
+
+[[release]]
+mbid = "50c021df-1022-4c0d-99e6-105c2e1e4464"
+title = "MoN PReMieR albuM SoRTi au JaPoN"
+type = "album"
+date = "2014-10-08"
+tracks = [
+  { n = 1, title = "Avec le sourire", mbid = "3e882308-9a54-42d8-a749-c014f56254b8" },
+  { n = 2, title = "La Bande à Jacky", mbid = "bd7d5428-3908-4ec1-9f1a-e91b524a29f0" },
+  { n = 3, title = "L’Amour à l’envers", mbid = "2d932419-e17e-46ff-aaa9-807a7761a442" },
+  { n = 4, title = "Ode à la contraception", mbid = "79f410ba-f74e-4bed-85a8-ffaf9e0a24ba" },
+  { n = 5, title = "Jolie Chanson", mbid = "4cea2a1c-b03e-4b12-a4ea-d008e9850578" },
+  { n = 6, title = "Les Poupées", mbid = "dc1e3759-7ffa-48ee-880a-d5e21186e030" },
+  { n = 7, title = "Toutes des putes", mbid = "65ebab3d-0eed-44dc-8a71-1b0af14db353" },
+  { n = 8, title = "Pisser debout", mbid = "bfd0a59a-8cc7-488f-92e5-ae0b94d72f1f" },
+  { n = 9, title = "Et toc !", mbid = "8751cf55-c982-42a2-9add-02bda6aea90e" },
+  { n = 10, title = "Le Petit Vers de terre", mbid = "d7c769f1-656e-4e20-ba49-ce5c3227f1bb" },
+  { n = 11, title = "Je ne suis pas méchante", mbid = "258e9f2e-f85f-45dd-aa8c-a9dd20a23f77" },
+  { n = 12, title = "On fait tous caca", mbid = "6bcdb5df-760a-4b3b-ad8a-c30b0d27166a" },
+  { n = 13, title = "Chut", mbid = "70b4de93-8672-4ac9-aee5-ef816765eca7" },
+  { n = 14, title = "Minna Unchi Suru (On fait tous caca)", mbid = "d60a3bfc-1870-42f0-b8f0-92fdb6e0d032" },
+]
+
+[[release]]
+mbid = "0a44a012-f17c-49ea-8aea-1450174e2f2a"
+title = "lalala"
+type = "album"
+date = "2016-01-15"
+tracks = [
+  { n = 1, title = "Grand-Mère", mbid = "b5b5a07f-9c66-49e4-addc-be98677d4f0d" },
+  { n = 2, title = "Le roi des animaux", mbid = "849d4989-1c88-4bc3-a946-bc0b62f61a16" },
+  { n = 3, title = "Pas des hommes", mbid = "dbd696ca-be43-4206-bb62-be94df304a22" },
+  { n = 4, title = "Les légumes", mbid = "de019c4c-ccab-475e-9244-8589b1252071" },
+  { n = 5, title = "Salut c'est moi Michel", mbid = "8c06da60-03d9-493e-8eae-8ab51c902e29" },
+  { n = 6, title = "Courez Pauvres fous", mbid = "e3aa6da1-dfeb-4e74-90c5-0105558f0640" },
+  { n = 7, title = "L'arnaque", mbid = "ac12c310-b166-445a-a3a0-5fb94bcb2b4c" },
+  { n = 8, title = "Le gros enculé", mbid = "3f4dcf64-4632-4ca7-a2b9-3c74895641b6" },
+  { n = 9, title = "Tire la chasse stp", mbid = "99c66da6-99cd-4ee5-a0f5-96759d74ecca" },
+  { n = 10, title = "Vous toutes", mbid = "3b11e9f4-7d97-4be4-b531-53d8492f9c82" },
+  { n = 11, title = "Comme tout le monde", mbid = "e3c07052-9d92-4717-bbc5-338308907be2" },
+  { n = 12, title = "Quand on est mort", mbid = "d8216ec8-993a-49c8-b971-0f1db1bf09c1" },
+]
+
+[[release]]
+mbid = "338cac23-0ec4-4173-a962-eff1dfa2a52d"
+title = "GiedRé est les gens"
+type = "ep"
+date = "2017-12-15"
+tracks = [
+  { n = 1, title = "Jean-Do", mbid = "d3f8303b-6200-412c-9dc8-1056085bba15" },
+  { n = 2, title = "Chambre 26", mbid = "74f20fc7-96b5-4669-8bb9-63e58cc248f2" },
+  { n = 3, title = "Dans ma loge", mbid = "bddd38b7-79eb-4ed6-a887-47b452049f2b" },
+  { n = 4, title = "La Campagne", mbid = "ada92309-afe2-41a5-b1a3-4b03c697f02a" },
+  { n = 5, title = "Ton corps sur le dancefloor", mbid = "78779bf4-0594-4184-b17f-09b9114877fe" },
+]
+
+[[release]]
+mbid = "f60da4e9-b8f1-489c-8e65-00f3975efeed"
+title = "GiedRé est les gens"
+type = "album"
+date = "2018-02-23"
+spotify = "7qxaDZzPUUhgYqSvvZKzER"
+tracks = [
+  { n = 1, title = "Jean‐Do", mbid = "d3f8303b-6200-412c-9dc8-1056085bba15" },
+  { n = 2, title = "Chambre 26", mbid = "74f20fc7-96b5-4669-8bb9-63e58cc248f2" },
+  { n = 3, title = "1m83", mbid = "1fe4977a-ac6b-4832-8754-cd3fbafefbf9" },
+  { n = 4, title = "Jambon‐beurre", mbid = "64ebb6df-b31f-4be1-b1df-985354b41929" },
+  { n = 5, title = "Ne pas déranger", mbid = "050e09ab-fa43-4d91-8408-1e5459f3ebe9" },
+  { n = 6, title = "Dans ma loge", mbid = "bddd38b7-79eb-4ed6-a887-47b452049f2b" },
+  { n = 7, title = "La Campagne", mbid = "ada92309-afe2-41a5-b1a3-4b03c697f02a" },
+  { n = 8, title = "Rho ça va", mbid = "962e53b2-9e10-4c3c-8380-4ab238167850" },
+  { n = 9, title = "Fier d’être un maton", mbid = "fbd5ef83-f349-4396-82b5-fe54acdbc264" },
+  { n = 10, title = "Les Ballons", mbid = "e8882095-057e-4b8f-95f2-d4ad55080889" },
+  { n = 11, title = "Dors dodo dors", mbid = "222e3f64-11df-4072-b967-4e328ee08c17" },
+  { n = 12, title = "Regardez", mbid = "ecd9f6f4-90cd-4dbd-b908-1589b045401a" },
+  { n = 13, title = "Ton corps sur le dance floor", mbid = "78779bf4-0594-4184-b17f-09b9114877fe" },
+  { n = 14, title = "Les Gens", mbid = "be5dba2f-de55-4a55-bf17-7c9a4f2c6e06" },
+  { n = 15, title = "File Not Found", mbid = "e428ee9b-114a-4eab-888c-89dbd57036b3" },
+]
+
+[[release]]
+mbid = "90fbdc8b-2fae-446f-9a4e-dc588d0321af"
+title = "Chansons romantiques au piano"
+type = "album"
+date = "2021-06-16"
+tracks = [
+  { n = 1, title = "Des grosses papouilles", mbid = "7eb8d2d5-9622-414e-91d1-955369eb6c37" },
+  { n = 2, title = "Sac plastique", mbid = "adc558f5-d477-4e4b-9b28-756a44b08293" },
+  { n = 3, title = "Un peu de moi", mbid = "a79c2dea-c1cc-4328-91ae-f5796dfacafa" },
+  { n = 4, title = "À poil", mbid = "422a10d4-bf29-403b-9bfa-1a6536fa3021" },
+  { n = 5, title = "On le sait", mbid = "8f5c39b5-a919-4e54-9f15-b83730190764" },
+  { n = 6, title = "Des emplettes", mbid = "6b7f6182-e9f8-4a9d-b789-005d07952e29" },
+  { n = 7, title = "Trop près", mbid = "353fad14-dd44-478a-85b0-93d7b5150004" },
+  { n = 8, title = "Tu as une bite", mbid = "ab19d279-e8d0-45e2-b31f-45f90d5af503" },
+  { n = 9, title = "Rassure‐toi", mbid = "f8acfeca-0858-4447-bf50-dc0432e4a1bc" },
+  { n = 10, title = "Manger du caca", mbid = "17d6537e-d1a2-497d-b607-f82d5d3da7cb" },
+]
+
+[[release]]
+mbid = "387e5c62-0714-4faf-b4f6-36e4f647a1c2"
+title = "Mes plus grands succès remixés pour danser tout l'été"
+type = "album"
+date = "2022-06-24"
+tracks = [
+  { n = 1, title = "La bande à Jacky (Tribute to les Musclés)", mbid = "76859f5f-d226-4a4c-b245-4903706e0cd2" },
+  { n = 2, title = "Et toc! (80s Remix)", mbid = "98fe65d1-f98a-476c-9a1f-22f5959c7e33" },
+  { n = 3, title = "Toutes des putes (Rasta Blanc Yo Man Remix)", mbid = "11dd3e4c-ff8b-4b8b-88d7-b8e31fba4ddc" },
+  { n = 4, title = "Poète pouet pouet (Jungle Remix)", mbid = "6731d504-1e4b-4abe-b5b4-8cb39142325a" },
+  { n = 5, title = "Marie-Jo (Macumbanus Remix)", mbid = "8c383e68-b80f-430c-8a93-f0e8439d813a" },
+  { n = 6, title = "Avec le sourire (Caliente Remix)", mbid = "15e4de9f-0d4f-4fc4-88be-444f5479b845" },
+  { n = 7, title = "A poil (Cheerleaders Remix)", mbid = "0e6fd056-9f91-42f7-838b-83a36261b53e" },
+  { n = 8, title = "Chacun pour soi (Soirée Mousse Remix)", mbid = "395584e5-ce21-4663-82c4-255bb44e7c2f" },
+  { n = 9, title = "Tu as une bite (Dance Machine Remix)", mbid = "03b0e590-5b7f-4f62-b909-e2704ff94fad" },
+  { n = 10, title = "Les croûtons (LSD Remix)", mbid = "3f216364-1c09-4d3e-99b8-9613bbb29630" },
+  { n = 11, title = "On fait tous caca (Yolo Remix)", mbid = "a89508fa-9ab1-4d47-8cbd-31147a8590ab" },
+  { n = 12, title = "Ton corps sur le dance floor (Ibiza Remix)", mbid = "a8601c02-7557-4938-ab63-650e3119f093" },
+]
+
+[[release]]
+mbid = "b654f3f2-0805-4006-9716-dbc7cd977591"
+title = "Les Chansons de la Radio"
+type = "ep"
+date = "2023-09-15"
+tracks = [
+  { n = 1, title = "Taper les gens", mbid = "22b8b7ab-0a3d-435e-a79d-7ddfb8bc5e9e" },
+  { n = 2, title = "Violer OKLM", mbid = "e9f44a99-df4f-4c0f-9d89-4f1981ed5b8d" },
+  { n = 3, title = "Animal mort", mbid = "78b4eb48-1af1-4eb0-a117-c1897fb1192d" },
+  { n = 4, title = "Trou de balle", mbid = "c96640ed-4e54-480a-9d2d-2e0026755c68" },
+  { n = 5, title = "Carpe diem", mbid = "724e9952-fcb4-452d-999b-1ea71fbb82a1" },
+]

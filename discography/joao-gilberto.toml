@@ -1,0 +1,648 @@
+format = 1
+artists = [
+  "286ec4c2-b5ca-4f85-b331-280a6d73dd14",  # João Gilberto
+  "1732933d-b55f-4acd-9e5a-cf15b6522240",  # João Gilberto Trio
+]
+
+[[release]]
+mbid = "224d56f0-c0a6-4779-9a23-f284898b37a4"
+title = "Copacabana"
+type = "single"
+date = "1952"
+tracks = [
+  { n = 1, title = "Quando Ela Sai", mbid = "bb7a6c80-8361-4468-9b17-0a9d66094932" },
+  { n = 2, title = "Meia-Luz", mbid = "1f9fc621-e644-4f11-96ad-4149709186ed" },
+]
+
+[[release]]
+mbid = "2de9b09d-8678-40b4-a71a-6716227e4967"
+title = "Cantando as Músicas Do Film Black Orpheus"
+type = "ep"
+date = "1959"
+tracks = [
+  { n = 1, title = "A Felicidade", mbid = "b2ec380d-66f0-4edb-8c09-a57874ed983e" },
+  { n = 2, title = "Manhã De Carnaval", mbid = "00a2769a-ddc3-4b80-948b-516078163b23" },
+  { n = 3, title = "O Nosso Amor", mbid = "20d8e603-75f8-42aa-a6fe-8f57d011f3fb" },
+  { n = 4, title = "Frevo", mbid = "c49235ca-b031-4f7a-aa8c-30760dfc06aa" },
+]
+
+[[release]]
+mbid = "9e4072b4-11c3-3fe6-be4f-4a607bbb94f9"
+title = "Chega de saudade"
+type = "album"
+date = "1959"
+spotify = "0dtfLd8TK0aJECxnXgTAZw"
+tracks = [
+  { n = 1, title = "Chega de saudade", mbid = "52ce00f1-0edc-4ad4-bcfd-116b214fb4be" },
+  { n = 2, title = "Lobo bobo", mbid = "2fef71dd-117b-4ed9-99c1-c654b63f356b" },
+  { n = 3, title = "Brigas nunca mais", mbid = "149aeae9-2c27-466d-a560-ab07ffeb3e18" },
+  { n = 4, title = "Hô-Ba-La-lá", mbid = "7f0f5494-33f5-4a21-87e6-ffba6f3e8c92" },
+  { n = 5, title = "Saudade fez um samba", mbid = "93a5de79-1a28-499a-ab87-b7beac5ec74c" },
+  { n = 6, title = "Maria ninguém", mbid = "e65cf2f6-a52d-4366-a880-4569cc7fe827" },
+  { n = 7, title = "Desafinado", mbid = "b1210053-7dc0-4bc9-8968-b89692cca6de" },
+  { n = 8, title = "Rosa morena", mbid = "769a7e62-1c5a-41e6-b750-18198673dc52" },
+  { n = 9, title = "Morena boca de ouro", mbid = "cad93c97-8310-45ed-86ed-6e9502806ab2" },
+  { n = 10, title = "Aos pés da cruz", mbid = "0ba96d05-3d24-448e-810e-3dfd541b45de" },
+  { n = 11, title = "Bim bom", mbid = "e5e804dc-04a5-4047-a1ae-e5cd622ef169" },
+  { n = 12, title = "É luxo só", mbid = "4ec480f5-f687-41e3-b32c-a1c943bd0ed7" },
+]
+
+[[release]]
+mbid = "edd8e0ce-ee98-39ee-ae9e-d1bb1048109f"
+title = "O amor, o sorriso e a flor"
+type = "album"
+date = "1960"
+tracks = [
+  { n = 1, title = "Samba de uma nota só", mbid = "4ee54f74-cf86-462c-97bf-b7654244927f" },
+  { n = 2, title = "Doralice", mbid = "fb24255d-7fbf-4f8e-ab3f-0f5c6a8e9b89" },
+  { n = 3, title = "Só em teus braços", mbid = "0c156531-c314-4f8d-962d-23adde4984b0" },
+  { n = 4, title = "Trevo de quatro folhas", mbid = "985c8cdc-f3bb-4477-8a1c-6099a51859a4" },
+  { n = 5, title = "Se é tarde, me perdoa", mbid = "09346b7e-3da4-4fb2-aae8-8ee3c700f005" },
+  { n = 6, title = "Um abraço no Bonfá", mbid = "d4b348ff-205d-4852-9bad-f94731907c7a" },
+  { n = 7, title = "Meditação", mbid = "dbc74922-f7e4-466d-acfa-362b53c8551e" },
+  { n = 8, title = "O pato", mbid = "70b1ee4a-504a-4a03-bd85-984b877c49dc" },
+  { n = 9, title = "Corcovado", mbid = "26f9132a-c107-44fb-8ad8-5a436d2fe636" },
+  { n = 10, title = "Discussão", mbid = "a7cdaba0-cdf3-4c3f-b73c-1591403af05d" },
+  { n = 11, title = "Amor certinho", mbid = "d99929da-543b-48a8-9cb1-69af3bce6939" },
+  { n = 12, title = "Outra vez", mbid = "db8e8eb9-6344-44af-8bad-02cc9336152b" },
+]
+
+[[release]]
+mbid = "f2aa33a3-72b3-333f-9e5b-47082e793638"
+title = "João Gilberto"
+type = "album"
+date = "1962"
+tracks = [
+  { n = 1, title = "Samba da minha terra", mbid = "04f9eae2-1248-4973-abd6-3272c1acaf37" },
+  { n = 2, title = "O barquinho", mbid = "0c5880c4-6412-462c-b866-fccab52b5960" },
+  { n = 3, title = "Bolinha de papel", mbid = "81040dbe-74d2-41e7-b119-aa18940466a5" },
+  { n = 4, title = "Saudade da Bahia", mbid = "cd940e03-785a-4971-95f8-374fbb1381b7" },
+  { n = 5, title = "A primeira vez", mbid = "51d4b877-9261-4d76-83d6-b9dc19a7055b" },
+  { n = 6, title = "O amor em paz", mbid = "d95057c4-9021-450e-bbee-ac26d969355c" },
+  { n = 7, title = "Você e eu", mbid = "6aecd760-41b1-4a08-a9da-b1fd42249175" },
+  { n = 8, title = "Trem de ferro", mbid = "afdc3e71-2344-4f65-8431-1fcd9a942fe6" },
+  { n = 9, title = "Coisa mais linda", mbid = "19e1e366-0b55-4c75-8637-aedd9f1350fa" },
+  { n = 10, title = "Presente de natal", mbid = "e03e4ffb-268c-4c9c-bbb1-4755d91e7152" },
+  { n = 11, title = "Insensatez", mbid = "609cae34-dd46-4ba8-83d9-bbf70cc8e5ea" },
+  { n = 12, title = "Este seu olhar", mbid = "26ff21e2-064d-4e05-b502-f45f8a372471" },
+]
+
+[[release]]
+mbid = "5a61b55e-9fe7-4b4c-8290-8ff7560b852e"
+title = "The Boss Of The Bossa Nova"
+type = "album"
+date = "1962-10-19"
+tracks = [
+  { n = 1, title = "Bolinha De Papel", mbid = "f641c4fa-04e0-4ae6-9b16-cb34f574053a" },
+  { n = 2, title = "Samba De Minha Terra", mbid = "d826d21c-e141-4557-a0f8-60b51f365f21" },
+  { n = 3, title = "Saudade De Bahia", mbid = "eface581-3bf9-4184-b459-0335b5107454" },
+  { n = 4, title = "Barquinho", mbid = "fa4640d6-e320-428d-a8df-92638f323959" },
+  { n = 5, title = "A Primeira Vez", mbid = "17a69fee-0248-4a39-b0ae-c837a218bc12" },
+  { n = 6, title = "Amor Em Paz", mbid = "4e0e60b9-8d7e-4267-957c-12ac40e22973" },
+  { n = 7, title = "Voce E Eu", mbid = "e8bf6a86-f7db-4858-92de-3c09ca85e027" },
+  { n = 8, title = "Insensatez", mbid = "609cae34-dd46-4ba8-83d9-bbf70cc8e5ea" },
+  { n = 9, title = "Trenzinho (Trem De Ferro)", mbid = "1a48dd78-2f91-4203-965d-2f599871d0fb" },
+  { n = 10, title = "Presente De Natal", mbid = "9f22c7fb-1dba-4dca-aeca-9fbaeea10e8a" },
+  { n = 11, title = "Coisa Mais Linda", mbid = "6f96e9ff-827d-4a03-ba1c-5ae833d6184c" },
+  { n = 12, title = "Este Seu Olhar", mbid = "c11fa58a-fb98-485f-8fc6-5a29468d806e" },
+]
+
+[[release]]
+mbid = "7e0020d3-19c7-4003-b088-17245593d837"
+title = "The Girl From Ipanema"
+type = "single"
+date = "1964"
+tracks = [
+  { n = 1, title = "The Girl From Ipanema", mbid = "cc37e809-339a-489a-b0c9-3f760f530383" },
+  { n = 2, title = "Blowin' in the Wind", mbid = "0844e6be-0b0e-4580-9754-a7bc9327143b" },
+]
+
+[[release]]
+mbid = "b248d212-aace-3c3e-a23d-e13aaac1f87a"
+title = "Getz / Gilberto"
+type = "album"
+date = "1964-03"
+spotify = "2W6Hvrtg2Zpc9dW4aBDbdP"
+tracks = [
+  { n = 1, title = "The Girl from Ipanema", mbid = "fd889e33-a067-498f-bbf8-9ffe305bde16" },
+  { n = 2, title = "Doralice", mbid = "04c1263e-ff58-40e1-b89b-731e88b606ed" },
+  { n = 3, title = "Para machucar meu coração", mbid = "1b0aea85-d91e-4b87-a3ef-18d4e5da7e4b" },
+  { n = 4, title = "Desafinado", mbid = "27306761-31ac-4c12-b03e-ce2e93483e10" },
+  { n = 5, title = "Corcovado", mbid = "8ddd0dbd-88af-4c3d-a4c5-e346bfee2e8d" },
+  { n = 6, title = "Só danço samba", mbid = "975a1efe-cec7-4187-9cff-4fa5994a500e" },
+  { n = 7, title = "O grande amor", mbid = "48c13fad-258a-40b7-b7f8-eb3ff4bc189a" },
+  { n = 8, title = "Vivo sonhando", mbid = "20632050-b007-41bf-a8b8-981229f88fa8" },
+]
+
+[[release]]
+mbid = "04722f19-343f-486a-9658-0bc7becad0db"
+title = "The Girl From Ipanema"
+type = "single"
+date = "1964-05"
+tracks = [
+  { n = 1, title = "Blowin' in the Wind", mbid = "0844e6be-0b0e-4580-9754-a7bc9327143b" },
+  { n = 2, title = "The Girl From Ipanema", mbid = "cc37e809-339a-489a-b0c9-3f760f530383" },
+]
+
+[[release]]
+mbid = "3cbad7cc-106a-3ad1-a07a-574b4ff2635b"
+title = "Ela é carioca"
+type = "album"
+date = "1970"
+tracks = [
+  { n = 1, title = "De conversa em conversa", mbid = "79ec83e2-b7b2-4ecf-944c-5c6862d6beed" },
+  { n = 2, title = "Ela é carioca", mbid = "0c71628d-80df-48ad-9b8d-d44b6db207de" },
+  { n = 3, title = "O sapo", mbid = "fff6cf9b-d60d-4a0b-81cf-adb97e7ee04e" },
+  { n = 4, title = "Esperança Perdida", mbid = "1044d478-43fd-4315-97a4-5a4fe9d0e819" },
+  { n = 5, title = "Trolley Song", mbid = "d675a7e2-0912-4eb8-85d9-49028f3f8e1a" },
+  { n = 6, title = "João Marcello", mbid = "3c3ab0ab-6cd7-4a03-aaa6-09ce57e2a27c" },
+  { n = 7, title = "Farolito", mbid = "dd20bc8f-7e9a-4351-9bc1-57162458696a" },
+  { n = 8, title = "Astronauta (Samba da pergunta)", mbid = "5eb00419-0b34-4094-8212-d13988843bed" },
+  { n = 9, title = "Acapulco", mbid = "f9b10907-d7c3-4d61-a99c-56199cfd1d14" },
+  { n = 10, title = "Bésame mucho", mbid = "934ad00a-2e83-47de-9193-a2a2b5158be3" },
+  { n = 11, title = "Eclipse", mbid = "37d93f0a-9ec4-4103-8573-30bc9e6baf74" },
+]
+
+[[release]]
+mbid = "42f2d0a0-49ef-3870-90fc-b7ade889a002"
+title = "João Gilberto"
+type = "album"
+date = "1973"
+tracks = [
+  { n = 1, title = "Águas de março", mbid = "8b4c0f58-9e5c-4121-ad9d-e84288688039" },
+  { n = 2, title = "Undiú", mbid = "58d65638-73b0-473a-b996-2d87f4f3779a" },
+  { n = 3, title = "Na baixa do sapateiro", mbid = "47f91707-733d-4cb5-a4e4-bdab1bc19106" },
+  { n = 4, title = "Avarandado", mbid = "ae6539f3-5685-40fb-a08b-33f76ed0c1b6" },
+  { n = 5, title = "Falsa baiana", mbid = "33b236e5-b67e-4fb9-b8f8-1f1883c7ea37" },
+  { n = 6, title = "Eu quero um samba", mbid = "27303c20-faa3-42b9-8370-7e94b9e915f3" },
+  { n = 7, title = "Eu vim da Bahia", mbid = "c869ff28-0647-4a8a-9640-065c70d47b40" },
+  { n = 8, title = "Valsa: Como são lindos os youguis (Bebel)", mbid = "dbdf5bf2-4849-4f94-906b-d647a524e2fa" },
+  { n = 9, title = "É preciso perdoar", mbid = "1b93c360-210f-4ea7-9b7e-6f603a1fcbba" },
+  { n = 10, title = "Izaura", mbid = "bfdd32cc-07b1-45e4-9fcb-201b367d62bb" },
+]
+
+[[release]]
+mbid = "9593f389-108f-4558-831f-a236d6ea0c9f"
+title = "The Best of Two Worlds"
+type = "album"
+date = "1976-01-01"
+tracks = [
+  { n = 1, title = "Double Rainbow", mbid = "04849010-6342-4461-ad81-020c346f26db" },
+  { n = 2, title = "Aguas de Março (Waters of March)", mbid = "ab34f752-76a2-4f6b-a1eb-39b974200509" },
+  { n = 3, title = "Ligia", mbid = "7925d363-ab24-4a43-be9d-14e98dec5779" },
+  { n = 4, title = "Falsa Baiana", mbid = "dacda037-3a7d-4320-acaf-d52fa9edc56a" },
+  { n = 5, title = "Retarto en Branco e Prieto (Picture in Black and White)", mbid = "7d0395f8-155f-4b5b-9fc2-c4cfc5f72f62" },
+  { n = 6, title = "Izaura (You Know I Just Shouldn't Stay)", mbid = "4605aac8-a62c-4760-bca7-f2ac3ad9cbef" },
+  { n = 7, title = "Eu Vim da Bahia", mbid = "da3a15f7-4408-4769-abe8-d2c8f4575232" },
+  { n = 8, title = "Joao Marcello", mbid = "aef63a53-831b-4624-889e-e8476c237f4c" },
+  { n = 9, title = "É Preciso Perdoar", mbid = "e830433d-cbcb-4664-af13-14ef43d9ecf5" },
+  { n = 10, title = "Just One of Those Things", mbid = "5d3db970-092c-4e60-a6bd-5037dc994a80" },
+  { n = 11, title = "Eu Vim Da Bahia (alternate take)", mbid = "d10e5d67-2c56-4497-9f04-4b4e0122fd7e" },
+  { n = 12, title = "É Preciso Perdoar (alternate take)", mbid = "e37cdb71-068f-49a6-9203-e21034bf6659" },
+  { n = 13, title = "Just One of Those Things (alternate take)", mbid = "381c1a8e-f541-477d-b531-891a0d3c236b" },
+]
+
+[[release]]
+mbid = "2840ef0d-f8c2-39f6-8fba-92945ab78506"
+title = "Amoroso"
+type = "album"
+date = "1977"
+tracks = [
+  { n = 1, title = "'S Wonderful", mbid = "0624c16e-b52b-44fb-af18-f9393ada9ef1" },
+  { n = 2, title = "Estate", mbid = "5acd3916-08a5-456e-ad14-2a7dd2b9a412" },
+  { n = 3, title = "Tin Tin por Tin Tin", mbid = "c5eba2dd-a355-4dde-a1ac-07cbe55de123" },
+  { n = 4, title = "Bésame mucho", mbid = "8460a992-bf82-4d93-9b26-da4f5748affc" },
+  { n = 5, title = "Wave", mbid = "bb89eeb4-e71c-4dbb-996b-7d3b93816f37" },
+  { n = 6, title = "Caminhos cruzados", mbid = "933dc546-5d0d-4528-900b-8e2496e0fd90" },
+  { n = 7, title = "Triste", mbid = "e7e731b3-c26a-4bd3-bd67-58fc84c6a5fe" },
+  { n = 8, title = "Zingaro", mbid = "3c9e9572-f759-4afc-b654-893a60d7239f" },
+]
+
+[[release]]
+mbid = "6e82a4fb-8117-3278-ac5a-008c03c659c2"
+title = "Brasil"
+type = "album"
+date = "1981-06-10"
+tracks = [
+  { n = 1, title = "Aquarela do Brasil", mbid = "2a3aff53-bb98-44f3-8c2b-09adc2f51878" },
+  { n = 2, title = "Disse alguém (All Of Me)", mbid = "36070c5f-af05-4972-b05a-22dbf5550b4f" },
+  { n = 3, title = "Bahia com H", mbid = "d7fcb928-e0fc-40cf-9424-18f830002b3f" },
+  { n = 4, title = "No tabuleiro da baiana", mbid = "b02d0fba-b399-4b0b-8b6f-a790a96fe721" },
+  { n = 5, title = "Milagre", mbid = "42d33850-8959-42d6-befc-f8536ef457d0" },
+  { n = 6, title = "Cordeiro de nanã", mbid = "37c3b220-76c5-4106-bc35-a81b9ff1fbd5" },
+]
+
+[[release]]
+mbid = "5425bde1-3204-48bb-8721-e60e2da180eb"
+title = "Black Orpheus - Original Orfeo Negro Soundtrack"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Générique", mbid = "a5d1829e-caa3-4426-9549-a43ee0a218c3" },
+  { n = 2, title = "A felicidade", mbid = "bff09c70-e14b-4999-95e4-4e98963e2cf3" },
+  { n = 3, title = "Frevo", mbid = "6617cbfb-478d-4651-9628-b94a1c95d911" },
+  { n = 4, title = "O nosso amor", mbid = "a153e867-e9c4-40b0-b995-2abde9c337dd" },
+  { n = 5, title = "O nosso amor (tambourine and accordian)", mbid = "fea4b88e-2922-42f1-976a-a2f22b7f295e" },
+  { n = 6, title = "Manhã de carnaval", mbid = "05625119-b11c-453f-ad9c-f15221bfaf61" },
+  { n = 7, title = "Scène du lever du soleil", mbid = "f25230ab-254d-4302-8100-d195359fb99d" },
+  { n = 8, title = "Manhã de carnaval", mbid = "03b715b8-91e7-4345-a4f9-8d2fb9ffa995" },
+  { n = 9, title = "Scènes de la Macumba", mbid = "a067d55b-99dd-4ec1-9fa9-f522ff7630a7" },
+  { n = 10, title = "O nosso amor", mbid = "4a140516-d368-4dc6-9940-ab3140324cfe" },
+  { n = 11, title = "Manhã de carnaval", mbid = "174e798f-32d9-4427-9c79-1697788074c9" },
+  { n = 12, title = "Samba de Orfeo", mbid = "2d2cb2ee-f953-4df8-81a8-c4dc08bef951" },
+  { n = 13, title = "Batterie de Cappela", mbid = "27e13292-cd5e-4907-9bbe-307ac0821a33" },
+  { n = 14, title = "Bola Sete medley: Manhã de carnaval / A felicidade / Samba de Orfeo", mbid = "67efa7a1-a696-4481-a899-669ddee0c693" },
+]
+
+[[release]]
+mbid = "84817d37-1611-3496-adee-d5537b45d8eb"
+title = "João"
+type = "album"
+date = "1991"
+tracks = [
+  { n = 1, title = "Eu sambo mesmo", mbid = "799a863f-0b6b-44b4-9061-71b7692f683b" },
+  { n = 2, title = "Siga", mbid = "9ae710e7-8cb2-47d9-ab34-4f785038000a" },
+  { n = 3, title = "Rosinha", mbid = "f65a74c5-0af6-4622-a17f-0448aecd8472" },
+  { n = 4, title = "Málaga", mbid = "ce65f5cc-d9ae-42c0-b2a7-628104cc5c36" },
+  { n = 5, title = "Una mujer", mbid = "e59f6ca1-2095-4a0e-bc15-33a05dea38bf" },
+  { n = 6, title = "Eu e meu coração", mbid = "6a37096a-10af-4da2-b5eb-1723579dcd8e" },
+  { n = 7, title = "You do something to me", mbid = "a63d2662-dfb8-4f08-94a3-db8d8b6f05b2" },
+  { n = 8, title = "Palpite infeliz", mbid = "72236941-c090-4e4a-9c2a-7abe9744a708" },
+  { n = 9, title = "Ave Maria no morro", mbid = "d7f305cc-5e3a-416e-bbb7-e8ec25288fcf" },
+  { n = 10, title = "Sampa", mbid = "65d6b365-5ba7-483b-acd0-3b4da59f6863" },
+  { n = 11, title = "Sorriu para mim", mbid = "de3448db-db4c-4dad-a7c5-1996d2f5079a" },
+  { n = 12, title = "Que reste-t-il de nos amours", mbid = "c7b63c62-492c-447c-b711-4df3d8d1af88" },
+]
+
+[[release]]
+mbid = "4836b404-2179-3fba-a959-6ceab6696db6"
+title = "Desafinado"
+type = "album"
+date = "1992"
+tracks = [
+  { n = 1, title = "Corcovado", mbid = "effeeedd-859f-42c7-9d5c-0ba048947883" },
+  { n = 2, title = "Você e eu", mbid = "cbfe4b01-0140-4242-8eb4-c3838a7dcfa1" },
+  { n = 3, title = "Desafinado", mbid = "b1210053-7dc0-4bc9-8968-b89692cca6de" },
+  { n = 4, title = "Meditação", mbid = "c6db8e78-8212-4184-9347-246a4ee7eb2e" },
+  { n = 5, title = "Samba de uma nota só", mbid = "03fb75e7-a259-4dc5-9fc7-bcf3cd4b3d82" },
+  { n = 6, title = "Chega de saudade", mbid = "3694684a-d1b0-4145-96c0-a30ab045051a" },
+  { n = 7, title = "Rosa morena", mbid = "fefba7f8-8a84-462b-91c1-51bd08953e24" },
+  { n = 8, title = "O pato", mbid = "9cfeaf1e-587d-4270-b28a-247e5036e53c" },
+  { n = 9, title = "Saudade de Bahia", mbid = "35ef29cc-1200-4b3a-92de-0e0b2dec4309" },
+  { n = 10, title = "Manhã de Carnaval", mbid = "00a2769a-ddc3-4b80-948b-516078163b23" },
+  { n = 11, title = "O amor em paz", mbid = "d95057c4-9021-450e-bbee-ac26d969355c" },
+  { n = 12, title = "O barquinho", mbid = "780da22a-863d-4dc6-a28f-09c911d9e16c" },
+  { n = 13, title = "Insensatez", mbid = "609cae34-dd46-4ba8-83d9-bbf70cc8e5ea" },
+  { n = 14, title = "Coisa mais linda", mbid = "6c0f3a84-9f03-4956-a647-af62142222ca" },
+  { n = 15, title = "Samba de minha terra", mbid = "4cb7ed17-f178-4332-b49c-60f4a69f066e" },
+  { n = 16, title = "Dora Lice", mbid = "2b9a54a8-a616-4876-b833-66bf1e8fe650" },
+  { n = 17, title = "Este seu olhar", mbid = "26ff21e2-064d-4e05-b502-f45f8a372471" },
+  { n = 18, title = "É luxo só", mbid = "9cfa2c30-8077-4ed5-8906-5a63ffd15e1d" },
+  { n = 19, title = "Outra vez", mbid = "2d9070b0-4532-4ea2-a293-4de09f984d29" },
+  { n = 20, title = "Discussão", mbid = "3725a46d-7b9a-4e03-97e4-cb376d12ed20" },
+]
+
+[[release]]
+mbid = "b96678e0-cc33-348e-8609-e414729ef280"
+title = "The Girl From Ipanema"
+type = "album"
+date = "1992"
+tracks = [
+  { n = 1, title = "Eu e você", mbid = "5a332692-21e7-4116-a56b-9c8e3eed0d31" },
+  { n = 2, title = "O nosso amor / A felicidade", mbid = "d52d856c-cf4e-4626-a771-e331adfc5811" },
+  { n = 3, title = "Maria vai com as outras", mbid = "1ed3a538-18f7-4891-9c16-eadaa3cbbcf5" },
+  { n = 4, title = "Hȏ-bá-lá-lá", mbid = "79c4a72f-a3aa-495e-a340-cee29b389240" },
+  { n = 5, title = "Corcovado", mbid = "f1b1aa32-a7da-4b00-9158-a3d75f0ee284" },
+  { n = 6, title = "Catende", mbid = "bd632712-1967-4142-827e-30e6dc933c37" },
+  { n = 7, title = "Marina", mbid = "ddb83f7e-cd2d-4df6-a5f9-1de6de4d8600" },
+  { n = 8, title = "Brigas, nunca mais", mbid = "54ad6794-cd0b-42eb-b27c-8f1bfe15d86a" },
+  { n = 9, title = "Only Trust Your Heart", mbid = "cd74a32a-5cb8-4e5b-b072-85b5e3e37e80" },
+  { n = 10, title = "Das rosas", mbid = "86566e4d-37f1-4f57-a67d-194e578f7a57" },
+  { n = 11, title = "Saudade fez um samba", mbid = "63c81bf0-0987-4fe8-885e-8e4811acad28" },
+  { n = 12, title = "It Might as Well Be Spring", mbid = "7529168a-97f0-4af4-a0fb-9bab60b7da1d" },
+  { n = 13, title = "Cantador", mbid = "3107c1ba-ba25-48f1-8e49-128048b78bf9" },
+  { n = 14, title = "Se é tarde me perdoa", mbid = "2c2081d8-bb3f-4449-8110-ab1a9ab4b0b5" },
+  { n = 15, title = "Telephone Song", mbid = "e73abe59-521a-443a-b196-f0a5c9f3d2ba" },
+  { n = 16, title = "Chove la fora", mbid = "2fdbe78a-5a7e-465e-970b-7968d3dac757" },
+  { n = 17, title = "The Girl From Ipanema", mbid = "8e622dd1-217f-4c3a-89ff-604cf91c414d" },
+]
+
+[[release]]
+mbid = "2a80018f-bc63-4ed1-b7ab-a75a7e0ec281"
+title = "38 Titres Bossa Nova"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "Chega de saudade", mbid = "52ce00f1-0edc-4ad4-bcfd-116b214fb4be" },
+  { n = 2, title = "Desafinado", mbid = "b1210053-7dc0-4bc9-8968-b89692cca6de" },
+  { n = 3, title = "Samba de uma nota só", mbid = "a1b00477-abdd-4cb0-8239-0e7337ad063c" },
+  { n = 4, title = "O pato", mbid = "8b52cd39-d7e4-4162-bfd1-3176ec9ac224" },
+  { n = 5, title = "Bolinha de papel", mbid = "31700cf2-5594-48f5-bda7-9e9bdf1dae9c" },
+  { n = 6, title = "O amor em paz", mbid = "d95057c4-9021-450e-bbee-ac26d969355c" },
+  { n = 7, title = "Trevo de quatro folhas", mbid = "985c8cdc-f3bb-4477-8a1c-6099a51859a4" },
+  { n = 8, title = "O barquinho", mbid = "db1525b4-6cd0-446e-a6b7-f8ee6b91eab8" },
+  { n = 9, title = "Lobo bobo", mbid = "2fef71dd-117b-4ed9-99c1-c654b63f356b" },
+  { n = 10, title = "Bim bom", mbid = "a84f3c2c-1cab-437e-839d-8fc5fdb781c9" },
+  { n = 11, title = "Hô-Bá-Lá-lá", mbid = "7f0f5494-33f5-4a21-87e6-ffba6f3e8c92" },
+  { n = 12, title = "Aos pés da cruz", mbid = "0ba96d05-3d24-448e-810e-3dfd541b45de" },
+  { n = 13, title = "É luxo só", mbid = "e125eb00-da92-4363-ba68-7f8360212e48" },
+  { n = 14, title = "Outra vez", mbid = "79dc8b0e-d437-45cc-9433-da7719f59c3e" },
+  { n = 15, title = "Coisa mais linda", mbid = "f81ab7ea-a862-4d2d-91e5-b53bb6d012a8" },
+  { n = 16, title = "Este seu olhar", mbid = "26ff21e2-064d-4e05-b502-f45f8a372471" },
+  { n = 17, title = "Trenzinho (Trem de ferro)", mbid = "e04097b5-81be-46da-a736-6a4d0bca86af" },
+  { n = 18, title = "Brigas nunca mais", mbid = "149aeae9-2c27-466d-a560-ab07ffeb3e18" },
+  { n = 19, title = "Saudade fez um samba", mbid = "93a5de79-1a28-499a-ab87-b7beac5ec74c" },
+  { n = 20, title = "Amor certinho", mbid = "d99929da-543b-48a8-9cb1-69af3bce6939" },
+  { n = 21, title = "Insensatez", mbid = "609cae34-dd46-4ba8-83d9-bbf70cc8e5ea" },
+  { n = 22, title = "Rosa morena", mbid = "769a7e62-1c5a-41e6-b750-18198673dc52" },
+  { n = 23, title = "Morena boca de ouro", mbid = "cad93c97-8310-45ed-86ed-6e9502806ab2" },
+  { n = 24, title = "Maria ninguém", mbid = "e65cf2f6-a52d-4366-a880-4569cc7fe827" },
+  { n = 25, title = "A primeira vez", mbid = "5dca9901-7a54-4b23-9c2f-0b1d0e6f20a1" },
+  { n = 26, title = "Presente de natal", mbid = "b71dc99e-8849-4139-97d6-b35278faf98d" },
+  { n = 27, title = "Samba da minha terra", mbid = "93f03d90-a8c3-466e-a14f-dff51b86fdab" },
+  { n = 28, title = "Saudade da Bahia", mbid = "00c5e65f-6429-46e3-8b51-be6386cead87" },
+  { n = 29, title = "Corcovado", mbid = "bc14ff9d-38fc-4705-a17c-7c7dfcef8c0d" },
+  { n = 30, title = "Só em teus braços", mbid = "0c156531-c314-4f8d-962d-23adde4984b0" },
+  { n = 31, title = "Meditação", mbid = "9a227a15-ca57-4a61-b3d2-cee1ec377c7b" },
+  { n = 32, title = "Você e eu", mbid = "61f685ce-f0e2-4cd2-8e26-cd516a9fefba" },
+  { n = 33, title = "Doralice", mbid = "8e54eb6b-9ae7-42c2-b194-9e7c105dce5e" },
+  { n = 34, title = "Discussão", mbid = "a7cdaba0-cdf3-4c3f-b73c-1591403af05d" },
+  { n = 35, title = "Se é tarde me perdoa", mbid = "fc95a6bf-229f-4dc7-985a-08f7b4f835f5" },
+  { n = 36, title = "Um abraço no Bonfá", mbid = "1b215778-207f-4bb0-96e0-c79c8feca292" },
+  { n = 37, title = "Manhã de carnaval", mbid = "601cd64c-d2e6-454d-8dff-2b36a4c83ea1" },
+  { n = 38, title = "Medley: O nosso amor / A felicidade", mbid = "25c475aa-6efe-4607-a568-688315ede837" },
+]
+
+[[release]]
+mbid = "f8591b6f-df92-49a7-b2b3-a3195976f336"
+title = "Stan Getz Featuring Joao & Astrud Gilberto"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "Corcovado (Quiet Nights)", mbid = "75382f67-d442-43e1-91eb-55ab89c24251" },
+  { n = 2, title = "It Might As Well Be Spring", mbid = "1ca3441d-c3f7-4807-b686-5e8c73d9da98" },
+  { n = 3, title = "Eu E Voce (Me And You)", mbid = "6438c74e-f6ef-4eb2-9934-d92141c07746" },
+  { n = 4, title = "The Girl From Ipanema (Garota De Ipanema)", mbid = "408c62c6-b445-4c04-ae72-e3ee23150be8" },
+  { n = 5, title = "O Pato (The Duck)", mbid = "5c44a0f5-c84a-4190-a607-bc475ec2fcad" },
+  { n = 6, title = "Um Abraco No Bonfa", mbid = "4b2e9851-8511-49c0-91ab-c3a0b8b2d3c6" },
+  { n = 7, title = "Meditacao (Meditation)", mbid = "07c28147-0789-4525-b157-31db9ba17362" },
+  { n = 8, title = "Here's That Rainy Day", mbid = "d9f7c810-d824-4245-b58e-0334908f02fd" },
+  { n = 9, title = "Samba De Minha Terra", mbid = "19555ee6-79a7-46af-8aab-2fdcbe59f41e" },
+  { n = 10, title = "One Note Samba (Samba De Uma Nota So)", mbid = "151b598a-8368-449e-83ba-c0d1af7111c7" },
+  { n = 11, title = "The Telephone Song", mbid = "708e8053-fdca-41ce-90db-25a396721dfd" },
+  { n = 12, title = "Only Trust Your Heart", mbid = "7feebb52-b9be-4119-a435-52f229bf0f08" },
+  { n = 13, title = "Stan's Blues", mbid = "a6333016-943e-4791-895c-99a41089ae33" },
+  { n = 14, title = "Bim Bom", mbid = "8be636c4-afee-4455-a6a3-a38c8e1dcccd" },
+  { n = 15, title = "Rosa Morena", mbid = "f34390cf-72a9-4db1-b338-533aff59b3f1" },
+  { n = 16, title = "The Singing Song", mbid = "0c3823ad-9132-4994-88da-00330554fbab" },
+]
+
+[[release]]
+mbid = "2666e0ed-0642-4511-bd58-e56bfa0a4cff"
+title = "Blue Rondo"
+type = "album"
+date = "1997"
+spotify = "4M0AZ5eFS54DFjAcSHDqOn"
+tracks = [
+  { n = 1, title = "Blue Rondo a la Turk", mbid = "f2957191-6b47-4a09-a416-d3b64f55db81" },
+  { n = 2, title = "Première rhapsodie", mbid = "1eb91972-a36c-48be-ba4e-89090a4ce2dc" },
+  { n = 3, title = "Waltz for Debby", mbid = "85eecb78-047a-45b9-8655-423ea4f9557f" },
+  { n = 4, title = "Clarinet Sonatina, H.42: I. Modere", mbid = "4c6c214b-e511-4290-96c2-1219a6ad78a7" },
+  { n = 5, title = "Clarinet Sonatina, H.42: II. Lent et soutenu", mbid = "74b20cdb-f224-4c95-9e6d-a37dee78b916" },
+  { n = 6, title = "Clarinet Sonatina, H.42: III. Vif et rythmique", mbid = "a2910c1f-b117-4253-99e9-c4ed60ded6aa" },
+  { n = 7, title = "Minha Saudade (My Longing)", mbid = "d6d9964e-62ef-4b51-9b8d-b60c5cbfafe1" },
+  { n = 8, title = "3 Pieces for Solo Clarinet: No. 1. Sempre piano e molto tranquillo: quarter note = 52", mbid = "23e76e71-ba11-4cae-a3f6-530f0913f885" },
+  { n = 9, title = "3 Pieces for Solo Clarinet: No. 2. quarter note = 168", mbid = "069641e7-4c38-4a2e-bdae-745fe0f67568" },
+  { n = 10, title = "3 Pieces for Solo Clarinet: No. 3. quarter note = 160", mbid = "c6d7c848-ec83-4265-b594-ee6816afd322" },
+  { n = 11, title = "Yardbird Suite", mbid = "8872285d-2c8d-4b79-a4cb-6dcd4462d9ea" },
+  { n = 12, title = "Clarinet Sonata, FP184: I. Allegro tristemente", mbid = "71eba553-e325-461c-b36e-80679acaf209" },
+  { n = 13, title = "Clarinet Sonata, FP184: II. Romanza: Tres calme", mbid = "50df2ecd-c181-4b99-aefc-2b878f15bd9c" },
+  { n = 14, title = "Clarinet Sonata, FP184: III. Allegro con fuoco", mbid = "317bab40-f647-42a6-9d0c-0787b881a948" },
+  { n = 15, title = "A Child Is Born", mbid = "4ed11718-8bd5-4183-a32b-1e71954d8aa4" },
+]
+
+[[release]]
+mbid = "e09a69cc-b122-3f73-be09-e1b27bd3ca78"
+title = "João voz e violão"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "Desde que o samba é samba", mbid = "92b1ee20-2e18-4643-8588-ab7863a0dcac" },
+  { n = 2, title = "Você vai ver", mbid = "d3b5a228-6cee-4216-9f15-5a974422e52c" },
+  { n = 3, title = "Eclipse", mbid = "7810f68e-d3f8-4fba-8c7e-80bd09483320" },
+  { n = 4, title = "Não vou pra casa", mbid = "34ca21b0-4cb4-4d02-8d13-ebf164a13510" },
+  { n = 5, title = "Desafinado", mbid = "bbff45b1-2cda-470a-bdc4-5a19b6afdb06" },
+  { n = 6, title = "Eu vim da Bahia", mbid = "43d64f55-d90a-46ec-a5e0-261a85cdb1cd" },
+  { n = 7, title = "Coração vagabundo", mbid = "a8f6d015-4d11-468b-b922-5f41647a318d" },
+  { n = 8, title = "Da cor do pecado", mbid = "6f866f39-b0ea-467c-b17b-bae1678484bf" },
+  { n = 9, title = "Segredo", mbid = "4feb0532-e88e-4c1c-9e4f-0e169ea72022" },
+  { n = 10, title = "Chega de saudade", mbid = "7bbdf899-2a43-48c4-8502-11eb468ca287" },
+]
+
+[[release]]
+mbid = "d033171f-1993-4516-8687-28fbb1edfb6e"
+title = "Acapulco"
+type = "album"
+date = "2002"
+tracks = [
+  { n = 1, title = "De conversa em conversa", mbid = "bbbbb05c-fede-42ab-bdce-bde8eaabb4b8" },
+  { n = 2, title = "Ela é carioca", mbid = "b6a1d67b-428a-4cc0-8c0d-d19ccce51720" },
+  { n = 3, title = "O sapo", mbid = "f6bea9af-2416-4f3c-a454-13bb64f2df14" },
+  { n = 4, title = "Esperanca perdida", mbid = "61e8f14c-2b5a-444a-acee-b61fa0217feb" },
+  { n = 5, title = "Trolley song", mbid = "a926a40b-6c2f-4e84-a493-66f213b29360" },
+  { n = 6, title = "João marcelo", mbid = "76b33b60-c6d5-4bbd-b851-5f3e34afb9a5" },
+  { n = 7, title = "Farolito", mbid = "23036391-57e5-4d7c-8d80-3227291ef8ac" },
+  { n = 8, title = "Astronauta", mbid = "5c622cd9-33a7-4b65-9f2b-102279a96873" },
+  { n = 9, title = "Acapulco", mbid = "9e78f84d-d2c0-4b75-83b1-c0fbad7416be" },
+  { n = 10, title = "Besame mucho", mbid = "21f62a6f-5c3f-427d-9753-d0c1b31c002c" },
+  { n = 11, title = "Eclipse", mbid = "6a4547ed-d90a-4731-bd21-74438d8c7ff1" },
+]
+
+[[release]]
+mbid = "1c5fe111-94af-40ed-a6f7-f448e1ea8aba"
+title = "Um Encontro no Au Bon Gourmet (Live 1962)"
+type = "album"
+date = "2015"
+tracks = [
+  { n = 1, title = "Só Danço Samba", mbid = "a0565e27-faf7-460b-bb67-ec896d1055d3" },
+  { n = 2, title = "Samba De Uma Nota Só", mbid = "43663173-b435-47f4-a228-4d9bf363b2eb" },
+  { n = 3, title = "Corcovado", mbid = "9849c16a-1d4e-4935-9dc4-1af414b7ee8e" },
+  { n = 4, title = "Samba Da Bênção", mbid = "e9e79a7f-1899-42aa-b2b3-dc548e8e052f" },
+  { n = 5, title = "Amor Em Paz", mbid = "a6238731-e1c3-473b-9038-928694094606" },
+  { n = 6, title = "Bossa Nova E Bossa Velha", mbid = "5ce2aa57-7637-4781-b0a9-ad989cad1237" },
+  { n = 7, title = "Samba Do Avião", mbid = "dba5b878-4895-4ece-9888-5c2a52db383a" },
+  { n = 8, title = "O Astronauta", mbid = "d09e6559-6602-4199-8a82-cfbcbf3222fd" },
+  { n = 9, title = "Samba Da Minha Terra", mbid = "8fe2755e-2a20-4114-bb80-57bf0eed0747" },
+  { n = 10, title = "Insensatez", mbid = "648a6b5e-223e-4793-abdf-bf35edbddb20" },
+  { n = 11, title = "Garota De Ipanema", mbid = "a2817db3-2ead-4dbd-9d22-9d65b2172206" },
+  { n = 12, title = "Devagar Com A Louça", mbid = "498edc38-54c1-4634-a728-3508d35efb18" },
+  { n = 13, title = "Só Danço Samba", mbid = "4832a7b4-3e0a-46c6-91ca-814d226c0f9e" },
+  { n = 14, title = "Garota De Ipanema; Só Danço Samba; Se Todos Fossem Iguais A Você", mbid = "879a4603-80ff-4af6-a6e0-59eed294e007" },
+]
+
+[[release]]
+mbid = "ff41ae37-762f-4913-b79f-198f8744d0dc"
+title = "Quando você recordar"
+type = "album"
+date = "2018-11-01"
+tracks = [
+  { n = 1, title = "Quando você recordar", mbid = "ff57403d-c4b8-4777-9974-ea2ea2b2a3b0" },
+  { n = 2, title = "Bim bom", mbid = "34345c36-60fc-49c3-bbcf-52a21e1a533f" },
+  { n = 3, title = "Lobo bobo", mbid = "06df9c60-b150-4d23-a656-c59899d60a72" },
+  { n = 4, title = "Brigas nunca mais", mbid = "aba58574-d11e-4d23-bdf0-e4576d52b7ed" },
+  { n = 5, title = "Hô‐bá‐lá‐lá", mbid = "e68e23c2-7d07-4b1e-b437-ea578673bf5f" },
+  { n = 6, title = "Saudade fez um samba", mbid = "e5453930-2d71-4bcb-a3e9-4bccff466023" },
+  { n = 7, title = "Maria ninguém", mbid = "f1620c9e-4f98-4926-9dde-3b4495a9866d" },
+  { n = 8, title = "Desafinado", mbid = "f14c10e8-d2aa-4506-8572-83a183f873a2" },
+  { n = 9, title = "Rosa morena", mbid = "f1544bcf-f642-451c-ab2f-95e090cdcba3" },
+  { n = 10, title = "Morena boca de ouro", mbid = "99aeb3fd-4910-4203-8065-9c5024aa33c2" },
+  { n = 11, title = "Amar e bom", mbid = "94191514-c0c5-449b-9701-174ea79ddfdc" },
+  { n = 12, title = "Aos pés da Cruz", mbid = "95ab267f-23c1-48d9-b018-f747d0de9094" },
+  { n = 13, title = "É luxo só", mbid = "e0be2895-99ba-4387-ba60-2944b892ef1a" },
+  { n = 14, title = "Chega de saudade", mbid = "cefaa510-755d-49e9-851a-37eac19b578f" },
+]
+
+[[release]]
+mbid = "4cf94e0a-07bd-4985-9b9d-c0d91f44d3fc"
+title = "The Master of the Bossa Nova"
+type = "album"
+date = "2019"
+tracks = [
+  { n = 1, title = "Chega De Saudade", mbid = "8d690390-d27c-4492-9b05-6e5d977b62db" },
+  { n = 2, title = "Bim Bom", mbid = "9eb0dac5-c625-46f0-b69e-d3c59692ee2b" },
+  { n = 3, title = "Hó Bá Lá Lá Lá", mbid = "5d84a1e7-7398-4bf9-ba2f-03a2c70615ff" },
+  { n = 4, title = "Desafinado", mbid = "bf799d10-d400-424b-a3d6-36837805a307" },
+  { n = 5, title = "Brigas, Nunca Máis", mbid = "753ef9cf-e150-4d33-ace2-33989d48f5f1" },
+  { n = 6, title = "Morena Boca De Ouro", mbid = "f760911b-dc59-4bb1-a418-1b9cf1edfce0" },
+  { n = 7, title = "Maria Ninguém", mbid = "1f9662ae-bf13-4bc6-8370-1d448e20b18b" },
+  { n = 8, title = "Lobo Bobo", mbid = "2b63b85b-38c2-4a3f-b90c-04b8fdfd4072" },
+  { n = 9, title = "Aos Pés Da Cruz", mbid = "1174f2d6-05c0-49f4-acd0-3b799f026342" },
+  { n = 10, title = "É Luxo Só", mbid = "b582becc-8c42-46e1-8d88-85d5bfc865cc" },
+  { n = 11, title = "Saudade Fez Um Samba", mbid = "2e116df1-9dc4-40be-9fd7-34a27c9023fa" },
+  { n = 12, title = "Rosa Morena", mbid = "69c64092-c132-4ca9-8689-0b09e345c442" },
+  { n = 13, title = "Manhá De Carnaval", mbid = "917ceb82-948b-48ae-9bc4-6d3d2350e643" },
+  { n = 14, title = "O Nosso Amor", mbid = "ae00b317-509e-4677-a238-e22b10e34e4c" },
+  { n = 15, title = "A Felicidade", mbid = "e3ec1292-0266-4c34-a434-24532125a890" },
+  { n = 16, title = "Só Em Teus Braços", mbid = "f6839df6-44ee-4f25-a887-396a2d3de7c7" },
+  { n = 17, title = "Se É Tarde Me Perdoa", mbid = "f295d1cb-0872-491c-8481-857b1feef040" },
+  { n = 18, title = "Meditação", mbid = "50b6c806-3844-4d53-9c93-66e4d148d99e" },
+  { n = 19, title = "Corcovado", mbid = "4ee1cd09-516d-4cf2-bd99-7c502ada8970" },
+  { n = 20, title = "Discussão", mbid = "9e209223-328a-499c-a8c8-476eb87903a2" },
+  { n = 21, title = "Amor Certinho", mbid = "d2b3d4c7-3307-4240-853f-67d79f3d74ce" },
+  { n = 22, title = "Um Abraço No Bonfá", mbid = "0beb633e-fb78-4fe1-9f7c-752ba6b93f84" },
+  { n = 23, title = "Doralice", mbid = "7fc251ff-39e6-4a97-adf5-edc717482162" },
+  { n = 24, title = "Samba De Uma Nota Só", mbid = "57dc329e-b85d-47c1-bc4c-4db730ab2e0a" },
+  { n = 25, title = "O Pato", mbid = "8f8bbdfa-6fb8-46c6-a17a-716f08673cef" },
+  { n = 26, title = "Outra Vez", mbid = "4b16cbcf-a3d4-4a8e-a6a8-997e5a671881" },
+  { n = 27, title = "Trevo De 4 Folhas (I'm Looking Over A Four Leaf Clover)", mbid = "aff58f6c-eb0a-4d46-875d-941147a551b2" },
+  { n = 28, title = "Bolinha De Papel", mbid = "7cd51565-605d-406d-b908-634972e8d890" },
+  { n = 29, title = "Samba De Minha Terra", mbid = "581c6631-82ee-47a4-8c12-b9432fcefc68" },
+  { n = 30, title = "Saudade Da Bahia", mbid = "a4eeac77-74f3-49fb-9999-c4508a4cfb83" },
+  { n = 31, title = "Trenzinho (Trem De Ferro)", mbid = "2acbfd82-34af-4ab1-a3c1-6f97af583f4c" },
+  { n = 32, title = "Presente De Natal", mbid = "3042da4e-fbda-46ec-bd29-e05be676de61" },
+  { n = 33, title = "O Barquinho", mbid = "a98c8d0e-83f4-454d-aeae-484b84ce87b9" },
+  { n = 34, title = "Insensatez", mbid = "a21f3f72-57e9-4fd5-bdce-338cb7b5bbec" },
+  { n = 35, title = "O Amor Em Paz", mbid = "cbe1caf8-e58a-4c14-a516-a2fab37176dc" },
+  { n = 36, title = "Coisa Mais Linda", mbid = "2f1a8680-e9bd-4fd5-88d0-0f827cbafa27" },
+  { n = 37, title = "Você E Eu", mbid = "4199a0a8-9457-4fb0-a6ee-e84d82ebed3a" },
+  { n = 38, title = "A Primeira Vez", mbid = "06346e11-b8a9-4c79-8557-82fc00435d20" },
+  { n = 39, title = "Este Seu Olhar", mbid = "73a4e833-927b-44c7-98c5-dfd9af1f0ffe" },
+]
+
+[[release]]
+mbid = "1a0c5240-db84-4cd2-ac95-cb13ed2b3da6"
+title = "1951 - 1958 - Com Garotos Da Lua: Early 78s (Remastered)"
+type = "album"
+date = "2019-09-27"
+tracks = [
+  { n = 1, title = "Quando Voce Recordar (Remastered)", mbid = "0d66d5d0-afd0-424b-85e5-efe5fb92a997" },
+  { n = 2, title = "Amar E Bom (Remastered)", mbid = "5e969718-5413-44a5-b029-4b479ff7de97" },
+  { n = 3, title = "Anejo Cruel (Remastered)", mbid = "73ff232b-a3e3-40c7-8914-2d7b6030d8bd" },
+  { n = 4, title = "Quando Ela Sai (Remastered)", mbid = "8851fb21-608c-4cc6-a147-524d3e31baca" },
+  { n = 5, title = "Sem Ela (Remastered)", mbid = "4af29204-aa27-44d9-81a1-e958711b4f0f" },
+  { n = 6, title = "Chega De Saudade (Remastered)", mbid = "0aab018e-e735-418a-bdf0-e8d755d2e568" },
+  { n = 7, title = "Bim Bom (Remastered)", mbid = "cc3602c8-62c7-4a2b-af5b-f3090480b94b" },
+  { n = 8, title = "A Felicidade (Remastered)", mbid = "cdad5ec6-8b89-40e8-bc46-fd348bad5368" },
+  { n = 9, title = "O Nosso Amor (Remastered)", mbid = "392f3349-d769-43a9-9501-afc912cd721f" },
+  { n = 10, title = "Meia Luz (Remastered)", mbid = "c40fa48e-4df0-4c34-8ec8-a7630b8fca7a" },
+]
+
+[[release]]
+mbid = "669b841e-3ab7-44b3-85e2-89f706d7ffa7"
+title = "El creador del Bossa Nova"
+type = "album"
+tracks = [
+  { disc = 1, n = 1, title = "Desafinado", mbid = "eb555500-3224-4359-993a-890e437e7dc9" },
+  { disc = 1, n = 2, title = "Lobo bobo", mbid = "430d964a-81ae-4f1b-bb28-cb56c2761e98" },
+  { disc = 1, n = 3, title = "O barquinho", mbid = "8a53cf9b-fa64-4613-a2da-0b1c5f8f956a" },
+  { disc = 1, n = 4, title = "Trem de ferro", mbid = "266a7d44-b0a1-438d-91f6-81119d3edee4" },
+  { disc = 1, n = 5, title = "Chega de saudade", mbid = "f33dfefa-4e3a-45db-bb40-66080c3b2fbb" },
+  { disc = 1, n = 6, title = "Discussao", mbid = "1864a956-9be9-412d-b4af-fd6d134aece6" },
+  { disc = 1, n = 7, title = "Samba de uma nota so", mbid = "51bc862a-5f71-40bf-bf76-a5fe1a1e3b1e" },
+  { disc = 1, n = 8, title = "O pato", mbid = "9f506b1a-cd32-4982-964f-fb1b9ca86d32" },
+  { disc = 1, n = 9, title = "Bolinha de papel", mbid = "dbff6b03-cebf-4d9b-afe9-277cb78d5a50" },
+  { disc = 1, n = 10, title = "Rosa morena", mbid = "08994c64-c822-4c47-b151-fa4008f58227" },
+  { disc = 1, n = 11, title = "María Ninguem", mbid = "df318c6e-977b-4d13-9bc1-3e8d920f6be9" },
+  { disc = 1, n = 12, title = "Otra vez", mbid = "48b796da-0639-4c8f-8df9-b54eceb98dd3" },
+  { disc = 2, n = 1, title = "Meditacao", mbid = "afd69a0e-9455-448a-9ee1-7ea30dd6b8a3" },
+  { disc = 2, n = 2, title = "Insensatez", mbid = "c591e6d2-9726-4130-b295-75689d53afef" },
+  { disc = 2, n = 3, title = "Ho-ba-la-la", mbid = "1a57cedf-62cb-4067-b9f5-74ce3d58e85b" },
+  { disc = 2, n = 4, title = "Brigas nunca mais", mbid = "05a3fccb-a659-4ba7-9c0a-52e19ab9ca5b" },
+  { disc = 2, n = 5, title = "Morena boca de ouro", mbid = "efb05949-3309-493a-a360-beeb9208ae0a" },
+  { disc = 2, n = 6, title = "Trevo de 4 folhas", mbid = "ee346859-77d6-4c60-8d58-c3f72fab24e0" },
+  { disc = 2, n = 7, title = "Corcovado", mbid = "a4078df8-6041-4331-a0d9-3deedc54f072" },
+  { disc = 2, n = 8, title = "Doralice", mbid = "78660e8d-29b3-49cb-b245-dde3bd11e7fe" },
+  { disc = 2, n = 9, title = "Samba da minha terra", mbid = "b161d165-809d-4960-be46-aaeba83f1f10" },
+  { disc = 2, n = 10, title = "Presente de natal", mbid = "96df5fb2-eb11-4ba7-be6e-a79a4300d8a1" },
+  { disc = 2, n = 11, title = "Saudade da bahia", mbid = "58b993b5-73ce-44a5-9dfe-5055d415520b" },
+  { disc = 2, n = 12, title = "Este seu olhar", mbid = "2a71a368-7f39-44d6-958e-1ba2ccc9af6e" },
+  { disc = 3, n = 1, title = "Felicidade", mbid = "09f6fa38-c3c4-4e54-9a7e-75a6d9e90cc3" },
+  { disc = 3, n = 2, title = "O amor em paz", mbid = "297f6990-9b05-46fa-a40a-cec2263b34b8" },
+  { disc = 3, n = 3, title = "Coisa mais linda", mbid = "b69bf667-2033-4246-abf6-c9913161a6d0" },
+  { disc = 3, n = 4, title = "Voce e eu", mbid = "c36b4985-40a0-486d-8d7d-07fec4ffe80f" },
+  { disc = 3, n = 5, title = "Amor certinho", mbid = "acd824c3-f77a-428e-be5b-b04777050f6a" },
+  { disc = 3, n = 6, title = "Saudade fez um samba", mbid = "eeed2391-fa1c-4183-8ba9-1df5806a2ea5" },
+  { disc = 3, n = 7, title = "Bim bom", mbid = "c339208e-4873-4588-9085-7eb441b1e17f" },
+  { disc = 3, n = 8, title = "E luxo so", mbid = "82a4509c-a2ea-4cb7-826f-5c84d1ceee8a" },
+  { disc = 3, n = 9, title = "Se e tarde me perdoa", mbid = "79553fdb-6e61-45db-98e5-ce88cf91a772" },
+  { disc = 3, n = 10, title = "A primera vez", mbid = "1769eb8d-10a1-4024-976d-fc462cbb207f" },
+  { disc = 3, n = 11, title = "So em teus bracos", mbid = "081530bc-9e39-4f68-a282-e139de18aa04" },
+  { disc = 3, n = 12, title = "Manha de carnaval", mbid = "a8896baa-127f-474d-9602-a55312c23496" },
+]
+
+[[release]]
+mbid = "42dbd0a9-3220-4ce4-bfa5-cc171e464fa8"
+title = "Rosa Morena"
+type = "album"
+spotify = "2v0e82jPJ6kjipDhCKu0Aq"
+tracks = [
+  { n = 1, title = "Rosa Morena", mbid = "550cea92-2df8-45b9-963f-0062c97bf356" },
+  { n = 2, title = "O Amor Em Paz", mbid = "93d08ea8-dc4b-442f-8613-3a467e6cde12" },
+  { n = 3, title = "Saudade Fez um Samba", mbid = "52c71bb1-82c0-4228-81ba-fa8cb8522b17" },
+  { n = 4, title = "Hó Bá Lá Lá Lá", mbid = "e05b1dac-e9f1-467a-b93c-f4c2514ce8d4" },
+  { n = 5, title = "Chega de Saudade", mbid = "b87eead6-2c90-4ddd-97b9-fc1ff9581483" },
+  { n = 6, title = "Aos Pés da Cruz", mbid = "4bbe20fe-ac98-4bf6-9c32-66a48c6f053f" },
+  { n = 7, title = "E Luxo Só", mbid = "4853c6e3-1f17-4790-b3b9-6314d9e1d5c1" },
+  { n = 8, title = "Desafinado", mbid = "eeadfa5b-cdb7-437e-b7a6-004646d98ece" },
+  { n = 9, title = "Insensatez", mbid = "1a8029d2-9d67-44a7-8931-22d1e0764655" },
+  { n = 10, title = "Coisa Mais Linda", mbid = "4c8c3f7a-620f-4be4-b7ea-1a1bb924ea1f" },
+  { n = 11, title = "Você e Eu", mbid = "b0dd1b32-4813-42a1-87f9-9acdee993816" },
+  { n = 12, title = "A Primeira Vez", mbid = "2ca63cfd-033d-4c1b-bc1b-a3b8cba6b0c1" },
+  { n = 13, title = "Este Seu Olhar", mbid = "3529d99c-7aac-4fbf-9421-02c9c05d0350" },
+  { n = 14, title = "Samba de Minha Terra", mbid = "72fff08c-7461-4a86-bec5-1c91e6a78151" },
+  { n = 15, title = "Saudade da Bahia", mbid = "9454f357-aabf-4c35-90b8-73c72927dce6" },
+  { n = 16, title = "Trenzinho (Trem de Ferro)", mbid = "2694cf7e-0c33-4a8b-80be-4a33f86105d3" },
+  { n = 17, title = "Manhã de Carnaval", mbid = "674a0e69-c1cd-484f-93f0-65f16166603f" },
+  { n = 18, title = "Corcovado", mbid = "5cc2bbe1-e20c-4198-abb3-9654a8d18f2b" },
+  { n = 19, title = "Um Abraço No Bonfá", mbid = "481cb218-ff6d-4672-b153-1c061639fe5a" },
+  { n = 20, title = "Doralice", mbid = "1586c324-0959-4f53-b6c9-b5687294b6d8" },
+  { n = 21, title = "O Pato", mbid = "471bc329-e948-42be-a625-d0920110da07" },
+  { n = 22, title = "A Felicidade", mbid = "3e62b764-cf64-4c7c-8ebc-a5415912658c" },
+  { n = 23, title = "Só Em Teus Braços", mbid = "0b00b4c1-4bda-45c4-a498-692416f6b19a" },
+  { n = 24, title = "Amor Certinho", mbid = "a301f10a-be58-48ae-afe0-87fbf6282397" },
+  { n = 25, title = "Se É Tarde Me Perdoa", mbid = "b9f90b41-580d-4325-8438-b8cf814a9802" },
+  { n = 26, title = "Outra Vez", mbid = "59b92450-0194-48bc-b114-84e711c1bb22" },
+  { n = 27, title = "Samba de uma Nota Só", mbid = "57250bf3-96a2-433f-ae54-13c259493293" },
+  { n = 28, title = "Discussäo", mbid = "d5745257-03c9-468b-8ca6-ddd3c07381ec" },
+  { n = 29, title = "Meditaçäo", mbid = "775e2cf0-ba9d-49e8-b8a1-939272f0d93e" },
+]

@@ -1,0 +1,340 @@
+format = 1
+artists = [
+  "6689a626-4de7-41d5-9ec3-5a289472a9e2",  # Xavier Rudd
+  "4ba7ed9e-aa7e-4cd9-81f5-fdfc1c2df614",  # Xavier Rudd & The United Nations
+]
+
+[[release]]
+mbid = "394ea8d4-2e88-3e2e-b7c6-74e0ba8fc143"
+title = "To Let"
+type = "album"
+date = "2002"
+tracks = [
+  { n = 1, title = "Introduction", mbid = "93bdf5b2-7f92-4348-96da-5d43184847bd" },
+  { n = 2, title = "Conceal Me", mbid = "c5dfd69e-d56a-4550-833d-e1c83a1889ca" },
+  { n = 3, title = "The 12th of September", mbid = "18db4b80-4881-4689-b0ea-41fc8c8954c0" },
+  { n = 4, title = "Where Do We Fit", mbid = "2aa97f2d-bf7c-4f46-8f09-d74bdee1b46b" },
+  { n = 5, title = "To Let", mbid = "cb127555-f18d-4c22-b752-dcaa85b94733" },
+  { n = 6, title = "Light the Shade", mbid = "25b3a435-ec02-4fc5-b04e-ec9eec10b101" },
+  { n = 7, title = "Little Chief", mbid = "54a9a19f-f7eb-4774-abae-7396d6683e49" },
+  { n = 8, title = "One Short Story", mbid = "a6370aa5-ec4b-406c-bf73-643a60fb2fc9" },
+  { n = 9, title = "Timber and Wood", mbid = "e0cd7407-8e6e-427f-90d2-79e7ab56235b" },
+  { n = 10, title = "9 Times a Day", mbid = "58a7f90e-85bc-4f37-8f3c-19dbb3c81ec9" },
+  { n = 11, title = "Things Meant to Be", mbid = "b6caef7c-f2a6-4175-ac58-85c2b979fc6b" },
+  { n = 12, title = "Central Avenue", mbid = "17900deb-7d12-4b76-b136-15053dbe20c9" },
+  { n = 13, title = "The Wind Cries Mary", mbid = "81c6a6c6-7d80-4a1f-916c-519d032f76cc" },
+]
+
+[[release]]
+mbid = "5a8419bd-a8da-3725-817a-a57cb79e1f3e"
+title = "Solace"
+type = "album"
+date = "2004-03-28"
+tracks = [
+  { n = 1, title = "Shelter", mbid = "d0593b5b-827c-410e-aecc-8fad8b60ba4c" },
+  { n = 2, title = "3 Degrees", mbid = "f38911d7-f1f5-43ff-a10f-69fa119d7957" },
+  { n = 3, title = "Let Me Be", mbid = "464cb820-116d-4f98-8b94-b999830afa11" },
+  { n = 4, title = "Solace Amongst the Sin", mbid = "129202d4-00be-445f-b042-90b04acbbdfb" },
+  { n = 5, title = "G.B.A.", mbid = "767be4f0-150d-45a8-8287-b0f7ffd81b5e" },
+  { n = 6, title = "In Transit", mbid = "13b8fb70-5d50-4b1d-8dbc-cfd05e742b04" },
+  { n = 7, title = "Chances", mbid = "c3054489-b96b-44ee-83c7-8480c46877da" },
+  { n = 8, title = "Journey Song", mbid = "72cce42c-0260-4203-8902-2d44b5c1ff23" },
+  { n = 9, title = "A 4th World", mbid = "dcd21232-cfa1-4f3a-8a15-a3372e38d314" },
+  { n = 10, title = "Yirra Curl", mbid = "c4795fd6-3496-4bd5-a351-6cdd7e8b68d4" },
+  { n = 11, title = "No Woman No Cry", mbid = "d4032b08-93c3-4ca2-abae-bcf24fbfd44d" },
+  { n = 12, title = "Partnership", mbid = "f4445393-85bd-4d0d-b87d-a9fa2569c1fc" },
+  { n = 13, title = "Silence", mbid = "a9c8b481-4c1a-447c-93e1-da19f7087e92" },
+  { n = 14, title = "Green Spandex", mbid = "f963687c-0f8b-4761-94fe-1837722f2e0b" },
+]
+
+[[release]]
+mbid = "739c16e9-ae3c-353b-839c-015e4e6484ee"
+title = "Food in the Belly"
+type = "album"
+date = "2005-10-24"
+spotify = "0Pp0Rf05GuUQfeksQnVV0G"
+tracks = [
+  { n = 1, title = "The Letter", mbid = "02bb2c67-529d-4c26-b647-020335d515fc" },
+  { n = 2, title = "Messages", mbid = "57c4766f-4174-4036-a77c-405412574224" },
+  { n = 3, title = "Pockets of Peace", mbid = "40563699-0cb2-4ae5-a6e6-ed0dd625764d" },
+  { n = 4, title = "Fortune Teller", mbid = "234af5dc-d294-4a76-b5fe-26e01b3d3250" },
+  { n = 5, title = "Energy Song", mbid = "ef8208ba-f2f7-4bc5-9e88-e5cda6ed9ea4" },
+  { n = 6, title = "The Mother", mbid = "8f03c4da-c4d0-4b97-bef1-b323428d143b" },
+  { n = 7, title = "Food in the Belly", mbid = "317622b5-6feb-47fc-b089-2a367af1e9c4" },
+  { n = 8, title = "My Missing", mbid = "75df157d-5bfe-4092-8e85-97d7ddaeedb7" },
+  { n = 9, title = "Mana", mbid = "fe651bd3-53ab-4942-b9c4-49f93ac40e8e" },
+  { n = 10, title = "Connie's Song", mbid = "673f66e5-b505-4292-a6fe-5fd9e9192a4c" },
+  { n = 11, title = "Famine", mbid = "8279976a-6d50-4e75-9650-44af047733b5" },
+  { n = 12, title = "Generation Fade", mbid = "a80edc91-b9a1-4e69-bdef-0537f4171820" },
+  { n = 13, title = "September 24, 1999", mbid = "e70ece38-71c8-49f3-a99c-fd41cc783fe1" },
+]
+
+[[release]]
+mbid = "35635438-ec66-43b7-8ea6-eafe400bb673"
+title = "Let Me Be"
+type = "single"
+date = "2006"
+tracks = [
+  { n = 1, title = "Let Me Be", mbid = "98805d88-2e10-4031-bf53-4bf0157e40b2" },
+  { n = 2, title = "To Let", mbid = "cb127555-f18d-4c22-b752-dcaa85b94733" },
+  { n = 3, title = "Let Me Be (live in Sydney)", mbid = "2ca5b4e2-2bef-4430-bb0f-bf4302cc731c" },
+]
+
+[[release]]
+mbid = "f35fc513-b356-4ba0-9b20-f53c551f153f"
+title = "Messages"
+type = "single"
+date = "2006"
+tracks = [
+  { n = 1, title = "Messages", mbid = "57c4766f-4174-4036-a77c-405412574224" },
+  { n = 2, title = "G.B.A.", mbid = "767be4f0-150d-45a8-8287-b0f7ffd81b5e" },
+  { n = 3, title = "Messages", mbid = "e12dc3ca-3d96-407b-978e-d5d897e5c966" },
+]
+
+[[release]]
+mbid = "ee63b90f-2ca3-4df0-9d39-5d2e2c229c1c"
+title = "Better People"
+type = "single"
+date = "2007-05-29"
+tracks = [
+  { n = 1, title = "Better People", mbid = "2ca0c744-66dd-41ef-bed0-070b5d0a989a" },
+]
+
+[[release]]
+mbid = "361c6aed-6ed1-3325-af69-7d221e52f336"
+title = "White Moth"
+type = "album"
+date = "2007-06-02"
+tracks = [
+  { n = 1, title = "Better People", mbid = "2ca0c744-66dd-41ef-bed0-070b5d0a989a" },
+  { n = 2, title = "Twist", mbid = "e47f6afc-40d3-4c39-ba42-ff87feb49a98" },
+  { n = 3, title = "Stargaze", mbid = "23e5dbba-b173-4033-b269-b95be070e3ce" },
+  { n = 4, title = "Choices", mbid = "4b120dcd-f718-474b-95ce-254da65d5a98" },
+  { n = 5, title = "Come Let Go", mbid = "56eaaeb6-309c-464a-acf2-c73d8dc7bb6e" },
+  { n = 6, title = "White Moth", mbid = "167247cf-73e3-40b9-a7bd-1c56b7b220af" },
+  { n = 7, title = "Footprint", mbid = "2270f379-dc85-442b-816c-c30fcfafee6c" },
+  { n = 8, title = "Land Rights", mbid = "77afba04-b1a4-40c2-8e5e-c300a4e3ec25" },
+  { n = 9, title = "Anni Kookoo", mbid = "4e9a7a30-fbfe-44d7-ba92-c78dad0645b5" },
+  { n = 10, title = "Message Stick", mbid = "13189abc-4e44-4a1d-ad1b-ecd80ba14602" },
+  { n = 11, title = "Set It Up", mbid = "78216a5a-bdcc-45a1-942e-8f04c4ae7aa0" },
+  { n = 12, title = "Whispers", mbid = "539015fc-fc1a-438d-a454-d44744ce1ea5" },
+  { n = 13, title = "Whirlpool", mbid = "17da6540-13bb-4b7e-a995-c6ca5d40dde8" },
+  { n = 14, title = "Come Back", mbid = "a62562dd-03cc-4751-a5e8-771d6a212cc7" },
+]
+
+[[release]]
+mbid = "49f96859-7dde-4b74-901f-e6e4798b46eb"
+title = "This World as We Know It"
+type = "single"
+date = "2008-06-23"
+tracks = [
+  { n = 1, title = "This World as We Know It", mbid = "9e8f8257-fd94-4150-80c3-32b0767d0604" },
+]
+
+[[release]]
+mbid = "b89fc88d-515e-3422-8666-e650cced88da"
+title = "Dark Shades of Blue"
+type = "album"
+date = "2008-08-19"
+tracks = [
+  { n = 1, title = "Black Water", mbid = "27ede8b5-f979-4f5e-85b9-74ebf51e9216" },
+  { n = 2, title = "Dark Shades of Blue", mbid = "56aa3807-403c-44d2-82d3-d221b9920390" },
+  { n = 3, title = "Secrets", mbid = "abbcdab9-198d-48c3-b1c2-f441a9836a2e" },
+  { n = 4, title = "Guku", mbid = "04e1659b-93b8-4603-a444-b4e399d97b9b" },
+  { n = 5, title = "Edge of the Moon", mbid = "3a25561c-8ae4-424d-a19b-284b997b762a" },
+  { n = 6, title = "This World as We Know It", mbid = "9e8f8257-fd94-4150-80c3-32b0767d0604" },
+  { n = 7, title = "Shiver", mbid = "89a3d96a-6488-4886-80c2-a60e5eaa11f4" },
+  { n = 8, title = "Uncle", mbid = "6c4cc208-78d8-40f8-93b6-5a59bbfe4c13" },
+  { n = 9, title = "Up in Flames", mbid = "e0ab1816-8780-4acc-94b6-3f1cc76ca6be" },
+  { n = 10, title = "Hope That You'll Stay", mbid = "0d5b9fd0-04f2-4274-a6a2-34e0ad203b67" },
+  { n = 11, title = "Home", mbid = "e3a63fc0-ace8-4cbb-8d65-bdd186be4abd" },
+]
+
+[[release]]
+mbid = "1c3b11a1-b8b3-4bf1-9769-188f65e5c87a"
+title = "Koonyum Sun"
+type = "album"
+date = "2009"
+tracks = [
+  { n = 1, title = "Sky to Ground", mbid = "fe471a94-275a-4d18-bf44-c480cc72f403" },
+  { n = 2, title = "Set Me Free", mbid = "587dc437-6e06-4937-afba-909bcc492282" },
+  { n = 3, title = "Fresh Green Freedom", mbid = "c87b8e0a-94d6-406b-9044-12987fe32853" },
+  { n = 4, title = "The Reasons We Were Blessed", mbid = "fdea6e5a-10da-4688-b6a6-72a1b76c68a4" },
+  { n = 5, title = "Love Comes and Goes", mbid = "9fd6d47f-ba08-4235-b35f-01a89aeb1f59" },
+  { n = 6, title = "Soften the Blow", mbid = "06ba8e49-84e9-4c4e-9098-01f7bbf948f6" },
+  { n = 7, title = "Koonyum Sun", mbid = "6dff9adb-1fa4-403e-a47d-ef13c766554e" },
+  { n = 8, title = "Time to Smile", mbid = "cc5ef612-4db5-4153-9c33-7b198d0f9d2e" },
+  { n = 9, title = "Woman Dreaming", mbid = "a73fea66-5145-4f94-8f94-1693be62575c" },
+  { n = 10, title = "Breeze", mbid = "5dfd1d04-1dec-43b8-94ae-c0e6bf8276e7" },
+  { n = 11, title = "Yandi", mbid = "777c85fe-a684-4f53-8f05-0a5ea4d83b4d" },
+  { n = 12, title = "Bleed", mbid = "65b9f9c4-59b7-42ff-b460-fb521afd0bf6" },
+  { n = 13, title = "Badimo", mbid = "6fe6ac78-b3d5-4d3c-bcd8-0f098267c920" },
+]
+
+[[release]]
+mbid = "de5aec07-812c-48b7-90ff-a3407c34924b"
+title = "Spirit Bird"
+type = "album"
+date = "2012-01-01"
+spotify = "2GFXYpDQ1TOZ9zJUk30tXO"
+tracks = [
+  { n = 1, title = "Lioness Eye", mbid = "da5d9780-40df-4a6e-89c9-8fd0439736f9" },
+  { n = 2, title = "Comfortable in My Skin", mbid = "c1873573-e1a0-491f-afb1-0f9c93429eea" },
+  { n = 3, title = "Spirit Bird", mbid = "b8104020-ab98-4d06-930f-7ae432721ae2" },
+  { n = 4, title = "Prosper", mbid = "b1792bef-8238-4ae2-9ed6-e1243e911d3d" },
+  { n = 5, title = "Bow Down", mbid = "63ee8a6f-8463-42c2-8e55-582f280a8da5" },
+  { n = 6, title = "Follow the Sun", mbid = "891311d2-5880-41d8-a83c-fef60722cc7c" },
+  { n = 7, title = "Butterfly", mbid = "e91ca39f-6d74-4a89-a1d9-e9b08843dc21" },
+  { n = 8, title = "Culture Bleeding", mbid = "34923ef6-c87f-4494-9081-1e741df764ce" },
+  { n = 9, title = "Paper Thin", mbid = "7a26751f-efbf-46a1-ab0f-21bfa4b6c64c" },
+  { n = 10, title = "Full Circle", mbid = "69cf75f6-8c41-4ad5-b841-18ca05804faa" },
+  { n = 11, title = "Mystery Angel", mbid = "98fd099b-68f7-4174-8241-401620f670a6" },
+  { n = 12, title = "3 Roads", mbid = "983277dc-0fa9-4ad0-8b0a-bfe4a728fddf" },
+  { n = 13, title = "Creating a Dream", mbid = "7770d6d2-485a-44be-b370-de1facaed4c7" },
+]
+
+[[release]]
+mbid = "ec525853-0eb1-4b51-accc-efc9311abb6a"
+title = "Follow the Sun"
+type = "single"
+date = "2012-04-24"
+tracks = [
+  { n = 1, title = "Follow the Sun", mbid = "891311d2-5880-41d8-a83c-fef60722cc7c" },
+]
+
+[[release]]
+mbid = "d0295996-6c2e-41af-a309-5d043c38cba1"
+title = "Nanna"
+type = "album"
+date = "2015-03-17"
+spotify = "1x76rRqrLmQSwh36LPtFPH"
+tracks = [
+  { n = 1, title = "Flag", mbid = "470e9f07-9010-4e51-b17c-f9ca1ca8cb39" },
+  { n = 2, title = "While I'm Gone", mbid = "df780590-27a6-487f-b00c-758ab74d5764" },
+  { n = 3, title = "Hanalei", mbid = "c217e528-e26b-4cfb-b5b7-cacc43370060" },
+  { n = 4, title = "Come People", mbid = "e792dd69-60fc-4969-a27e-496fee0a50cd" },
+  { n = 5, title = "Sacred", mbid = "df2b1ae3-5811-4a65-a1fd-061d1cb7a144" },
+  { n = 6, title = "Nanna", mbid = "790c69d7-bc22-407c-8050-af350efac191" },
+  { n = 7, title = "Rusty Hammer", mbid = "b8e3e35e-44ec-44fe-9609-20527d5da128" },
+  { n = 8, title = "Rainbow Serpent", mbid = "4d6b528c-c554-47be-a834-91906e77901f" },
+  { n = 9, title = "Creancient", mbid = "21a5a130-7a27-47df-90a6-4d222b9924e1" },
+  { n = 10, title = "Warrior", mbid = "6b5e4d1c-c696-4d7c-8515-3ae691fe6421" },
+  { n = 11, title = "Struggle", mbid = "58c7de73-28cd-4066-bf83-e3b32cb30ebc" },
+  { n = 12, title = "Radiate", mbid = "b265039d-023c-4a85-a21c-4bda2272a7a5" },
+  { n = 13, title = "Bundagen", mbid = "d9f863b3-c498-40d6-a99a-efeba3b066e8" },
+]
+
+[[release]]
+mbid = "c48a9077-313f-4a79-8944-c7be9f74f6dd"
+title = "Walk Away"
+type = "single"
+date = "2018-02-23"
+tracks = [
+  { n = 1, title = "Walk Away", mbid = "111c1f33-7c8e-4d19-b01b-5b9ffc2476f4" },
+]
+
+[[release]]
+mbid = "ef78e03b-9104-4b30-aa08-02bd4a5cd576"
+title = "Times Like These"
+type = "single"
+date = "2018-05-04"
+spotify = "2DyK1dlxmr56eywWOKKdHo"
+tracks = [
+  { n = 1, title = "Times Like These", mbid = "9a9ba5d2-96e3-4455-bd6c-1d0bc3b35ca5" },
+]
+
+[[release]]
+mbid = "ef4d8a09-4d1a-45c8-821c-d5326d270b3d"
+title = "Storm Boy"
+type = "album"
+date = "2018-05-25"
+tracks = [
+  { n = 1, title = "Walk Away", mbid = "111c1f33-7c8e-4d19-b01b-5b9ffc2476f4" },
+  { n = 2, title = "Keep It Simple", mbid = "a54ffc89-8abf-40c6-8356-587a565a1899" },
+  { n = 3, title = "Storm Boy", mbid = "fbe8c9d9-0ffb-4fa7-8b79-08f2acfc8e13" },
+  { n = 4, title = "Honeymoon Bay", mbid = "3229a58c-97ab-4558-b486-1ae5e20776ad" },
+  { n = 5, title = "Fly Me High", mbid = "ff6a520a-b1f6-4a8d-8155-69a8e70dba26" },
+  { n = 6, title = "Gather the Hands", mbid = "328061f7-b7ee-4c61-a423-9abe7f14423e" },
+  { n = 7, title = "Best That I Can", mbid = "60710481-8fb2-4c23-a8c5-b1ff692513d7" },
+  { n = 8, title = "Feet on the Ground", mbid = "9f4ad4a8-bf53-4c1e-b24b-47cdb0f31fc4" },
+  { n = 9, title = "Growth Lines", mbid = "c15afd48-54fd-4f8b-9761-363e9e9c39cc" },
+  { n = 10, title = "True to Yourself", mbid = "0194b3c9-1d96-42f5-bf39-2085f2b1ce02" },
+  { n = 11, title = "Before I Go", mbid = "986ce1a9-517c-479a-a896-2c73a7e3d844" },
+  { n = 12, title = "True Love", mbid = "7db4d8eb-e834-488c-aab1-282781083743" },
+  { n = 13, title = "Times Like These", mbid = "f412528d-a082-4b0f-a1cb-1054884dbc9e" },
+]
+
+[[release]]
+mbid = "16351a57-bf72-4019-9ebd-dd379e3777ec"
+title = "Be the Love"
+type = "single"
+date = "2018-05-29"
+tracks = [
+  { n = 1, title = "Be the Love", mbid = "7c546d84-20a6-4b9e-988b-c59b636168dd" },
+]
+
+[[release]]
+mbid = "da714539-03e7-4d75-9518-0a3643ae3a74"
+title = "Wherever You May Be"
+type = "single"
+date = "2018-07-19"
+tracks = [
+  { n = 1, title = "Wherever You May Be", mbid = "46279fb8-17f3-4183-86f5-62a1eec09382" },
+]
+
+[[release]]
+mbid = "ad07ae74-27dd-4f6d-938b-74111a23f139"
+title = "Jan Juc Moon"
+type = "album"
+date = "2022-03-25"
+spotify = "0zXonPXtpDEb32sy6PkTsw"
+tracks = [
+  { n = 1, title = "I Am Eagle", mbid = "c43ae52b-9a5b-4dd1-bb6e-7ee3bcaae27d" },
+  { n = 2, title = "Jan Juc Moon", mbid = "11850a84-9baf-429f-945e-5ad813ee9710" },
+  { n = 3, title = "Stoney Creek", mbid = "bb554405-fda1-4d68-b271-6de9eab6949c" },
+  { n = 4, title = "Great Divine", mbid = "ed024f59-ae14-4c47-8ff1-f4f6be2e50fd" },
+  { n = 5, title = "Ball and Chain", mbid = "77cd2c89-9c8f-44d8-8646-b36404470d92" },
+  { n = 6, title = "We Deserve to Dream", mbid = "6e18c737-5ac2-4b3f-b5aa-a218ea6acf7c" },
+  { n = 7, title = "The Window", mbid = "2776947d-f5c6-4422-baab-4640c57e588c" },
+  { n = 8, title = "Sliding Down a Rainbow", mbid = "944fa30a-8dc3-431f-a8fa-a58bf876a90f" },
+  { n = 9, title = "Dawn to Dusk", mbid = "6fba16dd-6447-4c39-84c0-af8959bdb0fe" },
+  { n = 10, title = "Magic", mbid = "bbf89128-0392-4e4c-9c77-16d863d093be" },
+  { n = 11, title = "Angel at War", mbid = "599c879e-24f8-4e3b-a1da-3d8a913f08e9" },
+  { n = 12, title = "The Calling", mbid = "6737dabc-86df-4028-bd77-664cc69bf3f1" },
+  { n = 13, title = "Joanna", mbid = "222ff5e9-c353-479d-840a-3e03a0eb234b" },
+]
+
+[[release]]
+mbid = "9e1f5cfb-4304-4854-97b4-cc2c4f2a5fd0"
+title = "Where To Now"
+type = "ep"
+date = "2025-09-10"
+spotify = "4Pca63ewgiUQwu98ujMNLV"
+tracks = [
+  { n = 1, title = "Shake It", mbid = "3237332c-1154-4b45-bd0a-86edfdacbad1" },
+  { n = 2, title = "Morning Birds", mbid = "44ba0bb0-b6d2-4d0d-8d24-ca0be2b1a905" },
+  { n = 3, title = "Stuck", mbid = "cd6369fc-606f-4f3a-aec6-373e1d58395e" },
+  { n = 4, title = "Push", mbid = "634982c9-f630-49ee-98a0-9f6e8010bd1d" },
+  { n = 5, title = "Kind to You", mbid = "e2f733f1-3d97-4553-ae52-ed72d609d48a" },
+  { n = 6, title = "Where to Now", mbid = "775a1a84-0184-4c03-b3ca-9c333339aa85" },
+]
+
+[[release]]
+mbid = "045f8b89-139d-4d42-a2f0-2d5b8a9563d2"
+title = "Part of Life"
+type = "single"
+date = "2026-06-26"
+spotify = "3Mid7nH52W2lxhOJ3RtRSE"
+tracks = [
+  { n = 1, title = "Part of Life", mbid = "41c64cd7-3386-4630-9bdd-c2687b60bb20" },
+]
+
+[[release]]
+mbid = "82a7f14a-8303-4f1f-9ddc-4522ecfdcfd0"
+title = "Spirit Bird"
+type = "single"
+date = "2026-08-14"
+spotify = "5MBwoEnKyfli2K1l76HVpZ"
+tracks = [
+  { n = 1, title = "Spirit Bird", mbid = "a00d14ce-5d52-454a-84a2-b6e106467e75" },
+]

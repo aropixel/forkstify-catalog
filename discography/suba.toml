@@ -1,0 +1,64 @@
+format = 1
+
+[[release]]
+mbid = "9fc9bf6f-4bb9-3b73-98b5-66f89bff6c82"
+title = "São Paulo Confessions"
+type = "album"
+date = "1999-09-27"
+tracks = [
+  { n = 1, title = "Tantos desejos", mbid = "a3aab327-3ebc-4fdc-97db-09656cb8ce9e" },
+  { n = 2, title = "Você gosta", mbid = "d9f2f990-f418-468e-8553-ae1dff496bde" },
+  { n = 3, title = "Na neblina", mbid = "dbd02c99-0f60-495b-867f-2fff5061eb42" },
+  { n = 4, title = "Segredo", mbid = "fbad583a-1871-4671-8b26-d8bd01cc2409" },
+  { n = 5, title = "Antropófagos", mbid = "a78d0c76-b201-4062-960a-da4967047772" },
+  { n = 6, title = "Felicidade", mbid = "6765224b-5514-48fb-a5b1-46d4585470f3" },
+  { n = 7, title = "Um dia comum (em SP)", mbid = "24433628-e727-43ad-8bd2-1f0dac6f8351" },
+  { n = 8, title = "Sereia", mbid = "f0f092cd-8688-4b76-9a28-312b9b9ee351" },
+  { n = 9, title = "Samba do gringo paulista", mbid = "275c846e-51a9-429e-ba50-0286c036b219" },
+  { n = 10, title = "Abraço", mbid = "4af24f74-f9d5-4eaf-b0e4-eff80567549e" },
+  { n = 11, title = "Pecados da madrugada", mbid = "0f8f0a38-d3a8-4dcc-82c9-e96b83f385cf" },
+  { n = 12, title = "A noite sem fim", mbid = "008f677c-3dcc-46b0-8791-a9bc93c520d0" },
+]
+
+[[release]]
+mbid = "7f703de8-f54c-3330-ba14-d1be306e03d6"
+title = "Tributo"
+type = "album"
+date = "2002"
+tracks = [
+  { n = 1, title = "Sereia, Amor D'agua", mbid = "fb90ccd7-816d-41d7-8e1a-e8e5dddad103" },
+  { n = 2, title = "Futuro Primitivo 1", mbid = "869d5e55-fce1-4713-91d3-49eeb75cceb7" },
+  { n = 3, title = "Felicidade", mbid = "5af39f83-3d95-4d13-91ac-fbd9a4511723" },
+  { n = 4, title = "Segredo", mbid = "0fd47d92-292a-45b2-8543-af199a13cc49" },
+  { n = 5, title = "Tantos Desejos", mbid = "c6744f18-96e2-45ab-b11e-6a4537baa245" },
+  { n = 6, title = "Nightly Sins", mbid = "4a6e5624-b217-4efc-b9ef-3939a4d997bf" },
+  { n = 7, title = "Samba do Gringo Paulista", mbid = "ed75a1dc-e404-4611-a118-3ea523594b5f" },
+  { n = 8, title = "Futuro Primitivo 2", mbid = "8bf5efff-0b40-4b03-9853-c433b9e46d32" },
+  { n = 9, title = "Lagoa Pinheiros", mbid = "90aff20c-2624-4bfc-a889-1c5c039545a9" },
+  { n = 10, title = "Você Gosta", mbid = "7b896317-dab7-44d1-b43e-e39d8b7d7fc6" },
+  { n = 11, title = "Are You Sleeping?", mbid = "d5974983-ae2d-41fa-b43c-bbd03660c6cd" },
+  { n = 12, title = "Felicidade", mbid = "98cb4bd1-f39c-4e7b-9a92-d779be4032b7" },
+  { n = 13, title = "Na Neblina Dos Sonhos", mbid = "b27e338f-d71a-4f68-aad4-172c5a6082f2" },
+  { n = 14, title = "Samba do Gringo Paulista", mbid = "469d75af-dd2c-4f88-9eb3-8afee0fbf580" },
+  { n = 15, title = "Futuro Primitivo 3", mbid = "aba3532e-6288-4a53-86c0-a242497aa278" },
+  { n = 16, title = "Felicidade", mbid = "2bfce4c0-1b35-4704-a3b8-a7f731ad81e6" },
+]
+
+[[release]]
+mbid = "b9c413ec-45b2-4715-a946-2d820555937c"
+title = "Wayang"
+type = "album"
+date = "2018-02-07"
+tracks = [
+  { disc = 1, n = 1, title = "Wayang 1", mbid = "037fe4b9-79e6-49c3-89ca-22d49247f790" },
+  { disc = 1, n = 2, title = "Wayang 2", mbid = "17f14b87-3fcc-41f5-8512-458552bf0a47" },
+  { disc = 1, n = 3, title = "Wayang 3", mbid = "a2ca920a-0851-4499-b696-281743809127" },
+  { disc = 1, n = 4, title = "Wayang 4", mbid = "4494b230-eedd-4649-a52f-ad738c074cc7" },
+  { disc = 1, n = 5, title = "Wayang 5", mbid = "fe0b5567-5b03-4363-bbb1-28e03f04ddd5" },
+  { disc = 1, n = 6, title = "Wayang 6", mbid = "9d4f2e44-3ec4-488c-bbde-66dca0707345" },
+  { disc = 2, n = 1, title = "Wayang 7", mbid = "af49ba3f-0a4a-46e3-a19d-fb21d7a681ca" },
+  { disc = 2, n = 2, title = "Wayang 8", mbid = "afe55260-92bb-4b2f-b9c0-557641e2e2db" },
+  { disc = 2, n = 3, title = "Wayang 9", mbid = "691e0794-a31c-46e8-baf0-5bf9c7291686" },
+  { disc = 2, n = 4, title = "Wayang 10", mbid = "f7500398-e2e7-45a4-9540-36b616896ce8" },
+  { disc = 2, n = 5, title = "Wayang 11", mbid = "52a2e3cd-4227-43a2-82b1-97dfa1c1ec04" },
+]

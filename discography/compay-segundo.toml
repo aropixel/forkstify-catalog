@@ -1,0 +1,706 @@
+format = 1
+artists = [
+  "8b8ab7a4-add8-4353-a586-e1086e521af8",  # Compay Segundo
+  "305f8706-091a-4cb3-974d-b491c87da3ed",  # Compay Segundo y su Grupo
+]
+
+[[release]]
+mbid = "08d82420-6c53-42a4-921c-cdf91fa7ad23"
+title = "Compay Segundo y su Grupo"
+type = "album"
+date = "1975"
+tracks = [
+  { n = 1, title = "La ternera", mbid = "8ed800b5-05f4-45ec-ba01-1665596a052e" },
+  { n = 2, title = "La trova", mbid = "bf4a9578-8fb7-4d2b-b388-bc72106df140" },
+  { n = 3, title = "Te apartas de mi", mbid = "0cd594e5-53d3-440b-af0f-632d44fa9a50" },
+  { n = 4, title = "Me diras que sabroso", mbid = "28317720-713f-43b5-928d-63e21b0d861e" },
+  { n = 5, title = "La calabaza", mbid = "33e154f8-3235-4a29-a056-5982a03f411b" },
+  { n = 6, title = "Pena", mbid = "d3651dd2-6b7a-4de9-a025-d2e11a3df76a" },
+  { n = 7, title = "Pobre corazón", mbid = "7599cb6a-39b6-4dd8-9817-876c7867b31a" },
+  { n = 8, title = "Saludo Compay", mbid = "cb018f70-aeeb-43b3-a224-3147f52e5f9c" },
+  { n = 9, title = "Mi calderito", mbid = "95ad6520-2b60-4164-9fa0-7c4cf158f296" },
+  { n = 10, title = "Francisco Guayabal", mbid = "4d331db5-5951-4e28-8f11-3e80f35a33a2" },
+]
+
+[[release]]
+mbid = "c54a89f3-30ed-4235-8bdc-fe4720043891"
+title = "Son oriental"
+type = "album"
+date = "1975"
+spotify = "1d8f9OHvvSLytSWPyOYUXS"
+tracks = [
+  { n = 1, title = "Voy pa' Mayari", mbid = "941f6829-8cc9-4e9d-8069-3da25980a9ad" },
+  { n = 2, title = "Anita", mbid = "e6ca433a-4446-46ca-a53b-e6dbdeb87719" },
+  { n = 3, title = "La mujer del peso", mbid = "ae793a5d-611d-4752-a14e-e234951f68a3" },
+  { n = 4, title = "Oui, parle français", mbid = "a41c551b-6044-4945-ac45-a7b50e0e93c5" },
+  { n = 5, title = "Guenaney", mbid = "9b8c85e8-c0c4-4c7f-9f60-34953a19e187" },
+  { n = 6, title = "Un jardinero de amor", mbid = "d9bcff2b-8b35-48c4-96a6-4b79d6ca597f" },
+  { n = 7, title = "Ahora me da pena", mbid = "dd806dd6-e07a-4428-a66e-d2dce9501285" },
+  { n = 8, title = "La juma de ayer", mbid = "5eef642b-b60b-4fcf-87de-d12e95bad1a1" },
+  { n = 9, title = "Sera cuando tu digas", mbid = "273474f0-d58b-485c-a43f-113e8c1c916e" },
+  { n = 10, title = "Sigue el paso no. 1", mbid = "5307e984-bddb-4555-8ace-2cde9a357ec4" },
+]
+
+[[release]]
+mbid = "4a695b37-6bed-3410-a649-7ceab9611afc"
+title = "Yo vengo aquí"
+type = "album"
+date = "1996"
+tracks = [
+  { n = 1, title = "Yo vengo aquí", mbid = "c809443d-c65a-45b8-920f-1c0ab74f3592" },
+  { n = 2, title = "Sabroso", mbid = "3bd23bec-540d-49f2-a258-76a10d5ea5fa" },
+  { n = 3, title = "Chicharrones", mbid = "187acfd7-5c07-4f56-9d45-d5818494e1f0" },
+  { n = 4, title = "Macusa", mbid = "b10a6963-e923-4ffc-93e4-7cb10a2e8c94" },
+  { n = 5, title = "Ahora me da pena", mbid = "634245b2-fdcd-4160-bd0b-1477f69d4034" },
+  { n = 6, title = "Mi calderito", mbid = "914fda37-ead6-4a46-a877-743f0b68e1b9" },
+  { n = 7, title = "Silencio", mbid = "6a8fcbc0-2254-49d0-9361-8800027ea961" },
+  { n = 8, title = "Hey caramba", mbid = "cbb2458e-4fa5-4fbf-8381-4968eeca29e9" },
+  { n = 9, title = "Quién te bautizó (Vicenta)", mbid = "41dd6a57-e73f-4c4f-9a34-50298386df0f" },
+  { n = 10, title = "Se secó el arroyito", mbid = "46716b29-8bd8-4d1d-8722-949eac24347a" },
+  { n = 11, title = "Orgullecida", mbid = "e47a2a6a-1d49-4524-8e75-3bfae80ad641" },
+  { n = 12, title = "Clarabella", mbid = "fb674c77-3751-4bb9-95d3-f85f0994ef20" },
+  { n = 13, title = "Sarandonga", mbid = "5e020bb3-1bd1-4de7-b620-75d2b47f8d8f" },
+  { n = 14, title = "Virgen del Pino", mbid = "98a34ddd-0758-484f-ae62-7ba2862a0311" },
+  { n = 15, title = "Chan Chan", mbid = "ea93a3f1-41e1-474f-868f-1128d771fa34" },
+]
+
+[[release]]
+mbid = "eba597a7-5e56-44ba-9336-4badd26ed9c3"
+title = "El camisón de Pepa"
+type = "single"
+date = "1998"
+tracks = [
+  { n = 1, title = "El camisón de Pepa", mbid = "fc9eb7b2-2f97-46be-aad6-2a86f77b3e70" },
+  { n = 2, title = "Sanluisera", mbid = "c127117e-7807-4c2a-87c2-1b7a98417930" },
+]
+
+[[release]]
+mbid = "6e49f0b0-b20e-4f57-9051-1dfa019395d7"
+title = "Balcon de Santiago"
+type = "album"
+date = "1998-01-01"
+tracks = [
+  { n = 1, title = "Balcón de Santiago", mbid = "2cf1eabc-c3a8-4e17-91c9-0dd427c2fcb8" },
+  { n = 2, title = "Sigue el Paso No. 1", mbid = "3417a9a8-7423-4d4e-9c99-3d6bb8e7f0af" },
+  { n = 3, title = "Sigue el Paso No. 2", mbid = "249af85c-2dae-4eb0-932a-15bc1a45de1b" },
+  { n = 4, title = "Voy Pa' Mayari", mbid = "52753e8b-5bce-4e6e-9c97-8369d4353a02" },
+  { n = 5, title = "Filiberto", mbid = "cd5efb52-e60d-4d80-82a7-c532fe8b9b9a" },
+  { n = 6, title = "Anita", mbid = "8795e0ff-968f-4fb6-abfd-15c3339fc3f1" },
+  { n = 7, title = "Guananey", mbid = "afddbae1-eaf1-49ca-a334-5b06dad881fa" },
+  { n = 8, title = "La Mujer del Peso", mbid = "db96096a-c862-46af-95ce-d4a957c9f4e1" },
+  { n = 9, title = "Juramento", mbid = "8aeabb64-a1c4-47ee-924f-61e9c0e5c381" },
+  { n = 10, title = "La Lengua", mbid = "263bf253-3a93-4bc3-8ff5-608a5b6c2ce8" },
+  { n = 11, title = "Un Jardinero de Amor", mbid = "192a65da-53fd-4b19-aad3-8b62e8f0ce89" },
+  { n = 12, title = "Ahora Me da Pena", mbid = "b51a4957-2228-4186-a222-013597558bcb" },
+  { n = 13, title = "La Juma de Ayer", mbid = "a170a493-6c48-418a-8058-727c023e1620" },
+  { n = 14, title = "Oui Parle Francais", mbid = "3e5c8382-a746-438e-a894-13a60a7989fc" },
+  { n = 15, title = "Será Cuando Tu Digas", mbid = "3381c2b9-7c0a-480a-8720-6d28ac54e7c3" },
+]
+
+[[release]]
+mbid = "6110d2ee-b6a3-3f11-9c93-f4a80b8e819a"
+title = "Lo mejor de la vida"
+type = "album"
+date = "1998-09-15"
+tracks = [
+  { n = 1, title = "El camisón de Pepa", mbid = "fc9eb7b2-2f97-46be-aad6-2a86f77b3e70" },
+  { n = 2, title = "Tu querias jugar", mbid = "81f5506e-aa96-4443-8f4a-660ac7a8ddbc" },
+  { n = 3, title = "Desdichado", mbid = "94b968cc-de8b-4907-b14b-47dc5d7984fa" },
+  { n = 4, title = "La ternera", mbid = "774a872a-a417-4078-bbda-a7a01ab39af0" },
+  { n = 5, title = "Para Vigo me voy", mbid = "cd8fa403-a352-4bda-acef-6bf64017180a" },
+  { n = 6, title = "Fidelidad", mbid = "6508b1ce-76a5-4f7c-8f03-5f203b3564fc" },
+  { n = 7, title = "Cuba y España", mbid = "fa8368e2-c090-4771-b972-ac6e96b588cb" },
+  { n = 8, title = "Es mejor vivir así", mbid = "bbe56bda-f266-49d0-8455-6b2e78ce62f3" },
+  { n = 9, title = "Frutas del Caney", mbid = "225dbe99-2647-4c3e-b683-15b148f3c54f" },
+  { n = 10, title = "La juma de ayer", mbid = "56d88121-6d88-479d-8d6c-d4056a30a674" },
+  { n = 11, title = "Linda Graciela", mbid = "02e485eb-1692-43f5-a87a-96cba4c5371b" },
+  { n = 12, title = "La Pluma", mbid = "a4e8d394-1811-40e4-a9bd-22f9ff41441a" },
+  { n = 13, title = "Juliancito (tu novia te botó)", mbid = "213f5d06-d3bf-440e-92b0-ab26ce035b76" },
+  { n = 14, title = "Son de negros en Cuba", mbid = "455e304c-b1ed-4953-8df3-f7b23522b262" },
+]
+
+[[release]]
+mbid = "eeb183b3-62aa-49c0-9f34-6ddd83905b1a"
+title = "Cuarteto Patria"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "Chan Chan", mbid = "3b45d640-10e7-4fa2-b209-58ffe0114781" },
+  { n = 2, title = "María Cristina", mbid = "a57f763d-d5bd-43bd-a4ff-3096b952cb1b" },
+  { n = 3, title = "El cuarto de Tula", mbid = "09eab0a8-23c2-4f2f-9e7a-2572735e2275" },
+  { n = 4, title = "Cuidadito compay gallo", mbid = "3e202faa-05d4-477b-a859-cf97a0558f25" },
+  { n = 5, title = "Yo soy de monte compay", mbid = "cd60585d-3cab-45af-8510-1d2317a9734c" },
+  { n = 6, title = "Ahora me da pena", mbid = "2cea3254-3090-4294-8a70-f4a7a6ce8c90" },
+  { n = 7, title = "Me tenían amarrao con P", mbid = "e356f10f-fa59-4403-829f-3fa542ea5d80" },
+  { n = 8, title = "Adiós compay gato", mbid = "4d5cd5f4-7b3c-49ce-9f69-55cdc1d13c76" },
+  { n = 9, title = "No quiero celos contigo", mbid = "09663c35-8bbf-41e7-b7ec-937def372523" },
+  { n = 10, title = "La venganza del perico", mbid = "dd32cab2-4155-4b08-bed8-d9a1ec0c000b" },
+  { n = 11, title = "Que lío compay Andrés", mbid = "4cfd11c9-5d88-4b9f-8556-96a00448ee9b" },
+  { n = 12, title = "Descripción de un sueño", mbid = "475a6fc1-7e43-4de4-9599-e3d258f78aef" },
+  { n = 13, title = "Al vaivén de mi carreta", mbid = "b91cb9b9-9aca-4fba-b437-98a77de9537a" },
+  { n = 14, title = "A la Casa de la Trova", mbid = "290d2388-2904-4330-b058-def8a727ce70" },
+  { n = 15, title = "La pulidora", mbid = "65846324-2c9b-44fa-9c31-b2c68051b90c" },
+  { n = 16, title = "Pena", mbid = "6ab1947d-f753-4de0-9e9c-02dcb69befb6" },
+]
+
+[[release]]
+mbid = "d635656b-e26c-3448-b4c9-a7a17f33f21c"
+title = "Calle salud"
+type = "album"
+date = "1999-11-02"
+tracks = [
+  { n = 1, title = "Saludo a Changó", mbid = "5a8ee943-7b70-4f91-9d29-8eb55ae141df" },
+  { n = 2, title = "Amor gigante", mbid = "ff8c31ca-9cf7-428d-99eb-01125820c97d" },
+  { n = 3, title = "Una rosa de Francia", mbid = "be00ed4e-e106-4125-8f7d-c1d2c09848dc" },
+  { n = 4, title = "María en la playa", mbid = "3f3ebab3-ccb0-425e-bd91-c93d9c7ced89" },
+  { n = 5, title = "Versos para ti", mbid = "805e5d0e-fb37-4eb7-a6d8-7e5fca1fe991" },
+  { n = 6, title = "La engañadora", mbid = "37970e7b-9fe4-4899-a435-49bf0374610b" },
+  { n = 7, title = "Viejos sones de Santiago", mbid = "8e6d82a4-4b4a-408d-b5e0-545482f15541" },
+  { n = 8, title = "El día que me quieras", mbid = "30b18534-b98e-4932-835d-212a95c39cfd" },
+  { n = 9, title = "Se perdió la flauta", mbid = "49d5c93f-6553-4b19-bafe-4aec6b39e912" },
+  { n = 10, title = "Morir de amor", mbid = "201cadc5-8449-4ca1-9ed9-8a4b8c3dd421" },
+  { n = 11, title = "Lágrimas negras", mbid = "19d48382-5633-4286-b216-f1eed1246e51" },
+  { n = 12, title = "Balcón de Santiago", mbid = "b639bbdb-f775-4e6a-98e1-ea525893645b" },
+  { n = 13, title = "Chan Chan", mbid = "8d051593-748d-41cb-86de-326a16e1a0b0" },
+]
+
+[[release]]
+mbid = "b43482a5-4e32-4ce5-93d7-7e5b72d23a20"
+title = "Voy pa' Mayarí"
+type = "album"
+date = "2000"
+tracks = [
+  { n = 1, title = "Voy pa' Mayarí", mbid = "080e537a-b2f4-4311-83cd-fce61c2db0b5" },
+  { n = 2, title = "La mujer del peso", mbid = "db96096a-c862-46af-95ce-d4a957c9f4e1" },
+  { n = 3, title = "Lupina", mbid = "b4ed97a0-f6fe-4a35-9623-13f7f5267b6c" },
+  { n = 4, title = "La trova", mbid = "2553c446-c513-463d-9292-3c29f80a20c1" },
+  { n = 5, title = "Saludo compay", mbid = "5fc6f0ad-7a48-46a8-85dd-29a42b281943" },
+  { n = 6, title = "A los barrios de Santiago", mbid = "ed8da0fc-a59f-4f16-8a8f-4854f4a269a5" },
+  { n = 7, title = "Casabe y macho", mbid = "5ed4564c-7c9e-4c77-8f70-2926b9ca901f" },
+  { n = 8, title = "Ahora me da pena", mbid = "b51a4957-2228-4186-a222-013597558bcb" },
+  { n = 9, title = "La juma de ayer", mbid = "a170a493-6c48-418a-8058-727c023e1620" },
+  { n = 10, title = "Será cuando tú digas", mbid = "96676c82-3522-4852-8d31-d172d53af676" },
+  { n = 11, title = "Sigue el paso no. 1", mbid = "198ad619-8f40-4278-9ef3-33f1cf71ddc2" },
+  { n = 12, title = "Anita", mbid = "8795e0ff-968f-4fb6-abfd-15c3339fc3f1" },
+  { n = 13, title = "Guananey", mbid = "afddbae1-eaf1-49ca-a334-5b06dad881fa" },
+  { n = 14, title = "La ternera", mbid = "d9c7686a-4231-4b7e-8c88-403259aafb84" },
+  { n = 15, title = "Pena", mbid = "34f9f92e-4554-43ba-ba2e-053417a4dfef" },
+  { n = 16, title = "Quien te buatizó (Vicenta)", mbid = "d53ad382-b49e-41bd-9d38-772d86f4c17c" },
+  { n = 17, title = "Chan Chan", mbid = "143e9cf8-17c0-4a69-9c59-822ad282c3a5" },
+  { n = 18, title = "Se secó el arroyito", mbid = "b0d3bf78-8fbb-4219-8404-21d045993e3b" },
+]
+
+[[release]]
+mbid = "51587c17-0d2f-4d9f-93aa-837631608165"
+title = "Huellas Del Pasado"
+type = "album"
+date = "2000-02-10"
+tracks = [
+  { disc = 1, n = 1, title = "El Penquito E Coleto", mbid = "cf2554af-4224-4997-a65f-0add14b48b24" },
+  { disc = 1, n = 2, title = "El Gallo e Jando", mbid = "a4066c93-f1fc-439c-b91f-5e62fc276476" },
+  { disc = 1, n = 3, title = "Vicenta", mbid = "6051f75d-16c2-486c-9df8-c1881b6d6d3d" },
+  { disc = 1, n = 4, title = "La Noche Buena", mbid = "56e7aa48-1b61-4763-89e5-e2b7b4fa5c7f" },
+  { disc = 1, n = 5, title = "Descripción de un sueño", mbid = "5dd02182-7f97-4d08-a71f-0298d7f20c13" },
+  { disc = 1, n = 6, title = "Cuando el río suena", mbid = "a420bbc3-f8f6-4a1f-85e5-5a763b425958" },
+  { disc = 1, n = 7, title = "San Luisera", mbid = "47615e8f-33e0-46e8-bfc7-4bed09aa5dd4" },
+  { disc = 1, n = 8, title = "El Paraná", mbid = "690d36a3-3222-42b0-a210-e1de17e18ae8" },
+  { disc = 1, n = 9, title = "Sarandonga", mbid = "93bb3f0d-fe31-4771-9241-c9859c1f68c5" },
+  { disc = 1, n = 10, title = "Pa' los pinares", mbid = "0e203418-5bad-4658-a83b-8c5a2ed5d887" },
+  { disc = 1, n = 11, title = "Cuembe Tangana", mbid = "1206be55-410a-4ee3-a62d-79fea5d46282" },
+  { disc = 1, n = 12, title = "Se secó el arroyito", mbid = "1a3225a2-9055-4e89-9b16-6f58657cc6d8" },
+  { disc = 1, n = 13, title = "Java Leva", mbid = "fd3db4f0-e65a-4ba5-a335-252409cf6b47" },
+  { disc = 1, n = 14, title = "Macusa", mbid = "fd160066-562e-4899-9603-1209d2dc18b4" },
+  { disc = 1, n = 15, title = "Tente en pie", mbid = "39844a28-d44b-4133-80f4-c78d98ada524" },
+  { disc = 1, n = 16, title = "Baja y tapa la olla", mbid = "a8c176a4-c796-4aa1-9488-3f6fc79e2e1a" },
+  { disc = 2, n = 1, title = "Yo canto en el llano", mbid = "f9bd6ba9-4981-46a3-8953-03d7926be70b" },
+  { disc = 2, n = 2, title = "Quiero a mi guarija", mbid = "04f3e0d8-db1a-45d2-b9cd-060a627b8489" },
+  { disc = 2, n = 3, title = "Vidita mia", mbid = "3fc5b005-1293-487f-ad1a-692e45eca69c" },
+  { disc = 2, n = 4, title = "Huellas del pasado", mbid = "bd5a318a-1bcf-49b0-8bdc-aaac2ce1d03d" },
+  { disc = 2, n = 5, title = "Vendedor de agua", mbid = "9fa17b46-755f-4759-8dbc-8ce8d158a994" },
+  { disc = 2, n = 6, title = "Mujeres conmigo van a acabar", mbid = "0f9bd437-8e0c-4a49-aa62-50e4d18d84ec" },
+  { disc = 2, n = 7, title = "Nadie nos ve", mbid = "b63981ea-e5c8-4b73-977c-4e57d9137ff2" },
+  { disc = 2, n = 8, title = "Venga guano caballeros", mbid = "a862cedd-41ce-4d64-9246-c9fe2a9a740c" },
+  { disc = 2, n = 9, title = "Sentimiento guajiro", mbid = "4f104c21-dd15-4672-b819-57f719c78fc2" },
+  { disc = 2, n = 10, title = "Guananey", mbid = "f1ab2b47-754c-433d-a5fa-397ae05de9fb" },
+  { disc = 2, n = 11, title = "Juramento", mbid = "a868a606-87be-4710-9f3a-435269111a15" },
+  { disc = 2, n = 12, title = "Ahora me da pena", mbid = "e7cf2154-3983-483c-992d-84e0bc402e70" },
+  { disc = 2, n = 13, title = "La lengua", mbid = "498fe875-65f2-401f-822a-6214a703cfba" },
+  { disc = 2, n = 14, title = "Qui parle français", mbid = "1dfaa817-eccd-420b-a83c-ee7c082ce118" },
+  { disc = 2, n = 15, title = "Filiberto", mbid = "868ed424-512b-434a-aa19-e1e90925efad" },
+  { disc = 2, n = 16, title = "Me voy para Mayarí", mbid = "c4cd4ebc-c61a-4a51-b04c-d987b59cb20e" },
+]
+
+[[release]]
+mbid = "80a75f68-cca4-3ead-99e6-732fc2966efa"
+title = "Ochoa & Segundo"
+type = "album"
+date = "2000-05-30"
+tracks = [
+  { n = 1, title = "Chan Chan", mbid = "3b45d640-10e7-4fa2-b209-58ffe0114781" },
+  { n = 2, title = "María Cristina", mbid = "12e60b77-1486-4a99-96e6-794ea32e238f" },
+  { n = 3, title = "El cuarto de Tula", mbid = "09eab0a8-23c2-4f2f-9e7a-2572735e2275" },
+  { n = 4, title = "Cuidadito compay Gallo", mbid = "3e202faa-05d4-477b-a859-cf97a0558f25" },
+  { n = 5, title = "Yo soy de monte compay", mbid = "cf6c3df0-4759-478d-93d8-1707887bb19d" },
+  { n = 6, title = "Ahora me da pena", mbid = "2cea3254-3090-4294-8a70-f4a7a6ce8c90" },
+  { n = 7, title = "Me tenían amarrao con p", mbid = "dafd9dbc-02af-46a5-91ff-cd2dbe4ae009" },
+  { n = 8, title = "Adiós compay Gato", mbid = "4d5cd5f4-7b3c-49ce-9f69-55cdc1d13c76" },
+  { n = 9, title = "No quiero celos contigo", mbid = "09663c35-8bbf-41e7-b7ec-937def372523" },
+  { n = 10, title = "La venganza del perico", mbid = "80827e33-df0b-4ef8-b4de-514ca049c923" },
+  { n = 11, title = "Qué lío compay Andrés", mbid = "893ae90a-0b91-45c6-a262-d4fcf6feefd4" },
+  { n = 12, title = "Descripción de un sueño", mbid = "475a6fc1-7e43-4de4-9599-e3d258f78aef" },
+  { n = 13, title = "Al vaivén de mi carreta", mbid = "b91cb9b9-9aca-4fba-b437-98a77de9537a" },
+  { n = 14, title = "A la Casa de la Trova", mbid = "290d2388-2904-4330-b058-def8a727ce70" },
+  { n = 15, title = "La pulidora", mbid = "9ee7dbad-af06-4ba0-b19f-02f99f470a6f" },
+  { n = 16, title = "Pena", mbid = "6ab1947d-f753-4de0-9e9c-02dcb69befb6" },
+]
+
+[[release]]
+mbid = "af0a99bd-6413-35ea-92e1-accf768f8008"
+title = "Las flores de la vida"
+type = "album"
+date = "2000-11-06"
+tracks = [
+  { n = 1, title = "La negra Tomasa", mbid = "83a85045-876a-49dd-b9b4-00775ab72fb3" },
+  { n = 2, title = "Ataidi", mbid = "01035df3-e26d-4691-9f21-44d069d2acb4" },
+  { n = 3, title = "Oui parle français", mbid = "53039c6f-bf8e-4a9c-a356-09f2212a9caa" },
+  { n = 4, title = "Juramento", mbid = "f5f790f8-4417-4c73-84ec-37eafe07a5a5" },
+  { n = 5, title = "Enamorada", mbid = "4150e7e5-fb3a-4309-b278-a7002f010dd3" },
+  { n = 6, title = "Amor de loca juventud", mbid = "5669e2f8-4ea4-41e2-b1f7-a9f9c33108d6" },
+  { n = 7, title = "Te apartas de mí", mbid = "7cbb7ae1-9d2c-4526-8009-78d275d9e28a" },
+  { n = 8, title = "Te doy la vida", mbid = "1e129517-9d55-486e-ace1-3c03cd101d2f" },
+  { n = 9, title = "El beso discreto", mbid = "4541a86c-3751-4169-804c-ea742fdb7e5b" },
+  { n = 10, title = "Longina", mbid = "ad7cf365-12e6-4259-8b3b-5dee306c2176" },
+  { n = 11, title = "Desvelo de amor", mbid = "e58d6ba9-c17b-43b5-807a-9ceed4aa7324" },
+  { n = 12, title = "Cazabe y macho", mbid = "60494738-295b-4268-9d23-b9f95e0d2dda" },
+  { n = 13, title = "Guantanamera", mbid = "88efa667-660a-44ca-be98-295fcfc8781e" },
+]
+
+[[release]]
+mbid = "dcefe6d4-1332-362c-ac3d-e2e7ba15b074"
+title = "La colección cubana"
+type = "album"
+date = "2001-02-12"
+tracks = [
+  { n = 1, title = "Me dirás que sabroso", mbid = "bae6c0a2-e45f-4d1f-af3c-f02c0d3e1218" },
+  { n = 2, title = "Francisco Guayabal", mbid = "4d60311e-3a81-4512-8685-e7eb4ef1a916" },
+  { n = 3, title = "Macusa", mbid = "fd160066-562e-4899-9603-1209d2dc18b4" },
+  { n = 4, title = "Mi linda guajira", mbid = "f6fce781-ccb7-4dc9-999a-388bdd30ba56" },
+  { n = 5, title = "Un jardinero de amor", mbid = "192a65da-53fd-4b19-aad3-8b62e8f0ce89" },
+  { n = 6, title = "Mi calderito", mbid = "61c9a9a7-1d32-4b0d-af9c-a842a95bb2ad" },
+  { n = 7, title = "Allí donde tú sabes", mbid = "f0f954c7-becb-41b6-a55c-cbc1e5206168" },
+  { n = 8, title = "El gallo e'jando", mbid = "c1f206ec-6cc1-4525-9984-6460f8d8f048" },
+  { n = 9, title = "Huellas del pasado", mbid = "41c86c19-16f7-4baa-9bec-0905d1d98b59" },
+  { n = 10, title = "María en la playa", mbid = "498b9357-513e-4682-9c63-0cc28bfd250b" },
+  { n = 11, title = "Pobre corazón", mbid = "68e3b607-e930-4b54-b8dd-7ed6ebe9ded5" },
+  { n = 12, title = "San luisera", mbid = "8f36bdc1-6404-40fa-ab36-6a71f173abb4" },
+  { n = 13, title = "Casabe y macho", mbid = "5ed4564c-7c9e-4c77-8f70-2926b9ca901f" },
+  { n = 14, title = "Filiberto", mbid = "f16ebc8d-23f0-49a0-8f7e-0ca90591960d" },
+  { n = 15, title = "La calabaza", mbid = "375dc282-47d0-493e-9b73-21cee3a98df7" },
+  { n = 16, title = "Baja y tapa la olla", mbid = "a8c176a4-c796-4aa1-9488-3f6fc79e2e1a" },
+  { n = 17, title = "Juramento", mbid = "21957059-1385-4ae2-9c8f-63aaab236aa4" },
+  { n = 18, title = "Te apartas de mí", mbid = "223143de-3817-460b-90b2-64c3b3abcd18" },
+]
+
+[[release]]
+mbid = "56d48c6d-82fa-3d9e-8b32-4ef596422258"
+title = "Chan Chan"
+type = "album"
+date = "2004"
+tracks = [
+  { n = 1, title = "Chan Chan", mbid = "143e9cf8-17c0-4a69-9c59-822ad282c3a5" },
+  { n = 2, title = "La juma de ayer", mbid = "a170a493-6c48-418a-8058-727c023e1620" },
+  { n = 3, title = "Será cuando tú digas", mbid = "ebf29bf3-dbf2-4b22-937c-03e6d7685f2f" },
+  { n = 4, title = "Sigue el paso no.1", mbid = "c15015fe-a932-40f9-83a9-fb278c1c8a9a" },
+  { n = 5, title = "Anita", mbid = "8795e0ff-968f-4fb6-abfd-15c3339fc3f1" },
+  { n = 6, title = "La mujer de peso", mbid = "db96096a-c862-46af-95ce-d4a957c9f4e1" },
+  { n = 7, title = "Lupina", mbid = "cd02beaa-50c1-4975-8bca-afb682fac450" },
+  { n = 8, title = "La ternera", mbid = "d9c7686a-4231-4b7e-8c88-403259aafb84" },
+  { n = 9, title = "La trova", mbid = "f14020a7-cc06-44e1-bd0c-c7133aa3cc2d" },
+  { n = 10, title = "Saludo compay", mbid = "ef1bc94e-2385-49f7-8e81-7e346916c520" },
+  { n = 11, title = "Quien te bautizo (Vicenta)", mbid = "e919cd7d-1a9a-40bf-87bc-246828520d0f" },
+  { n = 12, title = "Casabe y macho", mbid = "5ed4564c-7c9e-4c77-8f70-2926b9ca901f" },
+  { n = 13, title = "Se secó el arroyito", mbid = "74604783-5909-45ea-b4dc-4574d6598a2b" },
+  { n = 14, title = "Yo soy del monte Compay", mbid = "5304f73c-7ebf-4ccf-be83-696927549909" },
+]
+
+[[release]]
+mbid = "f83fc436-f5f0-38e3-9b6d-4686b84cc116"
+title = "Vol. 2: Havana"
+type = "album"
+date = "2004-04-05"
+tracks = [
+  { n = 1, title = "El Paraná", mbid = "a14e84d8-9138-43b8-82a7-b484fc18b31d" },
+  { n = 2, title = "El gallo e' jando", mbid = "c1f206ec-6cc1-4525-9984-6460f8d8f048" },
+  { n = 3, title = "Vicenta", mbid = "c2bb091b-7bd6-4f9a-a78e-fe7e1817835a" },
+  { n = 4, title = "Noche buena", mbid = "d48c474e-aba5-4ca3-a8f4-d2e1c7a0084e" },
+  { n = 5, title = "Descripción de un sueño", mbid = "88222bec-385e-4c95-9eb4-c36ef383323f" },
+  { n = 6, title = "Cuando el río suena", mbid = "ea79ebbe-3d75-4361-85cf-199217213191" },
+  { n = 7, title = "Pa' los pinares", mbid = "f70aca27-5eba-4460-8b6d-474548cee1d6" },
+  { n = 8, title = "Cuembe tangana", mbid = "6cdbac68-4d79-4ccc-9df8-a578fce5ee9f" },
+  { n = 9, title = "Se secó el arroyito", mbid = "f41f3cdd-cd8d-4276-8004-74eb68c7cb37" },
+  { n = 10, title = "Jala leva", mbid = "a4df2d73-e953-4732-bc39-53c4bb6d6d7a" },
+  { n = 11, title = "Saludo compay", mbid = "ef1bc94e-2385-49f7-8e81-7e346916c520" },
+  { n = 12, title = "Mi calderita", mbid = "c8b6f474-8076-4e38-97c2-20bb5ef13f84" },
+  { n = 13, title = "Me dirás que sabroso", mbid = "16fecdbb-4886-46e8-896b-37e78eed633c" },
+  { n = 14, title = "La trova", mbid = "979bede0-75ee-456b-8cb9-20262ca086ac" },
+  { n = 15, title = "La tercera", mbid = "d9c7686a-4231-4b7e-8c88-403259aafb84" },
+  { n = 16, title = "Pobre corazón", mbid = "68e3b607-e930-4b54-b8dd-7ed6ebe9ded5" },
+  { n = 17, title = "La calabaza", mbid = "d195ac0d-2a4f-4e3e-a5f1-75b0493e1650" },
+  { n = 18, title = "Te apartas de mí", mbid = "2b0c27f0-b7f7-4842-9004-efae07e05250" },
+  { n = 19, title = "Francisco Guayabal", mbid = "4d60311e-3a81-4512-8685-e7eb4ef1a916" },
+  { n = 20, title = "Pena", mbid = "34f9f92e-4554-43ba-ba2e-053417a4dfef" },
+]
+
+[[release]]
+mbid = "af0ecb5c-0da8-4b83-b9b3-013112c3f89b"
+title = "Latino!"
+type = "album"
+date = "2008-05-13"
+tracks = [
+  { n = 1, title = "El Paraná", mbid = "a14e84d8-9138-43b8-82a7-b484fc18b31d" },
+  { n = 2, title = "El gallo e jendo", mbid = "c1f206ec-6cc1-4525-9984-6460f8d8f048" },
+  { n = 3, title = "Vicenta", mbid = "f80a9924-029b-4bf7-a5f0-c8e2be8da6bd" },
+  { n = 4, title = "Noche buena", mbid = "d48c474e-aba5-4ca3-a8f4-d2e1c7a0084e" },
+  { n = 5, title = "Descripción de un sueño", mbid = "dde67d8a-4042-41db-8327-d9b735456b9e" },
+  { n = 6, title = "Cuando el río suena", mbid = "ea79ebbe-3d75-4361-85cf-199217213191" },
+  { n = 7, title = "Pa los pinares", mbid = "93165bec-68ac-4863-a870-480e2692e590" },
+  { n = 8, title = "Cuembre tangana", mbid = "fe76478f-fb13-4fdb-9396-89e2534b0a68" },
+  { n = 9, title = "Se secó el arroyoito", mbid = "f41f3cdd-cd8d-4276-8004-74eb68c7cb37" },
+  { n = 10, title = "Jala leva", mbid = "199d64df-ecfb-4954-b7cb-c5740f0c403a" },
+  { n = 11, title = "Saludo compay", mbid = "b7830b83-2991-4228-813d-e1a1f408a96e" },
+  { n = 12, title = "Mi calderita", mbid = "b7636997-0688-4e12-9f6d-5d7b2a09fdf9" },
+  { n = 13, title = "Me dirás que sabroso", mbid = "fffc40af-b4f5-4319-9168-65fba32e4b03" },
+  { n = 14, title = "La trova", mbid = "bfd5d8ad-5dce-412d-b0af-89ee2f1d0bcc" },
+  { n = 15, title = "La ternera", mbid = "d9c7686a-4231-4b7e-8c88-403259aafb84" },
+  { n = 16, title = "Pobre corazón", mbid = "68e3b607-e930-4b54-b8dd-7ed6ebe9ded5" },
+  { n = 17, title = "La calabaza", mbid = "b7bbbeb9-4bf2-4b74-a4a2-5e32876227fb" },
+  { n = 18, title = "Te apartas de mí", mbid = "197dc465-7724-4234-9860-a59455543639" },
+  { n = 19, title = "Francisco Guyabal", mbid = "4d60311e-3a81-4512-8685-e7eb4ef1a916" },
+  { n = 20, title = "Pena", mbid = "34f9f92e-4554-43ba-ba2e-053417a4dfef" },
+]
+
+[[release]]
+mbid = "d95ec859-284e-4c62-866a-af4ec65b3618"
+title = "Coleccion"
+type = "album"
+date = "2012-01-03"
+spotify = "4JnzA5hRujlF3yG3OeOltp"
+tracks = [
+  { n = 1, title = "Yo vengo aquí", mbid = "a5564b8e-7668-46db-998e-8c78020b8f87" },
+  { n = 2, title = "Macusa", mbid = "b10a6963-e923-4ffc-93e4-7cb10a2e8c94" },
+  { n = 3, title = "Sabroso (Edit Version)", mbid = "c0aab08d-12ce-4a9d-b814-a044bab2b77d" },
+  { n = 4, title = "Ahora me da pena", mbid = "634245b2-fdcd-4160-bd0b-1477f69d4034" },
+  { n = 5, title = "Chicharrones", mbid = "4589d596-8f32-4db8-b22c-f77b993418f9" },
+  { n = 6, title = "Saludo Compay", mbid = "b067cc9d-4f1c-40d1-b49e-78a9e22aa4df" },
+  { n = 7, title = "Mi calderito", mbid = "fd7f706c-4aef-4e59-a84f-830286f5a5ab" },
+  { n = 8, title = "Quién te bautizó (Vicenta)", mbid = "41dd6a57-e73f-4c4f-9a34-50298386df0f" },
+  { n = 9, title = "Pasaje para Holguín", mbid = "c8d5c3e4-b0f6-4b28-a27a-6f659cb50a66" },
+  { n = 10, title = "Mi linda guajira", mbid = "9d6d263a-47e2-4e9c-bab9-8024bee33bea" },
+  { n = 11, title = "Silencio", mbid = "35e7fb79-c704-4e2e-951f-f98141238052" },
+  { n = 12, title = "Anita", mbid = "d757a55a-e2f2-425a-9c21-c0eda65213fb" },
+  { n = 13, title = "Idilio", mbid = "7281e75d-5f40-4833-a7ae-140bbe800142" },
+  { n = 14, title = "Como la avellaneda", mbid = "c3c5b5fa-2258-4dea-a532-1f8accdd31b4" },
+  { n = 15, title = "Se secó el arroyito", mbid = "46716b29-8bd8-4d1d-8722-949eac24347a" },
+  { n = 16, title = "Chan chan", mbid = "ea93a3f1-41e1-474f-868f-1128d771fa34" },
+  { n = 17, title = "A tus pies", mbid = "f9e089a3-2a8c-433e-b938-7419401811c0" },
+  { n = 18, title = "La bella cubana", mbid = "7c339f47-492f-46eb-8ff6-180250024d2b" },
+  { n = 19, title = "Huellas del pasado", mbid = "3c1d856a-d989-4a16-88ed-49279570291f" },
+  { n = 20, title = "Orgullecida", mbid = "e47a2a6a-1d49-4524-8e75-3bfae80ad641" },
+  { n = 21, title = "Mujeres de Mayarí", mbid = "e6a493ad-225c-4d27-b930-5acb9d65e254" },
+  { n = 22, title = "Lula", mbid = "4054a56d-f584-49af-8818-0ef77fbfe7f7" },
+  { n = 23, title = "La cleptómana", mbid = "05bff417-b2e4-4e13-bd50-670a25af66de" },
+  { n = 24, title = "Te apartas de mí", mbid = "6573e326-8e5c-4a26-b5bd-09a90e84956b" },
+  { n = 25, title = "Sigue el paso Nº 1", mbid = "c69727d0-42cc-4592-8ed5-c2091b24c249" },
+  { n = 26, title = "Hey caramba", mbid = "cbb2458e-4fa5-4fbf-8381-4968eeca29e9" },
+  { n = 27, title = "La perla marina", mbid = "9905b1a8-3b41-419e-bf4e-4dd6c73bff57" },
+  { n = 28, title = "Virgen del Pino", mbid = "0e4fc005-a3e0-4ce2-aa26-68e1504c0e94" },
+  { n = 29, title = "La calabaza", mbid = "14c46d24-e8ec-4f5b-9a9a-be057c1d7adb" },
+  { n = 30, title = "Clarabella", mbid = "fb674c77-3751-4bb9-95d3-f85f0994ef20" },
+  { n = 31, title = "La trova", mbid = "db7496e9-6e54-4625-9bc3-c0a2a4c93e1c" },
+  { n = 32, title = "Sarandonga", mbid = "b9d0b010-57b1-4d05-9e8b-af00b008a47e" },
+  { n = 33, title = "Fidelidad", mbid = "8df34875-c879-4f93-b2e8-e337461ced0b" },
+  { n = 34, title = "Sigue el paso Nº 2", mbid = "4e203441-93c9-4f53-814b-51da4e2469b9" },
+  { n = 35, title = "El camisón de Pepa", mbid = "fc9eb7b2-2f97-46be-aad6-2a86f77b3e70" },
+  { n = 36, title = "Tu querías jugar", mbid = "fdb7785d-8dae-4a91-8b2f-3c4f0db8daa1" },
+  { n = 37, title = "Desdichado", mbid = "94b968cc-de8b-4907-b14b-47dc5d7984fa" },
+  { n = 38, title = "La ternera", mbid = "503b4082-fe5e-4660-830e-50d25e4a4b8b" },
+  { n = 39, title = "Para Vigo me voy", mbid = "634ef470-d74e-40eb-84ad-2394f3f41db8" },
+  { n = 40, title = "Fidelidad", mbid = "ec7d9bd1-ed1e-4c74-8829-d0186898e1bb" },
+  { n = 41, title = "Cuba y España", mbid = "aa39355c-095d-45f2-b0c1-744c96687a5e" },
+  { n = 42, title = "Es mejor vivir así", mbid = "8ffa331f-d029-4fad-a67a-826bd5633259" },
+  { n = 43, title = "Frutas del Caney", mbid = "225dbe99-2647-4c3e-b683-15b148f3c54f" },
+  { n = 44, title = "La juma de ayer", mbid = "89ac3489-cf53-4fad-a5ac-c824bb4b8a16" },
+  { n = 45, title = "Linda Graciela", mbid = "9f179521-0a38-48a8-ac10-78786451174d" },
+  { n = 46, title = "La pluma", mbid = "a7447731-a3f2-483c-a01d-e6c96556e94a" },
+  { n = 47, title = "Juliancito tu novia te botó", mbid = "056f7ce7-28c8-4b7a-be07-6d14ff294b02" },
+  { n = 48, title = "Son de negros en Cuba", mbid = "a6208407-d61d-4791-86ad-d62b9c03fc7e" },
+  { n = 49, title = "Saludo a Chango", mbid = "b49ff9b3-9396-46ab-a690-963c75a3183c" },
+  { n = 50, title = "Amor gigante", mbid = "ff8c31ca-9cf7-428d-99eb-01125820c97d" },
+  { n = 51, title = "Una rosa de Francia", mbid = "a7d5e058-2e09-4794-b624-fd8457eaddb0" },
+  { n = 52, title = "María en la playa", mbid = "5516458d-4a59-4268-a1c7-51e6258f407a" },
+  { n = 53, title = "Versos para ti", mbid = "54b5eb3a-8deb-4660-ba67-291370c070c3" },
+  { n = 54, title = "La engañadora", mbid = "831d9167-f9a1-45e2-a1b9-ed4891b9fd18" },
+  { n = 55, title = "Viejos sones de Santiago", mbid = "eae6d87a-ba62-4155-ac88-bffb9664790b" },
+  { n = 56, title = "El día que me quieras", mbid = "30b18534-b98e-4932-835d-212a95c39cfd" },
+  { n = 57, title = "Se perdió la flauta (Sabroso danzón)", mbid = "4d435de4-2a64-4457-9b6b-2c7ab5c5f291" },
+  { n = 58, title = "Morir de amor", mbid = "201cadc5-8449-4ca1-9ed9-8a4b8c3dd421" },
+  { n = 59, title = "Lágrimas negras", mbid = "19d48382-5633-4286-b216-f1eed1246e51" },
+  { n = 60, title = "Balcón de Santiago", mbid = "d0c32ef8-d566-4e4e-8cf5-efb1f93295f0" },
+  { n = 61, title = "Chan chan (99)", mbid = "12c652ca-5ed6-4f27-80d8-9d3a1ff15bc7" },
+  { n = 62, title = "La negra Tomasa", mbid = "83a85045-876a-49dd-b9b4-00775ab72fb3" },
+  { n = 63, title = "Ataidi las flores de la vida", mbid = "01035df3-e26d-4691-9f21-44d069d2acb4" },
+  { n = 64, title = "Oui parle français", mbid = "e20a9336-9380-4e1d-9adc-0faed4a66325" },
+  { n = 65, title = "Juramento", mbid = "cb2ee8a4-a6c1-4373-a434-9f9ef33f4e33" },
+  { n = 66, title = "Enamorada", mbid = "9a80a429-4d7c-4d8d-bc8d-0a701c3188a6" },
+  { n = 67, title = "Amor de loca juventud", mbid = "5669e2f8-4ea4-41e2-b1f7-a9f9c33108d6" },
+  { n = 68, title = "Te apartas de mí", mbid = "f6b959fd-fd7d-46b0-bbf4-3d3d80e9db5b" },
+  { n = 69, title = "Te doy la vida", mbid = "7949f13f-0bf2-47c1-a951-3ad0e56602cb" },
+  { n = 70, title = "El beso discreto", mbid = "4541a86c-3751-4169-804c-ea742fdb7e5b" },
+  { n = 71, title = "Longina", mbid = "b132b848-f6fc-457c-954d-fc31a77bd7b4" },
+  { n = 72, title = "Desvelo de amor", mbid = "ceb5f07d-610a-4b08-a8fa-ab3f34a4557e" },
+  { n = 73, title = "Cazabe y macho", mbid = "60494738-295b-4268-9d23-b9f95e0d2dda" },
+  { n = 74, title = "Guajira guantanamera / Chan Chan", mbid = "b4b7a113-97be-490c-9945-8a20005de251" },
+  { n = 75, title = "Sanluisera", mbid = "05f0ed96-8553-4172-856a-75e2e87c98cc" },
+  { n = 76, title = "Al toro", mbid = "82915801-7c44-4f60-a957-7897e68c6be6" },
+  { n = 77, title = "Orgullecida (Live)", mbid = "b63e3701-7e15-438e-8cfb-7d84c37caec1" },
+  { n = 78, title = "Guajira guantanamera (Live)", mbid = "5137ca85-075e-4724-928a-09a06ee2789e" },
+  { n = 79, title = "Sabroso", mbid = "98a86d04-adfa-46d0-b512-7d01dcce2ae6" },
+  { n = 80, title = "El beso discreto (Live)", mbid = "77883287-b125-4621-8ec9-ba3607635efb" },
+  { n = 81, title = "Todo a tus pies (Live)", mbid = "6315f40a-6589-42a5-88a2-6b3353bf792d" },
+  { n = 82, title = "Chan chan (Directo)", mbid = "c4d1293b-7eab-4768-8be1-20e38dca65e0" },
+  { n = 83, title = "El día que me quieras (Directo)", mbid = "2f025993-6f49-497e-93ce-ef47bdcfc20e" },
+  { n = 84, title = "Tormento fiero (Directo)", mbid = "1a4ba6ae-5682-4650-9f53-dd7602d1f8ef" },
+  { n = 85, title = "El paralítico (Directo)", mbid = "7ea16452-f883-426a-a905-71df853a35e8" },
+  { n = 86, title = "Son de la loma (Directo)", mbid = "ac5c055f-73c2-4832-8adc-145746563fe2" },
+  { n = 87, title = "La cleptómana (Directo)", mbid = "53c2a376-eb18-4944-a3d5-53ec7214da54" },
+  { n = 88, title = "A tus pies (Directo)", mbid = "0100021b-6d2d-4112-9391-932f37e74e3d" },
+  { n = 89, title = "Macusa (Directo)", mbid = "afb6ca94-a044-4a2f-b5ce-64a6ccfbb6a7" },
+  { n = 90, title = "El tren (Directo)", mbid = "88c32680-1ecb-44d5-9495-a3e1bba22f32" },
+  { n = 91, title = "Malagüeña (Directo)", mbid = "49a0f5c0-c6f2-41c3-859f-6bd30ee117c5" },
+  { n = 92, title = "Sabroso (Directo Club 95-96)", mbid = "1a341a5b-1da4-4152-af67-b82f666c6665" },
+  { n = 93, title = "Mi calderito (Directo)", mbid = "6ff789d0-0f6c-47c4-898f-5f70bf37e9fa" },
+  { n = 94, title = "Clarabella (Directo)", mbid = "516a4ad2-f282-4506-b2f9-87d2762a0140" },
+  { n = 95, title = "La música de Compay", mbid = "82d0431a-b3bd-43f5-bd2d-549a0e760ccd" },
+  { n = 96, title = "Mi linda guajira (Directo)", mbid = "cdb21fba-e7b0-4a55-a627-b6adce5f72b4" },
+  { n = 97, title = "Orgullecida (Directo)", mbid = "63329eb5-6096-43c1-85dc-6aa4ff58a442" },
+  { n = 98, title = "Veinte años (Directo)", mbid = "f4edcf60-7b21-49d9-8342-d2102bf2e381" },
+  { n = 99, title = "Balcón de Santiago (Directo)", mbid = "e81a9c55-3e77-4bb0-85d8-19d064979a66" },
+  { n = 100, title = "Saludo a Chango (Directo)", mbid = "375454e9-1665-41ab-80df-60dc3614b6a8" },
+  { n = 101, title = "Como la avellaneda (Directo)", mbid = "7573fe3e-3cc1-44c1-ab0b-a2710b730339" },
+  { n = 102, title = "La engañadora (Directo)", mbid = "f04796e9-6048-4c20-ba8c-4328ffe059da" },
+  { n = 103, title = "Macusa (2) (Directo)", mbid = "83177bc7-90f9-4b34-a8ef-37c3a670e37f" },
+  { n = 104, title = "Fidelidad (Directo)", mbid = "e8139df0-20cd-4c5b-8182-fde7733ddb74" },
+  { n = 105, title = "La juma de ayer (Directo)", mbid = "823a37ad-bfb0-45ef-88bb-43b754de0add" },
+  { n = 106, title = "El camisón de Pepa (Directo)", mbid = "2f22b52e-bb78-4508-8a11-75c537eea917" },
+  { n = 107, title = "Sabroso (Directo Teatro 98-99)", mbid = "6e93b249-9f9e-421a-9dff-1ebed8e8e99f" },
+  { n = 108, title = "El beso discreto (Directo)", mbid = "6a3684ae-b6fb-4f2b-8aa5-30285000fc2b" },
+  { n = 109, title = "Saludo Compay (Directo)", mbid = "b8ef40cb-eac4-4add-b24d-9882dda82314" },
+  { n = 110, title = "Guajira guantanamera (Directo)", mbid = "29688593-45d8-41e0-a851-f3d621d86e93" },
+  { n = 111, title = "Saludo a Chango", mbid = "f99afd5c-a844-4f25-a2c6-8834967a443f" },
+  { n = 112, title = "Lágrimas negras", mbid = "4e6b0c98-9303-4b07-980f-34148f7fffcf" },
+  { n = 113, title = "Chan Chan", mbid = "3b45d640-10e7-4fa2-b209-58ffe0114781" },
+  { n = 114, title = "Baby Keep Smiling", mbid = "11132a95-aaee-4f2c-8df7-ca66875a7dc3" },
+  { n = 115, title = "Macusa", mbid = "54132491-99d2-4d48-8f2f-11d1d87b1e7c" },
+  { n = 116, title = "Beautiful Maria of My Soul (Bella Maria de mi alma)", mbid = "16265159-1a09-470d-873e-c50985cfa495" },
+  { n = 117, title = "Tente en pie", mbid = "fa761c57-0067-4fef-ad5e-1fe38515a12f" },
+  { n = 118, title = "Guajira guantanamera", mbid = "5af30796-cf7d-47b2-bedd-6e0143630c1f" },
+]
+
+[[release]]
+mbid = "577d0de2-a7af-49a0-a164-4fd1ced7b986"
+title = "De Cuba a México"
+type = "album"
+date = "2016"
+tracks = [
+  { n = 1, title = "Qué lío compay Andrés", mbid = "d8a99e27-d2f4-4fdc-93af-377dc9df7310" },
+  { n = 2, title = "Como al macao, candela", mbid = "afc5d75b-174b-4cb1-b48b-95daf6862054" },
+  { n = 3, title = "Amarra el lechón y vamos", mbid = "79c3e4d5-3012-474c-9e70-88334f6d04b6" },
+  { n = 4, title = "Filiberto", mbid = "ed3afbba-24a0-4728-adf3-e2b931e29eb5" },
+  { n = 5, title = "Amor silvestre", mbid = "b8facfd3-72b3-4aeb-b0b9-3fd24a5acbbe" },
+  { n = 6, title = "Guananey", mbid = "afddbae1-eaf1-49ca-a334-5b06dad881fa" },
+  { n = 7, title = "Ahora me da pena", mbid = "b51a4957-2228-4186-a222-013597558bcb" },
+  { n = 8, title = "Hay compadres para rato", mbid = "ccdca340-3ec6-46a0-9011-bb90e103c508" },
+  { n = 9, title = "Mujeres conmigo van a acabar", mbid = "252b81a0-cefa-4314-95d9-9667ec75bd28" },
+  { n = 10, title = "Bailar contigo", mbid = "8c0077f7-84f3-4ea2-817e-493a9915376c" },
+  { n = 11, title = "No quiero líos", mbid = "b74808b7-0312-4911-8813-cd664f2de51a" },
+  { n = 12, title = "La última serenata", mbid = "062132f4-fbb0-46d6-b01d-5cf260df06dc" },
+  { n = 13, title = "Me hace falta una negra", mbid = "4a797a1a-51e7-44a2-824d-f173b3570e7f" },
+  { n = 14, title = "Sera cuando tú digas", mbid = "37782fd7-6d52-4b89-9adc-f5d0f056d806" },
+]
+
+[[release]]
+mbid = "ccabc6f6-d67b-48c1-b54c-3ed64c8a8da9"
+title = "Cuban Music Story"
+type = "album"
+date = "2019-02-15"
+tracks = [
+  { n = 1, title = "Goza negra", mbid = "35191460-54aa-413e-a273-a7b897941355" },
+  { n = 2, title = "Soy del monte", mbid = "5a815f02-caaf-44af-9fbe-99e2b67e53f1" },
+  { n = 3, title = "Tinguaro", mbid = "f57edec1-7c0a-4de5-a189-b70c2244dd78" },
+  { n = 4, title = "La campiña cubana", mbid = "efddc169-d6f9-42a7-8839-4728117cace9" },
+  { n = 5, title = "Mambo no.5", mbid = "7c5b41d8-e016-4c76-ba93-190b3ade167e" },
+  { n = 6, title = "En Guantánamo", mbid = "c682c856-2b54-4c7e-a8ac-375835e70a01" },
+  { n = 7, title = "Big Four", mbid = "aa1c0113-4ceb-48c8-88b1-2907706d8e35" },
+  { n = 8, title = "La reina del guaguancó", mbid = "363579de-881f-47ae-8071-d4f1f7d9a709" },
+  { n = 9, title = "Pa'la mar serena", mbid = "739dfbe7-c199-447a-aff5-486d6de57f04" },
+  { n = 10, title = "Toque oyo", mbid = "b32468c7-7048-4e89-bfc3-a11fe8c6293e" },
+  { n = 11, title = "Maracaibo oriental", mbid = "09760db9-6cd7-46fb-9bde-9eab82a41ecc" },
+  { n = 12, title = "Tirando tiro", mbid = "a7d160ec-4e9f-4cb3-a526-da94cf1b57d4" },
+  { n = 13, title = "Mango mangue", mbid = "43a031ba-918b-40d1-a735-699dd89c44fe" },
+  { n = 14, title = "Merengues, no", mbid = "23322cf6-07a3-4573-beda-509a921b5075" },
+  { n = 15, title = "Francisco Guayabal", mbid = "6cc0e3cb-a751-49b1-baa5-f8e3afccc280" },
+  { n = 16, title = "Que bueno baila usted", mbid = "83899542-c078-473f-b1e7-94a694edf375" },
+  { n = 17, title = "A media noche", mbid = "0235a474-ecd9-48f6-81c1-4a7c41b2f6ec" },
+  { n = 18, title = "Porque eu surfes", mbid = "15291642-46d7-4b01-8c74-b4ad5f208bf9" },
+  { n = 19, title = "Burundanga", mbid = "d1127aff-d9a4-4581-aae5-b4158582ad00" },
+  { n = 20, title = "Anita", mbid = "8795e0ff-968f-4fb6-abfd-15c3339fc3f1" },
+  { n = 21, title = "Me diras que sabroso", mbid = "290c7803-2565-4fa2-bd6b-8797584fe41c" },
+  { n = 22, title = "Ya tú lo ves campeón", mbid = "cd7b2919-405b-4c43-b59a-f802c98f1689" },
+  { n = 23, title = "Encantado de la vida", mbid = "89a21d1c-5996-4d89-a1db-03b5a259640d" },
+  { n = 24, title = "Babalu", mbid = "b2f6e5dc-a8a1-4ee1-b46c-ae662b6816a3" },
+  { n = 25, title = "Juancito trucupey", mbid = "3a9c3c7c-d403-44f4-9bcd-6901668b0343" },
+  { n = 26, title = "Óyeme Aggayú", mbid = "1cd73e6f-ec72-4159-bec8-b9161a823012" },
+  { n = 27, title = "Rumbas cubanas", mbid = "043251a3-c05a-4837-8390-79c5e308bcd2" },
+  { n = 28, title = "Ven Bernabé", mbid = "a6b6f48c-22b7-4161-86e3-cbb9168c4597" },
+  { n = 29, title = "Bodas de oro", mbid = "8e4e160f-a02f-492d-aeb8-6e394c9d22ce" },
+  { n = 30, title = "Don Pantaleón", mbid = "e398f1c4-d6d5-407e-a3fb-5d46092a2885" },
+  { n = 31, title = "Suena tu bongo", mbid = "3f5385ba-a011-48cd-9824-2df876cf7955" },
+  { n = 32, title = "Baho kende", mbid = "dcb3f27a-6ac8-4a42-a150-9a26f55e5c36" },
+  { n = 33, title = "El platanal de Bartolo", mbid = "9c066bfe-4794-4a88-b82b-5047b5d39828" },
+  { n = 34, title = "Le conga en Nueva York", mbid = "e8631d6a-7c7a-4885-86dc-467067e76b28" },
+  { n = 35, title = "Eso se hincha", mbid = "988f969a-369a-42b6-ab30-462ccea4a621" },
+  { n = 36, title = "Óyela, gózala", mbid = "6efe8c6d-4d63-4b9d-9c0b-56f6c4dd2b4d" },
+  { n = 37, title = "Así son bongo", mbid = "87fcf871-1222-4f2a-8c3f-b09c0146bb32" },
+  { n = 38, title = "Nicolás corrío", mbid = "c7b96f51-b772-42e4-bbe2-3c58ab170c7e" },
+  { n = 39, title = "El jarabe loco", mbid = "51dc041f-7da5-43c1-87f6-fef70c77acca" },
+  { n = 40, title = "Mosaico", mbid = "03a977f5-0c21-4154-88ea-2e6d044436bd" },
+  { n = 41, title = "Voy pa Mayarí", mbid = "62b94b6b-351f-4024-8332-bf54956709cb" },
+  { n = 42, title = "Tico tico", mbid = "06a586c2-ba81-434e-b44f-51efd7b16c73" },
+  { n = 43, title = "Zambia", mbid = "22e6dac2-b763-422d-8391-c21a11ea51dc" },
+  { n = 44, title = "Asia minor", mbid = "2cf6278d-5ca5-4a26-aa6f-ba90e8fe657a" },
+  { n = 45, title = "Canción", mbid = "0f9f29c0-81c8-4b8f-872a-5079be4b63a1" },
+  { n = 46, title = "El limpiabotas", mbid = "ed9c37f9-05f5-405e-9d56-9a5b2b07cb6c" },
+  { n = 47, title = "Quimbamba", mbid = "75507760-354c-4ac2-848c-3c4b22b170aa" },
+  { n = 48, title = "Candido", mbid = "fe324fa5-a308-44ef-9a2f-85a4931f187d" },
+  { n = 49, title = "Afro Blue", mbid = "2ff00096-a9af-48c8-9414-85d97298f2e9" },
+  { n = 50, title = "Imaribayo", mbid = "6e7dc0db-9f2c-4f89-811c-a6ea8f707a24" },
+  { n = 51, title = "Timbales and Bongo", mbid = "fbe6d507-96c5-4282-b825-c0e3b0ecdb35" },
+  { n = 52, title = "Cuanto me alegro", mbid = "9013cb6b-1b55-4f87-b7ba-b2b0b043638a" },
+  { n = 53, title = "Oye mi ritmo", mbid = "618bc90c-01b1-46cb-88d2-7f4dc201ec81" },
+  { n = 54, title = "Totiri mundachi cha cha cha", mbid = "2ecff7e0-ef23-4fa8-bfdb-5994073fa01d" },
+  { n = 55, title = "Yenyere cumae", mbid = "29fc91fb-d16d-4f1f-ab94-5f715303ce09" },
+  { n = 56, title = "Tin tin deo", mbid = "6093b89b-ac9a-4880-99b0-272a1784c875" },
+  { n = 57, title = "Tabelen", mbid = "64a862b6-72a2-48df-be4d-25a535d67bfe" },
+  { n = 58, title = "Patricia", mbid = "0b6df28d-a6e1-4783-8b94-d27604c7762d" },
+  { n = 59, title = "Comiendo y cantando", mbid = "ae6fef04-e2ec-4f59-b0d4-cfce9e7656b6" },
+  { n = 60, title = "Los tres violins", mbid = "848acf4a-eb1f-474e-b9cc-92bdff5ce449" },
+  { n = 61, title = "Macusa", mbid = "0b342d59-08a5-4b83-8146-c93221c7f0a6" },
+  { n = 62, title = "Recuerdo de varadero", mbid = "8adbe055-0353-49d4-aa16-a771efed0ccc" },
+  { n = 63, title = "Como lo decía", mbid = "869f664b-3814-4847-bfdc-cbeb40bdf681" },
+  { n = 64, title = "Cao cao maní picao", mbid = "7b26e65c-9ebd-4873-a11b-e714bcbc7dbd" },
+  { n = 65, title = "Bilongo", mbid = "24056028-7e39-462e-81ed-f8783ca8325b" },
+  { n = 66, title = "El amore es una cosa esplendosa", mbid = "dd7af0cd-d42b-4f23-8987-2f340e6cb90a" },
+  { n = 67, title = "Tú no eres nadie", mbid = "b774c217-1717-4c36-888b-a4b4d10f1ee3" },
+  { n = 68, title = "El yayabo", mbid = "01d6f132-c2e9-44c5-b154-5f63dd1622a3" },
+  { n = 69, title = "Guaguancó en tropicano", mbid = "8a2de6a2-de78-4201-9c17-eff3186f01eb" },
+  { n = 70, title = "Para mi isla un son", mbid = "f866321a-a1a1-4491-925a-c9a5310f967d" },
+  { n = 71, title = "Nosotros", mbid = "e1eb0017-963f-4953-9c95-fb042f0316c3" },
+  { n = 72, title = "Nuestra vidas", mbid = "88f49c87-0c25-4416-a65c-a0963be56c85" },
+  { n = 73, title = "No lo hago más", mbid = "64ad6900-9187-4364-8b23-30de84872766" },
+]
+
+[[release]]
+mbid = "3323c34b-8994-490f-bfd3-8f13891ee2c7"
+title = "Anita"
+type = "album"
+tracks = [
+  { n = 1, title = "Anita", mbid = "8795e0ff-968f-4fb6-abfd-15c3339fc3f1" },
+  { n = 2, title = "Será cuando tú digas", mbid = "15540641-3e82-4603-a3d0-e926940c2235" },
+  { n = 3, title = "Ahora me da pena", mbid = "b51a4957-2228-4186-a222-013597558bcb" },
+  { n = 4, title = "Balcón de Santiago", mbid = "2cf1eabc-c3a8-4e17-91c9-0dd427c2fcb8" },
+  { n = 5, title = "Voy pa' Mayarí", mbid = "23277c9a-967f-4bca-accc-63de9f2a8355" },
+  { n = 6, title = "Filiberto", mbid = "a0e2d36e-28f0-470b-ac52-a0de0bed373b" },
+  { n = 7, title = "La mujer del peso", mbid = "db96096a-c862-46af-95ce-d4a957c9f4e1" },
+  { n = 8, title = "Juramento", mbid = "8aeabb64-a1c4-47ee-924f-61e9c0e5c381" },
+  { n = 9, title = "Sigue el paso no. 1", mbid = "1ade1d7a-ff90-4336-99f1-6e1e904fd15c" },
+  { n = 10, title = "Sigue el paso no. 2", mbid = "249af85c-2dae-4eb0-932a-15bc1a45de1b" },
+  { n = 11, title = "Un jardinero de amor", mbid = "192a65da-53fd-4b19-aad3-8b62e8f0ce89" },
+  { n = 12, title = "La juma de ayer", mbid = "a170a493-6c48-418a-8058-727c023e1620" },
+  { n = 13, title = "Oui parle français", mbid = "cb1a795e-b95d-4f80-bd6d-c68aae2ba759" },
+  { n = 14, title = "Guananey", mbid = "afddbae1-eaf1-49ca-a334-5b06dad881fa" },
+  { n = 15, title = "La lengua", mbid = "263bf253-3a93-4bc3-8ff5-608a5b6c2ce8" },
+]
+
+[[release]]
+mbid = "7b6df624-b212-4048-8480-02fc434f7d78"
+title = "El Inolvidable"
+type = "album"
+spotify = "4EIgHzYBSSBVWGLdkXnI3l"
+tracks = [
+  { n = 1, title = "Sera Cuando Tu Digas", mbid = "7dd598a2-3b20-47d2-90d5-95380c934fc1" },
+  { n = 2, title = "Anita", mbid = "61ced43e-504d-4137-a6e0-5973850342f3" },
+  { n = 3, title = "Juramento", mbid = "9526d983-77d7-4e99-a7ca-779762497a29" },
+  { n = 4, title = "Jardinero de Amor", mbid = "ff189419-1809-48f3-a9a8-1f6501a3b767" },
+  { n = 5, title = "Guenaney", mbid = "31e98f68-7537-4691-a74a-93990f0b9f8a" },
+  { n = 6, title = "Ahora Me Sa Pena", mbid = "d39fcacf-3dee-4ad1-b967-8fc7e135a35d" },
+  { n = 7, title = "Qui Parle Francais", mbid = "7191c72a-95df-4874-aab4-ecc4805b77d2" },
+  { n = 8, title = "Filberto", mbid = "bdb8cb4f-a29b-4ba7-8076-3347cbb62509" },
+  { n = 9, title = "Sigue El Paso No.1", mbid = "69c1768d-9a6d-4d41-85a5-96bb4a4b86fe" },
+  { n = 10, title = "La Mujer del Pedo", mbid = "a95dffaf-3d3b-4eac-ae44-f329805ed1a1" },
+  { n = 11, title = "Voy Pa' Nayari", mbid = "2ec141ee-033c-4b45-966b-672b74fadcde" },
+  { n = 12, title = "La Juma de Ayer", mbid = "e0158ff8-8e8d-4de5-9705-cd4f420fb75a" },
+]
+
+[[release]]
+mbid = "f75db9d7-1984-323c-8c6b-790899bcdbd6"
+title = "Los compadres"
+type = "album"
+tracks = [
+  { n = 1, title = "Será cuando tú digas", mbid = "bd8eb9c7-afad-43b1-8ccf-fcad05605d9c" },
+  { n = 2, title = "Filiberto", mbid = "00f3e07f-3ba4-4450-878a-da14db9967c3" },
+  { n = 3, title = "Un jardinero de amor", mbid = "192a65da-53fd-4b19-aad3-8b62e8f0ce89" },
+  { n = 4, title = "La juma de ayer", mbid = "a170a493-6c48-418a-8058-727c023e1620" },
+  { n = 5, title = "Juramento", mbid = "16fe2d52-1bb8-4902-9c7c-2de75ef73a91" },
+  { n = 6, title = "Qui parle français", mbid = "d2d59950-a153-434f-884d-3035e02c2050" },
+  { n = 7, title = "Ahora me da pena", mbid = "b51a4957-2228-4186-a222-013597558bcb" },
+  { n = 8, title = "Sigue el paso N° 1", mbid = "5493f28c-3d6e-49aa-8fff-a031105ff568" },
+  { n = 9, title = "Voy pa' Mayari", mbid = "3d59ee94-4378-4067-9956-4154daac150f" },
+  { n = 10, title = "Anita", mbid = "8795e0ff-968f-4fb6-abfd-15c3339fc3f1" },
+  { n = 11, title = "La mujer del peso", mbid = "db96096a-c862-46af-95ce-d4a957c9f4e1" },
+  { n = 12, title = "Guananey", mbid = "afddbae1-eaf1-49ca-a334-5b06dad881fa" },
+  { n = 13, title = "Baja y tapa la olla", mbid = "a8c176a4-c796-4aa1-9488-3f6fc79e2e1a" },
+  { n = 14, title = "Sarandonga", mbid = "a5c2aced-2faa-46e1-98fc-9d85b0ff2f77" },
+  { n = 15, title = "Su señora la Conga", mbid = "15e2ccde-d846-424e-9809-76aff3461944" },
+  { n = 16, title = "El vendedor de agua", mbid = "704ec455-5e19-4046-b71d-a11100d69ec4" },
+  { n = 17, title = "Descripcion de un sueño", mbid = "6fbf2ea6-9c3d-4bd1-9799-55fe3a0e3af5" },
+  { n = 18, title = "Como el macao candela", mbid = "a46a2bd4-cf13-4aa8-a9ee-b1e2a1d94a9b" },
+  { n = 19, title = "Mujeres conmigo van acabar", mbid = "b0576446-fdb6-4263-80cf-2ac3f147d22a" },
+  { n = 20, title = "Cañero numero 15", mbid = "b04595c1-0d94-47d8-b3c5-474f43eef3ba" },
+  { n = 21, title = "Venga guano caballero", mbid = "69f02f02-263d-45f0-84a3-192b3063a2b0" },
+  { n = 22, title = "La rumba del yerey", mbid = "611fad49-acce-4ded-b721-fa452901413c" },
+  { n = 23, title = "El gallo e'jando", mbid = "c1f206ec-6cc1-4525-9984-6460f8d8f048" },
+  { n = 24, title = "Mi son oriental", mbid = "5375fb4f-b844-4616-946f-eff8f5ef2374" },
+]
+
+[[release]]
+mbid = "dc5e23f7-adff-37af-a34b-954936372407"
+title = "Memories From Havana"
+type = "album"
+tracks = [
+  { n = 1, title = "Yo canto en el llano", mbid = "379796c7-dea2-4ac1-9ecd-0e58f821c205" },
+  { n = 2, title = "Quiero mi guarija", mbid = "aa6d789b-be16-4fb9-bcd6-d4df37204075" },
+  { n = 3, title = "Vidita mía", mbid = "9f2f0ef2-40d1-49ff-9fc9-9205d5b7ac36" },
+  { n = 4, title = "Huellas del pasado", mbid = "601d4b9a-e89d-4cb3-a063-0ef8c6bf896a" },
+  { n = 5, title = "Vendedor de agua", mbid = "2a6791fc-bd0a-4024-baf6-f86b65a5f981" },
+  { n = 6, title = "Mujeres conmigo van a acabar", mbid = "6a521d15-8207-46d5-94a1-b3c787b19b57" },
+  { n = 7, title = "Nadie nos ve", mbid = "4ea015eb-3ee3-4a84-9aad-ca31dfcd275c" },
+  { n = 8, title = "Venga guano caballeros", mbid = "e8238e7f-5b9b-4341-a39b-4965157a02d6" },
+  { n = 9, title = "Sentimiento guajiro", mbid = "2f940e0d-09f7-4633-b133-a9f00196c650" },
+  { n = 10, title = "Guananey", mbid = "afddbae1-eaf1-49ca-a334-5b06dad881fa" },
+  { n = 11, title = "Juramento", mbid = "c44ae000-0f14-41bf-922d-cadb02fa4702" },
+  { n = 12, title = "Ahora me da pena", mbid = "b51a4957-2228-4186-a222-013597558bcb" },
+  { n = 13, title = "La lengua", mbid = "8bd2f442-c7c9-47aa-b2c5-c0a24bdcc6a5" },
+  { n = 14, title = "Qui parle français", mbid = "d2d59950-a153-434f-884d-3035e02c2050" },
+  { n = 15, title = "Filiberto", mbid = "ae53b17a-2cb2-43b0-9223-441233185ed6" },
+  { n = 16, title = "Vo pa' Mayarí", mbid = "b6c66325-91d1-4ade-a10d-bfef52015ca3" },
+]

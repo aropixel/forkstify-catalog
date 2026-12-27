@@ -1,0 +1,416 @@
+format = 1
+
+[[release]]
+mbid = "30fdeb21-fa3a-41c4-8cdf-eb13591fcf9a"
+title = "Acknowledge Greatness"
+type = "album"
+date = "2007"
+tracks = [
+  { disc = 1, n = 1, title = "Royal Entrance", mbid = "d9128efe-ec9d-4cd7-b3a6-53231462f1dd" },
+  { disc = 1, n = 2, title = "Acknowledge Greatness", mbid = "73c3067f-db1c-4cb6-ae2c-62484a737a54" },
+  { disc = 1, n = 3, title = "Greatest Story Ever Told", mbid = "e6b2bb5d-f5bd-4fa0-9b79-2a694001646e" },
+  { disc = 1, n = 4, title = "Street Anthem", mbid = "c6590767-deb1-46b3-9129-5811f545b387" },
+  { disc = 1, n = 5, title = "Bootleggers (skit)", mbid = "ca0cc32d-74c8-42d5-b803-4bf15d48ef9a" },
+  { disc = 1, n = 6, title = "Full Metal Jacket", mbid = "de96fed0-7a24-466d-a302-8b6227432a0a" },
+  { disc = 1, n = 7, title = "Queens Representatives", mbid = "7a59625a-d74c-464d-afce-2dc9e831635c" },
+  { disc = 1, n = 8, title = "Mash Out Connections", mbid = "a0689f72-9067-4b67-89c1-9c9991a4a910" },
+  { disc = 1, n = 9, title = "Major League", mbid = "804676ad-858e-4262-a09b-4fbc836194f2" },
+  { disc = 1, n = 10, title = "24 Vs the Wire Pt 1 (skit)", mbid = "c5f8f6a1-a07e-44d2-8cb5-9c15149be0c6" },
+  { disc = 1, n = 11, title = "Fallen", mbid = "23a4735f-fe8d-4bd1-ad7d-4dff6e194565" },
+  { disc = 1, n = 12, title = "It's Like", mbid = "7b43bb87-f3e3-402b-bbbb-a5b2ae8b8e2d" },
+  { disc = 1, n = 13, title = "Runnin' Around", mbid = "f9a66414-5f64-45ac-9495-afd1fe13eb69" },
+  { disc = 1, n = 14, title = "Rockin Chair", mbid = "0dec6697-4cae-4bb8-ad43-d09b03711dc9" },
+  { disc = 1, n = 15, title = "Timeless Greatness", mbid = "f4815269-09c6-4943-a5d5-6532edc8f841" },
+  { disc = 1, n = 16, title = "Ebay Vic's (skit)", mbid = "de5a5a96-3de9-4f51-9929-f18585be473c" },
+  { disc = 1, n = 17, title = "Stay Sharp", mbid = "1fa9b0cc-7128-4da3-a987-aaf8ba462f12" },
+  { disc = 1, n = 18, title = "Change", mbid = "b059f4d6-bacb-42c7-8306-824f5069d87c" },
+  { disc = 1, n = 19, title = "Fed Up", mbid = "a78362e2-4aab-45d5-89c9-e149b15a2135" },
+  { disc = 1, n = 20, title = "Desert", mbid = "38bc26cf-3cc1-47c4-9e13-d3b108d802eb" },
+  { disc = 1, n = 21, title = "U.N.I.", mbid = "8157638c-cbd5-4a2f-af89-9b39c1cfe586" },
+  { disc = 2, n = 1, title = "What You Got (skit)", mbid = "850a2e5f-6ddd-4bdd-8b09-6ee1364508df" },
+  { disc = 2, n = 2, title = "Rare Species on Earth", mbid = "7d7e4d1a-3f05-4dc3-94e4-b8121a811f46" },
+  { disc = 2, n = 3, title = "Pullin Cards", mbid = "8268efed-ad81-4d36-802c-59f42637e6b9" },
+  { disc = 2, n = 4, title = "Wartime", mbid = "60d89901-6a17-425a-86a6-fd12768997d6" },
+  { disc = 2, n = 5, title = "Ur LA Connect ?!?!?!?!?!?!?!?!?", mbid = "bb8a6d08-a678-4afc-a28a-23d658d90a01" },
+  { disc = 2, n = 6, title = "If You Talked About Me", mbid = "23e97cc0-488e-4880-bcc6-cc33ba29531a" },
+  { disc = 2, n = 7, title = "Grim Reaper", mbid = "dc06d1fa-75ed-4b2a-903d-0cf4401bebb9" },
+  { disc = 2, n = 8, title = "Somebody", mbid = "42950f11-2c37-4926-ac90-a40f9e40c5e1" },
+  { disc = 2, n = 9, title = "NY vs NY (skit)", mbid = "e9e05ab2-9c6f-4b93-aabb-596339d559b6" },
+  { disc = 2, n = 10, title = "Subway Series", mbid = "b6b95888-a21e-489a-bfd1-b1a5f40ae348" },
+  { disc = 2, n = 11, title = "Terminator", mbid = "b02b7714-f7e0-4c47-85ee-55cc121642fc" },
+  { disc = 2, n = 12, title = "24 vs the Wire Pt 2 (skit)", mbid = "08440454-227e-4786-afd6-c351acfee145" },
+  { disc = 2, n = 13, title = "Lyrical Crack", mbid = "ad598b81-c85a-4830-8809-a9c7a4a0d803" },
+  { disc = 2, n = 14, title = "U Stupid", mbid = "1ade4c5b-32fc-4f9f-9ba2-01d66bf90920" },
+  { disc = 2, n = 15, title = "I'm Tired", mbid = "a3bd6c00-6312-4916-93e0-612a4b34cbf1" },
+  { disc = 2, n = 16, title = "24 vs the Wire Pt 3 (skit)", mbid = "362eefab-b76d-47c3-8467-5f4512d79019" },
+  { disc = 2, n = 17, title = "Coming 4 U", mbid = "06185f3a-befb-4d14-af6f-83515e57d738" },
+  { disc = 2, n = 18, title = "Numba", mbid = "ab053a91-09b2-48e6-8c37-610c34cd8ae3" },
+  { disc = 2, n = 19, title = "Sluts", mbid = "df33c229-ef4d-4ddc-856b-9a4941bc13fe" },
+]
+
+[[release]]
+mbid = "cff37656-60b8-4003-8d08-7b661989c3ab"
+title = "Self Induced Illness"
+type = "album"
+date = "2011"
+tracks = [
+  { disc = 1, n = 1, title = "Divine Introduction", mbid = "f279829a-5a4e-4bb7-a799-c1b377062c25" },
+  { disc = 1, n = 2, title = "Haywood", mbid = "ee945bb8-3879-471b-9bd1-bb1c92aac690" },
+  { disc = 1, n = 3, title = "Cash Is King", mbid = "1b3ad2cf-be77-45d8-b2d0-db35c8b30529" },
+  { disc = 1, n = 4, title = "Analyze the Elements", mbid = "2c54255f-b21a-42dc-9c72-52e9e211f875" },
+  { disc = 1, n = 5, title = "Wack Rap Niggas", mbid = "9d9e5803-dca4-4e7f-947f-c03bb2164635" },
+  { disc = 1, n = 6, title = "Steak With a Glass of Red", mbid = "76f2d6ba-57c0-4c21-ab78-24ee31dea6db" },
+  { disc = 1, n = 7, title = "Barbaric Madness", mbid = "98e9c85b-7822-4350-8fa1-04b0185b9439" },
+  { disc = 1, n = 8, title = "Heavy Cream", mbid = "38f16682-ab4f-4684-b5a1-a821cc1a5267" },
+  { disc = 1, n = 9, title = "What Kind of Life", mbid = "e422b431-a4b5-4757-93ef-2c61e9aa0c0e" },
+  { disc = 1, n = 10, title = "Typhoon Rap", mbid = "6ab18334-229c-4eb6-a9b4-75a0200aab19" },
+  { disc = 1, n = 11, title = "Got the Fever", mbid = "d9017974-0a35-4890-b4bc-09b350170d74" },
+  { disc = 1, n = 12, title = "7000 Thoughts", mbid = "5e777fd6-11d9-4e8d-baf0-102a6f6c1243" },
+  { disc = 1, n = 13, title = "Bout to Win Again", mbid = "f2156d16-36c8-449c-926b-a1c6dff8610a" },
+  { disc = 1, n = 14, title = "Outdoorsmen Intervention", mbid = "e657ee0b-08e5-47dc-aa7c-b6044e3316e6" },
+  { disc = 1, n = 15, title = "New York Where You At?!", mbid = "2985679f-e9f3-41f2-b925-a62fb1975046" },
+  { disc = 1, n = 16, title = "Still Golden", mbid = "57286687-055e-43ba-9785-2320b6219cef" },
+  { disc = 1, n = 17, title = "Ain't It Funky", mbid = "b3354918-8856-42f9-ab51-d6003a1d4311" },
+  { disc = 1, n = 18, title = "The Geneva Conference", mbid = "a397448e-f932-43b9-92fc-33a0411fe3e8" },
+  { disc = 1, n = 19, title = "Just Can't Win", mbid = "94785e90-d9d9-4edb-bf24-af020f703406" },
+  { disc = 1, n = 20, title = "Murder at 1600", mbid = "e723c6bc-7fec-4292-b0bd-1ae257f2982a" },
+  { disc = 1, n = 21, title = "Close Call", mbid = "fbb2f9e0-55b6-4c40-a069-3dc3940bf691" },
+  { disc = 1, n = 22, title = "Swiss Alps", mbid = "e7034688-db81-4661-adb5-2cbd086af113" },
+  { disc = 1, n = 23, title = "Crossroads", mbid = "2259e5d5-95ea-4218-adb5-8267338f5950" },
+  { disc = 1, n = 24, title = "Lost Souls", mbid = "cb4e8b78-1ae2-47b7-a7a9-c46b84c99fe8" },
+  { disc = 2, n = 1, title = "Live Shit", mbid = "ed5be612-33b3-486f-a21f-1e307954dd7b" },
+  { disc = 2, n = 2, title = "Day After Day", mbid = "a5ed9c56-d387-48a9-ac09-057e2d38db04" },
+  { disc = 2, n = 3, title = "Verbal Snapshots", mbid = "a9065ba7-b631-40f3-af5a-2a53bdf31924" },
+  { disc = 2, n = 4, title = "Clockwork", mbid = "c1ea9deb-5cad-4c94-ad7e-26751554a969" },
+  { disc = 2, n = 5, title = "Another Hustle", mbid = "0ad2c1b7-fa5b-4ff8-8436-60ef6f6e9201" },
+  { disc = 2, n = 6, title = "Respect My Honesty", mbid = "9193dc26-bcad-4b34-a423-56216452ce43" },
+  { disc = 2, n = 7, title = "Hennessy", mbid = "2181c331-643f-4c6e-bbfd-c92f3959937d" },
+  { disc = 2, n = 8, title = "Terminal Illness", mbid = "e7934657-0291-4cdb-a5a1-4974b5e2e7e6" },
+  { disc = 2, n = 9, title = "Gunslinger", mbid = "feb604a3-8f46-4f24-8972-b180f1af5c06" },
+  { disc = 2, n = 10, title = "Amigo aka We Stole Fire", mbid = "dd9f4079-6bc8-483a-8c34-57ce02803921" },
+  { disc = 2, n = 11, title = "Got the Recipe", mbid = "98a4e23c-eb7e-4dc5-b712-a105fe80a3b1" },
+  { disc = 2, n = 12, title = "Queens", mbid = "0eb3f9a5-1daa-4c29-9ff7-c041fd15949f" },
+  { disc = 2, n = 13, title = "Classic Material", mbid = "95c7c5d4-28ab-437f-9a4e-4f2d1a694c3c" },
+  { disc = 2, n = 14, title = "Makin' Stacks", mbid = "d4cbf918-16d5-47c7-8d22-a3f163c72f65" },
+  { disc = 2, n = 15, title = "They Scared", mbid = "f9427c38-3243-4356-92b1-0a36432a37bb" },
+  { disc = 2, n = 16, title = "Bangathon Park", mbid = "6bbcd654-0024-4e01-b065-cb8dbf3b921f" },
+  { disc = 2, n = 17, title = "Guidance", mbid = "2cc93031-7197-436d-a23f-fec6a8f784c1" },
+]
+
+[[release]]
+mbid = "740ce5d2-ced0-48d1-a56c-4dca20f1f63f"
+title = "Respect The Fly Shit"
+type = "album"
+date = "2012-06-28"
+tracks = [
+  { n = 1, title = "Fingerless Driving Gloves", mbid = "1a763779-84b8-43cf-9b59-f18ff427432e" },
+  { n = 2, title = "Drug Lords", mbid = "4d027c82-e095-4878-ae8a-98fcd1bd2efc" },
+  { n = 3, title = "Top Of The World", mbid = "e36c80ab-b930-4d48-a167-b352ab9e08f2" },
+  { n = 4, title = "Pan Seared Tilapia", mbid = "84f22db8-6380-4238-8f9a-a8d2f1d106e9" },
+  { n = 5, title = "Special Effects", mbid = "48ab2525-25f5-48f4-a7bf-56f770f3c49f" },
+  { n = 6, title = "BBQ Brisket", mbid = "67a82aa6-6806-450e-87e5-b05cf61176cb" },
+  { n = 7, title = "Grown Man Palettes", mbid = "9f3d95c9-7c1f-4dce-a181-5a1d49770305" },
+  { n = 8, title = "Peruvian Deserts", mbid = "386a1bbe-dc10-424f-afcf-ca13be08d2e3" },
+  { n = 9, title = "Juevos Rancheros", mbid = "0a8bbfd5-b4d3-4329-9a45-18b0442ed1ca" },
+  { n = 10, title = "Radioactive Tuna", mbid = "a8edb1c3-8599-48ff-b608-e944dd8a4770" },
+  { n = 11, title = "Lets Hold Hands", mbid = "9001416c-47bc-434f-9318-ed28e12169fa" },
+  { n = 12, title = "Peace Dad", mbid = "01c61a94-eb09-4546-8d53-770622063d27" },
+]
+
+[[release]]
+mbid = "83c8a762-8b7d-4c56-88b1-a014f7394518"
+title = "Mandatory Brunch Meetings"
+type = "album"
+date = "2012-12-06"
+tracks = [
+  { n = 1, title = "Mandated Participants", mbid = "796d2ba5-06c6-4bb0-b27c-b5631e6d934f" },
+  { n = 2, title = "10 Dollar Lap Dances", mbid = "753365c3-20ed-4bc1-9893-773ba7b0c24c" },
+  { n = 3, title = "Get That Money Black", mbid = "982ca075-30df-4992-8665-6b6314b04a58" },
+  { n = 4, title = "Kelly Kapowski", mbid = "40f22090-2417-4420-b5a3-50f3c42b47c0" },
+  { n = 5, title = "Thousand Dollar Gym Shoes", mbid = "8a3cce72-ee0b-49d9-81e6-fe48162b34a2" },
+  { n = 6, title = "Silk and Leather Rap", mbid = "171243a8-19cc-4eb8-a7a9-191345c9218e" },
+  { n = 7, title = "Cedar Plank Salmon", mbid = "18092a81-c198-4de3-b854-f1e4ce1d176b" },
+  { n = 8, title = "Beautiful Areolas", mbid = "90b2e009-c1ce-401c-a1f8-789218ddc45f" },
+  { n = 9, title = "Brand Name Marijuana", mbid = "38b0c42f-f585-4c56-94e0-b01f612f46d4" },
+  { n = 10, title = "Stewed Rabo", mbid = "8a546918-801c-41eb-a379-7f051b41012b" },
+  { n = 11, title = "Burgundy Guess Jeans", mbid = "068e93f5-b689-4bef-baaa-fa0b8c571692" },
+  { n = 12, title = "Persian Rugbys", mbid = "81d6f9bd-0b63-478a-9283-d86f0598ae2a" },
+  { n = 13, title = "Secret Angle", mbid = "7b8663b2-c020-4b64-a0f9-3b363da06632" },
+  { n = 14, title = "Brooklyn Queens Day", mbid = "ef3c76d7-5657-40c1-ab8a-2d3e4e76da56" },
+  { n = 15, title = "Carvel", mbid = "78af289d-9c47-4a18-9ccf-72464c1735d2" },
+  { n = 16, title = "Guns in the Playpen", mbid = "02a41fe3-ab10-440a-98cc-3cfff5bd5239" },
+  { n = 17, title = "FDR Music", mbid = "a6e41235-a6b6-46a9-b4bc-7eddcdaef9c0" },
+]
+
+[[release]]
+mbid = "a6ceb36a-812e-4165-8530-e77fed54245d"
+title = "Raw Cashmere EP"
+type = "ep"
+date = "2013-09-12"
+tracks = [
+  { n = 1, title = "Jalapeno Popcorn", mbid = "979c8047-547e-4d8a-ad7e-0ed3f5871abd" },
+  { n = 2, title = "Throw ’em Up", mbid = "af0f9a89-bb78-4cad-840e-7f558256b8e5" },
+  { n = 3, title = "Critical Thinking", mbid = "2eddb416-9b5b-4427-90c5-883f514435ed" },
+  { n = 4, title = "Supreme Knowledge", mbid = "ff733ded-5833-4e24-80f9-c55f52a6c85e" },
+  { n = 5, title = "Swordfish Parables", mbid = "4b95aea7-d848-4ee9-9ea8-97ffc9c683fe" },
+  { n = 6, title = "Handouts", mbid = "d862b675-2ae1-42ef-9421-3f6e22ae48d6" },
+  { n = 7, title = "Majestic Movements", mbid = "55313f7f-8026-4ce2-bb9b-052a7623d2f7" },
+  { n = 8, title = "Word on the Street", mbid = "c92c6672-4ac0-4b62-9348-f8ede5153ab9" },
+  { n = 9, title = "Guns in the Playpen", mbid = "3c65b7e6-0ccb-4f6e-91c2-333e050c583e" },
+  { n = 10, title = "Got the Fever", mbid = "63067cea-bf9d-4e60-8a15-1148dee8e2d7" },
+]
+
+[[release]]
+mbid = "6e00269c-7df7-46ed-8588-abe9dcc07974"
+title = "Silk Pyramids"
+type = "album"
+date = "2014-05-27"
+tracks = [
+  { n = 1, title = "100 MPH", mbid = "7d7eac5a-a0fc-4a2e-86c5-e8be0b85184e" },
+  { n = 2, title = "Love and Loyalty", mbid = "f715690e-7cff-4884-80f0-a3b8b78f0824" },
+  { n = 3, title = "Q.U. Cartilage", mbid = "47c1b839-e772-4377-b2fc-3c05026d1926" },
+  { n = 4, title = "Salmon Croquettes", mbid = "eb4d513a-8161-4d1d-9a62-9e8b92becb3e" },
+  { n = 5, title = "Can't Fuck 'em All", mbid = "9b2eeadc-c121-4d9b-a6c0-cf9da64fe93e" },
+  { n = 6, title = "Narcotics Anonymous", mbid = "9b1d62fa-9209-4960-a781-c378fc9c357d" },
+  { n = 7, title = "Honey Champagne Sorbet", mbid = "be1fe2b3-3572-44a4-a433-ee70fd6ccb76" },
+  { n = 8, title = "Street Hop", mbid = "7b52c1e8-22d1-4632-9f68-e4377f8801a7" },
+  { n = 9, title = "Aztec Blue", mbid = "6998066c-744d-479a-8854-f7718d94f56b" },
+  { n = 10, title = "I Need It All", mbid = "d3bf7d7b-f812-4574-b132-5cf6b1dfe402" },
+  { n = 11, title = "Where the $ At", mbid = "fc3c7cc5-7fbc-4f09-bcf6-ec10763126ab" },
+  { n = 12, title = "Silk Shirts and Yellow Gold", mbid = "1f286ce2-9ca6-4375-9b85-606c7961cdba" },
+  { n = 13, title = "Been Official", mbid = "8d90196a-e009-451c-b734-0652ddab69b8" },
+]
+
+[[release]]
+mbid = "462c35d3-22d1-4dbb-80e5-ae2915c2001b"
+title = "Piatto D'Oro"
+type = "album"
+date = "2016-05-03"
+spotify = "52AkIeqTjT3vuNAQTB3jVA"
+tracks = [
+  { n = 1, title = "Sauce", mbid = "fece75c0-580c-4389-989b-b1a5b17f3ab8" },
+  { n = 2, title = "Aggressive Metal", mbid = "a885adf7-1ff2-46bc-8d64-257d5f9436b8" },
+  { n = 3, title = "Badmon Ting", mbid = "28945b28-02b5-42ef-87db-ca5ec0cd87f1" },
+  { n = 4, title = "Vintage", mbid = "68501f75-27f3-4b74-a03f-c0f8b972b9fa" },
+  { n = 5, title = "Bonus Round", mbid = "b07fe0bb-00e4-417d-8383-ccfd3de52587" },
+  { n = 6, title = "Money In My Pocket", mbid = "8822b791-8f9b-4304-83d1-918971338e86" },
+  { n = 7, title = "Not Guilty", mbid = "7041b109-586e-4301-8bec-d5191e811cf2" },
+  { n = 8, title = "Live Ginger", mbid = "c3ef34f0-32f0-47ac-b6c6-c8545cb274d0" },
+  { n = 9, title = "Garlic and Oil", mbid = "f517692e-9394-422e-827e-1873162bb4d7" },
+  { n = 10, title = "Fuckin The Whole Crew", mbid = "54b86632-82fc-46f8-9dd0-0db588b553d8" },
+  { n = 11, title = "Hate", mbid = "e199df6e-60e8-45df-8bd2-83b3501714de" },
+  { n = 12, title = "Flexxin", mbid = "b2969559-bb9c-42d3-9f10-18b2f8017aef" },
+  { n = 13, title = "Dragon V.S. Wolf", mbid = "b043a0b8-9d63-411e-bc3c-58e0cf615df8" },
+  { n = 14, title = "Sweet Chick", mbid = "9b32d8f4-0d10-4139-9f15-18b4409bafb3" },
+  { n = 15, title = "Elevation", mbid = "5698bb0f-358e-4dc4-a430-f1cdef8b2cc5" },
+]
+
+[[release]]
+mbid = "cc3171d5-bb2c-4ae8-bd93-baf9da7b2bf4"
+title = "Gems from the Equinox"
+type = "album"
+date = "2017-10-15"
+tracks = [
+  { disc = 1, n = 1, title = "Camel Crush", mbid = "24cdd7a8-ddd0-435e-9479-0888ae42d036" },
+  { disc = 1, n = 2, title = "Street Religion", mbid = "3bba46f6-2a6e-468a-ba87-413f46771f7e" },
+  { disc = 1, n = 3, title = "Shea Stadium", mbid = "4e2bf824-4ea2-43c0-ab07-77a0062b9451" },
+  { disc = 1, n = 4, title = "Hashashin", mbid = "8e436e10-133e-49eb-8414-97e47f3f2950" },
+  { disc = 1, n = 5, title = "Aquatic Violence", mbid = "54eea2f1-6cda-43d3-91ec-d98472f2cd14" },
+  { disc = 1, n = 6, title = "151", mbid = "ad90082c-374d-47f4-8b6b-03dc9bc06870" },
+  { disc = 1, n = 7, title = "War Drums", mbid = "af609672-46a8-4a11-8140-c71635136166" },
+  { disc = 1, n = 8, title = "Szechuan Peppercorns", mbid = "5ce8718a-3957-48fb-b570-9e2e326982ef" },
+  { disc = 1, n = 9, title = "Redrum", mbid = "87e16fb3-15ef-4def-bce8-22689af4a0e9" },
+  { disc = 1, n = 10, title = "Murder Rap", mbid = "96efbeda-6032-41ed-8eac-fe672e9ff3ab" },
+  { disc = 1, n = 11, title = "Tension", mbid = "0447ddd4-f8f2-48a5-8d40-2029374bc31e" },
+  { disc = 1, n = 12, title = "Champion Style", mbid = "ab90a8ac-2bfd-4c40-8282-ca958ebde1df" },
+  { disc = 1, n = 13, title = "Frozen Angels", mbid = "93e5f200-7328-49f8-bfda-e24dfa9d772c" },
+  { disc = 2, n = 1, title = "Camel Crush", mbid = "74d4f3ca-6fb8-4bd9-825a-cb345ba202c2" },
+  { disc = 2, n = 2, title = "Street Religion", mbid = "ac541e58-97bf-49f9-9f87-83b0cb8eeefd" },
+  { disc = 2, n = 3, title = "Shea Statdium", mbid = "405d48d6-99d3-4421-8d1e-29b9550f6f31" },
+  { disc = 2, n = 4, title = "Hashashin", mbid = "d0357406-5872-4b34-9840-88395788ff9e" },
+  { disc = 2, n = 5, title = "Aquatic Violence", mbid = "68bb692b-710e-4921-b77f-1829519b917a" },
+  { disc = 2, n = 6, title = "151", mbid = "ef9149ef-e239-4cac-9560-c4631ae1e10c" },
+  { disc = 2, n = 7, title = "War Drums", mbid = "22650100-10ee-45eb-8855-bc23c3ac9587" },
+  { disc = 2, n = 8, title = "Szechuan Peppercorns", mbid = "66db0bc5-6b09-47c4-8d6d-875759d1d213" },
+  { disc = 2, n = 9, title = "Redrum", mbid = "ea7e6902-1fec-402f-bd1e-c827d0c9ed11" },
+  { disc = 2, n = 10, title = "Murder Rap", mbid = "289cd971-9f13-440e-8bde-e8ac107b889c" },
+  { disc = 2, n = 11, title = "Tension", mbid = "2fdd56ee-e6a1-4cd4-88e1-2343c7cf0aa5" },
+  { disc = 2, n = 12, title = "Champion Style", mbid = "c29994fb-7e84-45ee-8993-5414aceb9b1e" },
+  { disc = 2, n = 13, title = "Frozen Angels", mbid = "03b60917-a7ec-4d7f-9c1e-168ca8e85d9b" },
+]
+
+[[release]]
+mbid = "0831597e-2cee-4e22-bf0d-d2091f732a6e"
+title = "Glass"
+type = "album"
+date = "2018-03-30"
+tracks = [
+  { n = 1, title = "Tourneau", mbid = "fe3d8f47-d76c-433c-9e18-02d7b4cab511" },
+  { n = 2, title = "Industrial Espionage", mbid = "aa71fcab-7bd7-445e-b40f-b43692caad88" },
+  { n = 3, title = "Champagne Scriptures", mbid = "8e4dc7f9-a092-498c-beb0-3487c7dee0b8" },
+  { n = 4, title = "5 Wagon", mbid = "8e93a211-a714-4b5f-8f29-9245fe49ce87" },
+  { n = 5, title = "Venetian Loafers", mbid = "715b8588-2cfd-43f2-b294-a77291376e9a" },
+  { n = 6, title = "41mm", mbid = "d11e8230-16a1-4790-a21a-6773dd4f011a" },
+  { n = 7, title = "Lexus in the Lobby", mbid = "ea3bd415-1949-43f0-b8eb-7b66231b54a9" },
+  { n = 8, title = "Steamed Monkfish", mbid = "1cd01102-7303-493b-863d-0122d81ebc19" },
+  { n = 9, title = "3 for 25", mbid = "afca6277-b62f-423b-ac8a-1e33aa94bf00" },
+]
+
+[[release]]
+mbid = "52c0cca5-d6bf-496f-b4f7-604be4c638e2"
+title = "Frozen Angels"
+type = "album"
+date = "2018-06-08"
+tracks = [
+  { n = 1, title = "Ghetto Stockbroker", mbid = "feb89bcc-4ac6-4e58-9924-f02b47eba9da" },
+  { n = 2, title = "Champion Style", mbid = "022812f5-d20e-41ab-bfb8-f90644b6eaf7" },
+  { n = 3, title = "Staircase Money", mbid = "563ab67a-9b61-42b1-b0d9-8bbe9dbfa269" },
+  { n = 4, title = "Frozen Angels", mbid = "6aeba718-e3c5-4e03-b20c-7882dc4daa89" },
+  { n = 5, title = "Kick Rocks", mbid = "bfce2982-b574-49c7-bcbb-cdccfbfcd161" },
+  { n = 6, title = "Northern Blvd", mbid = "5c74d2bf-bd5f-4e02-819c-3ab7f3fa2968" },
+  { n = 7, title = "Psychedelic Relic", mbid = "9f471110-1cbc-4e3e-a41e-1ad7396aa625" },
+  { n = 8, title = "Permanent Disfigurement", mbid = "d454c58f-a874-4911-bcd2-03b04d95e657" },
+]
+
+[[release]]
+mbid = "2507c200-e74e-446b-bca5-23a26a571b1d"
+title = "More Cashmere"
+type = "album"
+date = "2019-04-26"
+tracks = [
+  { n = 1, title = "Fly Counterparts", mbid = "71ad3952-6e55-4954-b007-ae93071efa6f" },
+  { n = 2, title = "Street Caviar", mbid = "a0c10ace-68c7-4c50-84e9-2dcf0eaed112" },
+  { n = 3, title = "Sidewalk Etiquette", mbid = "d9f94138-5cbb-49bc-9ac5-a5dad97a1d32" },
+  { n = 4, title = "Mind on Queens", mbid = "22246ef0-0268-45a1-8795-f07802d0b830" },
+  { n = 5, title = "Black Cumin Oil", mbid = "5ae01b11-e6b7-4b3e-8906-02b0de5ba594" },
+  { n = 6, title = "Burgundy", mbid = "304aa78b-9263-401b-a69c-a5a243bd3e02" },
+  { n = 7, title = "Summer Squash Yellow", mbid = "aa2f5ca4-d0c7-492f-8a78-3f6a69d8945f" },
+]
+
+[[release]]
+mbid = "4e77e8f1-930f-475e-bd08-ed20a479fc8d"
+title = "Nickel Plated Wordplay"
+type = "ep"
+date = "2019-08"
+tracks = [
+  { n = 1, title = "Return of Dat Hard Shit", mbid = "6bd2e7fb-11e5-4386-9326-05a12364dfe2" },
+  { n = 2, title = "Scalped", mbid = "b044ab41-02f3-48ce-9503-d925d8953bbb" },
+  { n = 3, title = "Stacked Wit Aces", mbid = "0456f909-ef4d-4a11-8d06-5d573d2e0689" },
+  { n = 4, title = "Mey Melody", mbid = "5dfe8b9f-9353-4938-b221-c7b041cc5da2" },
+  { n = 5, title = "Live For Today", mbid = "8f72f184-75df-46db-bc43-60e991ee96db" },
+  { n = 6, title = "Haters", mbid = "330191d5-bb16-4a74-9dfc-e3c5cc1c7814" },
+  { n = 7, title = "Philatrix", mbid = "5aa9a28d-8767-4598-bd6f-107d972b0c18" },
+  { n = 8, title = "Fighting", mbid = "ea287acc-c452-4b7a-8865-76938385f4d2" },
+]
+
+[[release]]
+mbid = "15ebf576-053b-469c-ac51-9b937ad35c78"
+title = "Members Only"
+type = "ep"
+date = "2019-09-06"
+tracks = [
+  { n = 1, title = "Aztec Snow Flakes", mbid = "ac3a1977-b585-4a15-8ed2-ad3b3158ef6c" },
+  { n = 2, title = "Gt3", mbid = "b2ac7aff-1aa5-4da0-8f44-1ff5837e28d8" },
+  { n = 3, title = "Wavy", mbid = "7a52ee06-bd73-45c2-bed2-c87c5755d0b6" },
+  { n = 4, title = "Blue Chinese", mbid = "9d67c4d1-53e1-4794-9fb4-fd8c6d851868" },
+]
+
+[[release]]
+mbid = "e0efcd01-f85d-4762-b4a6-c53402da36aa"
+title = "Glass 2.0"
+type = "album"
+date = "2020-06-19"
+spotify = "3Gc8e8iY7q4xRQ2xNwWdDw"
+tracks = [
+  { n = 1, title = "Poseidon’s Wrath", mbid = "2a438634-5862-4491-acdd-f732ec960ce0" },
+  { n = 2, title = "Root of Evil", mbid = "21f6c64d-8384-462f-b207-332d07049f67" },
+  { n = 3, title = "Yucca", mbid = "1ce19f36-0ffc-42b5-bc40-93bb5241b451" },
+  { n = 4, title = "Bail Money", mbid = "3f50b82a-d1c0-4348-8f7f-fb1c4f645c60" },
+  { n = 5, title = "Steamed Monkfish (remix)", mbid = "eb74db81-b622-4468-beba-30b569de95f1" },
+  { n = 6, title = "Ducati Dreams", mbid = "e34da1f8-615e-4812-bd84-3024d59fa2fd" },
+  { n = 7, title = "Brunch at the Breakers", mbid = "5cfae225-738d-4885-abd3-4a97151e73be" },
+  { n = 8, title = "G Shit", mbid = "f6d9bc87-7364-46d3-ac0f-0a372dea3b1d" },
+  { n = 9, title = "Jarlsberg", mbid = "3e772e3a-6dfa-4627-8d7e-ef245fa8ad82" },
+]
+
+[[release]]
+mbid = "e5c921e7-e985-4627-a540-16ab40d747ca"
+title = "Red Pesto"
+type = "single"
+date = "2022-07-22"
+spotify = "3dsoZmLrPizN05AKnEpV1O"
+tracks = [
+  { n = 1, title = "Red Pesto", mbid = "df9493c1-1808-4dca-ade1-d2b7b8f4783b" },
+]
+
+[[release]]
+mbid = "3d9a12d3-9228-4b08-a3be-c20c5d22351b"
+title = "Black Vladimir"
+type = "album"
+date = "2022-08-26"
+spotify = "0nFpUBTqLcF3ZMBfdeqS9v"
+tracks = [
+  { n = 1, title = "Black Pinot", mbid = "e14a7f53-ea76-4286-8dce-5f0886defb83" },
+  { n = 2, title = "Broken Rubberbands", mbid = "f7cbf5b8-0304-4c65-82e2-53f45f0cd686" },
+  { n = 3, title = "Airplane Mode", mbid = "67f830e6-9069-4ede-a3d5-6dc947b2401b" },
+  { n = 4, title = "Conflict Resolution", mbid = "6c6889c0-7952-44e3-89c6-3a485d325207" },
+  { n = 5, title = "Red Pesto", mbid = "9dbf072e-a5f7-4056-8297-b0ff03fadb0f" },
+  { n = 6, title = "Valedictorians", mbid = "518c3a7c-a452-4016-9f29-9fd2ed72b692" },
+  { n = 7, title = "Chicken Chinese", mbid = "13ebe489-9d8c-4282-b967-95f693a5443f" },
+  { n = 8, title = "Nigerian Vegetables", mbid = "3af28471-9b2d-4c9b-82ef-769f1597135b" },
+  { n = 9, title = "Trigger Point Therapy", mbid = "aafb4bfe-33f3-4b50-ade6-17cc309e0988" },
+  { n = 10, title = "Raspberry Crush", mbid = "d07ff712-fa5d-4045-9e71-a59fa5307e73" },
+  { n = 11, title = "Lavish Vision", mbid = "6e0680da-054b-479c-9a98-8b35d250ac2b" },
+  { n = 12, title = "Oversized Luggage", mbid = "ccc0fb08-2e77-4dc4-bcde-366171d184e2" },
+  { n = 13, title = "Top Grain Leather", mbid = "24f1b3d5-6094-4eac-a17f-207211972b77" },
+  { n = 14, title = "G Talk", mbid = "aec90fc2-052f-47a8-bc88-7edd363362a5" },
+  { n = 15, title = "Ridin Dirty", mbid = "9390e0d4-8906-430b-bb3b-d7330ce711b1" },
+]
+
+[[release]]
+mbid = "3137474c-eecb-426a-8982-1e5a68e24fcf"
+title = "Champagne for Breakfast"
+type = "album"
+date = "2023-04-07"
+spotify = "5pA2URj3rPHWDoSnInQpjD"
+tracks = [
+  { n = 1, title = "Quicksand", mbid = "e6fd7669-c117-4006-a31b-c4c6f6244808" },
+  { n = 2, title = "Fresh Out the Water", mbid = "0b470652-bf26-4344-af67-f0bb38925893" },
+  { n = 3, title = "Szechuan Capital", mbid = "378ffcb6-8b75-4a73-b611-a43631e12593" },
+  { n = 4, title = "Midnight Silk", mbid = "89f4cd2a-1b86-43e7-adaf-e436e9cac4b7" },
+  { n = 5, title = "Sunday Driving", mbid = "3bce17eb-d05b-4a40-8542-9a2cd94b347e" },
+  { n = 6, title = "Big Money", mbid = "94df6ea4-c0e6-4427-88b0-53ffb0541bb5" },
+  { n = 7, title = "Evolution", mbid = "384d36a6-6461-4299-a6f1-c81cb5b2accf" },
+  { n = 8, title = "Dom VS Cris", mbid = "e0c52f76-cd8d-4958-8c4f-a6e7db5305c7" },
+  { n = 9, title = "Holographic Rhetoric", mbid = "dbd2c1dc-1a52-4dc6-a4cb-8f9a5aa034c7" },
+  { n = 10, title = "Pop Clink Fizz", mbid = "ffff618c-7642-4a93-9c21-801b962fa2b3" },
+  { n = 11, title = "OD Wilson", mbid = "9de1fc6c-15fb-4c45-b421-f5cb6fdc4e6b" },
+  { n = 12, title = "African Pompano", mbid = "381f6249-0dca-4d65-a961-924319479a75" },
+  { n = 13, title = "Triple M Airlines", mbid = "b69640cb-89aa-4169-9004-9e72c57fb303" },
+  { n = 14, title = "One of Them Ones", mbid = "30dcf29e-4ee3-4b5d-a4e6-89a2fc1dcaa8" },
+  { n = 15, title = "Wild Salmon", mbid = "3322d6dd-d148-44e4-a0ba-b3be8b99a6b6" },
+]
+
+[[release]]
+mbid = "f914f7bf-7c05-4308-a206-5bbc0b3e6141"
+title = "Champagne for Breakfast (Dusted Edition)"
+type = "album"
+date = "2025-02-28"
+spotify = "0pP11JATd5JwmjoYksEjjb"
+tracks = [
+  { n = 1, title = "Quicksand (Dusted)", mbid = "62f8192c-235e-4fb1-bfc7-ab88c08f7fe9" },
+  { n = 2, title = "Fresh Out The Water (Dusted)", mbid = "fa79d3b2-21a9-4e1f-9554-ee3ca5feb24f" },
+  { n = 3, title = "Szechuan Capital [Dusted]", mbid = "4d8dcba1-4017-4331-933e-7a8c449d4f2e" },
+  { n = 4, title = "Midnight Silk (Dusted)", mbid = "8b0f2792-49da-4da6-a1f4-d9a01cfeafab" },
+  { n = 5, title = "Sunday Driving (Dusted)", mbid = "4eaea5f4-4d54-42db-8e7a-282c629235f0" },
+  { n = 6, title = "Big Money (Dusted)", mbid = "678eca04-ac75-4bfe-a00e-b9bf4425fdca" },
+  { n = 7, title = "Evolution (Dusted)", mbid = "2db6f99f-5d09-4c4d-97db-b076acc19466" },
+  { n = 8, title = "Dom VS Cris (Dusted)", mbid = "ad416348-dd39-4390-89fd-bdf3f8dfa686" },
+  { n = 9, title = "Holographic Rhetoric [Dusted]", mbid = "c3ab9ef2-95af-43ba-83c9-a0c743733598" },
+  { n = 10, title = "Pop Clink Fizz (Dusted)", mbid = "e90c49e4-aed7-4ef8-a70f-c5d24ee3a174" },
+  { n = 11, title = "OD Wilson (Dusted)", mbid = "058c6f1a-5d15-438a-a160-9a1b8977365b" },
+  { n = 12, title = "African Pompano (Dusted)", mbid = "cf7b19f6-f8ed-4a7a-a08a-45441da61041" },
+  { n = 13, title = "Triple M Airlines (Dusted)", mbid = "b2a141cf-6704-49b3-b216-ec417c1a7323" },
+  { n = 14, title = "One Of Them Ones (Dusted)", mbid = "a002e0ea-61fc-4c3c-a032-547ba57248e7" },
+  { n = 15, title = "Wild Salmon (Dusted)", mbid = "bda43459-de2b-46be-b03f-eb8f18e80482" },
+]

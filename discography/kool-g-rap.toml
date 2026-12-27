@@ -1,0 +1,533 @@
+format = 1
+artists = [
+  "852665bd-7089-4119-a77d-251162346b4c",  # Kool G Rap
+  "1c4d0b69-9dc2-4f1a-9913-eb0d8114d5a5",  # Kool G Rap & 5 Family Click
+  "fe9fdc3a-107c-46aa-8610-86b1e92c135e",  # Kool G Rap & DJ Polo
+]
+
+[[release]]
+mbid = "7de8951c-8ffd-3627-9fc0-1c97680e2c85"
+title = "It’s a Demo"
+type = "single"
+date = "1986"
+tracks = [
+  { n = 1, title = "It’s a Demo", mbid = "70678d99-2fa3-4d28-b984-a92dbca0e6e2" },
+  { n = 2, title = "It’s a Demo (dub)", mbid = "c9f70a60-e61c-4834-945d-f1d5e267b2cc" },
+  { n = 3, title = "I’m Fly", mbid = "48f6f762-3d7d-43a9-9f91-f30609222308" },
+  { n = 4, title = "I’m Fly (dub)", mbid = "aee52f91-cdf7-46aa-8164-2311edde8063" },
+]
+
+[[release]]
+mbid = "d53cd2cb-eb08-3873-841c-3828e6fc4008"
+title = "Rikers Island"
+type = "single"
+date = "1987"
+tracks = [
+  { n = 1, title = "Rikers Island", mbid = "e8739d49-fb19-49d6-a280-dd7d9fd5261b" },
+  { n = 2, title = "Rhyme Tyme", mbid = "1bb83b95-45a7-428f-935e-ef85b001a8b8" },
+]
+
+[[release]]
+mbid = "499cf503-cb20-475c-b8b3-a188c8e4aed0"
+title = "Rikers Island / Rhyme Tyme"
+type = "single"
+date = "1987"
+tracks = [
+  { n = 1, title = "Rikers Island", mbid = "594856eb-3d63-49bc-a5f5-a88a55152bb5" },
+  { n = 2, title = "Rhyme Tyme", mbid = "546e4779-1add-4d58-a6b3-c049c6f03f9a" },
+]
+
+[[release]]
+mbid = "2c6295b9-126b-4be5-9eeb-57d499985d40"
+title = "Poison"
+type = "single"
+date = "1988"
+tracks = [
+  { n = 1, title = "Poison (Hip Hop version)", mbid = "bdac6237-fa67-43a8-a57a-279f309e064e" },
+  { n = 2, title = "Poison (dub version)", mbid = "d3f2686f-2e93-4521-bf4b-a2de23b95940" },
+  { n = 3, title = "Poison (radio version)", mbid = "98640650-5ce5-4152-974b-617ee9ffe726" },
+]
+
+[[release]]
+mbid = "4bc9b67e-d6fb-4e3e-b415-1da216025f9b"
+title = "Road to the Riches"
+type = "single"
+date = "1989"
+tracks = [
+  { n = 1, title = "Road to the Riches", mbid = "f4e51aac-3dbf-4ce8-9051-a2331d6ebf80" },
+  { n = 2, title = "Butcher Shop", mbid = "0be98179-554d-41c1-91b5-5752ff966879" },
+]
+
+[[release]]
+mbid = "75756a4b-ec25-3c32-8efc-a0dd92a68548"
+title = "Road to the Riches"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Road to the Riches", mbid = "daaeeae4-021e-4d2d-b1b1-2e0cb1892398" },
+  { n = 2, title = "It’s a Demo", mbid = "b363bffd-405f-42b2-8ff1-395fafca6e1e" },
+  { n = 3, title = "Men at Work", mbid = "8bf20715-a560-4e3a-9f1c-4b7998393278" },
+  { n = 4, title = "Truly Yours", mbid = "4fff0de7-907a-4c5d-a143-1bd74b9c0b73" },
+  { n = 5, title = "Cars", mbid = "153edc8a-fd89-4515-901a-0a2a5443b19a" },
+  { n = 6, title = "Trilogy of Terror", mbid = "6477aa79-0f40-4c5f-b841-ef4d1ba5b141" },
+  { n = 7, title = "She Loves Me, She Loves Me Not", mbid = "52f8e2f5-b78b-47fa-8902-2102f3e351a8" },
+  { n = 8, title = "Cold Cuts", mbid = "8d4b82f9-c39c-43dd-b97e-cfbfb75cfb8c" },
+  { n = 9, title = "Rhymes I Express", mbid = "abff50c7-aece-463c-9fd4-777793637fbf" },
+  { n = 10, title = "Poison", mbid = "e191b1c6-eea5-49b0-801f-673209bc9e4f" },
+  { n = 11, title = "Butcher Shop", mbid = "0be98179-554d-41c1-91b5-5752ff966879" },
+]
+
+[[release]]
+mbid = "86143dde-189f-3a31-aeb8-718b5a5e0d2a"
+title = "Wanted: Dead or Alive"
+type = "album"
+date = "1990-08-14"
+tracks = [
+  { n = 1, title = "Streets of New York", mbid = "3f924981-ecea-46d7-b3d8-83d3c7245219" },
+  { n = 2, title = "Wanted: Dead or Alive", mbid = "270c14f2-92d9-4263-a0a8-e21be757b4be" },
+  { n = 3, title = "Money in the Bank", mbid = "35a05b43-6097-4a97-952e-1b7ad86a4ed7" },
+  { n = 4, title = "Bad to the Bone", mbid = "159b6579-8000-4251-bbd3-df4aa1af9352" },
+  { n = 5, title = "Talk Like Sex", mbid = "f1f554a9-4162-4d7a-8f5b-030b38a51b05" },
+  { n = 6, title = "Play It Again, Polo", mbid = "5f1de1cf-ef99-4d97-abc3-c3c1c5a47f76" },
+  { n = 7, title = "Erase Racism", mbid = "ce469a47-6359-46f2-8294-50d713715d78" },
+  { n = 8, title = "Kool Is Back", mbid = "96b0aa34-eb2f-4118-8f60-9429073ef911" },
+  { n = 9, title = "Play It Kool", mbid = "a17e5d35-472a-4ed1-ac25-ac235604ae7c" },
+  { n = 10, title = "Death Wish", mbid = "ace3e63a-0389-4cca-a7dd-4c8f6023f252" },
+  { n = 11, title = "Jive Talk", mbid = "145a368f-6955-4749-a176-f4691eab728d" },
+  { n = 12, title = "The Polo Club", mbid = "127488a5-3b36-4f77-8244-85c779629309" },
+  { n = 13, title = "Rikers Island", mbid = "e8739d49-fb19-49d6-a280-dd7d9fd5261b" },
+]
+
+[[release]]
+mbid = "78a18ea3-2332-4cd1-a68f-7b4072b09505"
+title = "Bad to the Bone"
+type = "single"
+date = "1991"
+tracks = [
+  { n = 1, title = "Bad to the Bone (street remix)", mbid = "0f1212c8-8962-46ac-8f85-05b30a07e0ab" },
+  { n = 2, title = "Bad to the Bone (radio remix)", mbid = "6d259af8-9523-4b81-8f02-c247299e8ae4" },
+  { n = 3, title = "Bad to the Bone (dub)", mbid = "3af8bbba-a251-4b0a-851d-d45b6fa33155" },
+]
+
+[[release]]
+mbid = "2b12249b-5951-4194-a85e-5356343edfbe"
+title = "Ill Street Blues"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "Ill Street Blues (Illest version)", mbid = "58db88a1-4c25-4897-85d4-8f55f63f8819" },
+  { n = 2, title = "Ill Street Blues (a cappella version)", mbid = "f7dc9207-c6f7-440a-9166-5a902239b787" },
+  { n = 3, title = "Ill Street Blues (instrumental)", mbid = "9fbc0290-853f-4716-bba9-6442730e4c73" },
+  { n = 4, title = "F*@k U Man", mbid = "7c814435-638c-494f-b1e0-5efad10bfe34" },
+]
+
+[[release]]
+mbid = "b711a4c2-41f8-37b9-ae2b-76b9d46c4db1"
+title = "On the Run"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "On the Run (Dirty Al Capone Version)", mbid = "56c8d77a-cd31-4622-b314-2f0171a4a938" },
+  { n = 2, title = "On the Run (Instrumental Al Capone)", mbid = "79d17cc1-503e-44b1-8768-95c7e182622a" },
+  { n = 3, title = "On the Run (A Cappella Al Capone)", mbid = "e55d108c-e464-4dbd-a339-fb4aa83ca730" },
+  { n = 4, title = "On the Run (Dirty Untouchable Version)", mbid = "0aefd506-bdc9-447c-9961-8fffec44457a" },
+  { n = 5, title = "On the Run (Instrumental Untouchable)", mbid = "1dc99200-9d0b-424f-b4e8-c9c3cd29f90e" },
+  { n = 6, title = "Straight Jacket (Album Version)", mbid = "06b6f1ba-afdb-4456-87f0-fa1e8e153e78" },
+]
+
+[[release]]
+mbid = "5f94da82-88a5-3c77-a965-d9660839bbcd"
+title = "Live and Let Die"
+type = "album"
+date = "1992-11-24"
+tracks = [
+  { n = 1, title = "Intro", mbid = "a0efd095-96df-4ece-9f92-c46c1bb75264" },
+  { n = 2, title = "On the Run", mbid = "b4f71a5a-4836-4d33-9af6-bfc7d3dab168" },
+  { n = 3, title = "Live and Let Die", mbid = "7f954f2e-1583-494b-b5be-540ef304ca62" },
+  { n = 4, title = "Crime Pays", mbid = "029f353d-7bae-47ca-8d94-3866d27cca7d" },
+  { n = 5, title = "Home Sweet Home", mbid = "22b0ff1c-16c3-405c-abdc-cc55952d12c7" },
+  { n = 6, title = "Train Robbery", mbid = "2670ea18-3d80-4c26-8a7e-e5c337147875" },
+  { n = 7, title = "#1 With a Bullet", mbid = "c367d4f7-b0c7-4075-a919-b5f23d35a933" },
+  { n = 8, title = "Operation CB", mbid = "4b4c0e2c-628b-4109-8d32-a0d766a61fd5" },
+  { n = 9, title = "Straight Jacket", mbid = "06b6f1ba-afdb-4456-87f0-fa1e8e153e78" },
+  { n = 10, title = "Ill Street Blues", mbid = "b99d52c9-ed94-4a20-b515-4cefa342ca66" },
+  { n = 11, title = "Go for Your Guns", mbid = "5a9a3d7d-6842-467c-b5db-3f92df2f111f" },
+  { n = 12, title = "Letters", mbid = "bf1fccc9-ad23-46ed-bee8-5f64e029bf24" },
+  { n = 13, title = "Nuff Said", mbid = "777ea678-98c6-4320-97ec-e9309e5d18e3" },
+  { n = 14, title = "Edge of Sanity", mbid = "1501a4ac-c702-4346-ae04-a68503964fe4" },
+  { n = 15, title = "Fuck U Man", mbid = "7c814435-638c-494f-b1e0-5efad10bfe34" },
+  { n = 16, title = "Still Wanted Dead or Alive", mbid = "6a9578f9-496d-4f37-945c-13abd7dbc546" },
+  { n = 17, title = "Two to the Head", mbid = "b7bbfc23-a356-4f5d-8df5-a9d6fc79ac89" },
+]
+
+[[release]]
+mbid = "da4b41b5-ca6c-3ead-917c-96389418b6fd"
+title = "4, 5, 6"
+type = "album"
+date = "1995-09-05"
+tracks = [
+  { n = 1, title = "Intro", mbid = "bb03fa5f-d746-4bfe-bb23-f794b7a6ddc3" },
+  { n = 2, title = "4, 5, 6", mbid = "5ade17d2-2d93-485c-b053-b079b90e6a19" },
+  { n = 3, title = "It’s a Shame", mbid = "b76468fb-ff39-4c76-a8ff-94a1368fc73c" },
+  { n = 4, title = "Take ’em to War", mbid = "eebd8a1b-2b58-428a-8cef-03ccd10c32f8" },
+  { n = 5, title = "Executioner Style", mbid = "eb489307-4baa-48a9-bcb1-ffcdd77d78c7" },
+  { n = 6, title = "For da Brothaz", mbid = "ba0bad12-1a88-4a17-b673-fe586db9ed46" },
+  { n = 7, title = "Blowin’ Up in the World", mbid = "4596933f-6fa0-4fd4-8280-e61b30b5536b" },
+  { n = 8, title = "Fast Life", mbid = "d6b90c07-f891-4f4e-9fc4-ad14ee4ef591" },
+  { n = 9, title = "Ghetto Knows", mbid = "9a07a41b-2d89-4703-9576-e6cbea12f0b7" },
+  { n = 10, title = "It’s a Shame (Da Butcher’s Mix)", mbid = "1e4ccbae-96a7-4219-a1e4-05fe407388cb" },
+  { n = 11, title = "Money on My Brain", mbid = "0150f6b6-56a2-4337-956e-ae012e04d8e4" },
+]
+
+[[release]]
+mbid = "5571e560-fb8e-368d-8326-bd881f4fddb9"
+title = "Roots of Evil"
+type = "album"
+date = "1998-10-20"
+tracks = [
+  { n = 1, title = "Intro", mbid = "5b08fe6f-7a52-48e6-8613-30ba57f064c9" },
+  { n = 2, title = "Hitman's Diary", mbid = "c3b7d68a-8ee8-4431-86be-1baa78d59303" },
+  { n = 3, title = "One Dark Night", mbid = "abd53989-f3f9-4094-98e0-5bfa4607744e" },
+  { n = 4, title = "Foul Cats", mbid = "9a871173-57a8-45c3-9785-9458e991c337" },
+  { n = 5, title = "Tekilla Sunrise", mbid = "cad67974-960d-4b11-8f13-d568d97a93da" },
+  { n = 6, title = "At da Wake", mbid = "4503c1da-9039-435b-b8a6-bb2ff74232d6" },
+  { n = 7, title = "Home Sweet Funeral Home", mbid = "6516bf80-8aef-4cc7-a06e-3d7fe49d640c" },
+  { n = 8, title = "Mobsta's", mbid = "6fac08b8-8e1d-40f2-8952-c48f2a8fa631" },
+  { n = 9, title = "Let the Games Begin", mbid = "79e077ee-4e38-404e-8f89-418e1e27b3bf" },
+  { n = 10, title = "Thugs Love Story (Chapter I, II, III)", mbid = "ecc882dc-cb78-4cb3-8bd6-8a1d96c00bec" },
+  { n = 11, title = "Da Bosses Lady", mbid = "8b03f404-3362-4a81-a99e-cfe46fced4b9" },
+  { n = 12, title = "Mafioso", mbid = "77a2e759-e345-48f8-9d0e-623c5ab515e9" },
+  { n = 13, title = "Thugs Anthem", mbid = "7e4014b9-77d7-4c0d-910e-a36f98015c6d" },
+  { n = 14, title = "Da Heat", mbid = "729047d3-0b26-46d1-9daf-223dfbdbcfe6" },
+  { n = 15, title = "Can't Stop the Shine", mbid = "cf6de7fa-d14e-48f6-a863-010f029ce797" },
+  { n = 16, title = "Cannon Fire", mbid = "de808c67-0a96-4db7-8c4d-87ceef10d35a" },
+  { n = 17, title = "Outro", mbid = "a514a911-94f8-4654-aeea-ecb3ac4f0cd7" },
+  { n = 18, title = "Daddy Figure", mbid = "b04eedcb-8166-4a1d-b963-a71c5dfa3a73" },
+]
+
+[[release]]
+mbid = "47709f4a-c4db-4066-b9f3-3e6a628084cb"
+title = "Symphony 2000"
+type = "single"
+date = "1999"
+tracks = [
+  { n = 1, title = "Symphony 2000 (radio edit)", mbid = "6c828aa4-ed3e-4901-9751-6e6d14de1c5e" },
+  { n = 2, title = "Symphony 2000 (album version)", mbid = "ca8a84c7-1576-49ee-aad0-9af32c8bec97" },
+  { n = 3, title = "Symphony 2000 (instrumental)", mbid = "04bb8b57-3c99-4f79-951a-82980121606e" },
+  { n = 4, title = "Symphony 2000 (acapella)", mbid = "1fe7b009-92a5-44da-bfed-01e52bf38b9d" },
+  { n = 5, title = "Who Am I (radio version)", mbid = "cf8f5805-f465-4374-a2d4-a66247034afc" },
+  { n = 6, title = "Who Am I (album version)", mbid = "83f53cd9-4ecc-48c9-97c4-9af1bd1015d0" },
+  { n = 7, title = "Who Am I (instrumental)", mbid = "060e9c66-c4b8-4aed-9eb6-c5f59bc7c9a4" },
+  { n = 8, title = "Who Am I (acapella)", mbid = "45526e67-cf11-44e2-8927-e926d19452c2" },
+]
+
+[[release]]
+mbid = "568f75ad-19db-353d-9936-74539f1184f8"
+title = "The Streets / Thug for Life"
+type = "single"
+date = "2000"
+tracks = [
+  { n = 1, title = "The Streets (clean)", mbid = "76e899d6-ea9d-4589-a852-9a8f690b8436" },
+  { n = 2, title = "The Streets (dirty)", mbid = "811da20b-5940-4887-9b9e-1934f7afc1a0" },
+  { n = 3, title = "The Streets (instrumental)", mbid = "228b64b0-3de3-41f8-94f7-8a8d32899483" },
+  { n = 4, title = "Thug for Life (clean)", mbid = "7e1a661e-3cdb-4f05-97e0-00c573fab69f" },
+  { n = 5, title = "First Nigga (clean)", mbid = "f7a9e8c3-f695-4583-850b-8e20f9376d6d" },
+  { n = 6, title = "First Nigga (dirty)", mbid = "0f5539b0-2504-498f-810d-5ab801197336" },
+  { n = 7, title = "First Nigga (instrumental)", mbid = "70698dbf-6aff-4b07-a637-6f25ff0ef5e7" },
+  { n = 8, title = "Thug for Life (clean)", mbid = "d3a30513-ea9f-4a02-82dd-249c890341ff" },
+]
+
+[[release]]
+mbid = "ce4f5588-bc41-3522-8c51-3b1482399c45"
+title = "My Life"
+type = "single"
+date = "2001"
+tracks = [
+  { n = 1, title = "My Life", mbid = "ce38ddc3-8530-4976-985c-ad493c0ac42c" },
+  { n = 2, title = "My Life (instrumental)", mbid = "73b419a5-dfd4-4ff4-9913-245478e24258" },
+  { n = 3, title = "First Nigga (DJ Premier remix)", mbid = "806c0556-e939-4d4e-bb1e-30cfe77adc59" },
+]
+
+[[release]]
+mbid = "ea714fa2-75dc-3d79-9211-14338d13e6e3"
+title = "The Giancana Story"
+type = "album"
+date = "2002-11-26"
+tracks = [
+  { n = 1, title = "Thug for Life", mbid = "50b5ebe2-7236-4729-874d-c7eb9713ede4" },
+  { n = 2, title = "Where You At?", mbid = "a89983d4-0d77-4a4f-886e-93f970592dc8" },
+  { n = 3, title = "Holla Back", mbid = "f81cb164-200d-4b28-969b-8855030507cf" },
+  { n = 4, title = "It’s Nothing", mbid = "724657a7-c450-43d3-b9f2-8fcb3d8a1f3e" },
+  { n = 5, title = "Drama (Bitch Nigga)", mbid = "ed03c054-0605-4971-ba0c-355dbaf32ed2" },
+  { n = 6, title = "Thug Chronicles", mbid = "c077ce7f-8051-472b-bf2a-2876b045a368" },
+  { n = 7, title = "Blaze Wit Ya’ll", mbid = "1b0f4c12-0735-4e01-89a9-3f1622cc6ff5" },
+  { n = 8, title = "Black Widow", mbid = "1d8b64a0-1725-4331-989e-c27c2b42ed06" },
+  { n = 9, title = "Fight Club", mbid = "3fbbe9f1-520c-442c-9ef4-dd56a2d96cf1" },
+  { n = 10, title = "My Life", mbid = "ebb7b28d-c464-4c77-a6aa-cc83aaebd316" },
+  { n = 11, title = "Good Die Young", mbid = "2b4fe0f9-366c-4894-abfd-3d1e075da25a" },
+  { n = 12, title = "The Streets", mbid = "4afc851a-1e8d-4313-b9ab-661417a893ff" },
+  { n = 13, title = "Gangsta Gangsta", mbid = "9ad426a4-59bc-4fe7-96c6-6328536a7dde" },
+  { n = 14, title = "My Life (remix)", mbid = "1d8d7373-4d6e-4adc-9657-94a5e0d9068c" },
+]
+
+[[release]]
+mbid = "afb0b716-ac39-37d0-b191-a6e1f26686cb"
+title = "Animal Rap"
+type = "single"
+date = "2003-01-28"
+spotify = "4TEVadFNeAaNGzxhVnjPoe"
+tracks = [
+  { n = 1, title = "Animal Rap (Arturo Gatti dirty mix)", mbid = "7bfeba49-fe74-445a-8c71-de9b8195c722" },
+  { n = 2, title = "Animal Rap (Micky Ward dirty mix)", mbid = "b99d2f5c-d5b0-4f25-b73f-2b3986419e0a" },
+  { n = 3, title = "Animal Rap (Arturo Gatti clean mix)", mbid = "6ba05f2d-50d3-4095-a8d7-2a7f0252e9bc" },
+  { n = 4, title = "Animal Rap (Micky Ward clean mix)", mbid = "c15bc2f0-0558-497e-8230-044c87802b20" },
+  { n = 5, title = "Animal Rap (Arturo Gatti instrumental mix)", mbid = "c8f38e53-1d10-418e-a7f3-a82a3130c984" },
+  { n = 6, title = "Animal Rap (Micky Ward instrumental mix)", mbid = "f0c1fa9d-f41e-4cc5-85e3-2a56956b85c8" },
+  { n = 7, title = "Animal Rap (Arturo Gatti a cappella mix)", mbid = "dc9651e1-285b-4975-84c8-bfcfd9f2d87b" },
+  { n = 8, title = "Vinnie Paz Interview with Fat Tony the Ill Sicilian", mbid = "89d7f055-ce22-406f-a206-32f69b71ac02" },
+]
+
+[[release]]
+mbid = "103629d8-d319-40f0-88f6-33e253ea5823"
+title = "Click of Respect"
+type = "album"
+date = "2003-10-21"
+tracks = [
+  { n = 1, title = "Intro", mbid = "ab4b301f-47bc-43f4-82f7-883576c0b5d0" },
+  { n = 2, title = "I Die 4 U", mbid = "51d57f3a-2294-4415-a296-7eef2ba4ad45" },
+  { n = 3, title = "Cold World", mbid = "8f1a1a05-2d72-492f-9cc3-ba1913dd5723" },
+  { n = 4, title = "Blackin Out", mbid = "a5a99edb-445e-460a-a418-00c495526452" },
+  { n = 5, title = "Breaker Breaker", mbid = "d601eddb-a405-4035-b85e-2e2a76982362" },
+  { n = 6, title = "Click of Respect", mbid = "17baae3d-904d-4a97-9e35-89b9de230718" },
+  { n = 7, title = "Get da Drop on Em", mbid = "57cc2f58-1fcf-4db8-9945-b2aa06066ab5" },
+  { n = 8, title = "Gully", mbid = "b4d61bab-d90f-42e7-a320-8fa3fc41db36" },
+  { n = 9, title = "On My Grind", mbid = "7bcc4361-3125-42a4-a154-7ef289440bda" },
+  { n = 10, title = "Pimped Out", mbid = "9f3d8982-7ea3-4467-b297-169beeb2f461" },
+  { n = 11, title = "Slide in My Whip", mbid = "21b334f3-5a84-4137-8ec5-6f2ca4ef52e2" },
+  { n = 12, title = "Air U Out", mbid = "5d7bf4f1-a1c3-41d9-a9b4-7125459a667a" },
+  { n = 13, title = "Niggah Nah", mbid = "fc908fa4-f588-4297-a9e3-b5f908ffc8db" },
+  { n = 14, title = "Sick Wit It", mbid = "228b302d-fcdd-4cb8-8894-a8808aa10b91" },
+  { n = 15, title = "Stop Playing Wit Me", mbid = "810bdb23-6d08-40fc-a3db-dcb31244ba45" },
+  { n = 16, title = "I Am What I Am", mbid = "a86c5d21-84d4-4be8-8c34-54874af53217" },
+  { n = 17, title = "Takin Over", mbid = "0bad4949-0fac-49b1-9bb1-03ad55cf838e" },
+  { n = 18, title = "Never Gonna Let You Go", mbid = "ce61ba09-f04a-4273-8003-0118f6ab9e15" },
+]
+
+[[release]]
+mbid = "73189c53-3674-3077-932e-b5ebc2d791ac"
+title = "Half a Klip"
+type = "album"
+date = "2008-02-05"
+spotify = "7vSrWUyI5nfjMNXbVfYvBK"
+tracks = [
+  { n = 1, title = "Risin Up", mbid = "0da4eac4-ac60-4dc6-a93f-87dea897740f" },
+  { n = 2, title = "Turn It Out", mbid = "1d87abd7-0ac9-4a18-b925-99bc535c5bea" },
+  { n = 3, title = "100 Rounds (original version)", mbid = "985e961d-94ae-4d43-bee4-f73b2aaf5c52" },
+  { n = 4, title = "The Life", mbid = "3350864a-1dcc-4b82-9c74-128b6b66562b" },
+  { n = 5, title = "Typical Nigga", mbid = "ef392214-69a1-4e59-91f7-4d75363527cb" },
+  { n = 6, title = "What's More Realer Then That", mbid = "c480d0a5-a519-4807-8230-2f417bef04c8" },
+  { n = 7, title = "I Feel Bad for You Son", mbid = "dcc4bae6-9011-4866-bbf1-b55b319a2bc5" },
+  { n = 8, title = "With a Bullet", mbid = "19d8053b-f87f-404a-b00f-6127ecd9ead6" },
+  { n = 9, title = "On the Rise Again", mbid = "3c68e8e6-96fb-460c-b47e-498765d6f7e2" },
+  { n = 10, title = "What's More Realer Then That (remix)", mbid = "2b8f9ed2-bad6-49a3-b1ef-95dd110b14f9" },
+  { n = 11, title = "On the Rise Again (clean version)", mbid = "7b8d8ab7-778f-4b7c-bfa0-980f7e73cdf5" },
+]
+
+[[release]]
+mbid = "cc1c02fe-5b2f-4020-886e-bd8b8a9dfd69"
+title = "The Originator"
+type = "album"
+date = "2009-04-28"
+spotify = "3tDsRGgGZmyJzFOZmZBMb3"
+tracks = [
+  { n = 1, title = "Another Day", mbid = "14594d74-8cc9-4bf3-83b6-2d1fa089ea03" },
+  { n = 2, title = "Talking to the People", mbid = "abf2b264-3177-4eea-ad31-281e74b22296" },
+  { n = 3, title = "Talking to the People Pt.2", mbid = "1c853851-7de3-480e-af65-450bc0368bda" },
+  { n = 4, title = "Long Live G Rap", mbid = "b75b0c34-ea2d-4ad2-a71c-725e06bd532f" },
+  { n = 5, title = "Rising Up", mbid = "9d08ab0d-60fc-4774-a4fd-77898cff9ece" },
+  { n = 6, title = "Playas Playa", mbid = "b02112db-fb86-492d-89a9-8d9c0beb044b" },
+  { n = 7, title = "The Life", mbid = "319a5482-b95f-40ef-b2e5-39da405eb3b4" },
+  { n = 8, title = "What’s More Realer Then That", mbid = "2cb4aec6-b91e-4bb8-bcb7-fc2f82dd16c9" },
+  { n = 9, title = "Hood Tales", mbid = "d6ba4e79-93be-4f6e-ae0b-c519bea9e660" },
+  { n = 10, title = "Major League", mbid = "c2f60d2f-66e1-49a3-8fb4-a5b57b929ea2" },
+  { n = 11, title = "4 in a Clip", mbid = "4b442160-82f1-4533-9e31-4e32cff6d409" },
+  { n = 12, title = "Gun Ho City", mbid = "c8bbbfa7-e3ef-41b3-819d-bb8b481ec350" },
+  { n = 13, title = "Letter P", mbid = "6cd2c87d-662a-4ef6-85ff-c983fd16d2ec" },
+  { n = 14, title = "OG Status", mbid = "f5ab3e6a-f74e-499c-909d-d94ae0c553ba" },
+  { n = 15, title = "Block Is Hot", mbid = "4a60c231-648f-4983-801f-5771ca6cf15f" },
+  { n = 16, title = "Thought I Told You", mbid = "1a74ad14-0858-42fe-adb2-a2a848371430" },
+  { n = 17, title = "Queens", mbid = "8b0a8401-eaa7-41ca-9068-82bf745cc9b6" },
+  { n = 18, title = "Take a Loss", mbid = "6b0cc3e5-7695-44d8-a0e3-8274328fe2f1" },
+  { n = 19, title = "NYC", mbid = "b3a1b345-d13b-4a8c-a79a-1b9907bc5c99" },
+  { n = 20, title = "Murder Fam", mbid = "68bb075f-fa59-4183-a2da-27bac8435a74" },
+  { n = 21, title = "OZ", mbid = "adeeaab6-0cf5-47fc-9e2f-81eecfbd4dad" },
+  { n = 22, title = "Thug Connection", mbid = "ebbe2d6f-a227-4b9c-8f27-a41faa90c64e" },
+  { n = 23, title = "5 Deadly Venoms", mbid = "015715ba-7a75-4adb-959c-1c2ec419ed74" },
+  { n = 24, title = "Life in the Gutter", mbid = "427dbe96-8d7d-403a-a323-c20056ac9a9e" },
+  { n = 25, title = "China White", mbid = "73fd42fd-9f8d-4f05-a480-905ff920e68d" },
+  { n = 26, title = "No Ordinary", mbid = "a8ee35e4-b908-469b-99ca-8c25b5dad24c" },
+  { n = 27, title = "Unda My Wing", mbid = "988a1d8e-e54a-4653-ba9d-42e850c9e0ba" },
+]
+
+[[release]]
+mbid = "e1de3d18-6c81-4a93-8c2f-9c802d084184"
+title = "Tricks of the Streets"
+type = "single"
+date = "2011-02-04"
+tracks = [
+  { n = 1, title = "Tricks of the Streets", mbid = "2f7cabd8-5739-4f7b-a68e-9c1b9fcbb50d" },
+]
+
+[[release]]
+mbid = "f975cadd-36b2-433c-b0c0-e6682f42d120"
+title = "Riches, Royalty & Respect"
+type = "album"
+date = "2011-05-17"
+tracks = [
+  { n = 1, title = "Pimptro", mbid = "5d955a24-109d-41d3-a7a1-dd93e3092456" },
+  { n = 2, title = "Ya Chic Chose Me", mbid = "009619d9-a474-49f5-a132-cf1870b96e9e" },
+  { n = 3, title = "In Too Deep", mbid = "6c308853-cfec-463e-aca9-dab9ba8649c1" },
+  { n = 4, title = "70's Gangsta", mbid = "92607b8b-ee7b-4f4f-85fa-9c37d5aabffa" },
+  { n = 5, title = "Pillow Talk", mbid = "e1754360-817a-4360-8c4d-e985f4d5aff2" },
+  { n = 6, title = "The Meaning to Your Love", mbid = "3ccaa166-bc3f-4b5e-89af-5d7671ccbc36" },
+  { n = 7, title = "Sad", mbid = "30575f62-1b1c-4290-82e9-c8ecec7751b3" },
+  { n = 8, title = "Maggie", mbid = "065148cb-d94e-4b4e-9a2c-a6e46cb13944" },
+  { n = 9, title = "$ Ova Bitches", mbid = "db53d130-8f2d-4307-bc79-7a864221d944" },
+  { n = 10, title = "G On", mbid = "5cdb4c5d-0bab-4d96-aec4-0191f97500dc" },
+  { n = 11, title = "Pages of My Life", mbid = "b3f2502a-877e-4c94-9f9b-72c953ec88df" },
+  { n = 12, title = "Goin In", mbid = "841b801c-0e90-44b7-a190-68f3d775a8aa" },
+  { n = 13, title = "American Nightmare", mbid = "1c2d2251-832e-4455-b183-7479dbd96229" },
+  { n = 14, title = "Da Real Thing", mbid = "68cfd1e5-434f-4ab5-9353-bf36bd794de7" },
+  { n = 15, title = "Harmony Homicide", mbid = "97d444f6-d8da-40da-83b8-ec265f9981c7" },
+]
+
+[[release]]
+mbid = "49591c61-6476-4e06-aaa5-9d4704c4d8be"
+title = "Stichworte"
+type = "single"
+date = "2013-12-01"
+spotify = "5o9NhuUdRY8QXtA7SryHjk"
+tracks = [
+  { n = 1, title = "Stichworte", mbid = "8dc684c3-6105-4240-a7c0-3373716becf8" },
+]
+
+[[release]]
+mbid = "1b9cffa8-5bb2-4fcc-89aa-46da41a72022"
+title = "Wise Guys"
+type = "single"
+date = "2017-05-02"
+spotify = "62WUmIGUDBPuPihJ6uQsvZ"
+tracks = [
+  { n = 1, title = "Wise Guys", mbid = "586245d0-571f-4ef3-bf7c-2c439e965900" },
+]
+
+[[release]]
+mbid = "6b1fb889-a3b3-4184-8f37-69ee3997f266"
+title = "Capitol Hill"
+type = "single"
+date = "2017-05-18"
+spotify = "5X5wRLKOvFX30YRNjiIZCj"
+tracks = [
+  { n = 1, title = "Capitol Hill", mbid = "8706e125-377c-462e-baa2-f386b2c59f0b" },
+]
+
+[[release]]
+mbid = "074cbdb3-a130-44c2-88bf-e2913a9a5efe"
+title = "Out for That Life"
+type = "single"
+date = "2017-05-26"
+spotify = "1FTGMb1KhkvTTxKbZw61SD"
+tracks = [
+  { n = 1, title = "Out for That Life", mbid = "bfd39efa-c13e-4953-a802-8f49c01591c2" },
+]
+
+[[release]]
+mbid = "768caae2-be44-489b-9bd5-9946fb87cecb"
+title = "Return of the Don"
+type = "album"
+date = "2017-06-02"
+spotify = "0FYAUuwLQg2KrhJKVydnBU"
+tracks = [
+  { n = 1, title = "Return of the Don", mbid = "610d14bc-835a-498c-95ba-65db6ddb852b" },
+  { n = 2, title = "Mack Lean", mbid = "a1d06253-6e6f-49ba-a5fe-f3acad4a127d" },
+  { n = 3, title = "Criminal Outfit", mbid = "1671193e-b056-4d67-beb0-29ecddad3c9c" },
+  { n = 4, title = "Wise Guys", mbid = "586245d0-571f-4ef3-bf7c-2c439e965900" },
+  { n = 5, title = "Times Up", mbid = "65cf4975-4802-43ec-8242-7c61950b230d" },
+  { n = 6, title = "Out for That Life", mbid = "367bea4c-e9ea-49e4-a85c-5b8578b1edb7" },
+  { n = 7, title = "Capitol Hill", mbid = "8706e125-377c-462e-baa2-f386b2c59f0b" },
+  { n = 8, title = "Running", mbid = "65e24ba9-3201-43fe-8d78-a8ff6e4d0e01" },
+  { n = 9, title = "World Is Mine", mbid = "e495d179-d805-420a-8ab7-bac0709f9f83" },
+  { n = 10, title = "Popped Off", mbid = "3d624917-aae5-4374-9c62-f6e1eaabff19" },
+  { n = 11, title = "Rest in Peace", mbid = "62b5cd0f-e097-4db0-81e2-b24cae6eb68b" },
+]
+
+[[release]]
+mbid = "65637a06-408d-4b96-ac38-2f1cfce5dcbd"
+title = "Son of G Rap"
+type = "album"
+date = "2018-07"
+tracks = [
+  { n = 1, title = "Intro", mbid = "048f7072-76a4-4934-ab9e-cd3226d9a40e" },
+  { n = 2, title = "Upstate 2 Queens", mbid = "04cd3f6d-468b-463d-bcda-bba7e6ed239d" },
+  { n = 3, title = "Landmine", mbid = "2a247f7b-9d12-4542-8da3-8e8b916a3b4d" },
+  { n = 4, title = "Shame", mbid = "c6a275c1-96e7-466d-91d0-f9654458a7ab" },
+  { n = 5, title = "G Heist", mbid = "61044bcf-2059-45b0-8142-ce57da2827b0" },
+  { n = 6, title = "Dead or Alive", mbid = "0ca1efa2-cc85-4641-b8b6-741f9e53c190" },
+  { n = 7, title = "The Meeting", mbid = "59fe883f-438c-474e-97b9-efeee9bbc365" },
+  { n = 8, title = "Binoculars", mbid = "c0e455ab-365b-4b63-b7fe-b8e4644fd20c" },
+  { n = 9, title = "Nothing Gonna Change", mbid = "9a6afef8-2a7e-4a70-9bf9-8b85a51207e1" },
+  { n = 10, title = "Bricks at the Pen", mbid = "09b91209-3849-47cb-a615-97f2c3dbdd0b" },
+  { n = 11, title = "Flow Gods", mbid = "73e532ea-5f18-40ce-99c2-f4aecb9e7492" },
+  { n = 12, title = "Heartless", mbid = "1b6d6fdc-2ffa-4b8c-9357-e7f0827db9c4" },
+  { n = 13, title = "Honest Truth", mbid = "669f953f-e7e9-46d0-b8e8-d45c71d5a76e" },
+  { n = 14, title = "Young 1’s", mbid = "29ee5a7f-32bc-48b5-8f23-8bec71634764" },
+  { n = 15, title = "Aborted Child", mbid = "b4ee3f88-fde8-4d0c-b0b2-9f6cbb84c293" },
+]
+
+[[release]]
+mbid = "b5adaaae-dcb0-4cc9-87d8-29817ae51544"
+title = "Dragon Fire"
+type = "single"
+date = "2020-04-13"
+tracks = [
+  { n = 1, title = "Dragon Fire", mbid = "b17a494a-7eb4-44b8-bec3-d734b48cf43e" },
+]
+
+[[release]]
+mbid = "3fc4ad75-0b45-4e5f-83b6-c31f2ba9f5f6"
+title = "Diesel"
+type = "single"
+date = "2022-02-28"
+spotify = "7hDUZoGiUAyNUHsUQCOBsa"
+tracks = [
+  { n = 1, title = "Diesel", mbid = "67ab56a9-0fa6-4e76-8851-3d7b63e46598" },
+]
+
+[[release]]
+mbid = "ce514f21-daec-4978-b669-ae7f2ddd32d4"
+title = "Last Of A Dying Breed"
+type = "album"
+date = "2022-12-09"
+tracks = [
+  { n = 1, title = "Dying Breed", mbid = "e5c97e51-46dc-45d1-a30b-d1e4e0396f0d" },
+  { n = 2, title = "Scared Money", mbid = "2e994536-0a3d-4dd4-ba17-070c3f6f9588" },
+  { n = 3, title = "Never Be", mbid = "5bf207d8-753e-4049-a140-9d20cf8906c3" },
+  { n = 4, title = "Fly Till I Die", mbid = "d3def431-3887-46e4-b8c9-746a70433211" },
+  { n = 5, title = "Critical", mbid = "9b35e1ea-9069-4249-b741-27168b131439" },
+  { n = 6, title = "Born Hustler", mbid = "0410bcfd-b8d6-4121-93aa-9a3ce81ea1a8" },
+  { n = 7, title = "Official", mbid = "b6d272c0-4d79-40bb-a294-49de89e00bcf" },
+  { n = 8, title = "Donald Goines", mbid = "88631455-59b6-4c89-b0a3-7cf4d5e4e5b6" },
+  { n = 9, title = "Million Reasons", mbid = "410515c3-2e80-44b3-9181-9d144ffc310c" },
+  { n = 10, title = "Winning Hand", mbid = "ac076d14-d3c2-4a97-a64a-f381803234b9" },
+  { n = 11, title = "Born n Raised", mbid = "0dddf9ba-562c-476d-88f9-d6e88985b889" },
+]
+
+[[release]]
+mbid = "3245ce75-fe1b-4ee4-a3e1-3a363207700b"
+title = "New York Pimpin"
+type = "single"
+date = "2023-09-18"
+spotify = "5GB03EO8zwBkkMVLFZDWhM"
+tracks = [
+  { n = 1, title = "New York Pimpin", mbid = "1c459b55-ece4-4bb9-a4cd-780a3242db16" },
+]

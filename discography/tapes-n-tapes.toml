@@ -1,0 +1,98 @@
+format = 1
+
+[[release]]
+mbid = "98f5f6a7-6698-3304-87c2-c7ee2a0145a7"
+title = "Tapes ’n Tapes"
+type = "ep"
+date = "2004"
+tracks = [
+  { n = 1, title = "Beach Girls", mbid = "c7ff6940-df8f-4a17-8441-86bacbd4cb1b" },
+  { n = 2, title = "My Name’s Not Heratio", mbid = "92356962-0143-4a34-93fd-85e53824dea1" },
+  { n = 3, title = "50’s Parking", mbid = "e27e96b9-ae57-4d27-ade5-c75df20ab01d" },
+  { n = 4, title = "Icedbergs", mbid = "02e0d48d-7136-49ed-940e-223355974f96" },
+  { n = 5, title = "The Lion", mbid = "aadf4339-7210-44d5-81c4-cb4c52ca1a27" },
+  { n = 6, title = "Moldy Bread", mbid = "bbdae46c-7d2f-4d64-b951-1cbfa643ec68" },
+  { n = 7, title = "8 or Ate", mbid = "b07d64c8-d4ca-40a6-94b7-90a33cad3c9b" },
+]
+
+[[release]]
+mbid = "2741ae0b-016e-3f56-af20-e936cfa19324"
+title = "The Loon"
+type = "album"
+date = "2005-10-28"
+tracks = [
+  { n = 1, title = "Just Drums", mbid = "eb9b43d3-26e0-4940-ab4c-cd3a3bf40d70" },
+  { n = 2, title = "The Iliad", mbid = "b6529a91-cd35-49f2-a938-9cf78848cbbc" },
+  { n = 3, title = "Insistor", mbid = "f9d599f3-2215-4bb6-a8dc-d8f286a05f8c" },
+  { n = 4, title = "Crazy Eights", mbid = "944c7b89-1c5d-4ece-9b10-cc88ad2bfe57" },
+  { n = 5, title = "In Houston", mbid = "bcfef661-7568-4e8c-a4f5-9b6444950cb2" },
+  { n = 6, title = "Manitoba", mbid = "14daf2e5-45f1-4e05-9f19-449844461efc" },
+  { n = 7, title = "Cowbell", mbid = "2103c517-51a1-485b-8f1a-ecc7a1786f5c" },
+  { n = 8, title = "10 Gallon Ascots", mbid = "ec1bc5fa-4e42-4771-92e5-ffc57395082f" },
+  { n = 9, title = "Omaha", mbid = "33d7ad26-bbd1-4ee4-a1e6-8f54f4e02688" },
+  { n = 10, title = "Buckle", mbid = "cd41e7fc-880e-4144-a9b7-2cea2f770efc" },
+  { n = 11, title = "Jakov's Suite", mbid = "37c4de15-f3de-4a88-a44d-65b89f18dc62" },
+]
+
+[[release]]
+mbid = "cc80c1b0-791e-3193-a6a4-64e7c36d5f9e"
+title = "Insistor"
+type = "single"
+date = "2006-07-10"
+tracks = [
+  { n = 1, title = "Insistor", mbid = "f9d599f3-2215-4bb6-a8dc-d8f286a05f8c" },
+  { n = 2, title = "Crazy Eights", mbid = "8681c61d-d462-4bfb-acbc-710524fdaa81" },
+]
+
+[[release]]
+mbid = "df55d101-3d60-3b50-a752-a3381cce5231"
+title = "Cowbell"
+type = "single"
+date = "2006-09-04"
+tracks = [
+  { disc = 1, n = 1, title = "Cowbell", mbid = "2103c517-51a1-485b-8f1a-ecc7a1786f5c" },
+  { disc = 1, n = 2, title = "Omaha (KEXP session version)", mbid = "0b14cfbc-09c4-4ee1-9407-546feac63881" },
+  { disc = 2, n = 1, title = "Cowbell (The Black Eyes remix)", mbid = "437686be-0434-452b-ba9f-73bb5c965ee8" },
+  { disc = 2, n = 2, title = "Jakov's Suite (KEXP session version)", mbid = "f4e246d1-11af-443a-a37e-a38f9432e4ea" },
+]
+
+[[release]]
+mbid = "6732859f-38d7-37a4-abdc-597e0e341753"
+title = "Walk It Off"
+type = "album"
+date = "2008-04-08"
+tracks = [
+  { n = 1, title = "Le Ruse", mbid = "791a3845-e4cc-4fc1-8fbb-76db8a74b485" },
+  { n = 2, title = "Time of Songs", mbid = "05427f30-dba2-4811-93e7-96cf980555e9" },
+  { n = 3, title = "Hang Them All", mbid = "9c088f1b-d6f7-4f73-81ac-c9abf407cb7a" },
+  { n = 4, title = "Headshock", mbid = "f0cc34d0-22cd-411e-b492-1da498b43fc2" },
+  { n = 5, title = "Conquest", mbid = "4d5cfd42-4a69-4915-9001-3dc6a06bf7d3" },
+  { n = 6, title = "Say Back Something", mbid = "f04f6a18-1a2e-4407-8990-47f41691dfda" },
+  { n = 7, title = "Demon Apple", mbid = "99c9d69a-d8a7-44cb-8e08-ffbb3cee622f" },
+  { n = 8, title = "Blunt", mbid = "b8674e1e-9f85-4db6-b73a-5c5304714313" },
+  { n = 9, title = "George Michael", mbid = "626de339-6246-4db1-9153-c44d4edb7c65" },
+  { n = 10, title = "Anvil", mbid = "d8614ef6-aa29-4670-973d-031626e227fd" },
+  { n = 11, title = "Lines", mbid = "995f73a6-f4dd-4ed3-8479-7347887a09c5" },
+  { n = 12, title = "The Dirty Dirty", mbid = "3167e6fe-7dd7-4142-bde2-53e358a21e5b" },
+]
+
+[[release]]
+mbid = "94f7fe5e-0697-4c10-8470-3348ce11f83e"
+title = "Outside"
+type = "album"
+date = "2011-01-11"
+spotify = "0ut120mKcqabT9wbTklfmO"
+tracks = [
+  { n = 1, title = "Badaboom", mbid = "2de9e881-ba95-410d-809d-90ab2b2875d4" },
+  { n = 2, title = "SWM", mbid = "1406f8d7-fbd9-4203-8273-b0dcadc8e692" },
+  { n = 3, title = "One in the World", mbid = "d39b336c-2d09-4dcc-bbd4-93489b979bce" },
+  { n = 4, title = "Nightfall", mbid = "8be9be1d-4734-4ecd-98bb-959decb306ed" },
+  { n = 5, title = "Desert Plane", mbid = "f9234fb4-fcff-417f-a5c1-e4ad43119300" },
+  { n = 6, title = "Outro", mbid = "e87f84a1-617e-465a-8550-5e894eda3353" },
+  { n = 7, title = "Freak Out", mbid = "87c2fb53-32d1-4c5a-93ae-980ef09ed5a3" },
+  { n = 8, title = "The Saddest of All Keys", mbid = "fdf5e20f-3c4f-45de-9e41-73eb07c058e3" },
+  { n = 9, title = "Hidee Ho", mbid = "a6fdf9a8-22d5-434f-aab8-16ef56297d57" },
+  { n = 10, title = "People You Know", mbid = "cbdab524-a140-4c0e-bc49-d185fa814a19" },
+  { n = 11, title = "On and On", mbid = "439a1eee-6056-437a-8560-d5e8864afd50" },
+  { n = 12, title = "Mighty Long", mbid = "70cb4941-1b5e-499f-8d1a-546c90847761" },
+]
