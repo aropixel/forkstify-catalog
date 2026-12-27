@@ -3,4 +3,20 @@ name = "1984"
 mbid = "4462842e-fb0f-44ee-9d9f-92697022013c"
 begin = "1985"
 
-tags = ["pl", "80s"]
+tags = ["coldwave", "post-punk", "alternative-rock", "pl", "80s"]
+
+tops = [
+  "Tu nie będzie rewolucji",
+  "Radio Niebieskie Oczy Heleny",
+  "Pierwszy front",
+  "Krucjata",
+  "Całe miasto śpi",
+  "Specjalny rodzaj kontrastu",
+]
+
+links = [
+  { to = "one-million-bulgarians", type = "scene", proximity = 4, note = "Both came out of Rzeszów's new wave scene in the mid-1980s." },
+  { to = "siekiera", type = "similar", proximity = 4, note = "The Siekiera of Nowa Aleksandria shares the same cold, tense Polish post-punk." },
+  { to = "variete", type = "scene", proximity = 4, note = "Another Polish cold wave band of the 1980s, dark and driven by its lyrics." },
+  { to = "made-in-poland", type = "scene", proximity = 4, note = "Polish cold wave of the same years, built on bass and a bleak mood." },
+]

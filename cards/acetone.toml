@@ -6,4 +6,26 @@ begin = "1987"
 end = "2001"
 origin = "Los Angeles"
 
-tags = ["us", "80s"]
+tags = ["slowcore", "alternative-rock", "alternative-country", "neo-psychedelia", "us", "80s"]
+
+tops = [
+  "Sundown",
+  "Come On",
+  "Pinch",
+  "I'm Gone",
+  "Louise",
+  "Don't Cry",
+  "All the Time",
+  "Every Kiss",
+  "Germs",
+  "Things Are Gonna Be Alright",
+]
+
+links = [
+  { to = "mazzy-star", type = "similar", proximity = 4, note = "Slow, hazy Californian music between country, blues and psychedelia." },
+  { to = "spain", type = "scene", proximity = 4, note = "A Los Angeles slowcore band of the same years, equally hushed and patient." },
+  { to = "galaxie-500", type = "similar", proximity = 4, note = "A trio with the same languid tempos and Velvet Underground-like guitar." },
+  { to = "low", type = "similar", proximity = 3, note = "A 1990s slowcore trio that also made quiet and space its material." },
+  { to = "souled-american", type = "similar", proximity = 3, note = "Country music slowed down until it drifts, close to Acetone's own approach." },
+  { to = "the-velvet-underground", type = "influence", proximity = 3, note = "The gentle side of their third album echoes through Acetone's quiet songs." },
+]
