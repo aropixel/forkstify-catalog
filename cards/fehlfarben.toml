@@ -5,4 +5,25 @@ spotify = "1UzZshvhiJj0LyztRWC2JH"
 begin = "1979"
 origin = "Düsseldorf"
 
-tags = ["de", "70s"]
+tags = ["neue-deutsche-welle", "post-punk", "new-wave", "de", "70s"]
+
+tops = [
+  "Ein Jahr (Es geht voran)",
+  "Paul ist tot",
+  "Grauschleier",
+  "Das sind Geschichten",
+  "Gottseidank nicht in England",
+  "Militürk",
+  "Apokalypse",
+  "Hier und jetzt",
+  "Das war vor Jahren",
+  "Club der schönen Mütter",
+]
+
+links = [
+  { to = "abwarts", type = "similar", proximity = 4, note = "Tense, sardonic German-language post-punk from Hamburg in the same years." },
+  { to = "gang-of-four", type = "influence", proximity = 4, note = "Dry, funky guitars and political lyrics that echo through \"Monarchie und Alltag\"." },
+  { to = "ideal", type = "similar", proximity = 3, note = "Sharp, urban new wave sung in German at the start of the 1980s." },
+  { to = "die-krupps", type = "scene", proximity = 3, note = "Came out of the same Düsseldorf punk circle, on its industrial side." },
+  { to = "tocotronic", type = "influence", proximity = 3, note = "Later German indie band working in the tradition of literate rock that Fehlfarben opened." },
+]

@@ -5,4 +5,27 @@ spotify = "7sfgqEdoeBTjd8lQsPT3Cy"
 begin = "1987"
 origin = "Sunderland"
 
-tags = ["uk"]
+tags = ["contemporary-r-and-b", "soul", "pop-soul", "pop", "uk"]
+
+tops = [
+  "Next to Me",
+  "Heaven",
+  "Read All About It (Pt. III)",
+  "My Kind of Love",
+  "Clown",
+  "Hurts",
+  "Daddy",
+  "Breathing Underwater",
+  "Never Be Your Woman",
+  "What I Did for Love",
+]
+
+links = [
+  { to = "naughty-boy", type = "scene", proximity = 4, note = "The producer who shaped much of the sound of her first album and invited Sandé onto \"Lifted\"." },
+  { to = "labrinth", type = "scene", proximity = 4, note = "British soul-pop of the same years, and the duet \"Beneath Your Beautiful\"." },
+  { to = "adele", type = "similar", proximity = 4, note = "Big-voiced British soul-pop ballads with a wide audience." },
+  { to = "paloma-faith", type = "similar", proximity = 3, note = "British soul-inflected pop with powerful vocals and dramatic arrangements." },
+  { to = "alicia-keys", type = "influence", proximity = 4, note = "A model of piano-led soul, who also worked with Sandé on \"Hope\"." },
+  { to = "leona-lewis", type = "similar", proximity = 3, note = "Soaring British pop-R&B ballads from the same period." },
+  { to = "nina-simone", type = "influence", proximity = 3, note = "A lasting inspiration Sandé often cites as a singer and pianist." },
+]

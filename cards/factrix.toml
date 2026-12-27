@@ -3,4 +3,24 @@ name = "Factrix"
 mbid = "adfa1a5d-a998-462a-adbc-9f2ab6e0e406"
 spotify = "2ojOpxA7fUxFbB4FjZX3ox"
 
-tags = ["us"]
+tags = ["industrial", "post-punk", "experimental", "us"]
+
+tops = [
+  "Empire of Passion",
+  "Ballad of the Grim Rider",
+  "Eerie Lights",
+  "Heavy Breathing",
+  "Center of the Doll",
+  "Anemone Housing",
+  "Phantom Pain",
+  "Snuff Box",
+]
+
+links = [
+  { to = "throbbing-gristle", type = "influence", proximity = 4, note = "Founders of industrial music, whose murky electronics and menace Factrix carried to California." },
+  { to = "monte-cazazza", type = "scene", proximity = 4, note = "San Francisco industrial provocateur who performed and recorded with Factrix." },
+  { to = "chrome", type = "scene", proximity = 4, note = "San Francisco neighbours mixing damaged guitars, tape and electronics." },
+  { to = "cabaret-voltaire", type = "similar", proximity = 4, note = "Early industrial with treated voices, drum machines and corroded guitar." },
+  { to = "minimal-man", type = "scene", proximity = 4, note = "Dark, abrasive electronics from the same San Francisco scene around 1980." },
+  { to = "tuxedomoon", type = "scene", proximity = 3, note = "Experimental post-punk from the same San Francisco underground." },
+]
