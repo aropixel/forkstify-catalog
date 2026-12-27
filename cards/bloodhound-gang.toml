@@ -5,4 +5,23 @@ spotify = "6nDLku5uL3ou60kvCGZorh"
 begin = "1988"
 origin = "King of Prussia"
 
-tags = ["us", "80s"]
+tags = ["comedy-rock", "rap-rock", "alternative-rock", "electronic-rock", "us", "80s"]
+
+tops = [
+  "The Bad Touch",
+  "Fire Water Burn",
+  "The Ballad of Chasey Lain",
+  "Foxtrot Uniform Charlie Kilo",
+  "Mope",
+  "Uhn Tiss Uhn Tiss Uhn Tiss",
+  "Along Comes Mary",
+  "I Hope You Die",
+  "Why’s Everybody Always Pickin’ on Me?",
+  "A Lap Dance Is So Much Better When the Stripper Is Crying",
+]
+
+links = [
+  { to = "beastie-boys", type = "influence", proximity = 4, note = "The bratty, joke-filled white rap over rock and samples that they grew out of." },
+  { to = "tenacious-d", type = "similar", proximity = 3, note = "Crude, self-mocking comedy played as real rock songs." },
+  { to = "electric-six", type = "similar", proximity = 3, note = "Absurd, sex-obsessed humour set to danceable rock." },
+]
