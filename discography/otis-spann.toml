@@ -1,0 +1,383 @@
+format = 1
+artists = [
+  "ff609eb0-5425-4963-9e55-85d729f4648e",  # Otis Spann
+  "b283109c-ea3f-4a92-9569-9832a1caf4bc",  # Otis Spann’s South Side Piano
+]
+
+[[release]]
+mbid = "5ea6c8dc-affa-3ba3-a27c-95f06067ff57"
+title = "Otis Spann Is the Blues"
+type = "album"
+date = "1961-01"
+spotify = "5C85Qbmifxkrb5aPfAMZq2"
+tracks = [
+  { n = 1, title = "The Hard Way", mbid = "ec11a32a-0cf9-4fb0-a189-dd80fd4de73a" },
+  { n = 2, title = "Take a Little Walk With Me", mbid = "46d1ca55-a3b5-4a4f-a496-12f119ad685b" },
+  { n = 3, title = "Otis in the Dark", mbid = "d3d75741-a69f-4481-a77b-b14db62f3449" },
+  { n = 4, title = "Little Boy Blue", mbid = "2fcd358f-1742-40ee-8af4-96cf988b508c" },
+  { n = 5, title = "Country Boy", mbid = "ac9ab952-590d-483a-a76a-844d9c4c71c3" },
+  { n = 6, title = "Beat‐Up Team", mbid = "cf6a594d-bc2f-4c9c-8e6f-b437c942e11c" },
+  { n = 7, title = "My Daily Wish", mbid = "5c9050a0-2a8b-4890-9ad5-78d349cb6c9d" },
+  { n = 8, title = "Great Northern Stomp", mbid = "44c4eb23-fe53-4c6d-ab37-dbde3ab9ced6" },
+  { n = 9, title = "I Got Rumbling on My Mind #2", mbid = "504f4249-d439-4e72-a321-fb5d365c373f" },
+  { n = 10, title = "Worried Life Blues", mbid = "2a921c6c-ac9d-4b81-a910-f959e26e6597" },
+]
+
+[[release]]
+mbid = "8d838499-8121-313e-8c1d-72288b3dbcd7"
+title = "The Blues of Otis Spann"
+type = "album"
+date = "1964"
+tracks = [
+  { n = 1, title = "Rock Me Mama", mbid = "8b7a3547-972a-4503-a1ec-49148096fd22" },
+  { n = 2, title = "I Came From Clarksdale", mbid = "9cc8d0a6-9acb-4bd1-8bc8-1c448ffd9f55" },
+  { n = 3, title = "Keep Your Hand Out of My Pocket", mbid = "e1905a1b-c4e1-4aa4-a45d-2eeda2c67673" },
+  { n = 4, title = "Spann’s Boogie", mbid = "91c79f8c-b022-41d6-8efa-f18e63d014e1" },
+  { n = 5, title = "Sarah Street", mbid = "f58caf3a-589c-4bc0-b485-21165a71b307" },
+  { n = 6, title = "The Blues Don’t Like Nobody", mbid = "678ce4d0-9ca5-45f7-9176-158b95ea50ed" },
+  { n = 7, title = "Meet Me in the Bottom", mbid = "a752a37f-ae5f-4820-a7c2-73907d146cd1" },
+  { n = 8, title = "Lost Sheep in the Fold", mbid = "a15c2230-a1e5-467b-b97c-8e428bbf07cd" },
+  { n = 9, title = "I Got a Feeling", mbid = "a3cece57-64c4-4cfc-84cf-1f0997ee5053" },
+  { n = 10, title = "Jangleboogie", mbid = "44e7ffef-0e92-4461-b237-3baddafb2bbb" },
+  { n = 11, title = "T 99", mbid = "33e97a4c-e981-4252-8d37-6fd7a0d8c900" },
+  { n = 12, title = "Natural Days", mbid = "9af9c021-cbb9-442c-be96-9f76ff6dc4db" },
+]
+
+[[release]]
+mbid = "be016226-a88f-484d-a015-15e262a77da0"
+title = "Otis Spann's Chicago Blues"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "Get Your Hands Out of My Pocket", mbid = "83499215-1c65-4273-b535-7a0d001f4897" },
+  { n = 2, title = "Nobody Knows My Troubles", mbid = "67d5d6f4-5034-46f6-a8a7-bf677a383b3e" },
+  { n = 3, title = "Sarah Street", mbid = "510ef427-5285-4929-a1c0-5a649f4d49e6" },
+  { n = 4, title = "Worried Life Blues", mbid = "5a3a8131-6323-4a70-952e-49c54c51c4d5" },
+  { n = 5, title = "You Can't Hide", mbid = "aba587f0-8c77-4283-9773-e1967595d157" },
+  { n = 6, title = "Jack-Knife", mbid = "6f9b2426-b795-4706-ba97-dcdf5b7f8558" },
+  { n = 7, title = "What's on Your Worried Mind?", mbid = "57ab6d42-72aa-431c-893f-d3c355732e5b" },
+  { n = 8, title = "Vicksburg Blues", mbid = "e7c12631-d8de-4249-922e-04fd18a7c944" },
+  { n = 9, title = "Who's Out There?", mbid = "ec0155ee-3edc-4f19-b2a1-8aeeb1d24c4f" },
+  { n = 10, title = "Spann's Boogie Woogie", mbid = "f80a354e-9449-458a-8ea9-d6a99bd4560f" },
+  { n = 11, title = "See See Rider", mbid = "8874adc3-8c0e-4478-81c1-44d6d900116f" },
+  { n = 12, title = "Lovin' You", mbid = "92fe910b-4549-4b60-81dd-c76dbeb3731e" },
+  { n = 13, title = "One-Room Country Shack", mbid = "96e556bd-4011-49d3-9a25-65e664ab2da6" },
+  { n = 14, title = "Mr. Jelly-Roll Baker", mbid = "0f00fc5d-6c35-4595-bdb0-f1376f2a0290" },
+]
+
+[[release]]
+mbid = "f5d3f086-6793-44c1-8386-d0a06eae7b56"
+title = "The Blues Never Die!"
+type = "album"
+date = "1965"
+tracks = [
+  { n = 1, title = "The Blues Never Die", mbid = "10592908-59a4-4b99-9224-0e54a98110c0" },
+  { n = 2, title = "I Got a Feeling", mbid = "006c0088-3b4f-4d21-9f4b-3f4e31907216" },
+  { n = 3, title = "One More Mile to Go", mbid = "13ec89ce-269d-4499-b180-773860619398" },
+  { n = 4, title = "Feelin’ Good", mbid = "3ef039f9-6874-4c4e-a063-29325ad5bf90" },
+  { n = 5, title = "After a While", mbid = "bc963cfe-3396-4247-b428-3735d590baa7" },
+  { n = 6, title = "Dust My Broom", mbid = "6d10c22b-1e3c-4bf0-814e-39d901cc5ced" },
+  { n = 7, title = "Straighten Up, Baby", mbid = "75a17bb1-e301-4348-b067-8b155ce94c99" },
+  { n = 8, title = "Come On", mbid = "cbcff1c9-c69c-40e5-8fd5-7507e503dc25" },
+  { n = 9, title = "Must Have Been the Devil", mbid = "2076b3f5-9c18-422b-8ab9-bd5f78137fb8" },
+  { n = 10, title = "Lightnin’", mbid = "89a29c02-958d-4feb-b840-61809a3845fd" },
+  { n = 11, title = "I’m Ready", mbid = "712aaeb2-39c0-4cb7-a36b-9a68eaf72c87" },
+]
+
+[[release]]
+mbid = "bcc16654-3a81-40bd-a4dd-2b9026f68ff2"
+title = "Johnny Young and His Chicago Blues Band"
+type = "album"
+date = "1966"
+tracks = [
+  { n = 1, title = "Wild, Wild Woman", mbid = "ab9d2b08-6c8d-4d7e-9344-8818790a286d" },
+  { n = 2, title = "Keep Your Nose Out of My Business", mbid = "cefbcb99-f86e-4464-8ee5-4a5294d2a598" },
+  { n = 3, title = "I'm Having a Ball", mbid = "be7299e7-42d5-4497-9e27-4e94dd2f6d82" },
+  { n = 4, title = "My Trainfare Out of Town", mbid = "7f7e0cf7-1961-4712-b6d5-419061fff43e" },
+  { n = 5, title = "I'm Doing All Right", mbid = "49fa13d5-3546-45ba-85fc-f37783bdb9ad" },
+  { n = 6, title = "Stealin'", mbid = "38bb9e78-0c03-4edd-a5ac-716cf2fa0949" },
+  { n = 7, title = "Keep on Drinking", mbid = "8a081841-a6ff-4a2d-a107-315d60f0f64c" },
+  { n = 8, title = "Hot Dog!", mbid = "36a5262f-d989-4105-a39d-f87ee6601a15" },
+  { n = 9, title = "Come Early in the Morning", mbid = "1c10a114-01d8-4a0c-82bd-79232c4ea32c" },
+  { n = 10, title = "Moaning and Groaning", mbid = "c630d40c-7094-485e-9fdb-baab9d0821dc" },
+  { n = 11, title = "Cross-Cut Saw", mbid = "07e7ec40-dddd-400d-856b-fc1f083a3843" },
+  { n = 12, title = "Slam Hammer", mbid = "e662d137-0746-4e44-8cd2-39a103f1da69" },
+]
+
+[[release]]
+mbid = "04f84d58-6599-3814-98a9-65a1ff5a4c1f"
+title = "The Blues Is Where It’s At"
+type = "album"
+date = "1967"
+tracks = [
+  { n = 1, title = "Popcorn Man", mbid = "14b95bca-08cc-48fc-b556-93a52fe0e011" },
+  { n = 2, title = "Brand New House", mbid = "4f60cccf-5b97-44bc-bcd1-0441072f7067" },
+  { n = 3, title = "Chicago Blues", mbid = "cc1fb70d-34ac-4b08-a8ff-0893a0c8e0f2" },
+  { n = 4, title = "Steel Mill Blues", mbid = "3ce6c438-0289-4e0e-ac04-20a7425ef676" },
+  { n = 5, title = "Down on Sarah Street", mbid = "eed7bd81-26e0-44a0-a23b-7b7a8e0d2903" },
+  { n = 6, title = "T’Aint Nobody’s Bizness If I Do", mbid = "09833834-fa4a-4aba-a29f-8711fadf1216" },
+  { n = 7, title = "Nobody Knows Chicago Like I Do (Party Blues)", mbid = "2ecbdd22-fd4e-4bfe-9145-38b03f00b57b" },
+  { n = 8, title = "My Home Is on the Delta", mbid = "691391d0-3f82-4d52-9164-cc0264f942fe" },
+  { n = 9, title = "Spann Blues", mbid = "2c6bdabf-b050-4e6b-9c1c-5b0f32a3d0ed" },
+]
+
+[[release]]
+mbid = "e08597e3-ecc5-4e35-9cd6-0a697ad76175"
+title = "Cracked Spanner Head"
+type = "album"
+date = "1969"
+spotify = "0LfIQxBC0oPOoLWxTmgOfk"
+tracks = [
+  { n = 1, title = "Crack Your Head", mbid = "1d90267c-a89e-41f4-8176-643f9b714c51" },
+  { n = 2, title = "Iced Nehi", mbid = "0d39723b-7fb8-4432-b2da-647b4aa2f060" },
+  { n = 3, title = "Wagon Wheel", mbid = "1c4b9e56-5d6b-4657-bd7d-be5cc2c535e7" },
+  { n = 4, title = "No Sense in Worrying", mbid = "37b26153-b458-4fc0-bc30-364e753fea90" },
+  { n = 5, title = "Dollar Twenty‐Five", mbid = "4f75cc32-9a90-4930-9a71-d33fd5feb650" },
+  { n = 6, title = "Everything’s Gonna Be Alright", mbid = "49aef93f-4f02-4836-bf13-a2311e7455a3" },
+  { n = 7, title = "Lucky So and So", mbid = "866f8371-518d-43d6-8ccf-8018422d952a" },
+  { n = 8, title = "Sometimes I Wonder", mbid = "076e16ff-f5b7-4559-85c6-6ec6a27548d4" },
+  { n = 9, title = "Mr. Highway Man", mbid = "9cfdbd02-15f5-44e0-9f0c-7eda6d2c1d86" },
+  { n = 10, title = "What Will Become of Me", mbid = "62c95556-617f-4e37-b3f2-73f603dc31d1" },
+]
+
+[[release]]
+mbid = "dbbfa326-517c-31d1-be69-d09923f67468"
+title = "Cryin' Time"
+type = "album"
+date = "1969"
+tracks = [
+  { n = 1, title = "Home to Mississippi", mbid = "a046ca2a-cea3-4539-81b4-fe5753d51158" },
+  { n = 2, title = "Blues Is a Botheration", mbid = "b961f507-49d8-466d-9f6c-8b03349d07ce" },
+  { n = 3, title = "You Said You'd Be on Time", mbid = "642555b7-ebfb-4320-bae4-90be89e31d89" },
+  { n = 4, title = "Cryin' Time", mbid = "2cb7506d-2e52-4ea0-96db-2e28e88c8187" },
+  { n = 5, title = "Blind Man", mbid = "373dcb56-9661-4654-b650-e66194f15909" },
+  { n = 6, title = "Some Day", mbid = "3c89ed7b-1eef-4dc4-b938-0df629c156c0" },
+  { n = 7, title = "Twisted Snake", mbid = "79e150a5-9e9d-4f16-82d0-34ae55f25395" },
+  { n = 8, title = "Green Flowers", mbid = "c1c5ee61-7537-45c5-b63c-60fe661717d0" },
+  { n = 9, title = "The New Boogaloo", mbid = "326c8297-6ca8-4655-97cd-f9914e9c5f12" },
+  { n = 10, title = "Mule Kicking in My Stall", mbid = "6ef1c019-8f44-46b8-8c24-0c59392ee327" },
+]
+
+[[release]]
+mbid = "3bfee4bd-5d9a-32f6-88fe-5fa0d113e903"
+title = "Southside Blues Jam"
+type = "album"
+date = "1969"
+tracks = [
+  { n = 1, title = "Stop Breaking Down", mbid = "2e88d9c9-7c3e-459f-b178-5b76a3ac1f9e" },
+  { n = 2, title = "I Could Have Had Religion", mbid = "182dee17-bce9-4587-8520-ef557c6f73c9" },
+  { n = 3, title = "I Just Want to Make Love to You", mbid = "5d2508e8-5929-4d2a-84a3-9a7d56e062d7" },
+  { n = 4, title = "Baby, Please Lend Me Your Love", mbid = "7476e90c-f4b9-46d5-96cf-7903cdf19cb7" },
+  { n = 5, title = "You Say You Love Me", mbid = "3e6c75b9-0149-4144-8328-feef5be21b48" },
+  { n = 6, title = "Blues for Mayor Daley", mbid = "f11c760e-2d59-45b0-830b-feeeb4f87d16" },
+  { n = 7, title = "I Wish I Knew What I Know Now", mbid = "9b38ca2d-0363-4d79-99b2-56219be53f37" },
+  { n = 8, title = "Trouble Don't Last Always", mbid = "a2ca992c-fa25-4321-b44b-b6e04bd0d514" },
+]
+
+[[release]]
+mbid = "a4319507-5bf1-3398-a130-e4bff8c1014d"
+title = "Super Black Blues"
+type = "album"
+date = "1969"
+tracks = [
+  { n = 1, title = "Paris Blues", mbid = "6d61840f-a014-4679-80a2-e8af0b67d6d4" },
+  { n = 2, title = "Here Am I Broken Hearted", mbid = "fade9780-3ada-4304-8b31-b29c49159c6a" },
+  { n = 3, title = "Jot’s Blues", mbid = "3f3863fb-85ae-44d7-a4ca-1e0ffded0c22" },
+  { n = 4, title = "Blues Jam", mbid = "f9993d9c-0801-40be-8c10-fd58df111e4f" },
+]
+
+[[release]]
+mbid = "ed9f2c65-e51f-4dca-9fce-98a9953fdced"
+title = "The Everlasting Blues vs. Otis Spann"
+type = "album"
+date = "1969"
+tracks = [
+  { n = 1, title = "I'm a Bad Boy", mbid = "67f56dcb-865d-4e1e-ad37-26caeaa87aa4" },
+  { n = 2, title = "You're Going to Miss Me When I'm Gone (Black Snake Legend)", mbid = "4ead37f4-0b44-415f-a17b-46da2107bd51" },
+  { n = 3, title = "Let Me Ride Your Mule", mbid = "35437d3b-31ed-488f-9091-14cac722900c" },
+  { n = 4, title = "Number 12 and 10 Train", mbid = "2642e614-d642-4c7c-b071-bc7995520e52" },
+  { n = 5, title = "You Know You Don't Love Me Baby", mbid = "0ec0be68-f5f5-48b9-a254-ec6bdd539ce6" },
+  { n = 6, title = "Why Don't You Leave Me Alone", mbid = "cf6d3ee5-b8ac-4271-bebd-3cf407cdd382" },
+  { n = 7, title = "Where Is My Wife?", mbid = "1961dbc8-7911-4ff6-b139-a513351964e4" },
+  { n = 8, title = "Going Back Home", mbid = "c2f5a77e-5683-47e4-ba60-6fe85e6647b3" },
+]
+
+[[release]]
+mbid = "70c7a260-c73b-4e90-a008-144ab921e537"
+title = "Walkin’"
+type = "single"
+date = "1969"
+tracks = [
+  { n = 1, title = "Walkin’", mbid = "49fdfa8e-6963-4be1-aab0-e08480366f19" },
+  { n = 2, title = "Temperature Is Rising (98.8 Degrees F)", mbid = "a6f8f5b5-2bf6-495a-b1b2-c015d83114cb" },
+]
+
+[[release]]
+mbid = "51c70552-4906-3b27-b3f4-f64e764551d0"
+title = "The Biggest Thing Since Colossus"
+type = "album"
+date = "1969-01-09"
+spotify = "3c4ALOvwjqyHULa9T7jNqX"
+tracks = [
+  { n = 1, title = "My Love Depends on You", mbid = "99d583c6-e8d2-4daa-93bb-9f3a9c638305" },
+  { n = 2, title = "Walkin’", mbid = "ff391a8f-8963-4fdd-9dea-865bb4944faa" },
+  { n = 3, title = "It Was a Big Thing", mbid = "145fff9c-a6a3-4af0-bef7-47701d94a7a5" },
+  { n = 4, title = "Temperature Is Rising (100.2°F)", mbid = "0f5ea61e-9762-46ab-baf4-1e58c47793ee" },
+  { n = 5, title = "Dig You", mbid = "d6e67f09-97a2-481a-845f-8e31f83a9ea3" },
+  { n = 6, title = "No More Doggin’", mbid = "b9c772cb-4953-4506-84fe-0e8d7ad9666e" },
+  { n = 7, title = "Ain’t Nobody’s Business", mbid = "61f8f0bd-6194-44db-ae71-ed45e763a341" },
+  { n = 8, title = "She Needs Some Loving", mbid = "74d18365-894d-431e-81cd-be07201511dd" },
+  { n = 9, title = "I Need Some Air", mbid = "e3855e20-d974-4d0b-af87-c321abf73f04" },
+  { n = 10, title = "Someday Baby", mbid = "e722993b-2b8d-4859-908a-9d3d6df381d5" },
+]
+
+[[release]]
+mbid = "73c5890e-1ac5-4692-9db3-30e73a43ad06"
+title = "Sweet Giant of the Blues"
+type = "album"
+date = "1970"
+tracks = [
+  { n = 1, title = "Got My Mojo Working", mbid = "aad3b24c-3373-42b6-ac8f-16b252ab49f2" },
+  { n = 2, title = "Sellin’ My Thing", mbid = "fdb4dbec-4f93-4473-8fde-e6800b570992" },
+  { n = 3, title = "Moon Blues", mbid = "aa7ddf59-8a9e-4c4a-bd29-bbdc76ea0f6a" },
+  { n = 4, title = "I’m a Dues Payin’ Man", mbid = "a84ffae3-e922-4045-ae9d-8fbb99cb604f" },
+  { n = 5, title = "I Wonder Why", mbid = "08cc9ce5-27a7-467f-b304-5042044aa864" },
+  { n = 6, title = "Bird in a Cage", mbid = "066adc33-80b4-41bd-a782-0acfc76fd072" },
+  { n = 7, title = "Hey Baby", mbid = "a616227f-1ea2-45c1-aeba-f742f09415df" },
+  { n = 8, title = "Make a Way", mbid = "dd974212-022c-44a7-b256-4e9ba1b32f1b" },
+]
+
+[[release]]
+mbid = "6dd5853a-387e-4d0f-ac02-1776252d1c26"
+title = "I Was Raised in Mississipi"
+type = "album"
+date = "1971"
+tracks = [
+  { n = 1, title = "Got Me a Beat-Up Team", mbid = "e82305c0-2dc4-4c58-9555-0f6b7c25c6d1" },
+  { n = 2, title = "Get You Off My Mind", mbid = "2b96dd78-85e3-4313-bfa0-16c43413dab9" },
+  { n = 3, title = "Spann's Boogie", mbid = "ea399f0c-b90b-4859-9a4f-95b89d783989" },
+  { n = 4, title = "Rambling on My Mind", mbid = "bc203284-65aa-4fa7-94f6-70b220b3ee2e" },
+  { n = 5, title = "Worried Life Blues", mbid = "e748023d-91e2-4f83-a5dc-fbf63a184567" },
+  { n = 6, title = "I Grew Up the Hard Way", mbid = "32a82d39-d974-435c-b092-d8523aed2e69" },
+  { n = 7, title = "Take a Walk With Me", mbid = "0772341f-add1-4ec5-a3a4-03717ebed171" },
+  { n = 8, title = "Otis Alone", mbid = "936fafe2-5dd1-4114-93cc-f7cc70d858f7" },
+  { n = 9, title = "Come Blow Your Horn", mbid = "629271ec-62c9-43bb-abd0-fa491b16f172" },
+  { n = 10, title = "I'm Just a Country Boy", mbid = "17ea67c8-c3b0-4f10-af87-7fc4c1914efd" },
+]
+
+[[release]]
+mbid = "698bddf8-a087-325f-a0b0-7b0a2dc83631"
+title = "Walking the Blues"
+type = "album"
+date = "1972"
+tracks = [
+  { n = 1, title = "It Must Have Been the Devil", mbid = "e3afc6f5-1917-4065-957c-a82f64d5be27" },
+  { n = 2, title = "Otis’ Blues", mbid = "c4052ef2-d4ea-4ac8-a0a0-b7230a534a29" },
+  { n = 3, title = "Going Down Slow", mbid = "68067be3-950d-4c05-aeb1-ab8692be1afe" },
+  { n = 4, title = "Half Ain’t Been Told", mbid = "4630e5ba-0f76-4656-83e6-7606e2bd285f" },
+  { n = 5, title = "Monkey Face Woman", mbid = "d4591ee0-c9d3-4bc5-821d-e98e4052c857" },
+  { n = 6, title = "This Is the Blues", mbid = "3483f182-50f9-41fd-a1fd-81ee7872f988" },
+  { n = 7, title = "Evil Ways", mbid = "921bc803-fa77-49d1-9085-eef2d8d8390a" },
+  { n = 8, title = "Come Day, Go Day", mbid = "b57a5557-0c26-4bfd-b6d1-4b9dbddfaac3" },
+  { n = 9, title = "Walking the Blues", mbid = "74bd623c-cb26-47c2-a46c-fb50535e224f" },
+  { n = 10, title = "Bad Condition", mbid = "377203c0-ff8d-4696-bcb1-575d61b5e993" },
+  { n = 11, title = "My Home Is on the Delta", mbid = "6bd321e8-9818-4564-8f8d-1686bba90531" },
+]
+
+[[release]]
+mbid = "130da104-3dec-4bc5-bd6e-203e132a20bf"
+title = "Up in the Queens Pad! A Musical Parlor Social Deluxe!!"
+type = "album"
+date = "1980"
+tracks = [
+  { n = 1, title = "I Just Want a Little Bit", mbid = "67cc27b2-707e-41ea-bb7f-398d5f4afbe8" },
+  { n = 2, title = "I'm Accused", mbid = "5b11df42-411d-4bc6-82e2-65a83fe42dd7" },
+  { n = 3, title = "Vicksburg Blues", mbid = "ffe402e1-62b0-4ba5-907c-f958cca49286" },
+  { n = 4, title = "Five Long Years", mbid = "b4d84439-66c7-4d7d-90fd-7cb810de8a1b" },
+  { n = 5, title = "Black Gal", mbid = "e1b0d1f0-000a-4da5-b815-22aeb3c5c1cc" },
+  { n = 6, title = "Let's Look After Each Other", mbid = "69184d51-2ed2-4e17-b2cd-ad37421f112c" },
+  { n = 7, title = "Help Me Somebody", mbid = "9d44c586-bf0a-4715-b890-5ff7dcb17050" },
+]
+
+[[release]]
+mbid = "c72d387f-2c8f-4afb-9ebe-ede2b1695117"
+title = "Jug Band Blues"
+type = "album"
+date = "1987"
+tracks = [
+  { n = 1, title = "Loving Sam", mbid = "791dc5bd-b564-4287-989f-7af8311499a4" },
+  { n = 2, title = "Mighty Tight Woman", mbid = "dc441f98-75b6-4798-88ac-fb192c9cac79" },
+  { n = 3, title = "Black Snake Blues", mbid = "1fc38f34-2b21-4922-a277-dd0453e148fe" },
+  { n = 4, title = "Special Delivery", mbid = "ead26908-2479-4dd9-8c86-96bbb1246252" },
+  { n = 5, title = "Jelly Roll Blues", mbid = "7e45b5fb-b018-4298-b2ae-83467071879a" },
+  { n = 6, title = "Nobody Knows the Way I Feel This Morning", mbid = "ff8b8702-5eb4-40fd-a822-9126122a9716" },
+  { n = 7, title = "Seperation Blues", mbid = "0dda7950-d6c9-4118-bc41-77297cdb9bdc" },
+  { n = 8, title = "Gamblers Dream", mbid = "02f0a416-a848-4255-a549-7475d53ca8e2" },
+  { n = 9, title = "Up the Country", mbid = "06a5c0a5-6708-4ed0-ba45-0befa64a26ee" },
+  { n = 10, title = "Muhammed Ali", mbid = "b368cdbd-b87e-499f-b8ad-c71714a0a7ad" },
+  { n = 11, title = "You Got to Know How", mbid = "0f958edc-dab0-48fe-9f7e-185f7cf074af" },
+  { n = 12, title = "Everybody Loves My Baby", mbid = "c6935e2b-bd01-44d6-807f-8d5ebcefeb7c" },
+]
+
+[[release]]
+mbid = "064cfd94-a91c-3779-a473-64f3da5f3ab8"
+title = "Portraits in Blues"
+type = "album"
+date = "1990-11-30"
+tracks = [
+  { n = 1, title = "Good Morning Mr. Blues", mbid = "9fbfad77-ed35-4f97-aa90-42d22a19546a" },
+  { n = 2, title = "Love, Love, Love", mbid = "14740481-cec5-4745-957d-d0a9f82d0550" },
+  { n = 3, title = "Riverside Blues", mbid = "1891a34b-c4e9-4b65-b904-3da633571ea8" },
+  { n = 4, title = "Must Have Been the Devil", mbid = "9adeb343-4cfc-450d-a822-fa451569c70a" },
+  { n = 5, title = "Jelly Roll Baker", mbid = "9b94a88e-108e-4569-afd5-b4d472442399" },
+  { n = 6, title = "Trouble in Mind", mbid = "57fd7976-d94f-4510-b2aa-e3ccc3398171" },
+  { n = 7, title = "Worried Life Blues", mbid = "1cd60664-593f-419b-a5e4-d65c2e9409bf" },
+  { n = 8, title = "T.B. Blues", mbid = "ee17794a-7f3a-4412-bb8f-9545289ac2a5" },
+  { n = 9, title = "Spann’s Boogie", mbid = "6f42791a-6125-4fb5-98ff-9098c8397f5a" },
+  { n = 10, title = "Don’t You Know", mbid = "ae5c0eba-3c8a-4bb7-a5ee-5aaf9f499362" },
+  { n = 11, title = "Goin’ Down Slow", mbid = "74f4525b-db21-4bc3-a427-ccf6f8d4bc80" },
+  { n = 12, title = "The Skies Are Blue", mbid = "0c517091-2d3e-4b17-a089-645018da8de3" },
+  { n = 13, title = "Keep Your Hands Out of My Pocket", mbid = "9afbf9ab-901e-40fc-b3fb-01a2695b47df" },
+  { n = 14, title = "Boots and Shoes", mbid = "e7d180a1-f8e5-42ee-92d8-8d14870ebae9" },
+]
+
+[[release]]
+mbid = "10597790-b54b-3bf2-b8a7-ac3b9c851eb4"
+title = "The Bottom of the Blues"
+type = "album"
+date = "2002-02-15"
+tracks = [
+  { n = 1, title = "Heart Loaded With Trouble", mbid = "9c7d387a-4fe6-47ee-b8c8-757815d830c3" },
+  { n = 2, title = "Diving Duck", mbid = "6e550322-c4e5-4a47-811c-559676e22aa8" },
+  { n = 3, title = "Shimmy Baby", mbid = "051e434e-0973-4cd1-8cdc-8c45c390286e" },
+  { n = 4, title = "Looks Like Twins", mbid = "0bebee39-4c39-402c-9eb0-6dddb1243a32" },
+  { n = 5, title = "I'm a Fool", mbid = "5e948a76-64f4-4ca4-89f9-fdbf8db48fe9" },
+  { n = 6, title = "My Man", mbid = "aea8aec4-7bfc-47b7-91c1-48e35c46492c" },
+  { n = 7, title = "Down to Earth", mbid = "0f6a7d26-de9c-440a-9fb8-f8124899f6e6" },
+  { n = 8, title = "Nobody Knows", mbid = "49a9ec46-378c-4996-aac4-ec5a5f963f82" },
+  { n = 9, title = "Doctor Blues", mbid = "8d3ed134-bc59-4403-ac8f-c16c5787b40d" },
+]
+
+[[release]]
+mbid = "258a7183-3541-4989-a140-1da82d0c1988"
+title = "Live the Life"
+type = "album"
+date = "2008"
+tracks = [
+  { n = 1, title = "Been a Long, Long Time", mbid = "e60f687e-39e3-4d55-ab3e-4cbef040219c" },
+  { n = 2, title = "Look Under My Bed", mbid = "15701949-467c-4b65-99fb-8614a0847837" },
+  { n = 3, title = "Tribute to Martin Luther King", mbid = "9b83b9a2-d73f-4f13-b8ef-8044332ad35b" },
+  { n = 4, title = "Sarah Street", mbid = "e7fef7d0-e518-4c5f-91d4-bfc4d698593e" },
+  { n = 5, title = "Worried Life Blues", mbid = "3b5d1ffc-44c8-4907-838c-83e9dd1fd98f" },
+  { n = 6, title = "Kansas City", mbid = "246cd2c5-79f7-4bf9-a85d-9bbdc2c0da52" },
+  { n = 7, title = "Tin Pan Alley", mbid = "df18cd4a-3883-4ffb-9627-c2b294f38c77" },
+  { n = 8, title = "5 Long Years", mbid = "d5b51601-1b3a-4152-8e45-dc91b44a26ea" },
+  { n = 9, title = "Live the Life I Love", mbid = "14b078de-e3e3-4c32-88db-6e2c486aa008" },
+  { n = 10, title = "I Wanna Go Home", mbid = "9a2452ff-f4e1-4031-857e-c88da2fe05a0" },
+  { n = 11, title = "Can't Lose What You Ain't Never Had", mbid = "dfc35753-5fab-40b8-bd83-b8a2261f418e" },
+  { n = 12, title = "High Rising", mbid = "e258d5e2-120e-4d3c-a4a3-92034134a9d6" },
+  { n = 13, title = "Everything's Gonna Be Alright", mbid = "74efc785-60f0-482c-a139-51e150ab760d" },
+  { n = 14, title = "What's on Your Worried Mind", mbid = "41dd0d91-aee6-4c94-96b0-dde4f6209215" },
+  { n = 15, title = "Mean Old Train", mbid = "3f58c710-158e-4793-be97-4dff4339d614" },
+  { n = 16, title = "My Baby Left Me", mbid = "a6ae75d2-19d3-4c91-a9d4-2c52bcf8709d" },
+]

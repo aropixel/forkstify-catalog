@@ -1,0 +1,25 @@
+format = 1
+
+[[release]]
+mbid = "e3a45379-011c-47c1-ab65-1a3db5f8931c"
+title = "Hablando de algo"
+type = "album"
+date = "2007"
+tracks = [
+  { n = 1, title = "¿Cuál es el problema?", mbid = "54fac780-6692-4e53-835e-4ea04e689b0e" },
+  { n = 2, title = "La ley 5566", mbid = "ac2f9f89-a5cc-4007-8cca-2a64bf768a41" },
+  { n = 3, title = "Loma y machete", mbid = "cca18d24-c5c9-412d-9c8e-fbc20e79cb5c" },
+  { n = 4, title = "Libertad rastamán", mbid = "4d77b96a-68f4-454a-8c7c-11270601fb46" },
+  { n = 5, title = "Afrolucha continua", mbid = "d2c3ffd5-f18e-4e23-acc0-715d709c5717" },
+  { n = 6, title = "Más fuego", mbid = "8a07d754-f796-4404-819e-3cd6500b2dce" },
+  { n = 7, title = "Los caballos", mbid = "2c60188c-4257-4ce5-bac8-d7a619e2aa14" },
+  { n = 8, title = "Mujeres y madres", mbid = "a06a71c1-8f77-49ca-9f4d-113a708000ac" },
+  { n = 9, title = "Hablando de algo", mbid = "878dbb33-8491-4ddf-a3b8-e7aa34a97df2" },
+  { n = 10, title = "Procura", mbid = "cce2b7b7-1bb9-443c-a2b0-0347f3e133e7" },
+  { n = 11, title = "Punto en boca", mbid = "10418899-cfa0-4f4a-a323-5a8ce2e397ca" },
+  { n = 12, title = "¿Quién eres tú?", mbid = "829f8a81-1c78-4826-af1b-d526f0f90ded" },
+  { n = 13, title = "Si tú me quieres", mbid = "dd8784a7-6617-452f-a9c3-163c1ee2290f" },
+  { n = 14, title = "Y los que faltan todavía", mbid = "5e1fbf15-decd-4b1a-90d5-72ba44598918" },
+  { n = 15, title = "La turba", mbid = "c2f3c304-779a-4ecf-8841-fc9a7a01ea72" },
+  { n = 16, title = "Sueño americano", mbid = "f303248b-9ccb-49ef-a8ea-01d3e48ab488" },
+]

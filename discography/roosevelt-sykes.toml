@@ -1,0 +1,363 @@
+format = 1
+artists = [
+  "99ab25d6-7c8e-4f0a-b168-44e0db6860c1",  # Roosevelt Sykes
+  "20f63222-cadf-45c5-a906-cef778c91bf3",  # Roosevelt Sykes with His Original Honeydrippers
+]
+
+[[release]]
+mbid = "d12658cc-b8c2-4577-961a-f32f335c1f95"
+title = '"44" Blues / Boot That Thing'
+type = "single"
+date = "1929-07"
+tracks = [
+  { n = 1, title = '"44" Blues', mbid = "14736010-4b0d-4630-84c7-a7e558685730" },
+  { n = 2, title = "Boot That Thing", mbid = "f8ffd9b1-302b-4743-8165-ca7cdcb1f360" },
+]
+
+[[release]]
+mbid = "3fb9af6a-f915-4b2d-a99d-ebe922b37e50"
+title = "Henry Ford Blues / I'm Tired of Being Mistreated"
+type = "single"
+date = "1929-11"
+tracks = [
+  { n = 1, title = "Henry Ford Blues", mbid = "df5d3dd0-2f15-457f-b067-be752e23f230" },
+  { n = 2, title = "I'm Tired of Being Mistreated", mbid = "bc21ed8d-0a32-47e7-90e5-ebe55076d936" },
+]
+
+[[release]]
+mbid = "b11b4d67-c478-4d6d-a97c-d373eb92fb0d"
+title = "Night Time Is the Right Time / Little and Low"
+type = "single"
+date = "1937-07"
+tracks = [
+  { n = 1, title = "Night Time Is the Right Time", mbid = "e7c17df2-95af-4c7d-85cd-5520f0b7b802" },
+  { n = 2, title = "Little and Low", mbid = "9e72004f-490d-4842-9043-4926efea4790" },
+]
+
+[[release]]
+mbid = "12c47005-e36a-4311-b3cd-f1b9ff2d65a5"
+title = "Hard Lead Pencil / Drunken Gambler"
+type = "single"
+date = "1938-03"
+tracks = [
+  { n = 1, title = "Hard Lead Pencil", mbid = "0464090a-59da-40ba-9e51-4d80178e1c81" },
+  { n = 2, title = "Drunken Gambler", mbid = "91e12f9f-5515-47ad-b806-b572d31f140a" },
+]
+
+[[release]]
+mbid = "1a8cb86b-92ee-47e9-9767-2e880d8fc346"
+title = "Down on My Knees / The Train Is Coming (No More Baby Talk)"
+type = "single"
+date = "1938-07"
+tracks = [
+  { n = 1, title = "Down on My Knees", mbid = "17c99275-ceba-49ad-bdaa-8b34dbff5792" },
+  { n = 2, title = "The Train Is Coming (No More Baby Talk)", mbid = "fa891b5b-6c5b-4a78-a33e-05838f460eed" },
+]
+
+[[release]]
+mbid = "c279b2c4-770a-4357-baa0-2a0896e0bbd5"
+title = "Pistol Shootin' Blues / She's Got What It Takes"
+type = "single"
+date = "1940-08"
+tracks = [
+  { n = 1, title = "Pistol Shootin' Blues", mbid = "1de63ae6-556e-4db1-9f72-64fbe88b7d6a" },
+  { n = 2, title = "She's Got What It Takes", mbid = "ba566050-a8de-44a8-b3dc-b013606f43c3" },
+]
+
+[[release]]
+mbid = "11d04c45-12f6-4254-8c89-5775715ad452"
+title = "Let the Black Have His Way / Third Degree Blues"
+type = "single"
+date = "1942-01"
+tracks = [
+  { n = 1, title = "Let the Black Have His Way", mbid = "5b285230-53d8-4bc2-85f3-dbcb4281c50b" },
+  { n = 2, title = "Third Degree Blues", mbid = "515a67c8-09fe-47b8-ae8b-3182b21b36ef" },
+]
+
+[[release]]
+mbid = "aa7fcfab-2b79-4f0b-8a8c-63060b9842e0"
+title = "Training Camp Blues / Sugar Babe Blues"
+type = "single"
+date = "1943-03"
+tracks = [
+  { n = 1, title = "Training Camp Blues", mbid = "d7935b8a-5e4c-4479-8f5c-85961aa11f8c" },
+  { n = 2, title = "Sugar Babe Blues", mbid = "af8d8b96-7364-4441-a0a8-b338e8278974" },
+]
+
+[[release]]
+mbid = "d8a3a63b-b120-3217-b730-32d79b450dfd"
+title = "The Return of Roosevelt Sykes"
+type = "album"
+date = "1960"
+tracks = [
+  { n = 1, title = "Drivin' Wheel", mbid = "461369df-cc8d-427d-849c-30ee1ec869cb" },
+  { n = 2, title = "Long, Lonesome Night", mbid = "407aa5dd-b480-4bf8-bbba-d9b208cc56c5" },
+  { n = 3, title = "Set the Meat Outdoors", mbid = "a044cc38-720d-4625-a480-77f10e50c92e" },
+  { n = 4, title = "Coming Home", mbid = "6790e717-8b7f-42c0-83c3-3fa985ae3062" },
+  { n = 5, title = "Stompin' the Boogie", mbid = "6117cfc3-e8c8-42e4-912a-6256e1137877" },
+  { n = 6, title = "Number Nine", mbid = "4681cf01-10fa-4514-b976-becd7a6e62d0" },
+  { n = 7, title = "Calcutta", mbid = "125986e7-3444-43e4-92aa-af8df3b25cfc" },
+  { n = 8, title = "Selfish Woman", mbid = "008ea62c-2971-48c8-bae6-eba8455acf6f" },
+  { n = 9, title = "Hangover", mbid = "235a45cb-965d-487e-9f46-14f63e7afa52" },
+  { n = 10, title = "Night Time Is the Right Time", mbid = "fa859543-501e-4249-a37d-7b1055d62092" },
+  { n = 11, title = "Runnin' the Boogie", mbid = "ee511f54-d942-489b-87d1-47df8afee916" },
+  { n = 12, title = "Hey Big Momma", mbid = "115e567f-adcc-460f-a3bc-b0e3d6dd7bbd" },
+]
+
+[[release]]
+mbid = "43677134-7ba6-4caf-9070-7c8d052d646d"
+title = "Blues"
+type = "album"
+date = "1961"
+tracks = [
+  { n = 1, title = "Sweet Old Chicago", mbid = "8c481616-e991-4406-b5ed-20144c98a42b" },
+  { n = 2, title = "Don't Care Blues", mbid = "85e92f95-b0b7-4ee2-9365-dad2183f52ef" },
+  { n = 3, title = "47th Street Jive", mbid = "c853b035-428a-413c-b75f-64b8a4c019d1" },
+  { n = 4, title = "Memphis Slim Rock", mbid = "dc592fbf-811a-41f6-b0c2-1b0fe67cdfe7" },
+  { n = 5, title = "44 Blues", mbid = "7ec24d7d-1216-4d9d-8fd4-bdf2d920c899" },
+  { n = 6, title = "Security Blues", mbid = "56cc5b53-6e8a-4298-846f-7c5378215f65" },
+  { n = 7, title = "R.S. Stomp", mbid = "5100adbd-e462-4a30-999e-4920543a96bd" },
+  { n = 8, title = "Ran the Blues Out of My Window", mbid = "37ec1c0f-cfcc-44aa-9cfd-e4d8d2fb3f56" },
+  { n = 9, title = "All My Money's Gone", mbid = "b506367a-1692-4762-a11f-71be39a8c7b1" },
+  { n = 10, title = "Woman in Elaine, Arkansas", mbid = "e4e6a769-56c6-470c-8a4c-d66a6cfd1aba" },
+  { n = 11, title = "The Mistaken Life", mbid = "8ffdf05e-3a00-4f5d-ae7b-c1526e83cdca" },
+  { n = 12, title = "The Sweet Root Man", mbid = "4fda515a-f364-4799-b789-26d050d0c80f" },
+  { n = 13, title = "The Thing", mbid = "650e16eb-08f3-4198-b82d-5a1e44cbab07" },
+  { n = 14, title = "Please Don't Talk About Me When I'm Gone", mbid = "d7d195a6-d616-41b2-91ef-a988e4ae88ec" },
+]
+
+[[release]]
+mbid = "e147e8b7-f542-45aa-b476-52213f1ccd83"
+title = "Face to Face with the Blues"
+type = "album"
+date = "1961"
+tracks = [
+  { n = 1, title = "Monte Carlo Blues", mbid = "0aa14787-7ac0-4c2a-8d50-46fda0169ca0" },
+  { n = 2, title = "Pretty Woman", mbid = "9fa734c9-50d3-4b03-811c-588ea27e6a60" },
+  { n = 3, title = "Careless Love", mbid = "8b750483-39c1-4495-9c7d-02488848cc29" },
+  { n = 4, title = "Night Time Is the Right Time", mbid = "09fe6497-b8d4-4bc2-bb4c-7ce1abe8bd7f" },
+  { n = 5, title = "Blues for Big Sid", mbid = "d8422a60-518a-407a-91d1-fa68cab4b7ce" },
+  { n = 6, title = "Roll On", mbid = "7e9cbec1-ff89-43a1-96a0-ecbef0daef32" },
+  { n = 7, title = "The Train Is Coming", mbid = "5e13116f-b947-48b3-bc70-b30348e21556" },
+  { n = 8, title = "Piano Solo", mbid = "3e559634-e835-4fa4-8a6f-97dcf1e450fd" },
+  { n = 9, title = "Pappa Low", mbid = "7cc5c276-ba80-4fe2-ad62-1ccde3295271" },
+  { n = 10, title = "On the Sunny Side of the Street", mbid = "02c24a28-aa35-4877-805c-745749de486a" },
+  { n = 11, title = "Ice Cream Freezer", mbid = "7c4fb455-b53c-4984-84ae-2307934e2a5e" },
+]
+
+[[release]]
+mbid = "c4cda88f-e7cf-40bc-a95d-32058e8463a2"
+title = "The Honeydripper"
+type = "album"
+date = "1961"
+tracks = [
+  { n = 1, title = "Miss Ida B.", mbid = "23784843-fc1e-4467-bdf9-f71c1b30e53f" },
+  { n = 2, title = "Mislead Mother", mbid = "084ef032-eac4-4058-81c7-3b45e46c0dcd" },
+  { n = 3, title = "Yes Lawd", mbid = "969ff547-9444-49c2-91a3-d2742294e55b" },
+  { n = 4, title = "I Hate to Be Alone", mbid = "4c90cdbc-1d2b-4483-99df-6c2d33db6079" },
+  { n = 5, title = "Jailbait", mbid = "2b7cdd9d-beac-4871-8606-e9a527ccdb14" },
+  { n = 6, title = "Lonely Day", mbid = "fa8eee08-6a7d-40ad-82f1-aba413596d5e" },
+  { n = 7, title = "Satellite Baby", mbid = "fc421a40-9a8e-496d-89b6-fc879c36ed70" },
+  { n = 8, title = "Pocketful of Money", mbid = "82d8b78b-07b3-4ba7-80fd-89dfb9b0e162" },
+  { n = 9, title = "She Ain't for Nobody", mbid = "163ec98c-d05b-444c-92ff-10f3f9702766" },
+]
+
+[[release]]
+mbid = "bca629c3-63d5-4343-861b-5e94803431c0"
+title = "The Honeydripper"
+type = "album"
+date = "1962"
+tracks = [
+  { n = 1, title = "Sweet Old Chicago", mbid = "713d25fa-39d3-4c5a-a916-488fcdfc13da" },
+  { n = 2, title = "Mr. Sykes Blues", mbid = "b97d36d3-041e-46a5-a328-5e9b6c99377e" },
+  { n = 3, title = "Let it Rock", mbid = "f880a5de-9960-4215-83f0-7ded2f615447" },
+  { n = 4, title = "Mistakes in Life", mbid = "4c5fefa8-cd53-42a4-b20d-ee8c31293706" },
+  { n = 5, title = "So Tired", mbid = "085278af-5a9a-4a65-a027-e173360726ac" },
+  { n = 6, title = "Hot Nuts", mbid = "1e8c31c8-7835-4dce-8c62-57e0dcb16525" },
+  { n = 7, title = "Gulf Port Boogie", mbid = "0c6fd877-c363-414e-a356-4da373bf7864" },
+  { n = 8, title = "Unlucky Thirteen Blues", mbid = "dce0e6d4-41c7-4f8f-9619-7f1da0402c26" },
+  { n = 9, title = "Three Handed Woman", mbid = "f4598a69-7ba0-458d-a140-65354faeabd0" },
+  { n = 10, title = "Little and Low", mbid = "61c02a6a-94b9-4402-9cba-563add43f50a" },
+  { n = 11, title = "Green Onion Top", mbid = "c9064612-e012-48a3-b9b1-35b5c685f6e8" },
+  { n = 12, title = "How Long How Long Blues", mbid = "53f963cd-ab9c-42ba-a3fc-c6b2b082e37d" },
+]
+
+[[release]]
+mbid = "9da45000-a48e-4f68-a61b-1ef0b5cbf6f0"
+title = "Hard Drivin' Blues"
+type = "album"
+date = "1964"
+tracks = [
+  { n = 1, title = "Red-Eye Jesse Bell", mbid = "afe54eb6-6cef-4e6c-952a-2db4d7d28f53" },
+  { n = 2, title = "I Like What You Do", mbid = "62ee83d8-7866-402d-8ef5-9b65951fef19" },
+  { n = 3, title = "We Gotta Move", mbid = "8505b473-12aa-49d8-a9dd-88c83ecb9540" },
+  { n = 4, title = "North Gulfport Boogie", mbid = "71617983-bbe4-4a4a-9470-12e1931da56a" },
+  { n = 5, title = "Watch Your Step", mbid = "29c68380-bdad-438f-ba3d-c8c960f1bcf0" },
+  { n = 6, title = "Ho! Ho! Ho!", mbid = "31b53543-7a96-4a4d-9e9f-c72a824b25c6" },
+  { n = 7, title = "Living The Right Life", mbid = "024a7994-e06d-4e04-a2bb-cdb4af0f0d1d" },
+  { n = 8, title = "New Fire Detective Blues", mbid = "9b2a31c8-15c0-4f60-95c2-3fb81d64cb97" },
+  { n = 9, title = "Run This Boogie", mbid = "d9c6c305-38a8-4357-953e-48eddd5a42e3" },
+  { n = 10, title = "Slidell Blues", mbid = "2cdc73d9-02c7-4735-9789-91112caeb8c2" },
+  { n = 11, title = "Mistake In Life", mbid = "61505485-829b-4bb0-805f-6e7177fa0eb7" },
+  { n = 12, title = "She's Got Me Straddle A Log", mbid = "8452b3db-3818-4222-ad66-97f724b77761" },
+]
+
+[[release]]
+mbid = "0643e317-8fc9-43c9-a68d-c17556fb521d"
+title = "Three Kings And The Queen"
+type = "album"
+date = "1964"
+tracks = [
+  { n = 1, title = "This Is a New World", mbid = "409973dd-a32a-464b-8900-574ebfd69628" },
+  { n = 2, title = "Mr. Johnson's Guitar Talks", mbid = "fd26766a-463a-4514-ac3b-96167cb8f5d7" },
+  { n = 3, title = "Sitting on Top of the World", mbid = "65541119-abd2-4cc2-bfef-414639a823e1" },
+  { n = 4, title = "All You Men", mbid = "454e75fd-a76e-42b1-aea9-be459a4fc7fd" },
+  { n = 5, title = "Lake Charles Stomp", mbid = "7af59b12-93f7-4d7f-bf69-107d27cacddb" },
+  { n = 6, title = "Strange Girl Blues", mbid = "2148f45c-367b-4f7b-aae1-d5cb76db6c61" },
+  { n = 7, title = "Stick by Me Baby", mbid = "b099290f-fbe8-4baa-987c-98c5b60e0cfa" },
+  { n = 8, title = "Turpentine", mbid = "31e6b262-0a63-4dc8-a329-55560125234c" },
+  { n = 9, title = "Let's Play Mommie and Daddy", mbid = "ca22452e-a40a-40e3-af7b-c515b0fb2bfb" },
+  { n = 10, title = "Wichita", mbid = "f3701be3-a408-42dc-a89c-1ba6f943ffd2" },
+  { n = 11, title = "Brown Skin", mbid = "f657097f-bc77-470c-92ab-c9bed93963e3" },
+  { n = 12, title = "Stop Talking", mbid = "1cc839c5-5ad1-4e11-82a6-b2c9d625aa1c" },
+  { n = 13, title = "No Partnership Woman", mbid = "ffed47a0-2b56-4f32-8ed2-339c6a1b995e" },
+  { n = 14, title = "Blues for Robert Calvin No. 2", mbid = "24a3df9f-e7f9-4933-a39f-0baa9467b632" },
+  { n = 15, title = "Four Shots of Gin", mbid = "f6a6e420-edd3-423e-83bd-32c1932511aa" },
+  { n = 16, title = "Thirteen Hours", mbid = "7ec04140-7bb1-493d-b5ef-23a4a92b174a" },
+]
+
+[[release]]
+mbid = "1323461c-10da-3830-a736-30af99716fe1"
+title = "The Meek"
+type = "album"
+date = "1970"
+tracks = [
+  { n = 1, title = "Shaking the Boogie", mbid = "8b094182-6dad-442e-a00a-4195867aab91" },
+  { n = 2, title = "Safety Pin Blues", mbid = "fe4b423d-1ae5-40cd-a9e9-86455aa247a7" },
+  { n = 3, title = "Dangerous Man", mbid = "9bb0c344-a054-44c4-92d4-00198e06b45d" },
+  { n = 4, title = "Spring Field Blues", mbid = "3221f033-be8a-4b10-8320-3deffd4f6e3a" },
+  { n = 5, title = "Roosevelt's Mood", mbid = "7489be38-fd22-473b-be3d-1c1a95861a7d" },
+  { n = 6, title = "I Am in Love With a Lover", mbid = "4ef51fbb-ae7b-4a68-9d2a-d68bb6d03cea" },
+  { n = 7, title = "Honeysuckle Rose", mbid = "41c8f6d8-93eb-4827-829e-06eea808ce61" },
+  { n = 8, title = "Blue Bass", mbid = "37865eae-6b68-4da1-ac68-3dc5fd5ad36b" },
+  { n = 9, title = "Man Is in Trouble", mbid = "63c67a1b-8db6-4215-ab85-14fd367537d0" },
+  { n = 10, title = "New Orleans Jump", mbid = "4ab131ed-15c5-4033-9c95-52d66bad945d" },
+  { n = 11, title = "Tall Heavy Mama", mbid = "c77e4581-c1aa-48cb-a1d1-b6350a4b402f" },
+  { n = 12, title = "Too Smart Too Soon", mbid = "ee9f77be-a20e-4440-b6bf-5f6cce5be783" },
+]
+
+[[release]]
+mbid = "0448553f-114f-3074-8c31-5a31a6ba2661"
+title = "Blues From the Bottoms"
+type = "album"
+date = "1973"
+tracks = [
+  { n = 1, title = "Gonna Stand No Quittin'", mbid = "4a92a333-cd47-43f5-9248-fd9f01f18b44" },
+  { n = 2, title = "Broken-Hearted Man", mbid = "0874c9db-7417-4b30-ad69-e64e2892db0e" },
+  { n = 3, title = "Salty Woman", mbid = "3985394d-a93a-4d3f-bf23-d4eaa24f79e3" },
+  { n = 4, title = "Whiskey Head Man", mbid = "d95a40e8-b172-4540-ad39-2cf871c7c7aa" },
+  { n = 5, title = "I'm the Sweet Root Man", mbid = "72d52ea6-5b8a-4f87-88c7-65e6a730299b" },
+  { n = 6, title = "Spontaneous Conversation", mbid = "09b9474d-3507-49ac-9ba6-935f906f4504" },
+  { n = 7, title = "Lord, Help Poor Me", mbid = "c3af6566-c47b-477f-bc3f-d8338e678423" },
+  { n = 8, title = "Goodbye Fay and John", mbid = "dd674177-6831-4c84-a181-444df261104e" },
+]
+
+[[release]]
+mbid = "c181db9a-e5f8-4b60-8c8c-fb08d8c072f1"
+title = "Dirty Double Mother"
+type = "album"
+date = "1973"
+tracks = [
+  { n = 1, title = "Double Dirty Mother", mbid = "c067a3b2-6e9c-4c69-9eb5-ccae25758905" },
+  { n = 2, title = "Persimmon Pie", mbid = "4766df7f-a8d0-46e7-ac21-93c774ddc812" },
+  { n = 3, title = "I Wanna Love", mbid = "48fa4879-762e-4bde-b00d-3317d1f8aab6" },
+  { n = 4, title = "Look a Here", mbid = "bc64f7df-8f1c-453d-b479-93cae45b1a59" },
+  { n = 5, title = "Jookin' in New Orleans", mbid = "9e5d0133-19a4-49e0-82a5-f966bbc8cfaa" },
+  { n = 6, title = "May Be a Scandal", mbid = "dc76b55b-bf62-45c5-afc8-77e120a102f0" },
+  { n = 7, title = "Double Breasted Woman", mbid = "269b3b21-671d-4120-9a2c-f5c08f428ce9" },
+  { n = 8, title = "Dooky Chase Boogie", mbid = "cfbb97cf-03f0-4898-9e1a-5fffea1da5da" },
+  { n = 9, title = "Life Is a Puzzle", mbid = "f86b0894-c1f1-4e06-9b17-9a14508002e5" },
+  { n = 10, title = ".44 Rifle Blues", mbid = "dae250b8-26bd-41a2-aa16-93618c3e99d4" },
+  { n = 11, title = "Watch'l Go Getter", mbid = "205b9884-aa4d-4ad6-8eaa-78296418ac2a" },
+]
+
+[[release]]
+mbid = "8d462b11-ee3b-42c7-b0c2-d70087652322"
+title = "Feel Like Blowing My Horn"
+type = "album"
+date = "1987-06-10"
+tracks = [
+  { n = 1, title = "Feel Like Blowing My Horn", mbid = "870d3c90-59c0-4eda-960e-e809910bb9dd" },
+  { n = 2, title = "My Hamstring's Poppin'", mbid = "088e0bc2-3cd6-4132-ac14-c6f6c7ad37ff" },
+  { n = 3, title = "I'm a Nut", mbid = "6e43af38-ca31-4866-8e77-88c93b719d54" },
+  { n = 4, title = "Blues Will Prank With Your Soul", mbid = "621f99c1-c410-4dae-9f77-de32ab42fc92" },
+  { n = 5, title = "Jubilee Time", mbid = "26bcdd80-0ddc-4c62-a7d8-627011b3bbb8" },
+  { n = 6, title = "All Days Are Good Days", mbid = "d32e6b19-dffd-4161-9d81-8d2ace2cf95b" },
+  { n = 7, title = "Sykes' Gumboogie", mbid = "6f312302-6a4d-40ec-81df-05df4e241bb8" },
+  { n = 8, title = "Rock-A-Bye Birdie", mbid = "38635047-9b83-4c51-a8a9-9b820c48e1ca" },
+  { n = 9, title = "Moving Blues", mbid = "e5de3710-6730-4b9c-8627-f36fcf532bbe" },
+  { n = 10, title = "Don't Bat Your Eye", mbid = "13168224-6ef8-4440-a0ac-656ee3840db1" },
+  { n = 11, title = "All Days Are Good Days", mbid = "7013568f-fe95-4a14-bb96-a812146a8d9e" },
+  { n = 12, title = "Eagle Rock Me, Baby", mbid = "aaae5456-6f14-4d39-b06a-454d2515307c" },
+  { n = 13, title = "Jubilee Time", mbid = "82c7a143-d939-433a-b106-114f2c6cf857" },
+  { n = 14, title = "Love the One You're With", mbid = "63251da1-9442-499c-970e-b83efb3a7c2a" },
+]
+
+[[release]]
+mbid = "894a598b-8e73-330e-bd3b-96810ef2ba84"
+title = "The Honeydripper’s Duke’s Mixture"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "Goin' Down Slow", mbid = "78714600-c21d-49fa-b1c6-4d7a6e0f36d4" },
+  { n = 2, title = "Ice Cream Freezer", mbid = "ba1ab1ed-8385-4cf2-9858-237efa1f7fec" },
+  { n = 3, title = "Lost My Boogie", mbid = "6f3d7962-b6e1-4220-b5f2-ee301fcdae79" },
+  { n = 4, title = "Sweet Georgia Brown", mbid = "2ff357f4-2ef2-4454-90cb-4cc135600800" },
+  { n = 5, title = "St. James Infirmary", mbid = "569668f6-61d8-4c16-b07d-872515c84722" },
+  { n = 6, title = "Honeysuckle Rose", mbid = "3991501e-c67f-4a95-83fa-8c654d97fca5" },
+  { n = 7, title = "Basin Street Blues", mbid = "21f5f890-ec5b-4782-b038-6dcba8622789" },
+  { n = 8, title = "Rock Me", mbid = "e1aebeb9-e868-4fa6-83c6-357e1b2e94cd" },
+  { n = 9, title = "A Woman Is in Demand", mbid = "70662317-f462-408a-84a8-8e321bc24c9b" },
+  { n = 10, title = "Dirty Mother for You", mbid = "638d0399-8b6e-4402-9073-cefef15078c2" },
+]
+
+[[release]]
+mbid = "a9ea6e0a-66dc-38eb-a48d-1a47131979b1"
+title = "Music Is My Business"
+type = "album"
+date = "1996"
+tracks = [
+  { n = 1, title = "Music Is My Business", mbid = "76eb48bf-d91e-4f64-9901-47b11a153be7" },
+  { n = 2, title = "Mistake in Life", mbid = "6666d4c0-ba42-4a3a-abb1-83512be416e2" },
+  { n = 3, title = "New York Boogie", mbid = "c448c02b-d1cc-4d8a-a9a6-ba3b94b230e3" },
+  { n = 4, title = "Dream Woman", mbid = "567375a7-0fee-4626-bf37-3143345c4cd8" },
+  { n = 5, title = "Stop Stoppin' Me", mbid = "78951486-2abf-4263-bbac-1fba0078f18e" },
+  { n = 6, title = "Look Out for Yourself", mbid = "8c29f0d1-4756-4966-8c5c-d39066e0902d" },
+  { n = 7, title = "Some Right, Some Wrong", mbid = "09ca2869-6516-4d8c-9b32-a602751a956b" },
+  { n = 8, title = "Take Time Out", mbid = "9ebb2972-6d94-4653-8fe8-691ce3a63246" },
+  { n = 9, title = "Hot Pants", mbid = "1a800c9a-f88f-4d6c-b579-a2a984378dd9" },
+  { n = 10, title = "A Good Woman", mbid = "6ad6e86b-bbb9-4c1e-a5a4-62b64ce34065" },
+  { n = 11, title = "Just Smile", mbid = "769bfe12-f296-4b76-bf4a-00962c22ec5c" },
+  { n = 12, title = "Leavin' Chicago", mbid = "475be9a2-81b0-4d15-b5e9-3db0338d054b" },
+  { n = 13, title = "Funky Side", mbid = "10542065-3a7e-4492-a89e-2a3d92b721d9" },
+  { n = 14, title = "Last Chance", mbid = "2b99476f-0e0f-403c-b611-a33424db608e" },
+  { n = 15, title = "Who's That Pretty Woman", mbid = "d25641a6-b4e3-49c0-9516-5526c0c1a1fe" },
+  { n = 16, title = "How Long", mbid = "42d69ecc-20c8-4114-b6cb-cc3982cc0efc" },
+]
+
+[[release]]
+mbid = "2ba8c535-8fd7-4392-8fd9-456e23fe0d01"
+title = "Roosevelt Sykes Sings the Blues"
+type = "album"
+tracks = [
+  { n = 1, title = "Slave for Your Love", mbid = "4cec088b-a8d7-4cda-b87e-35cea7c5fdd2" },
+  { n = 2, title = "Gone With the Wind", mbid = "c8055752-eeec-4f37-9c2e-f4976a1037eb" },
+  { n = 3, title = "Wild Side", mbid = "fa5774ae-a557-415c-b412-85d51882c9fb" },
+  { n = 4, title = "Out on a Limb", mbid = "bc2aa718-1b46-4ff6-a530-a10c6b1298b4" },
+  { n = 5, title = "Honey Child", mbid = "5ab38fef-1abe-4fa1-869c-37a9b96c4e2c" },
+  { n = 6, title = "Never Loved Like This Before", mbid = "3541e506-2027-4813-8559-fb88b23c6f13" },
+  { n = 7, title = "Last Chance", mbid = "2bb99812-35df-4baa-bc53-adca9d90d05e" },
+  { n = 8, title = "Casual Friend", mbid = "f440cfdd-9dc0-4684-8b22-975b1d0ba4d4" },
+  { n = 9, title = "Your Will Is Mine", mbid = "4fb9fcd9-b8a2-4781-8a2c-583cc745afa0" },
+  { n = 10, title = "Hupe Dupe Do", mbid = "1e6fcf61-57ac-4b52-88ee-d30fc1fae0dc" },
+]
