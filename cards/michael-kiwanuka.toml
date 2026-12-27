@@ -5,4 +5,26 @@ spotify = "0bzfPKdbXL5ezYW2z3UGQj"
 begin = "1987"
 origin = "Muswell Hill"
 
-tags = ["uk"]
+tags = ["soul", "folk-rock", "psychedelic-soul", "singer-songwriter", "uk"]
+
+tops = [
+  "Cold Little Heart",
+  "Love & Hate",
+  "Home Again",
+  "Black Man in a White World",
+  "You Ain’t the Problem",
+  "Hero",
+  "Tell Me a Tale",
+  "Solid Ground",
+  "One More Night",
+  "Floating Parade",
+]
+
+links = [
+  { to = "bill-withers", type = "influence", proximity = 4, note = "The warm, acoustic folk-soul of his first album comes straight from Withers." },
+  { to = "curtis-harding", type = "similar", proximity = 4, note = "Modern soul with vintage psychedelic guitars and strings." },
+  { to = "sault", type = "scene", proximity = 4, note = "London soul shaped by the same producer, Inflo, and Kiwanuka has sung with them." },
+  { to = "leon-bridges", type = "similar", proximity = 4, note = "Another contemporary singer reviving the soul of the 1960s and 1970s with restraint." },
+  { to = "curtis-mayfield", type = "influence", proximity = 4, note = "Orchestrated, socially aware soul that echoes through Love & Hate and KIWANUKA." },
+  { to = "marvin-gaye", type = "influence", proximity = 3, note = "Lush, introspective 1970s soul albums that his own records recall." },
+]

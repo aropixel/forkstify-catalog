@@ -5,4 +5,26 @@ spotify = "6W5uA6CNMf3hd2j4a2XWCx"
 begin = "1986"
 origin = "Marseille"
 
-tags = ["fr"]
+tags = ["pop-rap", "hip-hop", "trap", "fr"]
+
+tops = [
+  "La kiffance",
+  "Best Life",
+  "Bande organisée",
+  "J'me casse",
+  "Pochon bleu",
+  "6.3",
+  "La danse des bandits",
+  "Favela",
+  "Les Galactiques",
+  "C’est carré le S",
+]
+
+links = [
+  { to = "jul", type = "scene", proximity = 5, note = "The leading figure of Marseille's sung, danceable rap, and a regular partner." },
+  { to = "soso-maness", type = "scene", proximity = 4, note = "Marseille rap of the same generation, between street stories and club hits." },
+  { to = "kofs", type = "scene", proximity = 4, note = "A Marseille rapper of the same circle, also heard on Bande organisée." },
+  { to = "alonzo", type = "scene", proximity = 4, note = "A Marseille elder who moved to the same melodic, sunny street rap." },
+  { to = "l-algerino", type = "similar", proximity = 4, note = "Sung Marseille rap with Mediterranean colours, made for summer and dancing." },
+  { to = "sch", type = "scene", proximity = 3, note = "Darker in tone, but from the same Marseille scene and present on Bande organisée." },
+]

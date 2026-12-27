@@ -6,4 +6,26 @@ begin = "1999"
 end = "2010"
 origin = "La Habana"
 
-tags = ["cu", "90s"]
+tags = ["hip-hop", "latin", "son-cubano", "alternative-hip-hop", "cu", "90s"]
+
+tops = [
+  "537 C.U.B.A.",
+  "Represent",
+  "A Lo Cubano",
+  "¿Qué Pasa?",
+  "Nací Orishas",
+  "Hay un son",
+  "El kilo",
+  "Cosita Buena",
+  "Bruja",
+  "Mistica",
+]
+
+links = [
+  { to = "obsesion", type = "scene", proximity = 4, note = "Havana hip hop of the same generation, also rooted in Afro-Cuban culture." },
+  { to = "anonimo-consejo", type = "scene", proximity = 4, note = "A key duo of the Cuban rap movement from which Orishas emerged." },
+  { to = "compay-segundo", type = "influence", proximity = 3, note = "537 C.U.B.A. is built on his classic Chan Chan." },
+  { to = "los-aldeanos", type = "scene", proximity = 3, note = "Havana rap of the following years, rawer and more openly critical." },
+  { to = "sergent-garcia", type = "similar", proximity = 3, note = "Paris-based blend of Cuban rhythms and urban music from the same years." },
+  { to = "ojos-de-brujo", type = "similar", proximity = 3, note = "A similar meeting of hip hop and traditional roots, with flamenco in place of son." },
+]
