@@ -5,4 +5,24 @@ spotify = "6KyUat70qaniuiZq63HzFZ"
 begin = "1994"
 origin = "Portland"
 
-tags = ["us", "90s"]
+tags = ["lounge", "jazz-pop", "vocal-jazz", "easy-listening", "us", "90s"]
+
+tops = [
+  "Sympathique",
+  "Hang On Little Tomato",
+  "Amado mío",
+  "Hey Eugene",
+  "Let’s Never Stop Falling in Love",
+  "Una notte a Napoli",
+  "¿Dónde estás, Yolanda?",
+  "Lilly",
+  "Splendor in the Grass",
+  "Quizás, quizás, quizás",
+]
+
+links = [
+  { to = "paris-combo", type = "similar", proximity = 4, note = "Retro French song mixed with swing, Latin rhythms and world cabaret." },
+  { to = "postmodern-jukebox", type = "similar", proximity = 3, note = "A rotating retro ensemble that brings vintage jazz and cabaret glamour to a wide audience." },
+  { to = "caro-emerald", type = "similar", proximity = 3, note = "Elegant retro pop drawing on 1950s jazz, mambo and film music." },
+  { to = "squirrel-nut-zippers", type = "similar", proximity = 3, note = "American contemporaries reviving pre-war jazz and cabaret with playful original songs." },
+]
